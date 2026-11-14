@@ -1,0 +1,925 @@
+{
+ "schema": "syllabai.official-solution-migration/0.1",
+ "tool": "official_examq_solution_migrate.py",
+ "ran_utc": "2026-11-13T17:14:34Z",
+ "dry_run": false,
+ "files_total": 175,
+ "files_migrated": 2,
+ "files_already_0_3": 173,
+ "files_dry_run": 0,
+ "part_totals": {
+  "relocated": 79,
+  "authored": 0,
+  "preserved_pending": 2,
+  "missing": 0,
+  "already_absent": 0
+ },
+ "unexpected_schema": [],
+ "results": [
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2019-06/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "6e37f934935afa41723048ef7d05c6ae905801470b3e65b63d97a2ca286ca88d"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2019-06/4CH1-1CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "3d76cc16a155f9001e96e561fa9f184aec706eb11ed89df8751878e5ea20563a"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2019-06/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "aac0ca273eeafc95cfa66a828263d5c760cf4800619d669b13f9aae794fb25c8"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2019-06/4CH1-2CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "1c9aeaf3fa76601423f815ed5d77a08b6b6ba769a33a0efca88c196cd5324570"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2020-01/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "d6c73502817d597ecdea54e85bcea2a9a0b483d9d93cfc14266f045096bfbc3a"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2020-01/4CH1-1CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "e7f7e8339f359fca2adf007b9d54f2412b7cd014786caa34fd0186e045a2bd5b"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2020-01/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "68b0bee3d3c18363bd6fabaa33be2dbf3f5d81dde07ae4f8caae3189bd86feae"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2020-01/4CH1-2CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "b167002c2f23955bdd382e0a2516a0fdb7928de9e5391170bbbbe37598ebe5ee"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2020-11/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "e5cee47d8e66df95bb0640697077d7ec938d199c2d46cde77d04e351b3248431"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2020-11/4CH1-1CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "0a66fabbc1b3f9fd559d9a88dae8f2b47996a075324b9c13a7012318cd3b4ac6"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2020-11/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "983d614454fe2fed57e75ee4c557022ac4d6266f434ca2708f25ae257caa40ab"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2020-11/4CH1-2CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "57901773a7fd3a7c275e8043f5e05c9498bc6b4e77b03f6d0380b8723926feed"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2021-01/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "9215a093f0ded756ba62532ebf5287a1e00c730f6b953090f051c6dd2d58a63a"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2021-01/4CH1-1CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "618942264ce4fd53038e2c468c9f8d739be1d3d1775910ac7df37d583b8f27b7"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2021-01/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "be8f7046c66093587f2bc87b4557727d40437161553099deb2b62a99a80f9b01"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2021-01/4CH1-2CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "b7afff3db3e288d52000ae2c3ee9073b42800cae964d0a0d2e320ce565ab3c02"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2021-06/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "5cde29fe51713cb77c15cb064d7b34a766cc637bc6891c4d9840166e7ef1a4d7"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2021-06/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "8d7f49afaadda5a508dadc4b711164b2eae160127aa185d17922fa831dc155c3"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2021-11/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "1573e320e78a86ecd7a30404751ccdc0711d4bc3537bafc065d15d546e77e285"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2021-11/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "d05c8ebdccc127ec0fc62092be5c8cd35b0994734424ae29cc137de83da1e756"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2022-01/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "f8c3f2f42ec9a7391de78fa370cdc8811afb106dc213b0c52d9af678cdafebf2"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2022-01/4CH1-1CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "77332eca454f2d5ae3e290bf943de8f1d5ef091f74e5a3216f16339b1949e438"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2022-01/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "844ceae3c14baa2ddfd2adae645cc0566297c23d6fe9d9dfe659721819f2fc46"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2022-01/4CH1-2CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "b17d3ddcc6ffb39c36257275b99642cb7fba911b65877bd5b9b7029a9c30eb2b"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2022-06/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "04342557031386ac3ad58e7217580b11f6aa39ecb3a0c0614eb9eed7dae3dacb"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2022-06/4CH1-1CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "e531b670c5d5a8dbe9a76da6dee197f15cbb4bb37ce65299fdb547b12b043246"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2022-06/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "58d8b3d5faaaa0b88373a53728ced0ae5161e5cec3249ad56c7d707d0d6b8ebd"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2022-06/4CH1-2CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "13f90dd732026cb7dfb98b4b33fede39d8f990e6137bc5b180abd5bf3fa1f14a"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2023-01/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "92d49d59ecfa0ba447930f575e9bba61698bad6e333a96ddeece47dec69174fe"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2023-01/4CH1-1CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "3a34b0936d5a1d4a96cc6454ab560e88ad7620b808aa15368e74e77cf705873d"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2023-01/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "42b6fd3b71650d8b08e57cf9eeeb074da0a67f959e0b9095dc8a498633023c86"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2023-01/4CH1-2CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "47ee5f75e2e54b7a1d20056c8691c5a87eedc579441578d395410cf21083af27"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2023-06/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "1f6bb72f228ddc4762bb3c029ed751d3696ce098e59b49ef106458c1599ea453"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2023-06/4CH1-1CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "6b4a6868537037128f27f873fc0edf1216b58d57c8696a3e4e901473888c2c74"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2023-06/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "d8fa968715b9c7794a6573c8569145822e2e03a2485f6d2e8ece88d23d768e32"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2023-06/4CH1-2CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "33b5d460d85b3040808b76eb611da1614ccb1e57d950089c7f7f0b47cca4974d"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2023-11/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "178077d7397242f74f18699bd197f2eba609f13aa78582f1a250c18cec5b1a31"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2023-11/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "8744f550bf9baa2a461ab0b63446c5fa6e3e763bd6dbdc8af6f244a5ac126b8b"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2024-06/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "616d88e83b09edeff01f0caf49ba5efb6d789a6c45f581f06f28039f6736769c"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2024-06/4CH1-1CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "79c62d46b4b12569be4e837d484bbab22547c759cafa9a24ba7fd0f5ab0701b4"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2024-06/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "244c243b62662a1a3915d66cd44fd9d859cb740c917894a8a40501f684fc677d"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2024-06/4CH1-2CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "7a7c6097bc3a74e9d7b78475c96689f9943ce9d9d5fca69c7dc141f9dafae32e"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2024-11/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "e56b53ec271b23f0473c1d87e9808d6a11f2ff320f75e59a77e5d890dc6f9f03"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2024-11/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "e0121dd90d7477e1e0f2b679991ee14df60b16f435f0f4d65afbf4bd94ae67d0"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2025-06/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "13096ce69ce1e4812ba90826fb96a86d1e6d3872af0f3af6baed48d74872276e"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2025-06/4CH1-1CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "f308e7c1f4d1740ca83ce09747bbb23f944f2a42bc87ba90f9b7caf2eb5a7ca3"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2025-06/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "2c38b8fa98fdd864eb9c6a2451e7d84317205c3d0daa09209a612b914c98d6c4"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2025-06/4CH1-2CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "21a3e81fcd08d99b868fdd318ba50aeb6dee3504d2e1219b757aaf26801526f0"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2025-11/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "2ac5269c898d0a54533079dad42f6c62e33905efbdd8ccfa3c9436e07c7698c5"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2025-11/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "d785773dbeaa4db327267ace7781e572a5c5d96f5702fb4125b91c4260cf455d"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2026-06/4CH1-1C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "51682ea031450c6f129af41801690a9e4afcb0181a856cd01d150f8b316054ce"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2026-06/4CH1-1CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "0de3265912ef27a49f34dd4448480f2066ab309239e88963eec27c0a98a129d7"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2026-06/4CH1-2C/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "b665daaa9bc9bb06ee8c6f16d96b0b8bb984f00ed044d5c43a6d9ed11efbb281"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-chemistry-19/2026-06/4CH1-2CR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "e9aa59c30c055bf984f598f684ce6e6776c26e8428a569d4e09549d23ff3ba55"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2019-06/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "4c76a42590d1a5f65c2df289d8e87d6c0ed55cbdd89d5bd37c933abf73280229"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2019-06/4PH1-1PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "b08e7fba67cd0e566241eaaaa7baa9fae4c904e39a833738ca23f9b7a029e000"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2019-06/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "1146eec4b5284250023e0f8ff35004975edcee48c5d1104498f9fce105d40a2a"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2019-06/4PH1-2PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "5d417a884e51d935be443c0d68d06f0e04715366f865d94150bade1d0067df24"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2020-01/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "0690c0dc421137a2c4bcf1d534fc20ba8daec9f9684c1f0099d862245338bafd"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2020-01/4PH1-1PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "9336f008b8bd1671e64186e4c83ade4e181d067b3c39d41debc1ac4792e510a4"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2020-01/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "1c8bcf0bae99ea7eeea04bf5619025e8658295be7ceffe96bd6a8062c6d55f9b"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2020-01/4PH1-2PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "3c24734d4e63c5e4173276d564b9748c86ffe200327a20dc91ff804d5a5a61ec"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2020-06/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "21e9232d4f3bfa9fa2b23acf0877035fa27b065cbb33063ef99ed60bcc4e3520"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2020-06/4PH1-1PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "59deefce4d4df3f44e22f67f568cc20a859795d3ca1ad0ae1689bc1ce30ef733"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2020-06/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "43790acaceb6eb2bc9da8eaaed747371efe5ef9cb5a4665c6c8518bdec8b3d86"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2020-06/4PH1-2PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "e1bc78d9fae4f417b693a090cc7a793f5dc1b1cbd8f68e1e0d0a1accb6f75495"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2020-11/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "b96129b1469b3f5ff1a6ef16f15d8f7f6c5e88c08048b8d27abd8bc5e1bb7898"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2021-01/4PH1-1P/topic.json",
+   "status": "migrated",
+   "counts": {
+    "relocated": 49,
+    "authored": 0,
+    "preserved_pending": 1,
+    "missing": 0,
+    "already_absent": 0
+   },
+   "anomalies": [
+    {
+     "part": "5(d)(ii)",
+     "disposition": "preserved_pending_review",
+     "ms_overlap": 0.0
+    }
+   ],
+   "before_sha256": "fbf2062e1f00a64c194f02d34587e0edac5cc2e748e7994a71203136fceface9",
+   "after_sha256": "7c57e5c9b0de362cb2611378a5e09babe569d7f3edbdfc103d770434bb2818ce"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2021-01/4PH1-1PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "2974455cb875eb9024abbbea40e21302480f3f855d87742e1acd3058486c23b3"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2021-01/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "a1f46e2cab0cfbb85babaa87783951d2238c836d8a128312392c2201ac9bed9f"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2021-01/4PH1-2PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "898e96d4c78a9820d27ad8dca0380bd0116624e024721ba7ab6ce9866d84b692"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2021-06/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "48e223dfa43ee7f7a190b55ae94c0460c9558c1d6bc9e988603914e1f2ce26dd"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2021-06/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "164b039c2a82493dae8f369e247994f07aa93b1f8a4b22aba08bd2a96b5d0731"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2021-11/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "c5dc8b3004f6b8b5ff440ed44e9c9510b1c25242635e78f96d7ae2f80620d2f6"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2021-11/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "804b4630309212e37a099ee32e9f3893f80d91676708fea82b9fcdc5844fb34a"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2022-01/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "602619440065e281292239a866eda2bd9326d91e030f859dc6351220d9c8c056"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2022-01/4PH1-1PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "a3010b8e95cc5c563ee4747d64a5afb78b3fdf5f931232c311cb659fbca73ac6"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2022-01/4PH1-2P/topic.json",
+   "status": "migrated",
+   "counts": {
+    "relocated": 30,
+    "authored": 0,
+    "preserved_pending": 1,
+    "missing": 0,
+    "already_absent": 0
+   },
+   "anomalies": [
+    {
+     "part": "1(b)(ii)",
+     "disposition": "preserved_pending_review",
+     "ms_overlap": 0.0
+    }
+   ],
+   "before_sha256": "309cf1afde839949acd4429f11a9787aa70ee666083736642284f76f066d19d8",
+   "after_sha256": "14c4456c5ce3043ec8572d24009aec0cd92c2b7bfadd709c0409a85d70cd457d"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2022-01/4PH1-2PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "d2d6b640811967af54adb44cd56f1fbd2b8f7bd46cce08e56dbce726677e1053"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2022-06/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "1b8137654adb2cf2e9dd2304a435e81eee606ff1d4bae8912620acab0f183407"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2022-06/4PH1-1PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "0eb203af352c61919826e5f0c795d6a2265c330ac74f026e5339cf1adf9301db"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2022-06/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "ae575e57f487fc00c18d5f3d176b2fd42e547d0f30864ff53826dd918819df13"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2022-06/4PH1-2PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "5c399c7c962b555bdd38f567d9e0528007e7016c9f464e4b0179506f702c4364"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2023-01/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "a7375a2fdb1c992638eecd527d04757d301b95387345b56b18287a4aaf4ca352"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2023-01/4PH1-1PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "74264067c4e67e1105c6d12cf807bdd03400059f88ff7a2e213401663009b8d3"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2023-01/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "98f51801fd39f123288cf051b09c9366bf714a96e39a57ab94d337b65e1e8f1b"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2023-01/4PH1-2PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "0d06d073eb55e356eee21cfe6520190810c1dbb6263815d87310d80c05182af5"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2023-06/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "8656740c154ae7981a093c5939b574a6d6e9d379d412e8578101b03d10d1062a"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2023-06/4PH1-1PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "f580778725eb1448f8938dc7ea5e1496ddf8bc89cc102b3b3a55634d5e1eab9c"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2023-06/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "27df7096102a4f4573b6f484b76f683d80508cc9d2f3591bb57568e8c2cde357"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2023-06/4PH1-2PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "f6a67796b35c8499f7645b67e809dc29718112eb73fb0c09bdec6460b9d739fe"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2023-11/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "ff64a3b1b65a1065a55a81057d646c3e509c9842016770bb92bb5301ba96b1fd"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2023-11/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "18a0b4e3949af5b4c5d809e7ecca838ecc0b468fe533180a9c5fe36687d12fc2"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2024-06/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "2af9775ef867745e23b34cc0e02f22fadbedf179b975eea7399033ca5c863570"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2024-06/4PH1-1PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "273ac32035ea9489db1c06cb3c05ff237086c7b3bcd8eff827b174e8bcfddc68"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2024-06/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "84b6a38458db3ba9a947f0e9e1173068cc16bc83c5478542d95603d42abd913a"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2024-06/4PH1-2PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "4d8c5ac131de96fe3e51485dbf34d371cbc36b07c4d1bd842afbc589c723071d"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2024-11/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "4c22df9658a01458e681d94a8d260abf0c96b924a402c654c145750139c06550"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2024-11/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "9e287b29fd0298d133c8638c24bb5fd6100a6b7c60b323bac0f0ad8414acde1b"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2025-06/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "1753cff2a5d1bbef9b69c7b98617e038b56e667752bb1533072f7eb6191f0005"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2025-06/4PH1-1PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "c51be3115767040c9625ad42f08c2646d723737a1c82252ab7c6d5731e2a3747"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2025-06/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "c7ad485619794839877da32a3b950a6ea0f1feb5555754763938e998e83fc4d5"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2025-06/4PH1-2PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "e80f322ffa016c20e91ead45633012ef1901f07164b59b4dd3db91dda5da1c9c"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2025-11/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "87f2b58baa15325116e5945ac94dd78200eab7827b46b2d0b2728e478c011bce"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2025-11/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "0045d586fd61e47c36602e044e2b428319415293a0a2bc9eeaf4c7890242685b"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2026-06/4PH1-1P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "8286daa13c0a61a5f8575a07884c566fb30db77a92cf07de18c8f9c744b9e93d"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2026-06/4PH1-1PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "f834f6393df7f3d7d2315bc8283bbe6894d3c6afc75b47551edc51b1caae2ad3"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2026-06/4PH1-2P/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "225f0100dfef7986077b5c2decb714c093b91770f89e801d36071de2922eef98"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2026-06/4PH1-2PR/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "4993a177f8a686e68963e25dcf6c1bee29ca3737175e2b7bf832906b156348ce"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2018-06/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "fe1bbdce74388b61562d6c274bd5ce5a932034cd1f323cabf0fe9207b947b47c"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2018-06/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "3338b3f670a001bcdf29ae243c59998b418666c01a2e8c13315ba2e7485bd4c1"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2018-06/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "07ad73795603d3aacdb3d1408fa4737d8a506972123949cb54eeea412d7260b3"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2018-06/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "05b11186e7042b938701e292dada98be909c11604f97dc5910f71dba00e99ac5"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2019-01/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "0c92ab05873de7d29a4bdac1225f2c6b2a58e56f15d425f6d81689238d48ce54"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2019-01/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "4e282fac28b667195613a3d0c14394da2798f692f20f662502f9b1982b8d9862"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2019-01/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "f357333ff8ff4494e97c0b8aa0e2f3dd4290be4331bdcf4726992a97564c7bf7"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2019-01/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "f5b0eb03f77aac8ad5e5a57132aa40bc99d87e8053aa0bc2d1d9da3926045498"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2019-06/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "8d7072c0bb1db5450ce2184d26e1d8dcc73173f86bcaf39bfe96c5a632271a77"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2019-06/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "5b6f959fdc9ce7c850f72f2494d6e3d11332ebe739af09b29a365ccecbffea09"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2019-06/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "3419a5fb85c729b31988b705e7f1b226d41a540c13b95f55359108d048e8ff88"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2019-06/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "3d44a93489fb3049a3ea38d1d604ceeabbe1cf9956045efe12f150989cda0b6f"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2020-01/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "8dec97766c0f0649dbcdec91ea5172225bdc6e38c988f67c95f3477d54cde90d"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2020-01/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "c66b2ce97df0c37c388703ab3cc9c4cb9e1e4929937c745e445291803f7ee2e3"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2020-01/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "da7c6a1913cca98f2c844eed151a75ad10964357fa35a89fc52b70bf2db210f0"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2020-01/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "350f65673fb4a534c3fc087973f93437586d5b2afa7be7ea4f45b16682f7fc16"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2020-06/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "b96a6cb43abab0d95c91fb74127c64d7aee2f0c70594bf3041651128d4406f52"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2020-06/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "4ba05f16f7b39abd3deff14b6780b88323f018423790562bc2b94343f1db50fb"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2020-06/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "e993eb858ed41522dd2641cda3ad0cf044ead24e6cbbade8dddca74d75758855"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2020-06/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "803b81af66207bfa256cb961694df704d4d175d7fb6198a25fb66d62a110f0a7"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2020-11/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "8b024e296e83271910d0268845672417ba23f3c7e4c9b71e3352d2f3248daea1"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2020-11/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "e81087e595e68f633a94a133b2958c9ed1bdd7650651087245090c0d5c5a0712"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2020-11/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "2c7bc27c2a98a4a580f9432a7ea4b1db52a74d3b4670d35773c0372d28b41098"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2020-11/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "cfb4f964b6fe1a20fffe8085fb964b4508d5931ae19347ae4e308683e4549a09"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2021-01/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "f586e92b3aa9b050e4aff5322b728a137ea841244c3685cb85586def17d0b0b7"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2021-01/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "a35d762a09a070fbc7f5e9638c9f8996a7c106a03f07c58e75fc26311c5b3337"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2021-01/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "a96b2f2372c41b5080ded820bf5a3ad6b8967e52f3b96248470a795a005dfb3e"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2021-01/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "6475af0fd6c80a8a47a393bc11da0e1c1e36de82768231ab233f7ce811cb7843"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2021-06/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "c3ea98c29205e8c7bf3c48d643cf352901250caa67e0ba82d6301ff5161ba88e"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2021-06/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "861f4f83ba48a62370e8ee28bbc48442671e0fed691b35afa7ed0b1016ac9594"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2021-11/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "b107face52d1f7e835bc7082207ee9bc27938ec67580a4edc98342ffd3d7a8da"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2021-11/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "1fdc21dcce79b55ef980e44ef4e71acece51f6599cd6c221515c2f7a710e5b5e"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2022-01/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "42588ff9b1c2dad3a6eb6cd897afd722f9bdd5ceddfd75d14b17ddddec72bf6e"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2022-01/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "69f2acf2f902b0d73d9acdc18cfcd16a586a08a462033cfe37e9377a0776b03a"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2022-01/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "2edabfad146ac81d8d0d92ff198bdaaa1804921dcc6dc637d592da8fe65e755f"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2022-01/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "553e3dd5bb88b86afa222a3f4194c1d514d33d6778e9e72da2e0a7d2c57c78c8"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2022-06/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "4b56846d0d21dbb320425f348e7d5c298e7f8c979ae7303154a66cb045e7f048"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2022-06/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "35b40d2170f10b737d2129ff2fb8aa80f9f4d5614a2d89c90da0fb6ade9ad893"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2022-06/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "58b05e885b5be41fa4d160734b4224f0b297dee2f7accf8de45e5be64c16a345"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2022-06/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "7daf4ecf81a22ac5f6a6fda86ddb245caef47d84d08e6a9b7c8c1fba1f30ac41"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2023-01/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "bd93e48262b558ead605327b57ac30ff85a0b6c1e5d4df73bc2ba78be4a5612e"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2023-01/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "5ae272532e4de4f3ae7ea5821b93598d945d1f9b14cd320a104b5f098b96efb0"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2023-01/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "88df371523600e15d2f7e781cfc9b8d2aeca1fc87c6ecf3a6b6973b0aedf9f3b"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2023-01/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "56459168041878c1eb5b693a933744dd01974aebfcc446c7c13e423174adc36c"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2023-06/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "e256c36b4ea37a4680a0f8f1c7a6031d45916d9e88d3546634cbe036cc928b45"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2023-06/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "c50c7538f6cd0fca4a4acb0d9b72f54582b8ef616325149b2a791c677763ab05"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2023-06/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "6ba3b1eb35c8a3043fa739c600b27678d83d14e71dc41e0e9166041534ba61ba"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2023-06/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "4a818f73c8f3dfb3621cb6a311600be60eea18d9435f3c4643344bc77dc717ed"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2023-11/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "920aee1e24521d5621e223a0faa3be00e3dce384a7b9058c2e94d3098fa80e3d"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2023-11/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "e38cdec8b6786e313b68652d0045dd34c4a2eb735fa42147759a986d91a3b153"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2024-06/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "08ab61cd382b1902dab9f08f36828d2b2b9cd180639ec315a16cc000a1d02427"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2024-06/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "805ecef37815989576f03a8155772ad6af0b5183a66b219bb3c92b27f5e54149"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2024-06/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "3a7f606acf62eb876833fbd7706d3d8b39a806272cff9bb647f247d95aa8745a"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2024-06/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "f0f004a67c9c32b2f11a1d57f388b1d764fc1be1ba6bbbc4aa1fff68324caca4"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2024-11/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "77901d7bde271be51edf0c927cfd0275188d5a6602b8e6ea1efde8b62d58da55"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2024-11/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "540b1181feab9cdb784caaaa22217645f2c96c8c6960a59ca233fa7bf8f6e128"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2025-06/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "5145745903e6544c3196475330487b0b6fa3b85c25c25d265de91fc98f04dcee"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2025-06/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "83bbcb7fd9b1ccfcc976ae98154186a9b496b62a00ad8f42a2b5121464f747a7"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2025-06/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "c8e5b738367f6f4e431bcf57f94d7fb282ce660f849fcc87ec21a71ebefb20d5"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2025-06/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "d40a6b829dbeb1b0ae1d79385666bff8a85d3bddd75cd91fe89272d2083ee966"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2025-10/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "ce6934495859943c719ffb75056adfa056cd3672f8b61b9d18ed3229d2676910"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2025-11/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "9908bc983aede65180e36aaa4c415e92053a91a9dae3c24c924af1837ba5b7ae"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2026-06/4MB1-01/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "91977fb160dbb43d86115e5c463997c7f8a22fab49d24a5bad751ab0b6c1d6dc"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2026-06/4MB1-01R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "0f0fb0dfab99ef560260b9fb8b36d15482987db7837f3e8af77808d8abb28f03"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2026-06/4MB1-02/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "59a328d96e5572e757d59231ae75fb57e68661e466fc0a19dde8f84fb7f6383f"
+  },
+  {
+   "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-maths-b-16/2026-06/4MB1-02R/topic.json",
+   "status": "already-0.3",
+   "before_sha256": "05468834ae2ab922a67c71fe2c5d23e48a5c4f291beead3d88b0432a800a06b6"
+  }
+ ]
+}

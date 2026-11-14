@@ -1,6 +1,6 @@
 # 4MB1/01 — 2023-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-11:4MB1/01` · qp sha256 `cdb1c8ab6cb40c9c…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-11:4MB1/01` · qp sha256 `cdb1c8ab6cb40c9c…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ A pattern is made with grey and white squares.
 Write down the order of rotational symmetry for this pattern.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 1 B1
 
@@ -24,7 +27,10 @@ Shade, on the grid below, exactly 5 squares to make a pattern with 4 lines of sy
 ![grid — official paper figure (qp.pdf p.2)](assets/asset_1_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > or 1 B1 A suitable pattern
 
@@ -42,7 +48,10 @@ Shade, on the grid below, exactly 5 squares to make a pattern with 4 lines of sy
 both a rational number and a natural number …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 1 B1 with no incorrect values
 
@@ -53,7 +62,10 @@ both a rational number and a natural number …………… , ……………
 an irrational number.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 1 B1 with no incorrect values
 
@@ -69,7 +81,10 @@ The nth term of a sequence is given by 3n 2 − 20 Find the difference between t
 The nth term of a sequence is given by 3n 2 − 20 Find the difference between the 4th term and the 5th term of this sequence.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (3 × 5 − 20) [ = 55] and (3 × 4 − 20 ) [= 28] or
 > 2 2 2 M1 A correct method to find the 4th term and the 5th term or
@@ -94,7 +109,10 @@ Using ruler and compasses only and showing all your construction lines, construc
 Using ruler and compasses only and showing all your construction lines, construct the bisector of angle FGH H F G
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for bisector of angle FGH within lines of overlay
 > Accurate bisector A1 correct bisector which must be a straight line + construction
@@ -113,7 +131,10 @@ Without using a calculator and showing all your working, work out 1 1 2 ÷1 3 5 
 Without using a calculator and showing all your working, work out 1 1 2 ÷1 3 5 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2+ 1 35 2 M1
 > 7 5 3 30 + 5
@@ -138,7 +159,10 @@ Factorise fully 5mp 2 − 10 p
 Factorise fully 5mp 2 − 10 p
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 p ( mp − 2 ) 2 B2 correct answer
 > B1 for 5 ( mp 2 − 2 p ) or p ( 5mp − 10 ) or 5 p ( mp + 2 ) or 5 p (... − ...)
@@ -156,7 +180,10 @@ Harpreet has been given 22 × 3 × 55 × 7 red bricks 22 × 54 × 7 2 green bric
 Harpreet has been given 22 × 3 × 55 × 7 red bricks 22 × 54 × 7 2 green bricks 24 × 32 × 53 × 7 blue bricks Harpreet is asked to arrange the bricks in rows according to the following rules. Each row must contain just one colour of brick. Each row must contain the same number of bricks. Calculate the maximum number of bricks there can be in a row.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3500 2 B2 Allow 22 × 53 × 7 must be their only answer or identified as their
 > answer
@@ -177,7 +204,10 @@ Given that a = find the exact value of ½ a½
 Given that a = find the exact value of ½ a½
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7 2 + ( −3) or
 > 7 2 + 32
@@ -200,7 +230,10 @@ A car travels at an average speed of 80 km/h for 2.5 hours and then travels a fu
 A car travels at an average speed of 80 km/h for 2.5 hours and then travels a further distance of 25 km in 0.5 hours. Calculate the average speed, in km/h, of the car for the whole journey km/h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 3 M1 Correct method to find the distance in 2.5 hours (could be
 > 80 × 2 [ = 200] or 80 × 2 + 25 [ = 225] oe part of calculation to find the total distance or in a correct
@@ -230,7 +263,10 @@ complete the Venn diagram for this information, giving the missing value in term
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_10_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 1 B1 for 4x – 1 oe (eg 5x – 1 – x) correctly placed
 > 4x – 1 in or Allow 35 – 2x oe
@@ -244,7 +280,10 @@ complete the Venn diagram for this information, giving the missing value in term
 Calculate the value of x x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x − 5 + x + "4 x − 1"+ 2 = 32 oe 2 M1 correct equation ft their 4x – 1 only.
 > eg x − 5 + x + "4 x − 1" = 30 Condone the missing 2 only eg x − 5 + x + "4 x − 1" = 32
@@ -262,7 +301,10 @@ Calculate the mean of the two numbers 4 × 10100 and 3.6 × 10101 Give your answ
 Calculate the mean of the two numbers 4 × 10100 and 3.6 × 10101 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.4 ×10101 or 36 ×10100 or 3 M1 for converting one of the numbers so that it is written as the
 > 0.2 ×10101 or 18 ×10100 same power of ten as the other number (this may be done after
@@ -289,7 +331,10 @@ y 7 L O 1 2 3 4 x The diagram above shows the line L with equation y mx c, the l
 Find the value of m and the value of c m = c =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > m = −2 2 B1 cao
 > SCB1 for the wrong way round.
@@ -304,7 +349,10 @@ On the grid, shade and label the region R defined by 0 ≤ y≤4 and 0 ≤ x≤3
 ![grid — official paper figure (qp.pdf p.9)](assets/asset_12_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 1 B1
 > region Correct region indicated by one of the following
@@ -324,7 +372,10 @@ Simplify x 2 + 3x + 2
 Simplify x 2 + 3x + 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x 2 ( x + 1) 3 M2 numerator fully factorised and denominator factorised correctly
 > ( x + 1)( x + 2 ) does not have to be within a fraction
@@ -354,7 +405,10 @@ A bag contains red pens, blue pens, black pens, green pens and purple pens. A pe
 Show that x = 0.14
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 50.4
 > [ = 0.14] 1 B1 oe eg 0.25 × 50.4 [ = 0.14]
@@ -375,7 +429,10 @@ Show that x = 0.14
 Calculate the value of y y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Credit can be given for work seen in part (a) if not seen in part (b)
 > 0.25 + 0.1 + 3 y + 0.15 + x + y = 1 oe 3 M1 equation for y, may also be in terms of x
@@ -402,7 +459,10 @@ A bag contains red counters, blue counters and yellow counters such that number 
 A bag contains red counters, blue counters and yellow counters such that number of red counters : number of blue counters = 5 : 2 number of blue counters : number of yellow counters = 3 : 4 The number of yellow counters in the bag is 56 Calculate the total number of counters in the bag.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 : 6 and 6 : 8 oe or 15 : 6 : 8 oe 4 M1 for writing the ratios with a common figure or for writing a
 > or correct 3 part ratio
@@ -458,7 +518,10 @@ The perimeter of the hexagon is 40 cm. Find the area, in cm², of the hexagon.
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 x + 6 x + 8 = 40 oe 4 M1 condone CD to be 3x+1 (for this mark only) may be implied by
 > 16x + 10 = 40 or x = $\frac{40-8}{16}$ [ = 2] M1 method to solve correct equation (this may imply the previous
@@ -495,7 +558,10 @@ A = $\begin{pmatrix} 2 & -1 \\ 4 & 3 \end{pmatrix}$  B = $\begin{pmatrix} -3 & -
 Calculate 3A − 2B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\begin{pmatrix} 12 & -1 \\ 8 & -5 \end{pmatrix}$ 2 B2 Fully correct matrix
 > (B1 for 2 or 3 correct entries in a matrix of correct order)
@@ -511,7 +577,10 @@ Calculate the value of p
 p =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −3 p − 4 = −10 or 2 p + 28 = 32 2 M1 A correct equation or −3 p − 4 2 p + 28 
 > 2 A1
@@ -533,7 +602,10 @@ OABC is a sector of a circle, centre O, with ∠AOC = 75° The arc length ABC = 
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_18_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 75 4 M1 For a correct equation with one unknown
 > × 2π r = 54
@@ -572,7 +644,10 @@ The diagram shows two mathematically similar solids, A and B Diagram NOT accurat
 ![diagram — official paper figure (qp.pdf p.15)](assets/asset_19_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 0.57 ) or
 > Volume scale factor A to B = 0.57 oe 4 M1 Correct SF oe fraction or decimal may be M3 for
@@ -639,7 +714,10 @@ A, B, C and D are four points on a circle. P is the midpoint of AB APBX is a str
 ![diagram — official paper figure (qp.pdf p.15)](assets/asset_20_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AX × 4 = 7 × 5 oe or ( AB + 4 ) × 4 = 7 × 5 oe 5 M1 use chord theorem correctly to form a
 > correct equation with one unknown
@@ -678,7 +756,10 @@ A, B, C and D are four points on a circle. P is the midpoint of AB APBX is a str
 Express $3x^2 + 6x - 9$ in the form $p(x + q)^2 + r$ where p, q and r are integers to be found.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $3 ( x^2 + 2 x )$…… or $3 ( x^2 + 2 x ……)$ oe 3 M1 (where …… is any number or no number)
 > $3( x + 1)^2$ …… or 3 ⎡( x + 1)² ……⎤ oe M1 (where …… is any number or no number)
@@ -693,7 +774,10 @@ Express $3x^2 + 6x - 9$ in the form $p(x + q)^2 + r$ where p, q and r are intege
 Hence, or otherwise, solve the equation $3x^2 + 6x - 9 = 0$ without using a calculator. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $( x + 1)^2 = \frac{12}{3}$ or $( x + 1)^2 = 4$ or 2 M1 if using answer to part a then allow follow
 > through of their r and p values provided
@@ -722,7 +806,10 @@ A particle is moving along a straight line. At time t seconds, the displacement,
 Find an expression for v in terms of t v =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > v = 6t − 16t + 15
 > 2 M1 for 6t 2 or ± 16t
@@ -735,7 +822,10 @@ Find an expression for v in terms of t v =
 Find the least speed, in m/s, of the particle m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a = 12t − 16 3 M1 for 12t or ± 16 allow if seen in (a) only if
 > used in (b)
@@ -776,7 +866,10 @@ In the diagram, A, B, and C are points on a circle, centre O DBE is the tangent 
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_23_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Finding ∠OBC or ∠OCB eg ALT 1 ALT2 6 M1 We can not mix and match
 > ∠OBC = 90 − 54 [ = 36] ∠CAB = 54 ∠OBC = 90 − 54 [ = 36] methods but we award to the
@@ -827,7 +920,10 @@ A box contains n buttons. The buttons are either red or blue such that number of
 n =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > P(1st Red) = $\frac{3}{8}$ or P(1st Blue) = $\frac{5}{8}$ 6 M1 For correct use of ratio to find a correct probability
 > for the 1st button or the correct number of red or blue on
@@ -920,7 +1016,10 @@ Make h the subject of p = h
 Make h the subject of p = h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ph − 2h = 5 or −5 = 2h − ph 3 M1 Multiply by h and collect terms in h on one side. Allow one sign error
 > or or separate the fraction and isolate the term in h. Allow one sign error
@@ -964,7 +1063,10 @@ Find the area, in cm² to 3 significant figures, of triangle ABC cm²
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_26_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $(4 x + 6 )^2 = ( 6 x + 4 )^2 + ( 3x )^2 - 2 \times 3x \times ( 6 x + 4 ) \cos 60$ oe 6 M1 for correct substitution into the cosine rule
 > Only condone missing brackets around the 6x+4 and 4x+6 if
@@ -1006,7 +1108,10 @@ Find the area, in cm² to 3 significant figures, of triangle ABC cm²
 Write 8 in the form a b where a and b are prime numbers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 2 1 B1 accept a = 2, b = 2
 
@@ -1017,7 +1122,10 @@ Write 8 in the form a b where a and b are prime numbers.
 Without using your calculator and showing all your working 6 2 3 express in the form p + q where p and q are integers. 3 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6+2 3 2 2 M1 Correct method to rationalise the denominator
 > ×
@@ -1058,7 +1166,10 @@ f(x) = 12x³ − 4x² − 25x + 14
 g(x) = f(x) − 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12 $\left(\frac{4}{3}\right)^3$ − 4 $\left(\frac{4}{3}\right)^2$ − 25 $\left(\frac{4}{3}\right)$ + 14 2 M1 allow 1.3 or 1.33 for this mark only
 > Allow $\frac{256}{9}$ − $\frac{64}{9}$ − $\frac{100}{3}$ + 14 but do not allow 2
@@ -1078,7 +1189,10 @@ g(x) = f(x) − 2
 Factorise fully g(x) Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 3x − 4 ) $( 4 x^2 ...)$ 4 M1 for realising 3x – 4 is a factor and getting $4x^2$
 > Allow ( 2 x − 1) and $6x^2$ or ( 2 x + 3) and $6x^2$

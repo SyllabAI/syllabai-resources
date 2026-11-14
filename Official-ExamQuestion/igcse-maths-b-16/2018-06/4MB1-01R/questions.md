@@ -1,6 +1,6 @@
 # 4MB1/01R — 2018-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2018-06:4MB1/01R` · qp sha256 `af3e12b849bf5174…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2018-06:4MB1/01R` · qp sha256 `af3e12b849bf5174…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Without using a calculator and showing all your working, calculate 7 3 2 ×1 8 5
 Without using a calculator and showing all your working, calculate 7 3 2 ×1 8 5 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 23 8 23 8 23 184
 > × M1 Need to see × and or
@@ -32,7 +35,10 @@ Each interior angle of a regular polygon is 168° Calculate the number of sides 
 Each interior angle of a regular polygon is 168° Calculate the number of sides of the polygon.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 ÷ 12 or 360 ÷ (180 − 168)
 > M1
@@ -51,7 +57,10 @@ The number of people living in Delhi is 1.7 q 107 The land area of Delhi is 1.5 
 The number of people living in Delhi is 1.7 × 10⁷ The land area of Delhi is 1.5 × 10³ square kilometres. Calculate the average number of people per square kilometre living in Delhi. Give your answer in standard form to 2 significant figures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > •
 > for 1.1(3)×10n
@@ -75,7 +84,10 @@ Given that y = 3 − x⁵ x dy find dx dy = ……………dx
 Given that y = 3 − x⁵ x dy find dx dy = dx
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −4
 > −3 × 7 x − 5 x
@@ -95,7 +107,10 @@ Without using your calculator, and showing all your working, express 12/(3 − �
 Without using your calculator, and showing all your working, express 12/(3 − √5) in the form a + b√5 where a and b are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12 3+ 5
 > × or
@@ -127,7 +142,10 @@ In the diagram, ABC is parallel to DEF. BEG is a straight line and ΔEFG is isos
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_6_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠ EFG = 63° M1 May be marked on diagram
 > ∠ GEF = 54° or Allow 180 – "their ∠FEG " from correct
@@ -147,7 +165,10 @@ Solve the simultaneous equations 4x − y = 4 2 x + y = −10 Show clear algebra
 Solve the simultaneous equations 4x − y = 4 2 x + y = −10 Show clear algebraic working. x = y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > e.g. 8x + 14y = −40 4x − y =4 First stage of method to eliminate one
 > (−)8x − 2y = 8 (−) 4 x + 7 y =
@@ -176,7 +197,10 @@ When a biased coin is thrown once, the probability that it lands Heads is 0.6 Th
 When a biased coin is thrown once, the probability that it lands Heads is 0.6 The coin is thrown 4 times. Find the probability that the coin lands Heads exactly 3 times.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 54
 > 0.6³ × 0.4 (= (0.0864)) M1
@@ -199,7 +223,10 @@ Solve = 2x − 3 Show clear algebraic working. x = .............................
 Solve = 2x − 3 Show clear algebraic working. x = ……………Solve = 2x − 3 Show clear algebraic working. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 2
 > 3 – 2x = 5(2x – 3) or 3 – 2x = 10x − 15 M1 or − x =2 x − 3 oe
@@ -223,7 +250,10 @@ X = 2a + b X = 19.4 to 1 decimal place. a = 2.4 to 1 decimal place. Calculate th
 X = 2a + b X = 19.4 to 1 decimal place. a = 2.4 to 1 decimal place. Calculate the upper bound for the value of b. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 19.45 or 19.35 or 2.35 or 2.45 B1
 > Or for UB1 − 2 × LB2 or UB1 =
@@ -244,7 +274,10 @@ Make x the subject of = c − x3 3 x = .........................................
 Make x the subject of = c − x³ 3 x = ……………Make x the subject of = c − x³ 3 x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3(x³ + a) = 4(c – x³) oe M1
 > 3x³ + 4x³ = 4c – 3a or Collecting x terms on one side and other
@@ -268,7 +301,10 @@ Given that 6 q 53k + 4 = 750 find the exact value of k. k = ....................
 Given that 6 × $5^{3k+4}$ = 750 find the exact value of k. k = ……………Given that 6 × $5^{3k+4}$ = 750 find the exact value of k. k =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 750
 > 53k + 4 = 125 M1 Allow
@@ -294,7 +330,10 @@ The diagram shows triangle ACD and triangle ABE. The point B is on AC and the po
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_13_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9
 > ⎡ BE 2 ⎤ ⎛ 9 ⎞ ⎛ 27 ⎞ For or
@@ -321,7 +360,10 @@ y O 1 2 3 4 5 6 7 x
 y=2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y=2 B1 correct line
 
@@ -331,7 +373,10 @@ y=2
 x + y = 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x+y=5 B1 correct line (condone incorrect labelling)
 
@@ -341,7 +386,10 @@ x + y = 5
 y = 2x + 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y = 2x + 1 B1 correct line
 
@@ -354,7 +402,10 @@ On the grid, show by shading, the region defined by the inequalities y . 2 and x
 ![grid — official paper figure (qp.pdf p.9)](assets/asset_14_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > R correctly Do not award if lines incorrect
 > B1
@@ -372,7 +423,10 @@ Barry and Carlos share $120 in the ratio 3 : 2 Barry gives of his share to Mary.
 Barry and Carlos share \$120 in the ratio 3 : 2 Barry gives of his share to Mary. Carlos gives 35% of his share to Mary. Express the total amount that Barry and Carlos give to Mary as a fraction of the \$120 Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 ⎛ 120 ⎞ 3 1
 > ×⎜ × 3 ⎟ (= 14.4(0)) M1 or (Barry:) × (= )
@@ -399,7 +453,10 @@ Barry and Carlos share \$120 in the ratio 3 : 2 Barry gives of his share to Mary
 Simplify 2w4y3 q 3wy5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B1 for 2 terms correct as part of a
 > 6w5 y 8 B2
@@ -412,7 +469,10 @@ Simplify 2w4y3 q 3wy5
 Simplify (27a c ) 6 3 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B1 for 2 terms correct as part of a
 > 3a 2 c B2
@@ -435,7 +495,10 @@ and B are points on the circumference of a circle, centre O. CBD is the tangent 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_17_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > OBA = 52° M1 may be marked on diagram
 > may be marked on diagram
@@ -466,7 +529,10 @@ OA = and OB = −2⎠ ⎝ 6⎠ →
 Find AB as a column vector. ⎛ ⎞ → AB = →
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −4 ⎞ ⎛ −2 ⎞ ⎛ −2 ⎞ ⎛ 4 + or − M1 oe
 > ⎝ 2⎠ ⎝ 6⎠ ⎝ 6 ⎠ ⎝ −2 ⎠
@@ -480,7 +546,10 @@ Find AB as a column vector. ⎛ ⎞ → AB = →
 Calculate the modulus of AB
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "(−6)"2 + "8"2 M1ft ft part(a). Condone missing minus.
 > 10 A1ft ft part (a) 2
@@ -499,7 +568,10 @@ Write (3 x + 2) ÷ ⎜ ⎟ − as a single fraction in its simplest form. ⎝ 5 
 Write (3 x + 2) ÷ − as a single fraction in its simplest form. ⎝ 5 ⎠ x+3 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 ⎡ 5 ⎤ For × by reciprocal condone missing
 > (3 x + 2) × −
@@ -536,7 +608,10 @@ The diagram shows a trapezium OACB in which → → → OA = a, AC = 3b, OB = 5b
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_20_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > → 5 1 5 →
 > AP = −a + (a + 3b) [= − a + b] M1 For correct vector for AP
@@ -569,7 +644,10 @@ The diagram shows a right prism of length 9 cm. A cross section of the prism is 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_21_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $8^2$ + $15^2$ (=17) M1 Using Pythagoras correctly
 > 10×9+18×9+15×9 M1 correct areas of the 3 rectangles
@@ -593,7 +671,10 @@ T varies inversely as the square of y. T = 0.32 when y = 5
 Find a formula for T in terms of y.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > k k
 > [T =] 2 M1 For
@@ -611,7 +692,10 @@ Find a formula for T in terms of y.
 Find the positive value of y when T = 200
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "8"
 > 200 = M1
@@ -628,7 +712,10 @@ Find the positive value of y when T = 200
 Write x² + 10x – 7 in the form (x + p)² + q
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > or for p = 5 and q = −32 B1 for (x +
 > (x+5)² − 32 B2
@@ -641,7 +728,10 @@ Write x² + 10x – 7 in the form (x + p)² + q
 Hence solve the equation x² + 10x – 7 = 0 Give your answer in the form a ± b where a and b are integers. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (x + ‘5’)² = ‘32’ M1 ft from (a)
 > x + ‘5’ = ± '32 ' M1 ft
@@ -663,7 +753,10 @@ Hence solve the equation x² + 10x – 7 = 0 Give your answer in the form a ± b
 Show that a = – 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (−2)³ − 3 × (−2)² − 2a + 12 (=0)
 > M1
@@ -679,7 +772,10 @@ Show that a = – 4
 Factorise completely x³ – 3x2 – 4x + 12
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (x + 2) (x² − 5x + 6) or
 > M1 Allow a sign error
@@ -715,7 +811,10 @@ A box of toy bricks contains only red bricks, blue bricks, green bricks, yellow 
 Calculate the value of x. x = There are 39 blue bricks in the box.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 – (0.15+0.13+0.2+0.32) M1
 > 0.2 A1
@@ -727,7 +826,10 @@ Calculate the value of x. x = There are 39 blue bricks in the box.
 Find the number of yellow bricks in the box. Alvaro draws a pie chart to show information about the number of bricks of each colour.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.32
 > × 39 or 0.32 × (39 ÷ 0.13)
@@ -744,7 +846,10 @@ Calculate the size of the angle, in degrees, of the sector for red bricks.
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.15 × 360 M1 oe
 > 54 A1 2
@@ -763,9 +868,12 @@ A = $\begin{pmatrix} 4 & 3 \\ -2 & 1 \end{pmatrix}$ B = $\begin{pmatrix} 2 & -3 
 3A + 2B 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
 
->  16 3 B2 -1eeoo
+
+**Official mark scheme (evidence of record)**
+
+> 16 3 B2 -1eeoo
 > ⎝ −4 11⎠
 
 - **(2)** ⎛ 16 3 ⎞
@@ -775,9 +883,12 @@ A = $\begin{pmatrix} 4 & 3 \\ -2 & 1 \end{pmatrix}$ B = $\begin{pmatrix} 2 & -3 
 AB 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
 
->  11 0 B2 -1eeoo
+
+**Official mark scheme (evidence of record)**
+
+> 11 0 B2 -1eeoo
 > ⎝ −3 10 ⎠
 
 - **(2)** ⎛ 11 0 ⎞
@@ -787,7 +898,10 @@ AB
 CB
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (12 −7 ) B1 for matrix of correct order or for 12 and
 > −7 seen. Allow 10 + 2, -15 + 8 or
@@ -813,7 +927,10 @@ In the diagram, ABDFE is a circle, centre O and radius 6 cm. ABC and EDC are str
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_27_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 × 3.5π
 > =

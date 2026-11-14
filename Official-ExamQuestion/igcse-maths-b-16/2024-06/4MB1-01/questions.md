@@ -1,6 +1,6 @@
 # 4MB1/01 — 2024-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2024-06:4MB1/01` · qp sha256 `f7e6199e731cd658…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2024-06:4MB1/01` · qp sha256 `f7e6199e731cd658…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 ### 1(a) [1]
@@ -8,7 +8,10 @@
 Write 7432 to 2 significant figures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7400 2 B1 accept 7.4 ×10 and 7.400 ×103 and 74 ×102
 > and 740 ×101
@@ -20,7 +23,10 @@ Write 7432 to 2 significant figures.
 Write 0.0374 to 2 decimal places.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.04 B1 accept 4 ×10−2
 
@@ -36,7 +42,10 @@ Given that k = 7 find the value of 5k
 Given that k = 7 find the value of 5k
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for fully correct substitution of x = 7 into given
 > expression
@@ -58,7 +67,10 @@ The diagram shows trapezium ABCD ABC BAD AD = 12cm CD = 8.7 cm BC = 6cm Calculat
 ![diagram — official paper figure (qp.pdf p.2)](assets/asset_3_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > − 2 × 72
 > + 5× 7 Allow (7)² or 49 and
@@ -110,10 +122,13 @@ A B 5 1 4 2
 Calculate A + B 13 2 Given that nA 2B = 7 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 1 −6 ⎞ 1 B1
->  −9 3 
+>  −9 3
 
 - **(1)** ⎛ 1 −6 ⎞ 1 B1
 
@@ -122,7 +137,10 @@ Calculate A + B 13 2 Given that nA 2B = 7 1
 find the value of n n =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 3 −2 ⎞ ⎛ −2 −4 ⎞ ⎛ 13 2 ⎞ 2 M1 for setting up the matrices so a relevant
 > n − 2× = oe equation can be formed or a correct relevant
@@ -146,7 +164,10 @@ A straight line passes through the points with coordinates (2, –14) and (–3,
 A straight line passes through the points with coordinates (2, –14) and (–3, 6) Find an equation of the line. Give your answer in the form y mx c
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 − −14 3 M1 correct method to find the gradient.
 > [ = −4] oe May be implied by an equation with the correct
@@ -166,7 +187,10 @@ A straight line passes through the points with coordinates (2, –14) and (–3,
 Solve the inequality 3w 4 ≤ 8w
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 allow for −3
 > −5w 15 or −15 5w or 15 ≥ −5w or 5w ≥ −15 Allow use of any inequality symbol or = for the M
@@ -180,7 +204,10 @@ Solve the inequality 3w 4 ≤ 8w
 On the number line, show the inequality 4 x ≤ 2 x −5 −4 −3 −2 −1 0 1 2 3 4 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > = "− 4"× −3 + c or −14 = "− 4"× 2 + c or gradient. Must be clearly identified if incorrect or
 > y − 6 = "− 4" ( x − ( −3) ) or have come from correct working. Or a correct un-
@@ -202,7 +229,10 @@ On the number line, show the inequality 4 x ≤ 2 x −5 −4 −3 −2 −1 0 1
 Simplify fully 3a 3b5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9a b6 10
 > 2 B2 fully correct
@@ -219,7 +249,10 @@ Simplify fully 3a 3b5
 Simplify fully 4c
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 2 c
 > 2c 2 4c
@@ -240,7 +273,10 @@ y −3 −2 −1 O 1 2 x −1 The diagram shows the line y 2 x Write down the th
 ![diagram — official paper figure (qp.pdf p.5)](assets/asset_8_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y 2x + 3 2 B2 All 3 correct
 > x 0 (B1 for 2 correct)
@@ -264,7 +300,10 @@ and B are two points on horizontal ground. The distance from A to B is 20 m BT i
 ![diagram — official paper figure (qp.pdf p.6)](assets/asset_9_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M2 for a fully correct equation or method. Other letters
 > BT can be used for BT
@@ -301,7 +340,10 @@ The diagram shows the isosceles triangle ABC where AC = AB M is the midpoint of 
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_10_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M2 two correct with reasons, equivalent of bolded
 > BC is common
@@ -325,7 +367,10 @@ A 5 1 Find A −1
 A 5 1 Find A −1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛1 2⎞ 2 M1 for correct method to find the determinant or
 > det = 3 ×1 − ( −2 × −5 ) [ = −7 ] or the correct matrix without the determinant. May be
@@ -352,7 +397,10 @@ Make x the subject of x 3 y
 Make x the subject of x 3 y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 for multiplying all terms by y and remove
 > brackets correctly to a form a correct equation or
@@ -395,7 +443,10 @@ The diagram shows the circle ABC with centre O and the circle DEF with centre O 
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_13_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 for realising tangent is 90° to radius and use Pythagoras
 > $8^2$ + $r^2$ = $R^2$ OR $OD^2$ = $OA^2$ − $8^2$ correctly to form an equation
@@ -417,7 +468,10 @@ The diagram shows the circle ABC with centre O and the circle DEF with centre O 
 Find the Highest Common Factor (HCF) of 90, 132 and 432 Show your working clearly. Lali thinks of two numbers. The Highest Common Factor (HCF) of the two numbers is 28 The Lowest Common Multiple (LCM) of the two numbers is a multiple of 35
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 × 3 ×15 or 2 × 3 × 3 × 5 or 2 × 32 × 5 2 M1 for writing 2 or 3 numbers correctly in prime
 > 2 × 3 × 22 or 2 × 2 × 3 ×11 or 22 × 3 ×11 factor form or as 2 × 3 × ... eg
@@ -434,7 +488,10 @@ Find the Highest Common Factor (HCF) of 90, 132 and 432 Show your working clearl
 Find the two smallest numbers that Lali could be thinking of …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for expressing both numbers as prime factors or
 > 2 × 2 × 7 and 5 × 7 or 28, 56, 84, 112, 140 or 35, 70,
@@ -454,7 +511,10 @@ Find the two smallest numbers that Lali could be thinking of …………… , �
 Factorise fully 6a + 24ab
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 ( a + 4ab ) or a ( 6 + 24b ) or 3a ( 2 + 8b ) or 2 M1 for a correct but partially factorised expression.
 > 2a ( 3 + 12b ) or 3 ( 2a + 8ab ) or
@@ -468,7 +528,10 @@ Factorise fully 6a + 24ab
 Factorise fully x 2 7 x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( x − 4 )( x − 3) 2 B2 correct factorisation allow ( − x + 4 )( − x + 3)
 > (B1 for a factorisation which multiplies out to give 2
@@ -488,7 +551,10 @@ Without using a calculator and showing all your working, evaluate 7 4 8 5 Give y
 Without using a calculator and showing all your working, evaluate 7 4 8 5 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 14
 > [×] M1 for both improper fractions correct. Do not need
@@ -535,7 +601,10 @@ Jay has 8 red apples and 10 green apples. The total weight of all 18 apples is 2
 Jay has 8 red apples and 10 green apples. The total weight of all 18 apples is 2394 g Jay eats one of the green apples weighing 148 g The mean weight of the 9 remaining green apples is 154 g Calculate the mean weight of the 8 red apples g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [Total weight of the 9 green apples] = 9 ×154 [ = 1386]
 > M1 for correct method to find the total weight of
@@ -561,7 +630,10 @@ A regular polygon has n sides. Each interior angle of the regular polygon is 2x�
 A regular polygon has n sides. Each interior angle of the regular polygon is 2x° x 54 ° Each exterior angle of the regular polygon is Find the value of n n =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x − 54 4 M1 setting up a correct equation in x
 > 2x + = 180 oe
@@ -607,7 +679,10 @@ y varies inversely as the cube root of x y = 6 when x = 3.375 Find the value of 
 y varies inversely as the cube root of x y = 6 when x = 3.375 Find the value of y when x = 64 y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 k
 > k M1 for 3 oe allow other letter for the constant
@@ -637,7 +712,10 @@ Without using a calculator, show that 27 3 can be written in the form a b − a 
 Without using a calculator, show that 27 3 can be written in the form a b − a 45 3 where a and b are integers. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > 45 − 3 3 5 −3 5 −1
@@ -665,7 +743,10 @@ Car A travelled x km at an average speed of a km/h Car B travelled y km at an av
 Car A travelled x km at an average speed of a km/h Car B travelled y km at an average speed of b km/h Given that x = 110 to 2 significant figures a = 90 to 1 significant figure y = 35 to 2 significant figures b = 60 to 1 significant figure calculate the upper bound, in hours to 3 decimal places, for (Time taken for car A to travel the x km) – (Time taken for car B to travel the y km) Show your working clearly hours
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 M1 for one correct LB or UB stated or used allow
 > • • • •
@@ -698,7 +779,10 @@ Express as a single fraction in its simplest form. 3 x 2 x 4 12 x 7 x 10 Show cl
 Express as a single fraction in its simplest form. 3 x 2 x 4 12 x 7 x 10 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 M1 Factorise denominator of the divisor, must
 > ⎡⎣12 x 2 + 7 x − 10 = ⎤⎦ ( 4 x + 5 )( 3 x − 2 ) factorise to 2 brackets and must multiply to give at
@@ -744,7 +828,10 @@ The table below gives some information about the distance travelled to work, in 
 Write down the modal class.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0<d 2 1 B1 accept unambiguous response
 
@@ -755,7 +842,10 @@ Write down the modal class.
 Find the class that contains the median distance travelled to work.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2<d 5 1 B1 accept unambiguous response
 > 4 M2 for at least 3 correct products with clear intention
@@ -769,7 +859,10 @@ Find the class that contains the median distance travelled to work.
 Calculate an estimate, in km, for the mean distance travelled to work km One of the 60 people is selected at random.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > points but not lower) for at least 3 products with clear
 > Or 22 + 45.5 + 67.5 + 180 + 120 [ = 435]
@@ -789,7 +882,10 @@ Calculate an estimate, in km, for the mean distance travelled to work km One of 
 Find the probability that the distance this person travelled to work is more than 10 km.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15
 > better ISW incorrect cancelling
@@ -808,7 +904,10 @@ A and B are two mathematically similar containers. Container A has a volume of 3
 …………… mm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 5 M2 for method to find the correct area scale factor
 > ⎛ 30000 ⎞ ⎡ 25 3 = ⎥ or ⎛ 6480 ⎡ 3 18.64... ⎤ 30000 ⎡ 5 31.07... ⎤ ⎞
@@ -840,7 +939,10 @@ The diagram shows circle ABCDE with centre O ABF and ECF are straight lines. OE 
 ![diagram — official paper figure (qp.pdf p.19)](assets/asset_25_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8432 − SAB 9 SAB
 > Or = or =
@@ -896,7 +998,10 @@ for Question 26 A Q P O Diagram NOT accurately drawn M B OAB is a triangle. The 
 AB AB →
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −3a + 5b 2 B1
 
@@ -907,7 +1012,10 @@ AB AB →
 OQ OQ →
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6a + 2b B1
 
@@ -918,7 +1026,10 @@ OQ OQ →
 Using a vector method and your answers from part (a) find MP Simplify your answer. MP
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > →
 > MP = −2b + λ ( "6a + 2b ") and
@@ -964,7 +1075,10 @@ The equation of a curve is y a bx 9 x 2 where a and b are constants. The maximum
 The equation of a curve is y a bx 9 x 2 where a and b are constants. The maximum point on this curve is (3, 4.4) Find the value of a a =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dy 5 M1 for an attempt to differentiate x n → x n−1 for one
 > = ( −1) bx −1−1 + ( −2 )( −9 ) x −2−1

@@ -1,6 +1,6 @@
 # 4PH1/2P — 2021-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-01:4PH1/2P` · qp sha256 `d73e09fcc0916fac…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-01:4PH1/2P` · qp sha256 `d73e09fcc0916fac…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -13,7 +13,10 @@ The photograph shows a security camera. The camera detects light waves and sound
 State two differences between light waves and sound waves. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore references to
 > frequency and
@@ -37,7 +40,10 @@ Which of these electromagnetic waves has a longer wavelength than infrared waves
 - **(D)** visible light waves
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (microwaves);
 > A is incorrect because gamma rays have a shorter wavelength than infrared
@@ -57,7 +63,10 @@ Which of these is another use for infrared waves?
 - **(D)** sterilising medical equipment
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (heating lamps);
 > A is incorrect because ultraviolet rays are used in fluorescent lamps
@@ -77,7 +86,10 @@ Which of these is a harmful effect of infrared waves?
 - **(D)** skin burns  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (skin burns);
 > A is incorrect because infrared is not absorbed by the retina
@@ -94,7 +106,10 @@ The grid shows the oscilloscope trace for a quiet, low‑pitch sound wave. The s
 ![grid — official paper figure (qp.pdf p.5)](assets/asset_1_c_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > trace drawn with higher amplitude throughout; allow variable
 > amplitude
@@ -115,7 +130,10 @@ The nuclear equation shows how a nucleus of uranium‑236 may undergo nuclear fi
 Determine how many neutrons are released in this fission process. number of neutrons =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2;
 
@@ -128,7 +146,10 @@ The table gives some of the constituents of this nuclear fission. Complete the t
 ![table — official paper figure (qp.pdf p.6)](assets/asset_2_b_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all rows correct;;
 > any 2 rows correct;
@@ -144,7 +165,10 @@ The table gives some of the constituents of this nuclear fission. Complete the t
 Describe how the neutrons released in this fission process can cause a chain reaction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: do not penalize use of
 > atom for nucleus for
@@ -169,7 +193,10 @@ A student uses this apparatus to investigate moments. elastic bands at 15 cm int
 Name an instrument that the student should use to accurately measure the distances on the clamp stand.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (metre) rule(r)/(metal) tape measure; allow
 > (Vernier) caliper(s)
@@ -181,7 +208,10 @@ Name an instrument that the student should use to accurately measure the distanc
 The photograph shows the reading on the newton meter when the distance is 45.0 cm. Use the photograph to determine the force required to tilt the stand when the distance is 45.0 cm. force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.6; allow 3.7
 
@@ -192,7 +222,10 @@ The photograph shows the reading on the newton meter when the distance is 45.0 c
 Give a reason why this newton meter is unsuitable for measuring the force for distances less than 15.0 cm.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that the reading would be larger than the
 > range of the instrument;
@@ -208,7 +241,10 @@ Plot a graph of the student’s results on the grid.
 ![grid — official paper figure (qp.pdf p.9)](assets/asset_3_c_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scale chosen (>50% of grid used);
 > axes labelled with quantities and units;
@@ -222,7 +258,10 @@ Plot a graph of the student’s results on the grid.
 Draw the curve of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line (curve) of best fit acceptable; allow ECF from plotting
 > i.e. smooth curve with
@@ -240,7 +279,10 @@ The student concludes that the moment required to tilt the clamp stand does not 
 ![table — official paper figure (qp.pdf p.8) — shared with asset_3_d_table_stem](assets/asset_3_d_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: no mark for simply
 > ‘student is right/wrong’
@@ -273,7 +315,10 @@ The bar chart gives information about how some of the electrical power in the Un
 State what is meant by the term non‑renewable.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that it will run out / cannot be replaced; ignore renewed/re-used
 
@@ -284,7 +329,10 @@ State what is meant by the term non‑renewable.
 Determine the percentage of electrical power generated using the non‑renewable energy resources shown on the bar chart. percentage = %
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two correct readings taken from graph;
 > evaluation of total;
@@ -299,7 +347,10 @@ Determine the percentage of electrical power generated using the non‑renewable
 In 2018, the USA generated more than half of its electrical power by burning fossil fuels. Explain one way that burning fossil fuels can be harmful to the environment.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a named effect e.g. global warming, acid rain;
 > a named pollutant e.g. carbon dioxide, sulphur -1 for incorrectly linked
@@ -312,7 +363,10 @@ In 2018, the USA generated more than half of its electrical power by burning fos
 Calculate the mean electrical power output from solar energy resources. mean electrical power output = W
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct reading of solar from graph; seen anywhere in
 > working
@@ -328,7 +382,10 @@ Calculate the mean electrical power output from solar energy resources. mean ele
 The mean total electrical power output of the USA in 2018 was 4.76 × 10¹¹ W. A typical solar farm generates 250 W of electrical power for every 1.0 m² of land area used. Calculate the amount of land area needed if the USA were to generate all of its electrical power using solar energy resources. land area = m²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct use of ratio;
 > evaluation;
@@ -343,7 +400,10 @@ The mean total electrical power output of the USA in 2018 was 4.76 × 10¹¹ W. 
 The total land area of the USA is 9.83 × 10¹² m2. Discuss whether the USA could generate all of its electrical power using solar energy resources.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: no mark for simple
 > yes/no for suitability
@@ -371,7 +431,10 @@ Transformers are useful in the transmission of electricity.
 Give the name of a suitable metal that could be used in the core of the transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (soft) iron; accept other suitable
 > ferromagnetic materials
@@ -383,7 +446,10 @@ Give the name of a suitable metal that could be used in the core of the transfor
 State the formula linking input power and output power for a transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > input power = output power; allow
 > • formula in words or symbols
@@ -399,7 +465,10 @@ State the formula linking input power and output power for a transformer.
 The step‑down transformer has an input voltage of 275 kV and an output voltage of 230 V. The transformer has an output current of 95 A. Calculate the input current to the transformer. Assume the transformer is 100% efficient. input current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -417,7 +486,10 @@ The step‑down transformer has an input voltage of 275 kV and an output voltage
 Explain how transformers are useful in the large‑scale transmission of electricity. You may draw a diagram to support your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from: allow any mark if clear from
 > diagram
@@ -447,7 +519,10 @@ Star W is a white dwarf. Add a W to the Hertzsprung‑Russell diagram to show th
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_6_a_diagram_stem](assets/asset_6_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > W marked between +10 and +15 absolute magnitude
 > and between blue and white/yellow colour marks;
@@ -461,7 +536,10 @@ Star X is a red giant. Add an X to the Hertzsprung‑Russell diagram to show the
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_6_a_diagram_stem](assets/asset_6_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > X marked between 0 and -5 absolute magnitude and
 > between yellow/red and end of colour scale;
@@ -475,7 +553,10 @@ Star Y is a main sequence star that is much larger than the Sun. Add a Y to the 
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_6_a_diagram_stem](assets/asset_6_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Y marked above and to the left of the Sun; judge by eye
 
@@ -488,7 +569,10 @@ Star Z has the same surface temperature as the Sun, but would be dimmer than the
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_6_a_diagram_stem](assets/asset_6_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Z marked vertically in line with and below the Sun; judge by eye
 
@@ -501,7 +585,10 @@ The Moon is the brightest object in the night sky. Suggest why the Moon cannot b
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_6_a_diagram_stem](assets/asset_6_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any one from:
 > MP1. idea that the Moon does not emit its own
@@ -523,7 +610,10 @@ The diagram shows a child’s toy for accelerating steel balls. magnet ball A ba
 Ball A moves towards the magnet with an initial velocity of 0.15 m/s. Calculate the initial momentum of ball A. initial momentum = kg m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into momentum = mass × velocity; allow use of standard
 > symbols e.g. p = m × v
@@ -541,7 +631,10 @@ Ball A moves towards the magnet with an initial velocity of 0.15 m/s. Calculate 
 Ball A is attracted to the magnet. Explain how this attraction affects the momentum of ball A as it approaches the magnet.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > velocity of ball increases; allow ball speeds up
 > momentum increases;
@@ -553,7 +646,10 @@ Ball A is attracted to the magnet. Explain how this attraction affects the momen
 When ball A collides with the magnet, a force of 1.3 N is exerted on ball C for a time of 0.0025 s. This causes ball C to move away from the magnet. Calculate the change in velocity of ball C due to this force. change in velocity = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into F = (mv – mu) / t;
 > rearrangement;
@@ -576,7 +672,10 @@ The diagram shows a simplified view of part of an inkjet printer. negatively cha
 The ink drop experiences a horizontal electrostatic force as it falls. Explain the direction of the electrostatic force exerted on the ink drop by the charged plates.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (force to the) right; allow ‘towards the
 > positive plate” or “away
@@ -593,7 +692,10 @@ On the diagram, draw the path of the ink drop as it falls between the charged pl
 ![diagram — official paper figure (qp.pdf p.20) — shared with asset_8_b_diagram_stem](assets/asset_8_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line drawn showing the ink drop deflecting to the allow ECF from (a) if
 > right of the centre and hitting paper below; direction of force to the
@@ -608,7 +710,10 @@ On the diagram, draw the path of the ink drop as it falls between the charged pl
 The ink drop experiences a horizontal force of 8.5 × 10⁻⁷ N when it is between the charged plates. The mass of the ink drop is 1.1 × 10⁻¹⁰ kg. Calculate the horizontal acceleration of the ink drop when it is between the charged plates. acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into force = mass × acceleration;
 > rearrangement;
@@ -625,7 +730,10 @@ The ink drop experiences a horizontal force of 8.5 × 10⁻⁷ N when it is betw
 The ink drop has no initial horizontal velocity before it passes between the charged plates. After passing between the charged plates, the horizontal velocity of the ink drop is 3.9 m/s. Calculate the horizontal distance travelled by the ink drop as it passes between the charged plates. Give your answer in mm. distance = mm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of v² = u² + (2 × a × s); can be implied from
 > substitution
@@ -648,7 +756,10 @@ The ink drop has no initial horizontal velocity before it passes between the cha
 Explain how another ink drop could be deflected in the opposite direction by a greater distance using the charged plates in the inkjet printer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of swapping polarities of plates; allow positively charging
 > ink drop

@@ -753,6 +753,7 @@ scripts/exporter-disclosures/.
 | F128 | 2026-10-31 (the F127 r2-consumed closure — the shared chemistry gate's stale-disclosure retirement, the F115/F124 convention) | the F127 disclosure (967-pid notation census) went stale the moment its v2 companion consumed it — v2 2f94a744b213ba4aafb86f69accd0bbc6196b06c (official-papers.json + the manifest re-stamped to main@aa61bdec, note chaining F127 -> F125) | the F115 convention: the r2-consumed twin filed for the wave (scripts/exporter-disclosures/2026-10-31-f127-notation-4ch1.r2-consumed.json — empty census, byte-identical to the F119 twin form); the original UNTOUCHED (it stays the wave's history of record); the lane-aware LATEST pick now lands on the twin and the exporter runs in reproducibility no-op mode; zero corpus bytes, zero exporter/converter changes, zero canary bumps; consumed census re-verified: the served bundle at the v2 commit byte-equals the wave's of-record output (sha 135ca487ac9b71dd) | the notation lane CLOSES to zero at both layers; the twin is a cross-lane closure disclosed here (the v2 companion commit is untouched) |
 
 | F130 | 2026-11-02 (the corpus rider discharge of the table->GFM + figure-wiring era — the next converter run itself, T-OEQ-MATHSB-SERVE-1 run-039 per the F126 law; operator go on the lane) | the runs 035/036/037/038 serving waves (GFM tables x134 problemMd, asset drops/attachments x102, RN-DEBRIS-7 joined-run splits x2) lived only on the plane — 236 field writes / 136 pids / 64 sets of corpus lag vs plane 817674ccd6d33f37; accrual estimates (95+29+33 pids, 58+4 PNG events) superseded by the plane-history census (attribution exact, 4 PNG rows are F114-frozen TEXT references that must not delete, 2 pre-debris added) | corpus := plane on all 236; ledger/pins 2,684 -> 2,790 (28 re-points + 106 joins, B2 equality); questions.md x64 regen (byte-proof 64/64); 54 PNGs deleted (52 drops + 2 debris); battery B1-B7 2,790/2,790; exporter x3 at the cut: census 0 delta, G-E1 no-op, G-E7 2,790/2,790, staged == served plane BYTE-EXACT; determinism x2 | discharged — rider class EMPTY of record; C-nothing (CANARIES overlap 0) |
+| F-SC1 | 2026-11-13/14 (the canonical solution contract — T-OEQ-SOLUTION-CONTRACT-1 run-001; operator contract "solution_md MUST be SyllabAI-authored", S1–S16) | the ADR-037-era verbatim doctrine served the extracted MS block AS the teaching solution: solution_md conflated authoritative grading evidence with pedagogy on all 7,304 parts of the three lanes (S1/S2 violated by construction) | schema `syllabai.official-paper-questions/0.3` (additive): the verbatim MS block relocates to `official_mark_scheme.text_md` (S-L4, never deleted), solution_md holds only SyllabAI-authored teaching text; `solution_status` state machine (authored_verified/missing/blocked/pending_review — S-L3/S-L5/S-L6) + `solution_provenance` (S-L2, authorship never inferred) per SOLUTION-CONTRACT.md; migration `official_examq_solution_migrate.py` (175 files, receipts of record agg relocated 4,689 + authored 2,607 + preserved_pending 2 + already_absent 6 = 7,304; dry-run idempotency 175/175 already-0.3); chemistry authored 2,607/2,607 (the reviewed SOLUTION-ENRICH layer, enrich-verify V1–V7) — physics 2,252 + maths-B 2,443 honest `missing` (+2 backsync `pending_review` preserved, never fabricated); G7 rewritten as the solution-contract gate; G8 authored-coverage audit (`official_examq_g8_solution_audit.py` → G8-SOLUTION-AUDIT.{json,md}: chemistry SERVING-READY, physics/maths-B honestly NOT); exporter precedence law (authored_verified → solutionMd, else null + `solutionStatus`; 0.2 corpora keep the F-W20-3 bridge) with the S-L1 masquerade refusal FAIL-CLOSED at export — run-001 addendum: the refusal existed as a comment but was never wired; now enforced via `export_masquerade_refusal` sharing ONE containment implementation with G7; battery L1–L7 (21 checks: module laws, corpus shape 7,304/0 bad, corpus-wide masquerade scan 0, sum law 0 violations, coverage anchors, receipt reconciliation, exporter mirror N1–N3/P1–P2) ALL PASS; CI scripts-tests.yml wires the battery (+ `Official-ExamQuestion/census` in sparse-checkout) | contract IMPLEMENTED and locally VERIFIED; corpus: chemistry serving-ready at cutover, physics/maths-B NOT learner-ready (authored waves are the disclosed follow-up); G9 static-bundles leg PASS on the contract export locally (committed at benchmark/receipts/2026-11-14-run0/g9-static-bundles.receipt.json); the G9 RENDERED leg post-contract is NOT_RUN (needs the deployed renderer) until the next benchmark wave — never counted as PASS per F105 |
 
 
 
@@ -1104,3 +1105,72 @@ Receipts of record: `benchmark/receipts/2026-11-01-run0/` (discovery),
 `2026-11-01-run1/` (+classification), `2026-11-01-run2/` (leg of record:
 rendered + static-bundles + determinism + identity + 175 DOM audits + 175
 post-interaction screenshots + the vercel spot).
+
+## The canonical solution contract (T-OEQ-SOLUTION-CONTRACT-1, F-SC1)
+
+The operator contract (upload/message.txt, S1–S16) is unambiguous: the
+learner-facing `solution_md` must always be the genuine SyllabAI-authored
+teaching explanation; the official mark scheme remains the authoritative
+GRADING evidence and is preserved independently and traceably; the two are
+never confused, never replaced by each other. `SOLUTION-CONTRACT.md` is the
+ratified law of record (S-L1..S-L6); where older prose conflicts, that file
+wins for solution fields.
+
+Implementation of record (this branch, `t-oeq-solution-contract-1/run-001`):
+
+- **Schema 0.3 (additive, backward-compatible)** — `solution_md` (teaching
+  only), `solution_status` (`authored_verified | missing | blocked |
+  pending_review`), `solution_provenance` (authorship/creation_method/
+  source_references/review record/validation_version),
+  `official_mark_scheme.text_md` (the relocated verbatim block + source
+  reference + extraction method + transcription status + correction history).
+- **Migration** (`scripts/official_examq_solution_migrate.py`, receipt
+  `Official-ExamQuestion/census/SOLUTION-MIGRATION-RECEIPT.json`) — 175
+  topic.json files, every pre-migration solution_md byte preserved (S-L4):
+  receipts of record reconcile at relocated 4,689 + authored 2,607 +
+  preserved_pending 2 + already_absent 6 = 7,304 parts; re-run is a no-op
+  (verified: dry-run over the whole corpus reports 175/175 already-0.3,
+  0 would-migrate, 0 unexpected schemas).
+- **Authorship census** (`scripts/official_examq_solution_census.py`) —
+  syllabai_authored_verified 2,607 (all chemistry linked parts, the reviewed
+  SOLUTION-ENRICH layer verified fail-closed by enrich-verify V1–V7);
+  official_ms_verbatim 0 (relocated); official_ms_adapted 0;
+  generated_unreviewed 2 (the disclosed backsync preservations, honestly
+  `pending_review`, never promoted); missing 4,695 (physics 2,252 of 2,254
+  linked + maths-B 2,443 incl. 57 unlinked); ambiguous 0; other 0. Coverage
+  is NOT invented — physics and maths-B authored waves are the disclosed
+  follow-up, and the migration law (S-L5) forbids padding the gap.
+- **Gates** — G7 rebuilt as the solution-contract gate (converter v0.34.0);
+  G8 is now the authored-coverage & readiness audit
+  (`G8-SOLUTION-AUDIT.{json,md}`: chemistry SERVING-READY, physics/maths-B
+  NOT — the verdict is honest, not a gate-wash); G9 extended (served
+  solutionMd == authored source of record, `solutionStatus` present, missing
+  → null never MS text).
+- **Exporter** (`official_examq_export_hub.py`) — precedence law enforced
+  (authored_verified → authored solutionMd; everything else → null +
+  `solutionStatus`; 0.2 corpora keep the F-W20-3 bridge) and the S-L1
+  masquerade refusal FAIL-CLOSED at the emitted string
+  (`export_masquerade_refusal`, containment ≥0.95 vs the part's own
+  `official_mark_scheme.text_md` refused) — the run-001 addendum: the
+  refusal was present as a comment but not wired; it is now enforced and
+  battery-tested (L7).
+- **Verification evidence (2026-11-14, this checkout)** — solution-contract
+  battery 21/21 PASS (module laws incl. verbatim/adapted masquerade +
+  factual-overlap positive + provenance/status/sum/identity negatives;
+  corpus shape 7,304 parts / 7,298 evidence blocks / 0 bad; corpus-wide
+  masquerade scan 0; mark_points sum law 0 violations; chemistry 2,607/2,607
+  authored anchors; receipt reconciliation; exporter mirror); G8 audit
+  re-run byte-stable (modulo generated_utc); census re-run reproduces the
+  class counts exactly; exporter of record re-run against the REAL v2 main
+  bundles of record with the disclosure of record: G-E1 2,607 deltas match
+  the disclosed wave census exactly, G-E2..G-E7 green, G-SC serving law ok
+  on 2,607 parts, self-test 4/4 seeds refused; G9 static-bundles leg PASS
+  locally on the contract export (benchmark v4 contract,
+  (committed at
+  `benchmark/receipts/2026-11-14-run0/g9-static-bundles.receipt.json`).
+- **Honest NOT_RUN / remaining** — the G9 RENDERED leg post-contract (needs
+  the deployed syllabai-v2 renderer) is NOT_RUN and is never counted as a
+  pass (F105 law); the physics (2,252) and maths-B (2,443, incl. 57 unlinked)
+  authored waves are the disclosed follow-up work — until they land, those
+  lanes serve honest `missing` states, not fabricated explanations; the
+  hub-bundle re-export for physics/maths-B planes rides their next waves.

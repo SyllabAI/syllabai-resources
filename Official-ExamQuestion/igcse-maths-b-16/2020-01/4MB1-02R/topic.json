@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T22:42:17Z",
- "generator": "official_examq_extract.py v0.20.0 (ADR-039) series=2020-01 paper=02R",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2020-01 paper=02R + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-01:4MB1/02R",
  "source": {
   "qp_sha256": "e80c973d7937fbf018d82544a9b2644bca239b3ece8f4ee2c2fe14b55e2b6259",
@@ -34,7 +34,7 @@
      "problem_md": "Calculate the amount, in £, that James paid for the car on 1st March 2016 On 1st March 2019, the value of the car was £19 323",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "0.8 × 0.9 ( = 0.72 ) M1 or for\n20340\n(= 22600 - value in 2017)\n0.9\n20340 ' 22600 '\nM1 (DEP) or for\n0.8 × 0.9 0.8\n(£)28 250 3 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-1-a-MP1",
@@ -51,7 +51,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "0.8 × 0.9 ( = 0.72 ) M1 or for\n20340\n(= 22600 - value in 2017)\n0.9\n20340 ' 22600 '\nM1 (DEP) or for\n0.8 × 0.9 0.8\n(£)28 250 3 A1",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)",
@@ -60,7 +69,7 @@
      "problem_md": "Calculate the percentage decrease in the value of the car from 1st March 2018 to 1st March 2019",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "20340 − 19323 19323 − 20340\n× 100 M1 or for × 100\n20340 20340\n5(%) 2 A1 allow -5\nTotal 5 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-1-b-MP1",
@@ -77,7 +86,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "20340 − 19323 19323 − 20340\n× 100 M1 or for × 100\n20340 20340\n5(%) 2 A1 allow -5\nTotal 5 marks",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -96,7 +114,7 @@
      "problem_md": "write down two different equations in x and y. Simplify your equations.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Two of 2 B1 (one mark for each)\n2x + y = 2.4 (oe) B1 (oe)\nx + 2y = 2.6 (oe) 2x + y\n3x + 3y = 5 (oe) = ,\n1+ ( 2x + y ) + ( x + 2 y ) 5\neg\nx + 2y\n=\n1 + ( 2 x + y ) + ( x + 2 y ) 30\n1\n=\n1+ ( 2x + y ) + ( x + 2 y ) 6",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-2-a-MP1",
@@ -113,7 +131,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Two of 2 B1 (one mark for each)\n2x + y = 2.4 (oe) B1 (oe)\nx + 2y = 2.6 (oe) 2x + y\n3x + 3y = 5 (oe) = ,\n1+ ( 2x + y ) + ( x + 2 y ) 5\neg\nx + 2y\n=\n1 + ( 2 x + y ) + ( x + 2 y ) 30\n1\n=\n1+ ( 2x + y ) + ( x + 2 y ) 6",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)",
@@ -122,7 +149,7 @@
      "problem_md": "Hence solve these two equations for the value of x and for the value of y. Give each value as a simplified fraction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Isolating x or y or rearranging such that M1 – follow through on their linear\ncoefficients of x or y are the same in both simultaneous equations\nequations NB: Condone one arithmetic error\nCorrectly substituting their expression for x or y M1 (DEP) – e.g. obtaining an equation in x e.g.\nto obtain y or x or correct operation to eliminate 15x = 11 followed by x = … (but condone\nselected variable and solve for remaining incorrect x value from their linear equation)\nvariable\n11 14 3 A1\nx= y=\n15\nOR (a) 2 X + Y = 252 SC: B1 for both equations\nX + 2Y = 273\ncoefficients of x or y are the same in both simultaneous equations\nequations NB: condone one arithmetic error\nCorrectly substituting their expression for x or y M1 (DEP) as above\nto obtain y or x or correct operation to eliminate\nselected variable and solve\nNB: 2(a) equations give X = 77 and Y = 98 11 14 A1\nwhich need to be divided by 105 x= y=\n15",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-2-b-MP1",
@@ -139,7 +166,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Isolating x or y or rearranging such that M1 – follow through on their linear\ncoefficients of x or y are the same in both simultaneous equations\nequations NB: Condone one arithmetic error\nCorrectly substituting their expression for x or y M1 (DEP) – e.g. obtaining an equation in x e.g.\nto obtain y or x or correct operation to eliminate 15x = 11 followed by x = … (but condone\nselected variable and solve for remaining incorrect x value from their linear equation)\nvariable\n11 14 3 A1\nx= y=\n15\nOR (a) 2 X + Y = 252 SC: B1 for both equations\nX + 2Y = 273\ncoefficients of x or y are the same in both simultaneous equations\nequations NB: condone one arithmetic error\nCorrectly substituting their expression for x or y M1 (DEP) as above\nto obtain y or x or correct operation to eliminate\nselected variable and solve\nNB: 2(a) equations give X = 77 and Y = 98 11 14 A1\nwhich need to be divided by 105 x= y=\n15",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -158,7 +194,7 @@
      "problem_md": "Find the inverse of the matrix 5 4 ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "−2 (value of the determinant) B1\n1 ⎛ 4 −2 ⎞ 2 B1 (oe)\n \n−2 ⎝ −5 2⎠",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-3-a-MP1",
@@ -174,7 +210,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "−2 (value of the determinant) B1\n1 ⎛ 4 −2 ⎞ 2 B1 (oe)\n \n−2 ⎝ −5 2⎠",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)",
@@ -183,7 +228,7 @@
      "problem_md": "Use your answer to part (a) to find the value of x and the values of y that satisfy ⎛ 2 2⎞ ⎛ y 2 − 9 x⎞ ⎛ 0 ⎞ = 5 4 x −2 a b⎞ 1 ⎛ d − b⎞ ⎤ ⎢Inverse of matrix: ⎜ = ⎥ ⎣ ⎝ c d ad − bc −c a ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "1 ⎛ 4 −5 ⎞ ⎛ 2 2 ⎞ ⎛ y² − 9x ⎞ M1\n\" \" −1\n−2 ⎝ −2 2 ⎠ ⎝5 4⎠⎝ x ⎠ ⎛ y² − 9x ⎞ ⎛ 2 2 ⎞ ⎛ 0 ⎞\nOr = \n1 ⎛ 4 −5 ⎞ ⎛ 0 ⎞ ⎝ x ⎠ ⎝ 5 4 ⎠ ⎝ −2 ⎠\n=\" \" \n−2 ⎝ −2 2 ⎠ ⎝ −2 ⎠\n⎛ y² − 9x ⎞ 1 ⎛ 4 −2 ⎞ ⎛ 0 ⎞ M1 (DEP)\n =\" \" x ⎠ −2 ⎝ −5 2 ⎠ ⎝ −2 ⎠\n⎛ y 2 − 9 x ⎞ ⎛ −2 ⎞ ⎛ −2 = A1 for x ⎠ ⎝ 2⎠ ⎝ 2⎠\nx=2 A1\ny − 9\" x \" = \"− 2\" (substituting their value of\nM1 – dependent on both previous M marks\nx, RHS must be a constant)\ny=±4 6 A1\nOR (b) 2 ( y² − 9x) + 2x = 0 M1 – two equations in y 2 and x\n5 ( y 2 − 9 x ) + 4 x = −2\nA1\n5 ( − x ) + 4 x = −2 M1 (DEP) – eliminate y 2 or x to obtain an\nequation in x or y 2\nx=2 A1\ny=±4 A1 – so can score a maximum of 5 out of 6 if\nnot using inverse",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-3-b-MP1",
@@ -200,7 +245,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "1 ⎛ 4 −5 ⎞ ⎛ 2 2 ⎞ ⎛ y² − 9x ⎞ M1\n\" \" −1\n−2 ⎝ −2 2 ⎠ ⎝5 4⎠⎝ x ⎠ ⎛ y² − 9x ⎞ ⎛ 2 2 ⎞ ⎛ 0 ⎞\nOr = \n1 ⎛ 4 −5 ⎞ ⎛ 0 ⎞ ⎝ x ⎠ ⎝ 5 4 ⎠ ⎝ −2 ⎠\n=\" \" \n−2 ⎝ −2 2 ⎠ ⎝ −2 ⎠\n⎛ y² − 9x ⎞ 1 ⎛ 4 −2 ⎞ ⎛ 0 ⎞ M1 (DEP)\n =\" \" x ⎠ −2 ⎝ −5 2 ⎠ ⎝ −2 ⎠\n⎛ y 2 − 9 x ⎞ ⎛ −2 ⎞ ⎛ −2 = A1 for x ⎠ ⎝ 2⎠ ⎝ 2⎠\nx=2 A1\ny − 9\" x \" = \"− 2\" (substituting their value of\nM1 – dependent on both previous M marks\nx, RHS must be a constant)\ny=±4 6 A1\nOR (b) 2 ( y² − 9x) + 2x = 0 M1 – two equations in y 2 and x\n5 ( y 2 − 9 x ) + 4 x = −2\nA1\n5 ( − x ) + 4 x = −2 M1 (DEP) – eliminate y 2 or x to obtain an\nequation in x or y 2\nx=2 A1\ny=±4 A1 – so can score a maximum of 5 out of 6 if\nnot using inverse",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -219,7 +273,7 @@
      "problem_md": "Bag B1 and bag B2 each contain soil. The weight of soil in B1 is 7.5 kg to the nearest 100 g. The weight of soil in B2 is 5 kg to the nearest 10 g.\n\nthe lower bound for the total weight of soil in the two bags …………… , ……………",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "12 445g",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-4-a-i-MP1",
@@ -236,7 +290,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "12 445g",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(a)(ii)",
@@ -245,7 +308,7 @@
      "problem_md": "the upper bound for the difference in the weights of soil in the two bags …………… , ……………",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "7550 − 4995 M1\n2.555 kg or 2555g 2 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-4-a-ii-MP1",
@@ -262,7 +325,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "7550 − 4995 M1\n2.555 kg or 2555g 2 A1",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(a)(iii)",
@@ -271,7 +343,7 @@
      "problem_md": "the lower bound, to the nearest 50 g, for the difference in the weights of soil in the two bags. A large jar is to be filled with sweets. The jar will be filled using bags of sweets. The weight of the sweets in each bag of sweets is 220 g to the nearest 5 g. When the jar is full of sweets, the weight of sweets in the jar is 10 kg to the nearest 0.2 kg. Bertie has 45 bags of sweets.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "7450 − 5005 M1 (= 2.445 kg or 2445g)\n2.45 kg or 2450g 2 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-4-a-iii-MP1",
@@ -288,7 +360,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "7450 − 5005 M1 (= 2.445 kg or 2445g)\n2.45 kg or 2450g 2 A1",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)",
@@ -297,7 +378,7 @@
      "problem_md": "Giving your reasons, determine whether Bertie has a sufficient number of bags of sweets to be sure that he can fill the jar with sweets.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "0.2175, 0.2225, 10.1, 9.9 M1 any one correct bound (217.5, 222.5, 10100,\n9900)\n10.1 9.9\nLargest number of bags = (oe) M1 – oe smallest number of bags = or\n0.2175 0.2225\nOR 217.5 × 45 ( = 9787.5 ) 222.5 × 45 ( = 10012.15) - allow values\n(10,10.1] , [0.2175, 0.220 ) , [9.9,10 ) or\n( 0.220, 0.2225] for this mark\n46.4(4…) OR 9787.5 & 9900 A1 (Dependent on both M marks)\n(For reference\n44.49438.... < bags < 46.43678... )\nNo and since needs 47 bags 4 B1 (Dependent on previous three marks) – B0\nto be sure that the jar is if UB stated as 46 (not 47)\nfilled\nOR Lower bound for the weight of 45 bags is less\nthan the lower bound for the weight of the jar\nTotal 9 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-4-b-MP1",
@@ -314,7 +395,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "0.2175, 0.2225, 10.1, 9.9 M1 any one correct bound (217.5, 222.5, 10100,\n9900)\n10.1 9.9\nLargest number of bags = (oe) M1 – oe smallest number of bags = or\n0.2175 0.2225\nOR 217.5 × 45 ( = 9787.5 ) 222.5 × 45 ( = 10012.15) - allow values\n(10,10.1] , [0.2175, 0.220 ) , [9.9,10 ) or\n( 0.220, 0.2225] for this mark\n46.4(4…) OR 9787.5 & 9900 A1 (Dependent on both M marks)\n(For reference\n44.49438.... < bags < 46.43678... )\nNo and since needs 47 bags 4 B1 (Dependent on previous three marks) – B0\nto be sure that the jar is if UB stated as 46 (not 47)\nfilled\nOR Lower bound for the weight of 45 bags is less\nthan the lower bound for the weight of the jar\nTotal 9 marks",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -338,7 +428,7 @@
      "choices": [],
      "implicit_single_part": true,
      "answer_status": "linked",
-     "solution_md": "Rewrite 45 as 32 × 5 (can be implied) M1\n1− 2 x 2(1− 2 x ) 1− 2 x M1 (DEP)\n45 = 3 ×5\n34 x × 53 x +1 × 32(1− 2 x ) × 51−2 x M1 (DEP on both previous M marks) –\n∴ = 54 forming an equation using the powers of 5 only\n– note that\n⇒ ( 3x + 1) + (1 − 2 x ) = 4\n4 x + 3x + 1 + 2 (1 − 2 x ) + (1 − 2 x ) − 2 = 4 is M0\nx=2 4 A1 – note that the correct answer is often seen\nfortuitously so working must be checked\ncarefully\nIf no marks scored and correct answer stated\nwith no working or if candidates confirm that x\n= 2 via substitution with no algebraic working,\nthen award SC B1 (otherwise mark to scheme).\nSo e.g. those that earn M1 M1 then sub. x = 2\nand verify this value holds score 2 marks only\nTotal 4 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-5-MP1",
@@ -354,7 +444,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Rewrite 45 as 32 × 5 (can be implied) M1\n1− 2 x 2(1− 2 x ) 1− 2 x M1 (DEP)\n45 = 3 ×5\n34 x × 53 x +1 × 32(1− 2 x ) × 51−2 x M1 (DEP on both previous M marks) –\n∴ = 54 forming an equation using the powers of 5 only\n– note that\n⇒ ( 3x + 1) + (1 − 2 x ) = 4\n4 x + 3x + 1 + 2 (1 − 2 x ) + (1 − 2 x ) − 2 = 4 is M0\nx=2 4 A1 – note that the correct answer is often seen\nfortuitously so working must be checked\ncarefully\nIf no marks scored and correct answer stated\nwith no working or if candidates confirm that x\n= 2 via substitution with no algebraic working,\nthen award SC B1 (otherwise mark to scheme).\nSo e.g. those that earn M1 M1 then sub. x = 2\nand verify this value holds score 2 marks only\nTotal 4 marks",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -382,7 +481,16 @@
       "marks": "ms-printed",
       "numbers": "source-printed"
      },
-     "solution_md": "*The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*"
+     "solution_md": null,
+     "official_mark_scheme": {
+      "text_md": "*The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)(i)",
@@ -391,7 +499,7 @@
      "problem_md": "Express the inverse of the composite function hf in the form (hf)–1 : x ↦ ... and simplify your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "x+3\ny ( x + 3) = 6 OR x ( y + 3) = 6 M1 (DEP)\n6 − 3x A1 (must be in terms of x)\n( hf ) : x a\n−1\nx",
+     "solution_md": null,
      "source_page": 12,
      "assets": [],
      "spec_point_codes": [],
@@ -401,7 +509,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "x+3\ny ( x + 3) = 6 OR x ( y + 3) = 6 M1 (DEP)\n6 − 3x A1 (must be in terms of x)\n( hf ) : x a\n−1\nx",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)(ii)",
@@ -410,7 +527,7 @@
      "problem_md": "State the value of x that must be excluded from any domain of (hf )–1",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "x = 0 is excluded 4 B1 ft (oe) NB: ft on an inverse function (eg “y =\nax + b\n…”) which is of the form where d can be 0\ncx + d",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-6-b-ii-MP1",
@@ -427,7 +544,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "x = 0 is excluded 4 B1 ft (oe) NB: ft on an inverse function (eg “y =\nax + b\n…”) which is of the form where d can be 0\ncx + d",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(c)",
@@ -436,7 +562,7 @@
      "problem_md": "Find the two values of x for which hgf(x) = 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "6 M1 Must be of the form\nhgf(x)=\n( x + 3) − 2 ( x + 3) + 3\n2 a\n( hgf(x) = )\nb ( x + 3) + c ( x + 3) + d\ntrinomial quadratic dominator and expansion\nof ( x + 3) must contain 3 terms\n2 x 2 + 8 x + 6 = 0 ⇒ ( 2 x + 6 )( x + 1) = 0 M1 (not dependent on either of the previous M\n⇒ x = ... marks) – solving a three term quadratic (if\nusing formula or completing the square must\nlead to real roots) – requires a correct method to\nsolve their 3TQ (that is must have ( 2x + a )( x + b )\nwith ab = 6 or 2b + a = 8 for their 6 and 8) – or\ncorrect substitution into correct formula – must\nlead to two real values of x\nx = −1 A1 (cao)\nx = −3 5 A1 (cao)\nTotal 11 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-6-c-MP1",
@@ -453,7 +579,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "6 M1 Must be of the form\nhgf(x)=\n( x + 3) − 2 ( x + 3) + 3\n2 a\n( hgf(x) = )\nb ( x + 3) + c ( x + 3) + d\ntrinomial quadratic dominator and expansion\nof ( x + 3) must contain 3 terms\n2 x 2 + 8 x + 6 = 0 ⇒ ( 2 x + 6 )( x + 1) = 0 M1 (not dependent on either of the previous M\n⇒ x = ... marks) – solving a three term quadratic (if\nusing formula or completing the square must\nlead to real roots) – requires a correct method to\nsolve their 3TQ (that is must have ( 2x + a )( x + b )\nwith ab = 6 or 2b + a = 8 for their 6 and 8) – or\ncorrect substitution into correct formula – must\nlead to two real values of x\nx = −1 A1 (cao)\nx = −3 5 A1 (cao)\nTotal 11 marks",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -472,7 +607,7 @@
      "problem_md": "Write down all the multiples of 3 lying between 1 and 20 Ahmed and Hani play a game with 20 numbered balls. The 20 balls are numbered from 1 to 20 1 2 3 20 The balls are put in a bag. Ahmed takes at random a ball from the bag, makes a note of its number and puts the ball back into the bag. If the number of the ball is a multiple of 5, Ahmed wins the game. If Ahmed does not win the game, Hani takes at random a ball from the bag, makes a note of its number and puts the ball back into the bag. If the number of the ball is a multiple of 3, Hani wins the game. If Hani does not win the game, Ahmed takes at random a ball from the bag, makes a note of its number and puts the ball back into the bag. If the number of the ball is a multiple of 6, Ahmed wins the game. If Ahmed does not win the game, Hani takes at random a ball from the bag, makes a note of its number and puts the ball back into the bag. If the number of the ball is a multiple of 4, Hani wins the game. If Hani does not win the game, the game stops and the result is a draw. The incomplete probability tree diagram for the game is shown below.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3, 6, 9, 12, 15, 18 1 B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-7-a-MP1",
@@ -501,7 +636,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "3, 6, 9, 12, 15, 18 1 B1",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(b)",
@@ -510,7 +654,7 @@
      "problem_md": "Complete the probability tree diagram for Ahmed and Hani’s game.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "4 16 B1\n(oe), (oe)\n20\n6 14 B1ft (the number of multiples of 3 stated in\n(oe), (oe)\n20 20 (a))\n3 17 B1\n(oe), (oe)\n20\n5 15 4 B1\n(oe), (oe)\n20",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-7-b-MP1",
@@ -541,7 +685,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "4 16 B1\n(oe), (oe)\n20\n6 14 B1ft (the number of multiples of 3 stated in\n(oe), (oe)\n20 20 (a))\n3 17 B1\n(oe), (oe)\n20\n5 15 4 B1\n(oe), (oe)\n20",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(c)",
@@ -550,7 +703,7 @@
      "problem_md": "Determine which player, Ahmed or Hani, is more likely to win the game. Give a reason for your answer. Ahmed wins Hani wins Ahmed does not Ahmed win wins Hani Hani does not wins win Ahmed does not win Hani does not win",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "4 16 14 3 M1\nP(Ahmed wins) = \" \"+ \" \"× \" \" × \" \"\n20 20 20\n71 A1 (cao)\n, 0.284\n250\nP(Hani wins) = M1\n16 6 16 14 17\n\" \"× \" \"+\" \"× \" \" × \" \" × \" \"\n20 20 20 20 20\n359 A1(cao)\n, 0.359\n1000\nHani wins as P(Hani wins) 5 A1 (Dependent on both previous A marks)\n> P(Ahmed wins), cso\nTotal 10 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-7-c-MP1",
@@ -567,7 +720,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "4 16 14 3 M1\nP(Ahmed wins) = \" \"+ \" \"× \" \" × \" \"\n20 20 20\n71 A1 (cao)\n, 0.284\n250\nP(Hani wins) = M1\n16 6 16 14 17\n\" \"× \" \"+\" \"× \" \" × \" \" × \" \"\n20 20 20 20 20\n359 A1(cao)\n, 0.359\n1000\nHani wins as P(Hani wins) 5 A1 (Dependent on both previous A marks)\n> P(Ahmed wins), cso\nTotal 10 marks",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -586,7 +748,7 @@
      "problem_md": "Diagram NOT A accurately drawn 100 cm E D 30 cm 70° B M C Figure 1 Figure 1 shows triangle ABC in which AB = 100 cm, AC = 30 cm and ∠ACB = 70° Calculate, to 3 significant figures …………… , ……………\nthe size, in degrees, of ∠ABC …………… , ……………",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "30 100 M1\n=\nsin ∠ ABC sin 70\n⎛ 30 × sin 70 ⎞ M1 (DEP)\n∠ABC = sin$^{-1}$ 100 \n16.4o 3 A1 (for reference: 16.3741004…)\nAccept awrt to 3 sf",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-8-a-MP1",
@@ -603,7 +765,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "30 100 M1\n=\nsin ∠ ABC sin 70\n⎛ 30 × sin 70 ⎞ M1 (DEP)\n∠ABC = sin$^{-1}$ 100 \n16.4o 3 A1 (for reference: 16.3741004…)\nAccept awrt to 3 sf",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(b)",
@@ -612,7 +783,7 @@
      "problem_md": "the length, in cm, of BC. As shown in Figure 1, the point E lies on AB and the point D lies on AC such that ED and BC are parallel and AD : DC = 1 : 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "BC 100 M1\n=\nsin (180 − (\" ∠ABC \"+ 70 ) ) sin 70\nOR\n$BC^2$ = $100^2$ + $30^2$ − 2 × 100 × 30 × cos\" ∠BAC \"\n100 × sin (180 − (\" ∠ABC \"+ 70 ) ) M1 (DEP)\nBC =\nsin 70\nOR\nBC = 10900 − 6000 cos\" ∠BAC \"\n106 (cm) 3 A1 (for reference: 106.2047547…)\nAccept awrt to 3 sf",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-8-b-MP1",
@@ -628,7 +799,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "BC 100 M1\n=\nsin (180 − (\" ∠ABC \"+ 70 ) ) sin 70\nOR\n$BC^2$ = $100^2$ + $30^2$ − 2 × 100 × 30 × cos\" ∠BAC \"\n100 × sin (180 − (\" ∠ABC \"+ 70 ) ) M1 (DEP)\nBC =\nsin 70\nOR\nBC = 10900 − 6000 cos\" ∠BAC \"\n106 (cm) 3 A1 (for reference: 106.2047547…)\nAccept awrt to 3 sf",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(c)",
@@ -637,7 +817,7 @@
      "problem_md": "Write down the length, in cm, of DC. The midpoint of BC is the point M.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "20 (cm) 1 B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-8-c-MP1",
@@ -653,7 +833,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "20 (cm) 1 B1",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(d)",
@@ -662,7 +851,7 @@
      "problem_md": "Calculate the area, in cm² to 3 significant figures, of triangle DCM. area Δ ABC Given that = k, area ΔDCM",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "VDCM = 12 × 12 × \" BC \" × (\" DC \") × sin 70 M1\n498, 499 (cm²) 2 A1 (for reference: 498.9991215…)\nAccept awrt to 3 sf",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-8-d-MP1",
@@ -679,7 +868,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "VDCM = 12 × 12 × \" BC \" × (\" DC \") × sin 70 M1\n498, 499 (cm²) 2 A1 (for reference: 498.9991215…)\nAccept awrt to 3 sf",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(e)",
@@ -688,7 +886,7 @@
      "problem_md": "find the value of k without working out the area of triangle ABC. ⎡ Sine rule a = b = c ⎤ ⎢ sin A sin B sin C ⎥ ⎢ ⎥ ⎢Cosine rule $a^2$ = $b^2$ + $c^2$ − 2bc cos A ⎥ ⎢ ⎥ ⎢ 1 ⎥ ⎢⎣ Area of triangle = ab sin C ⎥⎦",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3 1 B1\nTotal 10 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-8-e-MP1",
@@ -704,7 +902,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "3 1 B1\nTotal 10 marks",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -723,7 +930,7 @@
      "problem_md": "On the grid, draw and label triangle A. Triangle B is the image of triangle A under the enlargement with centre (1, 4) and scale factor −",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Triangle A drawn 1 B1 vertices of A are ( −5, 2 ) , ( −11, 0 ) , ( −7, 6 )",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-9-a-MP1",
@@ -752,7 +959,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Triangle A drawn 1 B1 vertices of A are ( −5, 2 ) , ( −11, 0 ) , ( −7, 6 )",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(b)",
@@ -761,7 +977,7 @@
      "problem_md": "On the grid, draw and label triangle B. Triangle C is the image of triangle B under a rotation of 180° about the point (3, 1).",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Either lengths of sides of B half that of A (so M1 – two correct points can imply this mark\nimplying a scale factor of a half)\nOR At least two construction lines through\n(1, 4) from A going past A\n( VB = (4, 5) , (7, 6), (5, 3) ) Triangle B drawn 3 A2 (-1eeoo e.g. two points correct scores A1)\nor A1 for a scale factor of –0.5 but not with\ncentre (1, 4)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-9-b-MP1",
@@ -792,7 +1008,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Either lengths of sides of B half that of A (so M1 – two correct points can imply this mark\nimplying a scale factor of a half)\nOR At least two construction lines through\n(1, 4) from A going past A\n( VB = (4, 5) , (7, 6), (5, 3) ) Triangle B drawn 3 A2 (-1eeoo e.g. two points correct scores A1)\nor A1 for a scale factor of –0.5 but not with\ncentre (1, 4)",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(c)",
@@ -801,7 +1026,7 @@
      "problem_md": "On the grid, draw and label triangle C.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Either lengths of sides of C same as B M1 – two correct points imply this mark\nOR At least two construction lines through (3,1)\n( ΔC = (2, − 3) , ( −1, − 4), (1, − 1) ) Triangle C drawn 3 A2 (-1eeoo e.g. two points correct scores A1)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-9-c-MP1",
@@ -832,7 +1057,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Either lengths of sides of C same as B M1 – two correct points imply this mark\nOR At least two construction lines through (3,1)\n( ΔC = (2, − 3) , ( −1, − 4), (1, − 1) ) Triangle C drawn 3 A2 (-1eeoo e.g. two points correct scores A1)",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(d)",
@@ -841,7 +1075,7 @@
      "problem_md": "Describe fully the single transformation that maps triangle C onto triangle A.\n\n![grid — official paper figure (qp.pdf p.21) (same figure as asset_9_a_grid)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2020-01/4MB1-02R/assets/asset_9_a_grid.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Enlargement B1 – note that more than one transformation\nstated scores no marks in this part\n( 9, −8) B1\n(Scale) factor 2 3 B1\nuuur",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-9-d-MP1",
@@ -872,7 +1106,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Enlargement B1 – note that more than one transformation\nstated scores no marks in this part\n( 9, −8) B1\n(Scale) factor 2 3 B1\nuuur",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -900,7 +1143,16 @@
       "marks": "ms-printed",
       "numbers": "source-printed"
      },
-     "solution_md": "*The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*"
+     "solution_md": null,
+     "official_mark_scheme": {
+      "text_md": "*The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(b)(i)",
@@ -909,7 +1161,7 @@
      "problem_md": "Find and simplify an expression in terms of a, b and λ for ON",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "⎝ 4 2 ⎠ ON = OD + DC + CB + BA + AN in terms of a,\nb and λ\nuuur ⎛ 7λ ⎞ λ 2 A1 (two\nON = a 1 − uuur terms in a and one term in b) – note\n+ b that ON = μ b is no marks in this part unless\n⎝ 4 ⎠ 2\nuuur\nthey go and find ON in terms of a, b and λ",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-10-b-i-MP1",
@@ -926,7 +1178,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "⎝ 4 2 ⎠ ON = OD + DC + CB + BA + AN in terms of a,\nb and λ\nuuur ⎛ 7λ ⎞ λ 2 A1 (two\nON = a 1 − uuur terms in a and one term in b) – note\n+ b that ON = μ b is no marks in this part unless\n⎝ 4 ⎠ 2\nuuur\nthey go and find ON in terms of a, b and λ",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(b)(ii)",
@@ -935,7 +1196,7 @@
      "problem_md": "Hence find the value of λ and the value of μ The area of triangle OAB is 14 square units.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "7 M1\nuuur or uuu\nequivalent\nr uuur complete method e.g.\nComponent of a: 1 − λ =0\n4 AN = AO + ON = −a + μ b and\nuuur ⎛ 7 1 ⎞\nAN = λ ⎜ \"− a + b \" 4 2 ⎠\n7\n⇒ −a + μ b = − λa + λb and compare\n4\ncomponents for a\n4 A1\nλ=\n\"λ \" M1 – comparing components for b (not\nComponent of b: =μ dependent on previous M mark)\n2 4 A1\nμ=",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-10-b-ii-MP1",
@@ -952,7 +1213,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "7 M1\nuuur or uuu\nequivalent\nr uuur complete method e.g.\nComponent of a: 1 − λ =0\n4 AN = AO + ON = −a + μ b and\nuuur ⎛ 7 1 ⎞\nAN = λ ⎜ \"− a + b \" 4 2 ⎠\n7\n⇒ −a + μ b = − λa + λb and compare\n4\ncomponents for a\n4 A1\nλ=\n\"λ \" M1 – comparing components for b (not\nComponent of b: =μ dependent on previous M mark)\n2 4 A1\nμ=",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(c)",
@@ -961,7 +1231,7 @@
      "problem_md": "Find the area of triangle BNA.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "5 10 (sq units) 1 B1\n(area of BNA = \" \"× area of OAB)\nTotal 14 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-10-c-MP1",
@@ -978,7 +1248,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "5 10 (sq units) 1 B1\n(area of BNA = \" \"× area of OAB)\nTotal 14 marks",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -1001,7 +1280,7 @@
      "problem_md": "Part of the curve with equation $y = x^2 - 5x + 3$ is drawn on the grid. The equation of another curve is $y = -\\frac{x^3}{6} + \\frac{6x^2}{5} - \\frac{3x}{2}$\n\nComplete the table of values for $y = -\\frac{x^3}{6} + \\frac{6x^2}{5} - \\frac{3x}{2}$ Give your values of $y$ to 2 decimal places.\n\n| $x$ | $0$ | $0.5$ | $1$ | $2$ | $3$ | $4$ | $4.5$ | $5$ |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| $y$ | $0$ | $-0.47$ |  |  | $1.8$ |  |  | $1.67$ |\n\n![grid with drawn curve — official paper figure (qp.pdf p.29)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2020-01/4MB1-02R/assets/asset_11_grid.png)\n",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "− 0.47, 0.47, 2.53, 2.36 3 B3 (-1eeoo)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-11-a-MP1",
@@ -1045,7 +1324,16 @@
        "tool": "run-039 corpus rider discharge vs plane of record 817674ccd6d33f37 (T-OEQ-MATHSB-SERVE-1; riders of runs 035/036/037/038 + RN-DEBRIS-7)",
        "evidence_ref": "plane of record 817674ccd6d33f37 (v2 main official-papers.json); change of record 08158508+f3fcd974 (run-036+run-038) [problem_md]"
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "− 0.47, 0.47, 2.53, 2.36 3 B3 (-1eeoo)",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(b)",
@@ -1054,7 +1342,7 @@
      "problem_md": "On the grid opposite, plot the points from your completed table and join them to form a smooth curve.\n\n| $x$ | $0$ | $0.5$ | $1$ | $2$ | $3$ | $4$ | $4.5$ | $5$ |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| $y$ | $0$ | $-0.47$ |  |  | $1.8$ |  |  | $1.67$ |\n\n![grid with drawn curve — official paper figure (qp.pdf p.29)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2020-01/4MB1-02R/assets/asset_11_grid.png)\n",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Curve drawn 3 B3ft (NB: ft on their (a) values)\nFor reference: −1 mark for\nstraight line segments\neach point missed\nx y\n0 0 each missed segment\n0.5 −0.47\n1 each point not plotted\n‘−0.47’\n2 ‘0.47’ each point incorrectly plotted\n3 1.8\n4 ‘2.53’ tramlines\n4.5 ‘2.36’\nvery poor curve\n5 1.67\nNB: Accuracy for both plotting and drawing is\n± ss = 0.05",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-11-b-MP1",
@@ -1098,7 +1386,16 @@
        "tool": "run-039 corpus rider discharge vs plane of record 817674ccd6d33f37 (T-OEQ-MATHSB-SERVE-1; riders of runs 035/036/037/038 + RN-DEBRIS-7)",
        "evidence_ref": "plane of record 817674ccd6d33f37 (v2 main official-papers.json); change of record 08158508+f3fcd974 (run-036+run-038) [problem_md]"
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "Curve drawn 3 B3ft (NB: ft on their (a) values)\nFor reference: −1 mark for\nstraight line segments\neach point missed\nx y\n0 0 each missed segment\n0.5 −0.47\n1 each point not plotted\n‘−0.47’\n2 ‘0.47’ each point incorrectly plotted\n3 1.8\n4 ‘2.53’ tramlines\n4.5 ‘2.36’\nvery poor curve\n5 1.67\nNB: Accuracy for both plotting and drawing is\n± ss = 0.05",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(c)",
@@ -1107,7 +1404,7 @@
      "problem_md": "Use the two curves on the grid to find an estimate, to 2 decimal places, of the range x³ x 2 7 x of positive values of x for which − − +3<0 6 5 2 Show your working clearly. For positive values of x, the two curves on the grid intersect at the points P and Q.\n\n![grid with drawn curve — official paper figure (qp.pdf p.29)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2020-01/4MB1-02R/assets/asset_11_grid.png)\n",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Penalise failure to round correctly ONCE\nonly\n− + − > x² − 5x + 3 the intersection of the two curves)\n6 5\n0.85 ± 0.05 A1ft (one intersection of their graphs)\n4.80 ± 0.05 A1ft (second intersection of their graphs)\n0.85 ± 0.05 < x < 4.80 ± 0.05 4 A1ft (must be using strict inequalities)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-11-c-MP1",
@@ -1151,7 +1448,16 @@
        "tool": "run-039 corpus rider discharge vs plane of record 817674ccd6d33f37 (T-OEQ-MATHSB-SERVE-1; riders of runs 035/036/037/038 + RN-DEBRIS-7)",
        "evidence_ref": "plane of record 817674ccd6d33f37 (v2 main official-papers.json); change of record 08158508+f3fcd974 (run-036+run-038) [problem_md]"
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "Penalise failure to round correctly ONCE\nonly\n− + − > x² − 5x + 3 the intersection of the two curves)\n6 5\n0.85 ± 0.05 A1ft (one intersection of their graphs)\n4.80 ± 0.05 A1ft (second intersection of their graphs)\n0.85 ± 0.05 < x < 4.80 ± 0.05 4 A1ft (must be using strict inequalities)",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(d)",
@@ -1160,7 +1466,7 @@
      "problem_md": "Find an estimate, to 1 decimal place, of the gradient of the straight line through P and Q. The equation of the straight line through P and Q has the form y = ax + b",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(Accurate values for P and Q are (0.845, −0.511) M1 Using their coordinates for P and Q (or any\nand other points on their line)\n(4.796, 2.022) respectively )\n\"2.022\"− (\"− 0.511\")\nGradient =\n\"4.796\"− \"0.845\"\n(= 0.641)\n0.6, 0.7 2 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-11-d-MP1",
@@ -1177,7 +1483,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(Accurate values for P and Q are (0.845, −0.511) M1 Using their coordinates for P and Q (or any\nand other points on their line)\n(4.796, 2.022) respectively )\n\"2.022\"− (\"− 0.511\")\nGradient =\n\"4.796\"− \"0.845\"\n(= 0.641)\n0.6, 0.7 2 A1",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(e)",
@@ -1186,7 +1501,7 @@
      "problem_md": "Find, to 1 decimal place, the value of b.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(a = 0.641) ∴ M1 Using their gradient (which must be positive)\ne.g. b = \"− 0.511\"− \"( d )\"× \"0.845\" and their coordinates for P or Q (or any other point\ne.g. b = \"2.022\"− \"( d )\"× \"4.796\" (oe) on their line) to obtain a value for b\nb = −1.0, −1.1 2 A1\nTotal 14 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-11-e-MP1",
@@ -1218,7 +1533,16 @@
        "tool": "run-039 corpus rider discharge vs plane of record 817674ccd6d33f37 (T-OEQ-MATHSB-SERVE-1; riders of runs 035/036/037/038 + RN-DEBRIS-7)",
        "evidence_ref": "plane of record 817674ccd6d33f37 (v2 main official-papers.json); change of record 08158508 (run-036) [problem_md]"
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "(a = 0.641) ∴ M1 Using their gradient (which must be positive)\ne.g. b = \"− 0.511\"− \"( d )\"× \"0.845\" and their coordinates for P or Q (or any other point\ne.g. b = \"2.022\"− \"( d )\"× \"4.796\" (oe) on their line) to obtain a value for b\nb = −1.0, −1.1 2 A1\nTotal 14 marks",
+      "source_reference": "MS of record for 2020-01/02R (sha256 ed79a8744ac1daa4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}

@@ -1,6 +1,6 @@
 # 4CH1/1CR — 2023-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2023-06:4CH1/1CR` · qp sha256 `0766bcd0d5a790a1…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2023-06:4CH1/1CR` · qp sha256 `0766bcd0d5a790a1…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -17,7 +17,12 @@ Complete the diagram to show the arrangement of six more particles in a gas.
 ![diagram — official paper figure (qp.pdf p.4)](assets/asset_1_a_i_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: six more particles placed randomly in the empty space, with no more than two of them touching another particle.** A gas fills its container, so the extra particles must be scattered randomly around the box, well separated, rather than lined up in rows or clustered together. Draw each one spaced out from the others; at most two particles may touch, because a touching, packed arrangement would look like a solid or a liquid instead of a gas.
+
+
+**Official mark scheme (evidence of record)**
 
 > six particles should be arranged randomly max of two particles
 > should touch
@@ -31,7 +36,12 @@ Complete the diagram to show the arrangement of six more particles in a gas.
 Give a reason why a tank can store much more oxygen as a liquid.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: in a liquid the particles are much closer together than in a gas.** Closely packed particles leave far less empty space between them, so many more oxygen particles — and therefore much more mass — fit into the same tank: the density is much greater. In a gas most of the tank volume is empty space, so the same tank holds far fewer particles. That is why a tank stores much more oxygen as a liquid.
+
+
+**Official mark scheme (evidence of record)**
 
 > particles are (much) closer together ALLOW the density is
 > (much) greater / less
@@ -45,7 +55,12 @@ Give a reason why a tank can store much more oxygen as a liquid.
 Identify a hazard when storing oxygen as a gas.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the oxygen is stored at very high pressure, so a damaged tank could explode.** Compressed gas cylinders hold oxygen under high pressure, which brings a risk of explosion if the tank is damaged or overheats. Oxygen is also an oxidising agent: it makes fires burn far more fiercely, so it is dangerous in contact with combustible materials such as oil or grease — a leak near a flame can start a violent fire.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any one from:
 > high pressure
@@ -61,7 +76,12 @@ Identify a hazard when storing oxygen as a gas.
 Give one observation that can be made when sulfur burns in oxygen.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: sulfur burns with a blue flame.** You would also see the sulfur darken as it melts and spreads over the surface, and a choking, pungent gas — sulfur dioxide — is produced as the sulfur burns in oxygen.
+
+
+**Official mark scheme (evidence of record)**
 
 > blue flame ALLOW choking
 > /pungent gas produced
@@ -74,7 +94,12 @@ Give one observation that can be made when sulfur burns in oxygen.
 Some universal indicator is added to sulfur dioxide. Explain the final colour of the universal indicator.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the universal indicator finally turns red, orange or yellow.** Sulfur dioxide dissolves in the water of the indicator solution and forms an acidic solution — sulfurous acid (H₂SO₃). Acids push universal indicator into its red–orange–yellow colours, so whatever colour the indicator started with, it ends up showing that the solution is acidic.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (final colour) red/orange/yellow IGNORE any original
 > colour
@@ -94,7 +119,7 @@ Some universal indicator is added to sulfur dioxide. Explain the final colour of
 
 This question is about mixtures and compounds.
 
-**(d)** A compound has the formula Ca(HCO3)2
+**(d)** A compound has the formula Ca(HCO₃)₂
 
 ### 2(a) [3]
 
@@ -103,7 +128,12 @@ The box gives some techniques used to separate mixtures. crystallisation filtrat
 ![table — official paper figure (qp.pdf p.6)](assets/asset_2_a_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: crystallisation for the solid sodium chloride; simple distillation for the water; filtration for the sand.** Sodium chloride is dissolved in the water, so warm the solution and let the water evaporate until crystals of the salt form and can be dried — crystallisation recovers solid sodium chloride from aqueous sodium chloride. To obtain pure water from aqueous copper(II) sulfate, use simple distillation: boil the solution and condense the vapour, so the water leaves the dissolved salt behind. Sand is insoluble, so pour sand and water through filter paper — filtration catches the sand and lets the water run through.
+
+
+**Official mark scheme (evidence of record)**
 
 > crystallisation
 > simple distillation REJECT distillation
@@ -116,7 +146,12 @@ The box gives some techniques used to separate mixtures. crystallisation filtrat
 State how the box represents a mixture.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the box contains two different substances.** Two kinds of particle are shown sharing the same box, with no bonds joining one kind to the other — each keeps its own particles. That is exactly what a mixture is: different substances mingled together rather than chemically combined.
+
+
+**Official mark scheme (evidence of record)**
 
 > (the box contains) (2) different substances IGNORE type of particle
 > /elements
@@ -131,7 +166,12 @@ Food colourings are mixtures of food dyes. A student uses paper chromatography t
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_2_c_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: food colouring D is a mixture of three different food dyes.** On the chromatogram, D separates into three spots. Two of them line up exactly with the spots given by dyes A and C, so those two dyes are present in D. The spot for dye B appears nowhere in D's pattern, so B is not one of them. D's third spot matches neither A, B nor C, so the colouring also contains another dye of its own.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any two from:
 > M1 D contains 3 food dyes
@@ -144,10 +184,15 @@ Food colourings are mixtures of food dyes. A student uses paper chromatography t
 
 ### 2(d)(i) [1]
 
-Determine the number of different elements in Ca(HCO3)2
+Determine the number of different elements in Ca(HCO₃)₂
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 4 different elements.** Reading the formula Ca(HCO₃)₂ element by element gives calcium (Ca), hydrogen (H), carbon (C) and oxygen (O) — four elements in total, even though H, C and O all appear inside the brackets.
+
+
+**Official mark scheme (evidence of record)**
 
 > 4
 
@@ -155,10 +200,15 @@ Determine the number of different elements in Ca(HCO3)2
 
 ### 2(d)(ii) [1]
 
-Determine the number of atoms in the formula of Ca(HCO3)2
+Determine the number of atoms in the formula of Ca(HCO₃)₂
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 11 atoms.** Each HCO₃ group holds 3 oxygen atoms, 1 carbon and 1 hydrogen, and the formula has 2 of these groups: counting gives 1 Ca, 2 H, 2 C and 6 O in total — 1 + 2 + 2 + 6 = 11 atoms in one formula unit.
+
+
+**Official mark scheme (evidence of record)**
 
 > 11
 
@@ -180,7 +230,12 @@ What is the particle labelled W?
 - **(D)** proton
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: A — electron.** Particle W sits on a shell well away from the heavy cluster at the centre, moving around the outside of the atom: that describes an electron. Option B (neutron) and option D (proton) are both wrong because neutrons and protons exist inside the nucleus in the middle of the atom, not on the orbiting shells. Option C (nucleus) is wrong because W is one tiny particle, not the whole central nucleus made of many protons and neutrons.
+
+
+**Official mark scheme (evidence of record)**
 
 > A (electron)
 > B is not the correct answer because neutrons exist
@@ -202,7 +257,12 @@ An atom of this element contains 13 neutrons. What is the mass number of this el
 - **(D)** 49
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C — 25.** The mass number counts protons plus neutrons. This element has a proton number of 12, and the question states the atom contains 13 neutrons, so mass number = 12 + 13 = 25. Option A (12) is only the proton number — the tempting trap. Option B (13) is just the neutron count. Option D (49) wrongly tries to add up protons, neutrons and electrons together, but electrons are never counted in the mass number.
+
+
+**Official mark scheme (evidence of record)**
 
 > C (25)
 > A is not the correct answer as the proton number is
@@ -218,7 +278,12 @@ An atom of this element contains 13 neutrons. What is the mass number of this el
 State why atoms have no overall charge.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: atoms have no overall charge because they contain equal numbers of protons and electrons.** Each proton carries a 1+ charge and each electron a 1− charge, so when the numbers are the same the positive and negative charges cancel out exactly. The neutrons are neutral and do not affect the charge at all.
+
+
+**Official mark scheme (evidence of record)**
 
 > (atoms have the) same number of protons and
 > electrons
@@ -235,7 +300,12 @@ What is the charge on the ion usually formed from this element?
 - **(D)** 2–
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B — 2+.** The atom has 12 protons, which puts the element in Group 2 of the periodic table. Group 2 metals lose their two outer-shell electrons to reach a full outer shell, leaving two more protons than electrons, so the ion formed carries a 2+ charge. Option A (1+) would suit a Group 1 metal, which loses only one electron. Options C (1−) and D (2−) describe negative ions, but metal atoms lose electrons rather than gain them, so this element does not form anions.
+
+
+**Official mark scheme (evidence of record)**
 
 > B (2+)
 > A is not the correct answer as this atom will not
@@ -252,7 +322,12 @@ What is the charge on the ion usually formed from this element?
 State why both isotopes react in the same way.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: both isotopes have the same electron configuration.** Chemical reactions involve electrons, and the number and arrangement of electrons is fixed by the proton number, which is 3 for both lithium isotopes. Lithium-6 and lithium-7 differ only in their neutron count, so every shell — including the outer shell that takes part in bonding — is identical in both atoms, and they react in exactly the same way.
+
+
+**Official mark scheme (evidence of record)**
 
 > (both isotopes have) the same number of electrons IGNORE same number of
 > / the same electron configuration protons / same number
@@ -266,7 +341,15 @@ State why both isotopes react in the same way.
 A sample of lithium contains 7.60% 36Li and 92.4% 73Li Calculate the relative atomic mass, Ar , of this sample of lithium. Give your answer to two decimal places. Ar =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Ar = 6.92.** *Step 1 — weighted sum:* multiply each mass number by its percentage and add: 7.60 × 6 + 92.4 × 7 = 692.4.
+*Step 2 — divide by 100:* 692.4 ÷ 100 = 6.924.
+*Step 3 — round:* to two decimal places, Ar = 6.92.
+The answer sits much closer to 7 than to 6 because the heavier isotope makes up 92.4% of the sample, so it dominates the average.
+
+
+**Official mark scheme (evidence of record)**
 
 > Answer of 6.92 scores 3
 > M1 (7.60 × 6) + (92.4 × 7) ACCEPT (6 × 0.076) + (7
@@ -293,7 +376,12 @@ The table gives information about some gases. Complete the table by choosing a g
 ![table — official paper figure (qp.pdf p.10)](assets/asset_4_a_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: nitrogen; carbon monoxide; helium; methane.** Nitrogen makes up about four fifths of the atmosphere, so it is the most abundant gas in air. Carbon monoxide, CO, is the toxic gas formed when hydrocarbons burn with too little oxygen — a product of incomplete combustion. Helium is a noble gas in Group 0: so unreactive that it exists as single atoms instead of molecules. Methane is the hydrocarbon that comes off in the refinery-gas fraction when crude oil is separated by fractional distillation.
+
+
+**Official mark scheme (evidence of record)**
 
 > 4
 > | Information | Gas |
@@ -310,7 +398,12 @@ The table gives information about some gases. Complete the table by choosing a g
 State why the copper powder turns black.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: black copper(II) oxide, CuO, forms on the surface.** The hot copper reacts with oxygen from the air that is passed over it; copper atoms combine with oxygen atoms to make copper(II) oxide, which is the black substance you see coating the powder.
+
+
+**Official mark scheme (evidence of record)**
 
 > copper(II) oxide / CuO / copper oxide forms REJECT copper(I) oxide
 
@@ -321,7 +414,12 @@ State why the copper powder turns black.
 Give a reason why the remaining gas is allowed to cool before its volume is recorded.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: because the volume of a gas changes with temperature.** Straight after heating, the gas would still be expanded, so the reading would be too big. Gases expand when hot and shrink again as they cool, so letting the remaining gas cool back to room temperature before recording its volume makes the end reading directly comparable with the start volume — and the calculation accurate.
+
+
+**Official mark scheme (evidence of record)**
 
 > the volume of a gas changes with temperature / gas
 > expands when hot / heated / gas shrinks when cools
@@ -331,20 +429,27 @@ Give a reason why the remaining gas is allowed to cool before its volume is reco
 
 ### 4(b)(iii) [2]
 
-At the start of the experiment, the total volume of air in the apparatus is 138 cm3. At the end of the experiment, the volume of gas remaining is 108 cm3. Calculate the percentage of oxygen in the sample of air. Assume that all the oxygen has reacted. percentage of oxygen = %
+At the start of the experiment, the total volume of air in the apparatus is 138 cm³. At the end of the experiment, the volume of gas remaining is 108 cm³. Calculate the percentage of oxygen in the sample of air. Assume that all the oxygen has reacted. percentage of oxygen = %
 
 ![apparatus — official paper figure (qp.pdf p.10) — shared with asset_4_b_apparatus_stem](assets/asset_4_b_apparatus_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 138 – 108 OR 30 (cm3)
+**Answer: 21.7% oxygen.** *Step 1 — volume of oxygen used:* the oxygen is the gas that reacted with the copper, so it is the difference between the start and end volumes: 138 − 108 = 30 cm³.
+*Step 2 — percentage:* 30 ÷ 138 × 100 = 21.7%.
+So this sample of air is 21.7% oxygen; the remaining 78.3% is mostly nitrogen.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 138 – 108 OR 30 (cm³)
 > M2 ((30÷138) × 100 =) 21.7 ALLOW minimum 2
 > significant figures
 > 21.7 / 21.74 / 22 scores 2
 > 78.3 / 78.26 / 78 scores 1
 
-- **(1)** 138 – 108 OR 30 (cm3)
+- **(1)** 138 – 108 OR 30 (cm³)
 - **(1)** ((30÷138) × 100 =) 21.7 ALLOW minimum 2
 
 
@@ -356,29 +461,39 @@ This question is about iron.
 
 **(b)** Iron can be prevented from rusting by painting or by coating with zinc.
 
-**(c)** Iron is formed when aluminium reacts with iron(III) oxide. This is the equation for the reaction. 2Al + Fe2O3 → Al2O3 + 2Fe
+**(c)** Iron is formed when aluminium reacts with iron(III) oxide. This is the equation for the reaction. 2Al + Fe₂O₃ → Al₂O₃ + 2Fe
 
 ### 5(a)(i) [2]
 
 Name the two substances that iron reacts with when it rusts. 1 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 water ALLOW moisture / H2O
-> M2 oxygen ALLOW air / O2
+**Answer: water (moisture) and oxygen (from the air).** Both are needed at once: iron left in completely dry air stays bright, and iron under water that contains no dissolved oxygen does not rust either. Rusting happens only where the iron is in contact with water, H₂O, and oxygen, O₂, together.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 water ALLOW moisture / H₂O
+> M2 oxygen ALLOW air / O₂
 > answers can be in
 > either order
 
-- **(1)** water ALLOW moisture / H2O
-- **(1)** oxygen ALLOW air / O2
+- **(1)** water ALLOW moisture / H₂O
+- **(1)** oxygen ALLOW air / O₂
 
 ### 5(a)(ii) [1]
 
 State what type of reaction occurs when iron rusts.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: oxidation.** Iron gains oxygen from the air as it rusts — iron atoms lose electrons to the oxygen. Gaining oxygen (and losing electrons) is oxidation, a redox process.
+
+
+**Official mark scheme (evidence of record)**
 
 > oxidation ALLOW oxidisation /
 > oxidising / redox
@@ -390,7 +505,12 @@ State what type of reaction occurs when iron rusts.
 Explain how painting prevents iron from rusting.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the paint acts as a barrier.** A coat of paint forms a protective layer over the metal, so the two reactants cannot reach it: air (oxygen) and water are kept away from the iron surface. With no oxygen or water available, the rusting reaction cannot happen.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 paint acts as a barrier / layer
 > M2 which prevents air / oxygen / water getting to /
@@ -404,7 +524,12 @@ Explain how painting prevents iron from rusting.
 Name the process used to coat iron with zinc.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: galvanising.** The iron object is coated with a layer of zinc, giving a tough metal coat that protects even when scratched.
+
+
+**Official mark scheme (evidence of record)**
 
 > galvanising ALLOW galvanisation
 > IGNORE sacrificial
@@ -417,7 +542,12 @@ Name the process used to coat iron with zinc.
 Explain why a layer of zinc protects iron from rusting, even if the layer of zinc is scratched.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: because zinc is more reactive than iron, so the zinc corrodes in place of the iron.** Zinc loses its electrons more readily than iron does. So even where a scratch exposes the iron underneath, the zinc around the scratch is oxidised first — it reacts with oxygen in preference to the iron — and the iron itself stays intact. This is sacrificial protection: the more reactive metal is used up instead of the iron.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 zinc is more reactive than iron
 > M2 (therefore) is oxidised / reacts with oxygen / ALLOW corrodes instead
@@ -433,7 +563,12 @@ Explain why a layer of zinc protects iron from rusting, even if the layer of zin
 Explain what this reaction shows about the relative reactivities of aluminium and iron.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: aluminium is more reactive than iron.** In 2Al + Fe₂O₃ → Al₂O₃ + 2Fe the aluminium takes the oxygen away from the iron(III) oxide: aluminium displaces iron from its oxide and builds aluminium oxide instead. A metal can only displace a less reactive metal from its compounds, so aluminium must sit above iron in the reactivity series.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 aluminium is more reactive than iron / ORA
 > M2 because aluminium displaces iron (from iron(III)
@@ -447,17 +582,22 @@ Explain what this reaction shows about the relative reactivities of aluminium an
 Explain which substance acts as an oxidising agent in this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: iron(III) oxide, Fe₂O₃, is the oxidising agent.** The oxidising agent is the substance that gives oxygen to the other reactant. Here the iron(III) oxide donates its oxygen to the aluminium, turning the aluminium into aluminium oxide — the iron(III) ions effectively take electrons from the aluminium atoms. The oxide itself loses oxygen, so it is reduced while the aluminium is oxidised.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 iron(III) oxide (is the oxidising agent) ALLOW iron oxide / iron
-> ions / Fe3+ ions
+> ions / Fe³⁺ ions
 > throughout
 > M2 iron(III) oxide donates oxygen to aluminium ALLOW (iron(III) oxide /
-> iron ions / Fe3+ ions)
+> iron ions / Fe³⁺ ions)
 > takes electrons from
 > aluminium
 > ALLOW (iron(III) oxide /
-> iron ions / Fe3+ ions)
+> iron ions / Fe³⁺ ions)
 > causes aluminium to be
 > oxidised
 
@@ -467,14 +607,19 @@ Explain which substance acts as an oxidising agent in this reaction.
 
 ## Question 6 (10 marks)
 
-A student uses this apparatus to investigate the rate of reaction when hydrogen peroxide solution decomposes. hydrogen peroxide solution 0 20 40 60 80 100 cm3 oxygen This is the equation for the reaction. 2H2O2 → 2H2O + O2
+A student uses this apparatus to investigate the rate of reaction when hydrogen peroxide solution decomposes. hydrogen peroxide solution 0 20 40 60 80 100 cm³ oxygen This is the equation for the reaction. 2H₂O₂ → 2H₂O + O₂
 
 ### 6(a) [1]
 
 Give a reason why the gas that collects in the gas syringe is not pure oxygen.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the collected gas also contains air.** Before the reaction starts, the conical flask, delivery tube and gas syringe are full of air. As oxygen is produced it pushes this air ahead of itself into the syringe, so the gas that collects is a mixture of displaced air and freshly made oxygen.
+
+
+**Official mark scheme (evidence of record)**
 
 > the gas also contains air (displaced from the conical
 > flask)
@@ -486,7 +631,12 @@ Give a reason why the gas that collects in the gas syringe is not pure oxygen.
 The rate of reaction can be increased by adding a catalyst to the hydrogen peroxide solution. Describe how a catalyst increases the rate of a reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a catalyst provides an alternative reaction pathway of lower activation energy.** Instead of the ordinary route, the catalyst offers a new route that needs less energy for particles to react. With a lower activation energy, a much larger proportion of collisions between particles are successful, so the hydrogen peroxide decomposes faster. The catalyst itself is not used up — its mass is unchanged at the end.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 a catalyst provides an alternative (reaction)
 > pathway / route
@@ -500,7 +650,16 @@ The rate of reaction can be increased by adding a catalyst to the hydrogen perox
 These solids catalyse the decomposition of hydrogen peroxide solution. • lead(IV) oxide • manganese(IV) oxide Describe a method that the student could use to find out which solid is the more effective catalyst.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: time how quickly each solid produces oxygen, with every other condition kept identical.**
+- Add a fixed volume of hydrogen peroxide solution to a conical flask and add a measured mass of one of the catalysts, lead(IV) oxide.
+- Stopper the flask at once and record the time taken to collect a fixed volume of oxygen in the gas syringe (for example 20 cm³).
+- Then repeat the experiment with the same volume and the same concentration of hydrogen peroxide solution at the same temperature, using exactly the same mass — and so the same surface area — of the second catalyst, manganese(IV) oxide.
+- The more effective catalyst is the one that produces the greater volume of gas in the fixed time, or that takes the least time to produce the fixed volume of oxygen.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 add hydrogen peroxide solution (to the conical
 > flask) and add one of the catalysts
@@ -523,14 +682,19 @@ These solids catalyse the decomposition of hydrogen peroxide solution. • lead(
 
 ### 6(d) [2]
 
-A student investigates the decomposition of a solution of hydrogen peroxide at different temperatures. The graph shows how the total volume of oxygen collected in the syringe changes with time when the solution is at a temperature of 20 °C. 160 140 120 100 Volume of oxygen in cm3 0 20 40 60 80 100 120 Time in seconds On the grid, draw the curve the student would obtain at a temperature of 40 °C when all other conditions are kept the same.
+A student investigates the decomposition of a solution of hydrogen peroxide at different temperatures. The graph shows how the total volume of oxygen collected in the syringe changes with time when the solution is at a temperature of 20 °C. 160 140 120 100 Volume of oxygen in cm³ 0 20 40 60 80 100 120 Time in seconds On the grid, draw the curve the student would obtain at a temperature of 40 °C when all other conditions are kept the same.
 
 ![graph — official paper figure (qp.pdf p.16)](assets/asset_6_d_graph.png)
 
 ![grid — official paper figure (qp.pdf p.16) — shared with 6(d)](assets/asset_6_d_graph.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a steeper curve through the origin, levelling off at the same final volume of oxygen (160 cm³).** At 40 °C the particles have more kinetic energy than at 20 °C, so collisions are more frequent and more successful and the oxygen is collected faster — the curve climbs more steeply at the start. The quantity of hydrogen peroxide is unchanged, so the reaction still makes the same total amount of oxygen: the curve flattens out at the same final volume, 160 cm³, it simply reaches that level sooner.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 steeper curve starting at the origin
 > M2 same volume of oxygen produced
@@ -543,7 +707,7 @@ A student investigates the decomposition of a solution of hydrogen peroxide at d
 
 A teacher uses this apparatus to test the products of the combustion of liquid hydrocarbons. to pump U-tube burner ice and water limewater
 
-**(b)** The equation represents the complete combustion of an alkene. CnH2n + oxygen → carbon dioxide + nH2O Complete combustion of 0.0100 mol of the alkene produces 2.16 g of water.
+**(b)** The equation represents the complete combustion of an alkene. CnH2n + oxygen → carbon dioxide + nH₂O Complete combustion of 0.0100 mol of the alkene produces 2.16 g of water.
 
 ### 7(a) [2]
 
@@ -552,13 +716,18 @@ Explain the change in appearance that occurs in the limewater.
 ![combustion products apparatus — official paper figure (qp.pdf p.18)](assets/asset_7_stem_apparatus.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the limewater turns cloudy (milky).** Burning the liquid hydrocarbon produces carbon dioxide, CO₂, among the products of complete combustion. The carbon dioxide reacts with the dissolved calcium hydroxide in the limewater, forming insoluble calcium carbonate, CaCO₃, which hangs in the water as fine white solid — that is the cloudiness you see.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 limewater turns cloudy /milky ALLOW chalky / white
 > precipitate
 > AND any one from:
-> M2 because carbon dioxide / CO2 is / produced ALLOW carbon dioxide /
-> /one of the products CO2 is present
+> M2 because carbon dioxide / CO₂ is / produced ALLOW carbon dioxide /
+> /one of the products CO₂ is present
 > M3 which reacts with limewater forming calcium ALLOW forming an
 > carbonate insoluble product
 
@@ -566,28 +735,40 @@ Explain the change in appearance that occurs in the limewater.
 
 ### 7(b)(i) [3]
 
-Determine the molecular formula of this alkene. [for H2O, Mr = 18] molecular formula =
+Determine the molecular formula of this alkene. [for H₂O, Mr = 18] molecular formula =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C₁₂H₂₄.** *Step 1 — moles of water:* n(H₂O) = 2.16 ÷ 18 = 0.12 mol.
+*Step 2 — hydrogen atoms per alkene molecule:* the alkene sample is 0.0100 mol, so each molecule of alkene made 0.12 ÷ 0.0100 = 12 molecules of water, which is 12 × 2 = 24 hydrogen atoms.
+*Step 3 — formula:* an alkene follows CnH2n, so 24 hydrogen atoms means 24 ÷ 2 = 12 carbon atoms. The molecular formula is C₁₂H₂₄.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 amount of water = 2.16÷18 OR 0.12 mol
-> M2 number of hydrogen atoms (0.12÷0.01)×2 OR 24 ALLOW 12H2O
-> M3 formula of alkene = C12H24
-> Correct answer of C12H24
+> M2 number of hydrogen atoms (0.12÷0.01)×2 OR 24 ALLOW 12H₂O
+> M3 formula of alkene = C₁₂H₂₄
+> Correct answer of C₁₂H₂₄
 > scores 3
-> C6H12 scores 2
+> C₆H₁₂ scores 2
 
 - **(1)** amount of water = 2.16÷18 OR 0.12 mol
-- **(1)** number of hydrogen atoms (0.12÷0.01)×2 OR 24 ALLOW 12H2O
-- **(1)** formula of alkene = C12H24
+- **(1)** number of hydrogen atoms (0.12÷0.01)×2 OR 24 ALLOW 12H₂O
+- **(1)** formula of alkene = C₁₂H₂₄
 
 ### 7(b)(ii) [1]
 
 Give a reason why the mass of pure water that collects in the U-tube is less than 2.16 g.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: some of the steam escapes without condensing.** Not every molecule of water vapour is caught: some steam passes straight along the apparatus and is lost to the atmosphere before the ice-cold U-tube can condense it. The U-tube therefore weighs out less water than the combustion actually produced.
+
+
+**Official mark scheme (evidence of record)**
 
 > some steam / water vapour is lost (to the ALLOW some steam
 > atmosphere) /water vapour does not
@@ -602,7 +783,12 @@ Give a reason why the mass of pure water that collects in the U-tube is less tha
 Give a physical test to show that the water that collects in the U-tube is pure.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: heat the water and measure its boiling point.** Boil a small sample with a thermometer in it: if it boils at exactly 100 °C, the water is pure. Impure water boils above 100 °C and over a range of temperatures. The matching physical test is to find the freezing point — pure water freezes at 0 °C.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 heat (the water) / measure the boiling point ALLOW find the freezing
 > point /melting point
@@ -615,10 +801,17 @@ Give a physical test to show that the water that collects in the U-tube is pure.
 
 ### 7(c) [3]
 
-The teacher burns 30.0 g of heptane. This is the equation for the complete combustion of heptane. C7H16 + 11O2 → 7CO2 + 8H2O Calculate the minimum mass of oxygen needed for the complete combustion of 30.0 g of heptane. [for C7H16 , Mr = 100 for O2 , Mr = 32] minimum mass of oxygen = g
+The teacher burns 30.0 g of heptane. This is the equation for the complete combustion of heptane. C₇H₁₆ + 11O₂ → 7CO₂ + 8H₂O Calculate the minimum mass of oxygen needed for the complete combustion of 30.0 g of heptane. [for C₇H₁₆ , Mr = 100 for O₂ , Mr = 32] minimum mass of oxygen = g
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: approximately 106 g of oxygen.** *Step 1 — moles of heptane:* n(C₇H₁₆) = 30.0 ÷ 100 = 0.3 mol.
+*Step 2 — moles of oxygen:* the equation C₇H₁₆ + 11O₂ → 7CO₂ + 8H₂O shows that each mole of heptane needs 11 moles of oxygen, so n(O₂) = 0.3 × 11 = 3.3 mol.
+*Step 3 — mass of oxygen:* mass = 3.3 × 32 = 105.6 g, which is 106 g to two significant figures.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (moles of heptane) = 30 ÷ 100 OR 0.3(0) Answer of 106 g OR 105.6
 > g scores 3
@@ -636,7 +829,7 @@ The teacher burns 30.0 g of heptane. This is the equation for the complete combu
 
 ## Question 8 (5 marks)
 
-Diamond, graphite and C60 fullerene are all forms of the element carbon. The diagram shows the structures of these three substances. diamond graphite C60 fullerene
+Diamond, graphite and C₆₀ fullerene are all forms of the element carbon. The diagram shows the structures of these three substances. diamond graphite C₆₀ fullerene
 
 ### 8(a) [2]
 
@@ -645,7 +838,12 @@ Explain why graphite conducts electricity.
 ![diamond graphite C60 structures — official paper figure (qp.pdf p.20)](assets/asset_8_stem_structures.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: graphite has delocalised electrons that are free to flow.** Each carbon atom in graphite is bonded to only three neighbours, so one outer electron per atom is not used up in a bond. These delocalised electrons can move — flow — throughout the whole structure, and moving charged particles are an electric current. That is why graphite conducts electricity, unlike diamond, where every outer electron is locked into a covalent bond.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 graphite has delocalised electrons IGNORE sea of electrons
 > /free electrons
@@ -668,7 +866,12 @@ Explain why graphite conducts electricity.
 Explain why diamond is hard but graphite is soft.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: diamond is hard because of its rigid 3D lattice; graphite is soft because its layers can slide.** In diamond every carbon atom is bonded to four other carbons in a giant tetrahedral lattice that extends in every direction, so scratching or cutting it means breaking many strong covalent bonds at once — diamond is extremely hard. In graphite the atoms sit in flat layers. The atoms within each layer are held by strong covalent bonds, but the layers themselves can slide over one another easily, so graphite is soft and slippery — it is even used as a lubricant.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (diamond is hard because) it has a 3D ALLOW 3D/ rigid/
 > lattice/rigid lattice /tetrahedral lattice /every tetrahedral structure
@@ -686,17 +889,22 @@ Explain why diamond is hard but graphite is soft.
 
 ### 8(c) [1]
 
-Doctors use C60 fullerene to deliver medicines to certain parts of the body, so that the medicine does not damage other parts of the body. Suggest why C60 fullerene is suitable for this purpose.
+Doctors use C₆₀ fullerene to deliver medicines to certain parts of the body, so that the medicine does not damage other parts of the body. Suggest why C₆₀ fullerene is suitable for this purpose.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the hollow C₆₀ cage carries the medicine inside it and will not react with the body.** The cage-shaped fullerene molecule is hollow, so the medicine can fit inside and travel sealed away from the blood until it reaches the part of the body where it is needed, so healthy tissue is never exposed to the drug on the way. An extra benefit is that C₆₀ fullerene is unreactive (inert) and non-toxic, so it will not react with the blood or with the medicine while it travels through the body.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any one from: ALLOW any acceptable
 > answer
-> (the C60 molecule/it) will not react ALLOW it is inert
+> (the C₆₀ molecule/it) will not react ALLOW it is inert
 > with the blood/medicine /unreactive
-> (the C60 molecule/it) is non-toxic
-> the medicine can fit inside (the C60
+> (the C₆₀ molecule/it) is non-toxic
+> the medicine can fit inside (the C₆₀
 > molecule)
 
 - **(1)** Any one from: ALLOW any acceptable
@@ -706,28 +914,38 @@ Doctors use C60 fullerene to deliver medicines to certain parts of the body, so 
 
 This question is about ionic compounds.
 
-**(a)** Calcium nitrate has the formula Ca(NO3)2
+**(a)** Calcium nitrate has the formula Ca(NO₃)₂
 
 ### 9(a)(i) [2]
 
 Give the formula of each ion in calcium nitrate. calcium ion nitrate ion
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 Ca2+ Max 1 for use of incorrect
+**Answer: calcium ion Ca²⁺; nitrate ion NO₃⁻.** Calcium is a Group 2 metal and loses its two outer electrons to give the Ca²⁺ cation. The nitrate group stays together as one negative ion, NO₃⁻. Two nitrate ions (each 1−) balance one 2+ calcium ion, which is why the formula is Ca(NO₃)₂.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 Ca²⁺ Max 1 for use of incorrect
 > subscripts, case
-> M2 NO3−
+> M2 NO₃⁻
 
-- **(1)** Ca2+ Max 1 for use of incorrect
-- **(1)** NO3−
+- **(1)** Ca²⁺ Max 1 for use of incorrect
+- **(1)** NO₃⁻
 
 ### 9(a)(ii) [4]
 
 Explain why calcium nitrate has a high melting point. Refer to structure and bonding in your answer.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: calcium nitrate has a giant ionic lattice with strong electrostatic forces between oppositely charged ions, which take a lot of energy to overcome.** The Ca²⁺ and NO₃⁻ ions build a giant lattice in which every positively charged ion attracts all the negatively charged ions packed around it. These electrostatic attractions act in every direction throughout the crystal and are very strong, so a large amount of energy is needed to overcome the forces and break the lattice apart. That is why calcium nitrate melts only at a high temperature.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (calcium nitrate) has a giant ionic structure
 > /lattice
@@ -745,22 +963,35 @@ Explain why calcium nitrate has a high melting point. Refer to structure and bon
 
 ### 9(a)(iii) [1]
 
-Calcium nitrate decomposes when heated. Complete the chemical equation for the decomposition of calcium nitrate Ca(NO3)2 → CaO + NO2 + O2
+Calcium nitrate decomposes when heated. Complete the chemical equation for the decomposition of calcium nitrate Ca(NO₃)₂ → CaO + NO₂ + O₂
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> 2Ca(NO3)2 → 2CaO + 4NO2 + O2 ALLOW fractions and
+**Answer: 2Ca(NO₃)₂ → 2CaO + 4NO₂ + O₂.** Two calcium atoms on the left call for 2CaO; the same two formula units hold four nitrate groups, so 4NO₂ accounts for all the nitrogen; a single O₂ then balances the oxygen that is left over.
+
+
+**Official mark scheme (evidence of record)**
+
+> 2Ca(NO₃)₂ → 2CaO + 4NO₂ + O₂ ALLOW fractions and
 > multiples
 
-- **(1)** 2Ca(NO3)2 → 2CaO + 4NO2 + O2 ALLOW fractions and
+- **(1)** 2Ca(NO₃)₂ → 2CaO + 4NO₂ + O₂ ALLOW fractions and
 
 ### 9(b) [6]
 
 A student has four unlabelled beakers, each containing a colourless solution of a different salt. These are the four salt solutions. • calcium bromide • calcium chloride • sodium chloride • sodium sulfate Describe a series of tests to identify each solution. Do not refer to safety precautions in your answer.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: use a flame test first, then a halide test, then a sulfate test.**
+*Step 1 — flame test:* dip a clean wire loop into each solution and hold it in the hottest part of a Bunsen flame. Sodium chloride and sodium sulfate both colour the flame yellow (sodium ions), while calcium chloride and calcium bromide give an orange-red, brick-red flame (calcium ions). The four solutions are now sorted into two sodium salts and two calcium salts.
+*Step 2 — halide test:* on fresh samples, add a few drops of dilute nitric acid followed by silver nitrate solution. Chloride ions give a white precipitate, so this identifies calcium chloride and sodium chloride; bromide ions give a cream precipitate, so the cream result is calcium bromide. The yellow-flame solution that gives the white precipitate is sodium chloride.
+*Step 3 — sulfate test:* the remaining solution is sodium sulfate — confirm it by adding dilute hydrochloric acid followed by barium chloride solution. Sulfate ions give a white precipitate of barium sulfate.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any 2 from M1, M2 and M3
 > flame test
@@ -801,12 +1032,17 @@ This question is about propene.
 
 ### 10(a)(i) [2]
 
-The structural formula of propene is CH3CH CH2 Complete the dot-and-cross diagram for a molecule of propene. H H H H C C C H H
+The structural formula of propene is CH3CH CH₂ Complete the dot-and-cross diagram for a molecule of propene. H H H H C C C H H
 
 ![diagram — official paper figure (qp.pdf p.25)](assets/asset_10_a_i_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: put four electrons between carbon 2 and carbon 3 (the C=C double bond), and two shared electrons in every other bond.** Propene, CH₃CH=CH₂, holds its double bond between the middle carbon and the end carbon: draw two dots and two crosses between carbon 2 and carbon 3, and just two shared electrons between carbon 1 and carbon 2. Each carbon–hydrogen bond then takes two electrons, one from each atom, until every hydrogen has its single pair and every carbon has four pairs in total.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 four electrons between carbon 2 and carbon 3 ACCEPT any combination
 > and two electrons between carbon 1 and carbon 2 of dots and crosses
@@ -821,7 +1057,12 @@ The structural formula of propene is CH3CH CH2 Complete the dot-and-cross diagra
 Describe the forces of attraction that hold the atoms together in a molecule of propene.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: covalent bonds — shared pairs of electrons attracted to both nuclei.** Within a propene molecule neighbouring atoms share one or more pairs of electrons. The attraction that holds the atoms together is the electrostatic pull between each shared pair of electrons and the two nuclei it sits between: both positive nuclei tug on the same negative shared pair, which is what locks the atoms into the molecule.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 shared pair(s) of electrons
 > M2 attracted to (two) nuclei REJECT nucleus. Must
@@ -835,10 +1076,15 @@ Describe the forces of attraction that hold the atoms together in a molecule of 
 
 ### 10(b) [2]
 
-The alkane pentadecane has the formula C15H32 Describe how propene can be produced from pentadecane.
+The alkane pentadecane has the formula C₁₅H₃₂ Describe how propene can be produced from pentadecane.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: crack pentadecane by heating its vapour to 600–700 °C over a silica/alumina catalyst.** Pass the C₁₅H₃₂ vapour over the hot catalyst (aluminium oxide, Al₂O₃, or silicon oxide, SiO₂): the long chain splits into shorter molecules, and propene is one of the products — for example C₁₅H₃₂ → C₁₂H₂₆ + C₃H₆. This splitting of a long alkane into shorter, useful molecules is called cracking.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any two from:
 > M1 cracking ALLOW a correct cracking
@@ -847,7 +1093,7 @@ The alkane pentadecane has the formula C15H32 Describe how propene can be produc
 > M2 heat to / at a temperature of 600-700°C
 > M3 with a catalyst of silica/alumina ALLOW aluminosilicates /
 > aluminium oxide / silicon
-> oxide/Al2O3/SiO2
+> oxide/Al₂O₃/SiO₂
 > /zeolites
 
 - **(2)** Any two from:
@@ -859,14 +1105,19 @@ Complete the equation for the formation of poly(propene).
 ![equation to complete: n propene -> poly(propene) — official paper figure (qp.pdf p.26)](assets/asset_10_c_i_equation.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: draw the repeat unit as the C–C backbone with H above and H below, and the CH₃ group on one carbon, then finish with brackets, extension bonds and n.** Propene adds on at its double bond: the C=C opens into a single bond, so each repeat unit keeps two carbons joined by a single bond, two H atoms attached, and the CH₃ side group carried over onto one carbon. Write the unit with its continuation (extension) bonds sticking out left and right, wrap it in square brackets, and put the subscript n at the right-hand bracket.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1
 > H H ALLOW correct repeat
 > I I unit with or without
 > −C − C− extension bonds
 > I I
-> H CH3
+> H CH₃
 > M2 extension bonds, brackets and n to the right M2 dep on M1
 
 - **(2)** M1
@@ -876,7 +1127,12 @@ Complete the equation for the formation of poly(propene).
 Explain why the disposal of poly(propene) in landfill sites is a problem.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: poly(propene) is inert, so it stays in the landfill for a very long time.** The polymer's C–C backbone is unreactive and non-biodegradable: microorganisms cannot decompose it, so it does not rot away like natural materials. Discarded poly(propene) therefore remains in landfill sites for years, taking up space that could be reused.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (poly(propene)) remains for a long time (in ALLOW takes up a lot of
 > landfill) space
@@ -891,27 +1147,39 @@ Explain why the disposal of poly(propene) in landfill sites is a problem.
 Compound X contains these percentages by mass. • carbon 60% • hydrogen 13.3% • oxygen 26.7% Compound X has an Mr of 60 Determine the molecular formula of compound X. molecular formula =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 C3H8O scores 3
+**Answer: C₃H₈O.** *Step 1 — mole ratio:* convert each percentage by mass into moles by dividing by the relative atomic mass of that element (carbon 60%, hydrogen 13.3%, oxygen 26.7%); the amounts come out in the simplest ratio of atoms 3 : 8 : 1.
+*Step 2 — empirical formula:* C₃H₈O.
+*Step 3 — check against the Mr:* the empirical formula mass is 36 + 8 + 16 = 60, and 60 ÷ 60 = 1, so the molecular formula needs no multiplying up — compound X is C₃H₈O. As a check on the calculation, the percentages also add to 100: 60 + 13.3 + 26.7 = 100.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 C₃H₈O scores 3
 > M2
 > OR 3:8:1
 > M3 (36 + 8 + 16 = 60 / 60 ÷ 60 = 1 so molecular atoms can be in any
-> formula is) C3H8O order
+> formula is) C₃H₈O order
 > no marks for upside
 > down calculation or use
 > of atomic numbers
 > ACCEPT alternative
 > methods
 
-- **(3)** M1 C3H8O scores 3
+- **(3)** M1 C₃H₈O scores 3
 
 ### 10(d)(ii) [2]
 
 Propene and compound X both have simple molecular structures. Explain why compound X has a higher boiling point than propene.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: compound X has stronger intermolecular forces than propene.** Both substances are simple molecular, so their molecules are held to each other only by intermolecular forces. A molecule of X is larger than a molecule of propene (its Mr is 60) and carries more electrons, so the intermolecular forces between X molecules are stronger and more energy is needed to overcome them. That is why compound X boils at a higher temperature than propene.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 intermolecular forces in compound X are
 > stronger
@@ -927,7 +1195,7 @@ Propene and compound X both have simple molecular structures. Explain why compou
 
 ## Question 11 (14 marks)
 
-A student uses this method to investigate the temperature change when solid sodium hydrogencarbonate is added to ethanoic acid solution. • pour 100 cm3 of ethanoic acid solution into a polystyrene cup • record the temperature of the ethanoic acid solution • add a 1 g portion of sodium hydrogencarbonate to the ethanoic acid solution and stir • record the new temperature • add further 1 g portions of sodium hydrogencarbonate, stirring and recording the temperature after each portion is added The table shows the student’s results. Mass of Temperature sodium hydrogencarbonate added in °C in g 0 20.8 1 19.4 2 18.1 3 18.0 4 16.4 5 15.8 6 15.3 7 15.3 8 15.3
+A student uses this method to investigate the temperature change when solid sodium hydrogencarbonate is added to ethanoic acid solution. • pour 100 cm³ of ethanoic acid solution into a polystyrene cup • record the temperature of the ethanoic acid solution • add a 1 g portion of sodium hydrogencarbonate to the ethanoic acid solution and stir • record the new temperature • add further 1 g portions of sodium hydrogencarbonate, stirring and recording the temperature after each portion is added The table shows the student’s results. Mass of Temperature sodium hydrogencarbonate added in °C in g 0 20.8 1 19.4 2 18.1 3 18.0 4 16.4 5 15.8 6 15.3 7 15.3 8 15.3
 
 ### 11(a)(i) [1]
 
@@ -936,7 +1204,13 @@ Plot the student’s results on the grid.
 ![grid — official paper figure (qp.pdf p.29)](assets/asset_11_a_i_grid.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: plot all 9 points from the results table, each sitting within half a small square of its correct position.**
+Put the mass of sodium hydrogencarbonate added (0 to 8 g) on the horizontal axis and the temperature (15 to 21 °C) on the vertical axis, then mark each reading as a small, sharp cross: (0, 20.8), (1, 19.4), (2, 18.1), (3, 18.0), (4, 16.4), (5, 15.8), (6, 15.3), (7, 15.3) and (8, 15.3). Check every cross against the table as you go — a mis-plotted point distorts both the anomalous-result spot and the curve you draw next.
+
+
+**Official mark scheme (evidence of record)**
 
 > all 9 points plotted ± half a square
 
@@ -947,7 +1221,13 @@ Plot the student’s results on the grid.
 Draw a circle around the anomalous result.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: circle the point plotted at 3 g, the reading of 18.0 °C.**
+At 3 g the temperature should continue the steady fall from 18.1 °C towards 16.4 °C, but the recorded 18.0 °C sits well above that pattern — it breaks the smooth trend of the other points, so it is the anomalous result. Circling the 18.0 or the 3 in the results table itself points out the same reading and is just as good.
+
+
+**Official mark scheme (evidence of record)**
 
 > circle around point at 3 g ALLOW 18 or 3 circled in
 > the table
@@ -959,7 +1239,13 @@ Draw a circle around the anomalous result.
 Draw a curve of best fit. Temperature in °C 0 1 2 3 4 5 6 7 8 Mass of sodium hydrogencarbonate in g
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: join the points with a single smooth curve of best fit.**
+The results follow a curved pattern: the temperature falls steeply over the first few portions and then levels off at 15.3 °C, so a curved line — not a straight line — is the correct fit. Draw one thin, smooth curve that passes through or between the points, skipping the anomalous point at 3 g rather than forcing the line through it.
+
+
+**Official mark scheme (evidence of record)**
 
 > points joined by curved line of best fit
 
@@ -970,7 +1256,13 @@ Draw a curve of best fit. Temperature in °C 0 1 2 3 4 5 6 7 8 Mass of sodium hy
 Explain why using a polystyrene cup makes the results more accurate.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: polystyrene is a good insulator, so the cup reduces the thermal energy transferred between the solution and the surroundings, giving more accurate results.**
+Polystyrene is a poor conductor of heat, so very little heat passes through the walls of the cup. Because this reaction takes heat in, the danger here is energy gain: heat flowing inwards from the warmer room into the solution. Insulating the mixture reduces that thermal energy transfer, so the temperature readings reflect the reaction alone and the results are more accurate.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 polystyrene / it is a good insulator ALLOW poor conductor
 > (of heat)
@@ -989,7 +1281,13 @@ Explain why using a polystyrene cup makes the results more accurate.
 Suggest a mistake the student might have made to cause the anomalous result.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the student most likely forgot to stir the mixture after adding that portion of solid.**
+Without stirring, the sodium hydrogencarbonate would not have mixed and reacted fully by the time the reading was taken, so the temperature sits higher than it should — exactly what the 18.0 °C reading at 3 g does. Taking the temperature reading too soon has the same effect. What does not explain it is adding too little or too much solid: every portion was measured as 1 g, and a wrong mass would show up as a wrong trend, not one odd point.
+
+
+**Official mark scheme (evidence of record)**
 
 > the student forgot to stir the mixture ALLOW took the
 > temperature reading too
@@ -1005,7 +1303,13 @@ Suggest a mistake the student might have made to cause the anomalous result.
 State how the results show the reaction is complete.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the last three readings are identical — 15.3 °C at 6 g, at 7 g and at 8 g — so adding more solid no longer changes the results.**
+If the reaction were still running, each further 1 g portion would take in more heat and the temperature would keep falling. Because the temperature is exactly the same for three successive portions, there is no more reaction happening: all of the ethanoic acid has been used up, so the reaction is complete.
+
+
+**Official mark scheme (evidence of record)**
 
 > (the last three) results / temperatures are the same
 
@@ -1016,7 +1320,13 @@ State how the results show the reaction is complete.
 State how the results show that the reaction is endothermic.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the temperature of the mixture decreases, so the reaction must be taking heat in — it is endothermic.**
+Every portion of solid lowers the reading, from 20.8 °C at the start down to 15.3 °C. A reaction that absorbs thermal energy from the solution leaves the solution cooler, and a temperature decrease is exactly the evidence for an endothermic change — heat is taken in from the surroundings rather than given out.
+
+
+**Official mark scheme (evidence of record)**
 
 > because the temperature decreases ALLOW because heat /
 > thermal energy is taken
@@ -1026,10 +1336,19 @@ State how the results show that the reaction is endothermic.
 
 ### 11(c) [2]
 
-Use the results to calculate the heat energy change, Q, in joules. [for 1.0 cm3 of ethanoic acid solution, mass = 1.0 g] [for ethanoic acid solution, c = 4.2 J / g / °C] Q = J
+Use the results to calculate the heat energy change, Q, in joules. [for 1.0 cm³ of ethanoic acid solution, mass = 1.0 g] [for ethanoic acid solution, c = 4.2 J / g / °C] Q = J
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 2310 J.**
+*Step 1 — temperature change:* ΔT = 20.8 − 15.3 = 5.5 °C.
+*Step 2 — mass of solution:* the cup held 100 cm³ of ethanoic acid solution and each 1.0 cm³ has a mass of 1.0 g, so the mass of solution is 100 g.
+*Step 3 — heat energy change:* Q = mass × c × ΔT = 100 × 4.2 × 5.5 = 2310 J.
+The specific heat capacity of the solution, c = 4.2 J / g / °C, is the energy needed to change the temperature of 1 g by 1 °C, so multiplying by the mass and by the 5.5 °C change gives the energy transferred. The temperature fell, so this energy moved out of the solution into the reaction.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (ΔT =) 20.8 − 15.3 OR 5.5 (°C) Answer of 2310 scores 2
 > M2 (Q = 100 x 4.2 x 5.5 =) 2 310 (J) ALLOW ecf if incorrect
@@ -1044,14 +1363,22 @@ Use the results to calculate the heat energy change, Q, in joules. [for 1.0 cm3 
 The student repeats the experiment starting with a different volume of ethanoic acid solution. The student uses 7.0 g of sodium hydrogencarbonate to neutralise the ethanoic acid solution. The heat energy change, Q, is 3200 J. Calculate the molar enthalpy change, ΔH, in kJ / mol. Include a sign with your answer. [for sodium hydrogencarbonate, Mr = 84] ΔH = kJ / mol
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 moles of NaHCO3 = 7.0 ÷ 84 OR 0.0833
+**Answer: +38.4 kJ / mol.**
+*Step 1 — moles of sodium hydrogencarbonate:* Mr = 84, so n(NaHCO₃) = 7.0 ÷ 84 = 0.0833 mol.
+*Step 2 — energy per mole:* the heat energy change was Q = 3200 J, so ΔH = 3200 ÷ 0.0833 = 38 400 J per mole.
+*Step 3 — convert and fix the sign:* 38 400 ÷ 1000 = 38.4 kJ / mol. The reaction is endothermic — the mixture cools as the solid reacts — so the molar enthalpy change carries a positive sign: ΔH = +38.4 kJ / mol.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 moles of NaHCO₃ = 7.0 ÷ 84 OR 0.0833
 > M2 3 200 ÷ 0.0833 OR 38 400 (J)
 > M3 38 400 ÷ 1000 OR 38.4 (kJ/mol)
 > M4 +38.4 (kJ/mol)
 > OR
-> M1 moles of NaHCO3 = 7.0 ÷ 84 OR 0.0833
+> M1 moles of NaHCO₃ = 7.0 ÷ 84 OR 0.0833
 > M2 3 200 ÷ 1 000 OR 3.20 (kJ)
 > M3 3.20 ÷ 0.0833 OR 38.4 (kJ/mol)
 > M4 +38.4 (kJ/mol)
@@ -1064,5 +1391,5 @@ The student repeats the experiment starting with a different volume of ethanoic 
 > ALLOW any number of sig
 > figs
 
-- **(4)** M1 moles of NaHCO3 = 7.0 ÷ 84 OR 0.0833
+- **(4)** M1 moles of NaHCO₃ = 7.0 ÷ 84 OR 0.0833
 

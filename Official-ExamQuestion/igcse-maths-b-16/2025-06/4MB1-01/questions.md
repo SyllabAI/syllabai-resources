@@ -1,6 +1,6 @@
 # 4MB1/01 — 2025-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2025-06:4MB1/01` · qp sha256 `ea50e91a9b3281e9…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2025-06:4MB1/01` · qp sha256 `ea50e91a9b3281e9…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Calculate the value of 7.1 Give your answer as a decimal to 5 significant figure
 Calculate the value of 7.1 Give your answer as a decimal to 5 significant figures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.5707 2 B2 for 1.5707
 > (B1 for 1.57070(0000…) or 1.57073 or 1.57(...)
@@ -35,7 +38,10 @@ The nth term of a sequence is given by 12 − 7 n Find the first 3 terms of this
 The nth term of a sequence is given by 12 − 7 n Find the first 3 terms of this sequence …………… , …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5, −2, −9 2 B2 −1 for every error or omission
 > Any order
@@ -58,7 +64,10 @@ Find the size of an interior angle of a regular polygon with 30 sides
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 180(30 – 2) [= 5040] 2 M1 for the method for calculating the sum of
 > or 90(2 × 30 − 4) [=5040] interior angles. May be seen or used in any
@@ -80,7 +89,10 @@ Without using a calculator and showing all your working, evaluate 2 4 5 −2 3 5
 Without using a calculator and showing all your working, evaluate 2 4 5 −2 3 5 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 17 14 3 M1 for correctly writing the fractions as improper,
 > eg − oe 17
@@ -135,7 +147,10 @@ The diagram shows the right-angled triangle ABC AB = 20 cm BC = 42.5 cm BAC Calc
 ![diagram — official paper figure (qp.pdf p.3)](assets/asset_5_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg $AC^2$ + $20^2$ = $42.5^2$ or 2 M1 for applying Pythagoras theorem correctly.
 > $AC^2$ + 400 = 1806.25 or 1406.25 implies this mark.
@@ -190,7 +205,10 @@ Make d the subject of g 5d 4e 2
 Make d the subject of g 5d 4e 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $g + 4e^2 = 5d$ or $\frac{g}{5} = d - \frac{4e^2}{5}$ or $\frac{g+4e^2}{5}$ or
 > $-g - 4e^2 = -5d$ or $-\frac{g}{5} = -d + \frac{4e^2}{5}$ or
@@ -215,7 +233,10 @@ On the number line below represent the inequality 4 ≤ x x −5 −4 −3 −2 
 On the number line below represent the inequality 4 ≤ x x −5 −4 −3 −2 −1 0 1 2 3 4 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > closed circle at x = −4 or 2 M1
 > open circle at x = 2 or
@@ -234,7 +255,10 @@ On the number line below represent the inequality 4 ≤ x x −5 −4 −3 −2 
 Write down the value of p 0 where p > 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 B1 cao
 > p = 1 scores B0, no isw this answer
@@ -246,7 +270,10 @@ Write down the value of p 0 where p > 0
 Simplify fully 32q r 20 5 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $8q^{12}r^3$ 2 B2
 > Allow in any order eg $q^{12}r^3 8$
@@ -267,7 +294,10 @@ Students travel to college by bus or by car or by train so that the number who t
 Students travel to college by bus or by car or by train so that the number who travel by bus : the number who travel by train = 9 : 2 the number who travel by train : the number who travel by car = 3 : 5 Given that 600 students travel to college by car, calculate the number of students who travel to college by bus.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 27 : 6 and 6 : 10 oe or 27 : 6 : 10 oe or 3 M1 for writing the ratios with a common figure or for
 > 360 : 600 writing a correct 3 part ratio or for number of students
@@ -307,7 +337,10 @@ Find the Highest Common Factor (HCF) of $D$ and $E$
 Give your answer in terms of $x$ as a product of prime factors.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $2^2 \times 3^x$ 1 B1 do not isw Condone eg $2^2 3^x$
 > Allow $2 \times 2$ but not 4
@@ -323,7 +356,10 @@ Give your answer in terms of $x$ as a product of prime factors.
 Given that $x$ is even,
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $2^4 \times 3^{2x+1} \times 7^{x+1}$ 1 B1 condone eg $2^4 \times 3^{2x} \times 3^1 \times 7^x \times 7^1$ for B1
 > do not isw
@@ -337,7 +373,10 @@ Given that $x$ is even,
 find the least number that $F$ must be multiplied by to give a square number.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 21 1 B1 cao
 
@@ -353,7 +392,10 @@ Without using a calculator and showing all your working, find the value of the i
 Without using a calculator and showing all your working, find the value of the integer m such that 675 108 m m =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\sqrt{225\times3} - \sqrt{36\times3}$ 3 M1 Must see 675 and 108 decomposed. The square
 > or roots don’t need to be present if there is a correct
@@ -390,7 +432,10 @@ Solve 4 3 Show clear algebraic working. x = ......................... . . . . . 
 Solve 4 3 Show clear algebraic working. x = ……………Solve 4 3 Show clear algebraic working. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $12\times\frac{2x+3}{4} + 12\times\frac{x-1}{3} = 12\times7$ or 3 M1 for clear intention to multiply all terms by 12 (or
 > $12\times\left(\frac{2x+3}{4} + \frac{x-1}{3}\right) = 12\times7$ oe $4\times3$) or a multiple of 12
@@ -429,7 +474,10 @@ In the diagram A, B, C and D are points on a circle. AEC is a diameter of the ci
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_13_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 × EC = 13 × 7(= 91) or 3 M1 correct equation in EC or correct method to find
 > [ EC =] (= 18.2)
@@ -457,7 +505,10 @@ Distance travelled (metres) 60 0 1 2 3 4 5 6 Time (t seconds) The graph shows th
 ![graph — official paper figure (qp.pdf p.9)](assets/asset_14_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 for drawing a tangent to the curve at t = 5
 > Mark intention for a line which touches at t = 5 and
@@ -496,7 +547,10 @@ x° U S T R and T are two points on a circle, centre O STU is the tangent to the
 ![diagram — official paper figure (qp.pdf p.10)](assets/asset_15_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [Angle ROT =] 180 – 2 × 28 [= 124] 4 M1 for method to find TOR
 > or or
@@ -536,7 +590,10 @@ x° U S T R and T are two points on a circle, centre O STU is the tangent to the
 Factorise fully $10p^2q^4 - 15p^3q$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $5p^2q(2q^3 - 3p)$ 2 B2 for $5p^2q(2q^3 - 3p)$
 > (B1 for correct partial factorisation seen on answer line
@@ -554,7 +611,10 @@ Factorise fully $10p^2q^4 - 15p^3q$
 Factorise $2x^2 - 9x - 5$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $(2x + 1)(x - 5)$ 2 B2
 > (B1 for any factorisation of the form
@@ -580,7 +640,10 @@ The diagram shows six solid spheres placed inside a hollow cuboid. The cuboid me
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_17_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (cube surrounding 1 cube around a sphere=) 4 M1 for volume of cuboid
 > 8 × 8 × 8 [ = 512] NB: Students can find the volume of the
@@ -627,7 +690,10 @@ Complete the table and the histogram. Sam selects at random one of the 900 fligh
 ![table — official paper figure (qp.pdf p.14) — shared with asset_18_a_table_stem](assets/asset_18_a_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Fd = 3 or 2 or 1 oe seen by the table or in 3 M1 for use of area to work out frequency density, implied
 > working or on the graph or a correct by a correct fd or a correct frequency per square(s) or a
@@ -657,7 +723,10 @@ Complete the table and the histogram. Sam selects at random one of the 900 fligh
 Find the probability that this flight was late by greater than 120 minutes.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 1 240
 > B1 oe eg or
@@ -678,7 +747,10 @@ f is directly proportional to g 2 f = 9 when g = 5 g is inversely proportional t
 f is directly proportional to g 2 f = 9 when g = 5 g is inversely proportional to h g = 5 when h = 4 Find a formula for f in terms of h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg f = kg
 > K 4 M1 for setting up either equation with a constant term
@@ -756,7 +828,10 @@ A solid right cylinder is made of wood. The mass of the cylinder is 2140 g, to t
 A solid right cylinder is made of wood. The mass of the cylinder is 2140 g, to the nearest 10 g The radius of the cylinder is 8.5 cm, to the nearest 0.5 cm The density of the wood is 0.7 g/cm³, to the nearest 0.1 g/cm³ mass Given that density = volume and taking the value of π as 3.142 calculate the lower bound, in cm to one decimal place, of the height of the cylinder. Show all your working cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [mLB =] 2135, [mUB =] 2145 4 B1 For one correct LB or UB seen or used.
 > [dLB =]0.65, [dUB =]0.75 May be implied by subsequent working.
@@ -802,7 +877,10 @@ $\mathbf{A} = \begin{pmatrix} 2 & -3 \\ -5 & 10 \end{pmatrix}\qquad \mathbf{A} -
 Find matrix $\mathbf{B}$, giving the elements of $\mathbf{B}$ in terms of $p$ where appropriate.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\begin{pmatrix} 1 & -3-p \\ -5+2p & 6 \end{pmatrix}$ 2 B2 correct
 > (B1 for 3 correct values or expressions in the correct
@@ -815,7 +893,10 @@ Find matrix $\mathbf{B}$, giving the elements of $\mathbf{B}$ in terms of $p$ wh
 Find $\mathbf{A}^{-1}$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\frac{1}{5}\begin{pmatrix} 10 & 3 \\ 5 & 2 \end{pmatrix}$ oe 2 B2 correct
 > (B1 for a correct method to find the determinant
@@ -841,7 +922,10 @@ Find $\mathbf{A}^{-1}$
 Find $\mathbf{AC}$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\begin{pmatrix} 11 & -19 & -20 \\ -30 & 55 & 70 \end{pmatrix}$ 2 B2 correct
 > (B1 for 3, 4 or 5 correct values in the correct
@@ -865,7 +949,10 @@ $2x + 3y = 4$
 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $y = \frac{4-2x}{3}$ and $2\left(\frac{4-2x}{3}\right) = 3x^2 - \frac{10}{3}x + 3$ oe 6 M1 for substituting a rearranged linear equation into the correct
 > or quadratic equation (or a rearranged quadratic equation into the
@@ -919,7 +1006,10 @@ The table shows information about the monthly wages of 100 employees at a compan
 Calculate an estimate for the mean wage of the 100 employees. £ The mean number of hours worked by the 100 employees last week is 33 hours. The total number of hours worked by 91 of these employees last week is 2976 hours.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 M2 for at least 3 correct products using the midpoints (need not be
 > $[300 \times 7] + [900 \times 13] + [1500 \times 28] +$
@@ -955,7 +1045,10 @@ Calculate an estimate for the mean wage of the 100 employees. £ The mean number
 Find the mean number of hours worked last week by the remaining 9 employees hours
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $33 \times 100 - 2976 (= 324)$ 3 M1 find the total for the 9 trainees
 > $\frac{"324"}{9}$ M1 dep on 1st M mark for complete method to find the mean wage
@@ -979,7 +1072,10 @@ The diagram shows the position of two boats, A and B, and the position of a ligh
 ![diagram — official paper figure (qp.pdf p.19)](assets/asset_24_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( AB =)15 + 22 − 2 ×15 × 22 × cos(125 − 50)
 > 2 2 2 6 M1 correct substitution into Cosine Rule to find AB
@@ -1073,7 +1169,10 @@ A Diagram NOT accurately drawn M N X O B The diagram shows triangle OAB such tha
 Express in terms of a and b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 B1
 > − a + 3b
@@ -1085,7 +1184,10 @@ Express in terms of a and b
 Express in terms of a and b Give your answer in its simplest form. Given that the point X is such that OXN and MXB are straight lines …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( AN =) ± 54 (−a + 3b) ( BN =) ± 15 (a − 3b) 2 M1 correct use of ratio on correct AB or BA
 > Ignore any labelling.
@@ -1103,7 +1205,10 @@ Express in terms of a and b Give your answer in its simplest form. Given that th
 find a simplified expression for in terms of a and b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 12 5 M1 for using the correct or their ON in a correct vector
 > eg ⎡⎣ AX = AO + OX ⎤⎦ = −a + λ (" a + b")
@@ -1319,7 +1424,10 @@ find a simplified expression for in terms of a and b
 Solve the inequality $3x - 5 < 15 - 2x$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3x + 2 x < 15 + 5 oe 2 M1 isolating x terms and constant terms in a correct inequality
 > or −5 − 15 < −2 x − 3 x oe or allow for just 4 on answer line or in working
@@ -1336,7 +1444,10 @@ Solve the inequality $x(x - 1) > 6$
 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x² − x − 6 [> 0] 3 M1 oe correctly rearranged does not need > 0
 > oe eg ( x − 3)( x + 2 ) [ > 0]
@@ -1354,7 +1465,10 @@ Show clear algebraic working.
 Hence find the range of values of $x$ for which both $3x - 5 < 15 - 2x$ and $x(x - 1) > 6$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x < −2 2 B2 for both inequalities correct and clearly listed as final answer if
 > 3< x < 4 not on answer line.

@@ -1,6 +1,6 @@
 # 4PH1/2PR — 2020-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-01:4PH1/2PR` · qp sha256 `b8419c70375a6c58…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-01:4PH1/2PR` · qp sha256 `b8419c70375a6c58…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -13,7 +13,10 @@ The boxes show some EM waves and their uses. Draw one straight line from each EM
 ![boxes — official paper figure (qp.pdf p.3)](assets/asset_1_a_boxes.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > gamma use is given so
 > only judge other four
@@ -35,7 +38,10 @@ Which of these is a hazard of microwave radiation?
 - **(D)** skin burns
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (internal heating of tissue);
 > A is incorrect because this is a hazard of visible and ultraviolet radiation
@@ -49,7 +55,10 @@ Which of these is a hazard of microwave radiation?
 State the name of an electromagnetic wave with a wavelength longer than microwave radiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > radio (waves);
 > Answer Notes Marks
@@ -68,7 +77,10 @@ The weight of the table acts through point G. State the name of point G.
 ![table — official paper figure (qp.pdf p.4) — shared with asset_2_a_table_stem](assets/asset_2_a_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > centre of gravity; accept centre of mass
 
@@ -79,7 +91,10 @@ The weight of the table acts through point G. State the name of point G.
 State the formula linking moment, force and perpendicular distance from the pivot.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > moment = force × (perpendicular) distance; allow standard symbols
 > and rearrangements
@@ -96,7 +111,10 @@ The moment of the weight force of the table about the hinge is 92 N m. By using 
 ![table — official paper figure (qp.pdf p.4) — shared with asset_2_a_table_stem](assets/asset_2_a_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -117,7 +135,10 @@ The moment of the weight force of the table about the hinge is 92 N m. By using 
 State Newton’s third law.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that every force has an equal and opposite reaction; however expressed
 > allow “action” for force
@@ -131,7 +152,10 @@ State the magnitude and the direction of the force that the table applies to the
 ![table — official paper figure (qp.pdf p.4) — shared with asset_2_a_table_stem](assets/asset_2_a_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > same value as (c); allow ecf from (c)
 > expected answer is
@@ -151,7 +175,10 @@ This question is about momentum. Diagram 1 shows a neutron approaching a uranium
 State the formula linking momentum, mass and velocity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > momentum = mass × velocity; allow standard
 > symbols and
@@ -167,7 +194,10 @@ State the formula linking momentum, mass and velocity.
 Calculate the momentum of the neutron. Give a unit with your answer. [mass of neutron = 1.67 × 10⁻²⁷ kg] momentum = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -185,7 +215,10 @@ Calculate the momentum of the neutron. Give a unit with your answer. [mass of ne
 State what is meant by the term conservation of momentum.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (total) momentum before (collision) =
 > (total) momentum after (collision);
@@ -199,7 +232,10 @@ Diagram 2 shows that when the neutron collides with the uranium-235 nucleus, the
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_3_d_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of momentum of U-235 before collision;
 > addition of neutron momentum; allow ecf from (b)
@@ -227,7 +263,10 @@ A metalworker uses a hammer of mass 1.8 kg to deform a piece of metal on an anvi
 Calculate the increase in the hammer’s gravitational potential energy (GPE) store when the hammer is raised through a height of 0.95 m above the metal. [GPE gained = mass × gravitational field strength × height] GPE increase = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow g = 9.8, 9.81
 > evaluation;
@@ -243,7 +282,10 @@ Calculate the increase in the hammer’s gravitational potential energy (GPE) st
 The metalworker moves the hammer down to strike the metal. The hammer must have at least 21 J of energy in its kinetic energy (KE) store as it hits the metal to deform it. Explain why the metalworker must do at least 4 J of mechanical work on the hammer to deform the metal.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that KE (gained) is greater than GPE (lost);
 > idea KE gained = GPE lost + work done;
@@ -256,7 +298,10 @@ The metalworker moves the hammer down to strike the metal. The hammer must have 
 Calculate the velocity of the hammer just before it strikes the metal. [KE of hammer = 21 J] velocity = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of KE = ½ × mass × speed²; allow standard symbols
 > can be implied from
@@ -277,7 +322,10 @@ Calculate the velocity of the hammer just before it strikes the metal. [KE of ha
 When the hammer hits the metal, the hammer comes to rest without rebounding. Calculate the mean (average) force needed to bring the hammer to rest in a time of 0.12 s. mean force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into F = mv-mu / t; allow ecf from (b)(i)
 > evaluation;
@@ -302,7 +350,10 @@ Sketch a graph on the axes to show how the temperature changes with time. Assume
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_5_a_graph_stem](assets/asset_5_a_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow candidate’s time axis
 > scale or clearly marked times
@@ -321,7 +372,10 @@ Sketch a graph on the axes to show how the temperature changes with time. Assume
 Suggest a precaution the student should take to obtain high quality data.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: ignore using more insulation,
 > digital thermometer
@@ -340,7 +394,10 @@ Suggest a precaution the student should take to obtain high quality data.
 During the experiment the heater transfers 2500 J of energy to the beaker. The beaker has a specific heat capacity of 880 J / kg °C and a mass of 48 g. Calculate the increase in the temperature of the beaker. temperature increase = °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dimensionally correct substitution into allow mass in kg or g for this
 > ∆Q = m × c × ∆T; mark
@@ -366,7 +423,10 @@ The diagram shows the first stages in a method of transferring energy electrical
 State the formula linking input voltage, output voltage, number of primary turns and number of secondary turns for a transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > input voltage
 > =
@@ -385,7 +445,10 @@ State the formula linking input voltage, output voltage, number of primary turns
 Calculate the number of turns on the secondary coil. number of turns =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow kV or V for voltages
 > rearrangement;
@@ -402,7 +465,10 @@ Calculate the number of turns on the secondary coil. number of turns =
 Explain why step-up and step-down transformers are used in the large-scale transmission of electricity. You may draw a diagram to support your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: credit ideas seen in diagram
 > MP1. step-up transformer increases voltage; allow RA
@@ -433,7 +499,10 @@ This question is about a proton moving in a uniform magnetic field.
 Describe how to use two permanent magnets to produce a uniform magnetic field. You may draw a diagram to support your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > opposite poles facing;
 > held (very) close together; reject if magnets
@@ -446,7 +515,10 @@ Describe how to use two permanent magnets to produce a uniform magnetic field. Y
 Draw an arrow to show the direction of the force on the proton.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > arrow directed towards the centre of the circle in line judge by eye
 > with the position of the proton;
@@ -462,7 +534,10 @@ Draw an arrow to show the direction of the force on the proton.
 Accurately measure the diameter of the proton’s path. diameter = cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct diameter given to 6 (cm)
 > 1 significant figure = 1 mark;
@@ -476,7 +551,10 @@ Accurately measure the diameter of the proton’s path. diameter = cm
 The proton completes one orbit of its circular path in a time period of 8.7 × 10⁻⁶ seconds. Calculate the orbital speed of the proton. orbital speed = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of radius; allow ecf from (b)(ii)
 > dimensionally correct substitution into v = 2 × π × r / T;
@@ -504,7 +582,10 @@ Diagram 1 shows two identical buzzers connected with springs. post spring A spri
 Explain why buzzer B travels with twice the average speed of buzzer A.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > buzzer B travels twice the distance; ignore quoting distances
 > since given in question
@@ -518,7 +599,10 @@ Explain why buzzer B travels with twice the average speed of buzzer A.
 A student connects the microphone to an oscilloscope to measure the frequency of sound from the two buzzers while the force acts on the arrangement. Explain the difference in the measured frequencies of sound from buzzer A compared to buzzer B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. frequency decreases; allow for either / both
@@ -545,7 +629,10 @@ Diagram 2 shows an oscilloscope trace. The trace represents the sound wave recei
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_8_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > determination of number of squares for one period;
 > correct use of oscilloscope settings; seen anywhere in working
@@ -564,7 +651,10 @@ Diagram 2 shows an oscilloscope trace. The trace represents the sound wave recei
 Calculate the change in wavelength for light from the star in galaxy P. change in wavelength = nm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 (nm);
 
@@ -575,7 +665,10 @@ Calculate the change in wavelength for light from the star in galaxy P. change i
 Galaxy Q is twice as far away from the Earth as galaxy P. Suggest how the speed of galaxy Q relates to the speed of galaxy P.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea the speed of Q is double the speed of P; allow greater speed
 
@@ -586,7 +679,10 @@ Galaxy Q is twice as far away from the Earth as galaxy P. Suggest how the speed 
 Suggest a value for the change in wavelength of light from an identical star in galaxy Q when the light arrives at the Earth. change in wavelength = nm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 20 (nm); allow ecf from (c)(i)
 
@@ -597,7 +693,10 @@ Suggest a value for the change in wavelength of light from an identical star in 
 Explain how comparing the speeds of the two galaxies provides evidence for the Big Bang theory.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. further / faster galaxy (Q) shows greater red shift;

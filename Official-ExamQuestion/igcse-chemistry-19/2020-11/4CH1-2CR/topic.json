@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:34:57Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2020-11 paper=2CR",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2020-11 paper=2CR + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2020-11:4CH1/2CR",
  "source": {
   "qp_sha256": "bc6e12f1d5e6a27a4960a5bdaa58c51ed8b575234c41219d0d0ece8152c6f0c8",
@@ -34,7 +34,7 @@
      "problem_md": "Complete the table by giving the name of each piece of apparatus. Letter Name A B C D",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 A test tube / boiling tube\nGrad\nM2 B evaporating basin ALLOW evaporating\ndish/crystallising dish\nM3 C measuring cylinder\nM4 D (top-pan) balance ALLOW (weighing) scale(s)\nALLOW weighing machine",
+     "solution_md": "**Answer:** A: test tube / boiling tube\nB: evaporating basin\nC: measuring cylinder\nD: (top-pan) balance\n\nA is a test tube or boiling tube, which is a cylindrical container used to hold small amounts of substances during experiments. B is an evaporating basin or dish, which is a wide, shallow container used for evaporating liquids or crystallizing solids. C is a measuring cylinder, which is used to measure the volume of liquids. D is a top-pan balance, which is used to measure the mass of substances.",
      "mark_points": [
       {
        "id": "2020-11-1-a-MP1",
@@ -92,6 +92,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 A test tube / boiling tube\nGrad\nM2 B evaporating basin ALLOW evaporating\ndish/crystallising dish\nM3 C measuring cylinder\nM4 D (top-pan) balance ALLOW (weighing) scale(s)\nALLOW weighing machine",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:1-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -101,7 +123,7 @@
      "problem_md": "Which piece of apparatus can be used to measure the volume of a liquid? A B C D",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C\nComp\nA is incorrect as a test tube cannot measure a\nvolume of liquid\nB is incorrect as an evaporating basin cannot\nmeasure a volume of liquid\nD is incorrect as a balance measures mass not\nvolume",
+     "solution_md": "**Answer:** C\n\nC is the measuring cylinder, which is specifically designed to measure the volume of liquids. A (test tube) cannot measure volume as it doesn't have volume markings. B (evaporating basin) is used for evaporation, not volume measurement. D (balance) measures mass, not volume.",
      "mark_points": [
       {
        "id": "2020-11-1-b-MP1",
@@ -132,6 +154,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C\nComp\nA is incorrect as a test tube cannot measure a\nvolume of liquid\nB is incorrect as an evaporating basin cannot\nmeasure a volume of liquid\nD is incorrect as a balance measures mass not\nvolume",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -172,7 +216,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "A 3\nComp\nB is incorrect as there are not 6 electrons in the outer\nshell of a thallium atom\nC is incorrect as there are not 13 electrons in the\nouter shell of a thallium atom\nD is incorrect as 81 is the total number of electrons\nin a thallium atom not the number in the outer shell",
+     "solution_md": "**Answer: A.**\n\nThallium is in Group 3 of the Periodic Table. The number of electrons in the outer shell of an atom corresponds to its group number. Therefore, an atom of thallium has 3 electrons in its outer shell. Option B is incorrect because there are not 6 electrons in the outer shell of a thallium atom. Option C is incorrect because there are not 13 electrons in the outer shell of a thallium atom. Option D is incorrect because 81 is the total number of electrons in a thallium atom, not just those in the outer shell.",
      "mark_points": [
       {
        "id": "2020-11-2-a-MP1",
@@ -191,6 +235,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A 3\nComp\nB is incorrect as there are not 6 electrons in the outer\nshell of a thallium atom\nC is incorrect as there are not 13 electrons in the\nouter shell of a thallium atom\nD is incorrect as 81 is the total number of electrons\nin a thallium atom not the number in the outer shell",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -200,7 +266,7 @@
      "problem_md": "A thallium ion has a charge of 3+ How many electrons are there in this thallium ion? A 3 B 78 C 81 D 84",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "B 78\nComp\nA is incorrect as there are not 3 electrons in a\nthallium ion\nC is incorrect as 81 is the number of electrons in a\nthallium atom not a thallium ion\nD is incorrect as there are not 84 electrons in a\nthallium ion",
+     "solution_md": "**Answer: B.**\n\nA thallium ion has a charge of 3+, meaning it has lost 3 electrons compared to a neutral atom. The atomic number of thallium is 81, which means a neutral thallium atom has 81 electrons. Therefore, a thallium ion with a 3+ charge has 81 - 3 = 78 electrons. Option A is incorrect because there are not 3 electrons in a thallium ion. Option C is incorrect because 81 is the number of electrons in a thallium atom, not a thallium ion. Option D is incorrect because there are not 84 electrons in a thallium ion.",
      "mark_points": [
       {
        "id": "2020-11-2-b-MP1",
@@ -219,6 +285,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B 78\nComp\nA is incorrect as there are not 3 electrons in a\nthallium ion\nC is incorrect as 81 is the number of electrons in a\nthallium atom not a thallium ion\nD is incorrect as there are not 84 electrons in a\nthallium ion",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -228,7 +316,7 @@
      "problem_md": "Give the number of protons and the number of neutrons in one atom of the thallium-205 isotope. number of protons number of neutrons",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (number of protons) 81 ACCEPT eighty-one\nCl\nM2 (number of neutrons) 124 ACCEPT one hundred and\ntwenty-four",
+     "solution_md": "**Answer: number of protons = 81, number of neutrons = 124.**\n\n*Step 1:* The number of protons in an atom is equal to its atomic number. For thallium, the atomic number is 81, so there are 81 protons.\n\n*Step 2:* The number of neutrons in an atom is calculated by subtracting the atomic number from the mass number. For thallium-205, the mass number is 205, so the number of neutrons is 205 - 81 = 124.",
      "mark_points": [
       {
        "id": "2020-11-2-c-i-MP1",
@@ -252,6 +340,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (number of protons) 81 ACCEPT eighty-one\nCl\nM2 (number of neutrons) 124 ACCEPT one hundred and\ntwenty-four",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:2-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -261,7 +371,7 @@
      "problem_md": "Calculate the relative atomic mass of this sample of thallium. Give your answer to one decimal place. relative atomic mass =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• calculate sum of mass numbers multiplied\nby percentage abundances Exp\n• divide answer by 100\n• give answer to one decimal place\nExample calculation\nM1 (203 x 30.8) + (205 x 69.2) OR 20438.4 ACCEPT 4, 5 or 6 sig fig\nM2 20438.4 ÷ 100 OR 204.384 ACCEPT 5 or 6 sig fig\n(203 x 0.308) + (205 x 0.692)\nOR 204.384 with or without\nworking scores M1 and M2\nM3 204.4 Correct answer to 1 d.p. with\nor without working scores 3",
+     "solution_md": "**Answer: 204.4.**\n\n*Step 1 — weighted sum:* each mass number is multiplied by its percentage abundance: 203 × 30.8 = 6252.4 and 205 × 69.2 = 14186. Adding both: 6252.4 + 14186 = 20438.4.\n\n*Step 2 — divide by 100:* 20438.4 ÷ 100 = 204.384.\n\n*Step 3 — round:* to one decimal place, the relative atomic mass of this thallium sample is 204.4.",
      "mark_points": [
       {
        "id": "2020-11-2-c-ii-MP1",
@@ -290,6 +400,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• calculate sum of mass numbers multiplied\nby percentage abundances Exp\n• divide answer by 100\n• give answer to one decimal place\nExample calculation\nM1 (203 x 30.8) + (205 x 69.2) OR 20438.4 ACCEPT 4, 5 or 6 sig fig\nM2 20438.4 ÷ 100 OR 204.384 ACCEPT 5 or 6 sig fig\n(203 x 0.308) + (205 x 0.692)\nOR 204.384 with or without\nworking scores M1 and M2\nM3 204.4 Correct answer to 1 d.p. with\nor without working scores 3",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:2-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -313,7 +445,7 @@
      "problem_md": "Give a use for bitumen and a use for gasoline. use for bitumen use for gasoline",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (bitumen) (surfacing) roads/(surfacing) roofs ALLOW other suitable\nuses Exp\nM2 (gasoline) petrol / fuel for cars/vehicles ALLOW other suitable\nuses e.g. fuel for\ncooking",
+     "solution_md": "**Answer:** Bitumen: surfacing roads/roofs; Gasoline: petrol/fuel for cars/vehicles.\n\nBitumen is commonly used for surfacing roads and roofs due to its waterproofing and binding properties. Gasoline is primarily used as a fuel for cars and other vehicles, providing the energy needed for internal combustion engines.",
      "mark_points": [
       {
        "id": "2020-11-3-a-i-MP1",
@@ -337,6 +469,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (bitumen) (surfacing) roads/(surfacing) roofs ALLOW other suitable\nuses Exp\nM2 (gasoline) petrol / fuel for cars/vehicles ALLOW other suitable\nuses e.g. fuel for\ncooking",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -346,7 +500,7 @@
      "problem_md": "Explain why bitumen is collected at the bottom of the fractionating column and gasoline is collected near the top of the fractionating column.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points\nExp\nM1 column is cooler near the top than at the bottom ACCEPT column cool\nORA near the top and hot at\nthe bottom\nACCEPT temperature\ndecreases up the\ncolumn ORA\nM2 gasoline has a lower boiling point than bitumen ACCEPT gasoline has a\n(so is collected nearer the top) ORA low boiling point (so is\ncollected near the top)\nand bitumen has a high\nboiling point (so is\ncollected near the\nbottom)",
+     "solution_md": "**Answer:** Bitumen is collected at the bottom because it has a high boiling point; gasoline is collected near the top because it has a lower boiling point.\n\nThe fractionating column is cooler near the top than at the bottom. Substances with higher boiling points require more energy to change state, so they condense and are collected lower down in the column where it's hotter. Bitumen has a high boiling point and is therefore collected at the bottom. Gasoline has a lower boiling point and condenses at higher, cooler levels of the column, so it's collected near the top.",
      "mark_points": [
       {
        "id": "2020-11-3-a-ii-MP1",
@@ -370,6 +524,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points\nExp\nM1 column is cooler near the top than at the bottom ACCEPT column cool\nORA near the top and hot at\nthe bottom\nACCEPT temperature\ndecreases up the\ncolumn ORA\nM2 gasoline has a lower boiling point than bitumen ACCEPT gasoline has a\n(so is collected nearer the top) ORA low boiling point (so is\ncollected near the top)\nand bitumen has a high\nboiling point (so is\ncollected near the\nbottom)",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -379,7 +555,7 @@
      "problem_md": "State the conditions needed for cracking.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 alumina/silica (catalyst) ACCEPT Al₂O₃ / SiO₂\n/aluminium oxide Exp\n/silicon dioxide\n/aluminosilicate(s)\n/zeolite(s)\nM2 600 – 700 (oC) ACCEPT range or any\nvalue within the range\nACCEPT correct\ntemperatures in other\nunits",
+     "solution_md": "**Answer:** Alumina/silica catalyst and 600–700 °C.\n\nThe conditions needed for cracking are a catalyst, typically alumina (Al₂O₃) or silica (SiO₂), and a temperature of 600–700 °C. The catalyst helps to speed up the cracking process, while the high temperature provides the energy needed to break the larger hydrocarbon molecules.",
      "mark_points": [
       {
        "id": "2020-11-3-b-i-MP1",
@@ -403,6 +579,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 alumina/silica (catalyst) ACCEPT Al₂O₃ / SiO₂\n/aluminium oxide Exp\n/silicon dioxide\n/aluminosilicate(s)\n/zeolite(s)\nM2 600 – 700 (oC) ACCEPT range or any\nvalue within the range\nACCEPT correct\ntemperatures in other\nunits",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:3-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -412,7 +610,7 @@
      "problem_md": "Dodecane (C₁₂H₂₆) can be cracked to produce an alkane and two alkenes. Complete the equation by giving the formulae of the two alkenes. . C₁₂H₂₆ → C₇H₁₆ + +",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C₁₂H₂₆ --> C₇H₁₆ + C₂H₄ + C₃H₆ ACCEPT answers in\neither order Exp\nM1 C₂H₄\nM2 C₃H₆",
+     "solution_md": "**Answer:** C₂H₄ and C₃H₆.\n\nTo balance the equation C₁₂H₂₆ → C₇H₁₆ + ?, we need to account for the remaining carbon and hydrogen atoms. After accounting for the C₇H₁₆, we have 5 carbon atoms and 10 hydrogen atoms left. These can form C₂H₄ (ethene) and C₃H₆ (propene), which are both alkenes as required. The balanced equation is C₁₂H₂₆ → C₇H₁₆ + C₂H₄ + C₃H₆.",
      "mark_points": [
       {
        "id": "2020-11-3-b-ii-MP1",
@@ -436,6 +634,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C₁₂H₂₆ --> C₇H₁₆ + C₂H₄ + C₃H₆ ACCEPT answers in\neither order Exp\nM1 C₂H₄\nM2 C₃H₆",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:3-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -462,7 +682,7 @@
      "problem_md": "When a teacher drops a small piece of sodium into a trough of cold water, she observes bubbles of gas. Give two other observations that would be made when sodium reacts with cold water. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two of the following observations.\nExp\nM1 (sodium) floats/moves on surface (of water)\nM2 (sodium) melts/forms a ball\nM3 (sodium) gets smaller/disappears ALLOW dissolves\nM4 (sodium forms) white trail IGNORE references to\nflame/heat released\n/temperature increases\nIGNORE fizzing\n/effervescence",
+     "solution_md": "**Answer: The sodium melts into a ball and moves on the surface of the water.**\n\nWhen sodium reacts with cold water, two other observations besides the bubbles of gas would be that the sodium melts into a ball and moves on the surface of the water. This happens because the reaction produces enough heat to melt the sodium metal, and the hydrogen gas produced causes the molten sodium to move around on the water surface. Other possible observations include the sodium getting smaller as it reacts and forming a white trail of sodium hydroxide solution.",
      "mark_points": [
       {
        "id": "2020-11-4-a-MP1",
@@ -481,6 +701,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two of the following observations.\nExp\nM1 (sodium) floats/moves on surface (of water)\nM2 (sodium) melts/forms a ball\nM3 (sodium) gets smaller/disappears ALLOW dissolves\nM4 (sodium forms) white trail IGNORE references to\nflame/heat released\n/temperature increases\nIGNORE fizzing\n/effervescence",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -490,7 +732,7 @@
      "problem_md": "Give a chemical equation for this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2Li + F₂ → 2LiF ALLOW multiples or\nfractions Exp\nIGNORE state symbols\neven if incorrect",
+     "solution_md": "**Answer: 2Li + F₂ → 2LiF**\n\nThe chemical equation for the reaction between lithium and fluorine to form lithium fluoride is 2Li + F₂ → 2LiF. This shows that two atoms of lithium react with one molecule of fluorine gas to produce two formula units of lithium fluoride.",
      "mark_points": [
       {
        "id": "2020-11-4-b-i-MP1",
@@ -509,6 +751,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2Li + F₂ → 2LiF ALLOW multiples or\nfractions Exp\nIGNORE state symbols\neven if incorrect",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -518,7 +782,7 @@
      "problem_md": "Give a test to show that lithium fluoride contains lithium ions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 flame test ALLOW description of\nflame test Exp\nM2 red (flame) ALLOW crimson /scarlet\nREJECT orange-red/\nbrick red",
+     "solution_md": "**Answer: Flame test**\n\nTo test for lithium ions, perform a flame test. When lithium compounds are heated in a Bunsen flame, they produce a characteristic red color (which may also be described as crimson or scarlet). This distinctive red flame color confirms the presence of lithium ions.",
      "mark_points": [
       {
        "id": "2020-11-4-b-ii-MP1",
@@ -542,6 +806,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 flame test ALLOW description of\nflame test Exp\nM2 red (flame) ALLOW crimson /scarlet\nREJECT orange-red/\nbrick red",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -551,7 +837,7 @@
      "problem_md": "Draw diagrams to show the arrangement of the electrons in a lithium ion and in a fluoride ion. Include the charge on each ion. lithium ion fluoride ion",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 correct electron arrangement of lithium ion ACCEPT any\ncombination of dots and Exp\ncrosses\nIGNORE empty second\nshell\nM2 correct electron arrangement of fluoride ion\nInner electron shell\nrequired to score M2\nM3 correct charges on both ions (with or without M3 not dep on M1 and\nbrackets) M2 correct",
+     "solution_md": "**Answer:**\n\nFor the lithium ion: [Li⁺] with two electrons in the first shell (represented as •• or XX around the Li⁺ symbol)\n\nFor the fluoride ion: [F⁻] with two electrons in the first shell and eight electrons in the second shell (represented as •• around the F⁻ symbol for the first shell and •••••• around the F⁻ symbol for the second shell)\n\nThe lithium ion has lost one electron to achieve a stable configuration, so it has a charge of +1. The fluoride ion has gained one electron to achieve a stable configuration, so it has a charge of -1.",
      "mark_points": [
       {
        "id": "2020-11-4-b-iii-MP1",
@@ -580,6 +866,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 correct electron arrangement of lithium ion ACCEPT any\ncombination of dots and Exp\ncrosses\nIGNORE empty second\nshell\nM2 correct electron arrangement of fluoride ion\nInner electron shell\nrequired to score M2\nM3 correct charges on both ions (with or without M3 not dep on M1 and\nbrackets) M2 correct",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:4-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -589,7 +897,7 @@
      "problem_md": "The table shows the electronic configurations of sodium and potassium. Element Electronic configuration sodium 2.8.1 potassium 2.8.8.1 Explain, in terms of their electronic configurations, why potassium is more reactive than sodium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links three of the following four\npoints Exp\nM1 the outer electron is further from the nucleus in ALLOW potassium\npotassium / potassium has more shells/ potassium atom is bigger than a\nhas larger atomic radius ORA sodium atom\nM2 there is more shielding (by the inner shells) in\npotassium ORA\nM3 there is less attraction between the outer electron\nand the nucleus in potassium ORA\nM4 (so outer) electron (in potassium) more easily lost outer electron needs to\nORA be mentioned at least\nonce in the answer for\nfull marks\nMax 2 if no mention of\nouter electron in the",
+     "solution_md": "**Answer:** Potassium is more reactive than sodium because its outer electron is further from the nucleus and experiences more shielding from inner electron shells, resulting in less attraction to the nucleus and making it more easily lost.**\n\nPotassium has the electronic configuration 2.8.8.1 while sodium has 2.8.1. This means potassium has more electron shells than sodium, making its atomic radius larger. The outer electron in potassium is therefore further from the nucleus and experiences more shielding from the inner electron shells. This reduced attraction between the outer electron and the nucleus means the electron is more easily lost in potassium, making it more reactive than sodium.",
      "mark_points": [
       {
        "id": "2020-11-4-c-MP1",
@@ -620,6 +928,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links three of the following four\npoints Exp\nM1 the outer electron is further from the nucleus in ALLOW potassium\npotassium / potassium has more shells/ potassium atom is bigger than a\nhas larger atomic radius ORA sodium atom\nM2 there is more shielding (by the inner shells) in\npotassium ORA\nM3 there is less attraction between the outer electron\nand the nucleus in potassium ORA\nM4 (so outer) electron (in potassium) more easily lost outer electron needs to\nORA be mentioned at least\nonce in the answer for\nfull marks\nMax 2 if no mention of\nouter electron in the",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:4-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -643,7 +973,7 @@
      "problem_md": "Draw a labelled diagram to represent the structure and bonding in a metal.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A labelled diagram showing\nExp\nM1 at least three rows of at least three cations/atoms in\na regular arrangement\nM2 surrounded by (delocalised) electrons\nExample of diagram\nMax 1 if no labels\nMinimum requirement\nfor 2 marks is + signs on\natoms and electrons\nlabelled or shown as e−",
+     "solution_md": "**Answer:** A diagram showing a regular arrangement of positive metal ions (cations) surrounded by delocalized electrons.\n\n*Step 1:* Draw at least three rows of at least three metal ions arranged in a regular pattern. These should be represented as positive ions (with + signs).\n\n*Step 2:* Show delocalized electrons surrounding the ions. These electrons should be labeled as e− or shown as a 'sea' of electrons around the ions.\n\nThe diagram should clearly show the metallic structure with positive ions in a regular lattice and delocalized electrons moving freely between them.",
      "mark_points": [
       {
        "id": "2020-11-5-a-i-MP1",
@@ -667,6 +997,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A labelled diagram showing\nExp\nM1 at least three rows of at least three cations/atoms in\na regular arrangement\nM2 surrounded by (delocalised) electrons\nExample of diagram\nMax 1 if no labels\nMinimum requirement\nfor 2 marks is + signs on\natoms and electrons\nlabelled or shown as e−",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:5-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -676,7 +1028,7 @@
      "problem_md": "Explain why a metal conducts electricity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points\nExp\nM1 delocalised electrons IGNORE free\nelectrons/ sea of\nelectrons\nM2 flow/are mobile/move/are free to move M2 dep on mention of\nelectrons\nAny mention of\nions/atoms moving\nscores 0",
+     "solution_md": "**Answer:** Metals conduct electricity because they have delocalized electrons that are free to move.\n\n*Step 1:* Explain that metals have a structure containing delocalized electrons (not free electrons or a sea of electrons).\n\n*Step 2:* Explain that these delocalized electrons can flow through the metal structure when an electric field is applied, allowing the metal to conduct electricity.\n\nThe movement of these delocalized electrons is what enables electrical conduction in metals.",
      "mark_points": [
       {
        "id": "2020-11-5-a-ii-MP1",
@@ -700,6 +1052,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points\nExp\nM1 delocalised electrons IGNORE free\nelectrons/ sea of\nelectrons\nM2 flow/are mobile/move/are free to move M2 dep on mention of\nelectrons\nAny mention of\nions/atoms moving\nscores 0",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:5-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -709,7 +1083,7 @@
      "problem_md": "Aluminium is used to make cans for drinks. Give two properties of aluminium that make it suitable for this use. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two of the following properties\nExp\nM1 low density ALLOW lightweight\nIGNORE light\nIGNORE less dense\nM2 does not react with drink ALLOW does not\ncorrode/non-toxic\nIGNORE does not rust\nM3 malleable ALLOW easy to bend/\neasy to shape\nIGNORE references to\ncost\nIGNORE can be\nrecycled\nIGNORE any irrelevant\nproperties e.g. high\nmelting/boiling point/\ngood conductor/ductile",
+     "solution_md": "**Answer:** Two properties of aluminium that make it suitable for making drink cans are: 1) low density (lightweight) and 2) malleable (easy to shape).\n\n*Step 1:* Identify that aluminium has low density, making it lightweight and convenient for carrying drink cans.\n\n*Step 2:* Identify that aluminium is malleable, meaning it can be easily shaped into the form of a can without breaking.\n\nThese properties make aluminium ideal for drink cans as they are easy to transport and can be manufactured into the required shape efficiently.",
      "mark_points": [
       {
        "id": "2020-11-5-b-MP1",
@@ -728,6 +1102,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two of the following properties\nExp\nM1 low density ALLOW lightweight\nIGNORE light\nIGNORE less dense\nM2 does not react with drink ALLOW does not\ncorrode/non-toxic\nIGNORE does not rust\nM3 malleable ALLOW easy to bend/\neasy to shape\nIGNORE references to\ncost\nIGNORE can be\nrecycled\nIGNORE any irrelevant\nproperties e.g. high\nmelting/boiling point/\ngood conductor/ductile",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:5-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -737,7 +1133,7 @@
      "problem_md": "State why aluminium cannot be extracted by heating aluminium oxide with carbon.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "aluminium/it is more reactive/higher in the reactivity ALLOW aluminium is\nseries than carbon ORA too reactive/too high in Grad\nthe reactivity series",
+     "solution_md": "**Answer:** Aluminium cannot be extracted by heating aluminium oxide with carbon because aluminium is more reactive than carbon (or it is higher in the reactivity series).\n\n*Step 1:* State that aluminium is more reactive than carbon.\n\n*Step 2:* Explain that because aluminium is higher in the reactivity series than carbon, carbon cannot displace aluminium from its oxide through heating.",
      "mark_points": [
       {
        "id": "2020-11-5-c-i-MP1",
@@ -756,6 +1152,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "aluminium/it is more reactive/higher in the reactivity ALLOW aluminium is\nseries than carbon ORA too reactive/too high in Grad\nthe reactivity series",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -765,7 +1183,7 @@
      "problem_md": "Aluminium is produced at the negative electrode. The ionic half-equation for the reaction is Al³⁺ + 3e− → Al State why this is a reduction reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "electrons are gained (by aluminium ion/Al³⁺) ACCEPT oxidation state\nof aluminium/Al is Exp\ndecreased/ changes\nfrom +3 to 0\nREJECT aluminium/Al\ngains electrons\nIGNORE references to\nloss of oxygen",
+     "solution_md": "**Answer:** This is a reduction reaction because electrons are gained by the aluminium ion (Al³⁺), and the oxidation state of aluminium decreases from +3 to 0.\n\n*Step 1:* Explain that electrons are gained by the aluminium ion.\n\n*Step 2:* Explain that the oxidation state of aluminium decreases from +3 in Al³⁺ to 0 in Al, which is characteristic of a reduction reaction.",
      "mark_points": [
       {
        "id": "2020-11-5-c-ii-MP1",
@@ -784,6 +1202,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "electrons are gained (by aluminium ion/Al³⁺) ACCEPT oxidation state\nof aluminium/Al is Exp\ndecreased/ changes\nfrom +3 to 0\nREJECT aluminium/Al\ngains electrons\nIGNORE references to\nloss of oxygen",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -793,7 +1233,7 @@
      "problem_md": "Complete the ionic half-equation for the reaction at the positive electrode O²⁻ → +",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2O²⁻ → O₂ + 4e(−) ACCEPT multiples and\nfractions Exp\nM1 correct formulae of products\nM2 balancing of correct formulae M2 dep on M1",
+     "solution_md": "**Answer:** 2O²⁻ → O₂ + 4e⁻\n\n*Step 1:* Write the correct formula for the oxygen product: O₂.\n\n*Step 2:* Balance the equation by showing that two oxide ions (2O²⁻) produce one oxygen molecule (O₂) and release four electrons (4e⁻).",
      "mark_points": [
       {
        "id": "2020-11-5-c-iii-MP1",
@@ -817,6 +1257,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2O²⁻ → O₂ + 4e(−) ACCEPT multiples and\nfractions Exp\nM1 correct formulae of products\nM2 balancing of correct formulae M2 dep on M1",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:5-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -840,7 +1302,7 @@
      "problem_md": "Name a suitable piece of apparatus that the student should use to measure 25.0 cm³ of sodium hydroxide solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "pipette\nCl",
+     "solution_md": "**Answer: pipette.**\n\nA pipette should be used to measure 25.0 cm³ of sodium hydroxide solution because it provides accurate volume measurement, which is essential for titration experiments. A pipette allows for precise delivery of a specific volume, ensuring the reliability of the titration results.",
      "mark_points": [
       {
        "id": "2020-11-6-a-MP1",
@@ -859,6 +1321,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "pipette\nCl",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:6-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -868,7 +1352,7 @@
      "problem_md": "Give the colour of the phenolphthalein indicator in sodium hydroxide solution and in hydrochloric acid. colour in sodium hydroxide solution colour in hydrochloric acid",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (colour in NaOH) pink ACCEPT magenta\nGrad\nALLOW red\nM2 (colour in HCl) colourless/no colour IGNORE clear\n1 mark for two correct\ncolours in the wrong\norder",
+     "solution_md": "**Answer: colour in sodium hydroxide solution: pink; colour in hydrochloric acid: colourless.**\n\nPhenolphthalein indicator is pink in sodium hydroxide solution because sodium hydroxide is alkaline. In hydrochloric acid, which is acidic, the phenolphthalein indicator becomes colorless. This distinct color change helps identify the endpoint of the titration.",
      "mark_points": [
       {
        "id": "2020-11-6-b-i-MP1",
@@ -892,6 +1376,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (colour in NaOH) pink ACCEPT magenta\nGrad\nALLOW red\nM2 (colour in HCl) colourless/no colour IGNORE clear\n1 mark for two correct\ncolours in the wrong\norder",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:6-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -901,7 +1407,7 @@
      "problem_md": "Suggest why universal indicator is never used in a titration.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "There is no clear (colour change at the) end point/ ALLOW it has a range\ndifficult to determine which shade of green is pH 7 of colours Exp\nOWTTE",
+     "solution_md": "**Answer: There is no clear color change at the endpoint.**\n\nUniversal indicator is never used in a titration because it has a wide range of colors across different pH values, making it difficult to determine the exact endpoint. Unlike phenolphthalein, which has a clear color change from pink to colorless at the endpoint, universal indicator changes gradually through many colors, making it impossible to identify a precise neutralization point.",
      "mark_points": [
       {
        "id": "2020-11-6-b-ii-MP1",
@@ -920,6 +1426,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "There is no clear (colour change at the) end point/ ALLOW it has a range\ndifficult to determine which shade of green is pH 7 of colours Exp\nOWTTE",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:6-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -929,7 +1457,7 @@
      "problem_md": "Describe what the student should do next to prepare a pure solution of sodium chloride.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that makes reference to the following\ntwo points Exp\nM1 add 21.5 cm³ of hydrochloric acid\nM2 to 25 cm³ of sodium hydroxide solution\n0 marks if mention of\nadding indicator\nALLOW repeat the titration\nwithout indicator for 1 mark\nALLOW the following\nalternative method\nM1 add activated charcoal\n(to absorb the indicator)\nM2 filter (to remove the\nactivated charcoal and\nindicator)\nM2 dep on M1",
+     "solution_md": "**Answer: Add 21.5 cm³ of hydrochloric acid to 25 cm³ of sodium hydroxide solution.**\n\nTo prepare a pure solution of sodium chloride, the student should add the exact volume of hydrochloric acid determined from the titration (21.5 cm³) to the sodium hydroxide solution. This ensures complete neutralization without excess acid or base, resulting in a solution containing only sodium chloride and water (and the indicator).",
      "mark_points": [
       {
        "id": "2020-11-6-c-i-MP1",
@@ -953,6 +1481,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that makes reference to the following\ntwo points Exp\nM1 add 21.5 cm³ of hydrochloric acid\nM2 to 25 cm³ of sodium hydroxide solution\n0 marks if mention of\nadding indicator\nALLOW repeat the titration\nwithout indicator for 1 mark\nALLOW the following\nalternative method\nM1 add activated charcoal\n(to absorb the indicator)\nM2 filter (to remove the\nactivated charcoal and\nindicator)\nM2 dep on M1",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:6-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -962,7 +1512,7 @@
      "problem_md": "Describe how the student could obtain dry crystals of sodium chloride from the pure sodium chloride solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that makes reference to the following Max 1 mark if solution\nfour points evaporated to dryness Exp\nM1 heat the solution to evaporate some of the water/ If solution left to partially\nto form a saturated solution/ to crystallisation point evaporate without heating\nonly M3 and M4 can be\nawarded\nM2 leave the solution to cool /leave the solution for\n(more) crystals to form\nM3 filter off the crystals\nIGNORE references to\nwashing\nM4 suitable method of drying the crystals e.g. dry between filter\npapers/dry in a warm oven/\nleave to dry\nREJECT hot oven or direct\nheating with Bunsen burner\nNo M4 if crystals are\nwashed after drying",
+     "solution_md": "**Answer:**\n\n*Step 1:* Heat the solution to evaporate some of the water, forming a saturated solution.\n*Step 2:* Leave the solution to cool, allowing sodium chloride crystals to form.\n*Step 3:* Filter off the crystals using filter paper.\n*Step 4:* Dry the crystals by placing them between filter papers or in a warm oven (not a hot oven or with direct heating from a Bunsen burner).",
      "mark_points": [
       {
        "id": "2020-11-6-c-ii-MP1",
@@ -996,6 +1546,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that makes reference to the following Max 1 mark if solution\nfour points evaporated to dryness Exp\nM1 heat the solution to evaporate some of the water/ If solution left to partially\nto form a saturated solution/ to crystallisation point evaporate without heating\nonly M3 and M4 can be\nawarded\nM2 leave the solution to cool /leave the solution for\n(more) crystals to form\nM3 filter off the crystals\nIGNORE references to\nwashing\nM4 suitable method of drying the crystals e.g. dry between filter\npapers/dry in a warm oven/\nleave to dry\nREJECT hot oven or direct\nheating with Bunsen burner\nNo M4 if crystals are\nwashed after drying",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:6-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1005,7 +1577,7 @@
      "problem_md": "The student needs 21.50 cm³ of hydrochloric acid to neutralise 25.0 cm³ of sodium hydroxide solution of concentration 0.800 mol/dm³. The equation for the reaction is NaOH + HCl → NaCl + H₂O Calculate the concentration, in mol/dm³, of the hydrochloric acid. concentration = mol/dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• calculate the amount, in moles, of NaOH correct answer without\n• divide amount in moles by volume in dm³ working scores 3 marks Exp\n• evaluation to obtain correct answer\nExample calculation\nM1 n(NaOH) = 0.0250 x 0.800 or 0.02(00)\nM2 conc = (0.02 ÷ 0.0215) answer to M1 ÷ 0.0215\nM3 0.930 ALLOW any number of sig\nfig except 1\nALLOW ecf on M2",
+     "solution_md": "**Answer: 0.930 mol/dm³.**\n\n*Step 1:* Calculate the amount, in moles, of NaOH:\nn(NaOH) = concentration × volume = 0.800 mol/dm³ × 0.0250 dm³ = 0.0200 mol\n\n*Step 2:* Use the stoichiometry of the reaction (NaOH + HCl → NaCl + H₂O) to determine that 0.0200 mol of NaOH reacts with 0.0200 mol of HCl.\n\n*Step 3:* Calculate the concentration of HCl:\nconcentration = amount ÷ volume = 0.0200 mol ÷ 0.0215 dm³ = 0.930 mol/dm³",
      "mark_points": [
       {
        "id": "2020-11-6-d-MP1",
@@ -1035,6 +1607,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• calculate the amount, in moles, of NaOH correct answer without\n• divide amount in moles by volume in dm³ working scores 3 marks Exp\n• evaluation to obtain correct answer\nExample calculation\nM1 n(NaOH) = 0.0250 x 0.800 or 0.02(00)\nM2 conc = (0.02 ÷ 0.0215) answer to M1 ÷ 0.0215\nM3 0.930 ALLOW any number of sig\nfig except 1\nALLOW ecf on M2",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:6-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1058,7 +1652,7 @@
      "problem_md": "Name one other reactant needed for this reaction to occur.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "sulfuric acid IGNORE references to\nconcentration Grad\nALLOW H₂SO₄\nREJECT sulfurous acid",
+     "solution_md": "**Answer: sulfuric acid (H₂SO₄).**\n\nEthanol is heated with potassium dichromate(VI) to oxidise it to ethanoic acid, and the dichromate oxidising agent is used together with dilute sulfuric acid, which supplies the acidic conditions that this oxidation needs. The acid is part of the oxidising mixture — without it the dichromate does not do its job on the ethanol.",
      "mark_points": [
       {
        "id": "2020-11-7-a-i-MP1",
@@ -1077,6 +1671,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "sulfuric acid IGNORE references to\nconcentration Grad\nALLOW H₂SO₄\nREJECT sulfurous acid",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:7-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1107,7 +1723,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "D orange to green\nComp\nA is incorrect as the solution is not colourless at the\nstart of the reaction\nB is incorrect as the solution is not green at the start\nor orange at the end of the reaction\nC is incorrect as the solution is not colourless at the\nend of the reaction",
+     "solution_md": "**Answer: D.**\n\nPotassium dichromate(VI) is an orange compound in its oxidized form. When it oxidizes ethanol, it is reduced to chromium(III) ions, which are green. Therefore, the solution changes from orange to green during the reaction. Option A is incorrect because the solution is not colorless at the start of the reaction. Option B is incorrect because the solution is not green at the start or orange at the end. Option C is incorrect because the solution is not colorless at the end of the reaction.",
      "mark_points": [
       {
        "id": "2020-11-7-a-ii-MP1",
@@ -1126,6 +1742,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "D orange to green\nComp\nA is incorrect as the solution is not colourless at the\nstart of the reaction\nB is incorrect as the solution is not green at the start\nor orange at the end of the reaction\nC is incorrect as the solution is not colourless at the\nend of the reaction",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:7-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1135,7 +1773,7 @@
      "problem_md": "Use values from the table to calculate the energy needed to break all the bonds in the reactants. energy needed kJ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• show the expression for the sum of the bond correct answer without\nenergies for the breaking of bonds working scores 2 Exp\n• evaluation to give answer in kJ\nExample calculation\nM1 ∑ C-C + 5C-H + C-O + O-H + 3O=O\nOR ∑ 346 + (5 x 412) + 358 + 463 + (3 x 496)\nM2 4715 (kJ) - 1 mark for each error",
+     "solution_md": "**Answer: 4715 kJ of energy is needed.**\n\n*Step 1 — count the bonds broken in the reactants:* the equation C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O shows the reactant side holds 1 C−C, 5 C−H, 1 C−O, 1 O−H and 3 O=O bonds.\n\n*Step 2 — add up the bond energies:* energy needed = 346 + 5 × 412 + 358 + 463 + 3 × 496 = 4715 kJ.\n\nBreaking all of those bonds costs 4715 kJ of energy.",
      "mark_points": [
       {
        "id": "2020-11-7-b-i-MP1",
@@ -1173,6 +1811,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• show the expression for the sum of the bond correct answer without\nenergies for the breaking of bonds working scores 2 Exp\n• evaluation to give answer in kJ\nExample calculation\nM1 ∑ C-C + 5C-H + C-O + O-H + 3O=O\nOR ∑ 346 + (5 x 412) + 358 + 463 + (3 x 496)\nM2 4715 (kJ) - 1 mark for each error",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:7-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1182,7 +1842,7 @@
      "problem_md": "Use values from the table to calculate the energy released when all the bonds in the products are formed. energy released kJ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• show the expression for the sum of the bond correct answer without\nenergies for the forming of bonds working scores 2 Exp\n• evaluation to give answer in kJ\nExample calculation\nM1 ∑ 4C=O + 6O-H\nOR ∑ (4 x 743) + (6 x 463)\nM2 5750 (kJ) - 1 mark for each error\nIGNORE any signs in (i)\nand (ii)",
+     "solution_md": "**Answer: 5750 kJ of energy is released.**\n\n*Step 1 — count the bonds formed in the products:* the 2 CO₂ molecules contain 4 C=O bonds and the 3 H₂O molecules contain 6 O−H bonds.\n\n*Step 2 — add up the bond energies:* 4 × 743 = 2972 and 6 × 463 = 2778, so energy released = 2972 + 2778 = 5750 kJ.\n\nForming all the product bonds gives out 5750 kJ.",
      "mark_points": [
       {
        "id": "2020-11-7-b-ii-MP1",
@@ -1220,6 +1880,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• show the expression for the sum of the bond correct answer without\nenergies for the forming of bonds working scores 2 Exp\n• evaluation to give answer in kJ\nExample calculation\nM1 ∑ 4C=O + 6O-H\nOR ∑ (4 x 743) + (6 x 463)\nM2 5750 (kJ) - 1 mark for each error\nIGNORE any signs in (i)\nand (ii)",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:7-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1229,7 +1911,7 @@
      "problem_md": "Calculate the molar enthalpy change (ΔH) in kJ/mol, for the complete combustion of ethanol. Include a sign in your answer. ΔH = kJ/mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(4715 – 5750 =) – 1035 (kJ/mol) minus sign must be\nincluded Exp\nACCEPT – 1040\n(kJ/mol)\nALLOW ecf on answers\nto (i) and (ii)\nIf answers to (i) and (ii)\nare reversed allow max\n3 and ecf on (iii)",
+     "solution_md": "**Answer: –1035 kJ/mol.**\n\nThe molar enthalpy change (ΔH) is calculated as the difference between the energy required to break bonds in the reactants and the energy released when bonds are formed in the products:\nΔH = energy needed to break bonds – energy released when bonds are formed\nΔH = 4715 kJ – 5750 kJ = –1035 kJ/mol\nThe negative sign indicates that the reaction is exothermic, releasing energy to the surroundings.",
      "mark_points": [
       {
        "id": "2020-11-7-b-iii-MP1",
@@ -1248,6 +1930,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(4715 – 5750 =) – 1035 (kJ/mol) minus sign must be\nincluded Exp\nACCEPT – 1040\n(kJ/mol)\nALLOW ecf on answers\nto (i) and (ii)\nIf answers to (i) and (ii)\nare reversed allow max\n3 and ecf on (iii)",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:7-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1257,7 +1961,7 @@
      "problem_md": "Give the name of the ester that forms.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ethyl methanoate ALLOW ethyl formate\nGrad\nALLOW words written\nwithout gap",
+     "solution_md": "**Answer: ethyl methanoate.**\n\nWhen ethanol reacts with methanoic acid in an esterification reaction, the ester formed is named by combining the alkyl group from the alcohol (ethyl) with the name of the acid with the -ic acid ending replaced by -ate (methanoate). The resulting ester is ethyl methanoate (also known as ethyl formate).",
      "mark_points": [
       {
        "id": "2020-11-7-c-i-MP1",
@@ -1276,6 +1980,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ethyl methanoate ALLOW ethyl formate\nGrad\nALLOW words written\nwithout gap",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:7-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1285,7 +2011,7 @@
      "problem_md": "Draw the displayed formula for this ester.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 ester linkage\nExp\nO\n− C − O−\nM2 rest of molecule correct\nM2 dep on M1",
+     "solution_md": "**Answer: draw ethyl methanoate with every covalent bond shown: H−C(=O)−O−CH₂−CH₃.**\n\n*The ester linkage:* the carbon of the methanoate group is joined by a double bond C=O to one oxygen and by a single bond to the bridging oxygen — the O−C−O ester linkage sits in the middle of the molecule.\n\n*The rest of the molecule:* the linkage carbon also carries a single H; the bridging O bonds to the CH₂ of the ethyl group, and the ethyl chain ends in CH₃, with each of the five hydrogens drawn on its own C−H bond.",
      "mark_points": [
       {
        "id": "2020-11-7-c-ii-MP1",
@@ -1309,6 +2035,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 ester linkage\nExp\nO\n− C − O−\nM2 rest of molecule correct\nM2 dep on M1",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:7-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1318,7 +2066,7 @@
      "problem_md": "When this reaction takes place in a sealed container, the reaction can reach dynamic equilibrium. Give two characteristics of a reaction at dynamic equilibrium. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 forward and reverse reactions occur at the same\nrate OWTTE Exp\nM2 concentrations of reactants and products remain\nconstant",
+     "solution_md": "**Answer: 1. forward and reverse reactions occur at the same rate. 2. concentrations of reactants and products remain constant.**\n\nAt dynamic equilibrium, two key characteristics are present. First, the forward and reverse reactions occur at exactly the same rate, meaning there is no net change in the amounts of reactants and products. Second, the concentrations of all reactants and products remain constant over time, although the reactions continue to occur at the molecular level.",
      "mark_points": [
       {
        "id": "2020-11-7-c-iii-MP1",
@@ -1342,6 +2090,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 forward and reverse reactions occur at the same\nrate OWTTE Exp\nM2 concentrations of reactants and products remain\nconstant",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:7-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1351,7 +2121,7 @@
      "problem_md": "Methanoic acid reacts with sodium carbonate to form sodium methanoate, carbon dioxide and water. The equation for the reaction is 2HCOOH + Na₂CO₃ → 2HCOONa + CO₂ + H₂O Calculate the volume, in cm³, of carbon dioxide gas produced when 2.3 g of methanoic acid reacts completely with sodium carbonate. [Mr of HCOOH = 46] [molar volume of carbon dioxide at rtp = 24 dm³] volume of carbon dioxide = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• calculate amount in moles of HCOOH correct answer without\n• use equation to find amount in moles of CO₂ working scores 4 Exp\n• multiply amount in moles of CO₂ by molar\nvolume\n• evaluation of answer in cm³\nExample calculation\nM1 n(HCOOH) = 2.3 ÷ 46 or 0.05(0)\nM2 n(CO₂) = 0.05(0) ÷ 2 or 0.025\nM3 (volume of CO₂) = 0.025 x 24 or 0.025 x 24000 No ecf from M1 and M2\nif mass or Mr multiplied\nby 24 /24000\nM4 600 (cm³) ALLOW ecf from M3\n0.6, 1200 and 2400\nscore 3\n1.2 and 2.4 score 2",
+     "solution_md": "**Answer: 600 cm³ of carbon dioxide.**\n\n*Step 1 — amount of methanoic acid:* n(HCOOH) = 2.3 ÷ 46 = 0.05 mol.\n\n*Step 2 — amount of CO₂:* the equation 2HCOOH + Na₂CO₃ → 2HCOONa + CO₂ + H₂O turns 2 mol of acid into 1 mol of carbon dioxide, so n(CO₂) = 0.05 ÷ 2 = 0.025 mol.\n\n*Step 3 — volume:* molar volume in cm³ is 24 000, so volume = 0.025 × 24 000 = 600 cm³ of carbon dioxide.",
      "mark_points": [
       {
        "id": "2020-11-7-d-MP1",
@@ -1386,6 +2156,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• calculate amount in moles of HCOOH correct answer without\n• use equation to find amount in moles of CO₂ working scores 4 Exp\n• multiply amount in moles of CO₂ by molar\nvolume\n• evaluation of answer in cm³\nExample calculation\nM1 n(HCOOH) = 2.3 ÷ 46 or 0.05(0)\nM2 n(CO₂) = 0.05(0) ÷ 2 or 0.025\nM3 (volume of CO₂) = 0.025 x 24 or 0.025 x 24000 No ecf from M1 and M2\nif mass or Mr multiplied\nby 24 /24000\nM4 600 (cm³) ALLOW ecf from M3\n0.6, 1200 and 2400\nscore 3\n1.2 and 2.4 score 2",
+      "source_reference": "MS of record for 2020-11/2CR (sha256 ad6985fbc6e463d0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2CR QP (extracted part of record)",
+       "2020-11/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2CR:7-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

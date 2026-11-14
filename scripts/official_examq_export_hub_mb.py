@@ -287,9 +287,23 @@ def export_series(series, paper, topic, stem_ledger, enrich, synced=None):
                     problem_md = stem_md + "\n\n" + (("\n\n".join(stem_figs_md) + "\n\n") if stem_figs_md else "") + problem_md
                 if figures_md:
                     problem_md += "\n\n" + "\n\n".join(figures_md)
+            # T-OEQ-SOLUTION-CONTRACT-1 (SOLUTION-CONTRACT.md §3): the serving
+            # precedence law for the maths-B plane. Contract corpora (schema
+            # >= 0.3, solution_status of record) serve the authored teaching
+            # solution or honest null — the MS-derived fallback is removed
+            # (marking material never poses as teaching). Legacy 0.2 corpora
+            # keep the MS-derived serving state until the lane's authored
+            # waves land (their bundle sync is the v2 follow-up wave).
+            _sc_status = p.get("solution_status")
             sol = p.get("solution_md") or None
             if sol and not sync_solution:
                 sol = strip_furniture(sol) or None
+            if _sc_status is not None:
+                sol = sol if _sc_status == "authored_verified" else None
+                if _sc_status == "authored_verified" and not sol:
+                    raise ExportGateError(
+                        f"solution contract: {series}/{paper} {p.get('part_number')} claims "
+                        f"authored_verified but carries no solution_md (G7 provenance law)")
             e_entry = (enrich or {}).get(f"{series}-{paper}:{part_slug(p['part_number'])}")
             if e_entry and e_entry.get("review") == "authored-r0" and e_entry.get("solutionMd"):
                 raise ExportGateError(
@@ -319,6 +333,9 @@ def export_series(series, paper, topic, stem_ledger, enrich, synced=None):
                 "specPointCodes": list(p.get("spec_point_codes") or []),
                 "problemMd": problem_md,
                 "solutionMd": sol,
+                # T-OEQ-SOLUTION-CONTRACT-1: the serving state of record rides
+                # with the bundle (additive; G9 checks it).
+                "solutionStatus": p.get("solution_status") or None,
                 "markPoints": mp,
                 "assets": assets_out,
                 "answerStatus": p.get("answer_status"),

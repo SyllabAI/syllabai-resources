@@ -1,6 +1,6 @@
 # 4PH1/1PR — 2019-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2019-06:4PH1/1PR` · qp sha256 `20249e07f7fc38e8…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2019-06:4PH1/1PR` · qp sha256 `20249e07f7fc38e8…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (10 marks)
 
@@ -15,7 +15,10 @@ Add a labelled arrow to the diagram to show the type of force from the star acti
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > arrow originating at object A and directed towards
 > the star by eye;
@@ -36,7 +39,10 @@ What is object A?
 - **(D)** a planet  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D - (a planet);
 > A is incorrect because comets have comets have elliptical orbits
@@ -55,7 +61,10 @@ What is object B?
 - **(D)** a planet
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A - (a comet);
 > B is incorrect because galaxies do not orbit anything
@@ -69,7 +78,10 @@ What is object B?
 State the name given to a large collection of billions of stars.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > galaxy; allow named galaxy
 > e.g. Andromeda, Milky
@@ -85,7 +97,10 @@ Physicists classify stars according to their colour. Each group of stars of simi
 ![table — official paper figure (qp.pdf p.5)](assets/asset_1_c_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > spectral class B to have any temperature higher
 > than 5600 K;
@@ -99,7 +114,10 @@ Physicists classify stars according to their colour. Each group of stars of simi
 There are stars in the universe with masses much greater than the mass of the Sun. Describe what happens to these high-mass stars when they leave the main sequence stage of their evolution.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > star becomes a red (super) giant; allow “supergiant”
 > (then) a supernova;
@@ -124,7 +142,10 @@ Some of the energy stored in the nuclei of atoms can be used to generate electri
 State the role of the moderator in a nuclear fission power station.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reduce the kinetic energy of neutrons; allow ‘slow down’
 > neutrons
@@ -136,7 +157,10 @@ State the role of the moderator in a nuclear fission power station.
 Some of the daughter nuclei produced in nuclear fission are highly radioactive and emit high energy neutrons when they decay. Explain which feature of a nuclear fission reactor reduces the risks from these high energy neutrons.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > to absorb (high energy) neutrons; allow absorb / reduce
 > strength of neutron
@@ -152,7 +176,10 @@ Some of the daughter nuclei produced in nuclear fission are highly radioactive a
 The daughter nuclei can cause contamination and irradiation. Describe the difference between contamination and irradiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that contamination is when a non-radioactive
 > object comes into contact with a radioactive
@@ -169,7 +196,10 @@ The daughter nuclei can cause contamination and irradiation. Describe the differ
 Describe the process of nuclear fusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. creation of a (large) nucleus from small condone “fusing of two
@@ -187,7 +217,10 @@ Describe the process of nuclear fusion.
 State where nuclear fusion occurs naturally.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (in) star(s); allow named star e.g.
 > The Sun
@@ -199,7 +232,10 @@ State where nuclear fusion occurs naturally.
 Generating electricity from nuclear fusion is very difficult as the conditions needed are hard to achieve and maintain. Explain the conditions required for nuclear fusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. high temperature required;
@@ -227,7 +263,10 @@ Lead-210 is a radioactive isotope of lead and is represented using this symbol. 
 State what is meant by the term isotope.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (nuclei with) the same number of protons; allow same atomic
 > number / same element
@@ -247,7 +286,10 @@ How many protons are in the nucleus of lead-210?
 - **(D)** 292
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (82);
 > B is incorrect because this is the number of neutrons
@@ -261,7 +303,10 @@ How many protons are in the nucleus of lead-210?
 A sample of lead-210 has an initial activity of 240 Bq. After 66 years, the activity of the sample is 30 Bq. Calculate the half-life of lead-210. half-life = years
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of 3 half-lives; seen anywhere in
 > working
@@ -277,7 +322,10 @@ A sample of lead-210 has an initial activity of 240 Bq. After 66 years, the acti
 Lead-210 decays into lead-206 through a number of stages. This involves one alpha decay and a number of beta decays. This incomplete equation summarises these stages. 210 206 0 Pb → Pb + α + β 82 82 –1 Complete the equation by giving the missing numbers. Write your answers in the spaces provided.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct atomic and mass numbers used for alpha seen anywhere in
 > particle; working
@@ -303,7 +351,10 @@ Photograph 1 shows an outdoor swimming pool. Photograph 1
 State how energy is transferred from the Sun to the water.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > by radiation / by (infrared) light; ignore “heat”
 > Allow EM waves/IR,
@@ -318,7 +369,10 @@ State how energy is transferred from the Sun to the water.
 State what happens to the average speed of the water molecules as the water is heated.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (average speed) increases; e.g. “faster”
 
@@ -329,7 +383,10 @@ State what happens to the average speed of the water molecules as the water is h
 Suggest why the water cools down at night.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Either
 > idea that water temperature is greater than the allow RA
@@ -345,7 +402,10 @@ Suggest why the water cools down at night.
 Photograph 2 shows the swimming pool with a plastic cover over the water. Photograph 2 Explain why the plastic cover reduces how much the water cools down at night.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: ignore reference to
 > radiation
@@ -379,7 +439,10 @@ Use the diagram to determine the mean diameter of the cylinder of putty. mean di
 ![diagram — official paper figure (qp.pdf p.13) — shared with asset_5_a_diagram_stem](assets/asset_5_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > diameter measured within range 3.5-4.0 cm;
 > evidence of finding a mean of the diameter;
@@ -391,7 +454,10 @@ Use the diagram to determine the mean diameter of the cylinder of putty. mean di
 Calculate the cross-sectional area of the cylinder of putty in cm². [area of a circle = π × radius²] cross-sectional area = cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution of radius into given formula;
 > evaluation of area within range 9.6-12.6 cm²; 1 mark max if diameter
@@ -406,7 +472,10 @@ The student connects a cylinder of putty to a battery. He measures the voltage o
 ![diagram — official paper figure (qp.pdf p.13) — shared with asset_5_a_diagram_stem](assets/asset_5_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct circuit symbols for both voltmeter and
 > ammeter;
@@ -426,7 +495,10 @@ The student connects a cylinder of putty to a battery. He measures the voltage o
 Calculate the resistance of the cylinder when the cross-sectional area of the cylinder is 24.6 cm². Give your answer to 3 significant figures. resistance = Ω
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 42.6; allow 42.6168…
 > 3 s.f. used; mark independently
@@ -440,7 +512,10 @@ Plot a graph of resistance on the y-axis and cross-sectional area on the x-axis.
 ![graph — official paper figure (qp.pdf p.15)](assets/asset_5_c_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scale chosen (>50% of grid used); orientation needs to be
 > correct
@@ -457,7 +532,10 @@ Plot a graph of resistance on the y-axis and cross-sectional area on the x-axis.
 Draw the curve of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line (curve) of best fit acceptable; allow ECF from plotting
 > i.e. smooth curve with
@@ -473,7 +551,10 @@ The student extends his investigation by connecting two new identical cylinders 
 ![diagram — official paper figure (qp.pdf p.16)](assets/asset_5_d_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltage stays the same;
 > (because) each putty cylinder is connected in
@@ -503,7 +584,10 @@ The photograph shows a small glass ball used to investigate density and pressure
 State the formula linking density, mass and volume.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > density = mass / volume; allow rearrangements
 > and use of symbols e.g.
@@ -516,7 +600,10 @@ State the formula linking density, mass and volume.
 Calculate the volume of the ball. volume = cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement;
 > evaluation;
@@ -531,7 +618,10 @@ Calculate the volume of the ball. volume = cm³
 State the formula linking pressure difference, height, density and gravitational field strength.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure difference = height x density x g; allow use of standard
 > symbols e.g.
@@ -545,7 +635,10 @@ State the formula linking pressure difference, height, density and gravitational
 Calculate the increase in pressure at this depth. [density of water = 1000 kg/m³] increase in pressure = Pa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; accept use of g = 9.8(1)
 > m/s²
@@ -572,7 +665,10 @@ Design a suitable method for the student’s investigation. Your answer should i
 > 🖼 crop required: diagram (qp.pdf p.18)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > measuring equipment: allow if clearly included
 > in diagram
@@ -616,7 +712,10 @@ Design a suitable method for the student’s investigation. Your answer should i
 Justify why the student should display their results as a bar chart.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (bar chart because) surface material is a {categoric condone surface
 > / discontinuous / non-continuous} variable; material being a
@@ -643,7 +742,10 @@ Which statement is correct about the parachute jumper at point A?
 - **(D)** weight and air resistance are equal  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D – (weight and air resistance are equal);
 > A, B and C cannot be correct because accelerations,
@@ -661,7 +763,10 @@ Which is the best estimate of the distance fallen by the parachute jumper from t
 - **(D)** 2700 m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C – (2300 m);
 > A cannot be correct because each large square
@@ -679,7 +784,10 @@ Which is the best estimate of the distance fallen by the parachute jumper from t
 The parachute jumper opens her parachute at point B. Her velocity decreases until she reaches terminal velocity again at point C. Explain this change in velocity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: allow “drag” for air
 > resistance throughout
@@ -713,7 +821,10 @@ After point C, the parachute jumper continues to fall at a constant velocity. As
 - **(D)** thermal store  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D – (thermal store);
 > A cannot be correct as there is no mechanism for
@@ -739,7 +850,10 @@ Complete diagram 1 by showing ● the wavefronts in the water ● the path of th
 ![diagram — official paper figure (qp.pdf p.23) — shared with asset_9_a_diagram_stem](assets/asset_9_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > light ray refracting and bending in the correct ignore any response in
 > direction; the air e.g. reflected
@@ -758,7 +872,10 @@ Complete diagram 1 by showing ● the wavefronts in the water ● the path of th
 Explain what happens to the wavelength of light when it passes from air into water.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > wavelength decreases;
 > (because) wave speed decreases and frequency
@@ -773,7 +890,10 @@ Add the normal to diagram 2.
 ![diagram — official paper figure (qp.pdf p.24)](assets/asset_9_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > normal drawn at right angles where light ray meets judge by eye
 > boundary;
@@ -787,7 +907,10 @@ Measure the angle of incidence in diagram 2. angle of incidence = degrees
 ![diagram — official paper figure (qp.pdf p.24) — shared with 9(b)(i)](assets/asset_9_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 55°; allow range 54-56°
 
@@ -798,7 +921,10 @@ Measure the angle of incidence in diagram 2. angle of incidence = degrees
 The glass has a refractive index of 1.6 Calculate the critical angle of the glass-air boundary. critical angle = degrees
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into sin c = 1/n;
 > rearrangement;
@@ -818,7 +944,10 @@ Explain the path of the light ray shown in diagram 2.
 ![diagram — official paper figure (qp.pdf p.24) — shared with 9(b)(i)](assets/asset_9_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (path shows) total internal reflection; allow TIR
 > (because) ray is travelling from high to low however expressed e.g.
@@ -842,7 +971,10 @@ Explain the path of the light ray shown in diagram 2.
 Force X opposes the motion of the van. State the name of force X.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > friction / air resistance / drag;
 
@@ -853,7 +985,10 @@ Force X opposes the motion of the van. State the name of force X.
 The resultant force acting on the van is 1500 N. Calculate the magnitude of force X. [assume X is the only horizontal force opposing the motion of the van] force X = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1000 (N);
 
@@ -864,7 +999,10 @@ The resultant force acting on the van is 1500 N. Calculate the magnitude of forc
 State the formula linking resultant force, mass and acceleration.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (resultant) force = mass × acceleration; allow rearrangements
 > and standard symbols
@@ -877,7 +1015,10 @@ State the formula linking resultant force, mass and acceleration.
 The mass of the van is 1900 kg. Calculate the acceleration of the van when it brakes. Give the unit. acceleration = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution AND rearrangement;
 > evaluation; -1 for POT error
@@ -896,7 +1037,10 @@ The mass of the van is 1900 kg. Calculate the acceleration of the van when it br
 The van was travelling at an initial speed of 18 m/s before braking and coming to rest. Calculate the distance travelled by the van while it is braking. [assume that the acceleration remains constant] distance travelled = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into v² = u² + 2as; allow ecf from (b)(ii)
 > no mark for equation
@@ -920,7 +1064,10 @@ The van was travelling at an initial speed of 18 m/s before braking and coming t
 Describe two factors that would increase the braking distance. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two described factors from: ignore condition of
 > driver
@@ -939,7 +1086,10 @@ Describe two factors that would increase the braking distance. 1 2
 When the van is fully loaded its mass increases to 2500 kg. Calculate the time taken to bring the fully loaded van to rest when it is travelling at an initial speed of 18 m/s. [assume that the resultant force during braking remains at 14 kN] time = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > -1 if POT error
 > calculation of new acceleration (5.6);
@@ -979,7 +1129,10 @@ A student investigates the magnetic fields produced by magnets.
 Describe a method he could use to determine the shape and direction of the magnetic field produced by a bar magnet. You may use a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all marks may be given
 > from diagram
@@ -1005,7 +1158,10 @@ Add two arrows to the diagram to show the direction of the magnetic field.
 ![diagram — official paper figure (qp.pdf p.31) — shared with asset_11_b_diagram_stem](assets/asset_11_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > both arrows correctly pointing from north to south; reject if arrows
 > contradict
@@ -1019,7 +1175,10 @@ Explain how the diagram shows that the strength of the magnetic field changes.
 ![diagram — official paper figure (qp.pdf p.31) — shared with asset_11_b_diagram_stem](assets/asset_11_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that field lines are closer together / further
 > apart;
@@ -1035,7 +1194,10 @@ Magnetic field strength can be measured in units of milli-tesla (mT). A student 
 ![graph — official paper figure (qp.pdf p.32)](assets/asset_11_c_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any pair of readings read from the graph;
 > correct substitution into formula to find constant;

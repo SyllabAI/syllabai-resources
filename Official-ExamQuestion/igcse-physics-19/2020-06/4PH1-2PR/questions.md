@@ -1,6 +1,6 @@
 # 4PH1/2PR — 2020-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-06:4PH1/2PR` · qp sha256 `5d29cc2a8177affb…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-06:4PH1/2PR` · qp sha256 `5d29cc2a8177affb…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (9 marks)
 
@@ -15,7 +15,10 @@ This question is about electrostatics.
 Describe how the student could have charged the plastic rod.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of rubbing / friction;
 > with another insulator; allow suitable named
@@ -34,7 +37,10 @@ The student uses a meter to measure the amount of charge on the rod. The meter d
 - **(D)** –0.00052 C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (-0.0052 C);
 > A is incorrect because this is equivalent to -520 mC
@@ -53,7 +59,10 @@ The rod is negatively charged. Which statement correctly explains why the rod is
 - **(D)** the rod has lost positively charged electrons
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (the rod has gained negatively charged electrons);
 > B is incorrect because electrons are not positively
@@ -70,7 +79,10 @@ The rod is negatively charged. Which statement correctly explains why the rod is
 Using a meter is one method of demonstrating that the rod is charged. Describe another method of demonstrating that the rod is charged.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable method of demonstrating; e.g.
 > • place rod on electroscope
@@ -97,7 +109,10 @@ Using a meter is one method of demonstrating that the rod is charged. Describe a
 Give one use of electrostatic charges.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > photocopiers / inkjet printers / smoke precipitators / allow any correct use
 > (electrostatic) spray painting;
@@ -109,7 +124,10 @@ Give one use of electrostatic charges.
 Explain why electrostatic charges can be dangerous when fuelling an aeroplane.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > risk of a spark;
 > (causing) explosion / fire;
@@ -127,7 +145,10 @@ X-rays are electromagnetic waves used to obtain images of bones. An x-ray machin
 Calculate the time period of these x-rays. time period = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement;
 > evaluation; -1 for POT error
@@ -142,7 +163,10 @@ Calculate the time period of these x-rays. time period = s
 X-rays have a speed of 3.00 × 10⁸ m/s in air. Calculate the wavelength of these x-rays. wavelength = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of v = f × λ; seen as a formula or implied
 > by working
@@ -173,7 +197,10 @@ Draw an X on diagram 1 at the centre of gravity of the stone block.
 ![diagram — official paper figure (qp.pdf p.8) — shared with asset_3_a_diagram_stem](assets/asset_3_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > X drawn at the base of the weight arrow; judge by eye
 
@@ -184,7 +211,10 @@ Draw an X on diagram 1 at the centre of gravity of the stone block.
 State the formula linking weight, mass and gravitational field strength.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > weight = mass × gravitational field strength; allow standard symbols and
 > rearrangements
@@ -198,7 +228,10 @@ State the formula linking weight, mass and gravitational field strength.
 The mass of the stone block is 130 kg. Calculate the weight of the stone block. weight = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation; -1 for POT error only e.g.
@@ -215,7 +248,10 @@ The mass of the stone block is 130 kg. Calculate the weight of the stone block. 
 State the principle of moments.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > in equilibrium / when balanced;
 > (sum of) clockwise moment(s) = (sum of) anti- allow idea that net moment is
@@ -228,7 +264,10 @@ State the principle of moments.
 The builder is pushing down with a force of 520 N to keep the plank horizontal. Calculate distance X. distance X = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct expression for either moment; allow ecf from (a)(iii)
 > correct use of principle of moments;
@@ -245,7 +284,10 @@ The builder is pushing down with a force of 520 N to keep the plank horizontal. 
 Calculate the length of the plank. length of plank = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (length of plank =) 1.5 (m); allow ecf from (b)(ii)
 > Answer Notes Marks
@@ -266,7 +308,10 @@ A student investigates the speed of sound in air.
 Describe how the student could determine the speed of sound in air using his calculated value of time taken.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > measure the distance between microphones;
 > suitable instrument to measure distance; e.g. ruler / tape measure
@@ -279,7 +324,10 @@ Describe how the student could determine the speed of sound in air using his cal
 Suggest why the student does not use a stop clock in this investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that time will be very small / too hard to allow idea that human
 > measure by a human; reaction time is an issue
@@ -293,7 +341,10 @@ Suggest why the student does not use a stop clock in this investigation.
 Suggest why it is important for all the Bunsen burners to burn the same amount of gas each second.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that air needs to be same temperature at all allow idea that speed will
 > points between microphones; change if temperature not
@@ -309,7 +360,10 @@ The table shows the student’s results. Temperature in °C Time Speed sensor 1 
 ![table — official paper figure (qp.pdf p.12)](assets/asset_4_b_ii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correctly calculate average;
 > given to 1 decimal place; DOP
@@ -325,7 +379,10 @@ The table shows the student’s results. Temperature in °C Time Speed sensor 1 
 The student plots his results and draws the line of best fit. Draw a circle around the anomalous result. 370 + + 360 + Speed in m/s 350 + + 340 20 30 40 50 60 70 Mean temperature in °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > point at (40, 358) circled;
 
@@ -336,7 +393,10 @@ The student plots his results and draws the line of best fit. Draw a circle arou
 State how the student should deal with the anomalous result.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > repeat it / discard it; allow repeat experiment
 > condone ‘ignore it’
@@ -350,7 +410,10 @@ Explain why a line graph is the correct type of graph to display these results.
 > 🖼 crop required: graph (qp.pdf p.14)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line graph suitable for continuous data; allow ‘data is continuous’
 > both variables are continuous;
@@ -362,7 +425,10 @@ Explain why a line graph is the correct type of graph to display these results.
 Describe the relationship between the speed of sound in air and temperature.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that speed increases as temperature increases; ignore positive correlation
 > idea of a linear relationship; reject mark if relationship
@@ -391,7 +457,10 @@ Which energy store of the Sun decreases during nuclear fusion?
 - **(D)** thermal
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (nuclear);
 > A is incorrect because chemical reactions do not happen in the Sun
@@ -411,7 +480,10 @@ How is energy transferred through space from the Sun to the Earth?
 - **(D)** mechanically
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (by radiation);
 > A is incorrect because transfers by heating cannot happen in a vacuum
@@ -425,7 +497,10 @@ How is energy transferred through space from the Sun to the Earth?
 The total area of the solar panels is 15 m². Each 1.0 m² of the solar panels receives 1000 J of energy per second from the Sun. Show that the total energy transferred to the solar panels in 2 hours is about 100 MJ.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of total power / conversion of hours to allow ×3600 seen anywhere in
 > seconds; working
@@ -444,7 +519,10 @@ The total area of the solar panels is 15 m². Each 1.0 m² of the solar panels r
 A mass of 1100 kg of cold water is in the solar panels at an initial temperature of 20 °C. Calculate the final temperature of this water after it has been heated by the Sun for 2 hours. [specific heat capacity of water = 4200 J/kg °C] final temperature = °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into ΔQ = m × c × ΔT;
 > rearrangement;
@@ -463,7 +541,10 @@ A mass of 1100 kg of cold water is in the solar panels at an initial temperature
 Give a reason why the actual final temperature of the water will be lower than the calculated value.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any sensible suggestion;
 > e.g.
@@ -489,7 +570,10 @@ Conventional power stations burn fuel in a furnace. steam out water in burning f
 The fuel can be a solid, a liquid or a gas. Describe the motion of particles in a solid, a liquid and a gas. solid liquid gas
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (in solids) particles vibrate only;
 > (in liquids) particles slide over each other;
@@ -502,7 +586,10 @@ The fuel can be a solid, a liquid or a gas. Describe the motion of particles in 
 Describe how energy stored in the fuel is transferred to the water. Refer to energy stores and transfers in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > energy starts in a chemical store (in the fuel);
 > energy is transferred by heating; allow transfer by convection /
@@ -520,7 +607,10 @@ The temperature-time graph shows how the temperature of the water changes as it 
 ![graph — official paper figure (qp.pdf p.17)](assets/asset_6_b_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > horizontal line shows the change of state; can be shown on graph
 > (because) temperature remains constant during
@@ -541,7 +631,10 @@ A machine called the synchrocyclotron (SC) was designed to cause protons to move
 The SC used electromagnets to produce the strong magnetic fields. Describe the construction of a simple electromagnet. You may draw a diagram to support your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > coil of wire;
 > current in the wire; current may be inferred from
@@ -557,7 +650,10 @@ The diagram shows a proton moving at velocity v in the magnetic field produced b
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_7_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > down; allow force arrow drawn
 > pointing down on diagram
@@ -569,7 +665,10 @@ The diagram shows a proton moving at velocity v in the magnetic field produced b
 State what is meant by the term half-life.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > time taken;
 > for {activity / number of (radioactive) nuclei / allow atoms for nuclei
@@ -582,7 +681,10 @@ State what is meant by the term half-life.
 In 1990, the SC stopped being used at CERN, a research centre. In 1990, the largest number of barium-133 atoms were found 40 cm deep in the concrete walls. Since 2014, members of the public have been allowed to visit the SC at CERN. Explain why the radioactive barium-133 in the concrete walls is not a risk to people visiting the SC.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. radiation unlikely to penetrate out of walls;
@@ -606,7 +708,10 @@ The Big Bang theory suggests that the Universe is approximately 14 billion years
 Describe the evolution of the Universe from the Big Bang until the present day.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Universe began as hot / dense point; allow idea that Universe
 > started as a single point
@@ -620,7 +725,10 @@ Describe the evolution of the Universe from the Big Bang until the present day.
 Describe the evidence that supports the Big Bang theory.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. presence of cosmic microwave background allow CMBR

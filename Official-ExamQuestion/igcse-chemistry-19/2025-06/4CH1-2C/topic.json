@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:36:13Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2025-06 paper=2C",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2025-06 paper=2C + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2025-06:4CH1/2C",
  "source": {
   "qp_sha256": "24d7789716fa324e17428967b7a215d4ef1179a6002c931a38348cccbcb50bf8",
@@ -34,7 +34,7 @@
      "problem_md": "Give the name of a compound.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "water ALLOW H₂O",
+     "solution_md": "**Answer: water.**\nWater, H₂O, is a compound because two different elements — hydrogen and oxygen — are chemically joined together in a fixed proportion. Nothing else in the box qualifies: calcium, fluorine, helium, neon and silicon each contain only one kind of atom (they are elements), and petrol is a mixture of many hydrocarbons rather than one bonded substance.",
      "mark_points": [
       {
        "id": "2025-06-1-a-i-MP1",
@@ -53,6 +53,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "water ALLOW H₂O",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:1-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -62,7 +84,7 @@
      "problem_md": "Give the name of a mixture.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "petrol",
+     "solution_md": "**Answer: petrol.**\nPetrol is a mixture: it is a blend of many different hydrocarbon compounds that are not chemically bonded to one another, and its exact composition varies from batch to batch. Every other substance in the box is pure — calcium, fluorine, helium, neon and silicon are elements, and water is a single compound.",
      "mark_points": [
       {
        "id": "2025-06-1-a-ii-MP1",
@@ -81,6 +103,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "petrol",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:1-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -90,7 +134,7 @@
      "problem_md": "Give the name of a diatomic molecule.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "fluorine ALLOW F₂",
+     "solution_md": "**Answer: fluorine (F₂).**\nDiatomic means built from exactly two atoms, and fluorine exists as F₂ molecules. Helium and neon are monatomic noble gases with single atoms; calcium and silicon are giant structures holding huge numbers of atoms; water is a molecule of three atoms (H₂O), not two; and petrol is a mixture, not one molecule.",
      "mark_points": [
       {
        "id": "2025-06-1-a-iii-MP1",
@@ -109,6 +153,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "fluorine ALLOW F₂",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:1-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -118,7 +184,7 @@
      "problem_md": "Give the name of a metal element.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "calcium ALLOW Ca",
+     "solution_md": "**Answer: calcium (Ca).**\nCalcium is a metal element: all its atoms are the same kind, and it shows typical metallic behaviour of a Group 2 metal — shiny when freshly cut, a good conductor of electricity and malleable. Fluorine, helium and neon are non-metal elements, silicon is a metalloid (a semiconductor), and petrol and water are not elements at all.",
      "mark_points": [
       {
        "id": "2025-06-1-a-iv-MP1",
@@ -137,6 +203,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "calcium ALLOW Ca",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:1-a-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -146,7 +234,7 @@
      "problem_md": "Name the technique used to separate crude oil into fractions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "fractional distillation ALLOW fractionating /\nfractionation\nIGNORE distillation alone",
+     "solution_md": "**Answer: fractional distillation.**\nCrude oil is heated so its hydrocarbons evaporate, then the vapours rise up a fractionating column and condense at different heights: each fraction collects the compounds whose boiling points fall in a similar narrow range. It is the column plus the spread of boiling points that lets one continuous process split crude oil into its useful fractions.",
      "mark_points": [
       {
        "id": "2025-06-1-b-i-MP1",
@@ -165,6 +253,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "fractional distillation ALLOW fractionating /\nfractionation\nIGNORE distillation alone",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:1-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -174,7 +284,7 @@
      "problem_md": "Give one use of the kerosene fraction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "aircraft fuel / jet fuel / (aero)plane fuel must mention fuels, not just\n/aviation fuel aircraft etc.\nALLOW fuel for lamps/for\nheaters/ for stoves",
+     "solution_md": "**Answer: fuel for aircraft — jet fuel (aeroplane fuel).**\nKerosene burns with a hot, steady flame, which is why this fraction is refined into aviation fuel for jet engines; it can equally be burned as fuel for lamps, heaters and stoves. Naming “aviation” or “aircraft” on its own would not state a use — the use must say the kerosene is burned as a fuel.",
      "mark_points": [
       {
        "id": "2025-06-1-b-ii-MP1",
@@ -193,6 +303,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "aircraft fuel / jet fuel / (aero)plane fuel must mention fuels, not just\n/aviation fuel aircraft etc.\nALLOW fuel for lamps/for\nheaters/ for stoves",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:1-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -216,7 +348,7 @@
      "problem_md": "State what is meant by the term exothermic.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "heat (energy) / thermal energy is given out not just energy, needs to\n/released / lost to the surroundings be heat released or\nthermal energy released\nALLOW gives out energy\nand raises temperature of\nsurroundings",
+     "solution_md": "**Answer: heat (thermal energy) is given out, released to the surroundings.**\nIn an exothermic reaction energy leaves the chemicals as heat, so the temperature of the surroundings — here the acid and the apparatus — rises. Saying just “energy is given out” is not enough: the energy transferred must be heat or thermal energy released to the surroundings, which is exactly why the gas syringe setup warms up as the magnesium reacts.",
      "mark_points": [
       {
        "id": "2025-06-2-a-MP1",
@@ -235,6 +367,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "heat (energy) / thermal energy is given out not just energy, needs to\n/released / lost to the surroundings be heat released or\nthermal energy released\nALLOW gives out energy\nand raises temperature of\nsurroundings",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -244,7 +398,7 @@
      "problem_md": "Complete the chemical equation for the reaction. Mg + 2HCl → +",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Mg + 2HCl → MgCl₂ + H₂ subscript, superscript and\ncase must be correct\nIGNORE state symbols",
+     "solution_md": "**Answer: Mg + 2HCl → MgCl₂ + H₂.**\nMagnesium chloride is MgCl₂ because each Mg²⁺ ion pairs with two Cl⁻ ions, and the hydrogen released is the diatomic molecule H₂. Balance check: the 2HCl supply two H atoms (which form one H₂) and the two Cl atoms (which form MgCl₂), while the single Mg atom on each side already balances. The subscripts and the case of the letters must all be correct — mgcl2 or MgCL2 would not do.",
      "mark_points": [
       {
        "id": "2025-06-2-b-MP1",
@@ -263,6 +417,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Mg + 2HCl → MgCl₂ + H₂ subscript, superscript and\ncase must be correct\nIGNORE state symbols",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -272,7 +448,7 @@
      "problem_md": "Draw a sketch graph to show how the volume of hydrogen changes with time until the reaction has finished. Volume Time",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 smooth curve starting at the origin\nM2 levels off horizontally at constant volume M2 depends on rising",
+     "solution_md": "**Answer: a smooth curve that starts at the origin (0, 0), rises steeply at first and then levels off horizontally at a constant volume.**\nThe curve begins at the origin because no hydrogen has been collected at the instant the reaction starts. It is steepest at the beginning, when the reaction is fastest, and its gradient falls as the acid is used up. Because the magnesium is in excess, the reaction only stops when all the acid has reacted — from then on the volume no longer changes, so the line runs flat to the right. A curve that keeps rising, or one that dips and humps, would both be wrong.",
      "mark_points": [
       {
        "id": "2025-06-2-c-MP1",
@@ -308,6 +484,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 smooth curve starting at the origin\nM2 levels off horizontally at constant volume M2 depends on rising",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:2-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -317,7 +515,7 @@
      "problem_md": "Explain why increasing the temperature of the hydrochloric acid affects the rate of the reaction. Refer to collision theory in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following 4 points\nM1 rate of reaction increases\nM2 particles /molecules have more (kinetic) ALLOW particles\nenergy /KE /molecules move faster\nM3 more collisions per unit time ACCEPT more frequent\ncollisions\nIGNORE rate of collision\nincreases\nM4 more successful collisions /more particles ALLOW more frequent\nhave the (necessary) activation energy/Ea successful collisions for M3\nand M4",
+     "solution_md": "**Answer: the rate increases because the particles collide more often and more of the collisions are successful.**\nHeating the hydrochloric acid gives its particles (the H⁺ ions, and the magnesium atoms at the surface) more kinetic energy, so the molecules move faster.\nFaster particles collide more often — there are more collisions per unit time (more frequent collisions).\nMost importantly, a greater proportion of the colliding particles now have the necessary activation energy, Ea, so a bigger share of the collisions are successful collisions. The rate of reaction increases for both reasons together: more collisions in total, and more of them energetic enough to react.",
      "mark_points": [
       {
        "id": "2025-06-2-d-MP1",
@@ -351,6 +549,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following 4 points\nM1 rate of reaction increases\nM2 particles /molecules have more (kinetic) ALLOW particles\nenergy /KE /molecules move faster\nM3 more collisions per unit time ACCEPT more frequent\ncollisions\nIGNORE rate of collision\nincreases\nM4 more successful collisions /more particles ALLOW more frequent\nhave the (necessary) activation energy/Ea successful collisions for M3\nand M4",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:2-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -360,7 +580,7 @@
      "problem_md": "Draw a reaction profile diagram for the reaction, showing ΔH and activation energy. Label the reactants and products. Energy",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 label reactants and products ACCEPT names of\nreactants and products\nALLOW formulae of\nreactants and products\neven if incorrect as not\ngiven in the question\nM2 product line below reactant line and to the\nright of the line\nM3 showing activation hump\nM4 activation energy/Ea labelled correctly ACCEPT with arrow\npointing upwards\nREJECT arrow pointing\ndownwards/double headed\narrow /just a line\nM5 line showing ΔH from reactants to products ACCEPT with arrow\npointing downwards\nREJECT arrow pointing\nupwards/double headed\narrow /just a line\necf M1, M3, M4, M5 for\nendothermic reaction",
+     "solution_md": "**Answer: an exothermic reaction profile — product line below the reactant line, one activation hump between them, Ea arrow up and ΔH arrow down.**\n*Step 1 — labels:* put energy on the vertical axis and reaction progress on the horizontal axis, then label the reactants (magnesium and hydrochloric acid) on the left and the products (magnesium chloride and hydrogen) on the right — names or formulae are both fine.\n*Step 2 — line positions:* because the reaction is exothermic, the product line sits below the reactant line, drawn to the right of it.\n*Step 3 — the hump:* join the two levels with a single curve that rises from the reactants over an activation hump and falls to the products.\n*Step 4 — Ea:* label the activation energy with a vertical arrow pointing upwards from the reactant line to the top of the hump — a downwards or double-headed arrow would be wrong.\n*Step 5 — ΔH:* add a second arrow showing ΔH downwards, from the reactant level to the product level, because energy is released overall.",
      "mark_points": [
       {
        "id": "2025-06-2-e-MP1",
@@ -412,6 +632,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 label reactants and products ACCEPT names of\nreactants and products\nALLOW formulae of\nreactants and products\neven if incorrect as not\ngiven in the question\nM2 product line below reactant line and to the\nright of the line\nM3 showing activation hump\nM4 activation energy/Ea labelled correctly ACCEPT with arrow\npointing upwards\nREJECT arrow pointing\ndownwards/double headed\narrow /just a line\nM5 line showing ΔH from reactants to products ACCEPT with arrow\npointing downwards\nREJECT arrow pointing\nupwards/double headed\narrow /just a line\necf M1, M3, M4, M5 for\nendothermic reaction",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:2-e"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -431,7 +673,7 @@
      "problem_md": "State, in terms of subatomic particles, what is meant by the term isotopes.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 same number of protons IGNORE same number of\nelectrons\nM2 different number of neutrons REJECT the different\nnumber of electrons for\nM2",
+     "solution_md": "**Answer: isotopes are atoms with the same number of protons but different numbers of neutrons.**\nThe three isotopes in the sample are all magnesium because each nucleus contains the same number of protons; what makes them isotopes of one another is that their nuclei hold different numbers of neutrons, which is why their mass numbers are 24, 25 and 26. Electron numbers do not come into the definition — atoms of the same element can gain, lose or share electrons and still be the same element, so referring to electrons cannot distinguish isotopes.",
      "mark_points": [
       {
        "id": "2025-06-3-a-i-MP1",
@@ -455,6 +697,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 same number of protons IGNORE same number of\nelectrons\nM2 different number of neutrons REJECT the different\nnumber of electrons for\nM2",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -464,7 +728,7 @@
      "problem_md": "Calculate the relative atomic mass (Ar) of magnesium. Give your answer to one decimal place. Ar =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 76.5 x 24 + 10.5 x 25 + 13.0 x 26 correct answer without\n100 working scores 3\nM2 24.365\nM3 24.4\n24 no working scores 0",
+     "solution_md": "**Answer: Ar = 24.4.**\n*Step 1 — weighted sum:* multiply each mass number by its percentage abundance and add the three products: 76.5 × 24 + 10.5 × 25 + 13.0 × 26 = 2436.5.\n*Step 2 — divide by 100:* 2436.5 ÷ 100 = 24.365, because the abundances were quoted as percentages.\n*Step 3 — round:* to one decimal place, 24.365 → 24.4.\nStopping at 24.365, or writing just 24 with no working shown, would each lose marks — the whole chain must be visible.",
      "mark_points": [
       {
        "id": "2025-06-3-a-ii-MP1",
@@ -493,6 +757,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 76.5 x 24 + 10.5 x 25 + 13.0 x 26 correct answer without\n100 working scores 3\nM2 24.365\nM3 24.4\n24 no working scores 0",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -523,7 +809,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B (calcium sulfate)\nA is incorrect as calcium nitrate is soluble\nC is incorrect as magnesium nitrate is soluble\nD is incorrect as magnesium sulfate is soluble",
+     "solution_md": "**Answer: B — calcium sulfate.**\nMost sulfates dissolve in water, but the sulfate of calcium is one of the few insoluble exceptions (with barium and lead sulfates), so calcium sulfate is the compound that settles out as an insoluble solid. The other three choices are all soluble, which rules each of them out: calcium nitrate (A) dissolves because every nitrate is soluble; magnesium nitrate (C) is soluble by the same nitrate rule; and magnesium sulfate (D) is a soluble sulfate — magnesium is simply not one of the metals whose sulfate is insoluble.",
      "mark_points": [
       {
        "id": "2025-06-3-b-MP1",
@@ -542,6 +828,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B (calcium sulfate)\nA is incorrect as calcium nitrate is soluble\nC is incorrect as magnesium nitrate is soluble\nD is incorrect as magnesium sulfate is soluble",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:3-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -551,7 +859,7 @@
      "problem_md": "Magnesium oxide is an ionic compound. The diagrams show the atoms of magnesium and oxygen. Mg O Draw diagrams to show the structure of each ion in magnesium oxide. Include the charge on each ion.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 diagram of magnesium ion with electron ALLOW any combination of\nconfiguration 2,8 dots and crosses\nM2 diagram of oxide ion with electron If the two inner circles of\nconfiguration 2,8 the electrons are missing\nM1 and M2 allow 1 mark\nM3 correct charges on the ions, e.g. Mg²⁺ and O²⁻ M3 is an independent mark\nALLOW Mg+2 and O-2",
+     "solution_md": "**Answer: Mg²⁺ drawn with shells 2,8 and O²⁻ drawn with shells 2,8, each ion labelled with its charge.**\n*Step 1 — the magnesium ion:* a magnesium atom (2,8,2) loses its two outer electrons. Draw two concentric shells holding 2 electrons in the inner shell and 8 in the outer shell, and label the ion Mg²⁺ (charge 2+). Dots, crosses or a mixture of both all work.\n*Step 2 — the oxide ion:* an oxygen atom gains the two electrons needed to fill its outer shell. Draw the oxide ion with 2 electrons in the first shell and 8 in the second, labelled O²⁻ (charge 2−). You may include the two inner shells for both ions; if the inner circles of electrons are missing from both drawings, only one of the two ion diagrams can be credited.\n*Step 3 — the charges:* the charges are credited on their own, so even with perfect shells you must still write Mg²⁺ and O²⁻ — writing the number before the sign (Mg+2) is fine too.",
      "mark_points": [
       {
        "id": "2025-06-3-c-MP1",
@@ -580,6 +888,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 diagram of magnesium ion with electron ALLOW any combination of\nconfiguration 2,8 dots and crosses\nM2 diagram of oxide ion with electron If the two inner circles of\nconfiguration 2,8 the electrons are missing\nM1 and M2 allow 1 mark\nM3 correct charges on the ions, e.g. Mg²⁺ and O²⁻ M3 is an independent mark\nALLOW Mg+2 and O-2",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:3-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -589,7 +919,7 @@
      "problem_md": "The table lists some substances and shows which substance conducts electricity. Substance Conducts electricity? water no solid magnesium chloride no aqueous magnesium chloride yes Explain these observations. Refer to structure and bonding in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following five points\nM1 water is covalent /water is a molecule\nM2 water has not enough charged particles /not ALLOW no charged\nenough ions /no (delocalised) electrons particles/ no ions /no\n(delocalised) electrons\nAND so not free to move /cannot conduct\nelectricity /cannot carry a current IGNORE cannot carry a\ncharge\nM3 magnesium chloride is an ionic\n(compound/substance/solid/lattice)\nM4 ions in solid magnesium chloride do not move\n/ions in fixed positions (do not move)\nM5 ions in aqueous / solution magnesium chloride No M5 if any mention of\nare free to move electrons moving or\ndelocalised electrons\nlose 1 mark if there is any\nmention of intermolecular\nforces in magnesium\nchloride",
+     "solution_md": "**Answer: water is a covalent molecular liquid with no charged particles free to move; solid magnesium chloride is an ionic solid with its ions locked in fixed positions; aqueous magnesium chloride conducts because its ions are free to move.**\nWater is covalent — its molecules are held together by shared pairs of electrons. It contains no ions and no delocalised electrons, so there are not enough charged particles and none are free to move and carry a current: water cannot conduct electricity.\nMagnesium chloride is an ionic compound: a giant lattice of alternating Mg²⁺ and Cl⁻ ions. In the solid the ions can only vibrate about their fixed positions in the lattice — they cannot move through it — so solid magnesium chloride does not conduct.\nDissolving the solid in water breaks the lattice apart: the ions separate and move freely through the solution, so aqueous magnesium chloride conducts well. It is the moving ions that carry the current in the solution, not electrons.",
      "mark_points": [
       {
        "id": "2025-06-3-d-MP1",
@@ -641,6 +971,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following five points\nM1 water is covalent /water is a molecule\nM2 water has not enough charged particles /not ALLOW no charged\nenough ions /no (delocalised) electrons particles/ no ions /no\n(delocalised) electrons\nAND so not free to move /cannot conduct\nelectricity /cannot carry a current IGNORE cannot carry a\ncharge\nM3 magnesium chloride is an ionic\n(compound/substance/solid/lattice)\nM4 ions in solid magnesium chloride do not move\n/ions in fixed positions (do not move)\nM5 ions in aqueous / solution magnesium chloride No M5 if any mention of\nare free to move electrons moving or\ndelocalised electrons\nlose 1 mark if there is any\nmention of intermolecular\nforces in magnesium\nchloride",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:3-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -650,7 +1002,7 @@
      "problem_md": "Give the half‑equation for the reaction at the positive electrode.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2Cl— → Cl₂ + 2e(—)",
+     "solution_md": "**Answer: 2Cl⁻ → Cl₂ + 2e⁻.**\nAt the positive electrode (the anode) chloride ions are discharged: two Cl⁻ ions each give up one electron, forming one molecule of chlorine, Cl₂, and releasing two electrons into the circuit. The electrons sit on the right-hand side of the half-equation because they are products here, and the charges and atoms both balance.",
      "mark_points": [
       {
        "id": "2025-06-3-e-i-MP1",
@@ -669,6 +1021,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2Cl— → Cl₂ + 2e(—)",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:3-e-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -678,7 +1052,7 @@
      "problem_md": "Give a reason why this reaction is classified as oxidation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "chloride (ions)/Cl— (ions) lose electron(s) ALLOW electron(s) are\nlost\nREJECT chlorine / Cl / Cl₂\nloses electrons",
+     "solution_md": "**Answer: because the chloride ions lose electrons.**\nOxidation is defined as the loss of electrons, and in 2Cl⁻ → Cl₂ + 2e⁻ each Cl⁻ ion gives up an electron — the electrons appear as products on the right-hand side. Be precise about the species: it is the chloride ions that lose the electrons, not chlorine atoms or Cl₂ molecules, so phrasing it as “chlorine loses electrons” would name the wrong particle.",
      "mark_points": [
       {
        "id": "2025-06-3-e-ii-MP1",
@@ -697,6 +1071,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "chloride (ions)/Cl— (ions) lose electron(s) ALLOW electron(s) are\nlost\nREJECT chlorine / Cl / Cl₂\nloses electrons",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:3-e-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -723,7 +1119,7 @@
      "problem_md": "Ethanol reacts with potassium dichromate(VI) to form ethanoic acid. Name the other reagent needed in this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "sulfuric acid / phosphoric acid ACCEPT dilute or\nconcentrated\nALLOW H₂SO₄ /H₃PO₄",
+     "solution_md": "**Answer: sulfuric acid (H₂SO₄).**\nEthanol is oxidised to ethanoic acid by potassium dichromate(VI) only when the mixture is acidified, and the standard acidified oxidising agent uses dilute sulfuric acid. (Phosphoric acid, H₃PO₄, is credited as well.) The acid supplies the acidic conditions the dichromate needs, and it does not get consumed in the oxidation itself.",
      "mark_points": [
       {
        "id": "2025-06-4-a-i-MP1",
@@ -742,6 +1138,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "sulfuric acid / phosphoric acid ACCEPT dilute or\nconcentrated\nALLOW H₂SO₄ /H₃PO₄",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:4-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -751,7 +1169,7 @@
      "problem_md": "State the colour change that occurs when ethanol reacts with potassium dichromate(VI). from to",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (from) orange must be in the correct\norder\nM2 (to) green",
+     "solution_md": "**Answer: from orange to green.**\nThe orange dichromate(VI) ion, Cr₂O₇²⁻, oxidises the ethanol to ethanoic acid and is itself reduced to chromium(III), whose ions are green — so the reaction mixture changes from orange to green. The order matters: describing the change as green to orange would be the reverse of what actually happens in the flask.",
      "mark_points": [
       {
        "id": "2025-06-4-a-ii-MP1",
@@ -775,6 +1193,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (from) orange must be in the correct\norder\nM2 (to) green",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:4-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -784,7 +1224,7 @@
      "problem_md": "Complete the chemical equation for this reaction. 2CH₃COOH + Na₂CO₃ → + +",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2CH₃COOH + Na₂CO₃ → 2CH₃COONa + CO₂ + H₂O\nM1 2CH₃COONa ALLOW 2NaCH₃COO\n/2NaOOCCH₃\nM2 CO₂ + H₂O",
+     "solution_md": "**Answer: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + CO₂ + H₂O.**\nAn acid reacting with a carbonate always gives the salt, carbon dioxide and water. Two acid molecules are needed per sodium carbonate because Na₂CO₃ carries two Na atoms, so two formula units of the salt sodium ethanoate, 2CH₃COONa, form (2NaCH₃COO is an equally correct way to write it), along with one CO₂ and one H₂O. Counting atoms across the arrow confirms the balance: 4 H, 4 C, 8 O and 2 Na on each side.",
      "mark_points": [
       {
        "id": "2025-06-4-b-i-MP1",
@@ -808,6 +1248,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2CH₃COOH + Na₂CO₃ → 2CH₃COONa + CO₂ + H₂O\nM1 2CH₃COONa ALLOW 2NaCH₃COO\n/2NaOOCCH₃\nM2 CO₂ + H₂O",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -817,7 +1279,7 @@
      "problem_md": "State two observations seen in this reaction. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two from:-\nM1 bubbles/ fizzing/effervescence IGNORE gas\nproduced even if\nincorrect\nM2 sodium carbonate/solid disappears /gets ALLOW dissolves\nsmaller\nM3 loss of vinegar smell",
+     "solution_md": "**Answer: brisk bubbling (fizzing / effervescence) and the solid sodium carbonate disappearing as it gets used up.**\nThe carbon dioxide made in the reaction escapes as fizzing — that is the first observation. As it proceeds, the white solid is consumed: the sodium carbonate gets smaller and finally disappears into the solution — the second observation. A third thing you might notice is the sharp vinegar smell of the ethanoic acid fading as the acid is used up. Simply writing “gas produced” is too vague to count as an observation; name the bubbles you see.",
      "mark_points": [
       {
        "id": "2025-06-4-b-ii-MP1",
@@ -836,6 +1298,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two from:-\nM1 bubbles/ fizzing/effervescence IGNORE gas\nproduced even if\nincorrect\nM2 sodium carbonate/solid disappears /gets ALLOW dissolves\nsmaller\nM3 loss of vinegar smell",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -845,7 +1329,7 @@
      "problem_md": "State the role of sulfuric acid in this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "catalyst / to speed up the reaction",
+     "solution_md": "**Answer: it acts as the catalyst.**\nThe few drops of concentrated sulfuric acid speed up the reaction between the ethanol and the ethanoic acid without being consumed themselves, so a catalytic amount is all that is needed. Its job is to make the ester form faster — it changes the rate, not the amount of product the equilibrium can eventually reach.",
      "mark_points": [
       {
        "id": "2025-06-4-c-i-MP1",
@@ -864,6 +1348,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "catalyst / to speed up the reaction",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:4-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -873,7 +1379,7 @@
      "problem_md": "State why the student heats the mixture in a water bath instead of directly with a Bunsen burner flame.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ethanol is (in)flammable /can ignite ACCEPT ethyl ethanoate\nis (in)flammable /can\nignite\nALLOW mixture or it is\n(in)flammable /can ignite",
+     "solution_md": "**Answer: because ethanol is highly flammable.**\nA Bunsen flame could ignite the ethanol vapour (the ethyl ethanoate product is flammable too), so a naked flame nowhere near the boiling tube. A hot water bath warms the mixture gently to a controlled temperature, well away from any ignition risk.",
      "mark_points": [
       {
        "id": "2025-06-4-c-ii-MP1",
@@ -890,6 +1396,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ethanol is (in)flammable /can ignite ACCEPT ethyl ethanoate\nis (in)flammable /can\nignite\nALLOW mixture or it is\n(in)flammable /can ignite",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:4-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -899,7 +1427,7 @@
      "problem_md": "State how the student would know that ethyl ethanoate has formed.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "distinctive/fruity/sweet smell ACCEPT oily liquid\nIGNORE nice smell",
+     "solution_md": "**Answer: by its distinctive fruity (sweet) smell.**\nEsters carry a characteristic fruity odour, quite unlike the sharp smell of the ethanoic acid or the ethanol — a sweet, nail-varnish-like smell tells the student that ethyl ethanoate has formed. An oily liquid forming in the tube is credited as well. Waft the vapour towards your nose with your hand rather than sniffing the tube directly.",
      "mark_points": [
       {
        "id": "2025-06-4-c-iii-MP1",
@@ -916,6 +1444,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "distinctive/fruity/sweet smell ACCEPT oily liquid\nIGNORE nice smell",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:4-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -925,7 +1475,7 @@
      "problem_md": "Draw the displayed formula of ethyl ethanoate.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 correct ester functional group\nM2 rest of molecule correct\nH O H H\nI II I I\nH—C—C—O—C—C—H\nI I I\nH H H\nM2 dep on M1",
+     "solution_md": "**Answer: the displayed formula of ethyl ethanoate shows every bond in CH₃COOCH₂CH₃ — the ester functional group –C(=O)–O– with CH₃ on one side and C₂H₅ on the other.**\n    H   O   H   H\n    |   ‖   |   |\nH — C — C — O — C — C — H\n    |       |   |\n    H       H   H\n*Step 1 — the functional group:* the C=O double bond with a single C–O bond either side of it is the ester link, and that carries the first requirement.\n*Step 2 — the rest of the molecule:* three H atoms on the first C (the CH₃ end), the double-bonded O on the second C, then two H on the next C and three H on the last C (the C₂H₅ end). Dropping one H, or drawing the C=O as C–O, would leave the structure wrong.",
      "mark_points": [
       {
        "id": "2025-06-4-c-iv-MP1",
@@ -949,6 +1499,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 correct ester functional group\nM2 rest of molecule correct\nH O H H\nI II I I\nH—C—C—O—C—C—H\nI I I\nH H H\nM2 dep on M1",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:4-c-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -975,7 +1547,7 @@
      "problem_md": "Name the most suitable piece of apparatus for measuring 25.0 cm³ of potassium hydroxide solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "pipette",
+     "solution_md": "**Answer: a pipette.**\nA 25.0 cm³ pipette delivers one fixed volume, calibrated to a single etched mark, so it is more accurate and repeatable than measuring 25.0 cm³ in a measuring cylinder or running it out of a burette. In a titration the alkali volume is one of the numbers used to work out the acid concentration, so it must be measured as precisely as possible.",
      "mark_points": [
       {
        "id": "2025-06-5-a-i-MP1",
@@ -994,6 +1566,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "pipette",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:5-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1003,7 +1597,7 @@
      "problem_md": "State why the student places the conical flask on a white tile.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "can see colour change (more) clearly OWTTE",
+     "solution_md": "**Answer: so that the colour change can be seen clearly.**\nAgainst the white tile the end-point colour change of methyl orange stands out sharply; a coloured or cluttered background masks the faint change and makes the exact moment to stop adding acid hard to judge. The white background gives maximum contrast for spotting the first permanent tint in the flask.",
      "mark_points": [
       {
        "id": "2025-06-5-a-ii-MP1",
@@ -1022,6 +1616,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "can see colour change (more) clearly OWTTE",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:5-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1031,7 +1647,7 @@
      "problem_md": "The diagram shows the final burette reading. The initial burette reading is given in the table. Complete the table, giving both values to the nearest 0.05 cm³. final burette reading initial burette reading 4.15 volume of sulfuric acid added in cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 32.25\nM2 28.10 each value must be\ngiven to 2 decimal\nplaces\nALLOW ecf for M2 if M1\nis incorrect",
+     "solution_md": "**Answer: final burette reading 32.25 cm³ and volume of sulfuric acid added 28.10 cm³.**\n*Step 1 — the final reading:* the diagram places the meniscus between the 32 and 33 graduations, and burette readings are quoted to the nearest 0.05 cm³, which fixes the final reading at 32.25 cm³.\n*Step 2 — the volume added:* subtract the initial reading from the final reading: 32.25 − 4.15 = 28.10 cm³.\nEach value must be given to two decimal places — burette readings are always recorded to 0.05 cm³, so 28.1 or 28.100 would be recorded wrongly.",
      "mark_points": [
       {
        "id": "2025-06-5-b-MP1",
@@ -1080,6 +1696,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 32.25\nM2 28.10 each value must be\ngiven to 2 decimal\nplaces\nALLOW ecf for M2 if M1\nis incorrect",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:5-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1089,7 +1727,7 @@
      "problem_md": "Place ticks (✓) in the table to show which results are concordant.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "1\n27.40 27.65 27.30 27.35\n✓ ✓ ✓",
+     "solution_md": "**Answer: tick titrations 1, 3 and 4 — the volumes 27.40, 27.30 and 27.35 cm³ are the concordant set.**\nConcordant means within 0.20 cm³ of one another. Titration 2 fails that test: 27.65 − 27.30 = 0.35 cm³, which is more than 0.20 cm³, so 27.65 is the outlier and gets no tick. The other three stay inside the limit — 27.40 − 27.30 = 0.10 cm³ and 27.35 − 27.30 = 0.05 cm³ — so they carry the three ticks.",
      "mark_points": [
       {
        "id": "2025-06-5-c-i-MP1",
@@ -1122,6 +1760,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "1\n27.40 27.65 27.30 27.35\n✓ ✓ ✓",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1131,7 +1791,7 @@
      "problem_md": "Use the concordant results to calculate the mean volume of sulfuric acid added. mean volume of sulfuric acid = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(mean =) 27.35 (cm³) ALLOW ecf if different\nticks are involved\nNo ecf if no ticks or\nonly one tick is present\nREJECT 3 decimal\nplaces",
+     "solution_md": "**Answer: mean volume of sulfuric acid = 27.35 cm³.**\n*Step 1 — add the ticked (concordant) results:* 27.40 + 27.30 + 27.35 = 82.05 cm³.\n*Step 2 — divide by three:* 82.05 ÷ 3 = 27.35 cm³.\nOnly the three ticked titrations go into the mean — including the 27.65 outlier would drag the average up — and the answer is quoted to two decimal places, matching how the burette readings were taken; a third decimal place would be false precision.",
      "mark_points": [
       {
        "id": "2025-06-5-c-ii-MP1",
@@ -1150,6 +1810,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(mean =) 27.35 (cm³) ALLOW ecf if different\nticks are involved\nNo ecf if no ticks or\nonly one tick is present\nREJECT 3 decimal\nplaces",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1159,7 +1841,7 @@
      "problem_md": "The student uses 25.0 cm³ of potassium hydroxide solution with a concentration of 0.500 mol/dm³. The mean volume of sulfuric acid added is 26.50 cm³. This is the equation for the reaction. 2KOH(aq) + H₂SO₄(aq) → K₂SO₄(aq) + 2H₂O(l) Calculate the concentration of the sulfuric acid. concentration of sulfuric acid = mol/dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (n KOH =) 0.025 x 0.5(00) OR 0.0125 (mol) correct answer scores 3\nmarks\nM2 (n H₂SO₄ =) 0.0125 ÷ 2 OR 0.00625 (mol)\nM3 (conc = 0.00625 ÷ 0.0265 =) 0.236 (mol/dm³) ALLOW 0.472 /0.118\nfor 2 marks\nALLOW any number of\nsig figs except 1\nREJECT incorrect\nALTERNATIVE METHOD rounding for 1 mark\nC₁ X V₁ = C₂ X V₂\n0.5 X 25.0 /26.5 = C₂\nC₂ = 0.472\nDivide by 2 =0.236\nSo 1000 can be ignored",
+     "solution_md": "**Answer: 0.236 mol/dm³.**\n*Step 1 — moles of KOH:* n = c × V = 0.500 × 25.0 ÷ 1000 = 0.0125 mol.\n*Step 2 — moles of H₂SO₄:* the equation 2KOH + H₂SO₄ → K₂SO₄ + 2H₂O shows the alkali : acid ratio is 2 : 1, so n(H₂SO₄) = 0.0125 ÷ 2 = 0.00625 mol.\n*Step 3 — concentration of the acid:* c = n ÷ V = 0.00625 ÷ 0.0265 = 0.236 mol/dm³, using the mean titre of 26.50 cm³ converted to dm³.\nThe halving in Step 2 is where marks are lost: forgetting the 2 in front of KOH would give 0.472 mol/dm³, double the true concentration.",
      "mark_points": [
       {
        "id": "2025-06-5-d-i-MP1",
@@ -1188,6 +1870,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (n KOH =) 0.025 x 0.5(00) OR 0.0125 (mol) correct answer scores 3\nmarks\nM2 (n H₂SO₄ =) 0.0125 ÷ 2 OR 0.00625 (mol)\nM3 (conc = 0.00625 ÷ 0.0265 =) 0.236 (mol/dm³) ALLOW 0.472 /0.118\nfor 2 marks\nALLOW any number of\nsig figs except 1\nREJECT incorrect\nALTERNATIVE METHOD rounding for 1 mark\nC₁ X V₁ = C₂ X V₂\n0.5 X 25.0 /26.5 = C₂\nC₂ = 0.472\nDivide by 2 =0.236\nSo 1000 can be ignored",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:5-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1197,7 +1901,7 @@
      "problem_md": "The student repeats the titration without the methyl orange indicator. They add exactly 26.50 cm³ of sulfuric acid to the potassium hydroxide solution. Describe how the student could obtain pure, dry potassium sulfate crystals from the reaction mixture.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that refers to the following points\nM1 heat the solution of potassium sulfate until it is If heated to dryness\npartly evaporated / crystals form /saturated max 1 mark\nsolution\nIf just left the solution\nto evaporate only M3\nand M4 can be scored\nM2 allow the solution to cool / to crystallise\nM3 filter (the solution) to obtain the crystals ALLOW decant the\nsolution/liquid from the\ncrystals\nIGNORE wash the\ncrystals\nM4 leave the crystals to dry / dry the crystals with ALLOW place the\nfilter paper /dry in a (warm) oven /dry in a warm crystals in a desiccator\nplace\nNo M4 if heated directly\nwith a Bunsen burner/\nhot oven",
+     "solution_md": "**Answer: evaporate the solution until some crystals form, let it cool so crystals grow, filter them off, then dry them gently.**\n*Step 1 — concentrate:* gently heat the potassium sulfate solution in an evaporating basin so that some of the water boils away; stop when the solution is saturated and crystals just begin to form. Do not heat it to complete dryness — the solid would spit and overheat, so only partial evaporation is wanted.\n*Step 2 — crystallise:* leave the concentrated solution to cool; potassium sulfate crystals keep growing as it cools.\n*Step 3 — separate:* filter the mixture, keeping the crystals on the filter paper (decanting the liquid away from the crystals works too).\n*Step 4 — dry:* dab the crystals between filter papers and leave them to dry in a warm place or in a desiccator — not in a hot oven or over a fierce flame, which could spoil them. That leaves pure, dry potassium sulfate crystals from the 26.50 cm³ reaction mixture.",
      "mark_points": [
       {
        "id": "2025-06-5-d-ii-MP1",
@@ -1231,6 +1935,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that refers to the following points\nM1 heat the solution of potassium sulfate until it is If heated to dryness\npartly evaporated / crystals form /saturated max 1 mark\nsolution\nIf just left the solution\nto evaporate only M3\nand M4 can be scored\nM2 allow the solution to cool / to crystallise\nM3 filter (the solution) to obtain the crystals ALLOW decant the\nsolution/liquid from the\ncrystals\nIGNORE wash the\ncrystals\nM4 leave the crystals to dry / dry the crystals with ALLOW place the\nfilter paper /dry in a (warm) oven /dry in a warm crystals in a desiccator\nplace\nNo M4 if heated directly\nwith a Bunsen burner/\nhot oven",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:5-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1257,7 +1983,7 @@
      "problem_md": "Give the test for hydrogen.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A lighted /burning /flame splint pops REJECT a glowing splint\nIGNORE squeaky pop\ntest alone",
+     "solution_md": "**Answer: hold a lighted splint at the gas — it burns with a pop.**\nThe test for hydrogen is a lighted (burning) splint: the hydrogen ignites with a pop sound, often described as a squeaky pop. A glowing splint is the test for oxygen and would be the wrong tool here — hydrogen needs a flame, not a glowing splint, and the pop is what identifies the gas.",
      "mark_points": [
       {
        "id": "2025-06-6-a-i-MP1",
@@ -1276,6 +2002,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A lighted /burning /flame splint pops REJECT a glowing splint\nIGNORE squeaky pop\ntest alone",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:6-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1285,7 +2033,7 @@
      "problem_md": "State what the symbol ⇌ represents.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "reversible (reaction) ALLOW goes both ways\n/can go forwards and\nbackwards at the same\ntime\nIGNORE (dynamic)\nequilibrium",
+     "solution_md": "**Answer: the ⇌ symbol shows that the reaction is reversible.**\nBoth changes happen at once in the sealed container: the forward change (hydrogen and iodine vapour joining to make hydrogen iodide) and the backward change (hydrogen iodide breaking apart again). So ⇌ means the reaction goes both ways at the same time — naming “equilibrium” misses the point, because the symbol itself is telling you the change can run forwards and backwards.",
      "mark_points": [
       {
        "id": "2025-06-6-a-ii-MP1",
@@ -1304,6 +2052,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "reversible (reaction) ALLOW goes both ways\n/can go forwards and\nbackwards at the same\ntime\nIGNORE (dynamic)\nequilibrium",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:6-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1313,7 +2083,7 @@
      "problem_md": "The temperature of the reaction mixture is increased to 600°C, but the pressure is kept at 2 atm. Explain the effect, if any, on the yield of hydrogen iodide at equilibrium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points\nM1 yield increases AND reaction shifts towards the ALLOW yield increases\nright hand side AND forward reaction\nM2 as the (forward) reaction is endothermic M2 dep on yield\nincreases or missing\nIGNORE references to\nLe Chatelier",
+     "solution_md": "**Answer: the yield of hydrogen iodide increases, because the forward reaction is endothermic.**\nThe equation carries ΔH = +26 kJ/mol, so the forward reaction takes heat in. Raising the temperature from 500 °C to 600 °C shifts the equilibrium position towards the right-hand side — the endothermic direction — because the equilibrium responds by absorbing the extra heat. More HI is present at equilibrium, so the yield increases; the pressure is unchanged at 2 atm, so it plays no part here.",
      "mark_points": [
       {
        "id": "2025-06-6-b-i-MP1",
@@ -1337,6 +2107,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points\nM1 yield increases AND reaction shifts towards the ALLOW yield increases\nright hand side AND forward reaction\nM2 as the (forward) reaction is endothermic M2 dep on yield\nincreases or missing\nIGNORE references to\nLe Chatelier",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:6-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1346,7 +2138,7 @@
      "problem_md": "The pressure of the reaction mixture is decreased to 1 atm but the temperature is kept at 500°C. Explain the effect, if any, on the yield of hydrogen iodide at equilibrium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points\nM1 no effect on the yield\nM2 as there are the same number of moles /molecules M2 dep on M1 or\n/2 moles /2 molecules on both sides (so no effect on missing\nthe position of the equilibrium)\nIGNORE references to\nLe Chatelier",
+     "solution_md": "**Answer: no effect on the yield, because there are the same number of gas molecules on both sides of the equation.**\nH₂(g) + I₂(g) ⇌ 2HI(g): one molecule of hydrogen plus one molecule of iodine makes two molecules of hydrogen iodide — 2 moles of gas on the left and 2 moles on the right. A pressure change only shifts an equilibrium when the mole totals differ, so dropping the pressure from 2 atm to 1 atm at 500 °C leaves the position of equilibrium, and the yield of HI, exactly as before.",
      "mark_points": [
       {
        "id": "2025-06-6-b-ii-MP1",
@@ -1370,6 +2162,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points\nM1 no effect on the yield\nM2 as there are the same number of moles /molecules M2 dep on M1 or\n/2 moles /2 molecules on both sides (so no effect on missing\nthe position of the equilibrium)\nIGNORE references to\nLe Chatelier",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:6-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1379,7 +2193,7 @@
      "problem_md": "An excess of hydrogen reacts with 50.8 g of iodine. At equilibrium, the yield of hydrogen iodide is 80%. Calculate the volume, in cm³, of hydrogen iodide produced at rtp. Give your answer in standard form. [at rtp, molar volume = 24 000 cm³] volume of hydrogen iodide = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (nI₂ =) 50.8 OR 0.2(0) (mol) correct answer scores 4\n254\nM2 (nHI =) 0.2(0) × 2 × 80 OR 0.32 (mol) ALLOW ecf throughout\n100 as long as attempt to\ncalculate moles\nM3 (volume of HI) = 0.32 × 24 000 OR 7 680 (cm³)\nM4 7.68 × 10³ / 7.7 × 10³ (cm³) 3.84 × 10³ /9.6 × 10³\n/1.92 × 10³ scores 3\n3840 / 9600 / 1920\nscores 2\n1.5(36) x 104 scores 3\n15360 scores 2\nALTERNATIVE METHOD\nM1 254g gives 48000 cm³ so M2 50.8g gives 9600 cm³\nso M3 9600 x 80/100\nM4 7.68 x 103 cm³",
+     "solution_md": "**Answer: 7.68 × 10³ cm³ (that is 7 680 cm³).**\n*Step 1 — moles of iodine:* n(I₂) = 50.8 ÷ 254 = 0.2 mol.\n*Step 2 — moles of HI:* H₂ + I₂ → 2HI makes 2 mol of HI for every 1 mol of I₂, and only 80% of that maximum is actually formed: 0.2 × 2 = 0.4 mol theoretical, then 0.4 × 80 ÷ 100 = 0.32 mol of HI at equilibrium.\n*Step 3 — volume at rtp:* volume = 0.32 × 24 000 = 7 680 cm³.\n*Step 4 — standard form:* 7 680 cm³ expressed in standard form is 7.68 × 10³ cm³.\nThe hydrogen is in excess, so the iodine is the limiting reactant, and the 80% yield is applied after the mole ratio — applying it in the wrong order would give 9 600 cm³ or 3 840 cm³ instead.",
      "mark_points": [
       {
        "id": "2025-06-6-c-MP1",
@@ -1398,6 +2212,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (nI₂ =) 50.8 OR 0.2(0) (mol) correct answer scores 4\n254\nM2 (nHI =) 0.2(0) × 2 × 80 OR 0.32 (mol) ALLOW ecf throughout\n100 as long as attempt to\ncalculate moles\nM3 (volume of HI) = 0.32 × 24 000 OR 7 680 (cm³)\nM4 7.68 × 10³ / 7.7 × 10³ (cm³) 3.84 × 10³ /9.6 × 10³\n/1.92 × 10³ scores 3\n3840 / 9600 / 1920\nscores 2\n1.5(36) x 104 scores 3\n15360 scores 2\nALTERNATIVE METHOD\nM1 254g gives 48000 cm³ so M2 50.8g gives 9600 cm³\nso M3 9600 x 80/100\nM4 7.68 x 103 cm³",
+      "source_reference": "MS of record for 2025-06/2C (sha256 5738e79ef6ad0ce8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2C QP (extracted part of record)",
+       "2025-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2C:6-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

@@ -1,6 +1,6 @@
 # 4PH1/1P — 2020-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-01:4PH1/1P` · qp sha256 `3ac1cfeed0766950…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-01:4PH1/1P` · qp sha256 `3ac1cfeed0766950…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -11,7 +11,10 @@ The passage describes some of the properties of magnets and magnetic fields. Use
 The passage describes some of the properties of magnets and magnetic fields. Use words from the box to complete the passage. aluminium copper hard negative north positive soft south steel Each word may be used once, more than once or not at all. The north pole of one magnet will repel the pole of another magnet. There is attraction between and magnets. Materials that are difficult to magnetise are called magnetic materials. The direction of the magnetic field lines for a magnet is from to south. Iron is a magnetic material.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > north; this order only
 > steel;
@@ -38,7 +41,10 @@ The upward force acting on the ship is called upthrust. This force is shown on t
 ![diagram — official paper figure (qp.pdf p.4)](assets/asset_2_a_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > downward arrow labelled weight; ignore starting point of
 > arrow
@@ -56,7 +62,10 @@ The upward force acting on the ship is called upthrust. This force is shown on t
 Forces are vector quantities. State what is meant by the term vector quantity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (a quantity with) magnitude; allow size, amount
 > ignore quantity,
@@ -70,7 +79,10 @@ Forces are vector quantities. State what is meant by the term vector quantity.
 Give another example of a vector quantity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any correct vector; ignore force, any
 > named force e.g.
@@ -85,7 +97,10 @@ Give another example of a vector quantity.
 State the formula linking pressure difference, height, density and gravitational field strength (g).
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure (difference) = height × density × g; allow standard symbols
 > and rearrangements
@@ -100,7 +115,10 @@ State the formula linking pressure difference, height, density and gravitational
 The bottom of the ship is 15.8 m below the surface of the sea. Show that the pressure acting on the bottom of the ship is approximately 260 kPa. [density of seawater = 1030 kg/m³]
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow g = 9.8, 9.81
 > evaluation of pressure difference in Pa OR kPa to at -1 for POT error unless
@@ -121,7 +139,10 @@ The bottom of the ship is 15.8 m below the surface of the sea. Show that the pre
 Explain why the bottom of the ship is deeper below the surface of the sea when the ship is fully loaded with cargo.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea that {weight of ship / downwards allow ship is heavier,
@@ -151,7 +172,10 @@ Which quantity is defined as the rate of flow of charge?
 - **(D)** voltage
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (current);
 > B is incorrect because power is the rate of energy transferred
@@ -170,7 +194,10 @@ Which quantity is defined as the energy transferred per unit charge passed?
 - **(D)** voltage  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (voltage);
 > A is incorrect because current is the rate of flow of charge
@@ -186,7 +213,10 @@ On Diagram 1, draw a voltmeter to measure the voltage of resistor S.
 ![diagram — official paper figure (qp.pdf p.6) — shared with asset_3_c_diagram_stem](assets/asset_3_c_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct voltmeter symbol used;
 > voltmeter drawn in parallel with S; condone drawn in parallel
@@ -199,7 +229,10 @@ On Diagram 1, draw a voltmeter to measure the voltage of resistor S.
 Deduce the readings on the ammeters. current measured by A₁ = A current measured by A₂ = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.20 (A); this order only
 > allow 0.2 (A)
@@ -213,7 +246,10 @@ Deduce the readings on the ammeters. current measured by A₁ = A current measur
 Resistor R has a resistance of 11 Ω. Calculate the voltage across resistor R. voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltage = current × resistance; formula should be seen or
 > implied by calculation
@@ -234,7 +270,10 @@ Resistor R has a resistance of 11 Ω. Calculate the voltage across resistor R. v
 Explain how the voltage across resistor R compares with the voltage across the battery.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that voltage across battery is the same as allow numerical value given
 > voltage across R; e.g. ‘voltage of battery =
@@ -252,7 +291,10 @@ Diagram 2 shows a different circuit containing a battery, an ammeter and a therm
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_3_d_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that resistance (of thermistor) changes; allow even if relationship is
 > the wrong way round
@@ -278,7 +320,10 @@ A student investigates how much pressure she exerts on the ground when she is st
 State the formula linking weight, mass and gravitational field strength (g).
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > weight = mass × gravitational field strength; allow rearrangements and
 > standard symbols e.g. W =
@@ -292,7 +337,10 @@ State the formula linking weight, mass and gravitational field strength (g).
 Calculate the mass of the student. mass = kg
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution or rearrangement;
 > evaluation;
@@ -307,7 +355,10 @@ Calculate the mass of the student. mass = kg
 The squares on the paper have a side length of 2 cm. Estimate the area of the student’s foot in contact with the ground. area = cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of counting squares to find area; allow attempt to find
 > area by splitting into
@@ -330,7 +381,10 @@ The squares on the paper have a side length of 2 cm. Estimate the area of the st
 State the formula linking pressure, force and area.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure = force / area; allow standard symbols
 > and rearrangements e.g.
@@ -343,7 +397,10 @@ State the formula linking pressure, force and area.
 The weight of the student is 520 N. Calculate the pressure the student exerts on the ground when she is standing on both feet. Give the unit. pressure = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dimensionally correct substitution; allow ecf from (b)(i)
 > evidence of doubling area or halving pressure to
@@ -373,7 +430,10 @@ A bus transports passengers. © Mikbiz/Shutterstock
 Give the letters of the sections where the bus is stationary.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B, D, F; all required for the mark
 > reject if additional
@@ -386,7 +446,10 @@ Give the letters of the sections where the bus is stationary.
 Calculate the speed of the bus during section C of the journey. Give your answer in m / s. speed = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of speed = distance / time; seen anywhere
 > allow symbols
@@ -412,7 +475,10 @@ Explain what the graph shows about the speed of the bus in section E compared wi
 ![graph — official paper figure (qp.pdf p.13)](assets/asset_5_a_iii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that speed of bus is greater in section A;
 > (because) line is steeper / gradient is larger / eq;
@@ -426,7 +492,10 @@ Another bus travels a distance of 7.0 km in a time of 14 minutes. This bus trave
 ![graph — official paper figure (qp.pdf p.12) — shared with asset_5_b_graph_stem](assets/asset_5_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > single horizontal line drawn; judge by eye
 > line must extend the
@@ -450,7 +519,10 @@ A teacher makes a hot drink. He puts the drink in a cup designed to keep the dri
 ![diagram — official paper figure (qp.pdf p.14) — shared with asset_6_q_diagram_stem](assets/asset_6_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any six from:
 > MP1. cup slows down/stops energy transfer to allow idea that energy
@@ -491,7 +563,10 @@ Diagram 2 shows the pressure gauge when the piston is at its initial position. 2
 ![diagram — official paper figure (qp.pdf p.16)](assets/asset_7_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 24 (kPa);
 
@@ -502,7 +577,10 @@ Diagram 2 shows the pressure gauge when the piston is at its initial position. 2
 The piston is pushed in so that the volume of trapped air in the syringe is halved. The temperature of the trapped air remains constant. Explain how the reading on the pressure gauge will change when the piston is pushed in.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. reading increases / pressure increases;
@@ -522,7 +600,10 @@ The piston is pushed in so that the volume of trapped air in the syringe is halv
 State how the motion of air particles inside the syringe changes when the air is cooled.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > {speed / velocity / KE} of particles decreases; allow less frequent
 > collisions
@@ -536,7 +617,10 @@ State how the motion of air particles inside the syringe changes when the air is
 Explain how the pressure of the trapped air inside the syringe changes when the air is cooled. Refer to particles in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure decreases;
 > particles collide with walls less often;
@@ -558,7 +642,10 @@ A car is moving along a road.
 State the formula linking acceleration, change in velocity and time taken.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > acceleration = change in velocity / time; allow rearrangements
 > and standard symbols
@@ -572,7 +659,10 @@ State the formula linking acceleration, change in velocity and time taken.
 Calculate the time taken for the car to accelerate to 35 m/s. time = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -589,7 +679,10 @@ Calculate the time taken for the car to accelerate to 35 m/s. time = s
 A radar speed gun is used to measure the speed of the moving car. © Petar An/Shutterstock The radar speed gun emits radio waves towards the moving car. The moving car reflects the radio waves back to a detector on the gun. The detected radio waves have a different frequency from the emitted radio waves. This change in frequency is used to measure the speed of the moving car. Explain this change in frequency when the car is moving towards the radar speed gun.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. frequency increases;
@@ -616,7 +709,10 @@ A teacher investigates the penetrating ability of the gamma rays from a gamma so
 Name a suitable radiation detector that the teacher could use.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Geiger-Muller tube / GM tube; allow Geiger counter, Geiger
 > meter, GM detector
@@ -628,7 +724,10 @@ Name a suitable radiation detector that the teacher could use.
 State the independent variable in the teacher’s investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (absorbing) material; allow absorber
 
@@ -639,7 +738,10 @@ State the independent variable in the teacher’s investigation.
 Explain why every absorbing material used in the investigation has a thickness of 1 cm.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea that thickness also affects the
@@ -655,7 +757,10 @@ Explain why every absorbing material used in the investigation has a thickness o
 Suggest one improvement the teacher could make to this method.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > measure count over longer time / take more allow quoted time longer
 > repeats / measure background count; than 3 seconds
@@ -669,7 +774,10 @@ On the grid, plot a bar chart of the mean count rate for each absorbing material
 ![grid — official paper figure (qp.pdf p.22)](assets/asset_9_e_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scale chosen (>50% of grid ignore orientation
 > used); do not accept multiples of 30
@@ -689,7 +797,10 @@ Why is a bar chart the correct way to display the results?
 - **(D)** count rate is not a continuous variable
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (absorbing material is not a continuous variable);
 > A is incorrect because absorbing material is not a continuous variable
@@ -703,7 +814,10 @@ Why is a bar chart the correct way to display the results?
 A student concludes that plastic is the best absorber of gamma radiation because plastic gives the largest mean count rate. Evaluate the student’s conclusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore student is right/wrong
 > idea that the lower the count, the better the allow RA
@@ -726,7 +840,10 @@ This question is about light.
 Describe what happens to the light ray when it enters the prism at point A.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > light {refracts, bends, changes direction,
 > changes speed, changes wavelength} = 1 mark;
@@ -740,7 +857,10 @@ Describe what happens to the light ray when it enters the prism at point A.
 State the name of line XY.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > normal;
 
@@ -751,7 +871,10 @@ State the name of line XY.
 State the formula linking critical angle and refractive index.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sin(c) = 1/n; allow in words and
 > rearrangements
@@ -763,7 +886,10 @@ State the formula linking critical angle and refractive index.
 The refractive index for the glass in this prism is 1.6 Calculate the critical angle for the glass in this prism. critical angle = °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -782,7 +908,10 @@ Complete Diagram 1 by continuing the path of the light ray from point B.
 ![diagram — official paper figure (qp.pdf p.24) — shared with asset_10_a_diagram_stem](assets/asset_10_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > TIR at the glass/air boundary; allow ecf from (iv) that
 > would suggest
@@ -800,7 +929,10 @@ Diagram 2 shows a similar prism that is made from a material with a different re
 ![diagram — official paper figure (qp.pdf p.26)](assets/asset_10_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > light ray is refracted out into the air; ray does not need to
 > show deviation
@@ -825,7 +957,10 @@ Technetium-99m has a half-life of 6 hours. A sample of technetium-99m has an ini
 ![graph — official paper figure (qp.pdf p.28)](assets/asset_11_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > activity shown to decrease over time;
 > descending curve getting shallower starting at
@@ -843,7 +978,10 @@ Technetium-99m has a half-life of 6 hours. A sample of technetium-99m has an ini
 Technetium-99m does not exist naturally. Suggest why technetium-99m is usually made at the hospital where it is used.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that it decays very quickly / activity will ignore ‘it has a short half-
 > be zero by the time it is injected / there will life’
@@ -856,7 +994,10 @@ Technetium-99m does not exist naturally. Suggest why technetium-99m is usually m
 Explain why technetium-99m is an effective isotope to use as a medical tracer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > • idea that gamma can penetrate out of the
@@ -879,7 +1020,10 @@ Explain why technetium-99m is an effective isotope to use as a medical tracer.
 The gamma radiation emitted by technetium-99m is potentially harmful to humans. Discuss the risks of using technetium-99m to doctors and to patients.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > harmful effect of gamma radiation given; e.g.
 > • cancer
@@ -907,7 +1051,10 @@ The diagram shows the orbital paths of Mars and Saturn. Not to scale Saturn Sun 
 ![diagram — official paper figure (qp.pdf p.30)](assets/asset_12_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > comet drawn in orbit around the Sun;
 > orbital path is elliptical; judge by eye
@@ -925,7 +1072,10 @@ The table gives some information about the orbits of Mars and Saturn. Mars Satur
 ![table — official paper figure (qp.pdf p.31)](assets/asset_12_b_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > attempted use of orbital speed formula;
 > valid substitution into orbital speed formula; allow for either planet

@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-26T21:36:36Z",
- "generator": "official_examq_extract.py v0.24.0 (ADR-039) series=2022-06 paper=2PR",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2022-06 paper=2PR + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:physics:4ph1:2022-06:4PH1/2PR",
  "source": {
   "qp_sha256": "81a797320f4eb725cbe5434730692bce45dd2bafee6f056b58080eaa6246c9bc",
@@ -34,7 +34,7 @@
      "problem_md": "The boxes give four points, A, B, C and D, and four star classifications. Draw lines connecting each point to the correct star classification. Point Star classification A star similar to the Sun B white dwarf C red giant D very bright blue star",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "1 mark for each correct line;;;;\nreject any box from the\nleft with 2 lines",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-1-a-MP1",
@@ -65,7 +65,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "1 mark for each correct line;;;;\nreject any box from the\nleft with 2 lines",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)",
@@ -74,7 +83,7 @@
      "problem_md": "Describe what is meant by the term absolute magnitude.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(a measure of) brightness; allow power,\nluminosity, intensity\n(of a star) at a {standard / fixed / same} distance; allow correct distance\ne.g. 10 parsecs/32(.6)\nlight years\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-1-b-MP1",
@@ -93,7 +102,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(a measure of) brightness; allow power,\nluminosity, intensity\n(of a star) at a {standard / fixed / same} distance; allow correct distance\ne.g. 10 parsecs/32(.6)\nlight years\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -112,7 +130,7 @@
      "problem_md": "Describe an investigation to determine the speed of sound. You may draw a diagram to help your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any five from: a fully labelled diagram can score all\nthe marks\nMP1. outlines a viable method; e.g.\n• measuring time for a known\ndistance\n• measuring wavelength for a known\nfrequency\nMP2. realistic values suggested for e.g.\nexperiment to work; • at least 1m for microphones/sound\nsensors and oscilloscope/data\nlogger method\n• at least 100m for seeing and\nhearing a clap method\n• at least 50m for wall and echo\nmethod\n• wavelength measured at least\n10cm\nMP3. suitable measuring instrument named; e.g. stop clock, stopwatch, ruler,\ntape measure, oscilloscope, trundle\nwheel, timer\nMP4. further detail of setup; e.g.\n• start timing when see a clap and\nstop when hear it\n• clap by wall and time how long for\nclap to come back\n• moving a microphone until\nwaveforms line up on oscilloscope\n• for echo method, idea time and\ndistance is “there and back”\nMP5. idea of repeats AND average; allow repeats AND identifying\nanomalies\nMP6. Correct formula for described method; e.g.\n• speed = distance / time\n• speed = frequency × wavelength",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-2-a-MP1",
@@ -131,7 +149,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any five from: a fully labelled diagram can score all\nthe marks\nMP1. outlines a viable method; e.g.\n• measuring time for a known\ndistance\n• measuring wavelength for a known\nfrequency\nMP2. realistic values suggested for e.g.\nexperiment to work; • at least 1m for microphones/sound\nsensors and oscilloscope/data\nlogger method\n• at least 100m for seeing and\nhearing a clap method\n• at least 50m for wall and echo\nmethod\n• wavelength measured at least\n10cm\nMP3. suitable measuring instrument named; e.g. stop clock, stopwatch, ruler,\ntape measure, oscilloscope, trundle\nwheel, timer\nMP4. further detail of setup; e.g.\n• start timing when see a clap and\nstop when hear it\n• clap by wall and time how long for\nclap to come back\n• moving a microphone until\nwaveforms line up on oscilloscope\n• for echo method, idea time and\ndistance is “there and back”\nMP5. idea of repeats AND average; allow repeats AND identifying\nanomalies\nMP6. Correct formula for described method; e.g.\n• speed = distance / time\n• speed = frequency × wavelength",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)(i)",
@@ -140,7 +167,7 @@
      "problem_md": "Determine the period of the sound wave. period = s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "period represented by 4 squares;\ncorrect use of x-scale; allow ECF from wrong number of\nsquares if clear in working\ncorrect evaluation; -1 POT error\nanswer of 0.01, 0.04 (s) scores 2\ne.g.\nperiod = 4 squares\nperiod = 4 × 5.0 (×10⁻³)\nperiod = 20 ms = 2.0 × 10⁻² (s) allow 0.02 (s)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-2-b-i-MP1",
@@ -159,7 +186,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "period represented by 4 squares;\ncorrect use of x-scale; allow ECF from wrong number of\nsquares if clear in working\ncorrect evaluation; -1 POT error\nanswer of 0.01, 0.04 (s) scores 2\ne.g.\nperiod = 4 squares\nperiod = 4 × 5.0 (×10⁻³)\nperiod = 20 ms = 2.0 × 10⁻² (s) allow 0.02 (s)",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)(ii)",
@@ -168,7 +204,7 @@
      "problem_md": "Calculate the frequency of the sound wave. frequency = Hz",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into given formula; allow ECF from (i)\ncorrect evaluation;\ne.g.\nfrequency = 1 / 0.02\nfrequency = 50 (Hz)\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-2-b-ii-MP1",
@@ -187,7 +223,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into given formula; allow ECF from (i)\ncorrect evaluation;\ne.g.\nfrequency = 1 / 0.02\nfrequency = 50 (Hz)\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -210,7 +255,7 @@
      "problem_md": "Neutral sulfur particles can become positively charged sulfur particles. Describe the difference between a neutral sulfur particle and a positively charged sulfur particle.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "neutral particle has same number of protons and ignore neutral particle has\nelectrons; no charge\npositive particle has more protons than electrons; allow positive particle has\nlost electrons\nreject positive particle has\ngained protons",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-3-a-MP1",
@@ -229,7 +274,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "neutral particle has same number of protons and ignore neutral particle has\nelectrons; no charge\npositive particle has more protons than electrons; allow positive particle has\nlost electrons\nreject positive particle has\ngained protons",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)",
@@ -238,7 +292,7 @@
      "problem_md": "Diagram 1 shows a section of the SPS. positive negative plate plate P Diagram 1 Positively charged sulfur particles are introduced at point P and accelerate to the right. Explain why the positively charged sulfur particles accelerate.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(sulfur particles are) attracted to negative accept correct use of “like\nplate/repelled by positive plate; charges repel” or “unlike\ncharges attract”\n(sulfur) particles experiences a (resultant) force (to the\nright);",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-3-b-MP1",
@@ -269,7 +323,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(sulfur particles are) attracted to negative accept correct use of “like\nplate/repelled by positive plate; charges repel” or “unlike\ncharges attract”\n(sulfur) particles experiences a (resultant) force (to the\nright);",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(c)(i)",
@@ -278,7 +341,7 @@
      "problem_md": "A magnetic force acts on the positively charged sulfur particle. This force makes the particle travel in a circle. The force is labelled F. Use the left-hand rule to determine the direction of the applied magnetic field. A opposite to the direction of the velocity B along direction of force C out of the page D into the page",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "D – (into the page);\nA is incorrect because the force, direction of travel and\nmagnetic field must be at right angles to each other\nB is incorrect because the force, direction of travel and\nmagnetic field must be at right angles to each other\nC is incorrect because this would result in a force in\nthe opposite direction to that shown",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-3-c-i-MP1",
@@ -297,7 +360,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "D – (into the page);\nA is incorrect because the force, direction of travel and\nmagnetic field must be at right angles to each other\nB is incorrect because the force, direction of travel and\nmagnetic field must be at right angles to each other\nC is incorrect because this would result in a force in\nthe opposite direction to that shown",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(c)(ii)",
@@ -306,7 +378,7 @@
      "problem_md": "The tube has a radius of 1.1 km and the sulfur particle has an orbital speed of 2.9 × 10⁸ m/s. Calculate the orbital period of the sulfur particle. orbital period = s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into given formula;\nrearrangement;\nevaluation; -1 for POT error\ne.g.\n2.9 × 10⁸ = (2 × π × 1.1(× 10³)) ÷ orbital period\norbital period = (2 × π × 1.1(× 10³)) ÷ 2.9 × 10⁸\n(orbital period =) 2.4 × 10⁻⁵ (s) allow 2.383… × 10⁻⁵ (s)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-3-c-ii-MP1",
@@ -325,7 +397,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into given formula;\nrearrangement;\nevaluation; -1 for POT error\ne.g.\n2.9 × 10⁸ = (2 × π × 1.1(× 10³)) ÷ orbital period\norbital period = (2 × π × 1.1(× 10³)) ÷ 2.9 × 10⁸\n(orbital period =) 2.4 × 10⁻⁵ (s) allow 2.383… × 10⁻⁵ (s)",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -348,7 +429,7 @@
      "problem_md": "The sample of water has a mass of 0.45 kg. Calculate the energy required to increase the temperature of the water from 16 °C to 100 °C. [specific heat capacity of water = 4200 J / kg °C] energy = J",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "temperature difference calculated; e.g. 84 seen\nor 100 - 16 seen\nsubstitution into given formula; allow ecf for incorrect\ntemperature difference\ncorrect evaluation; 158 000 (J) scores 2 marks\nonly\ne.g.\n∆T = 100 – 16 = 84 (°C)\nenergy supplied = 0.45 × 4200 × 84\n(energy supplied =) 160 000 (J) allow 159 000, 158 760 (J)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-4-a-MP1",
@@ -367,7 +448,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "temperature difference calculated; e.g. 84 seen\nor 100 - 16 seen\nsubstitution into given formula; allow ecf for incorrect\ntemperature difference\ncorrect evaluation; 158 000 (J) scores 2 marks\nonly\ne.g.\n∆T = 100 – 16 = 84 (°C)\nenergy supplied = 0.45 × 4200 × 84\n(energy supplied =) 160 000 (J) allow 159 000, 158 760 (J)",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)(i)",
@@ -376,7 +466,7 @@
      "problem_md": "Use the graph to determine the time taken from when the water started to boil to when the water stopped boiling. time taken = minutes",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(7.4 – 3.0) = 4.4 (minutes); allow 4 minutes and 24\nseconds, 4 and 4/10\nminutes",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-4-b-i-MP1",
@@ -409,7 +499,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(7.4 – 3.0) = 4.4 (minutes); allow 4 minutes and 24\nseconds, 4 and 4/10\nminutes",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)(ii)",
@@ -418,7 +517,7 @@
      "problem_md": "The heater used to heat the water has a power rating of 2200 W. Calculate the energy required to boil all of the water. energy = J",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "conversion of time into seconds; allow ECF from (i)\nsubstitution into P = W/t OR rearrangement; allow ECF from (i)\nallow substitution in\nminutes\ncorrect evaluation;\n9700, 9680 (J) scores 2\ne.g.\ntime = 264 (s)\n2200 = W / 264 OR W = P × t\nenergy supplied = 580 000 (J) allow 581 000, 580 800 (J)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-4-b-ii-MP1",
@@ -437,7 +536,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "conversion of time into seconds; allow ECF from (i)\nsubstitution into P = W/t OR rearrangement; allow ECF from (i)\nallow substitution in\nminutes\ncorrect evaluation;\n9700, 9680 (J) scores 2\ne.g.\ntime = 264 (s)\n2200 = W / 264 OR W = P × t\nenergy supplied = 580 000 (J) allow 581 000, 580 800 (J)",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(c)",
@@ -446,7 +554,7 @@
      "problem_md": "Give a reason why the liquid water should be stirred during the heating.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea of all water being the same temperature; allow idea of distributing\nthermal/heat (energy)\nevenly throughout water",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-4-c-MP1",
@@ -465,7 +573,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea of all water being the same temperature; allow idea of distributing\nthermal/heat (energy)\nevenly throughout water",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(d)",
@@ -474,7 +591,7 @@
      "problem_md": "When water boils, the liquid water becomes a gas called steam. Describe the changes in arrangement and motion of the molecules in liquid water and the molecules in steam.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "allow marks if seen on\ndiagrams\nallow particles for\nmolecules\narrangement\nidea that liquid has molecules that are close ignore random/irregular\ntogether; arrangement for liquid\nidea that gas has (widely) spaced molecules; and gas\nmotion\nidea that liquid has molecules that move/slide\npast each other;\nidea that gas has molecules that move\n{faster/freely/randomly/straight lines};\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-4-d-MP1",
@@ -493,7 +610,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "allow marks if seen on\ndiagrams\nallow particles for\nmolecules\narrangement\nidea that liquid has molecules that are close ignore random/irregular\ntogether; arrangement for liquid\nidea that gas has (widely) spaced molecules; and gas\nmotion\nidea that liquid has molecules that move/slide\npast each other;\nidea that gas has molecules that move\n{faster/freely/randomly/straight lines};\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -516,7 +642,7 @@
      "problem_md": "There is a step-up transformer at the power station end of a transmission line and a step-down transformer at a distant town. Explain why step-up transformers and step-down transformers are used in this way.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "step-up transformer increases voltage OR step-\ndown transformer decreases voltage;\nstep-up transformer reduces current;\n(lower current means) lower heating/energy\nlosses;\n(town) requires low voltage {for safety / to reduce\nchance of electrocution / so appliances operate\ncorrectly};",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-5-a-MP1",
@@ -535,7 +661,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "step-up transformer increases voltage OR step-\ndown transformer decreases voltage;\nstep-up transformer reduces current;\n(lower current means) lower heating/energy\nlosses;\n(town) requires low voltage {for safety / to reduce\nchance of electrocution / so appliances operate\ncorrectly};",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(b)(i)",
@@ -544,7 +679,7 @@
      "problem_md": "State the formula linking the input voltage, the output voltage and the turns ratio for a transformer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Np/Ns = Vp/Vs; allow any correct\nrearrangement or word\nformula\nallow n, T for turns\nallow 1, in for p\nallow 2, out for s",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-5-b-i-MP1",
@@ -563,7 +698,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Np/Ns = Vp/Vs; allow any correct\nrearrangement or word\nformula\nallow n, T for turns\nallow 1, in for p\nallow 2, out for s",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(b)(ii)",
@@ -572,7 +716,7 @@
      "problem_md": "The primary coil on a step-up transformer has 3300 turns. Calculate the number of turns required on the transformer’s secondary coil to step up the voltage from 15 kV to 340 kV. number of turns =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution;\nrearrangement;\nevaluation; -1 for POT error\ne.g.\n3300/Ns = 15/340\nNs = (3300 × 340) ÷ 15\n(Ns =) 75 000 allow 74 800",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-5-b-ii-MP1",
@@ -591,7 +735,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution;\nrearrangement;\nevaluation; -1 for POT error\ne.g.\n3300/Ns = 15/340\nNs = (3300 × 340) ÷ 15\n(Ns =) 75 000 allow 74 800",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(c)(i)",
@@ -600,7 +753,7 @@
      "problem_md": "Suggest which energy store of the transformer increases as a result of the efficiency being less than 100%.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "thermal (store); condone heat",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-5-c-i-MP1",
@@ -619,7 +772,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "thermal (store); condone heat",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(c)(ii)",
@@ -628,7 +790,7 @@
      "problem_md": "The iron core of a transformer is an electrical conductor. When the transformer is in use, the primary coil causes a changing magnetic field in the iron core. This causes a small current to be induced in the core. Explain how a current is induced in the core of the transformer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any three from:\nMP1. field lines cut by core;\nMP2. idea of an induced voltage;\nMP3. conductors have free electron(s);\nMP4. idea that there is a force on the\nelectron(s);\nMP5. idea that the movement of electrons is the\ncurrent;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-5-c-ii-MP1",
@@ -647,7 +809,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any three from:\nMP1. field lines cut by core;\nMP2. idea of an induced voltage;\nMP3. conductors have free electron(s);\nMP4. idea that there is a force on the\nelectron(s);\nMP5. idea that the movement of electrons is the\ncurrent;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -670,7 +841,7 @@
      "problem_md": "Name the independent variable in this investigation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "angle of incidence; ignore incident ray",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-6-a-i-MP1",
@@ -689,7 +860,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "angle of incidence; ignore incident ray",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(a)(ii)",
@@ -698,7 +878,7 @@
      "problem_md": "The table shows the student’s results for an angle of incidence of 40°. Angle of refraction 1 (°) Angle of refraction 2 (°) Angle of refraction 3 (°) 22 23 67 Calculate the mean value for the angle of refraction. mean angle = degrees",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "recognising 67 (degrees) as anomalous; allow 1 mark if anomalous\nresult included\ne.g. 37, 37.3… (degrees)\nevaluation of a mean;\ne.g.\nmean angle = (22 + 23) / 2 = 23 (degrees) allow 22, 22.5 (degrees)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-6-a-ii-MP1",
@@ -729,7 +909,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "recognising 67 (degrees) as anomalous; allow 1 mark if anomalous\nresult included\ne.g. 37, 37.3… (degrees)\nevaluation of a mean;\ne.g.\nmean angle = (22 + 23) / 2 = 23 (degrees) allow 22, 22.5 (degrees)",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(a)(iii)",
@@ -738,7 +927,7 @@
      "problem_md": "Describe how the student could improve their method to get a more accurate value for the refractive index.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "n calculated for multiple angles;\nmean value obtained for n;\nOR\nidea of graph plotted of sin(i) against sin(r);\nn found from gradient of (sin(i)-sin(r)) graph;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-6-a-iii-MP1",
@@ -757,7 +946,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "n calculated for multiple angles;\nmean value obtained for n;\nOR\nidea of graph plotted of sin(i) against sin(r);\nn found from gradient of (sin(i)-sin(r)) graph;",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)(i)",
@@ -766,7 +964,7 @@
      "problem_md": "Calculate the refractive index of this material. refractive index =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into n = sin(i) ÷ sin(r) ;\nevaluation; 1.3 scores 1 mark only\ne.g.\nrefractive index = sin(82) ÷ sin(47)\n(refractive index =) 1.4 allow 1.35…",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-6-b-i-MP1",
@@ -785,7 +983,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into n = sin(i) ÷ sin(r) ;\nevaluation; 1.3 scores 1 mark only\ne.g.\nrefractive index = sin(82) ÷ sin(47)\n(refractive index =) 1.4 allow 1.35…",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)(ii)",
@@ -794,7 +1001,7 @@
      "problem_md": "State the formula linking critical angle and refractive index.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "sin(c) = 1/n; allow any correct\nrearrangement",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-6-b-ii-MP1",
@@ -813,7 +1020,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "sin(c) = 1/n; allow any correct\nrearrangement",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)(iii)",
@@ -822,7 +1038,7 @@
      "problem_md": "The refractive index of a different material is 1.7 Calculate the critical angle of this material. critical angle = degrees",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution and rearrangement;\nevaluation;\ne.g.\nc = sin⁻¹(1/1.7) = sin⁻¹(0.588…)\n(critical angle =) 36 (degrees) allow 36.03… (degrees)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-6-b-iii-MP1",
@@ -841,7 +1057,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution and rearrangement;\nevaluation;\ne.g.\nc = sin⁻¹(1/1.7) = sin⁻¹(0.588…)\n(critical angle =) 36 (degrees) allow 36.03… (degrees)",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(c)",
@@ -850,7 +1075,7 @@
      "problem_md": "Diagram 2 shows a ray of light travelling through an optical fibre. Diagram 2 The optical fibre is made of a material with a refractive index of 1.7 Explain the path of the ray in the optical fibre.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "light undergoes TIR;\n(because) angle (of incidence) is greater than\ncritical angle;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-6-c-MP1",
@@ -881,7 +1106,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "light undergoes TIR;\n(because) angle (of incidence) is greater than\ncritical angle;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -907,7 +1141,7 @@
      "problem_md": "The graph shows some data from an investigation into how the extension of the spring changes with an increasing force. Extension in cm 0 100 200 300 400 500 Force in N Describe the relationship shown by the graph.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that extension increases as force ignore positive correlation\nincreases;\nidea of a linear relationship;\nallow “force is proportional\nto extension” for 2 marks\nif no other marks scored\nthen mention of Hooke’s law\nscores 1 mark",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-7-a-MP1",
@@ -938,7 +1172,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that extension increases as force ignore positive correlation\nincreases;\nidea of a linear relationship;\nallow “force is proportional\nto extension” for 2 marks\nif no other marks scored\nthen mention of Hooke’s law\nscores 1 mark",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(b)",
@@ -947,7 +1190,7 @@
      "problem_md": "Diagram 2 shows the gate viewed from above. F 320 cm pivot 84 cm spring gate mechanism 480 N Diagram 2 The force the spring exerts on the gate is 480 N. Show that the moment of the force the spring exerts on the gate is about 400 Nm.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into moment = force × distance; ignore units\nevaluation of moment to at least 3s.f.;\n1 mark max. for reverse\ncalculation e.g. calculating\nthe force or the distance\ne.g.\nmoment = 480 × (0.)84\nmoment = 403 (Nm) allow 403.2 (Nm)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-7-b-MP1",
@@ -978,7 +1221,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into moment = force × distance; ignore units\nevaluation of moment to at least 3s.f.;\n1 mark max. for reverse\ncalculation e.g. calculating\nthe force or the distance\ne.g.\nmoment = 480 × (0.)84\nmoment = 403 (Nm) allow 403.2 (Nm)",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(c)",
@@ -987,7 +1239,7 @@
      "problem_md": "The force, F, is the minimum force needed to start opening the gate. Calculate the magnitude of force F. force F = N",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea of principle of moments; implied by substitution or\nwritten in words\nmoment of push force = F × 3.2; seen anywhere in calculation\nrearrangement;\nevaluation; -1 for POT error\nallow use of 400 Nm, giving\n125 N\nallow use of 403 Nm, giving\n125.9…, 126 (N)\ne.g.\n403.2 = F × 3.2 clockwise moment = anti-\nclockwise moment\n$F = 403.2 / 3.2$\n(F =) 130 (N) allow 126 (N)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-7-c-MP1",
@@ -1006,7 +1258,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea of principle of moments; implied by substitution or\nwritten in words\nmoment of push force = F × 3.2; seen anywhere in calculation\nrearrangement;\nevaluation; -1 for POT error\nallow use of 400 Nm, giving\n125 N\nallow use of 403 Nm, giving\n125.9…, 126 (N)\ne.g.\n403.2 = F × 3.2 clockwise moment = anti-\nclockwise moment\n$F = 403.2 / 3.2$\n(F =) 130 (N) allow 126 (N)",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(d)",
@@ -1015,7 +1276,7 @@
      "problem_md": "The spring is removed for testing. Explain what will happen to the spring if the force applied to extend the spring is too large.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ignore idea of spring losing\nelasticity / stop stretching\nidea of spring exceeding/reaching elastic allow limit of proportionality\nlimit; for elastic limit\nidea of permanent deformation / not returning ignore spring breaking\nto original shape / permanent stretching;\nPearson Education Limited. Registered company number 872828\nwith its registered office at 80 Strand, London, WC2R 0RL, United Kingdom",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2022-06-7-d-MP1",
@@ -1034,7 +1295,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "ignore idea of spring losing\nelasticity / stop stretching\nidea of spring exceeding/reaching elastic allow limit of proportionality\nlimit; for elastic limit\nidea of permanent deformation / not returning ignore spring breaking\nto original shape / permanent stretching;\nPearson Education Limited. Registered company number 872828\nwith its registered office at 80 Strand, London, WC2R 0RL, United Kingdom",
+      "source_reference": "MS of record for 2022-06/2PR (sha256 ccebb1e9c63fa250… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}

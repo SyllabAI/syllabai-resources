@@ -1,6 +1,6 @@
 # 4MB1/01 — 2019-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-01:4MB1/01` · qp sha256 `79ecd1c184eda0d8…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-01:4MB1/01` · qp sha256 `79ecd1c184eda0d8…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ A shop sells a tablet computer for $230 The shop increases the price of the tabl
 A shop sells a tablet computer for \$230 The shop increases the price of the tablet computer by 5% Calculate the price of the tablet computer after this price increase. \$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 230 × 1.05 or 230 + 0.05 × 230 M1
 > 241.5(0) 2 A1
@@ -28,7 +31,10 @@ The nth term of a sequence is given by 5n2 – 2 Find the first 3 terms of this 
 The nth term of a sequence is given by 5n2 – 2 Find the first 3 terms of this sequence. …………… , …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3, 18, 43 2 B2
 
@@ -44,7 +50,10 @@ The lengths of the sides of a triangle are in the ratios 4 : 5 : 6 The perimeter
 The lengths of the sides of a triangle are in the ratios 4 : 5 : 6 The perimeter of the triangle is 80 cm. Find the length of the longest side of the triangle. cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > × 80 oe M1
 > 32 2 A1
@@ -61,7 +70,10 @@ Factorise fully 9x 2 y + 12xy 2z
 Factorise fully 9x 2 y + 12xy 2z
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1
 > 3 x ( 3 xy + 4 y 2 z )
@@ -79,7 +91,10 @@ Make x the subject of y = w
 Make x the subject of y = w
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > wy = 8 ( x + 1) oe M1
 > wy
@@ -101,7 +116,10 @@ Simplify fully 4 xy 2
 Simplify fully 4 xy 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1
 > correct
@@ -126,7 +144,10 @@ y –2 –1 O 1 2 3 x –1 –2 The diagram shows a curve drawn on a grid. By dr
 ![figure — official paper figure (qp.pdf p.3)](assets/asset_7_7.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1
 > (Must touch the curve. Professional judgement needed.)
@@ -141,7 +162,10 @@ y –2 –1 O 1 2 3 x –1 –2 The diagram shows a curve drawn on a grid. By dr
 Solve the inequality 5x + 4 < 20 − 3x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5x + 3x < 20 – 4 oe M1
 > x<2 2 A1
@@ -153,7 +177,10 @@ Solve the inequality 5x + 4 < 20 − 3x
 Represent, on the number line below, your solution of the inequality in part (a). −5 −4 −3 −2 −1 0 1 2 3 4 5 x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 ft
 > Condone missing arrow if line extends beyond
@@ -173,7 +200,10 @@ The points O, A, B and C are such that OA = ( −2 4 ), OB = ( 5 −3 ) and AC =
 The points O, A, B and C are such that OA = ( −2 4 ), OB = ( 5 −3 ) and AC = ( −1 −1 ) Find |BC| |BC| =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎝ 6⎠ M1
 > sides 8 and 6
@@ -189,7 +219,10 @@ The points O, A, B and C are such that OA = ( −2 4 ), OB = ( 5 −3 ) and AC =
 Write 340 000 000 in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.4 ×10⁸ 1 B1
 
@@ -200,7 +233,10 @@ Write 340 000 000 in standard form.
 Calculate, giving your answer in standard form, (2 × 1099) ÷ (5 × 10110 )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.4 × 10 −11 oe M1
 > 4 × 10 −12 2 A1
@@ -217,7 +253,10 @@ Given that, for all values of x, 2x 2 – 3x + 21 = a(x – b)2 + c find the val
 Given that, for all values of x, 2x 2 – 3x + 21 = a(x – b)² + c find the value of a, the value of b and the value of c. a= b= c=
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2( x − ...) 2 + ... M1
 > ⎛ 3⎞
@@ -249,7 +288,10 @@ AOC and BOD are diameters of a circle, centre O. Prove that triangle ABC and tri
 ![diagram — official paper figure (qp.pdf p.6)](assets/asset_12_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AC = BD both diameters
 > 3 correct M1
@@ -281,7 +323,10 @@ A B Diagram NOT accurately drawn 3.6 cm 85° O The diagram shows a sector OAB of
 ![diagram — official paper figure (qp.pdf p.8) — shared with asset_13_q_diagram_stem](assets/asset_13_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > × 2 π × 3.6 [ = 5.34 ] M1
 > 360
@@ -306,7 +351,10 @@ A x° D Diagram NOT accurately drawn B 40° 110° E C In the diagram, ABC is a t
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_14_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > co-interior/allied and angles on a straight line add to B1
 > 180°); full reasons
@@ -327,7 +375,10 @@ A car travelled at an average speed of 96 km/h for 1 hours and then travelled at
 A car travelled at an average speed of 96 km/h for 1 hours and then travelled at an average speed of 56 km/h for 2 hours. Calculate the average speed of the car for the whole journey. km/h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.5 × 96 + 2.5 × 56 M1
 > 284 A1
@@ -348,7 +399,10 @@ N N Diagram NOT accurately drawn B R N L The diagram shows the position of a roc
 Calculate the bearing of R from L. ° Given that the bearing of B from R is 072° and that RB = RL …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 – 24 or 180 + 156 336 1 B1
 > 180 − 84
@@ -362,7 +416,10 @@ calculate the bearing of L from B.
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > = 48 M1
 > 180 + 72 − "48" or 360 − 108 − "48" oe M1
@@ -386,7 +443,10 @@ The diagram shows a shape ABCDE made from a rectangle R and a semicircle S. The 
 ![diagram — official paper figure (qp.pdf p.11)](assets/asset_17_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > π r = 2π oe M1
 > r=2 A1
@@ -406,7 +466,10 @@ A=⎜ BA = ⎜ ⎝ 1 3⎟⎠ ⎝1 2⎟⎠ Find the matrix B. ⎛ ⎞ ⎜ ⎟ ⎜
 A= BA = 1 3 1 2 Find the matrix B. 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −2 × 3 + 4 × 1 [ = 2 ] or
 > ⎛a b ⎞ ⎛ −2 −4 ⎞ ⎛ 2 −8 = M1
@@ -436,7 +499,10 @@ A solid cone has a mass of 1200 g, to 2 significant figures. The area of the bas
 A solid cone has a mass of 1200 g, to 2 significant figures. The area of the base of the cone is 38.5 cm², to 1 decimal place. The height of the cone is 5.0 cm, to 2 significant figures. Given that mass density = volume calculate the upper bound of the density of the cone. Give your answer to 3 significant figures. g/cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1200 ± 50 M1
 > × area of base × h where
@@ -466,7 +532,10 @@ Q Diagram NOT accurately drawn B P A R C (2x + 4) cm 4(x 2 – 4) cm D S ABCD an
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_20_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 x²
 > M1
@@ -500,7 +569,10 @@ Complete the table and the histogram. Cod that have a length less than 35 cm are
 ![figure — official paper figure (qp.pdf p.19)](assets/asset_21_21-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Relationship between frequency and area M1
 > 50, Bar drawn
@@ -516,7 +588,10 @@ Calculate an estimate, to one decimal place, of the percentage of cod caught tha
 …………… %
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 30 + × 75 [ = 80 ] M1
 > "80"
@@ -536,7 +611,10 @@ The width of a rectangle is x metres. The length of the rectangle is 7 m longer 
 The width of a rectangle is x metres. The length of the rectangle is 7 m longer than the width of the rectangle. Find the set of values of x for which the area of the rectangle is less than 44 m² Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x ( x + 7 ) oe M1
 > x(x + 7) < 44 or x² + 7x – 44 < 0 A1
@@ -567,7 +645,10 @@ Josh asks the students in his form how many hours they played sport last week. T
 Find the class interval that contains the median number of hours.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1≤ t < 2 B1
 > 0.5 × 9 + 1.5 × 8 + 2.5 × 5 + 3.5 × 7 + 5 × 3 ( = 68.5 )
@@ -579,7 +660,10 @@ Find the class interval that contains the median number of hours.
 Calculate an estimate, to 3 significant figures, for the mean number of hours that the students in Josh’s form played sport last week. hours
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M2
 > M1 – for consistent value within the interval
@@ -599,7 +683,10 @@ The function f is defined by f : x ↦ 4 + x>0 x
 Find f (2)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5.5 B1
 
@@ -610,7 +697,10 @@ Find f (2)
 Find the range of f.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Allow y > 4 or use of set notation f(x) > 4 B1
 
@@ -621,7 +711,10 @@ Find the range of f.
 Express the inverse function f –1 in the form f –1 : x ↦ ... The function g is defined by g : x ↦ 4x – 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y−4= or yx = 4 x + 3 M1
 > x
@@ -638,7 +731,10 @@ Express the inverse function f –1 in the form f –1 : x ↦ ... The function 
 Express the composite function fg in the form fg(x) = ...
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4x − 5 6 B1
 > oe
@@ -660,7 +756,10 @@ Calculate the volume, in cm³, of the pyramid.
 …………… cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > × × 5 × 7 × 12 M1
 > 3 2
@@ -675,7 +774,10 @@ Calculate the area, in cm² to 3 significant figures, of triangle ABC.
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AB = 193 AC = 74 BC = 13 B1
 > 74 = 193 + 169 − 2 × 193 × 13cos B
@@ -704,7 +806,10 @@ Solve the simultaneous equations x 2 = 10 – y 2 x + 2y = 5 Show clear algebrai
 Solve the simultaneous equations x 2 = 10 – y 2 x + 2y = 5 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > x = 10 − M1
@@ -734,7 +839,10 @@ A curve has equation y = x 3 – 4x 2 + 2x Find the x coordinate of each of the 
 A curve has equation y = x 3 – 4x 2 + 2x Find the x coordinate of each of the points on the curve at which the gradient of the tangent to the curve is 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > One term correctly differentiated M1
 > 3x 2 8x 2 A1

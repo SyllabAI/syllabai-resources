@@ -1,6 +1,6 @@
 # 4MB1/01R — 2020-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-01:4MB1/01R` · qp sha256 `8818980b758a55ea…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-01:4MB1/01R` · qp sha256 `8818980b758a55ea…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Express 7 minutes as a fraction of 24 hours. Give your answer in its simplest fo
 Express 7 minutes as a fraction of 24 hours. Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7.5 2 M1
 > (oe)
@@ -32,7 +35,10 @@ The nth term of a sequence is given by the expression 2n2 − 5 Find the first t
 The nth term of a sequence is given by the expression 2n2 − 5 Find the first term of the sequence and the third term of the sequence. First term = Third term =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 × (1)² − 5 or 2 ×3² − 5 oe 2 M1 or for one correct value
 > −3, 13 A1
@@ -50,7 +56,10 @@ Solve − = x 3 2 x = . . . . . . . . . . . . . . . . . . . . . .. . . . . . . .
 Solve − = x 3 2 x = ……………Solve − = x 3 2 x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 ( 3 − x ) = 3x 2 M1 remove denominators
 > 2×3 OR a correct expression for x OR (must be a single fraction)
@@ -77,7 +86,10 @@ Factorise completely 2x2 − 6xy + 5wx − 15wy
 Factorise completely 2x2 − 6xy + 5wx − 15wy
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 x ( x − 3 y ) + 5w ( x − 3 y ) 2 M1
 > OR x ( 2 x + 5w ) − 3 y ( 2 x + 5w )
@@ -98,7 +110,10 @@ The function g where g: x ↦ 16 − x² is defined for all values of x. Write d
 Write down (i) the maximum value of g(x), (ii) the range of g.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 16 2 B1
 > Eg. Range is B1 allow ( −∞,16] or {g : g ≤ 16} or g ≤ 16
@@ -118,7 +133,10 @@ Find the value of 16 × 1050 Give your answer in standard form.
 Find the value of 16 × 1050 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.25…×10n OR 2 −3 × 10−148 2 M1
 > OR 0.125 × 10 −148 (oe)
@@ -139,7 +157,10 @@ Given that y = − 4 4 x dy find dx dy = ……………dx
 Given that y = − 4 4 x dy find dx dy = dx
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 One term correct (allow unsimplified)
 > x³ + 5 A1 Fully correct oe eg x³ + 16x−5
@@ -159,7 +180,10 @@ Write down
 the number of lines of symmetry of the figure …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0 or None (oe) 1 B1
 
@@ -170,7 +194,10 @@ the number of lines of symmetry of the figure …………… , ……………
 the order of rotational symmetry of the figure.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 1 B1
 > Total 2 marks
@@ -187,7 +214,10 @@ Find the range of values of x for which x − 10 < 3x + 4 ≤ 20 − 5x
 Find the range of values of x for which x − 10 < 3x + 4 ≤ 20 − 5x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > One of 3 M1
 > −14 < 2 x (oe) OR 8 x ≤ 16 (oe)
@@ -208,7 +238,10 @@ A factory produces 2500 plates. There are large plates and small plates. There a
 A factory produces 2500 plates. There are large plates and small plates. There are 800 large plates which have a mean weight of 600 grams. The small plates have a mean weight of 450 grams. Calculate the mean weight, in grams, of all 2500 plates grams
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Total weight of the 800 large plates 3 M1 for a method to find one of the totals.
 > = 800 × 600 (= 480 000)
@@ -235,7 +268,10 @@ Find, showing your working clearly …………… , ……………
 (i) the lowest common multiple (LCM) of 42, 54 and 66 (ii) the highest common factor (HCF) of 42, 54 and 66 (i) LCM = (ii) HCF =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 42 = 2 × 3 × 7 ✓ 3 M1 (may be numbers at the end of a factor tree or in a factor
 > ⎪ ladder)
@@ -265,7 +301,10 @@ During a week, 500 trains will arrive at a station. Each train will be late, on 
 During a week, 500 trains will arrive at a station. Each train will be late, on time or early. The probability of a train arriving late is 0.85 The probability of a train arriving on time is 0.07 Calculate an estimate for the number of trains that will arrive early during the week.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Prob (not arriving early) = 0.85 + 3 M1
 > 0.07
@@ -294,7 +333,10 @@ y 3y − 2x = 3 O 1 2 3 4 5 6 x y = 6 − 3x x + y =6 Write down the three inequ
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_13_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 2x
 > 3y − 2x ≥ 3 B1 oe eg y ≥ +1
@@ -316,7 +358,10 @@ P = { a, b, c, d } Write down all of the subsets of P that have 2 elements.
 P = { a, b, c, d } Write down all of the subsets of P that have 2 elements.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > {a, b}, {a, c}, {a, d}, {b, c}, 3 B3 (-1eeoo)
 > {b, d}, {c, d}
@@ -335,7 +380,10 @@ Simplify fully (7x − 3) − (5x − 9) 6 3
 Simplify fully (7x − 3) − (5x − 9) 6 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x ( 7 x − 3) − 2 x ( 5 x − 9 ) 3 M1 oe
 > x
@@ -366,7 +414,10 @@ ABCD is a rectangle with perimeter 28 m. The length of AB is 8 m. Calculate the 
 ABCD is a rectangle with perimeter 28 m. The length of AB is 8 m. Calculate the length, in m, of the diagonal AC of the rectangle m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 28 − 2 × 8 3 M1
 > Length of other side is (oe) (= 6)
@@ -391,7 +442,10 @@ The diagram shows the trapezium ABCD in which AD and BC are parallel. AC = 20 cm
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_17_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AD DC 3 M1
 > sin 50o = or cos 50o = (oe)
@@ -418,7 +472,10 @@ Express 5−2 in the form m + n, where m and n are integers. Show your working c
 Express 5−2 in the form m + n, where m and n are integers. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 35 + 3 5 − 2 7 − 6) × ( 5 + 2) 3 M1 showing clear intention to Remove
 > denominator by multiplying numerator and
@@ -449,7 +506,10 @@ Given that 1 mile = 1.609 kilometres and 1 gallon = 4.546 litres, change 35 mile
 Given that 1 mile = 1.609 kilometres and 1 gallon = 4.546 litres, change 35 miles per gallon into litres per 100 kilometres. Give your answer correct to 3 significant figures litres per 100 kilometres
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 4 M1 (possibly seen in an expression) (ie invert 35)
 > 35 miles per gallon → gallons per mile
@@ -489,10 +549,13 @@ A = 5 −7
 Find A2 −1 2⎞ B = ⎜ −3 5 4 −3⎠
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 19 −27 ⎞ 2 B2( − 1eeoo in a matrix of the correct order)
->  −45 64 
+>  −45 64
 
 - **(2)** ⎛ 19 −27 ⎞ 2 B2( − 1eeoo in a matrix of the correct order)
 
@@ -501,10 +564,13 @@ Find A2 −1 2⎞ B = ⎜ −3 5 4 −3⎠
 Find BA 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 12 − 17 ⎞ 2 B2( − 1eeoo in a matrix of the correct order )
->  31 − 44 − 23 33 
+>  31 − 44 − 23 33
 
 - **(2)** ⎛ 12 − 17 ⎞ 2 B2( − 1eeoo in a matrix of the correct order )
 
@@ -532,7 +598,10 @@ Complete the table.
 ![diagram — official paper figure (qp.pdf p.13) — shared with ?](assets/asset_21_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 240 1 B1 (No. of passengers in 95 ≤ w < 115 )
 
@@ -545,7 +614,10 @@ Complete the histogram. ![histogram — official paper figure (qp.pdf p.13)](htt
 ![diagram — official paper figure (qp.pdf p.13) — shared with ?](assets/asset_21_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (Ht. of 50 ≤ w < 60 bar) – FD = 8 3 M1 for a correct bar OR a correct scale for FD
 > (Ht. of 80 ≤ w < 95 bar) – FD = 18 A1 for 2 correct bars OR one correct bar and correct
@@ -565,7 +637,10 @@ In a survey of 55 farmers who keep animals, the numbers of farmers who keep catt
 Find n(C ∩ G ∩ S )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 2 B1
 
@@ -575,7 +650,10 @@ Find n(C ∩ G ∩ S )
 Describe the members of the subset C ∩ G ∩ S
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Farmers who keep B1 oe
 > cattle, sheep and goats
@@ -587,7 +665,10 @@ Describe the members of the subset C ∩ G ∩ S
 Find n(C ′ ∩ G ′ ∩ S )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 2 B1
 
@@ -597,7 +678,10 @@ Find n(C ′ ∩ G ′ ∩ S )
 Describe the members of the subset C ′ ∩ G ′ ∩ S
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Farmers who keep B1 oe eg sheep farmers only
 > sheep but not goats
@@ -616,7 +700,10 @@ A particle is dropped from rest and falls a distance of s metres in time t secon
 A particle is dropped from rest and falls a distance of s metres in time t seconds. In the first 4 seconds after it has been dropped, the particle falls a distance of 96 metres. At time 5 seconds after it has been dropped, the particle is at the point A. At time 6 seconds after it has been dropped, the particle is at the point B. Given that s is directly proportional to the cube of t, calculate, in metres, the distance AB m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 96 = k × 43 4 M1
 > k = 3/2 A1 oe eg k = 1.5, k = 96/4³ (Might be seen in
@@ -642,7 +729,10 @@ The scale of a map is 1 : 40 000 The actual area of a field is 2.4 km²
 Calculate the area, in cm², of the field on the map cm² Given that n is an integer, the scale of another map is 1 : n The length of a road shown on this map is 8 cm. The actual length of this road is 2 km.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 100 000 : 40 000 oe 3 M1 or 1 : 1 600 000 000 oe
 > OR Statement or use of area equivalence or ratio
@@ -667,7 +757,10 @@ Calculate the area, in cm², of the field on the map cm² Given that n is an int
 Find the value of n. n =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > n 2 M1 oe eg (2 × 100 000) ÷ 8
 > ×8 = 2 (oe)
@@ -687,7 +780,10 @@ Given that w = 5x + y − 1 express x in terms of y and w. Give your answer as a
 Given that w = 5x + y − 1 express x in terms of y and w. Give your answer as a single fraction. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x − y − 3w2 5 M1 (Squaring)
 > w2 =
@@ -719,7 +815,10 @@ The diagram shows part of a circle through the points A, B, C and D. AD is paral
 ![diagram — official paper figure (qp.pdf p.17)](assets/asset_26_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Method 1
 > ∠ ACD = 30 5 M1
@@ -766,7 +865,10 @@ At time t = 0 seconds, a cyclist passed the point P on a straight horizontal roa
 ![grid — official paper figure (qp.pdf p.19) — shared with asset_27_q_graph_stem](assets/asset_27_q_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 35
 > Time to travel 35 m at 5 m/s = s M1
@@ -798,7 +900,10 @@ Find and simplify an expression, in terms of r and π, for the perimeter of the 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_28_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1
 > π r OR 2π 
@@ -816,7 +921,10 @@ Find and simplify an expression, in terms of r and π, for the perimeter of the 
 Find and simplify an expression, in terms of r and π, for the area of FPBQH.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > FH = r and ∠FOH = 90 o
 > 4 B1
@@ -842,7 +950,10 @@ D Diagram NOT accurately drawn B 8 cm A 7 cm 6 cm C The diagram shows a pyramid 
 Calculate the size, in degrees to 3 significant figures, of ∠ACB. ∠ACB = ° In ΔADB, AD = DB and ∠ADB = 50°
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 82 = 62 + 7 2 − 2 × 6 × 7 × cos ∠ACB 3 M1
 > ⎛ 6 2 + 7 2 − 82 ⎞ M1 (DEP)
@@ -858,7 +969,10 @@ Calculate the volume, in cm³ to 3 significant figures, of the pyramid ABCD
 …………… cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 4 M1 (oe, where h is the perpendicular height of ΔADB
 > tan 25 = oe eg

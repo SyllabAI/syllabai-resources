@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:36:01Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2024-06 paper=1CR",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2024-06 paper=1CR + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2024-06:4CH1/1CR",
  "source": {
   "qp_sha256": "aacf1223dedbcf7e8ad9265e1d404e1493e4228248ac235ee038c3bfd77c9993",
@@ -34,7 +34,7 @@
      "problem_md": "Which species is an atom?",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "W",
+     "solution_md": "**Answer: W.**\n\nAn atom has equal numbers of protons and electrons, so the charges cancel. Species W has 12 protons and 12 electrons, so it is a neutral atom. Check the others to be sure: V has 29 protons but 27 electrons, X has 9 protons but 10 electrons, Y has 6 protons but 8 electrons, and Z has 7 protons but 10 electrons — every one of them is an ion, so W is the only atom in the table.",
      "mark_points": [
       {
        "id": "2024-06-1-a-i-MP1",
@@ -53,6 +53,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "W",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:1-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -62,7 +84,7 @@
      "problem_md": "Which species is an ion with a positive charge?",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "V",
+     "solution_md": "**Answer: V.**\n\nA positive ion forms when an atom loses electrons, so a positive ion has more protons than electrons. V has 29 protons but only 27 electrons, so it carries a net 2+ charge. W is neutral (12 of each particle), while X, Y and Z all have more electrons than protons, so they are negative ions — V is the only positive one.",
      "mark_points": [
       {
        "id": "2024-06-1-a-ii-MP1",
@@ -81,6 +103,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "V",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:1-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -90,7 +134,7 @@
      "problem_md": "Which species is an ion with a 3− charge?",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Z",
+     "solution_md": "**Answer: Z.**\n\nA 3− ion has three more electrons than protons. Z has 7 protons and 10 electrons, and 10 − 7 = 3, so its charge is 3−. Compare the other negative candidates: X is only 1− (9 protons, 10 electrons) and Y is 2− (6 protons, 8 electrons), while V is positive — so Z is the ion with a 3− charge.",
      "mark_points": [
       {
        "id": "2024-06-1-a-iii-MP1",
@@ -109,6 +153,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Z",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:1-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -118,7 +184,7 @@
      "problem_md": "State what is meant by the term atomic number.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "the number of protons (in the nucleus) IGNORE reference to\nelectrons\nALLOW amount of\nprotons",
+     "solution_md": "**Answer: the number of protons in the nucleus of an atom.**\n\nThe atomic number counts only the protons in the nucleus. It fixes the identity of the element: species W, with 12 protons, is magnesium however its electrons are arranged. Electrons come and go when ions form, so the electron count has nothing to do with the definition.",
      "mark_points": [
       {
        "id": "2024-06-1-b-i-MP1",
@@ -137,6 +203,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "the number of protons (in the nucleus) IGNORE reference to\nelectrons\nALLOW amount of\nprotons",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:1-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -146,7 +234,7 @@
      "problem_md": "State what is meant by the term mass number.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(the sum of) the number of protons and neutrons (in ALLOW amount of\nthe nucleus) protons and neutrons",
+     "solution_md": "**Answer: the total number of protons and neutrons in the nucleus of an atom.**\n\nMass number = protons + neutrons, because those are the two particles with significant mass. For species W: 12 + 12 = 24, so its mass number is 24. Electrons are not counted — their mass is negligible compared with the particles in the nucleus.",
      "mark_points": [
       {
        "id": "2024-06-1-b-ii-MP1",
@@ -165,6 +253,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(the sum of) the number of protons and neutrons (in ALLOW amount of\nthe nucleus) protons and neutrons",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:1-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -188,7 +298,7 @@
      "problem_md": "During combustion, methane reacts with a gas in the air. Give the name of this gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "oxygen ALLOW O₂",
+     "solution_md": "**Answer: oxygen.**\n\nCombustion is a reaction with oxygen from the air: methane burns by combining with O₂, releasing heat that the Bunsen burner puts to use. Air is about one fifth oxygen, and it is this gas that the methane actually reacts with.",
      "mark_points": [
       {
        "id": "2024-06-2-a-MP1",
@@ -222,6 +332,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "oxygen ALLOW O₂",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -231,7 +363,7 @@
      "problem_md": "Give the two products of the complete combustion of methane.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 carbon dioxide / CO₂ answers can be in\neither order\nM2 water / H₂O ACCEPT water vapour\nALLOW steam",
+     "solution_md": "**Answer: carbon dioxide and water.**\n\nIn complete combustion methane burns in a plentiful supply of oxygen: CH₄ + 2O₂ → CO₂ + 2H₂O. The carbon in the methane ends up as carbon dioxide (CO₂) and the hydrogen ends up as water (H₂O) — which you often see as water vapour or steam condensing on a cold surface near the flame. The two products may be named in either order.",
      "mark_points": [
       {
        "id": "2024-06-2-b-MP1",
@@ -255,6 +387,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 carbon dioxide / CO₂ answers can be in\neither order\nM2 water / H₂O ACCEPT water vapour\nALLOW steam",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -264,7 +418,7 @@
      "problem_md": "Give a reason why carbon monoxide forms during incomplete combustion.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "there is a limited supply of air / oxygen OWTTE ALLOW not enough\nair/oxygen",
+     "solution_md": "**Answer: because the supply of oxygen (air) is limited.**\n\nWhen there is not enough air for all the methane to burn completely, some of the carbon is only partly oxidised: instead of carbon dioxide it forms carbon monoxide. With a plentiful oxygen supply every carbon atom would reach the fully oxidised product, CO₂, so the limited supply is the reason the poisonous CO appears.",
      "mark_points": [
       {
        "id": "2024-06-2-c-i-MP1",
@@ -283,6 +437,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "there is a limited supply of air / oxygen OWTTE ALLOW not enough\nair/oxygen",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:2-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -292,7 +468,7 @@
      "problem_md": "State why carbon monoxide is poisonous.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "carbon monoxide reduces the capacity of blood to ACCEPT correct\ntransport oxygen OWTTE references to\nhaemoglobin\nALLOW produces\ncarboxyhaemoglobin",
+     "solution_md": "**Answer: carbon monoxide reduces the capacity of the blood to transport oxygen.**\n\nCO molecules bind strongly to the haemoglobin in red blood cells (forming carboxyhaemoglobin) in place of oxygen molecules. The blood then carries less oxygen around the body, so the organs are starved of oxygen — which is why the gas is poisonous and why fuel-burning appliances must be well ventilated.",
      "mark_points": [
       {
        "id": "2024-06-2-c-ii-MP1",
@@ -311,6 +487,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "carbon monoxide reduces the capacity of blood to ACCEPT correct\ntransport oxygen OWTTE references to\nhaemoglobin\nALLOW produces\ncarboxyhaemoglobin",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:2-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -320,7 +518,7 @@
      "problem_md": "The equation shows the reaction of methane with bromine. CH₄ + Br₂ → CH₃Br + HBr Give the name of this type of chemical reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution ALLOW redox (reaction)",
+     "solution_md": "**Answer: substitution.**\n\nIn CH₄ + Br₂ → CH₃Br + HBr a bromine atom takes the place of one hydrogen atom in the methane molecule: one atom or group is swapped for another, which is the defining feature of a substitution reaction. The reaction can also be described as a redox reaction, since the methane is oxidised while the bromine is reduced as it forms HBr.",
      "mark_points": [
       {
        "id": "2024-06-2-d-MP1",
@@ -339,6 +537,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution ALLOW redox (reaction)",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:2-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -362,7 +582,7 @@
      "problem_md": "Identify a method to remove sand from a mixture of sand and seawater.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "filtration",
+     "solution_md": "**Answer: filtration.**\n\nSand is an insoluble solid, so filtering the mixture of sand and seawater traps the sand grains on the filter paper while the seawater passes through as the filtrate. The other methods in the box would not do this job: distillation techniques separate liquids from dissolved substances, not an insoluble solid from a liquid.",
      "mark_points": [
       {
        "id": "2024-06-3-a-i-MP1",
@@ -381,6 +601,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "filtration",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -390,7 +632,7 @@
      "problem_md": "Identify a method to separate a mixture of liquids with different boiling points.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "fractional distillation",
+     "solution_md": "**Answer: fractional distillation.**\n\nLiquids with different boiling points separate in a fractionating column: the mixture is heated, the vapours rise, and each liquid condenses at the height where the column temperature falls below its own boiling point. Simple distillation would collect only the lowest-boiling liquid, so the fractionating version is the method that separates a mixture of liquids into all of its components.",
      "mark_points": [
       {
        "id": "2024-06-3-a-ii-MP1",
@@ -409,6 +651,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "fractional distillation",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -418,7 +682,7 @@
      "problem_md": "The diagram shows part of the structure of silicon dioxide. oxygen silicon Explain why silicon dioxide is a compound.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (two) different atoms / elements ACCEPT atoms/elements\nof silicon and oxygen\nM2 joined / bonded together REJECT M2 intermolecular\nforces / ionic bonds",
+     "solution_md": "**Answer: silicon dioxide is a compound because it contains two different elements, silicon and oxygen, joined together by chemical bonds.**\n\nA compound is a substance in which atoms of different elements are bonded to one another. The diagram shows silicon atoms bonded to oxygen atoms in a fixed, repeating structure — the two kinds of atom are not simply lying side by side as in a mixture. Because the different atoms (silicon and oxygen) are chemically bonded together, the substance is a compound rather than an element or a mixture.",
      "mark_points": [
       {
        "id": "2024-06-3-b-MP1",
@@ -454,6 +718,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (two) different atoms / elements ACCEPT atoms/elements\nof silicon and oxygen\nM2 joined / bonded together REJECT M2 intermolecular\nforces / ionic bonds",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:3-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -463,7 +749,7 @@
      "problem_md": "Determine the number of different elements in C₂₅₇H₃₈₃N₆₅O₇₇S₆",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "5 / five",
+     "solution_md": "**Answer: five.**\n\nThe formula C₂₅₇H₃₈₃N₆₅O₇₇S₆ contains five different element symbols: C (carbon), H (hydrogen), N (nitrogen), O (oxygen) and S (sulfur). The big subscript numbers tell you how many atoms of each element are in one molecule, not how many elements there are — counting the distinct symbols gives 5 different elements.",
      "mark_points": [
       {
        "id": "2024-06-3-c-i-MP1",
@@ -482,6 +768,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "5 / five",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:3-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -491,7 +799,7 @@
      "problem_md": "Determine the number of atoms in a molecule of C₂₅₇H₃₈₃N₆₅O₇₇S₆ number of atoms =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "788",
+     "solution_md": "**Answer: 788 atoms.**\n\nAdd up every subscript in the formula C₂₅₇H₃₈₃N₆₅O₇₇S₆: 257 + 383 + 65 + 77 + 6 = 788. So one molecule of insulin contains 788 atoms in total. Remember to include the final S₆ — the 6 sulfur atoms are easy to miss.",
      "mark_points": [
       {
        "id": "2024-06-3-c-ii-MP1",
@@ -510,6 +818,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "788",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:3-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -519,7 +849,7 @@
      "problem_md": "Magnalium is a mixture of magnesium atoms and aluminium atoms. The diagram shows a sample of magnalium. magnesium atom aluminium atom Calculate the percentage of magnesium atoms in this sample. percentage = %",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (3 ÷ 18) × 100\nM2 16.7% ALLOW ecf from M1\ne.g. (3 ÷ 15) × 100 = 20%\nscores 1 mark\nALLOW 2 or more sig figs\nas long as a percentage\nsum and correctly\nrounded.",
+     "solution_md": "**Answer: 16.7% of the atoms are magnesium atoms.**\n\n*Step 1 — count the atoms in the diagram:* the sample of magnalium is drawn with 18 atoms in total, 3 of which are magnesium atoms and 15 of which are aluminium atoms.\n\n*Step 2 — percentage:* percentage of magnesium atoms = 3 ÷ 18 × 100 = 16.7%. This is a percentage by count of atoms, not by mass — you are comparing numbers of atoms, so no Ar values are needed.",
      "mark_points": [
       {
        "id": "2024-06-3-d-MP1",
@@ -555,6 +885,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (3 ÷ 18) × 100\nM2 16.7% ALLOW ecf from M1\ne.g. (3 ÷ 15) × 100 = 20%\nscores 1 mark\nALLOW 2 or more sig figs\nas long as a percentage\nsum and correctly\nrounded.",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:3-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -581,7 +933,7 @@
      "problem_md": "The sodium reacts with the water, forming bubbles of hydrogen gas and a colourless solution. State two other observations that would be made. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any two from:\nM1 floats M1 and M2 moves on\nthe surface\nM2 moves\nM3 melts / turns into a ball /sphere\nM4 gets smaller / disappears ALLOW sodium dissolves\nM5 white trail\nIGNORE effervescence /\nbubbling / fizzing",
+     "solution_md": "**Answer: the sodium floats and moves around on the surface of the water, and it melts into a shiny ball — the piece also gets smaller until it disappears.**\n\nSodium is less dense than water, so it floats and darts about on the surface, pushed along by the hydrogen bubbles already described. The reaction releases plenty of heat, and sodium has a low melting point, so the piece melts and forms a sphere. As it reacts it gets smaller until it disappears (it dissolves into the solution), often leaving a white trail behind it. Effervescence does not count here — the bubbles were already stated in the question.",
      "mark_points": [
       {
        "id": "2024-06-4-a-MP1",
@@ -600,6 +952,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "any two from:\nM1 floats M1 and M2 moves on\nthe surface\nM2 moves\nM3 melts / turns into a ball /sphere\nM4 gets smaller / disappears ALLOW sodium dissolves\nM5 white trail\nIGNORE effervescence /\nbubbling / fizzing",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -609,7 +983,7 @@
      "problem_md": "Give a test to show that, at the end of the reaction, the solution contains sodium ions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 do a flame test ALLOW a description of\nthe flame test\nM2 yellow (flame) ALLOW orange (flame)",
+     "solution_md": "**Answer: do a flame test — sodium ions give a yellow flame.**\n\n*Step 1:* dip a clean wire loop into the solution and hold it in the hot part of a roaring (non-luminous) Bunsen flame.\n\n*Step 2:* observe the flame colour. Sodium ions colour the flame bright yellow, so a yellow (or orange-yellow) result shows that Na⁺ ions are present in the solution left at the end of the reaction. Clean the loop first, otherwise stray ions give a false colour.",
      "mark_points": [
       {
        "id": "2024-06-4-b-MP1",
@@ -633,6 +1007,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 do a flame test ALLOW a description of\nthe flame test\nM2 yellow (flame) ALLOW orange (flame)",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:4-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -642,7 +1038,7 @@
      "problem_md": "State, with reference to the electronic configurations of atoms, why these elements have similar reactions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(they have the) same number of outer shell\nelectrons / one outer shell electron",
+     "solution_md": "**Answer: their atoms each have the same number of electrons in the outer shell — one.**\n\nLithium, sodium and potassium all sit in Group 1 of the Periodic Table, and each of their atoms has exactly a single electron in its outermost shell; only the number of filled inner shells differs as you go down the group. Chemical reactions involve the outer-shell electrons, so all three metals react in the same way — each atom loses its one outer electron to form a 1+ ion when it reacts.",
      "mark_points": [
       {
        "id": "2024-06-4-c-i-MP1",
@@ -661,6 +1057,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(they have the) same number of outer shell\nelectrons / one outer shell electron",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:4-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -670,7 +1088,7 @@
      "problem_md": "The table shows the atomic radius of a lithium atom, a sodium atom and a potassium atom. Atom Atomic radius in cm lithium 1.82 × 10⁻¹² sodium 2.27 × 10⁻¹² potassium 2.80 × 10⁻¹² Deduce the relationship between the atomic radius and the reactivity of the metals.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "as the atomic radius increases they get more\nreactive OWTTE",
+     "solution_md": "**Answer: as the atomic radius increases, the metals become more reactive — reactivity increases down the group.**\n\nThe table shows the radius growing from lithium (1.82 × 10⁻¹² cm) to sodium (2.27 × 10⁻¹² cm) to potassium (2.80 × 10⁻¹² cm), and the reactivity increases in that same order — potassium reacts most violently of the three. The reason is that in a larger atom the single outer electron sits further from the nucleus, so it is less strongly attracted to it and is lost more easily, making the reaction with water more vigorous.",
      "mark_points": [
       {
        "id": "2024-06-4-c-ii-MP1",
@@ -701,6 +1119,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "as the atomic radius increases they get more\nreactive OWTTE",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:4-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -724,7 +1164,7 @@
      "problem_md": "Complete the diagram by adding the missing labels.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "clockwise from bottom left\nM1 solvent ALLOW water\nM2 solvent front\nM3 chromatography paper ALLOW paper\nALLOW chromatogram",
+     "solution_md": "**Answer: the three missing labels are solvent (bottom left), solvent front (top) and chromatography paper (right).**\n\nThe beaker holds the solvent (often water) at the bottom; the chromatography paper — the stationary phase on which the separation happens — stands in it with the food colouring spot on the pencil baseline; and the solvent front is the furthest height the solvent has climbed up the paper by the time the experiment is stopped. Labelling all three correctly shows you know the pieces of apparatus used in this separation technique.",
      "mark_points": [
       {
        "id": "2024-06-5-a-i-MP1",
@@ -767,6 +1207,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "clockwise from bottom left\nM1 solvent ALLOW water\nM2 solvent front\nM3 chromatography paper ALLOW paper\nALLOW chromatogram",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:5-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -776,7 +1238,7 @@
      "problem_md": "Give a reason why the baseline is drawn in pencil.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "pencil is not soluble / insoluble ACCEPT pencil will not\ndissolve\nALLOW pencil will not\nrun (up the\nchromatogram)",
+     "solution_md": "**Answer: pencil is insoluble, so the baseline does not dissolve or move.**\n\nThe baseline marks where the spots start, and all Rf distances are measured from it. Graphite in a pencil mark will not dissolve in the solvent, so the line stays exactly where it was drawn. If the line were drawn in ink, the ink would be soluble, dissolve into the solvent and run up the chromatogram with the dye spots — ruining the reference line and the separation.",
      "mark_points": [
       {
        "id": "2024-06-5-a-ii-MP1",
@@ -795,6 +1257,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "pencil is not soluble / insoluble ACCEPT pencil will not\ndissolve\nALLOW pencil will not\nrun (up the\nchromatogram)",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:5-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -825,7 +1309,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B (W and Y)\nA is not the correct answer because W and X do not\nhave a spot at the same height\nC is not the correct answer because X and Z do not\nhave a spot at the same height\nD is not the correct answer because Y and Z do not\nhave a spot at the same height",
+     "solution_md": "**Answer: B — W and Y.**\n\nTwo food colourings contain the same dye when a spot of that dye appears at the same height on the chromatogram (the same Rf value), because identical dyes travel identical distances. On Diagram 2, W and Y each show a spot level with the other, so they share a dye. The other pairs fail this test: option A (W and X) is wrong because W and X have no spot at the same height; option C (X and Z) is wrong because X and Z have no spot at the same height; and option D (Y and Z) is wrong because Y and Z have no spot at the same height.",
      "mark_points": [
       {
        "id": "2024-06-5-b-i-MP1",
@@ -844,6 +1328,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B (W and Y)\nA is not the correct answer because W and X do not\nhave a spot at the same height\nC is not the correct answer because X and Z do not\nhave a spot at the same height\nD is not the correct answer because Y and Z do not\nhave a spot at the same height",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:5-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -853,7 +1359,7 @@
      "problem_md": "Calculate the Rf value of the dye in food colouring W. Rf =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 distance moved by the dye from 1.1 to 1.4 (cm)\ndistance moved by the solvent 6.5 (cm)\nM2 distance moved by the dye ÷ distance moved by e.g. 0.17 / 0.18 / 0.2(0)\nthe solvent and correctly evaluated / 0.22\nALLOW any number of\nsig figs as long as it is\ncorrectly rounded.\nALLOW ECF from M1",
+     "solution_md": "**Answer: Rf = 1.1 ÷ 6.5 = 0.169, so Rf ≈ 0.17 (no units).**\n\n*Step 1 — measure the distances:* the dye spot in food colouring W moved about 1.1 cm up from the pencil baseline (a careful reading anywhere between 1.1 and 1.4 cm is reasonable), while the solvent front moved 6.5 cm from the baseline.\n\n*Step 2 — divide:* Rf = distance moved by the dye ÷ distance moved by the solvent = 1.1 ÷ 6.5 = 0.169, which rounds to approximately 0.17. A reading of 1.4 cm gives 1.4 ÷ 6.5 = 0.215, about 0.22, so values anywhere in the region of 0.17–0.22 show the correct method. Rf values are ratios of two distances, so they carry no units.",
      "mark_points": [
       {
        "id": "2024-06-5-b-ii-MP1",
@@ -877,6 +1383,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 distance moved by the dye from 1.1 to 1.4 (cm)\ndistance moved by the solvent 6.5 (cm)\nM2 distance moved by the dye ÷ distance moved by e.g. 0.17 / 0.18 / 0.2(0)\nthe solvent and correctly evaluated / 0.22\nALLOW any number of\nsig figs as long as it is\ncorrectly rounded.\nALLOW ECF from M1",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:5-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -903,7 +1431,7 @@
      "problem_md": "Explain what is meant by the term fuel.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (a substance/a fuel that) when burned ALLOW burns / combusts\n/catches fire\nM2 releases heat (energy) / thermal energy",
+     "solution_md": "**Answer: a fuel is a substance that, when it burns, releases heat energy.**\n\nBoth halves of the definition matter. A fuel is burned — it undergoes combustion (it catches fire and reacts with oxygen) — and that burning releases thermal energy that can be put to use. The liquid fuel in the burner does exactly this: as it combusts it gives out heat, which warms the water in the metal can above it.",
      "mark_points": [
       {
        "id": "2024-06-6-a-MP1",
@@ -942,6 +1470,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (a substance/a fuel that) when burned ALLOW burns / combusts\n/catches fire\nM2 releases heat (energy) / thermal energy",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:6-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -951,7 +1501,7 @@
      "problem_md": "In one experiment, the student uses liquid ethanol as the fuel. The thermometer shows the temperature of the water at the start of the experiment. ºC 23 Complete the table by giving the temperatures to the nearest 0.1 °C. temperature of the water at the start in °C highest temperature reached in °C temperature rise in °C 57.2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "temperature at the start = 20.4 °C ALLOW ECF from\nincorrect temperature\nhighest temperature reached = 77.6 °C reading",
+     "solution_md": "**Answer: temperature at the start = 20.4 °C; highest temperature reached = 77.6 °C (both to the nearest 0.1 °C).**\n\nThe thermometer diagram (scale 18–23 °C) shows the starting temperature of the water as 20.4 °C. The table gives the temperature rise as 57.2 °C, so the highest temperature reached = 20.4 + 57.2 = 77.6 °C. Quote both temperatures to 1 decimal place so they match the precision of the thermometer reading.",
      "mark_points": [
       {
        "id": "2024-06-6-b-i-MP1",
@@ -983,6 +1533,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "temperature at the start = 20.4 °C ALLOW ECF from\nincorrect temperature\nhighest temperature reached = 77.6 °C reading",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:6-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -992,7 +1564,7 @@
      "problem_md": "The metal can contains water of mass 150 g. Show, by calculation, that the heat energy change (Q) for this reaction is approximately 36 000 J. [for water, c = 4.2 J/g/ °C] Q = J",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 150 × 4.2 × 57.2\nM2 36 036 (J) ALLOW 36 000 if M1 is\nscored\n36 036 with no working\nscores 2\nALLOW ECF from M1 as\nlong as the 3 values are\nmultiplied",
+     "solution_md": "**Answer: Q = 150 × 4.2 × 57.2 = 36 036 J, which is approximately 36 000 J.**\n\n*Step 1 — collect the data:* the metal can contains water of mass m = 150 g; for water, c = 4.2 J/g/°C; and the temperature rise from the completed table is ΔT = 57.2 °C.\n\n*Step 2 — calculate:* Q = m × c × ΔT = 150 × 4.2 × 57.2 = 36 036 J. To the accuracy the question asks for, that is approximately 36 000 J — the value the next part uses.",
      "mark_points": [
       {
        "id": "2024-06-6-b-ii-MP1",
@@ -1016,6 +1588,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 150 × 4.2 × 57.2\nM2 36 036 (J) ALLOW 36 000 if M1 is\nscored\n36 036 with no working\nscores 2\nALLOW ECF from M1 as\nlong as the 3 values are\nmultiplied",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:6-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1025,7 +1619,7 @@
      "problem_md": "In the experiment, 2.3 g of ethanol (Mr = 46) is burned. Calculate the molar enthalpy change (ΔH), in kJ/mol, for the combustion of ethanol, C₂H₅OH Include a sign in your answer. Give your answer to two significant figures. ΔH = kJ/mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 36.036 kJ ALLOW 36 kJ\nM2 amount of ethanol = 2.3 ÷ 46 OR 0.05 (mol)\nM3 36.036 ÷ 0.05 OR 720.720 (kJ) M3 subsumes M1 and M2\nOR\nM3 36036 ÷ 0.05 (J) ALLOW M3 to 2 sig figs\nM4 −720 (kJ/mol) ALLOW ECF M4 with 2 sig\nfigs and a − sign\nCorrect answer without\nworking scores 4 marks",
+     "solution_md": "**Answer: ΔH = −720 kJ/mol (to 2 significant figures, negative because combustion releases heat).**\n\n*Step 1 — energy in kJ:* from the previous part, Q = 36 036 J, which is 36.036 kJ.\n\n*Step 2 — amount of ethanol burned:* n(C₂H₅OH) = 2.3 ÷ 46 = 0.05 mol, using the Mr of ethanol, 46.\n\n*Step 3 — energy per mole:* 36.036 ÷ 0.05 = 720.72 kJ/mol.\n\n*Step 4 — sign and rounding:* burning ethanol is exothermic, so the molar enthalpy change carries a negative sign: ΔH = −720.72 kJ/mol, which rounds to −720 kJ/mol to 2 significant figures.",
      "mark_points": [
       {
        "id": "2024-06-6-b-iii-MP1",
@@ -1044,6 +1638,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 36.036 kJ ALLOW 36 kJ\nM2 amount of ethanol = 2.3 ÷ 46 OR 0.05 (mol)\nM3 36.036 ÷ 0.05 OR 720.720 (kJ) M3 subsumes M1 and M2\nOR\nM3 36036 ÷ 0.05 (J) ALLOW M3 to 2 sig figs\nM4 −720 (kJ/mol) ALLOW ECF M4 with 2 sig\nfigs and a − sign\nCorrect answer without\nworking scores 4 marks",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:6-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1053,7 +1669,7 @@
      "problem_md": "In this experiment, the calculated value of ΔH is less than the value given in a data book. Give a possible reason for the difference in values.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any one from\nheat absorbed by the metal can\nincomplete combustion\nheat lost to the surroundings ALLOW heat loss",
+     "solution_md": "**Answer: heat is lost to the surroundings — for example, some is absorbed by the metal can and some escapes into the air — so less energy reaches the water than the data-book value assumes.**\n\nOther possible reasons: the ethanol may burn incompletely, forming carbon monoxide and soot instead of carbon dioxide, which releases less energy per gram; and heat radiates away from the can to the surroundings instead of heating the water. Each of these makes the measured temperature rise smaller, so the calculated ΔH comes out less exothermic than the data book value.",
      "mark_points": [
       {
        "id": "2024-06-6-c-MP1",
@@ -1072,6 +1688,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "any one from\nheat absorbed by the metal can\nincomplete combustion\nheat lost to the surroundings ALLOW heat loss",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:6-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1091,7 +1729,7 @@
      "problem_md": "Name a suitable piece of apparatus to measure the volume of sulfuric acid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "measuring cylinder ALLOW burette /\npipette / syringe\nREJECT gas syringe",
+     "solution_md": "**Answer: a measuring cylinder.**\n\nA measuring cylinder measures the volume of a liquid — here the 50 cm³ of dilute sulfuric acid — to the accuracy the experiment needs. A burette or a pipette would also be suitable for a liquid volume. A gas syringe is not: it is built to measure the volume of gases, not of liquids.",
      "mark_points": [
       {
        "id": "2024-06-7-a-i-MP1",
@@ -1108,6 +1746,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "measuring cylinder ALLOW burette /\npipette / syringe\nREJECT gas syringe",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:7-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1117,7 +1777,7 @@
      "problem_md": "Give a reason why the mass of zinc pieces does not need to be measured accurately.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(the) zinc / Zn / it is in excess",
+     "solution_md": "**Answer: because the zinc is in excess.**\n\nThe zinc is added in more than enough amount to react with all of the dilute sulfuric acid, so the acid is the limiting reactant. Since the volume of acid (not the Zn) fixes how much hydrogen can be produced, the exact mass of zinc pieces does not affect the final gas volume — an approximate 5 g of small pieces is enough.",
      "mark_points": [
       {
        "id": "2024-06-7-a-ii-MP1",
@@ -1136,6 +1796,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(the) zinc / Zn / it is in excess",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:7-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1145,7 +1827,7 @@
      "problem_md": "Give a reason why the student quickly connects the gas syringe in step 3.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "so as little gas as possible is lost ACCEPT to keep as\nmuch gas as possible\nALLOW to avoid loss of\ngas / so gas does not\nescape",
+     "solution_md": "**Answer: so that as little gas as possible is lost before the syringe is connected.**\n\nThe zinc and the dilute sulfuric acid begin reacting the moment they meet, producing hydrogen straight away. Connecting the gas syringe quickly in Step 3 keeps as much of that hydrogen as possible inside the apparatus, so the volume readings start near zero and the rate calculated from them is accurate.",
      "mark_points": [
       {
        "id": "2024-06-7-a-iii-MP1",
@@ -1164,6 +1846,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "so as little gas as possible is lost ACCEPT to keep as\nmuch gas as possible\nALLOW to avoid loss of\ngas / so gas does not\nescape",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:7-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1173,7 +1877,7 @@
      "problem_md": "State how the student would know when the reaction stops.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any one from\nno further effervescence / bubbles / fizzing\nno more gas collects in the syringe ALLOW gas syringe does\nnot move",
+     "solution_md": "**Answer: no more bubbles (effervescence) form, and no more gas collects in the syringe.**\n\nWhen the reaction has finished, fizzing stops in the flask and the gas syringe reading stays constant — the plunger no longer moves, so the syringe does not move between one 30-second reading and the next. Either observation tells the student that all of the acid has reacted and the volume of hydrogen has reached its maximum.",
      "mark_points": [
       {
        "id": "2024-06-7-a-iv-MP1",
@@ -1192,6 +1896,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "any one from\nno further effervescence / bubbles / fizzing\nno more gas collects in the syringe ALLOW gas syringe does\nnot move",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:7-a-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1201,7 +1927,7 @@
      "problem_md": "A tangent to the curve has been drawn at a time of 80 s. Use the tangent to calculate the rate of reaction at 80 s. Show your working on the graph. Give the unit. rate of reaction = unit",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 calculation of gradient OR 50 ÷ 150 triangle needs to be\ndrawn on graph for M1\nM2 0.33 ALLOW ECF from M1\nM3 units cm³/s ACCEPT cm³ s−1",
+     "solution_md": "**Answer: rate = 50 ÷ 150 = approximately 0.33 cm³/s.**\n\n*Step 1 — draw a gradient triangle on the tangent:* on the tangent drawn at 80 s, read off a change in volume of 50 cm³ for a change in time of 150 s (a large triangle makes the gradient more reliable).\n\n*Step 2 — calculate the gradient:* rate = change in volume ÷ change in time = 50 ÷ 150 = approximately 0.33.\n\n*Step 3 — the units:* the units are cm³/s (cubic centimetres of gas per second), because volume is divided by time.",
      "mark_points": [
       {
        "id": "2024-06-7-b-i-MP1",
@@ -1244,6 +1970,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 calculation of gradient OR 50 ÷ 150 triangle needs to be\ndrawn on graph for M1\nM2 0.33 ALLOW ECF from M1\nM3 units cm³/s ACCEPT cm³ s−1",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:7-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1253,7 +2001,7 @@
      "problem_md": "Explain the shape of the graph in these regions. from 0 s to 60 s from 60 s to 150 s from 150 s to 240 s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "from 0 to 60 s\nM1 gradient is steepest\nM2 because there are most acid particles (per unit ACCEPT because\nvolume) / most collisions (per unit time) / most concentration is\nfrequent collisions greatest / highest\nfrom 60 to 150 s\nM3 the curve becomes less steep\nM4 because there are fewer particles (per unit ACCEPT because\nvolume) / fewer collisions (per unit time) / fewer concentration is lower\nfrequent collisions\nfrom 150 to 240 s\nM5 the reaction has stopped / curve levels ALLOW the volume of\noff/becomes flat/plateaus gas becomes constant\nM6 because the (sulfuric) acid has been used up",
+     "solution_md": "**Answer: the curve is steepest from 0 s to 60 s, becomes less steep from 60 s to 150 s, and levels off from 150 s to 240 s — because the acid particles are gradually used up.**\n\nFrom 0 s to 60 s the gradient is at its steepest. The concentration of the dilute sulfuric acid is highest at the start, so there are the most acid particles per unit volume and the most frequent collisions with the surface of the excess zinc every second — hydrogen is produced fastest.\n\nFrom 60 s to 150 s the curve becomes less steep. As the reaction proceeds, acid particles are used up, so the concentration falls: fewer acid particles per unit volume means fewer frequent collisions each second, and the rate slows.\n\nFrom 150 s to 240 s the curve levels off and becomes flat (the volume of gas becomes constant): the reaction has stopped because all of the sulfuric acid has been used up, so no further hydrogen is made however long the student waits.",
      "mark_points": [
       {
        "id": "2024-06-7-b-ii-MP1",
@@ -1311,6 +2059,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "from 0 to 60 s\nM1 gradient is steepest\nM2 because there are most acid particles (per unit ACCEPT because\nvolume) / most collisions (per unit time) / most concentration is\nfrequent collisions greatest / highest\nfrom 60 to 150 s\nM3 the curve becomes less steep\nM4 because there are fewer particles (per unit ACCEPT because\nvolume) / fewer collisions (per unit time) / fewer concentration is lower\nfrequent collisions\nfrom 150 to 240 s\nM5 the reaction has stopped / curve levels ALLOW the volume of\noff/becomes flat/plateaus gas becomes constant\nM6 because the (sulfuric) acid has been used up",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:7-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1334,7 +2104,7 @@
      "problem_md": "Describe how crude oil is separated into fractions by fractional distillation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "a description that links any 4 of the following points\nM1 crude oil is heated / vapourised ALLOW boiled\nM2 the vapour enters the lower part / bottom of the\ncolumn\nM3 there is a temperature gradient in the column ACCEPT cooler at the\ntop and hotter at the\nbottom\nM4 the vapours rise up the column until they\ncondense\nM5 at a height where the boiling point of the vapour ALLOW the fractions are\nis lower than the temperature in the column separated according to\ntheir boiling point",
+     "solution_md": "**Answer: crude oil is heated and vaporised; the vapour enters the bottom of the fractionating column, which is hotter at the bottom and cooler at the top; the vapours rise, cool and condense at different heights; each fraction is collected where the column temperature falls below its boiling point.**\n\nFirst, the crude oil is heated (boiled) so that most of its hydrocarbons turn to vapour, and this vapour enters the lower part — the bottom — of the fractionating column. The column has a temperature gradient: it is hottest at the bottom and cooler towards the top. As the vapours rise up the column they cool, and each hydrocarbon condenses to a liquid at the height where the temperature in the column has fallen below its own boiling point. The condensed fractions are then separated according to their boiling points: short-chain fractions with low boiling points condense near the cool top, while long-chain fractions with high boiling points condense near the hot bottom.",
      "mark_points": [
       {
        "id": "2024-06-8-a-MP1",
@@ -1353,6 +2123,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "a description that links any 4 of the following points\nM1 crude oil is heated / vapourised ALLOW boiled\nM2 the vapour enters the lower part / bottom of the\ncolumn\nM3 there is a temperature gradient in the column ACCEPT cooler at the\ntop and hotter at the\nbottom\nM4 the vapours rise up the column until they\ncondense\nM5 at a height where the boiling point of the vapour ALLOW the fractions are\nis lower than the temperature in the column separated according to\ntheir boiling point",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:8-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1362,7 +2154,7 @@
      "problem_md": "Some of the products of fractional distillation are then cracked. This equation represents a reaction that occurs during cracking. C₁₅H₃₂ → C₈H₁₈ + C₃H₆ + 2C₂H₄ Explain why cracking is an important process in the oil industry.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "an explanation that links any 4 of the following\npoints\nM1 fractional distillation of crude oil produces more ALLOW is a lower\nlong chain hydrocarbons than can be used directly demand for long chain\nhydrocarbons / a higher\ndemand for short chain\nhydrocarbons\nM2 (cracking) produces shorter (chain) alkanes ALLOW petrol / gasoline\nM3 which are more flammable/ more useful as fuels M3 dep on M2\nM4 (cracking) produces alkenes\nM5 which are used to make polymers/plastics M5 dep on M4",
+     "solution_md": "**Answer: cracking turns surplus long-chain hydrocarbons into shorter, more useful alkanes and into alkenes for making polymers.**\n\nFractional distillation of crude oil produces more long-chain hydrocarbons than can be used directly — demand for these thick, less flammable fractions is lower than the supply. Cracking splits them, as in C₁₅H₃₂ → C₈H₁₈ + C₃H₆ + 2C₂H₄, producing shorter-chain alkanes such as those in petrol, which are more flammable and much more useful as fuels. Cracking also produces alkenes (such as C₃H₆ and C₂H₄), which are used to make polymers (plastics). So cracking matches the supply of fractions to the demand, delivering both better fuels and valuable starting materials.",
      "mark_points": [
       {
        "id": "2024-06-8-b-MP1",
@@ -1381,6 +2173,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "an explanation that links any 4 of the following\npoints\nM1 fractional distillation of crude oil produces more ALLOW is a lower\nlong chain hydrocarbons than can be used directly demand for long chain\nhydrocarbons / a higher\ndemand for short chain\nhydrocarbons\nM2 (cracking) produces shorter (chain) alkanes ALLOW petrol / gasoline\nM3 which are more flammable/ more useful as fuels M3 dep on M2\nM4 (cracking) produces alkenes\nM5 which are used to make polymers/plastics M5 dep on M4",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:8-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1390,7 +2204,7 @@
      "problem_md": "Fuels obtained from crude oil may contain impurities. Explain how an impurity found in fuels can cause an environmental problem.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 fuels contain sulfur IGNORE C / CO / CO₂\nand any reference to\nglobal warming etc.\nREJECT nitrogen for M1\nM2 which burns producing sulfur dioxide\nM3 causing acid rain ALLOW effects of acid\nrain\nM3 dep on M1 or M2 or\nNO₂ or SO₃",
+     "solution_md": "**Answer: fuels contain sulfur impurities; when the fuel burns, the sulfur produces sulfur dioxide, which dissolves in clouds and causes acid rain.**\n\nThe impurity in the fuel is sulfur. On burning, the sulfur reacts with oxygen in the air, producing sulfur dioxide (SO₂), which leaves the engine or furnace in the exhaust gases. The sulfur dioxide dissolves in moisture in the atmosphere and reacts further, causing acid rain — this damages buildings and statues, harms forests, and acidifies lakes and rivers.",
      "mark_points": [
       {
        "id": "2024-06-8-c-MP1",
@@ -1419,6 +2233,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 fuels contain sulfur IGNORE C / CO / CO₂\nand any reference to\nglobal warming etc.\nREJECT nitrogen for M1\nM2 which burns producing sulfur dioxide\nM3 causing acid rain ALLOW effects of acid\nrain\nM3 dep on M1 or M2 or\nNO₂ or SO₃",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:8-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1438,7 +2274,7 @@
      "problem_md": "Complete the table by giving the formulae of the missing compounds.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 NaCl ACCEPT Na+Cl− / ClNa\nM2 ZnO ACCEPT Zn²⁺O²⁻ / OZn\nM3 (NH₄)₂SO₄ ACCEPT (NH₄⁺)₂SO42−\n/SO₄(NH₄)₂\nREJECT any incorrect\ncharges\nPenalise once only for\nincorrect case or\nsubscripts / superscripts",
+     "solution_md": "**Answer: NaCl, ZnO and (NH₄)₂SO₄.**\n\nBalance the charges of each pair of ions so the compound is neutral. Na⁺ paired with Cl− needs one of each: NaCl. Zn²⁺ paired with O²− cancels 2+ against 2− in a one-to-one ratio: ZnO. NH₄⁺ paired with SO₄²− needs two ammonium ions for each sulfate ion, so the formula is (NH₄)₂SO₄ — the brackets go round the NH₄ group because two of them are needed. Write the charges outside the formula only as ion labels; the compound formula itself carries no charges.",
      "mark_points": [
       {
        "id": "2024-06-9-a-i-MP1",
@@ -1481,6 +2317,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 NaCl ACCEPT Na+Cl− / ClNa\nM2 ZnO ACCEPT Zn²⁺O²⁻ / OZn\nM3 (NH₄)₂SO₄ ACCEPT (NH₄⁺)₂SO42−\n/SO₄(NH₄)₂\nREJECT any incorrect\ncharges\nPenalise once only for\nincorrect case or\nsubscripts / superscripts",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:9-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1490,7 +2348,7 @@
      "problem_md": "Give the name of the compound with the formula ZnSO₄",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "zinc sulfate",
+     "solution_md": "**Answer: zinc sulfate.**\n\nZn²⁺ is the zinc ion and SO₄²− is the sulfate ion, so the compound ZnSO₄ is named zinc sulfate — the metal first, then the negative ion, with no prefixes needed because the charges already fix the one-to-one ratio.",
      "mark_points": [
       {
        "id": "2024-06-9-a-ii-MP1",
@@ -1509,6 +2367,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "zinc sulfate",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:9-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1518,7 +2398,7 @@
      "problem_md": "Complete the dot-and-cross diagram to show the outer shell electrons in a molecule of hydrogen chloride. H Cl",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 2 bonding electrons ALLOW dots, crosses or\nany combination\nM2 rest of the molecule correct M2 dep on M1",
+     "solution_md": "**Answer: draw the 2 bonding electrons shared between H and Cl as a single covalent bond, and give chlorine three lone pairs for the rest of the molecule.**\n\nIn the dot-and-cross diagram hydrogen contributes its single electron and chlorine contributes one electron to the shared pair, making 2 bonding electrons drawn in the overlap between the two atoms (use dots for one atom and crosses for the other, or any combination — the origin just needs to be clear). The rest of the molecule is chlorine's remaining outer-shell electrons, drawn as three lone pairs around the Cl only. Hydrogen's outer shell is complete with just the bonding pair, so it gets no lone pairs.",
      "mark_points": [
       {
        "id": "2024-06-9-b-i-MP1",
@@ -1554,6 +2434,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 2 bonding electrons ALLOW dots, crosses or\nany combination\nM2 rest of the molecule correct M2 dep on M1",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:9-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1563,7 +2465,7 @@
      "problem_md": "The diagram shows the electronic configuration of a magnesium atom and of a chlorine atom. xx xx x xx xx xx x x xx xx magnesium chlorine Draw the electronic configuration of a magnesium ion and of a chloride ion in the boxes. Show the charge on each ion. magnesium ion chloride ion",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 magnesium ion ALLOW dots, crosses or\nany combination\nOnly 1 mark max in M1\nand M2 if they only\nshow the outer\nelectrons, as the\nquestion requires the\nelectronic\nM2 chloride ion configurations\nM3 Mg²⁺ and Cl−",
+     "solution_md": "**Answer: the magnesium ion is Mg²⁺ (the magnesium atom with its outer-shell electrons removed) and the chloride ion is Cl− (the chlorine atom with one extra electron); show the charge on each ion.**\n\nMagnesium loses the two electrons from its outermost shell to become Mg²⁺: draw the same complete electronic configuration as the magnesium atom but with no electrons in the outer shell, and label the ion Mg²⁺ (a 2+ charge). Chlorine gains one electron to fill its outer shell and becomes Cl−: draw the chlorine configuration with one additional electron in the outer shell, and label the ion Cl−. Dots, crosses or any combination are all acceptable ways to show the electron origins, but the full configurations and the charge labels are what the question asks for.",
      "mark_points": [
       {
        "id": "2024-06-9-b-ii-MP1",
@@ -1617,6 +2519,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 magnesium ion ALLOW dots, crosses or\nany combination\nOnly 1 mark max in M1\nand M2 if they only\nshow the outer\nelectrons, as the\nquestion requires the\nelectronic\nM2 chloride ion configurations\nM3 Mg²⁺ and Cl−",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:9-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1626,7 +2550,7 @@
      "problem_md": "Explain why magnesium chloride has a much higher melting point than hydrogen chloride. Refer to structure and bonding in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links any 5 of the following\npoints\nM1 hydrogen chloride is simple molecular / simple ALLOW molecular\ncovalent covalent\nM2 magnesium chloride is giant ionic / ionic lattice ALLOW giant structure\nif ions are mentioned\nM3 strong electrostatic attraction between ALLOW strong ionic\n(oppositely charged) ions bonds\nNo M3 if any mention of\ncovalent bonds or\nintermolecular forces in\nmagnesium chloride\nM4 in hydrogen chloride there are weak REJECT weak forces\nintermolecular forces / weak forces between between bonds\nmolecules\nM5 (much) more energy is required to break the REJECT any reference\n(ionic) bonds in MgCl₂ than to overcome the to breaking covalent\n(intermolecular) forces in HCl bonds in HCl or MgCl₂",
+     "solution_md": "**Answer: magnesium chloride is a giant ionic lattice held together by strong electrostatic attraction between oppositely charged ions, while hydrogen chloride is simple molecular with only weak intermolecular forces between its molecules — so far more energy is required to separate the particles in MgCl₂ than in HCl.**\n\nHydrogen chloride exists as simple molecules (simple molecular, with covalent bonding within each H–Cl molecule). Between one HCl molecule and the next there are only weak intermolecular forces, and it is these weak forces that are overcome when HCl melts — the strong covalent bonds inside the molecules are not broken at all.\n\nMagnesium chloride, in contrast, is a giant ionic lattice (an ionic structure) made of Mg²⁺ and Cl− ions. Throughout the lattice there is strong electrostatic attraction between the oppositely charged ions, acting in every direction. Much more energy is therefore required to break the many strong ionic bonds in MgCl₂ than to overcome the weak intermolecular forces in HCl, which is why magnesium chloride has a much higher melting point than hydrogen chloride.",
      "mark_points": [
       {
        "id": "2024-06-9-b-iii-MP1",
@@ -1666,6 +2590,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links any 5 of the following\npoints\nM1 hydrogen chloride is simple molecular / simple ALLOW molecular\ncovalent covalent\nM2 magnesium chloride is giant ionic / ionic lattice ALLOW giant structure\nif ions are mentioned\nM3 strong electrostatic attraction between ALLOW strong ionic\n(oppositely charged) ions bonds\nNo M3 if any mention of\ncovalent bonds or\nintermolecular forces in\nmagnesium chloride\nM4 in hydrogen chloride there are weak REJECT weak forces\nintermolecular forces / weak forces between between bonds\nmolecules\nM5 (much) more energy is required to break the REJECT any reference\n(ionic) bonds in MgCl₂ than to overcome the to breaking covalent\n(intermolecular) forces in HCl bonds in HCl or MgCl₂",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:9-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1692,7 +2638,7 @@
      "problem_md": "Describe how a catalyst increases the rate of a reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 a catalyst provides an alternative pathway /\nroute\nM2 of lower activation energy",
+     "solution_md": "**Answer: a catalyst provides an alternative reaction pathway (route) with a lower activation energy.**\n\nThe manganese(IV) oxide gives the decomposition of the hydrogen peroxide a different route to follow — one that needs less energy from each collision for the particles to react. Because this alternative pathway has a lower activation energy, a greater proportion of collisions are successful, so more oxygen is released each second and the rate of reaction increases. The catalyst itself is unchanged by the reaction.",
      "mark_points": [
       {
        "id": "2024-06-10-a-MP1",
@@ -1716,6 +2662,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 a catalyst provides an alternative pathway /\nroute\nM2 of lower activation energy",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:10-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1725,7 +2693,7 @@
      "problem_md": "Name the glass container the student uses.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "conical flask ALLOW flask",
+     "solution_md": "**Answer: a conical flask.**\n\nThe glass container drawn — flat bottom, conical body, narrow neck — is a conical flask, the standard vessel for a gas-evolution reaction like this decomposition, because its shape lets the gas escape steadily through the neck while the contents can be swirled safely.",
      "mark_points": [
       {
        "id": "2024-06-10-b-i-MP1",
@@ -1742,6 +2710,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "conical flask ALLOW flask",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:10-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1751,7 +2741,7 @@
      "problem_md": "The student waits until the hydrogen peroxide solution completely decomposes. Describe how the student could then show that the manganese(IV) oxide was a catalyst and not a reactant.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 filter out the manganese(IV) oxide\nM2 allow it to dry\nM3 reweigh the catalyst, the same mass should be\nleft / mass is still 1 g",
+     "solution_md": "**Answer: filter off the manganese(IV) oxide, leave it to dry, then reweigh it — the mass should still be 1.0 g, showing it was not used up.**\n\n*Step 1:* filter the reaction mixture. The manganese(IV) oxide is insoluble, so it is caught as the residue on the filter paper while the liquid passes through.\n\n*Step 2:* leave the residue to dry completely, so only the solid black powder is weighed.\n\n*Step 3:* reweigh the dried solid. A catalyst is not consumed by the reaction it speeds up, so the same mass should be left — still the 1.0 g that was added at the start. A reactant would have been used up and its mass would have fallen, so an unchanged mass of 1.0 g shows the manganese(IV) oxide acted as a catalyst and not as a reactant.",
      "mark_points": [
       {
        "id": "2024-06-10-b-ii-MP1",
@@ -1780,6 +2770,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 filter out the manganese(IV) oxide\nM2 allow it to dry\nM3 reweigh the catalyst, the same mass should be\nleft / mass is still 1 g",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:10-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1803,7 +2815,7 @@
      "problem_md": "Give a reason why diamond is an element.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "has only one type of atom ACCEPT only made up\nof carbon atoms",
+     "solution_md": "**Answer: diamond contains only one type of atom — carbon.**\nAn element is a substance built from a single kind of atom, and every atom in diamond is a carbon atom. Diamond and graphite are both forms of the element carbon: they are different giant covalent structures of the same element, not compounds, because no second type of atom is present anywhere in the structure.",
      "mark_points": [
       {
        "id": "2024-06-11-a-MP1",
@@ -1837,6 +2849,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "has only one type of atom ACCEPT only made up\nof carbon atoms",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:11-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1846,7 +2880,7 @@
      "problem_md": "Describe the forces of attraction in a covalent bond.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (attraction between) a shared pair of electrons\nM2 and nuclei do not accept nucleus\nnuclei must be plural\nOR\nM1 a shared pair of electrons\nM2 and (attraction between) nuclei do not accept nucleus\nnuclei must be plural",
+     "solution_md": "**Answer: the attraction is between the shared pair of electrons and the nuclei (plural) of the two bonded atoms.**\nIn a covalent bond the two atoms share a pair of electrons. That shared pair sits between the atoms and is attracted electrostatically to the positive nucleus of one atom and to the positive nucleus of the other at the same time. Both attractions acting together are what hold the bond: a shared pair of electrons strongly attracted to two nuclei. The word must be nuclei, plural — a bond always involves two positive centres pulling on the same shared electrons.",
      "mark_points": [
       {
        "id": "2024-06-11-b-MP1",
@@ -1865,6 +2899,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (attraction between) a shared pair of electrons\nM2 and nuclei do not accept nucleus\nnuclei must be plural\nOR\nM1 a shared pair of electrons\nM2 and (attraction between) nuclei do not accept nucleus\nnuclei must be plural",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:11-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1874,7 +2930,7 @@
      "problem_md": "Explain why graphite conducts electricity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 delocalised electrons No marks if mention of\nions / molecules in\nM2 (electrons) can move / flow (throughout the graphite\nstructure)",
+     "solution_md": "**Answer: graphite contains delocalised electrons that can move and flow throughout the structure.**\nEach carbon atom in graphite is bonded to only three others, so one outer electron per atom is not tied up in a bond. These electrons become delocalised — free to travel through the whole giant lattice. A current is exactly a flow of charged particles, so the mobile delocalised electrons let graphite conduct electricity. Ions and molecules are irrelevant here: it is the electrons that carry the charge through the solid.",
      "mark_points": [
       {
        "id": "2024-06-11-c-i-MP1",
@@ -1898,6 +2954,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 delocalised electrons No marks if mention of\nions / molecules in\nM2 (electrons) can move / flow (throughout the graphite\nstructure)",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:11-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1907,7 +2985,7 @@
      "problem_md": "Explain why diamond is hard but graphite is soft.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (diamond is hard because) it has a 3D ALLOW 3D/ rigid/\nlattice/rigid lattice /tetrahedral lattice /every tetrahedral structure\ncarbon is bonded to four other carbons\nM2 in diamond, the bonds need a lot of energy to REJECT mention of\nbreak intermolecular forces in\ndiamond for M1 and M2\nM3 (graphite is soft because) it has layers ALLOW sheets\nM4 which can slide over one another IGNORE intermolecular\nforces in graphite\nM4 dep on M3",
+     "solution_md": "**Answer: diamond is hard because every carbon atom is bonded to four others in a rigid 3D tetrahedral lattice, so the strong covalent bonds need a lot of energy to break; graphite is soft because it is built of layers that can slide over one another.**\nIn diamond each carbon atom is joined to four other carbon atoms in a giant tetrahedral network with no weak direction. To cut or scratch diamond you would have to break strong covalent bonds, and those bonds need a lot of energy to break — that is why diamond is so hard. There are no separate molecules in diamond at all, so speaking of weak intermolecular forces between molecules in diamond would be wrong chemistry.\nGraphite is the opposite: within each layer the covalent bonds are strong, but the layers are held to each other only weakly. Because the bonding between layers is so feeble, the layers can slide over one another easily, so graphite flakes and feels soft — which is why it works as a lubricant and as the 'lead' in pencils.",
      "mark_points": [
       {
        "id": "2024-06-11-c-ii-MP1",
@@ -1941,6 +3019,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (diamond is hard because) it has a 3D ALLOW 3D/ rigid/\nlattice/rigid lattice /tetrahedral lattice /every tetrahedral structure\ncarbon is bonded to four other carbons\nM2 in diamond, the bonds need a lot of energy to REJECT mention of\nbreak intermolecular forces in\ndiamond for M1 and M2\nM3 (graphite is soft because) it has layers ALLOW sheets\nM4 which can slide over one another IGNORE intermolecular\nforces in graphite\nM4 dep on M3",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:11-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1950,7 +3050,7 @@
      "problem_md": "Another form of carbon has molecules with the formula Cx x represents the number of carbon atoms in each molecule. Each molecule of Cx has a mass of 1.40 × 10⁻²¹ g. One mole of Cx contains 6.02 × 10²³ molecules. Calculate the Mr of Cx and the value of x [for carbon, Ar = 12] Mr = x =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 calculation Mr of Cx\nM2 Mr ÷ 12\nM3 answer given as an integer\nexemplar\nM1 1.40 × 10⁻²¹ × 6.02 × 10²³ OR 842.8 ALLOW any number of\nsignificant figures from\n2\nM2 842.8 ÷ 12 (= 70.23) ALLOW ECF if division\nby atomic number 6\nM3 70 Answer of 70 without\nworking scores 3",
+     "solution_md": "**Answer: the Mr of Cx is 842.8, and x is 70.**\n*Step 1 — mass of one mole:* one mole of Cx contains 6.02 × 10²³ molecules and each single molecule has a mass of 1.40 × 10⁻²¹ g, so the mass of one mole is 1.40 × 10⁻²¹ × 6.02 × 10²³ = 842.8. That value is the relative formula mass, the Mr of Cx (a relative formula mass carries no units).\n*Step 2 — the value of x:* each carbon atom contributes Ar = 12 to the total, so x = 842.8 ÷ 12 = 70.23, and because a molecule must contain a whole number of atoms (an integer), x = 70. Cx is therefore C₇₀.",
      "mark_points": [
       {
        "id": "2024-06-11-d-MP1",
@@ -1969,6 +3069,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 calculation Mr of Cx\nM2 Mr ÷ 12\nM3 answer given as an integer\nexemplar\nM1 1.40 × 10⁻²¹ × 6.02 × 10²³ OR 842.8 ALLOW any number of\nsignificant figures from\n2\nM2 842.8 ÷ 12 (= 70.23) ALLOW ECF if division\nby atomic number 6\nM3 70 Answer of 70 without\nworking scores 3",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:11-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1988,7 +3110,7 @@
      "problem_md": "Complete the equation for the reaction TaCl₅(s) + H₂(g) → Ta(s) + HCl(g)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2TaCl₅(s) + 5H₂(g) → 2Ta(s) + 10HCl(g) ALLOW multiples or\nfractions",
+     "solution_md": "**Answer: 2TaCl₅(s) + 5H₂(g) → 2Ta(s) + 10HCl(g).**\nBalance by counting atoms. Two TaCl₅ supply 2 tantalum atoms and 10 chlorine atoms, so 10 HCl must appear on the right to carry the 10 chlorine atoms. Those 10 HCl need 10 hydrogen atoms, which come from 5 H₂. Check: 2 Ta, 10 Cl and 10 H on each side — balanced (any whole-number multiple or fraction of these coefficients is equally balanced).",
      "mark_points": [
       {
        "id": "2024-06-12-a-MP1",
@@ -2007,6 +3129,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2TaCl₅(s) + 5H₂(g) → 2Ta(s) + 10HCl(g) ALLOW multiples or\nfractions",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:12-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2016,7 +3160,7 @@
      "problem_md": "State how the data in the table shows that the reaction is complete.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "the last (3) masses are the same ALLOW mass does not\nchange / mass becomes\nconstant",
+     "solution_md": "**Answer: the mass of solid stops changing — the last three readings, at 5, 6 and 7 hours, are all 1267 kg.**\nWhile the reaction is running, tantalum chloride is being used up, so the solid mass falls. Once the reading holds constant at 1267 kg for hour after hour, no further change is happening: the reaction is complete and the only solid left is the tantalum product.",
      "mark_points": [
       {
        "id": "2024-06-12-b-i-MP1",
@@ -2049,6 +3193,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "the last (3) masses are the same ALLOW mass does not\nchange / mass becomes\nconstant",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:12-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2058,7 +3224,7 @@
      "problem_md": "Use the data to show that the formula of tantalum chloride is TaCl₅ [for tantalum, Ar = 181 for chlorine, Ar = 35.5]",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 mass of chlorine = 1243 (kg)\nM2 1 267 000 ÷ 181 and 1 243 000 ÷ 35.5 ALLOW calculation done\nin kilomoles\ne.g. 1267 ÷ 181 and 1243\n÷ 35.5\nM3 7000 moles of tantalum and 35 014 moles of e.g. ratio 7 : 35 moles\nchlorine (so 1:5 ratio)\nM3 subsumes M1 and M2\nno M2 or M3 for upside\ndown calculation or use\nof atomic numbers",
+     "solution_md": "**Answer: the mole ratio works out at 1 Ta : 5 Cl, so the formula is TaCl₅.**\n*Step 1 — mass of chlorine that has been lost:* the solid falls from 2510 kg to 1267 kg, and the 1267 kg left behind is tantalum, so mass of chlorine = 2510 − 1267 = 1243 kg.\n*Step 2 — moles of each element:* moles of tantalum = 1 267 000 ÷ 181 = 7000 mol; moles of chlorine = 1 243 000 ÷ 35.5 = 35 014 mol.\n*Step 3 — the ratio:* 7000 : 35 014 is the same ratio as 7 : 35, which simplifies to 1 : 5. One tantalum atom to five chlorine atoms gives the formula TaCl₅.",
      "mark_points": [
       {
        "id": "2024-06-12-b-ii-MP1",
@@ -2087,6 +3253,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 mass of chlorine = 1243 (kg)\nM2 1 267 000 ÷ 181 and 1 243 000 ÷ 35.5 ALLOW calculation done\nin kilomoles\ne.g. 1267 ÷ 181 and 1243\n÷ 35.5\nM3 7000 moles of tantalum and 35 014 moles of e.g. ratio 7 : 35 moles\nchlorine (so 1:5 ratio)\nM3 subsumes M1 and M2\nno M2 or M3 for upside\ndown calculation or use\nof atomic numbers",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:12-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2096,7 +3284,7 @@
      "problem_md": "Explain why this is a redox reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 carbon is oxidised and tantalum oxide is Penalise tantalum is\nreduced reduced or tantalum\nloses oxygen once only\nM2 carbon gains oxygen and tantalum oxide loses\noxygen\nOR\nM1 carbon gains oxygen and is oxidised\nM2 tantalum oxide loses oxygen and is reduced REJECT tantalum loses\noxygen and is reduced\nALLOW correct symbols\nand formulae throughout\nACCEPT correct changes\nin oxidation numbers",
+     "solution_md": "**Answer: carbon is oxidised and tantalum(V) oxide is reduced — oxygen is transferred from the oxide to the carbon.**\nIn Ta₂O₅ + 5C → 2Ta + 5CO the carbon gains oxygen, ending up in carbon monoxide, and gaining oxygen is oxidation — so the carbon is oxidised. At the same time the tantalum oxide loses oxygen (its oxygen goes to the carbon), and losing oxygen is reduction — so the tantalum oxide is reduced. One substance losing oxygen while another gains it is exactly what makes this a redox reaction. Keep the direction straight: the tantalum itself never loses oxygen — its oxide does, which is why the oxide is the substance that is reduced.",
      "mark_points": [
       {
        "id": "2024-06-12-c-i-MP1",
@@ -2115,6 +3303,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 carbon is oxidised and tantalum oxide is Penalise tantalum is\nreduced reduced or tantalum\nloses oxygen once only\nM2 carbon gains oxygen and tantalum oxide loses\noxygen\nOR\nM1 carbon gains oxygen and is oxidised\nM2 tantalum oxide loses oxygen and is reduced REJECT tantalum loses\noxygen and is reduced\nALLOW correct symbols\nand formulae throughout\nACCEPT correct changes\nin oxidation numbers",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:12-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2124,7 +3334,7 @@
      "problem_md": "2000 mol of tantalum(V) oxide is heated with 500 000 g of carbon. Show by calculation that the carbon is in excess. [for carbon, Ar = 12]",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (5 × 2000 =) 10 000 moles of carbon is needed (12 × 2000 =) 24 000 g\nM2 (10 000 × 12 =) 120 000 g of carbon is needed (5 × 24 000 =) 120 000 g of\n(which is less than 500 000 g) carbon is needed\nOR\nM1 (500 000 ÷ 12) of carbon is 41 667 moles (500 000 ÷ 5) is 100 000 g\nM2 which is enough to react with (41 667 ÷ 5 =) which is enough to react\n8333 moles of tantalum oxide with (100 000 ÷ 12 =)\n8333 moles of tantalum\nOR oxide\nM1 (5 × 2000 =) 10 000 moles of carbon is needed\nM2 (500 000 ÷ 12) is more than 41 667 moles of\ncarbon",
+     "solution_md": "**Answer: the 2000 mol of Ta₂O₅ would need only 120 000 g of carbon, far less than the 500 000 g supplied, so the carbon is in excess.**\n*Step 1 — carbon required:* from Ta₂O₅ + 5C → 2Ta + 5CO, each mole of tantalum(V) oxide needs 5 moles of carbon, so 5 × 2000 = 10 000 mol of carbon.\n*Step 2 — convert to grams:* 10 000 × 12 = 120 000 g of carbon needed.\n*Step 3 — compare with what is available:* 120 000 g needed is much less than the 500 000 g actually heated with the oxide, so there is more than enough carbon to react with all of the tantalum(V) oxide — the carbon is in excess.",
      "mark_points": [
       {
        "id": "2024-06-12-c-ii-MP1",
@@ -2143,6 +3353,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (5 × 2000 =) 10 000 moles of carbon is needed (12 × 2000 =) 24 000 g\nM2 (10 000 × 12 =) 120 000 g of carbon is needed (5 × 24 000 =) 120 000 g of\n(which is less than 500 000 g) carbon is needed\nOR\nM1 (500 000 ÷ 12) of carbon is 41 667 moles (500 000 ÷ 5) is 100 000 g\nM2 which is enough to react with (41 667 ÷ 5 =) which is enough to react\n8333 moles of tantalum oxide with (100 000 ÷ 12 =)\n8333 moles of tantalum\nOR oxide\nM1 (5 × 2000 =) 10 000 moles of carbon is needed\nM2 (500 000 ÷ 12) is more than 41 667 moles of\ncarbon",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:12-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2152,7 +3384,7 @@
      "problem_md": "Calculate the maximum mass, in grams, of tantalum that can be obtained from 2000 mol of tantalum(V) oxide. [for tantalum, Ar = 181] mass = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (2 × 2000 =) 4000 moles of tantalum\nM2 (4000 × 181=) 724 000 g of tantalum ALLOW ECF for incorrect\nmoles\ne.g. 2000 × 181 = 362 000\nscores 1\n1000 × 181 = 181 000\nscores 1\n4000 × 362 = 1 448 000\nscores 1",
+     "solution_md": "**Answer: 724 000 g of tantalum.**\n*Step 1 — moles of tantalum:* from Ta₂O₅ + 5C → 2Ta + 5CO, each mole of Ta₂O₅ produces 2 moles of Ta, so 2 × 2000 = 4000 mol of tantalum.\n*Step 2 — mass:* mass = moles × Ar = 4000 × 181 = 724 000 g.",
      "mark_points": [
       {
        "id": "2024-06-12-c-iii-MP1",
@@ -2176,6 +3408,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (2 × 2000 =) 4000 moles of tantalum\nM2 (4000 × 181=) 724 000 g of tantalum ALLOW ECF for incorrect\nmoles\ne.g. 2000 × 181 = 362 000\nscores 1\n1000 × 181 = 181 000\nscores 1\n4000 × 362 = 1 448 000\nscores 1",
+      "source_reference": "MS of record for 2024-06/1CR (sha256 446ef6734e145976… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2024-06/1CR QP (extracted part of record)",
+       "2024-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2024-06-1CR:12-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

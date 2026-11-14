@@ -1,6 +1,6 @@
 # 4MB1/02 — 2025-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2025-11:4MB1/02` · qp sha256 `080b6d571549bc71…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2025-11:4MB1/02` · qp sha256 `080b6d571549bc71…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 ### 1(a) [1]
@@ -8,7 +8,10 @@
 Write 2.51×10⁴ as an ordinary number.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 25 100 1 B1 cao
 
@@ -19,7 +22,10 @@ Write 2.51×10⁴ as an ordinary number.
 Write 0.000 006 37 in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6.37 ×10−6 1 B1 cao
 
@@ -30,7 +36,10 @@ Write 0.000 006 37 in standard form.
 Calculate 5 10100 7 1099 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 35 ×10199 or 3.5 ×10n or k ×10200 2 M1 n is any integer or 1 ≤ k < 10
 > or for a correct answer in any form
@@ -43,7 +52,10 @@ Calculate 5 10100 7 1099 Give your answer in standard form.
 Calculate 5 10100 7 1099 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (5 ×10 ) − ( 0.7 ×10 ) or (50 ×10 ) − ( 7 ×10 ) or
 > 100 100 99 99 2 M1 n is any integer or 1 ≤ k < 10
@@ -67,7 +79,10 @@ Calculate, in cm² to 3 significant figures, the total surface area of the cylin
 …………… cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > in an attempt at the total surface area Do not allow if seen in a
 > calculation of the volume
@@ -84,7 +99,10 @@ Calculate, in cm² to 3 significant figures, the total surface area of the cylin
 calculate the volume, in cm³, of B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 4 M2 For a correct SF or ratio
 > ⎛ 5424 ⎞ ⎡ 64 ̇̇ ⎤ or 64 : 27 or
@@ -125,7 +143,10 @@ calculate the volume, in cm³, of B
 Solve the inequality 3p − 2 > 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3p > 4 + 2 2 M1 for adding 2 to both sides or dividing throughout by 3 (in an
 > equality or equation) as a first step or for showing 2 as the critical
@@ -139,7 +160,10 @@ Solve the inequality 3p − 2 > 4
 Solve the inequality 5(2 q )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 − 5q < 30 or 2 − q < 6 2 M1 for a correct start by either expanding the brackets or dividing
 > throughout by 5 May be implied by q = –4 or q < –4
@@ -160,7 +184,10 @@ Label the region R
 ![grid — official paper figure (qp.pdf p.7)](assets/asset_3_c_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 B1 for horizontal line drawn through 1 on y axis Allow solid or
 > dotted
@@ -191,7 +218,10 @@ Calculate the perimeter, in cm to 3 significant figures, of trapezium ABCD P Dia
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_4_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 21.7 4 M1 for a correct method to find length CD or ED
 > [ ED =] (=14.63683...) or [ ED =]21.7 tan 34
@@ -229,7 +259,10 @@ Calculate the perimeter, in cm to 3 significant figures, of trapezium ABCD P Dia
 calculate the area, in cm² to 3 significant figures, of sector POQ
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 72 5 M1 for a correct expression for the arc length. May be seen embedded
 > × 2×π × r in an expression for the perimeter of the sector
@@ -264,7 +297,10 @@ x + 2y = 3
 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $x = 3 - 2 y \Rightarrow 4 ( 3 - 2 y )^2 - y^2 = 27$ 6 M1 for correct substitution of the linear equation x + 2 y = 3 into the quadratic equation
 > $4x^2 - y^2 = 9$ to form an (unsimplified) quadratic equation in either x or y. This mark can be
@@ -307,7 +343,10 @@ The accurate pie chart below shows information about the ages, in years, of 120 
 Calculate how many of these 120 runners are aged 25 to 34 Xavier is one of the runners. He runs 3000 metres to the nearest 100 metres in 18 minutes to the nearest minute
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 126 (±2) seen 3 B1 may be seen in a calculation or on the diagram
 > "126" M1 a correct calculation for the number of participants
@@ -343,7 +382,10 @@ The times, in minutes, for the 120 runners to complete 5 km is recorded. No runn
 ![diagram — official paper figure (qp.pdf p.15)](assets/asset_6_b_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > d 4 M1 for a correct method to find the speed
 > where 2950 ̇̇d 3050 and 17.5 ̇̇t 18.5
@@ -369,7 +411,10 @@ Complete the table and the histogram.
 ![table — official paper figure (qp.pdf p.15) — shared with asset_6_c_table_stem](assets/asset_6_c_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > For a correct frequency density on the FD axis or by table or 3 M1 for use of area to work out frequency density. May
 > One 1cm square height = FD of 1 be implied by one correct value in the table or at least
@@ -402,7 +447,10 @@ Alex produces and sells cans of drink. The table shows the production costs for 
 Calculate the manufacturing cost as a percentage of the total production cost. Give your answer to one decimal place. Alex sells each of the 80 000 cans of drink for £0.60 Using the exchange rate of £1 = 1.15 euros …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 31000 2 M1 for method to find the percentage (can be one step away ie without the ×
 > [×100] 100).
@@ -418,7 +466,10 @@ Calculate the manufacturing cost as a percentage of the total production cost. G
 calculate the percentage profit that Alex makes. Give your answer to 3 significant figures. Alex borrows £20 000 on 1st January 2026 from a bank. On 31st December each year, starting on 31st December 2026, the bank charges interest of 8.4% on the amount of money that Alex owes the bank. This interest is added to the amount of money that he owes the bank. Given that Alex does not repay any of the money that he owes the bank …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.6 × 80000(= 48000) 4 M1 for selling price of all 80 000 cans
 > 35350 ÷ 1.15 (=30739.13043) M1 for converting costs from euros to pounds
@@ -457,7 +508,10 @@ calculate the percentage profit that Alex makes. Give your answer to 3 significa
 calculate how much money Alex owes the bank on 1st January 2028 Give your answer to 2 decimal places. Alex also sells snacks. The selling price for each snack, after tax is added, is £0.90 Given that the rate of tax is 20%
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 20000 ×1.0842 2 M1 for 20000 ×1.084n where n = 1 or 2 Allow 108.4% or 1 + 8.4% for 1.084 May
 > be implied by 21680 or 20000 + 1680 or 20000 +1680 + 1821.12 or 1821.12 or
@@ -471,7 +525,10 @@ calculate how much money Alex owes the bank on 1st January 2028 Give your answer
 calculate the selling price for each snack, in £, before tax is added.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.9 2 M1 for a correct method to find the selling price. Allow 120% or 1 + 20% for 1.2
 > 0.90 ÷ 1.2 oe or ×100 oe
@@ -490,7 +547,10 @@ Triangle A and triangle E are drawn on the grid opposite.
 Describe fully the single transformation that maps triangle A onto triangle E Triangle A is transformed to triangle B under the translation
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Rotation 3 B1 allow rotate, rotated, rotation do not accept turn
 > B0 if multiple transformations stated.
@@ -519,7 +579,10 @@ On the grid, draw and label triangle B Triangle A is transformed to triangle C u
 ![grid — official paper figure (qp.pdf p.23)](assets/asset_8_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct triangle 2 B2 for a fully correct triangle
 > B at (7, 0), (7, 3) (If not B2 then B1 for a triangle translated either 6 units to the right or 2 units down)
@@ -534,7 +597,10 @@ On the grid, draw and label triangle C Triangle A is transformed to triangle D u
 ![grid — official paper figure (qp.pdf p.23) — shared with asset_8_b_grid](assets/asset_8_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct triangle 2 B2 for a fully correct triangle
 > C at (–1, 1), (If not B2 then B1 for a triangle enlarged by SF3 but in the incorrect position or for 2 of
@@ -552,7 +618,10 @@ On the grid, draw and label triangle D
 ![grid — official paper figure (qp.pdf p.23) — shared with asset_8_b_grid](assets/asset_8_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 1 0 ⎞⎛ 1 1 3 ⎞ 3 M1 for intention to multiply the correct way, can be implied by writing in the correct
 >  oe order or one correct point stated or plotted
@@ -584,7 +653,10 @@ Complete the table of values for $y = 2x^3 - 9x^2 + 3x + 7$
 ![figure — official paper figure (qp.pdf p.3)](assets/asset_9_9-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –7, 3, –7, 3 2 B2 All values correct
 > (If not B2, then B1 for 2 or 3 correct values)
@@ -602,7 +674,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![figure — official paper figure (qp.pdf p.26)](assets/asset_9_9-b_1.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Curve drawn 3 B3 Fully correct smooth curve ±1 small square. Allow if
 > curve goes through points, even if the points are not
@@ -623,7 +698,10 @@ By drawing a suitable straight line (at least 3 cm long) on the grid, find an es
 ![figure — official paper figure (qp.pdf p.26)](assets/asset_9_9-c.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for drawing a tangent to the curve at x = 0.5 Must be a
 > tangent and not a chord
@@ -644,7 +722,10 @@ $2x^3 - 9x^2 + 3x + 7 = 0$
 ![figure — official paper figure (qp.pdf p.26)](assets/asset_9_9-d.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –0.7, 1.3, 3.9 1 B1 ft for all 3 values Allow ± 0.1
 
@@ -663,7 +744,10 @@ Show clear algebraic working.
 ![figure — official paper figure (qp.pdf p.26)](assets/asset_9_9-e.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $4x^3 - 18x^2 + 38 < 0$ or
 > $2x^3 - 9x^2 + 19 < 0$ 4 M1 for recognising to multiply by x²
@@ -707,7 +791,10 @@ Show all your working.
 > Labels in the original figure: B, A, E, D, C, F · Figure values: 15 cm, 10 cm, 12 cm, 20 cm, 45°.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ BC =] $\frac{15}{\sin 45}$ = 15√2 = 21.2(1320344) or 7 M1 for correct method to find BC May be
 > implied by 10√2 = 14.1(4213563) or
@@ -792,7 +879,10 @@ $g:x \mapsto \frac{3x-1}{x+1}$
 > *Figure not shown in this reconstruction — the printed paper includes a graph (Figure 5); the segment description above is complete for this part.*
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > { y : 0 ≤ y ≤ 9} 2 B2 for { y : 0 ≤ y ≤ 9} or [ 0, 9]
 > condone 0 ≤ y ≤ 9 but not 0 ≤ x ≤ 9
@@ -806,7 +896,10 @@ $g:x \mapsto \frac{3x-1}{x+1}$
 State the value of x which must be excluded from any domain of the function g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –1 1 B1 Allow x ≠ −1 but not y ≠ −1
 
@@ -817,7 +910,10 @@ State the value of x which must be excluded from any domain of the function g
 Find gf(0)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > f(0) = 3 2 M1 for f(0) = 3
 > 2 A1 cao
@@ -829,7 +925,10 @@ Find gf(0)
 Find the inverse function g–1 in the form g-1(x) = … Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > xy + y = 3x − 1 or xy + x = 3 y − 1 4 M1 For a correct expression.
 > y + 1 = 3x − xy x + 1 = 3 y − xy M1 Collect all their x (or y) terms on one side (must be more
@@ -861,7 +960,10 @@ Find the probability that all 9 orange sweets remain in the bag.
 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\frac{9}{n}$ × $\frac{8}{n-1}$ or $\frac{n-9}{n}$ × $\frac{n-10}{n-1}$ oe 6 M1 for orange and orange or purple and purple
 > This may be seen as part of an equation

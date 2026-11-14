@@ -1,6 +1,6 @@
 # 4MB1/01R — 2025-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2025-06:4MB1/01R` · qp sha256 `a7023e2de197557c…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2025-06:4MB1/01R` · qp sha256 `a7023e2de197557c…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Factorise fully 9 x + 12 x 2 y
 Factorise fully 9 x + 12 x 2 y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3x ( 3 + 4 xy ) 2 B2 fully correct answer as their final answer
 > ( )
@@ -39,7 +42,10 @@ The diagram shows the position of two towns, J and K The bearing of J from K is 
 ![diagram — official paper figure (qp.pdf p.1)](assets/asset_2_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 – 214 [= 146] oe or 2 M1 for a correct method to find an appropriate angle at K
 > or a correct method to find the bearing.
@@ -63,7 +69,10 @@ Make x the subject of t = 6(x + 4)
 Make x the subject of t = 6(x + 4)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg t − 24 = 6 x 2 M1 for start by multiplying out brackets and isolating the term in x
 > t correctly
@@ -93,7 +102,10 @@ The price of a television is reduced by 8% in a sale. The price of the televisio
 The price of a television is reduced by 8% in a sale. The price of the television in the sale is \$1012 Calculate the price of the television before the sale. \$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1012 92 2 M1 for realising that 1012 is 92%
 > or × x = 1012 or 92% = 1012
@@ -113,7 +125,10 @@ Simplify fully (4xy5)3 / 2xy
 Simplify fully (4xy5)³ / 2xy
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 32x2 y14 2 B2
 > (B1 for a product with 2 parts correct and no more than 3 parts in
@@ -132,7 +147,10 @@ Given that, for all values of x, x 2 + 6 x − 15 = ( x + a )2 − b where a and
 Given that, for all values of x, x 2 + 6 x − 15 = ( x + a )² − b where a and b are integers find the value of a and the value of b a = b =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for ( x + 3) − .... (condone ( x + 3) − .... ) or ... − 24 is seen in working
 > Implied by a = 3 and b = 24 or a = 3 and b = –24
@@ -160,7 +178,10 @@ In the diagram ABC and DEFG are parallel straight lines. ∠BEF = 56° and ∠CB
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_7_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠ABE = 56 or ∠BFE = 72 or 3 M1 may be seen on diagram
 > ∠BED = 180 − 56 [ = 124] or Angles must be unambiguously identified
@@ -193,7 +214,10 @@ Here are the marks that 10 students scored in a test. 25 11 24 6 4 28 19 11 15 1
 Write down the mode of these 10 marks.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 11 1 B1
 
@@ -204,7 +228,10 @@ Write down the mode of these 10 marks.
 Find the median of these 10 marks.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 6 10 11 11 15 19 24 25 28 2 M1 for arranging all 10 numbers in order (this may be seen
 > 11 + 15 anywhere in the question) or for identifying 11 and 15 or for a
@@ -220,7 +247,10 @@ Find the median of these 10 marks.
 Solve the inequality 5 y < 20 + 3y 3 y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 y − 3 y < 20 or 2 y < 20 oe 2 M1 for correctly isolating y terms and constant terms. May be the
 > wrong inequality sign or an = sign
@@ -236,7 +266,10 @@ Solve the inequality 5 y < 20 + 3y 3 y
 Represent the inequality x ≥ 1 on the number line below. x −5 −4 −3 −2 −1 0 1 2 3 4 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 filled in circle with single horizontal line going to 5 or if it
 > doesn’t reach 5 it must have an arrow on.
@@ -253,7 +286,10 @@ The cost, including delivery, of a mobile phone in the UK is £624 The cost of a
 The cost, including delivery, of a mobile phone in the UK is £624 The cost of an identical mobile phone in the USA is \$448 plus an additional cost of \$d for delivery. The cost, including delivery, of the mobile phone in the UK is £224 more than the cost, including delivery, of the mobile phone in the USA. Using the exchange rate £1 = \$1.28 calculate the value of d d =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 624 ×1.28 [ = 798.72] or 3 M1 A correct method used to change currency
 > 224 ×1.28 [ = 286.72] or Allow embedded if all amounts that are being multiplied or divided by
@@ -285,7 +321,10 @@ A and B are two points on horizontal ground. The distance from A to B is 1.5 kil
 A and B are two points on horizontal ground. The distance from A to B is 1.5 kilometres BC is a vertical pole The angle CAB = 6° Calculate the height, in metres to 3 significant figures, of the pole metres
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > h 3 M1 for a correct equation to find the height in m or km
 > tan ( 6 ) = or tan ( 6 ) = oe
@@ -334,7 +373,10 @@ Solid A and solid B are similar. The surface area of solid A is 25 cm² The surf
 …………… cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 for a correct expression to find a linear SF or a correct equation
 > [ = 6] or 25 ⎡⎢= 1 ⎤⎥ or
@@ -367,7 +409,10 @@ On a trip, a powerboat travels at an average speed of 40 km/h for 1 hour 18 minu
 On a trip, a powerboat travels at an average speed of 40 km/h for 1 hour 18 minutes and then travels at an average speed of 22 km/h for 30 minutes. Calculate the average speed of the powerboat, in km/h, for the whole trip km/h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 40 ×1.3[ = 52] or 22 × 0.5 [ = 11] oe 4 M1 correct method to find the distance travelled M3
 > for one part of the trip for
@@ -414,7 +459,10 @@ Xiou records the time, in minutes, it takes each of the 30 students in his class
 Calculate an estimate for the mean number of minutes that these students take to complete the puzzle
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1× 7 + 3 × 8 + 5 × 6 + 7 × 5 + 9 × 4 4 M2 for at least 3 correct products using midpoints (need not be
 > [ = 132] evaluated but must be added)
@@ -444,7 +492,10 @@ The points O, A and B are such that OA = (−1/5) and OB = (−4/2) The point C 
 The points O, A and B are such that OA = (−1/5) and OB = (−4/2) The point C is such that |AC| = √125 and AC is parallel to OB Find BC Give your answer in the form (c/d) where c and d are integers such that c < 0 and d > 0 Show all your working. BC = ( )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡⎣ OB =⎤⎦ (−4)² + 22 ⎡⎣= 20 ⎤⎦ or 4 M1 correct method to find OB or AC or OB2 or AC2
 > Condone missing brackets around the –4 or – 4k
@@ -527,7 +578,10 @@ OABC is a sector of a circle, centre O with ∠AOC = 120° The length of arc ABC
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_16_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 120 2π r 4 M1 setting up a correct equation to find r
 > × 2π r = 17.2 oe eg = 17.2 Allow π to be 3 or better for this mark
@@ -567,7 +621,10 @@ Without using a calculator and showing all your working, express (4 + 2√7)/(3 
 Without using a calculator and showing all your working, express (4 + 2√7)/(3 − √7) in the form a + √b where a and b are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 B1 for an answer of 13 + 175
 > 4+ 2 7 3+ 7 M1 For multiplying the numerator and denominator by 3 + 7
@@ -615,7 +672,10 @@ Find the size, in degrees, of ∠ADC Give a reason for your answer
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 128 2 B1 may be on the diagram
 > If 128 is on the answer line or identified as ∠ADC in the
@@ -639,7 +699,10 @@ Find the size, in degrees, of ∠ADC Give a reason for your answer
 Find the value of x Give a reason for your answer. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [∠AOC =] 2 × 52 [ = 104] and 360 – 104 3 M1 follow through their answer to part (a)
 > or
@@ -664,7 +727,10 @@ Find the value of x Give a reason for your answer. x =
 Calculate 3.6 × 10103 × 7.5 × 10101 Give your answer in standard form. $c = 4 \times 10^{-8n}$ where n is an integer. −
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg 27 ×10204 2 M1 For a correct answer in the form a ×10n or 3.6 × 7.5 ×10103+101 or
 > 27 ×10103+101 (isw)
@@ -677,7 +743,10 @@ Calculate 3.6 × 10103 × 7.5 × 10101 Give your answer in standard form. $c = 4
 Find an expression for $c^{-\frac{1}{2}}$ in terms of n Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 3 1 1
 > or or M1 for or or
@@ -721,7 +790,10 @@ The width of a rectangle is x metres. The length of the rectangle is 8 metres lo
 Find an expression in terms of x for the perimeter, in metres, of the rectangle. Simplify your answer m.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x + x + ( x + 8) + ( x + 8) 2 M1 for 4x + 16 oe Allow for a correct answer (that is not their final
 > answer) seen within the working
@@ -735,7 +807,10 @@ Find an expression in terms of x for the perimeter, in metres, of the rectangle.
 Factorise x 2 + 8 x − 20
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( x + 10 )( x − 2 ) 2 M1 Must be in the form (x + a)(x + b) and multiply out to give at
 > least 2 correct terms
@@ -750,7 +825,10 @@ Hence write down the range of values of x for which the area of the rectangle is
 …………… m²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x > "2" 1 B1 for x > 2 or follow through their part (b) but factorised form
 > must have only one positive critical value and only one region must
@@ -774,7 +852,10 @@ The diagram shows a right solid pyramid ABCDE, made of silver, with horizontal r
 ![diagram — official paper figure (qp.pdf p.17)](assets/asset_21_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8.5, 9.5, 6.25, 6.75, 5075, 5085, 10.45,10.55 5 B1 for one correct LB or UB
 > seen or used.
@@ -848,7 +929,10 @@ Show that y = 16 A tomato for which w ≤ 35 grams is classed as a small tomato.
 ![diagram — official paper figure (qp.pdf p.20) — shared with ?](assets/asset_22_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > fd = 4.8 or 4 or 6 or 2 oe seen by the table or 2 M1 for use of area to work out frequency density.
 > in working or on the graph May be implied by a correct fd or a correct frequency per
@@ -884,7 +968,10 @@ Complete the histogram.
 ![diagram — official paper figure (qp.pdf p.20) — shared with ?](assets/asset_22_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x + 24 3 x + 24 3 4 x + 24 3 40 + 60 5
 > = oe eg = M1 Allow = or = where a is a positive
@@ -920,7 +1007,10 @@ A = (−1/2 −2 / 0 1) BA⁻¹ = ( x −8 / 1 x ) where x > 0 Given that the de
 A = (−1/2 −2 / 0 1) BA⁻¹ = ( x −8 / 1 x ) where x > 0 Given that the determinant of matrix B⁻¹ is −1/6 find matrix B –1 Give the elements of this matrix as numbers. Show all your working. B⁻¹ = ( )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 1 ⎞ 5 M1 BA-1 and A matrices to be multiplied in correct order
 > ⎛ x −8 − −2⎟
@@ -985,7 +1075,10 @@ Solve the simultaneous equations 9 − xy = x2 4y − x = 11 Show clear algebrai
 Solve the simultaneous equations 9 − xy = x² 4y − x = 11 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 4 y − 11) = 9 – ( 4 y − 11) y or 6 M1 for substituting a rearranged linear equation into the correct non linear
 > equation (or a rearranged non linear equation into the correct linear equation)
@@ -1050,7 +1143,10 @@ h cm H F G D X A C Y B A cube ABCDEFGH of side 6 cm is placed inside a hollow co
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_25_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ AC =] $6^2$ + $6^2$ ⎡⎣= 72 = 6 2 = 8.4852...⎤⎦ oe
 > M1 A correct method to find AC or
@@ -1146,7 +1242,10 @@ The function g is defined by g:x ↦ 3 − x < 0 x
 Find g(−2)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5.5 1 B1 oe
 
@@ -1157,7 +1256,10 @@ Find g(−2)
 Find the range of g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 or 2 M1 for realising 3 is the bound. Allow no letter or any
 > y = 3 or y > 3 or y < 3 or y 3 or y 3 letter including x
@@ -1171,7 +1273,10 @@ Find the range of g
 Express the inverse function g −1 in the form g −1 : x ↦ ... g −1 : x ↦ The function h is defined by h : x ↦ x<0 2x − 3 ax + b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > yx − 3x = −5 or xy − 3 y = −5 3 M1 multiply through by x (or y ) and
 > or collect terms in x (or y) on one side
@@ -1201,7 +1306,10 @@ Express the inverse function g −1 in the form g −1 : x ↦ ... g −1 : x �
 Express the composite function gh in the form gh : x ↦ where a, b and c c are integers. gh : x ↦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 2 5 ( 2 x − 3)
 > [gh: x ] 3 − 2 M1 Allow 3 − oe

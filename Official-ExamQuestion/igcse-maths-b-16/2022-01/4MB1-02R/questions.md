@@ -1,6 +1,6 @@
 # 4MB1/02R — 2022-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-01:4MB1/02R` · qp sha256 `08426fc2f2e80e34…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-01:4MB1/02R` · qp sha256 `08426fc2f2e80e34…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (4 marks)
 
@@ -11,7 +11,10 @@ The functions f and g are defined as f(x) = 3x g(x) = 2x − 3
 Write down the value of x for which f(x) = 81
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 1 B1
 
@@ -22,7 +25,10 @@ Write down the value of x for which f(x) = 81
 Write down the value of x that must be excluded from any domain of g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.5 1 B1 oe
 
@@ -33,7 +39,10 @@ Write down the value of x that must be excluded from any domain of g
 Find fg(4)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > g(4) = 3 2 M1
 > 27 A1
@@ -48,7 +57,10 @@ Find fg(4)
 Find the set of values of x for which –2x – 4 < 3x + 6 ≤ 21 – 2x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −4 − 6 < 3x + 2x or 3x + 2x ≤ 21 – 6 oe 3 M1 oe
 > one of −2 < x or x ≤ 3 oe M1 oe
@@ -61,7 +73,10 @@ Find the set of values of x for which –2x – 4 < 3x + 6 ≤ 21 – 2x
 Solve the inequality 4x2 – 8x < 21
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4x² − 8x −21(= 0) 3 M1 oe rearranged and attempt to solve quadratic
 > (2x – 7)(2x + 3)(= 0)
@@ -75,7 +90,10 @@ Solve the inequality 4x2 – 8x < 21
 Hence represent on the number line on the opposite page, the set of values of x for which –2x – 4 < 3x + 6 ≤ 21 – 2x and 4x2 – 8x < 21 x –5 –4 –3 –2 –1 0 1 2 3 4 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 completely correct (ft their values from (a) and (b) so
 > long as possible on the number line)
@@ -97,7 +115,10 @@ Complete the probability tree diagram. box A box B red red green 15 yellow red g
 ![diagram — official paper figure (qp.pdf p.6) — shared with asset_3_a_diagram_stem](assets/asset_3_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 7
 > B1 for LH branches (0.46...), oe(0.2)
@@ -116,7 +137,10 @@ Calculate the probability that the two bricks on the table are different colours
 ![table — official paper figure (qp.pdf p.6) — shared with asset_3_a_diagram_stem](assets/asset_3_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1ft their tree diagram for any two correct products for
 > method used
@@ -135,7 +159,10 @@ Calculate the probability that the two bricks on the table are different colours
 Find the least number of bricks that were in box C before Ami took a brick from box C.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 3 19 3 M1ft their tree diagram
 > × ×x = oe eg 0.2 × 0.15 × x = 0.019
@@ -158,7 +185,10 @@ A= B= C = 7 2 7 5 10 5 4 1
 Find D such that 2A – B = 3D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 8 6 ⎞ ⎛ 11 −3 ⎞ 3 M1
 >  − oe
@@ -166,7 +196,7 @@ Find D such that 2A – B = 3D
 > ⎛ −3 9⎞ A1
 >  −24 15 
 > ⎛ −1 3 ⎞ A1 (award 2 marks for 3 out of 4 terms of this matrix correct)
->  −8 5 
+>  −8 5
 
 - **(3)** ⎛ 8 6 ⎞ ⎛ 11 −3 ⎞ 3 M1
 
@@ -175,10 +205,13 @@ Find D such that 2A – B = 3D
 Find A2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ − 5 27 ⎞ 2 B2 correct (B1 for 3 correct values in a matrix of correct order)
->  −63 4 
+>  −63 4
 
 - **(2)** ⎛ − 5 27 ⎞ 2 B2 correct (B1 for 3 correct values in a matrix of correct order)
 
@@ -187,7 +220,10 @@ Find A2
 Find B–1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 ⎛ −5 3⎞ 2 B2 correct (B1 for a correct method to find the determinant and 2
 > − oe other values correct or 4 correct values in matrix and one mistake
@@ -201,11 +237,14 @@ Find B–1
 Find CA a b 1 d b Inverse of matrix c d ad bc c a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −22 45 ⎞ 2 B2 correct (B1 for 3, 4 or 5 correct values in a matrix of correct
 >  order)
->  −42 −11 23 7 
+>  −42 −11 23 7
 
 - **(2)** ⎛ −22 45 ⎞ 2 B2 correct (B1 for 3, 4 or 5 correct values in a matrix of correct
 
@@ -223,7 +262,10 @@ On the grid, draw the graph of the straight line with equation 4x = 3 + 2y for 0
 ![grid — official paper figure (qp.pdf p.13) — shared with asset_5_a_i_graph](assets/asset_5_a_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -233,7 +275,10 @@ On the grid, draw the graph of the straight line with equation 4x = 3 + 2y for 0
 Use your graphs to find estimates, to one decimal place, of the value of x and the value of y that satisfy the simultaneous equations 3x + y = 11 4x = 3 + 2y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -243,7 +288,10 @@ Use your graphs to find estimates, to one decimal place, of the value of x and t
 Solve the simultaneous equations 4x + xy – x² = –10 3y + x = 7 Show clear algebraic working. y 1 3x + y = 11 x 1 2 3 4 –1 –2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg 4(7 – 3y) + y(7 – 3y) – (7 – 3y)² or 6 M1 for any correct substitution
 > ⎛7−x⎞ 2
@@ -280,7 +328,10 @@ On the grid, draw and label triangle B. Triangle A is transformed to triangle C 
 ![grid — official paper figure (qp.pdf p.17)](assets/asset_6_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (−3, 3), (−4, 1), (−5, 4) 2 B2 for a fully correct triangle drawn (B1 for 2 correct points, or
 > all correct points plotted but not joined or a ‘correct’ reflection in
@@ -295,7 +346,10 @@ On the grid, draw and label triangle C. Triangle B is transformed to triangle D 
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_6_a_grid](assets/asset_6_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (2, −1), (4, 0), (5, −2) 2 B2 for a fully correct triangle drawn (B1 for 2 correct points, or
 > all correct points plotted but not joined)
@@ -309,7 +363,10 @@ On the grid, draw and label triangle D. Triangle A is transformed to triangle E 
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_6_a_grid](assets/asset_6_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (−1, −2), (−2, −4), (−3, −1) 2 B2 for a fully correct triangle drawn (B1 for 2 correct points, or
 > all correct points plotted but not joined)
@@ -323,7 +380,10 @@ On the grid, draw and label triangle E. Triangle E is the image of triangle C un
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_6_a_grid](assets/asset_6_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 1 0 ⎞⎛1 2 3 ⎞ ⎛ 1 2 3⎞ 2 M1 for at least 4 out of 6 correct entries in matrix for
 >  = transformed shape
@@ -341,7 +401,10 @@ Describe fully this transformation.
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_6_a_grid](assets/asset_6_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reflection 3 B1
 > x+y=1 B2 for correct line (B1 for a line stated in the form
@@ -360,7 +423,10 @@ There are 480 people in an airport departure lounge. 30% of these people are cat
 Show that 336 of these people are not catching a plane to Dubai. The people in the airport lounge who are not catching a plane to Dubai are catching a plane to Sweden or a plane to Greece or a plane to Brazil. Of these 336 people the number catching a plane to Sweden is s the number catching a plane to Greece is g the number catching a plane to Brazil is b where s:g:b=6:7:8
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.3 × 480 (=144) oe or 1 – 0.3 = 0.7 2 M1 allow M1 for 70% of 480
 > 336
@@ -376,7 +442,10 @@ Show that 336 of these people are not catching a plane to Dubai. The people in t
 Calculate the value of s Pablo went by plane from Canada to Brazil in February 2020 and in February 2021 In February 2020, the cost of his ticket was \$680 In February 2021, the cost of his ticket was \$730
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 336 ÷ (6 + 7 + 8) (=16) 3 M1
 > M2 for × 336 oe
@@ -390,7 +459,10 @@ Calculate the value of s Pablo went by plane from Canada to Brazil in February 2
 Calculate the percentage increase, to one decimal place, in the cost of the ticket from February 2020 to February 2021 Pablo bought a ticket to go by plane to Sweden in June 2021 The cost of his ticket was \$468 The cost of this ticket was 4% greater than the cost of his ticket the last time he went by plane to Sweden, which was in December 2020
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 730 − 680 2 M1 fully correct method
 > ×100
@@ -404,7 +476,10 @@ Calculate the percentage increase, to one decimal place, in the cost of the tick
 Calculate the cost of Pablo’s ticket to Sweden in December 2020 At the end of his trip, Pablo had 320 Swedish krona left. He changed the 320 Swedish krona into Canadian dollars. Using the following exchange rates, 1 Canadian dollar = 0.57 euros 1 Swedish krona = 0.094 euros
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 468 ÷ 1.04 2 M1
 > (\$)450 A1
@@ -416,7 +491,10 @@ Calculate the cost of Pablo’s ticket to Sweden in December 2020 At the end of 
 calculate the number, to 2 decimal places, of Canadian dollars that Pablo should have received.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 320 × 0.094 (= 30.08) or 3 M1
 > 0.57 0.094
@@ -439,7 +517,10 @@ The equation of a curve C is y x x The curve C has a minimum at the point A
 Show that the coordinates of A are (0.75, –1.5625)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 4 M1
 > 2x − =0
@@ -474,7 +555,10 @@ The point $A$ has been plotted on the grid opposite.
 ![grid — official paper figure (qp.pdf p.25)](assets/asset_8_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct)
 > Curve −1 for: A correct curve 3 B3 ft (−1 eeoo)
@@ -486,7 +570,10 @@ The point $A$ has been plotted on the grid opposite.
 On the grid opposite, draw the curve with equation $y = x^2 - \frac{3x}{2} - 1$ for values of x from –3 to 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Straight line segments, Each point missed, NB: accuracy for both plotting and drawing is
 > Each missed segment, Very poor curve ±0.5 ss
@@ -499,7 +586,10 @@ On the grid opposite, draw the curve with equation $y = x^2 - \frac{3x}{2} - 1$ 
 Using your curve, find an estimate, to one decimal place, for the range of values of x for which x − x − 1 ≤ 3 Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Line drawn or points marked on graph at y = 3 2 M1
 > −1.4 ≤ x ≤ 2.9 A1 dep on M1
@@ -515,7 +605,10 @@ By drawing a suitable straight line on the grid, find estimates, to one decimal 
 ![grid — official paper figure (qp.pdf p.25) — shared with asset_8_b_grid](assets/asset_8_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 3 M1 rearranging equation
 > x 2 − x − 1 = 2 x − 0.5 oe
@@ -541,7 +634,10 @@ Figure 1 Figure 1 shows a trapezium OACB in which OA is parallel to BC and OA : 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_9_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AC = −6a + 8b + 3a(= 8b − 3a) or 6 M1 oe
 > CA = −3a − 8b + 6a(= 3a − 8b)
@@ -575,7 +671,10 @@ Q Diagram NOT accurately drawn 51° M x R P T Figure 2 In Figure 2, P, Q, R and 
 Find the size, in degrees, of the angle marked x in Figure 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 102°
 
@@ -590,7 +689,10 @@ Find the size, in degrees, of the obtuse angle PTR. B Diagram NOT accurately dra
 ![diagram — official paper figure (qp.pdf p.30)](assets/asset_10_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 129°
 
@@ -601,7 +703,10 @@ Find the size, in degrees, of the obtuse angle PTR. B Diagram NOT accurately dra
 Calculate the total area, in cm² to 3 significant figures, of the unshaded region inside the circle. Area of triangle ab sin C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (360 – 118) ÷ 2 (=121) 5 M1 for use of correct angle
 > "121" 1 M1 for a correct equation
@@ -639,7 +744,10 @@ Calculate the value, to one decimal place, of r Curved surface area of cone rl S
 ![diagram — official paper figure (qp.pdf p.32) — shared with asset_11_a_diagram_stem](assets/asset_11_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (l =) (3r )² + r 2 (= r 10) 4 M1 a correct expression for l
 > π × r × r 10 + π r 2 = 4π ×102 oe eg M1 a correct equation involving r
@@ -656,7 +764,10 @@ Calculate the value, to one decimal place, of r Curved surface area of cone rl S
 Calculate the volume, in cm³ to 3 significant figures, of the pyramid. Area of triangle ab sin C Volume of pyramid 1 base area height
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (height =)15cos20 (= 14.095...) oe 5 M1
 > (side of base =)15sin20 (= 5.13...)oe eg M1

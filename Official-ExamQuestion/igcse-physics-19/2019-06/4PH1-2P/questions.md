@@ -1,6 +1,6 @@
 # 4PH1/2P — 2019-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2019-06:4PH1/2P` · qp sha256 `0530e035df5f00be…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2019-06:4PH1/2P` · qp sha256 `0530e035df5f00be…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (3 marks)
 ### 1(a) [1]
@@ -13,7 +13,10 @@ Which force is responsible for keeping satellites in orbit?
 - **(D)** nuclear
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B – gravitational;
 > A is incorrect because there are no charges
@@ -34,7 +37,10 @@ Which of these is the largest?
 - **(D)** universe  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D – universe;
 > A is incorrect because the universe contains
@@ -56,7 +62,10 @@ Which of these represents the brightness of stars at a standard distance?
 - **(D)** temperature
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A – absolute magnitude;
 > B is incorrect because colour determines the
@@ -83,7 +92,10 @@ Plot a graph of the student’s results on the grid.
 ![grid — official paper figure (qp.pdf p.4) — shared with 2(a)(i)](assets/asset_2_a_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Points plotted to within half a small square;
 > Points should lie on a
@@ -96,7 +108,10 @@ Plot a graph of the student’s results on the grid.
 Draw a curve of best fit. Output voltage in V 20 0 20 40 60 80 100 Number of turns on primary coil
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Best fit line is smooth curve; ECF their data points.
 
@@ -107,7 +122,10 @@ Draw a curve of best fit. Output voltage in V 20 0 20 40 60 80 100 Number of tur
 Describe the relationship between the output voltage and the number of turns on the primary coil.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > As number of (primary) turns increases, (secondary) Allow RA
 > voltage decreases;
@@ -125,7 +143,10 @@ Describe the relationship between the output voltage and the number of turns on 
 State the formula linking input and output voltages and the turns ratio for the transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (Np/Ns) = (Vp/Vs); Allow any correct
 > rearrangment.
@@ -148,7 +169,10 @@ State the formula linking input and output voltages and the turns ratio for the 
 The input voltage of the transformer is 6.8 V. Calculate the number of turns on the secondary coil. number of turns =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Substitution of values for Np, VP and Vs ; Allow any row of data
 > from table or co-
@@ -177,7 +201,10 @@ This question is about sound waves.
 Describe an experiment to measure the speed of sound in air. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any FIVE from: A fully labelled diagram can score
 > all the marks.
@@ -219,7 +246,10 @@ Describe an experiment to measure the speed of sound in air. You may draw a diag
 Calculate the period of this sound wave. period = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Measurement of one period on oscilloscope;
 > Use of x-scale;
@@ -237,7 +267,10 @@ Calculate the period of this sound wave. period = s
 Calculate the frequency of this sound wave. frequency = Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Substitution into given equation f = 1/ T; Allow ECF from b) (i)
 > Evaluation;
@@ -258,7 +291,10 @@ This is a question about alpha particles.
 Describe the nature of an alpha particle.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A helium nucleus /
 > 2 protons and 2 neutrons/
@@ -272,7 +308,10 @@ Describe the nature of an alpha particle.
 Draw an arrow from point X to show the force on the alpha particle due to the nucleus. Label this force Y.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Arrow labelled Y, through X away from nucleus;
 > Line of action of force would pass through centre
@@ -285,7 +324,10 @@ Draw an arrow from point X to show the force on the alpha particle due to the nu
 Draw an arrow to show the force on the nucleus due to the alpha particle. Label this force Z.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Arrow labelled Z, opposite direction to their
 > answer from b) (i) by eye;
@@ -303,7 +345,10 @@ Draw an arrow to show the force on the nucleus due to the alpha particle. Label 
 Explain how the path of the alpha particle shows whether the nucleus is positive, negative or neutral.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1 Force on alpha is repulsive; Allow ‘like charges
 > repel’ for MP1 and
@@ -320,7 +365,10 @@ Explain how the path of the alpha particle shows whether the nucleus is positive
 The alpha particle experiences a resultant force of 3.6 N and has a mass of 6.6 × 10⁻²⁷ kg. Calculate the acceleration of the alpha particle. acceleration = m/ s 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Selection of F = ma; Can be implied from
 > working
@@ -347,7 +395,10 @@ Draw an arrow on diagram 2 to show the direction the toy is moving.
 ![diagram — official paper figure (qp.pdf p.10) — shared with asset_5_a_diagram_stem](assets/asset_5_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > An arrow drawn from left to right by eye;
 
@@ -358,7 +409,10 @@ Draw an arrow on diagram 2 to show the direction the toy is moving.
 Explain how the frequency of the waves at point A is different to the frequency of the waves at point B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Comparative statements for side containing A: Allow RA for B
 > Wavefronts closer together/EQ; Allow e.g.“waves more
@@ -386,7 +440,10 @@ A dog sits on a water‑filled bag to keep cool. water-filled bag
 Calculate the energy transferred from the dog to the water by heating in 22 minutes. energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Substitution (including conversion of time to
 > seconds);
@@ -406,7 +463,10 @@ Calculate the energy transferred from the dog to the water by heating in 22 minu
 State an assumption you have made when calculating the energy transferred.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any ONE assumption from
 > • dog does not change temperature Ignore unqualified
@@ -424,7 +484,10 @@ State an assumption you have made when calculating the energy transferred.
 Calculate the temperature of the water after 22 minutes. temperature = °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Use of Q = m x c x ∆ ;
 > Substitution of their energy, mass, c; Allow ECF from (a)(i)
@@ -448,7 +511,10 @@ Calculate the temperature of the water after 22 minutes. temperature = °C
 Discuss why conduction is the main way that thermal energy is transferred from the dog to the water.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any THREE from
 > MP1 Dog and water are at different temperatures;
@@ -472,7 +538,10 @@ Discuss why conduction is the main way that thermal energy is transferred from t
 Give two pieces of evidence for the Big Bang theory.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Cosmic Microwave Background Radiation (CMBR) Allow one missing
 > word
@@ -491,7 +560,10 @@ Give two pieces of evidence for the Big Bang theory.
 Explain how this evidence supports the Big Bang theory.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > CMBR
 > MAX TWO from
@@ -535,7 +607,10 @@ The diagram shows a bottle supported by a finger. force from finger = 2.1 N not 
 State the name of point Z.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Centre of gravity; Accept ‘Centre of Mass’
 
@@ -546,7 +621,10 @@ State the name of point Z.
 State the formula linking moment, force and perpendicular distance from the pivot.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Moment = force x (perpendicular) distance; Condone M = f x d
 
@@ -557,7 +635,10 @@ State the formula linking moment, force and perpendicular distance from the pivo
 The bottle does not move. Calculate the weight of the bottle. weight of bottle = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any correct moment; Allow calculation
 > i.e. 2.1 x 0.28 or W x 0.032 performed in cm
@@ -585,7 +666,10 @@ This is a question about a melting ice cube.
 The mass of the ice cube is 3.7 g and its area of contact with the ground is 2.6 × 10⁻⁴ m². Calculate the pressure the ice cube exerts on the ground. pressure = Pa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Selection of P=F/A;
 > Conversion of g to kg; 0.0037 seen anywhere
@@ -605,7 +689,10 @@ The mass of the ice cube is 3.7 g and its area of contact with the ground is 2.6
 The ice cube melts and becomes a puddle with a larger cross‑sectional area. Explain how the pressure of the ice cube on the ground changes when it melts.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Same weight (and larger cross-sectional area); Allow ‘force’ for weight
 > P=F/A so smaller pressure;
@@ -617,7 +704,10 @@ The ice cube melts and becomes a puddle with a larger cross‑sectional area. Ex
 Ice melts at a temperature of 0 °C. On the axes, sketch how the temperature of the ice cube changes as it rises from a temperature of –10 °C to a temperature of 20 °C. Temperature in °C Time –10
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Responses with no
 > period of time at 0 oC
@@ -642,7 +732,10 @@ Ice melts at a temperature of 0 °C. On the axes, sketch how the temperature of 
 Explain the changes that occur when a solid melts. Refer to particles in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any TWO from:
 > Bonds between particles are weakened or Allow particles get

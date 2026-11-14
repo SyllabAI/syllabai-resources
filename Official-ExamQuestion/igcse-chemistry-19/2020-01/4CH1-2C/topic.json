@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:34:45Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2020-01 paper=2C",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2020-01 paper=2C + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2020-01:4CH1/2C",
  "source": {
   "qp_sha256": "783224a36be5df82d8be1344084cd38bf42abc0de1b71cb26cbd58d462950569",
@@ -34,7 +34,7 @@
      "problem_md": "Name the element that burns with a lilac flame.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "potassium ALLOW K",
+     "solution_md": "**Answer: potassium.**\n\nPotassium is the element that burns with a characteristic lilac flame. This is a distinctive test for potassium compounds, which produce this color when heated.",
      "mark_points": [
       {
        "id": "2020-01-1-a-MP1",
@@ -53,6 +53,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "potassium ALLOW K",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:1-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -62,7 +84,7 @@
      "problem_md": "Name the technique used to separate the mixture of colours in black ink.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(paper) chromatography",
+     "solution_md": "**Answer: (paper) chromatography.**\n\nPaper chromatography is the technique used to separate the mixture of colors in black ink. This method works because different components of the ink travel at different rates up the paper as the solvent moves by, separating the colors.",
      "mark_points": [
       {
        "id": "2020-01-1-b-MP1",
@@ -81,6 +103,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(paper) chromatography",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -90,7 +134,7 @@
      "problem_md": "Identify the compound.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "sodium chloride ALLOW NaCl",
+     "solution_md": "**Answer: sodium chloride.**\n\nSodium chloride is a compound, which is a substance formed when two or more elements are chemically bonded together. In this case, sodium and chlorine have chemically reacted to form sodium chloride.",
      "mark_points": [
       {
        "id": "2020-01-1-c-i-MP1",
@@ -109,6 +153,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "sodium chloride ALLOW NaCl",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:1-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -118,7 +184,7 @@
      "problem_md": "Identify the mixture.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "air",
+     "solution_md": "**Answer: air.**\n\nAir is a mixture, which is a combination of substances that are not chemically bonded together. Air is composed of nitrogen, oxygen, carbon dioxide, and other gases that can be separated by physical means.",
      "mark_points": [
       {
        "id": "2020-01-1-c-ii-MP1",
@@ -137,6 +203,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "air",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:1-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -146,7 +234,7 @@
      "problem_md": "Identify the non‑metal element that is a solid at room temperature.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "sulfur ALLOW S",
+     "solution_md": "**Answer: sulfur.**\n\nSulfur is a non-metal element that exists as a solid at room temperature. It is found in the box as one of the substances that fits this description.",
      "mark_points": [
       {
        "id": "2020-01-1-c-iii-MP1",
@@ -165,6 +253,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "sulfur ALLOW S",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:1-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -188,7 +298,7 @@
      "problem_md": "Name the process used to separate crude oil into fractions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "fractional distillation ACCEPT\nfractionation/fractionating\nIGNORE distillation alone",
+     "solution_md": "**Answer: fractional distillation.**\n\nFractional distillation is the process used to separate crude oil into different fractions. This method works because different hydrocarbons in crude oil have different boiling points. The crude oil is heated in a fractionating column, and as it rises, the components with lower boiling points vaporize and rise higher before condensing, while those with higher boiling points remain lower in the column and condense at different levels.",
      "mark_points": [
       {
        "id": "2020-01-2-a-MP1",
@@ -207,6 +317,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "fractional distillation ACCEPT\nfractionation/fractionating\nIGNORE distillation alone",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -216,7 +348,7 @@
      "problem_md": "Give one use of the kerosene fraction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "aircraft fuel/jet fuel/paraffin or fuel for lamps/ ALLOW heating oil\nheaters\nALLOW cooking fuel",
+     "solution_md": "**Answer: aircraft fuel.**\n\nThe kerosene fraction has several uses, including as aircraft fuel (jet fuel) for powering airplanes. It can also be used as paraffin for fuel in lamps or as heating oil for domestic and industrial heating purposes.",
      "mark_points": [
       {
        "id": "2020-01-2-b-MP1",
@@ -235,6 +367,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "aircraft fuel/jet fuel/paraffin or fuel for lamps/ ALLOW heating oil\nheaters\nALLOW cooking fuel",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -244,7 +398,7 @@
      "problem_md": "Give the name of this alkane.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "butane Spelling must be correct",
+     "solution_md": "**Answer: butane.**\n\nThe alkane with the structural formula CH₃CH₂CH₂CH₃ is butane. This is a straight-chain alkane with four carbon atoms, which determines its name according to the IUPAC naming system for alkanes.",
      "mark_points": [
       {
        "id": "2020-01-2-c-i-MP1",
@@ -263,6 +417,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "butane Spelling must be correct",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:2-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -272,7 +448,7 @@
      "problem_md": "Calculate the relative molecular mass (Mr) of this alkane. Mr =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(Mr = 4 x 12 + 10 x 1 =) 58",
+     "solution_md": "**Answer: Mr = 58.**\n\n*Step 1:* The molecular formula of butane is C₄H₁₀.\n*Step 2:* Calculate the relative molecular mass by multiplying the number of each atom by its relative atomic mass and adding them together:\nMr = (4 × 12) + (10 × 1) = 48 + 10 = 58",
      "mark_points": [
       {
        "id": "2020-01-2-c-ii-MP1",
@@ -291,6 +467,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(Mr = 4 x 12 + 10 x 1 =) 58",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:2-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -300,7 +498,7 @@
      "problem_md": "Determine the molecular formula of this alkane.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C₇H₁₆",
+     "solution_md": "**Answer: C₇H₁₆.**\n\nThe displayed formula shows a straight-chain alkane with 7 carbon atoms. Each carbon atom forms 4 bonds, and each hydrogen atom forms 1 bond. Counting the atoms in the formula reveals there are 7 carbon atoms and 16 hydrogen atoms, giving the molecular formula C₇H₁₆.",
      "mark_points": [
       {
        "id": "2020-01-2-d-i-MP1",
@@ -319,6 +517,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C₇H₁₆",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:2-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -328,7 +548,7 @@
      "problem_md": "Give the general formula for the alkanes.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "CnH2n + 2 ACCEPT different letters\nto n / uppercase",
+     "solution_md": "**Answer: CnH2n+2.**\n\nThe general formula for alkanes is CnH2n+2, where n represents the number of carbon atoms in the molecule. This formula shows that alkanes are saturated hydrocarbons with only single bonds between carbon atoms.",
      "mark_points": [
       {
        "id": "2020-01-2-d-ii-MP1",
@@ -347,6 +567,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "CnH2n + 2 ACCEPT different letters\nto n / uppercase",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:2-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -356,7 +598,7 @@
      "problem_md": "Name the catalyst used in catalytic cracking.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "alumina / silica ACCEPT aluminium\noxide / silicon dioxide /\nAl₂O₃ / SiO₂ / zeolite(s) /\naluminosilicate(s)",
+     "solution_md": "**Answer: alumina.**\n\nThe catalyst used in catalytic cracking is typically alumina (aluminum oxide, Al₂O₃). Other acceptable answers include silica (silicon dioxide, SiO₂), zeolites, or aluminosilicates, which are all commonly used as catalysts in the cracking process.",
      "mark_points": [
       {
        "id": "2020-01-2-e-i-MP1",
@@ -375,6 +617,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "alumina / silica ACCEPT aluminium\noxide / silicon dioxide /\nAl₂O₃ / SiO₂ / zeolite(s) /\naluminosilicate(s)",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:2-e-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -384,7 +648,7 @@
      "problem_md": "Explain why it is necessary to convert long‑chain alkanes into shorter‑chain alkanes.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points\nM1 greater demand for short chain alkanes (than ALLOW short chain\nlong chain alkanes) alkanes are more useful\n(than long chain\nalkanes)\nALLOW short chain\nalkanes needed for\nspecific uses e.g. petrol\nM2 more long-chain alkanes than are needed / too\ngreat a supply of /surplus of long-chain alkanes\nOR\nnot enough short chain alkanes to meet demands",
+     "solution_md": "**Answer:**\n\nThere are two main reasons why it is necessary to convert long-chain alkanes into shorter-chain alkanes. First, there is greater demand for shorter-chain alkanes because they are more useful for specific purposes, such as gasoline (petrol) for fuel. Second, there is typically a surplus of long-chain alkanes in crude oil, and converting them helps to meet the market demand for more valuable shorter-chain products.",
      "mark_points": [
       {
        "id": "2020-01-2-e-ii-MP1",
@@ -408,6 +672,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points\nM1 greater demand for short chain alkanes (than ALLOW short chain\nlong chain alkanes) alkanes are more useful\n(than long chain\nalkanes)\nALLOW short chain\nalkanes needed for\nspecific uses e.g. petrol\nM2 more long-chain alkanes than are needed / too\ngreat a supply of /surplus of long-chain alkanes\nOR\nnot enough short chain alkanes to meet demands",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:2-e-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -417,7 +703,7 @@
      "problem_md": "Catalytic cracking also produces alkenes. C₁₁H₂₄ can undergo cracking to give pentane (C₅H₁₂) and two different alkenes. Complete the equation for this cracking reaction. C₁₁H₂₄ → C₅H₁₂ + +",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(C₁₁H₂₄ → C₅H₁₂) + C₂H₄ + C₄H₈ alkenes can be in either\norder\nM1 C₂H₄\nM2 C₄H₈ ALLOW 1 mark for\nC₆H₁₂ / 2C₃H₆\n/ C₃H₆ + C₃H₆\nALLOW correct\ndisplayed formulae",
+     "solution_md": "**Answer: C₂H₄ and C₄H₈.**\n\n*Step 1:* The equation must balance in terms of both carbon and hydrogen atoms.\n*Step 2:* The pentane product (C₅H₁₂) contains 5 carbon atoms and 12 hydrogen atoms.\n*Step 3:* The starting material (C₁₁H₂₄) has 11 carbon atoms and 24 hydrogen atoms.\n*Step 4:* The remaining carbon atoms are 11 - 5 = 6 carbon atoms.\n*Step 5:* The remaining hydrogen atoms are 24 - 12 = 12 hydrogen atoms.\n*Step 6:* These 6 carbon atoms and 12 hydrogen atoms must be distributed between two different alkenes. The only possible combination that gives two different alkenes is C₂H₄ (ethene) and C₄H₈ (butene), as 2 + 4 = 6 carbon atoms and 4 + 8 = 12 hydrogen atoms.",
      "mark_points": [
       {
        "id": "2020-01-2-f-MP1",
@@ -441,6 +727,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(C₁₁H₂₄ → C₅H₁₂) + C₂H₄ + C₄H₈ alkenes can be in either\norder\nM1 C₂H₄\nM2 C₄H₈ ALLOW 1 mark for\nC₆H₁₂ / 2C₃H₆\n/ C₃H₆ + C₃H₆\nALLOW correct\ndisplayed formulae",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:2-f"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -470,7 +778,7 @@
      "problem_md": "Copper is a metal used for electrical wiring. Explain why copper is a good conductor of electricity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points\nM1 electrons are delocalised IGNORE sea of electrons\n/free electrons\nM2 (electrons) can move/can flow/are mobile REJECT cations/atoms\nmove for both marks\nM2 dep on M1 or mention of\nelectrons i.e. ‘electrons\nmove’ scores 1 mark",
+     "solution_md": "**Answer:** Copper has delocalized electrons that can move freely through the metal structure.\n\nIn metals like copper, the outer electrons are not fixed to particular atoms but are delocalized, meaning they are free to move throughout the entire metal lattice. These mobile electrons can carry electrical current when a voltage is applied. The ability of these electrons to flow is what makes copper such an effective conductor of electricity.",
      "mark_points": [
       {
        "id": "2020-01-3-a-MP1",
@@ -494,6 +802,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points\nM1 electrons are delocalised IGNORE sea of electrons\n/free electrons\nM2 (electrons) can move/can flow/are mobile REJECT cations/atoms\nmove for both marks\nM2 dep on M1 or mention of\nelectrons i.e. ‘electrons\nmove’ scores 1 mark",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:3-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -503,7 +833,7 @@
      "problem_md": "State what would be observed at each electrode. negative electrode positive electrode",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 brown/pink/pink-brown solid formed ACCEPT brown/pink\ncoating/deposit on the\nelectrode\nALLOW red-brown\nREJECT orange\nREJECT precipitate\nM2 bubbles/fizzing/effervescence ALLOW 1 mark if both\nobservations correct but at\nincorrect electrodes\nIGNORE gas produced\n/evolved/released\nIGNORE name of gas",
+     "solution_md": "**Answer:** At the negative electrode: a brown/pink solid is formed. At the positive electrode: bubbles/fizzing/effervescence is observed.\n\nAt the negative electrode, copper ions (Cu²⁺) gain electrons and are deposited as copper metal, which appears as a brown or pink solid on the electrode. At the positive electrode, sulfate ions or water molecules lose electrons, producing oxygen gas that is observed as bubbles or fizzing at the electrode surface.",
      "mark_points": [
       {
        "id": "2020-01-3-b-i-MP1",
@@ -527,6 +857,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 brown/pink/pink-brown solid formed ACCEPT brown/pink\ncoating/deposit on the\nelectrode\nALLOW red-brown\nREJECT orange\nREJECT precipitate\nM2 bubbles/fizzing/effervescence ALLOW 1 mark if both\nobservations correct but at\nincorrect electrodes\nIGNORE gas produced\n/evolved/released\nIGNORE name of gas",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:3-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -536,7 +888,7 @@
      "problem_md": "The ionic half‑equation for the reaction at the negative electrode is Cu²⁺ + 2e– → Cu State why this is a reduction reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "copper ion(s)/Cu²⁺ gains electrons ACCEPT oxidation state of\ncopper goes down / goes\nfrom +2 to 0\nIGNORE references to loss\nof oxygen\nALLOW electrons are gained\nREJECT copper/Cu gains\nelectrons",
+     "solution_md": "**Answer:** Copper ions (Cu²⁺) gain electrons.\n\nIn this reaction, copper ions (Cu²⁺) gain two electrons to form copper metal (Cu). The gain of electrons is the defining characteristic of a reduction reaction. The oxidation state of copper decreases from +2 in the ion to 0 in the metal, confirming this is reduction.",
      "mark_points": [
       {
        "id": "2020-01-3-b-ii-MP1",
@@ -555,6 +907,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "copper ion(s)/Cu²⁺ gains electrons ACCEPT oxidation state of\ncopper goes down / goes\nfrom +2 to 0\nIGNORE references to loss\nof oxygen\nALLOW electrons are gained\nREJECT copper/Cu gains\nelectrons",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:3-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -564,7 +938,7 @@
      "problem_md": "Explain why the copper(II) sulfate solution becomes paler blue during the electrolysis.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points\nM1 the (blue) colour is caused by copper\nions/Cu²⁺\nM2 copper ions/Cu²⁺ are being discharged/ ACCEPT concentration\nremoved from the solution of copper ions/Cu²⁺\ndecreases\nALLOW copper ions/Cu²⁺\nform copper",
+     "solution_md": "**Answer:** The blue color is caused by Cu²⁺ ions, and these ions are being removed from the solution as they are discharged at the negative electrode.\n\nThe characteristic blue color of copper(II) sulfate solution is due to the presence of Cu²⁺ ions. During electrolysis, these copper ions are discharged at the negative electrode and deposited as copper metal. As the concentration of Cu²⁺ ions in the solution decreases, the blue color becomes paler.",
      "mark_points": [
       {
        "id": "2020-01-3-b-iii-MP1",
@@ -588,6 +962,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points\nM1 the (blue) colour is caused by copper\nions/Cu²⁺\nM2 copper ions/Cu²⁺ are being discharged/ ACCEPT concentration\nremoved from the solution of copper ions/Cu²⁺\ndecreases\nALLOW copper ions/Cu²⁺\nform copper",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:3-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -597,7 +993,7 @@
      "problem_md": "When hydrated copper(II) sulfate crystals are heated, anhydrous copper(II) sulfate forms. A mass of 12.5 g of hydrated copper(II) sulfate crystals is heated in a crucible until all the water of crystallisation is removed. A mass of 8.0 g of anhydrous copper(II) sulfate forms. Show by calculation that the formula of hydrated copper(II) sulfate is CuSO₄.5H₂O [Mr of CuSO₄ = 159.5 Mr of H₂O = 18]",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• calculate the mass of water removed ACCEPT alternative\n• calculate the amount, in moles, of CuSO₄ methods which show\n• calculate the amount, in moles, of water that the answer is 5\n• divide amount of H₂O by amount of CuSO₄\nExample calculation\nM1 (12.5 – 8.0) = 4.5 (g)\nM2 n(CuSO₄) = 8.0 ÷ 159.5 = 0.05(0) (mol)\nM3 n(H₂O) = 4.5 ÷ 18 = 0.25 (mol)\nM4 0.25 ÷ 0.05(0) (= 5)",
+     "solution_md": "**Answer:** The calculation shows the ratio of water to copper sulfate is 5:1, confirming the formula is CuSO₄·5H₂O.\n\n*Step 1:* Calculate the mass of water removed: 12.5 g - 8.0 g = 4.5 g\n\n*Step 2:* Calculate the moles of CuSO₄: n(CuSO₄) = 8.0 g ÷ 159.5 g/mol = 0.050 mol\n\n*Step 3:* Calculate the moles of water: n(H₂O) = 4.5 g ÷ 18 g/mol = 0.25 mol\n\n*Step 4:* Find the ratio of water to copper sulfate: 0.25 mol ÷ 0.050 mol = 5\n\nThe ratio of 5 moles of water to 1 mole of CuSO₄ confirms the formula is CuSO₄·5H₂O.",
      "mark_points": [
       {
        "id": "2020-01-3-c-MP1",
@@ -632,6 +1028,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• calculate the mass of water removed ACCEPT alternative\n• calculate the amount, in moles, of CuSO₄ methods which show\n• calculate the amount, in moles, of water that the answer is 5\n• divide amount of H₂O by amount of CuSO₄\nExample calculation\nM1 (12.5 – 8.0) = 4.5 (g)\nM2 n(CuSO₄) = 8.0 ÷ 159.5 = 0.05(0) (mol)\nM3 n(H₂O) = 4.5 ÷ 18 = 0.25 (mol)\nM4 0.25 ÷ 0.05(0) (= 5)",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:3-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -655,7 +1073,7 @@
      "problem_md": "Give the colour change of the methyl orange indicator at the end‑point. from to",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (from) yellow\nM2 (to) orange ACCEPT red\nALLOW pink\n1 mark for two correct\ncolours in the wrong\norder",
+     "solution_md": "**Answer: from yellow to orange.**\n\nMethyl orange indicator changes from yellow to orange at the end-point of a titration between a strong acid and a strong base. The solution starts yellow due to the presence of sodium hydroxide (a base) and turns orange when the acid has completely neutralized the base.",
      "mark_points": [
       {
        "id": "2020-01-4-a-MP1",
@@ -679,6 +1097,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (from) yellow\nM2 (to) orange ACCEPT red\nALLOW pink\n1 mark for two correct\ncolours in the wrong\norder",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -688,7 +1128,7 @@
      "problem_md": "Describe four changes that the student could make to improve his plan. 1 2 3 4",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that makes reference to any four of\nthe following points\nM1 he should not rinse flask with sodium hydroxide\nsolution or he should rinse flask with water\nM2 he should use a pipette to measure out the ACCEPT he should use a\nsodium hydroxide solution pipette instead of a\nmeasuring cylinder\nM3 he should not rinse the burette with water\nor he should rinse the burette with sulfuric acid\nM4 he should record the initial burette reading\nM5 he should place a white tile under the flask ALLOW white paper\nM6 he should swirl the flask whilst adding the acid IGNORE stir\nM7 he should add the acid dropwise near the\nend-point\nM8 repeat the titration (to obtain an average/\nconcordant results)",
+     "solution_md": "**Answer:**\n\n1. He should rinse the conical flask with water instead of sodium hydroxide solution to avoid contamination and ensure accurate measurement.\n\n2. He should use a pipette to measure out the sodium hydroxide solution instead of a measuring cylinder for greater precision in volume measurement.\n\nn3. He should rinse the burette with sulfuric acid instead of water to avoid diluting the acid and affecting the concentration.\n\n4. He should record the initial burette reading before starting the titration to calculate the volume of acid used accurately.",
      "mark_points": [
       {
        "id": "2020-01-4-b-MP1",
@@ -707,6 +1147,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that makes reference to any four of\nthe following points\nM1 he should not rinse flask with sodium hydroxide\nsolution or he should rinse flask with water\nM2 he should use a pipette to measure out the ACCEPT he should use a\nsodium hydroxide solution pipette instead of a\nmeasuring cylinder\nM3 he should not rinse the burette with water\nor he should rinse the burette with sulfuric acid\nM4 he should record the initial burette reading\nM5 he should place a white tile under the flask ALLOW white paper\nM6 he should swirl the flask whilst adding the acid IGNORE stir\nM7 he should add the acid dropwise near the\nend-point\nM8 repeat the titration (to obtain an average/\nconcordant results)",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:4-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -716,7 +1178,7 @@
      "problem_md": "The student then does the titration correctly. He finds that 16.70 cm³ of the dilute sulfuric acid neutralises 25.0 cm³ of sodium hydroxide solution of concentration 0.200 mol/dm³ The equation for the reaction is 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O Calculate the concentration, in mol/dm³, of the sulfuric acid. concentration of sulfuric acid = mol/dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• calculate the amount, in moles, of sodium\nhydroxide\n• calculate the amount, in moles, of sulfuric acid\n• calculate the concentration of sulfuric acid\nExample calculation\nM1 n(NaOH) = 0.0250 × 0.200 or 0.005 (mol)\nM2 n(H₂SO₄) = 0.005 ÷ 2 or 0.0025 (mol) answer to M1 ÷ 2\nM3 concn = (0.0025 ÷ 0.0167) = 0.150 (mol/dm³) answer to M2÷0.0167\nALLOW 0.1497 or any\nnumber of sig fig except\none\nCorrect answer without\nworking scores 3\nACCEPT alternative\nmethods",
+     "solution_md": "**Answer: 0.150 mol/dm³.**\n\n*Step 1:* Calculate the amount of sodium hydroxide used:\nn(NaOH) = concentration × volume = 0.200 mol/dm³ × 0.0250 dm³ = 0.005 mol\n\n*Step 2:* Use the stoichiometry of the reaction (2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O) to find the amount of sulfuric acid:\nFrom the equation, 2 moles of NaOH react with 1 mole of H₂SO₄\nn(H₂SO₄) = n(NaOH) ÷ 2 = 0.005 mol ÷ 2 = 0.0025 mol\n\n*Step 3:* Calculate the concentration of sulfuric acid:\nConcentration = amount ÷ volume = 0.0025 mol ÷ 0.0167 dm³ = 0.150 mol/dm³",
      "mark_points": [
       {
        "id": "2020-01-4-c-MP1",
@@ -745,6 +1207,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• calculate the amount, in moles, of sodium\nhydroxide\n• calculate the amount, in moles, of sulfuric acid\n• calculate the concentration of sulfuric acid\nExample calculation\nM1 n(NaOH) = 0.0250 × 0.200 or 0.005 (mol)\nM2 n(H₂SO₄) = 0.005 ÷ 2 or 0.0025 (mol) answer to M1 ÷ 2\nM3 concn = (0.0025 ÷ 0.0167) = 0.150 (mol/dm³) answer to M2÷0.0167\nALLOW 0.1497 or any\nnumber of sig fig except\none\nCorrect answer without\nworking scores 3\nACCEPT alternative\nmethods",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:4-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -785,7 +1269,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B it relights a glowing splint\nA is incorrect as this is the test for hydrogen\nC is incorrect as oxygen is not an acidic gas\nD is incorrect as this is the test for carbon dioxide",
+     "solution_md": "**Answer: B.**\n\nOxygen relights a glowing splint, which is the characteristic test for oxygen. Option A is incorrect as the squeaky pop test is for hydrogen. Option C is incorrect as oxygen is not an acidic gas and doesn't affect litmus paper. Option D is incorrect as turning limewater milky is the test for carbon dioxide.",
      "mark_points": [
       {
        "id": "2020-01-5-a-MP1",
@@ -804,6 +1288,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B it relights a glowing splint\nA is incorrect as this is the test for hydrogen\nC is incorrect as oxygen is not an acidic gas\nD is incorrect as this is the test for carbon dioxide",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:5-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -813,7 +1319,7 @@
      "problem_md": "Explain how a catalyst increases the rate of a reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points\nM1 provides an alternative pathway OWTTE\nM2 with a lower activation energy OWTTE ACCEPT more collisions\nwith energy greater\nthan the activation\nenergy\nALLOW lowers the\nenergy needed to start\nthe reaction",
+     "solution_md": "**Answer: A catalyst increases the rate of a reaction by providing an alternative pathway with a lower activation energy.**\n\n*Step 1:* A catalyst provides an alternative pathway for the reaction to occur. This pathway is different from the uncatalyzed reaction pathway.\n\n*Step 2:* This alternative pathway has a lower activation energy, which means more collisions between particles will have energy greater than the activation energy, leading to more successful collisions and thus a faster reaction rate.",
      "mark_points": [
       {
        "id": "2020-01-5-b-MP1",
@@ -837,6 +1343,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points\nM1 provides an alternative pathway OWTTE\nM2 with a lower activation energy OWTTE ACCEPT more collisions\nwith energy greater\nthan the activation\nenergy\nALLOW lowers the\nenergy needed to start\nthe reaction",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:5-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -846,7 +1374,7 @@
      "problem_md": "Use the values in the table to calculate the enthalpy change, ΔH, for the reaction. Include a sign in your answer. ΔH = kJ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• find energy needed to break bonds\n• find energy released when bonds form\n• correct subtraction to find ΔH\nExample calculation\nM1 (4 x 463) + (2 x 143) OR 2138 (kJ) ACCEPT (2 x 143)/286\nfor M1\nM2 (4 x 463) + 498 OR 2350 (kJ) and 498 for M2\nIGNORE any signs in M1\nand M2\nM3 — 212 (kJ) OR M1 – M2 correctly evaluated — 212 with or without\nworking scores 3\n(+) 212 with or without\nworking scores 2",
+     "solution_md": "**Answer: ΔH = -212 kJ.**\n\n*Step 1:* Calculate the energy required to break the bonds in the reactants:\nReactants: 2H₂O₂ contains 4 O-H bonds and 2 O-O bonds\nEnergy required = (4 × 463) + (2 × 143) = 1852 + 286 = 2138 kJ\n\n*Step 2:* Calculate the energy released when the bonds in the products are formed:\nProducts: 2H₂O contains 4 O-H bonds and O₂ contains 1 O=O bond\nEnergy released = (4 × 463) + 498 = 1852 + 498 = 2350 kJ\n\n*Step 3:* Calculate the enthalpy change (ΔH) by subtracting the energy released from the energy required:\nΔH = Energy required - Energy released = 2138 - 2350 = -212 kJ\nThe negative sign indicates that the reaction is exothermic.",
      "mark_points": [
       {
        "id": "2020-01-5-c-i-MP1",
@@ -889,6 +1417,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• find energy needed to break bonds\n• find energy released when bonds form\n• correct subtraction to find ΔH\nExample calculation\nM1 (4 x 463) + (2 x 143) OR 2138 (kJ) ACCEPT (2 x 143)/286\nfor M1\nM2 (4 x 463) + 498 OR 2350 (kJ) and 498 for M2\nIGNORE any signs in M1\nand M2\nM3 — 212 (kJ) OR M1 – M2 correctly evaluated — 212 with or without\nworking scores 3\n(+) 212 with or without\nworking scores 2",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -898,7 +1448,7 @@
      "problem_md": "Complete the energy level diagram to show the position of the products and the enthalpy change, ΔH, for the reaction. 2H₂O₂ energy",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nEnergy 2H₂O₂\n¯¯¯¯¯¯¯¯¯¯¯\nΔH\n2H₂O + O₂\n¯¯¯¯¯¯¯¯¯¯¯\nM1 horizontal line to show products in correct Mark CQ on sign in (i)\nposition and correctly labelled\nM2 vertical line in correct position and labelled ΔH ACCEPT double headed\narrow or arrow pointing\nfrom reactants level to\nproducts level\nREJECT arrow pointing\nfrom products level to\nreactants level\nIGNORE any attempts at\nincluding activation energy",
+     "solution_md": "**Answer:** The energy level diagram should show the products (2H₂O + O₂) at a lower energy level than the reactants (2H₂O₂), with a vertical arrow labeled ΔH pointing downward from the reactants to the products.\n\n*Step 1:* Draw a horizontal line representing the energy level of the reactants (2H₂O₂).\n\n*Step 2:* Draw a horizontal line below the reactants line to represent the energy level of the products (2H₂O + O₂).\n\n*Step 3:* Draw a vertical arrow pointing downward from the reactants line to the products line, and label this arrow ΔH.\n\n*Step 4:* Since we calculated ΔH to be -212 kJ in part (i), the products should be at a lower energy level than the reactants, indicating an exothermic reaction. The vertical arrow should point downward from the reactants to the products, representing the release of energy.",
      "mark_points": [
       {
        "id": "2020-01-5-c-ii-MP1",
@@ -934,6 +1484,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nEnergy 2H₂O₂\n¯¯¯¯¯¯¯¯¯¯¯\nΔH\n2H₂O + O₂\n¯¯¯¯¯¯¯¯¯¯¯\nM1 horizontal line to show products in correct Mark CQ on sign in (i)\nposition and correctly labelled\nM2 vertical line in correct position and labelled ΔH ACCEPT double headed\narrow or arrow pointing\nfrom reactants level to\nproducts level\nREJECT arrow pointing\nfrom products level to\nreactants level\nIGNORE any attempts at\nincluding activation energy",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -957,7 +1529,7 @@
      "problem_md": "State the temperature and pressure used in this manufacturing process. temperature pressure",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 300 (oC) ACCEPT any\ntemperature or range\n250 to 350 inclusive.\nACCEPT any correct\nalternative unit and\nquantity\nM2 60 to 70 (atm) ACCEPT any pressure or\nrange 60 to 70 inclusive\nACCEPT any correct\nalternative unit and\nquantity",
+     "solution_md": "**Answer: temperature = 300 °C, pressure = 60 to 70 atm.**\n\nThe manufacturing process of ethanol from ethene and steam uses a temperature of 300 °C (with a range of 250 to 350 °C being acceptable). The pressure used is 60 to 70 atm (with any correct alternative unit and quantity also being accepted).",
      "mark_points": [
       {
        "id": "2020-01-6-a-i-MP1",
@@ -981,6 +1553,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 300 (oC) ACCEPT any\ntemperature or range\n250 to 350 inclusive.\nACCEPT any correct\nalternative unit and\nquantity\nM2 60 to 70 (atm) ACCEPT any pressure or\nrange 60 to 70 inclusive\nACCEPT any correct\nalternative unit and\nquantity",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:6-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -990,7 +1584,7 @@
      "problem_md": "Draw the displayed formula of ethanol.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "All bonds including bond\nbetween O and H must\nbe shown.",
+     "solution_md": "**Answer: H–C₂H₅–O–H (with all bonds shown).**\n\nThe displayed formula of ethanol must show all bonds, including the bond between the oxygen atom and the hydrogen atom. The structure is H–C₂H₅–O–H, with all single bonds represented as lines.",
      "mark_points": [
       {
        "id": "2020-01-6-a-ii-MP1",
@@ -1009,6 +1603,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "All bonds including bond\nbetween O and H must\nbe shown.",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:6-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1018,7 +1634,7 @@
      "problem_md": "Give the chemical equation for this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O\nM1 all formulae correct ALLOW C₂H₆O for\nethanol\nM2 balancing of correct formulae ACCEPT multiples and\nfractions\nIGNORE state symbols\neven if incorrect\nM2 dep on M1",
+     "solution_md": "**Answer: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O.**\n\nThe chemical equation for the complete combustion of ethanol requires all formulae to be correct (C₂H₅OH for ethanol, though C₂H₆O is also allowed) and the equation to be properly balanced. The balanced equation is C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O.",
      "mark_points": [
       {
        "id": "2020-01-6-b-i-MP1",
@@ -1043,6 +1659,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O\nM1 all formulae correct ALLOW C₂H₆O for\nethanol\nM2 balancing of correct formulae ACCEPT multiples and\nfractions\nIGNORE state symbols\neven if incorrect\nM2 dep on M1",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:6-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1052,7 +1690,7 @@
      "problem_md": "When the air supply is limited, incomplete combustion occurs and carbon monoxide forms. State why carbon monoxide is poisonous to humans.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "prevents blood from carrying oxygen/ reduces the ALLOW references to\ncapacity of blood to carry oxygen OWTTE combining with\nhaemoglobin in red\nblood cells or forming\ncarboxyhaemoglobin",
+     "solution_md": "**Answer: Carbon monoxide prevents blood from carrying oxygen.**\n\nCarbon monoxide is poisonous to humans because it combines with haemoglobin in red blood cells, forming carboxyhaemoglobin. This reduces the blood's capacity to carry oxygen, leading to oxygen deprivation in body tissues.",
      "mark_points": [
       {
        "id": "2020-01-6-b-ii-MP1",
@@ -1071,6 +1709,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "prevents blood from carrying oxygen/ reduces the ALLOW references to\ncapacity of blood to carry oxygen OWTTE combining with\nhaemoglobin in red\nblood cells or forming\ncarboxyhaemoglobin",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:6-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1080,7 +1740,7 @@
      "problem_md": "When ethanol reacts with ethanoic acid, an ester forms. Give the name of this ester.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ethyl ethanoate ALLOW ethyl acetate",
+     "solution_md": "**Answer: ethyl ethanoate.**\n\nWhen ethanol reacts with ethanoic acid, an ester called ethyl ethanoate is formed. (Also acceptable is the alternative name ethyl acetate.)",
      "mark_points": [
       {
        "id": "2020-01-6-c-MP1",
@@ -1099,6 +1759,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ethyl ethanoate ALLOW ethyl acetate",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:6-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1108,7 +1790,7 @@
      "problem_md": "Give the name of this type of polymerisation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "condensation (polymerisation)",
+     "solution_md": "**Answer: condensation (polymerisation).**\n\nThe type of polymerization where butanedioic acid and ethanediol react together to form a polyester is called condensation polymerization. This process involves the elimination of a small molecule (water) as the polymer chains form.",
      "mark_points": [
       {
        "id": "2020-01-6-d-i-MP1",
@@ -1127,6 +1809,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "condensation (polymerisation)",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:6-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1136,7 +1840,7 @@
      "problem_md": "Complete the equation. Show only one repeat unit of the polyester.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ACCEPT\n+ 2H₂O\nM1 correct ester link for M1 and M2\nM2 rest of polymer structure correct with extension\nbonds\nM3 2H₂O If brackets and n\npresent equation must\nbe fully balanced with n\nin front of each reactant\nand 2nH2O for full\nmarks, otherwise max 2\nIf dimer is drawn with\nOH at one end and\nCOOH at the other a\nmark can be awarded\nfor H₂O without the 2 as\nthis equation is then\nbalanced, so M1 and M3\ncan be awarded.",
+     "solution_md": "**Answer: O O\nHO C CH₂CH₂ C O CH₂CH₂ O + 2H₂O.**\n\n*Step 1:* The correct ester link must be formed between the carboxylic acid group of butanedioic acid and the hydroxyl group of ethanediol.\n\n*Step 2:* The rest of the polymer structure must be shown with extension bonds, indicating that the reaction continues to form a long chain.\n\n*Step 3:* The equation must be balanced with the production of 2 molecules of water (2H₂O) as a result of the two condensation reactions occurring.",
      "mark_points": [
       {
        "id": "2020-01-6-d-ii-MP1",
@@ -1180,6 +1884,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ACCEPT\n+ 2H₂O\nM1 correct ester link for M1 and M2\nM2 rest of polymer structure correct with extension\nbonds\nM3 2H₂O If brackets and n\npresent equation must\nbe fully balanced with n\nin front of each reactant\nand 2nH2O for full\nmarks, otherwise max 2\nIf dimer is drawn with\nOH at one end and\nCOOH at the other a\nmark can be awarded\nfor H₂O without the 2 as\nthis equation is then\nbalanced, so M1 and M3\ncan be awarded.",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:6-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1206,7 +1932,7 @@
      "problem_md": "Give the word equation for this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "calcium + water → calcium hydroxide + hydrogen ACCEPT fully correct\nbalanced chemical equation.\nCa + 2H₂O → Ca(OH)₂ + H₂\nIGNORE state symbols even\nif incorrect",
+     "solution_md": "**Answer: calcium + water → calcium hydroxide + hydrogen.**\n\nThe word equation for the reaction of calcium with water to produce calcium hydroxide and hydrogen gas is calcium + water → calcium hydroxide + hydrogen. This can also be written as a balanced chemical equation: Ca + 2H₂O → Ca(OH)₂ + H₂. Note that state symbols are not required in this answer.",
      "mark_points": [
       {
        "id": "2020-01-7-a-i-MP1",
@@ -1225,6 +1951,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "calcium + water → calcium hydroxide + hydrogen ACCEPT fully correct\nbalanced chemical equation.\nCa + 2H₂O → Ca(OH)₂ + H₂\nIGNORE state symbols even\nif incorrect",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:7-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1234,7 +1982,7 @@
      "problem_md": "State two observations that would be made during this reaction. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two from\nM1 effervescence/fizzing/bubbles IGNORE gas given off\nM2 calcium/metal/solid disappears/becomes ALLOW calcium/metal\nsmaller OWTTE /solid dissolves\nM3 test tube/beaker feels warm/hot ALLOW heat produced\n/temperature increases",
+     "solution_md": "**Answer: Two observations: effervescence (bubbles) and the test tube feels warm.**\n\nDuring the reaction of calcium with water, two observations would be:\n\n1. Effervescence or fizzing is observed as hydrogen gas bubbles are produced and released from the reaction mixture.\n\n2. The test tube or beaker would feel warm to the touch as the reaction is exothermic, meaning it releases heat energy.",
      "mark_points": [
       {
        "id": "2020-01-7-a-ii-MP1",
@@ -1253,6 +2001,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two from\nM1 effervescence/fizzing/bubbles IGNORE gas given off\nM2 calcium/metal/solid disappears/becomes ALLOW calcium/metal\nsmaller OWTTE /solid dissolves\nM3 test tube/beaker feels warm/hot ALLOW heat produced\n/temperature increases",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:7-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1262,7 +2032,7 @@
      "problem_md": "Describe how a pure, dry sample of the insoluble salt, barium sulfate, could be made from the two solids sodium sulfate and barium chloride.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that makes reference to the\nfollowing five points\nM1 dissolve each of the solids in water/make a ALLOW M1 and M2 if just\nsolution of each of the solids one of the solids is dissolved\nin water and then the other\nsolid is added to it.\nM2 mix/add (the two solutions together) M2 dep on M1 or on\nreference to the solutions\nbeing mixed\nM3 filter (the mixture) If implication is that filtering\nis to obtain crystals from the\nsolution no M3\nM4 wash the precipitate/solid/barium sulfate\n/salt/residue (with water)\nM5 suitable method of drying the solid e.g. dry in a (warm)\noven/dry between filter\npapers\nALLOW leave to dry\nREJECT hot oven or direct\nheating (with Bunsen burner)\nIf evaporation of solution to\nform crystals do not award\nM4 but allow M5 for suitable\ndrying method",
+     "solution_md": "**Answer: dissolve both solids in water, mix the two solutions, filter off the barium sulfate precipitate, wash the residue with distilled water, then dry it between filter papers or in a warm oven.**\n*Step 1 — make two solutions.* Sodium sulfate and barium chloride are both soluble, so dissolve each solid in a little distilled water, giving a solution of each of the solids.\n*Step 2 — mix.* Pour the two solutions together and stir. Barium sulfate is insoluble, so a white precipitate forms immediately while the sodium chloride stays in solution: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s).\n*Step 3 — separate.* Filter the mixture. The residue in the filter paper is the barium sulfate; the sodium chloride solution passes through as the filtrate.\n*Step 4 — purify.* Wash the precipitate (the barium sulfate residue) with distilled water to rinse off any sodium chloride solution clinging to it — without washing, dried crystals would carry trapped impurities.\n*Step 5 — dry.* Dry the solid between fresh filter papers or leave it in a warm oven. Drying over a hot Bunsen flame is unsuitable: it can scorch the paper and spit fine crystals away, so gentle drying is what gives a pure, dry sample.",
      "mark_points": [
       {
        "id": "2020-01-7-b-i-MP1",
@@ -1301,6 +2071,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that makes reference to the\nfollowing five points\nM1 dissolve each of the solids in water/make a ALLOW M1 and M2 if just\nsolution of each of the solids one of the solids is dissolved\nin water and then the other\nsolid is added to it.\nM2 mix/add (the two solutions together) M2 dep on M1 or on\nreference to the solutions\nbeing mixed\nM3 filter (the mixture) If implication is that filtering\nis to obtain crystals from the\nsolution no M3\nM4 wash the precipitate/solid/barium sulfate\n/salt/residue (with water)\nM5 suitable method of drying the solid e.g. dry in a (warm)\noven/dry between filter\npapers\nALLOW leave to dry\nREJECT hot oven or direct\nheating (with Bunsen burner)\nIf evaporation of solution to\nform crystals do not award\nM4 but allow M5 for suitable\ndrying method",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:7-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1310,7 +2102,7 @@
      "problem_md": "Give an ionic equation for the reaction that occurs. Include state symbols in your equation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) If formulae incorrect or full\nequation given (even if\nM1 all formulae correct incorrect) M2 can still be\nawarded for correct state\nM2 state symbols correct symbols. If NaCl in equation\nmust be (aq).",
+     "solution_md": "**Answer: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)**\n\nThe ionic equation for the reaction between barium chloride and sodium sulfate to form barium sulfate is Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s). The barium ions (Ba²⁺) from the barium chloride solution react with the sulfate ions (SO₄²⁻) from the sodium sulfate solution to form solid barium sulfate precipitate. The state symbols show that the barium and sulfate ions are in aqueous solution before the reaction, while the barium sulfate product is a solid precipitate.",
      "mark_points": [
       {
        "id": "2020-01-7-b-ii-MP1",
@@ -1334,6 +2126,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) If formulae incorrect or full\nequation given (even if\nM1 all formulae correct incorrect) M2 can still be\nawarded for correct state\nM2 state symbols correct symbols. If NaCl in equation\nmust be (aq).",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:7-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1364,7 +2178,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "C decomposition\nA is incorrect as it is not an addition reaction\nB is incorrect as oxygen is not a reactant\nD is incorrect as nothing is neutralised here",
+     "solution_md": "**Answer: C.**\n\nThis reaction is called decomposition because a single compound (magnesium nitrate) breaks down into two or more simpler substances (magnesium oxide, nitrogen dioxide, and oxygen). Option A (addition) is incorrect as it's not an addition reaction where substances combine. Option B (combustion) is incorrect as oxygen is a product, not a reactant. Option D (neutralisation) is incorrect as no acid-base reaction occurs to form water and a salt.",
      "mark_points": [
       {
        "id": "2020-01-7-c-i-MP1",
@@ -1383,6 +2197,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C decomposition\nA is incorrect as it is not an addition reaction\nB is incorrect as oxygen is not a reactant\nD is incorrect as nothing is neutralised here",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:7-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1392,7 +2228,7 @@
      "problem_md": "Calculate the total volume, in dm³, of gas produced at rtp when 7.7 g of magnesium nitrate completely reacts. [Assume that the molar volume of a gas at rtp is 24 dm³] [Mr of Mg(NO₃)₂ = 148] Give your answer to two significant figures. total volume of gas = dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• calculate the amount, in moles, of\nmagnesium nitrate\n• use the equation to find the total amount, in\nmoles, of gas produced\n• multiply this amount by 24\n• answer given to two significant figures\nExample calculation\nM1 n(magnesium nitrate) = 7.7 ÷ 148 or 0.052 (mol)\nM2 n(gas) = 5 x 0.052 ÷ 2 or 0.13 (mol)\n5 x answer to M1 ÷2\nM3 Total volume of gas = 0.13 x 24 or 3.12 answer to M2 x 24\nM4 3.1(dm³) answer to M3 to 2 sig\nfig\nAllow any number of sig\nfig for M1, M2 and M3\n3.1 without working\nscores 4\n3.12 without working\nscores 3",
+     "solution_md": "**Answer: 3.1 dm³.**\n\n*Step 1:* Calculate the amount, in moles, of magnesium nitrate:\nn = mass ÷ Mr = 7.7 g ÷ 148 = 0.052 mol\n\n*Step 2:* Use the equation to find the total amount, in moles, of gas produced. The equation shows that 2 moles of Mg(NO₃)₂ produce 5 moles of gas (4NO₂ + O₂):\ntotal moles of gas = (5 ÷ 2) × 0.052 = 0.13 mol\n\n*Step 3:* Calculate the volume of gas using the molar volume at rtp (24 dm³/mol):\nvolume = moles × molar volume = 0.13 mol × 24 dm³/mol = 3.12 dm³\n\n*Step 4:* Give the answer to two significant figures:\n3.12 dm³ = 3.1 dm³",
      "mark_points": [
       {
        "id": "2020-01-7-c-ii-MP1",
@@ -1426,6 +2262,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• calculate the amount, in moles, of\nmagnesium nitrate\n• use the equation to find the total amount, in\nmoles, of gas produced\n• multiply this amount by 24\n• answer given to two significant figures\nExample calculation\nM1 n(magnesium nitrate) = 7.7 ÷ 148 or 0.052 (mol)\nM2 n(gas) = 5 x 0.052 ÷ 2 or 0.13 (mol)\n5 x answer to M1 ÷2\nM3 Total volume of gas = 0.13 x 24 or 3.12 answer to M2 x 24\nM4 3.1(dm³) answer to M3 to 2 sig\nfig\nAllow any number of sig\nfig for M1, M2 and M3\n3.1 without working\nscores 4\n3.12 without working\nscores 3",
+      "source_reference": "MS of record for 2020-01/2C (sha256 e73b50b025021843… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-01/2C QP (extracted part of record)",
+       "2020-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-01-2C:7-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

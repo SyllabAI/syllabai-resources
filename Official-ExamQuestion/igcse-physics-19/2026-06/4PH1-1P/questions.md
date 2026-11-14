@@ -1,6 +1,6 @@
 # 4PH1/1P — 2026-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2026-06:4PH1/1P` · qp sha256 `fece9f0d68d50d96…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2026-06:4PH1/1P` · qp sha256 `fece9f0d68d50d96…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (8 marks)
 
@@ -13,7 +13,10 @@ The box lists the stages in the life cycle of stars. white dwarf main sequence r
 ![table — official paper figure (qp.pdf p.3)](assets/asset_1_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > first stage = nebula;
 > main sequence before red giant/white dwarf; can be given as any
@@ -35,7 +38,10 @@ The box lists the stages in the life cycle of stars. white dwarf main sequence r
 Nuclear fusion is the process that provides energy for stars. Describe the process of nuclear fusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reference to combining nuclei however expressed; allow hydrogen (ions) /
 > protons for nuclei
@@ -51,7 +57,10 @@ Nuclear fusion is the process that provides energy for stars. Describe the proce
 Explain why nuclear fusion in stars does not happen at low temperatures and pressures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: allow protons,
 > particles, atoms, ions
@@ -81,7 +90,10 @@ Venera 13 was a probe that fell through the atmosphere of the planet Venus and l
 The density of the atmosphere on the surface of Venus is 65 kg/m³. Estimate the depth of the atmosphere on Venus. Use the formula pressure difference = depth × density × gravitational field strength [for Venus, gravitational field strength = 8.9 N/kg] depth = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement into given formula;
 > correct evaluation;
@@ -100,7 +112,10 @@ The density of the atmosphere on the surface of Venus is 65 kg/m³. Estimate the
 State an assumption you have made to complete the calculation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: ignore pressure is constant
 > • density is constant;
@@ -114,7 +129,10 @@ State an assumption you have made to complete the calculation.
 The temperature on the surface of Venus can change. Calculate the atmospheric pressure on the surface of Venus when the temperature is 482 °C. pressure = million Pa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of either temperature into kelvin; mark independently
 > i.e. 726 or 755 seen
@@ -137,7 +155,10 @@ The temperature on the surface of Venus can change. Calculate the atmospheric pr
 State the assumptions you have made to complete this calculation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > number of particles is constant (in a given volume); allow constant mass (of gas)
@@ -151,7 +172,10 @@ State the assumptions you have made to complete this calculation.
 On the surface of Venus, a gas molecule has a mean kinetic energy of 6.1 × 10⁻²¹ J. Calculate the mean speed of the gas molecule. [mass of molecule = 7.3 × 10⁻²⁶ kg] speed = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > statement of correct formula; correct formula can be
 > assumed by evidence of
@@ -185,7 +209,10 @@ Which of these is object X?
 - **(D)** universe
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (comet);
 > B is incorrect because galaxies do not orbit the Sun
@@ -203,7 +230,10 @@ On the diagram, draw an arrow from object X to show the direction of the force r
 ![diagram — official paper figure (qp.pdf p.6) — shared with asset_3_a_diagram_stem](assets/asset_3_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight arrow drawn pointing towards S such that judge straight by eye
 > its line of action passes through both X and S; arrow does not need to
@@ -217,7 +247,10 @@ On the diagram, draw an arrow from object X to show the direction of the force r
 The Moon orbits the Earth in 28 days. The radius of the Moon’s orbit is 390 000 km. Calculate the orbital speed of the Moon. Give your answer in km/s. orbital speed = km/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of time into seconds; mark independently
 > i.e. 28 × 24 × 60 × 60 or
@@ -239,7 +272,10 @@ The Moon orbits the Earth in 28 days. The radius of the Moon’s orbit is 390 00
 Suggest why the gravitational field strength on the Moon is different from the gravitational field strength on the Earth.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > different mass/density/diameter/radius; condone size for radius
 > condone ‘moon is
@@ -264,7 +300,10 @@ A student investigates how the extension of a metal wire varies with applied for
 Describe a method that a student could use for their investigation. Refer to safety in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore
 > • repeats
@@ -310,7 +349,10 @@ Add one tick (ü) to each row of the table to show the independent, dependent an
 ![table — official paper figure (qp.pdf p.10)](assets/asset_4_b_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ‘independent’ column has a tick in last row only; reject if ticks given in
 > any other rows
@@ -333,7 +375,10 @@ Describe the relationship shown by the graph.
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_4_c_graph_stem](assets/asset_4_c_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow ‘elastic limit’,
 > ‘limit of
@@ -353,7 +398,10 @@ Point X on the graph is called the elastic limit. Explain what will happen to th
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_4_c_graph_stem](assets/asset_4_c_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that elastic limit not reached; allow idea that wire
 > still behaves elastically
@@ -375,7 +423,10 @@ A street has many street lamps.
 Suggest why the street lamps are connected in parallel.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that street lamps work independently of allow lamps still work if
 > each other however expressed; one lamp breaks etc.
@@ -392,7 +443,10 @@ Diagram 1 shows one street lamp, a person and a puddle of water. The puddle of w
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_5_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight ray lines drawn between any point on allow dashed line
 > the street lamp to any point on the person’s judge straight by eye
@@ -412,7 +466,10 @@ Using diagram 2, determine the angle of refraction, r. r = degrees
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_5_c_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any angle in the range 22-24 (degrees);
 
@@ -423,7 +480,10 @@ Using diagram 2, determine the angle of refraction, r. r = degrees
 At the point where the ray of light enters the glass in the window, the angle of incidence is 54.0°. Calculate the refractive index of the glass in the window. Give your answer to three significant figures. refractive index =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > statement of correct formula; accept correct
 > substitution into given
@@ -446,7 +506,10 @@ On diagram 2, draw a straight line to show the path of the ray of light after it
 ![diagram — official paper figure (qp.pdf p.13) — shared with 5(c)(i)](assets/asset_5_c_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > light leaves block; ignore reflected ray
 > light bends correctly away from the normal (by ray does not need to be
@@ -461,7 +524,10 @@ Another ray of light enters the glass in the window as shown in diagram 3. P Dia
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_5_d_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > light has undergone total internal
@@ -489,7 +555,10 @@ Which part of the electromagnetic spectrum is used to heat food in the hot elect
 - **(D)** radio
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (infrared);
 > A is incorrect because gamma rays would penetrate
@@ -504,7 +573,10 @@ Which part of the electromagnetic spectrum is used to heat food in the hot elect
 Give a property that all electromagnetic waves have in common.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > • same speed (in a vacuum) / travel at the speed
@@ -521,7 +593,10 @@ Give a property that all electromagnetic waves have in common.
 The microwave oven uses microwave radiation with a wavelength of 12 cm. Calculate the frequency of this microwave radiation. [speed of microwaves = 3.0 × 10⁸ m/s] frequency = Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of wavelength to 0.12 m;
 > substitution OR rearrangement; allow ECF from
@@ -542,7 +617,10 @@ The microwave oven uses microwave radiation with a wavelength of 12 cm. Calculat
 The electromagnetic radiation in the hot electric oven heats the surface of the food. Explain how the inside of the food increases in temperature. Refer to a method of heat transfer in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reference to conduction; allow description of
 > conduction e.g.
@@ -567,7 +645,10 @@ The photograph shows a Thorium Molten Salt Reactor. This type of nuclear reactor
 This nuclear equation shows how the isotope thorium‑232 is transformed into thorium‑233. X Y n + 232 Th → 233 Th This nuclear equation shows how thorium‑233 decays into uranium‑233. 233 Th → 2Z0 β + 233 U Determine the values of X, Y and Z. X = Y = Z =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $X = 1$;
 > $Y = 0$;
@@ -580,7 +661,10 @@ This nuclear equation shows how the isotope thorium‑232 is transformed into th
 A uranium‑233 nucleus can absorb a neutron and become part of a chain reaction. Describe how a chain reaction occurs.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > uranium splits / uranium undergoes fission; allow nucleus for
 > uranium
@@ -598,7 +682,10 @@ A uranium‑233 nucleus can absorb a neutron and become part of a chain reaction
 Describe what is meant by the term half‑life.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (average) time; condone “how long it
 > takes”
@@ -616,7 +703,10 @@ Describe what is meant by the term half‑life.
 A sample of iodine‑129 has an activity of 72 MBq. Calculate the time it will take for the activity of this sample to decay to 6.25% of its original activity. time = million years
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > calculation of 6.25% of 72 = 4.5 (MBq);
 > evidence of a total of 4 half-lives; also scores MP1
@@ -643,7 +733,10 @@ The diagram shows a loudspeaker connected to an alternating current (a.c.) power
 State how direct current (d.c.) differs from alternating current (a.c.).
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that d.c. is in one direction AND a.c. changes allow both/different
 > direction (continuously) however expressed; directions for a.c.
@@ -657,7 +750,10 @@ State how direct current (d.c.) differs from alternating current (a.c.).
 Explain how the loudspeaker produces sound using the a.c. power supply.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > idea that current/coil/wire has a magnetic field; allow current/coil/wire
@@ -679,7 +775,10 @@ Explain how the loudspeaker produces sound using the a.c. power supply.
 The loudspeaker is disconnected from the power supply. The wires from the loudspeaker are then connected to a very sensitive ammeter. When a sound is directed towards the paper cone, the loudspeaker behaves as a microphone. Explain why there is a reading on the ammeter when a sound is directed towards the paper cone.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > cone {vibrates / oscillates}; allow coil/tube for cone
 > coil/wire cuts (magnetic) field (lines); ignore interacts with field
@@ -711,7 +810,10 @@ Using the data from table 1, show that the final speed of the ball is about 2 m/
 ![table — official paper figure (qp.pdf p.23)](assets/asset_9_a_i_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; condone reverse calculation for full
 > marks e.g. using v = 2 (m/s) to
@@ -729,7 +831,10 @@ Using the data from table 1, show that the final speed of the ball is about 2 m/
 The ball rolls along the ramp for a distance of 0.63 m. Calculate the acceleration of the ball. acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; ECF for use of v from (i)
 > rearrangement;
@@ -750,7 +855,10 @@ Plot the data on the grid.
 ![grid — official paper figure (qp.pdf p.25)](assets/asset_9_b_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scales constructed such that data accept distance on x-axis or y-axis
 > takes up over half of the grid in both directions;
@@ -766,7 +874,10 @@ Plot the data on the grid.
 Draw a line of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > best fit straight line added; ECF plotting
 > points should be evenly
@@ -779,7 +890,10 @@ Draw a line of best fit.
 Determine the gradient of the line of best fit. gradient =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > gradient of best fit line from (ii) evaluated as a allow ECF from line drawn in (ii)
 > decimal; allow 4.3 – 4.5 for graph with
@@ -796,7 +910,10 @@ The student uses the gradient of this graph to find the acceleration due to grav
 ![graph — official paper figure (qp.pdf p.25) — shared with asset_9_b_i_grid](assets/asset_9_b_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > EITHER: ignore reference to repeating
 > and/or averaging
@@ -824,7 +941,10 @@ A diagram shows an electric circuit. 6.2 V A 15 mA X
 Component X changes the current in the circuit if there is a change in the brightness of light. Give the name of component X.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > light dependent resistor; allow LDR
 > ignore light dependent resistance
@@ -838,7 +958,10 @@ On the diagram, draw a voltmeter to measure the voltage of the fixed resistor.
 ![diagram — official paper figure (qp.pdf p.28) — shared with asset_10_a_diagram_stem](assets/asset_10_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct symbol for voltmeter;
 > drawn in parallel with fixed resistor;
@@ -850,7 +973,10 @@ On the diagram, draw a voltmeter to measure the voltage of the fixed resistor.
 The resistance of component X is 220 ohms. The battery has a voltage of 6.2 V. The ammeter reading is 15 mA. Calculate the resistance of the fixed resistor. resistance = ohms
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of current from mA to A;
 > calculation of circuit resistance (413 ohms); allow ECF for this mark from
@@ -890,7 +1016,10 @@ Explain how an extra resistor could be used to double the current measured by th
 ![diagram — official paper figure (qp.pdf p.28) — shared with asset_10_a_diagram_stem](assets/asset_10_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a resistor/path in parallel (will increase allow if seen in circuit diagram or
 > current); described
@@ -928,7 +1057,10 @@ Which of these is the work done by friction to slow the vehicle down to 0 m/s?
 - **(D)** 520 000 J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (52 000 J);
 > A is incorrect as it is not equal to the KE of the
@@ -945,7 +1077,10 @@ Which of these is the work done by friction to slow the vehicle down to 0 m/s?
 After the brakes are applied, the braking distance is 36 m. Calculate the braking force applied to the vehicle. braking force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement; allow ECF from (i)
 > evaluation;
@@ -964,7 +1099,10 @@ The graph shows how the speed of the vehicle changes with time when the braking 
 ![graph — official paper figure (qp.pdf p.32)](assets/asset_11_b_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1. braking distance will increase; condone incorrect
 > quoted value as long as

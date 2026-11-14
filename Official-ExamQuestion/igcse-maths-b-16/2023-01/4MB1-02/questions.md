@@ -1,6 +1,6 @@
 # 4MB1/02 — 2023-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-01:4MB1/02` · qp sha256 `a4644c4c95a4c967…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-01:4MB1/02` · qp sha256 `a4644c4c95a4c967…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (4 marks)
 
@@ -11,7 +11,10 @@ A car travels at an average speed of 60 km/h for 2 hours. It then travels at an 
 A car travels at an average speed of 60 km/h for 2 hours. It then travels at an average speed of x km/h for 3 hours. The car travels at an average speed of 64.2 km/h for the whole journey. Calculate the value of x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Finding the correct total distance travelled as a linear
 > 60 × 2 + 3x oe 4 M1 expression in x (possibly implied as part of an
@@ -50,7 +53,10 @@ cm³ cm A E C Figure 1 Figure 1 shows triangle ABC The point D lies on AB and th
 ![diagram — official paper figure (qp.pdf p.2)](assets/asset_2_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 May be seen on diagram or for a completely correct method
 > SEE ALTERNATIVE ON NEXT PAGE to find BC
@@ -114,7 +120,10 @@ B (3x + 5) m C Diagram NOT accurately drawn (3x + 17) m A D (3x + 2) m (3x + 2) 
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_3_q_diagram_stem](assets/asset_3_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 M1 For an attempt to find the length of CD$^2$ or $AB^2$ .
 > ( ( 3x + 17 ) − ( 3x + 2 ) ) + ... ⎡⎣= 15 + ... ⎤⎦ or
@@ -165,7 +174,10 @@ Figure 3 Figure 3 shows a circle centre O and radius 3.8 cm The points A and B l
 ![diagram — official paper figure (qp.pdf p.5)](assets/asset_4_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.8 6 M1 A correct method to find AC /BC or OC eg
 > [ AC =] [=5.426…] or
@@ -226,7 +238,10 @@ Solve the simultaneous equations x 5y x 2 3 xy Show clear algebraic working. (6)
 Solve the simultaneous equations x 5y x 2 3 xy Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 M1 for substituting a correct linear equation into the
 > ( 7 − 5 y ) + 3 y ( 7 − 5 y ) = 13 or
@@ -279,7 +294,10 @@ Diagram NOT accurately drawn D C B A 4a 5b O Figure 4 Figure 4 shows triangle OA
 find an expression for OC in terms of a and b Give your answer in its simplest form. The point D is such that OCD is a straight line. Given that BD is parallel to OA →
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AB = 5b − 4a or BA = 4a − 5b 3 M1 A correct expression for AB or BA
 > 3 2 A correct method to find OC where "5b − 4a" must
@@ -296,7 +314,10 @@ find an expression for OC in terms of a and b Give your answer in its simplest f
 use a vector method to find an expression for OD in terms of a and b Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 M2 2 correct (but different) ways to find OD or 2 correct
 > ⎛ 8 ⎞ (but different) ways to find BD (e.g.
@@ -343,7 +364,10 @@ Complete the Venn diagram for this information showing the position of each of t
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_7_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > B3 All 8 regions correct
@@ -374,7 +398,10 @@ Complete the Venn diagram for this information showing the position of each of t
 n B C A A number is chosen at random from the universal set, ℰ
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > For the answer of 10 or ft their Venn diagram (the
 > total number of values in the ‘1’,
@@ -391,7 +418,10 @@ n B C A A number is chosen at random from the universal set, ℰ
 Write down the probability that the number is in the set C A Given that the number chosen from ℰ is a multiple of 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 m
 > M1 for either where n > 2 or where
@@ -416,7 +446,10 @@ Write down the probability that the number is in the set C A Given that the numb
 find the probability that the number is also a factor of 30
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 b
 > M1 for either where a > 2 or where 0 < b <
@@ -440,7 +473,10 @@ Aanshi makes granola. She uses nuts, dried raspberries and oats in the ratios 2 
 Work out the weight, in grams, of oats she uses to make the granola. Nuts cost \$26 for 500 grams.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 80
 > ×7 2 M1 A correct method to find weight of oats
@@ -455,7 +491,10 @@ Work out the weight, in grams, of oats she uses to make the granola. Nuts cost \
 Work out the cost of the nuts used to make 270 grams of the granola. Aanshi is going to buy 500 grams of dried raspberries from one of the following online supermarkets. US supermarket UK supermarket 125 g dried raspberries \$30 50 g dried raspberries Special offer £3.70 plus Tax at 25% Buy 375 g get 125 g extra free Postage £20 Postage \$5 Using an exchange rate of \$1 = £0.71
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 270
 > × 2 [ = 45] 3 M1 A correct method to find the weight of nuts
@@ -474,7 +513,10 @@ Work out the cost of the nuts used to make 270 grams of the granola. Aanshi is g
 compare the cost, including postage, of 500 g of dried raspberries bought from the US supermarket with the cost of 500 g of dried raspberries bought from the UK supermarket. State which supermarket is the cheaper when buying 500 g of dried raspberries. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A correct method to increase the UK cost by 25%. Allow
 > 3.7 ×1.25 [ = 4.625] or 10 ×1.25 [ = 12.5] condone
@@ -506,7 +548,10 @@ J Diagram NOT G accurately drawn 13 cm 5 cm K I F 20 cm 12 cm H Figure 5 Figure 
 Calculate the total surface area, in cm², of the prism FGHIJK
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct complete method to find the area of triangle
 > 1
@@ -536,7 +581,10 @@ Calculate the size, in degrees to one decimal place, of ∠FJI A company makes d
 ![boxes — official paper figure (qp.pdf p.17)](assets/asset_9_boxes.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > FI = $12^2$ + $20^2$ 3 544 or 4 34 or 23.32... or awrt 23.3
 > M1
@@ -562,7 +610,10 @@ Calculate the size, in degrees to one decimal place, of ∠FJI A company makes d
 Calculate the maximum number of door wedges that can fit into the box.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Calculating how many along each side (condone missing
 > [ 2 ×]12 × 3 × 5 or 603 and ⎡⎣0.5×⎤⎦12 × 5× 20 oe 2 M1 2) or calculate volume of wedge (condone missing half)
@@ -583,7 +634,10 @@ A box contains 8 green counters and 2 white counters only. Peter takes at random
 Calculate the probability that Peter will take 1 green counter and 1 white counter. A bag contains 28 blue beads and n red beads only. Naasir selects a bead from the bag at random.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 2 2 8 Correctly calculating the probability of green followed by white or
 > × or × 3 M1
@@ -600,7 +654,10 @@ Calculate the probability that Peter will take 1 green counter and 1 white count
 Explain why the probability of the bead being red cannot be 11 Naasir keeps the first bead and selects a second bead at random from the bag. The probability of both beads being different colours is Given that there are fewer blue beads than red beads …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > n
 > = 3 M1 Setting up a correct equation
@@ -622,7 +679,10 @@ Explain why the probability of the bead being red cannot be 11 Naasir keeps the 
 calculate the probability that both beads are blue. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Setting up a correct equation e.g. 112n = n2 + 55n + 756
 > 28 n
@@ -667,7 +727,10 @@ The equation of a curve C is y 1 where k is a constant. x x A minimum point on C
 Show that the value of k is 12 12 9
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Rewriting first two terms – one term correct. Allow with
 > y = kx−1 + 9 x −2 + 1 4 M1 12 rather than k – this mark can be implied by the next
@@ -698,7 +761,10 @@ Complete the table of values for $y = \frac{12}{x} + \frac{9}{x^2} + 1$ Give you
 | $y$ |  |  | $-1.44$ | $-2.00$ | $-2.75$ | $-2.00$ |  |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –0.75, –1.04, 0.06 2 B2 All 3 correct (Allow 0.063 or 0.0625 for 0.06)
 > B1 for 2 correct
@@ -713,12 +779,18 @@ On the grid opposite, plot the minimum point and the points from your completed 
 
 ![grid — official paper figure (qp.pdf p.27)](assets/asset_11_c_i_grid.png)
 
+
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
 ### 11(c)(ii) [4]
 
 Join all the points to form a smooth curve.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -734,7 +806,10 @@ By drawing a suitable straight line on the grid, find the range of values, to on
 ![grid — official paper figure (qp.pdf p.27) — shared with asset_11_c_i_grid](assets/asset_11_c_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Line y = 0.5x – 2 drawn 3 M1 Line must be at least between (–2, –3) and (–1, –2.5)
 > M1dep Dependent on previous M1. Ft their graph if only x-
@@ -756,7 +831,10 @@ The functions f and g are such that where x > 1
 State the value of x that must be excluded from any domain of g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –5 1 B1 Condone x
 
@@ -767,7 +845,10 @@ State the value of x that must be excluded from any domain of g
 Find the value of k such that g(k) = 8
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 20
 > =8 3 M1 Setting up a correct equation for k (condone x for k)
@@ -786,7 +867,10 @@ Find the value of k such that g(k) = 8
 Find fg(−3)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 20
 > For or 10 or embedded in their attempt at fg(−3)
@@ -806,7 +890,10 @@ Find fg(−3)
 Find the inverse of the function f in the form Simplify your answer. The function h is defined for all values of x as where a and b are constants. Given that h(2) = 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡⎣f ( x ) = ⎤⎦ 2 ( x − ...) + ...
 > ( ) ( )
@@ -858,7 +945,10 @@ Find the inverse of the function f in the form Simplify your answer. The functio
 find the value of a and the value of b Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A correct equation from h(2) = 4, for example,
 > 2a + b = 12 5 M1 2a + b

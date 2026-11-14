@@ -1,6 +1,6 @@
 # 4PH1/1P — 2020-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-11:4PH1/1P` · qp sha256 `e6da3465b62dbec9…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-11:4PH1/1P` · qp sha256 `e6da3465b62dbec9…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -13,7 +13,10 @@ The boxes give three types of wave behaviour and the diagrams give three example
 ![boxes — official paper figure (qp.pdf p.4)](assets/asset_1_a_boxes.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct line drawn;;; allow line for reflection
 > drawn to first or second
@@ -32,7 +35,10 @@ The boxes give three types of wave behaviour and the diagrams give three example
 State two properties that all waves have in common. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: allow higher level common
 > properties e.g. diffraction,
@@ -56,7 +62,10 @@ This question is about the movement of a train. The diagram shows the train on a
 Calculate the acceleration of the train. acceleration = ………………………………………… m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any attempt at gradient/reference to correct check graph for evidence of
 > formula; working
@@ -74,7 +83,10 @@ Calculate the acceleration of the train. acceleration = ……………………
 Calculate the distance travelled by the train from P to Q. distance = ………………………………………… m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any attempt at or reference to an area; allow alternative method
 > using v² = u² + 2as with answer
@@ -97,7 +109,10 @@ Draw a line on the graph to show how the train’s velocity will change if its i
 ![graph — official paper figure (qp.pdf p.6) — shared with asset_2_c_graph_stem](assets/asset_2_c_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line showing decreasing velocity from same initial
 > velocity as existing line;
@@ -116,7 +131,10 @@ This question is about stars.
 Describe the stages in the evolution of a star similar in mass to the Sun.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four correctly linked stages in star’s limit to 2 marks max. if incorrect
 > evolution: stages given e.g. red supergiant,
@@ -140,7 +158,10 @@ Describe the stages in the evolution of a star similar in mass to the Sun.
 The process of energy release in the core of a star is different to the process of energy release in a nuclear reactor in a power station. Describe how these processes of energy release are different.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > stars use fusion, reactor uses fission; both needed
 > fusion detail e.g.;
@@ -161,7 +182,10 @@ The process of energy release in the core of a star is different to the process 
 State Hooke’s Law.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that extension is (directly) proportional to condone ‘mass’ for force
 > force or load;
@@ -176,7 +200,10 @@ The graph shows how the extension of a rubber band varies with the force applied
 ![graph — official paper figure (qp.pdf p.9)](assets/asset_4_a_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line is not straight / eq; allow line is curved
 > so, force and extension cannot be (directly)
@@ -191,7 +218,10 @@ Diagram 1 shows a model aeroplane powered by a rubber band. propeller rubber ban
 ![diagram — official paper figure (qp.pdf p.10)](assets/asset_4_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > mechanical;
 > elastic; allow elastic potential
@@ -206,7 +236,10 @@ Diagram 2 shows the aeroplane flying horizontally to the right. lift thrust Diag
 ![diagram — official paper figure (qp.pdf p.11)](assets/asset_4_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > drag force drawn horizontally left; judge by eye
 > allow air resistance, friction
@@ -235,7 +268,10 @@ Complete the circuit diagram to show how the student should set up this equipmen
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_5_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow higher level potential
 > divider type circuits
@@ -259,7 +295,10 @@ Plot a graph of the student’s results on the grid. Plot current on the y-axis 
 ![grid — official paper figure (qp.pdf p.13) — shared with 5(a)](assets/asset_5_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sensible linear scales; must have voltage on
 > x-axis
@@ -277,7 +316,10 @@ Plot a graph of the student’s results on the grid. Plot current on the y-axis 
 Draw a curve of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > smooth curve with increasing gradient that passes allow if within ½ a small
 > through all data points; square of each data point
@@ -289,7 +331,10 @@ Draw a curve of best fit.
 State the name of component X.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > diode / light emitting diode; allow LED
 > Answer Notes Marks
@@ -306,7 +351,10 @@ The diagram shows an electric circuit. 6.0 V 6.8 mA 490 Ω
 When the thermistor is in hot water, its resistance is 490 Ω. Show that the resistance of the fixed resistor is about 400 Ω.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of voltage = current × resistance; seen or implied
 > substitution and rearrangement of formula; allow current in mA or A
@@ -331,7 +379,10 @@ When the thermistor is in hot water, its resistance is 490 Ω. Show that the re
 Explain how the voltage across the fixed resistor changes when the hot water is replaced with cold water.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > resistance of thermistor increases;
 > current through circuit decreases;
@@ -358,7 +409,10 @@ This is a question about Io, a moon of Jupiter. The diagram shows two jets of ga
 Gas particles in the Prometheus jet leave the surface of Io and move vertically upwards. The particles reach their maximum height when their speed is zero. Some particles in the Prometheus jet reach a maximum height of 92 km. Calculate the initial speed of these particles as they leave the surface of Io. [acceleration due to gravity on Io = 1.8 m/s²] initial speed = ………………………………………… m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into v² = u² + 2as; allow answers in terms of
 > conservation of energy for full marks
@@ -381,7 +435,10 @@ Gas particles in the Prometheus jet leave the surface of Io and move vertically 
 Explain how the gas particles exert a pressure on the walls of the chamber.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > particles collide with walls; ignore collisions between particles
 > (collisions result in) force on walls; allow momentum arguments
@@ -394,7 +451,10 @@ Explain how the gas particles exert a pressure on the walls of the chamber.
 The Tvashtar chamber has the same volume as the Prometheus chamber and contains the same number of molecules of the same type of gas. The temperature of the gas in the Prometheus chamber is 1200 K. The temperature of the gas in the Tvashtar chamber is 1600 K. The pressure of the gas in the Prometheus chamber is 8.2 kPa. Calculate the pressure of the gas in the Tvashtar chamber. pressure = ………………………………………… kPa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into p₁/T₁ = p₂/T₂; allow pressure in kPa or Pa
 > rearrangement;
@@ -411,7 +471,10 @@ The Tvashtar chamber has the same volume as the Prometheus chamber and contains 
 Explain why the pressure inside the chambers increases when the temperature increases. Use ideas about particles in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > particles have more kinetic energy; allow particles move faster/eq.
@@ -427,7 +490,10 @@ Explain why the pressure inside the chambers increases when the temperature incr
 Explain why the particles from the Tvashtar chamber reach a greater maximum height than the particles from the Prometheus chamber.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. idea that higher pressure means higher allow Tvashtar particles have higher
@@ -457,7 +523,10 @@ This question is about atmospheric optical illusions.
 State the formula linking critical angle and refractive index.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sin(c) = 1/n; allow rearrangements and/or
 > words for symbols
@@ -469,7 +538,10 @@ State the formula linking critical angle and refractive index.
 The critical angle of the cold air at the boundary is 88.500° Calculate the refractive index of the cold air. Give your answer to 5 significant figures. refractive index = …………………………………………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -489,7 +561,10 @@ Diagram 2 shows a ray of light from the Sun. The refractive index of the atmosph
 ![diagram — official paper figure (qp.pdf p.22)](assets/asset_8_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight line drawn passing into atmosphere above
 > normal line;
@@ -506,7 +581,10 @@ Diagram 3 shows a ray of light from the Sun when the Sun is directly overhead. r
 ![diagram — official paper figure (qp.pdf p.22)](assets/asset_8_b_ii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > angle of incidence is zero; allow idea that ray ‘hits’
 > atmosphere at 90°, ray is
@@ -521,7 +599,10 @@ Diagram 3 shows a ray of light from the Sun when the Sun is directly overhead. r
 Explain why the wavelength of the light reduces when it enters the atmosphere.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > • reference to speed = frequency × wavelength;
@@ -536,7 +617,10 @@ Explain why the wavelength of the light reduces when it enters the atmosphere.
 Suggest why the Sun appears not to be circular when it is close to the horizon at sunset.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > • idea that rays of light from different parts of
@@ -563,7 +647,10 @@ The diagram shows the part of the radio called a generator. The generator produc
 ![diagram — official paper figure (qp.pdf p.24)](assets/asset_9_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (turning handle makes) coil turn / rotate; reject if suggested that coil
 > rotation is due to motor
@@ -578,7 +665,10 @@ The diagram shows the part of the radio called a generator. The generator produc
 State the formula linking speed, frequency and wavelength of a wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > speed = frequency × wavelength; allow standard symbols and
 > rearrangements
@@ -592,7 +682,10 @@ State the formula linking speed, frequency and wavelength of a wave.
 Calculate the wavelength of the radio wave. [speed of radio waves = 3.0 × 10⁸ m/s] wavelength = ………………………………………… m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; ignore units until evaluation
 > rearrangement;
@@ -615,7 +708,10 @@ Calculate the wavelength of the radio wave. [speed of radio waves = 3.0 × 10⁸
 Describe how the loudspeaker in the radio converts this a.c. signal into a sound wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. loudspeaker (coil) has a current / magnetic
@@ -634,7 +730,10 @@ Describe how the loudspeaker in the radio converts this a.c. signal into a sound
 State a modification that would increase the force on the loudspeaker coil.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: ignore references to adding
 > iron core
@@ -657,7 +756,10 @@ Technetium-98 and technetium-99 are isotopes of the element technetium.
 Describe the difference between the nuclei of technetium-98 and technetium-99
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > different number of neutrons; reject if number of protons is given as
 > different
@@ -673,7 +775,10 @@ Describe the difference between the nuclei of technetium-98 and technetium-99
 Technetium-99 is formed when the element molybdenum-99 decays. Complete the nuclear equation for the decay of molybdenum into technetium-99 99 Mo → 99 Tc + 0 β
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 43;
 > -1;
@@ -685,7 +790,10 @@ Technetium-99 is formed when the element molybdenum-99 decays. Complete the nucl
 Describe an experiment that a scientist could use to demonstrate that the emission from technetium-99 is gamma radiation. Include details of a safety precaution in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four max. from: allow ‘reading’ for count rate
 > MP1. use of GM tube + counter/GM allow Geiger counter;
@@ -717,7 +825,10 @@ A scientist measures the count rate at different distances from the technetium s
 ![graph — official paper figure (qp.pdf p.27)](assets/asset_10_c_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of one data point;
 > evaluation of distance² × count rate;
@@ -748,7 +859,10 @@ This question is about satellites and their orbits.
 State a difference between an artificial satellite’s orbit and a planet’s orbit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > satellite orbits a planet/Earth, planet orbits a both aspects of the comparison
@@ -763,7 +877,10 @@ State a difference between an artificial satellite’s orbit and a planet’s or
 State a similarity between an artificial satellite’s orbit and a moon’s orbit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > both orbit a planet/Earth;
@@ -778,7 +895,10 @@ The diagram shows the orbit of the satellite. orbital height above speed surface
 ![diagram — official paper figure (qp.pdf p.28)](assets/asset_11_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into v = 2π × r / T; ignore units
 > conversion of 24 hours into seconds; allow 86 400 seen anywhere
@@ -797,7 +917,10 @@ The diagram shows the orbit of the satellite. orbital height above speed surface
 The Doppler effect occurs when there is relative motion between the source of waves and the observer of the waves. Explain how the Doppler effect causes a change in the observed frequency of the waves.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. speed of waves constant;
@@ -814,7 +937,10 @@ The Doppler effect occurs when there is relative motion between the source of wa
 Suggest why the radio waves from KALPANA-1 detected on the Earth’s surface are not affected by the Doppler effect.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that there is no (relative) motion between allow distance to satellite from
 > point on Earth’s surface and satellite; Earth does not change

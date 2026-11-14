@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-27T20:26:42Z",
- "generator": "official_examq_extract.py v0.29.0 (ADR-039) series=2019-06 paper=1C",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2019-06 paper=1C + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2019-06:4CH1/1C",
  "source": {
   "qp_sha256": "0254a7364b4434fd68b1b1d852f694df7e33a9d54b1d8e9db8e06ae9d865a16a",
@@ -55,7 +55,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B (the crystal dissolves in water)\nA is not correct as the crystal does not condense\nC is not correct as the crystal does not evaporate\nD is not correct as the crystal does not melt",
+     "solution_md": "**Answer: B — the crystal dissolves in the water.**\n\nThe purple colour spreads because the potassium permanganate crystal dissolves in the water at the bottom of the beaker, putting coloured particles into solution that then move around. The other options describe changes that are not happening here: condensation (A) is a gas turning into a liquid, evaporation (C) is a liquid turning into a gas, and freezing (D) is a liquid turning into a solid — none of these explains a crystal getting smaller in water.",
      "mark_points": [
       {
        "id": "2019-06-1-a-MP1",
@@ -74,6 +74,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B (the crystal dissolves in water)\nA is not correct as the crystal does not condense\nC is not correct as the crystal does not evaporate\nD is not correct as the crystal does not melt",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:1-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -104,7 +126,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "A (all of the liquid is purple)\nB is not correct as the crystal will remain dissolved\nC is not correct as the particles will have diffused\nthroughout the whole of the liquid\nD is not correct as the particles will have diffused\nthroughout the whole of the liquid",
+     "solution_md": "**Answer: A — all of the liquid is purple.**\n\nGiven enough time, the dissolved particles diffuse throughout the whole beaker, so the final appearance is a uniformly purple solution. B is wrong because the crystal has completely dissolved, so it cannot remain as a solid; C is wrong because the particles have spread out (diffused) rather than staying near the bottom; and D is wrong because only the top half being purple would mean the spreading was still unfinished — diffusion does not stop halfway up the beaker.",
      "mark_points": [
       {
        "id": "2019-06-1-b-i-MP1",
@@ -123,6 +145,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A (all of the liquid is purple)\nB is not correct as the crystal will remain dissolved\nC is not correct as the particles will have diffused\nthroughout the whole of the liquid\nD is not correct as the particles will have diffused\nthroughout the whole of the liquid",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:1-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -153,7 +197,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "C (diffusion)\nA is not correct as condensation describes the\nprocess of a gas changing into a liquid\nB is not correct as crystallisation describes the\nprocess of a soluble solid forming from a solution\nC is not correct as evaporation describes the process\nof a liquid changing into a gas",
+     "solution_md": "**Answer: C — diffusion.**\n\nDiffusion is the net movement of particles from a region of higher concentration to a region of lower concentration, which is exactly how the dissolved permanganate particles spread from the bottom of the beaker until the liquid is evenly purple. Condensation (A) and crystallisation (B) are changes of state, not spreading of particles, and sublimation (D) is a solid turning directly into a gas.",
      "mark_points": [
       {
        "id": "2019-06-1-b-ii-MP1",
@@ -172,6 +216,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C (diffusion)\nA is not correct as condensation describes the\nprocess of a gas changing into a liquid\nB is not correct as crystallisation describes the\nprocess of a soluble solid forming from a solution\nC is not correct as evaporation describes the process\nof a liquid changing into a gas",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:1-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -202,7 +268,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "A (3)\nB is not correct as there are only 3 elements present\nnot 4\nC is not correct as there are only 3 elements present\nnot 6\nD is not correct as there are only 3 elements present\nnot 7",
+     "solution_md": "**Answer: A — 3 different elements.**\n\nKMnO₄ contains potassium (K), manganese (Mn) and oxygen (O) — three different elements. B (4) counts the four oxygen atoms as if they were four elements, but they are all one element; C (6) and D (7) do not correspond to any count in the formula — there are neither six nor seven different kinds of atom present, only three.",
      "mark_points": [
       {
        "id": "2019-06-1-c-MP1",
@@ -221,6 +287,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A (3)\nB is not correct as there are only 3 elements present\nnot 4\nC is not correct as there are only 3 elements present\nnot 6\nD is not correct as there are only 3 elements present\nnot 7",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:1-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -244,7 +332,7 @@
      "problem_md": "Give the letter from the diagram that represents a noble gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "T",
+     "solution_md": "**Answer: T.**\n\nNoble gases are the Group 0 elements — the far right column of the Periodic Table. From the diagram, T sits in that Group 0 position, so T is the noble gas.",
      "mark_points": [
       {
        "id": "2019-06-2-a-MP1",
@@ -277,6 +365,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "T",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -286,7 +396,7 @@
      "problem_md": "Elements L and M are in the same group. State why they have similar chemical reactions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "they have the same number of electrons in their ACCEPT they have the\nouter shell same number of\nvalence electrons/\nOR they have one valence\nthey have one electron in the outer shell electron\nACCEPT outer energy\nlevel\nALLOW they need to\nlose 1 electron from\nthe outer shell/ to gain\na full outer shell",
+     "solution_md": "**Answer: they have the same number of electrons in their outer shell.**\n\nElements in the same group of the Periodic Table have the same number of electrons in their outermost shell (the same number of valence electrons). It is these outer electrons that take part in chemical reactions, so atoms with the same outer-shell arrangement react in similar ways.",
      "mark_points": [
       {
        "id": "2019-06-2-b-MP1",
@@ -305,6 +415,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "they have the same number of electrons in their ACCEPT they have the\nouter shell same number of\nvalence electrons/\nOR they have one valence\nthey have one electron in the outer shell electron\nACCEPT outer energy\nlevel\nALLOW they need to\nlose 1 electron from\nthe outer shell/ to gain\na full outer shell",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -314,7 +446,7 @@
      "problem_md": "An atom of element Q has 31 protons. Use this information to explain how you can determine the number of protons in an atom of element R.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation linking the following two points:\nM1 33 ALLOW R has two\nmore protons than Q\nM2 because the atomic number of R is two ACCEPT for each\nmore (than Q) successive element (in\nthe period) there is\nOR because R is two places to the right / two one more (proton)\nplaces further on/along (in the period) /the atomic number\nincreases by one\nACCEPT they are in the\nsame period but Q is\nin group 3 and R is in\ngroup 5\nIGNORE reference to\nelectrons",
+     "solution_md": "**Answer: R has 33 protons — two more than Q.**\n\nQ and R are in the same period, with R immediately after Q. Moving one place to the right across a period adds exactly one proton to the nucleus (the atomic number increases by 1). So R's atomic number is 31 + 2 = 33, because the atomic number of R is two more (than Q). The number of protons identifies the element, and R's is determined by its position, not by its electrons or mass number.",
      "mark_points": [
       {
        "id": "2019-06-2-c-MP1",
@@ -339,6 +471,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation linking the following two points:\nM1 33 ALLOW R has two\nmore protons than Q\nM2 because the atomic number of R is two ACCEPT for each\nmore (than Q) successive element (in\nthe period) there is\nOR because R is two places to the right / two one more (proton)\nplaces further on/along (in the period) /the atomic number\nincreases by one\nACCEPT they are in the\nsame period but Q is\nin group 3 and R is in\ngroup 5\nIGNORE reference to\nelectrons",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:2-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -358,7 +512,7 @@
      "problem_md": "Give the formula of the ion that produces the red flame.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Li+ ALLOW Sr²⁺",
+     "solution_md": "**Answer: Li⁺ (a lithium ion).**\n\nA crimson-red flame is the characteristic flame test colour for lithium ions. (Sr²⁺ also gives a red flame, so it is accepted as well.) The flame colour arises because the ion's electrons are excited and emit light of a characteristic colour as they fall back.",
      "mark_points": [
       {
        "id": "2019-06-3-a-MP1",
@@ -377,6 +531,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Li+ ALLOW Sr²⁺",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:3-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -386,7 +562,7 @@
      "problem_md": "Name the cream precipitate.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "silver bromide / AgBr If correct name given\nignore incorrect\nformula",
+     "solution_md": "**Answer: silver bromide, AgBr.**\n\nA cream precipitate with silver nitrate is the positive test for bromide ions: Ag⁺(aq) + Br⁻(aq) → AgBr(s). The cream colour distinguishes it from silver chloride (white) and silver iodide (yellow).",
      "mark_points": [
       {
        "id": "2019-06-3-b-MP1",
@@ -405,6 +581,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "silver bromide / AgBr If correct name given\nignore incorrect\nformula",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:3-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -414,7 +612,7 @@
      "problem_md": "Identify the white solid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "lithium bromide / LiBr Mark CSQ on (a) and\n(b)\nIf both name and\nformula given both\nmust be correct",
+     "solution_md": "**Answer: lithium bromide, LiBr.**\n\nThe tests identify both ions: the red flame shows Li⁺ ions and the cream precipitate shows Br⁻ ions. Putting the two together, the white solid is lithium bromide. (Both the name and the formula must be right if you give both.)",
      "mark_points": [
       {
        "id": "2019-06-3-c-MP1",
@@ -434,6 +632,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "lithium bromide / LiBr Mark CSQ on (a) and\n(b)\nIf both name and\nformula given both\nmust be correct",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:3-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -443,7 +663,7 @@
      "problem_md": "State why the wire should be clean when used in the flame test.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Impurities/ other ions/ other substances could ALLOW\nalter/interfere with the colour of the flame /with impurities/other\nthe results of the test OWTTE ions/ other\nsubstances\ncontaminate the\nflame/the test /the\nwire /it",
+     "solution_md": "**Answer: impurities (other ions) could alter the flame colour and interfere with the results.**\n\nIf the wire carries leftover ions from a previous sample or from dirt, those ions give their own flame colours. The colour you see would then be a mixture, so you could not tell which metal ion you are testing — the results of the test would be unreliable.",
      "mark_points": [
       {
        "id": "2019-06-3-d-i-MP1",
@@ -462,6 +682,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Impurities/ other ions/ other substances could ALLOW\nalter/interfere with the colour of the flame /with impurities/other\nthe results of the test OWTTE ions/ other\nsubstances\ncontaminate the\nflame/the test /the\nwire /it",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:3-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -472,7 +714,7 @@
      "choices": [],
      "answer_key_source": "ms-link-overrides-ledger",
      "answer_status": "linked",
-     "solution_md": "Property\ngood conductor of electricity\nhigh density\nhigh melting point ✓\nunreactive ✓",
+     "solution_md": "**Answer: tick \"high melting point\" and \"unreactive\".**\n\nA metal wire in a flame test must survive the hot flame without melting — hence a **high melting point** — and it must not give its own flame colour or react, which would mask the sample — hence **unreactive**. Good conductor and high density are useful properties of metals generally, but they are not needed for this test (this is exactly the printed MS table with ticks on those two properties).",
      "mark_points": [
       {
        "id": "2019-06-3-d-ii-MP1",
@@ -503,6 +745,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Property\ngood conductor of electricity\nhigh density\nhigh melting point ✓\nunreactive ✓",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:3-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -526,7 +790,7 @@
      "problem_md": "Explain two mistakes the student made when setting up his experiment. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Explanations that link together the following two\npairs of points:\nM1 baseline has been drawn in ink ACCEPT not drawn in\npencil\nM2 and therefore it will interfere with ACCEPT will produce\n/contaminate the results other colours/will\nmove up the\npaper/will get mixed\nup with the ink\nsamples\nALLOW pencil will\nnot interfere with the\nresults/ pencil will\nnot dissolve\nM3 the water level is above the ink spots ACCEPT too\nhigh/above the\nbaseline\nACCEPT the spots\nare under water\nM4 and therefore the inks will mix with the ACCEPT the inks will\nwater dissolve in the water\n/ the inks will wash\noff the paper",
+     "solution_md": "**Answer: the two mistakes are (1) the baseline was drawn in ink, and (2) the water level was above the ink spots.**\n\n*Mistake 1:* the baseline has been drawn in **ink** rather than pencil. Ink is a mixture of dyes that dissolves in the solvent and moves up the paper, so it will interfere with the results — the dye spots mix with the baseline and contaminate them. Pencil is insoluble, so a pencil baseline stays put.\n\n*Mistake 2:* the water level is **above** the ink spots (baseline). The dyes would simply dissolve into the water at the bottom instead of travelling up the paper, so the inks mix with the water rather than separating — no chromatogram results.",
      "mark_points": [
       {
        "id": "2019-06-4-a-MP1",
@@ -576,6 +840,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Explanations that link together the following two\npairs of points:\nM1 baseline has been drawn in ink ACCEPT not drawn in\npencil\nM2 and therefore it will interfere with ACCEPT will produce\n/contaminate the results other colours/will\nmove up the\npaper/will get mixed\nup with the ink\nsamples\nALLOW pencil will\nnot interfere with the\nresults/ pencil will\nnot dissolve\nM3 the water level is above the ink spots ACCEPT too\nhigh/above the\nbaseline\nACCEPT the spots\nare under water\nM4 and therefore the inks will mix with the ACCEPT the inks will\nwater dissolve in the water\n/ the inks will wash\noff the paper",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -585,7 +871,7 @@
      "problem_md": "State how many colours ink D contains.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3",
+     "solution_md": "**Answer: 3 colours.**\n\nOn the finished chromatogram, ink D has produced three separate spots above its baseline position — three spots means three different dyes, each with a different solubility in the solvent.",
      "mark_points": [
       {
        "id": "2019-06-4-b-i-MP1",
@@ -618,6 +904,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "3",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -627,7 +935,7 @@
      "problem_md": "State which of the inks tested could be mixed together to make ink D.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A AND B",
+     "solution_md": "**Answer: A AND B.**\n\nInk D's chromatogram shows three separate spots. Comparing the heights of those spots with the single spots produced by the pure inks, the dyes in **A and B together** reproduce all three of D's spots — so mixing inks A and B makes ink D.",
      "mark_points": [
       {
        "id": "2019-06-4-b-ii-MP1",
@@ -646,6 +954,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A AND B",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -655,7 +985,7 @@
      "problem_md": "Explain which of the inks tested is insoluble in water.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following\ntwo points:\nM1 C\nM2 because the spot/ink did not move (up) ACCEPT did not\nspread/stayed on the\nbaseline\nM2 DEP on M1",
+     "solution_md": "**Answer: C — because its spot did not move up the paper.**\n\nAn insoluble dye has nothing to carry it: it does not dissolve in the moving solvent, so its spot stays on the baseline. On the chromatogram, C's dye has not travelled up from the pencil line, which is exactly the signature of an ink insoluble in water.",
      "mark_points": [
       {
        "id": "2019-06-4-b-iii-MP1",
@@ -680,6 +1010,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following\ntwo points:\nM1 C\nM2 because the spot/ink did not move (up) ACCEPT did not\nspread/stayed on the\nbaseline\nM2 DEP on M1",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:4-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -724,7 +1076,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "C (it has a low density)\nA is not correct as the colour of the gas is\nirrelevant\nB is not correct as the solubility of the gas is\nirrelevant\nD is not correct as the smell of the gas is irrelevant",
+     "solution_md": "**Answer: C — it has a low density.**\n\nAn airship floats because the gas inside is less dense than air, giving lift. Colour (A) and solubility (B) are irrelevant, and hydrogen does not conduct electricity (D). The key usable property of hydrogen for an airship is its very low density.",
      "mark_points": [
       {
        "id": "2019-06-5-a-MP1",
@@ -741,6 +1093,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C (it has a low density)\nA is not correct as the colour of the gas is\nirrelevant\nB is not correct as the solubility of the gas is\nirrelevant\nD is not correct as the smell of the gas is irrelevant",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:5-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -750,7 +1124,7 @@
      "problem_md": "Explain why helium is now used in airships instead of hydrogen.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 helium is inert / helium does not react (with ALLOW helium is\nair/oxygen) unreactive\nALLOW helium is not\nflammable/ not\nexplosive\nM2 hydrogen is flammable/explosive (in\nair/oxygen)",
+     "solution_md": "**Answer: helium is inert (unreactive), hydrogen is flammable/explosive.**\n\n*M1:* helium is a noble gas — it is inert and does not react with the air/oxygen around the airship, so it cannot catch fire (it is not flammable or explosive).\n\n*M2:* hydrogen, by contrast, is flammable — it reacts explosively with oxygen in the air. That is why hydrogen airships were abandoned for helium, even though both gases are less dense than air.",
      "mark_points": [
       {
        "id": "2019-06-5-b-MP1",
@@ -775,6 +1149,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 helium is inert / helium does not react (with ALLOW helium is\nair/oxygen) unreactive\nALLOW helium is not\nflammable/ not\nexplosive\nM2 hydrogen is flammable/explosive (in\nair/oxygen)",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:5-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -784,7 +1180,7 @@
      "problem_md": "Give a chemical equation for this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "N₂ + 3H₂ → 2NH₃ ACCEPT reversible\narrow\nIGNORE Fe if added\nto both sides of the\nequation",
+     "solution_md": "**Answer: N₂ + 3H₂ → 2NH₃.**\n\nBalance the equation one element at a time: nitrogen appears as N₂ on the left and in NH₃ on the right; put a 2 in front of NH₃ to balance N (2 N each side), then a 3 in front of H₂ to supply the 6 H atoms that 2NH₃ needs. Check: 2 N and 6 H on each side. A reversible arrow is also accepted, and a catalyst symbol over the arrow is ignored.",
      "mark_points": [
       {
        "id": "2019-06-5-c-i-MP1",
@@ -803,6 +1199,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "N₂ + 3H₂ → 2NH₃ ACCEPT reversible\narrow\nIGNORE Fe if added\nto both sides of the\nequation",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -812,7 +1230,7 @@
      "problem_md": "State why a catalyst is used in this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "to increase the rate of reaction / to speed up the ALLOW to lower the\nreaction / to produce a reaction pathway that has activation energy / to\na lower activation energy make it easier to\nbreak the (covalent)\nbonds (in the\nmolecules)",
+     "solution_md": "**Answer: to increase the rate of reaction (speed the reaction up).**\n\nThe catalyst provides an alternative reaction pathway with a lower activation energy, so more collisions succeed per second and the ammonia is made faster. Note the marks are for the rate — a catalyst never changes the position of equilibrium or the yield; it only makes equilibrium be reached more quickly.",
      "mark_points": [
       {
        "id": "2019-06-5-c-ii-MP1",
@@ -831,6 +1249,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "to increase the rate of reaction / to speed up the ALLOW to lower the\nreaction / to produce a reaction pathway that has activation energy / to\na lower activation energy make it easier to\nbreak the (covalent)\nbonds (in the\nmolecules)",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -875,7 +1315,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B (Z X Y W)\nA is not correct as Z is the most reactive metal\nC is not correct as Z is the most reactive metal\nD is not correct as X is more reactive than Y",
+     "solution_md": "**Answer: B (most reactive → least reactive: Z, X, Y, W).**\n\nReading the table: Z reacts violently with acid and quickly with water — the most vigorous reactions — so Z is most reactive. X reacts slowly with water but quickly with acid, Y reacts with acid but not water, and W shows no reaction with either. That puts the order Z > X > Y > W, which is option B. A puts W first, which cannot be right because W is the least reactive; C and D both place Z (or X) in the wrong position because they miss that water is the harder reaction to achieve — reactivity is judged by how vigorously the metals react with *both* reagents.",
      "mark_points": [
       {
        "id": "2019-06-6-a-MP1",
@@ -909,6 +1349,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B (Z X Y W)\nA is not correct as Z is the most reactive metal\nC is not correct as Z is the most reactive metal\nD is not correct as X is more reactive than Y",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:6-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -918,7 +1380,7 @@
      "problem_md": "State which metal, W, X, Y or Z, could be copper.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "W",
+     "solution_md": "**Answer: W.**\n\nCopper does not react with dilute sulfuric acid or with water — in the table, W is the only metal with no reaction in either. So W could be copper (a metal below hydrogen in the reactivity series).",
      "mark_points": [
       {
        "id": "2019-06-6-b-i-MP1",
@@ -938,6 +1400,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "W",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:6-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -947,7 +1431,7 @@
      "problem_md": "State which metal, W, X, Y or Z, could be magnesium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "X",
+     "solution_md": "**Answer: X.**\n\nMagnesium reacts slowly with cold water and vigorously with dilute acids. In the table, X reacts very slowly with water and reacts quickly with dilute sulfuric acid — matching magnesium's known behaviour (it sits high in the reactivity series but below the metals that react violently with cold water).",
      "mark_points": [
       {
        "id": "2019-06-6-b-ii-MP1",
@@ -967,6 +1451,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "X",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:6-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -976,7 +1482,7 @@
      "problem_md": "A displacement reaction can also be used to decide the order of reactivity of two metals. State two observations made when an excess of magnesium powder is added to an aqueous solution of copper(II) sulfate. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 brown/pink/pink-brown solid forms ALLOW red-brown\n/orange-brown\nIGNORE red or\norange alone\nALLOW precipitate\nfor solid\nM2 solution turns colourless ALLOW solution\nbecomes paler\nIGNORE clear\nIGNORE incorrect\ninitial colour of\nsolution\nIGNORE references\nto magnesium\ndisappearing\nIGNORE references\nto heat",
+     "solution_md": "**Answer: a brown solid forms and the solution turns colourless.**\n\nMagnesium is more reactive than copper, so it displaces copper from copper(II) sulfate: Mg + CuSO₄ → MgSO₄ + Cu.\n\n*Observation 1:* a brown/pink-brown solid forms — this is the copper metal displaced from the solution (a precipitate).\n\n*Observation 2:* the blue solution turns colourless — the blue Cu²⁺ ions are removed from solution as copper metal, leaving colourless magnesium sulfate.",
      "mark_points": [
       {
        "id": "2019-06-6-c-MP1",
@@ -1000,6 +1506,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 brown/pink/pink-brown solid forms ALLOW red-brown\n/orange-brown\nIGNORE red or\norange alone\nALLOW precipitate\nfor solid\nM2 solution turns colourless ALLOW solution\nbecomes paler\nIGNORE clear\nIGNORE incorrect\ninitial colour of\nsolution\nIGNORE references\nto magnesium\ndisappearing\nIGNORE references\nto heat",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:6-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1019,7 +1547,7 @@
      "problem_md": "Explain why silicon dioxide has a high melting point.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following two\npoints:\nM1 (silicon dioxide has) many/strong (covalent) ACCEPT strong\nbonds (electrostatic) forces\nof attraction between\nthe nuclei of atoms\nand the bonding\nelectrons\nM2 (therefore) a large amount of (heat/thermal) IGNORE more\nenergy is required to break the bonds/ overcome energy\nthe forces\nAny mention of\nintermolecular\nforces/forces\nbetween molecules\nor ions/ionic bonding\n/metallic bonding\nscores 0 out of 2",
+     "solution_md": "**Answer: silicon dioxide has many strong covalent bonds, so a large amount of energy is needed to break them.**\n\n*M1:* silicon dioxide is a giant covalent structure — every silicon atom is joined to oxygen atoms by strong covalent bonds throughout the whole lattice (a network of many strong bonds).\n\n*M2:* melting requires breaking (overcoming) these bonds, and because there are so many of them and they are strong, a large amount of heat energy is required — hence the very high melting point.",
      "mark_points": [
       {
        "id": "2019-06-7-a-MP1",
@@ -1058,6 +1586,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following two\npoints:\nM1 (silicon dioxide has) many/strong (covalent) ACCEPT strong\nbonds (electrostatic) forces\nof attraction between\nthe nuclei of atoms\nand the bonding\nelectrons\nM2 (therefore) a large amount of (heat/thermal) IGNORE more\nenergy is required to break the bonds/ overcome energy\nthe forces\nAny mention of\nintermolecular\nforces/forces\nbetween molecules\nor ions/ionic bonding\n/metallic bonding\nscores 0 out of 2",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:7-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1067,7 +1617,7 @@
      "problem_md": "Explain why graphite conducts electricity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following two\npoints:\nM1 (graphite has) delocalised electron(s) IGNORE sea of\nelectrons\nIGNORE free\nelectrons\nM2 that are able to flow (through the structure) ACCEPT are able to\nmove / are mobile\nIGNORE references\nto carrying charge/\ncurrent\nM2 dep on mention\nof electrons\nAny mention of ions\nin graphite scores 0\nout of 2",
+     "solution_md": "**Answer: graphite has delocalised electrons that can flow.**\n\n*M1:* each carbon atom in graphite is bonded to only three others, so one outer electron per atom is delocalised — free to move along the layers (a \"sea\" of delocalised electrons).\n\n*M2:* these charged, mobile electrons can flow through the structure when a voltage is applied, carrying the current — that is why graphite conducts electricity (unlike diamond, where all four outer electrons are locked in bonds).",
      "mark_points": [
       {
        "id": "2019-06-7-b-MP1",
@@ -1091,6 +1641,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following two\npoints:\nM1 (graphite has) delocalised electron(s) IGNORE sea of\nelectrons\nIGNORE free\nelectrons\nM2 that are able to flow (through the structure) ACCEPT are able to\nmove / are mobile\nIGNORE references\nto carrying charge/\ncurrent\nM2 dep on mention\nof electrons\nAny mention of ions\nin graphite scores 0\nout of 2",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:7-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1100,7 +1672,7 @@
      "problem_md": "State why diamond is hard but graphite is soft.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (diamond is hard because) it has a 3D ALLOW 3D/ rigid/\nlattice/rigid lattice /tetrahedral lattice /every carbon tetrahedral structure\nis bonded to four other carbons\nREJECT mention of\nintermolecular forces\nin diamond\nM2 (graphite is soft because) the layers can slide IGNORE mention of\nover one another intermolecular forces\nbetween layers in\ngraphite",
+     "solution_md": "**Answer: diamond has a rigid 3D tetrahedral lattice; graphite's layers can slide.**\n\n*Diamond is hard:* every carbon atom is covalently bonded to four others in a giant 3D tetrahedral lattice — a rigid network of strong bonds in all directions that resists scratching.\n\n*Graphite is soft:* each atom bonds to only three others, forming layers. The layers are held together by weak forces, so they can slide over each other easily (which is why graphite marks paper).",
      "mark_points": [
       {
        "id": "2019-06-7-c-MP1",
@@ -1124,6 +1696,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (diamond is hard because) it has a 3D ALLOW 3D/ rigid/\nlattice/rigid lattice /tetrahedral lattice /every carbon tetrahedral structure\nis bonded to four other carbons\nREJECT mention of\nintermolecular forces\nin diamond\nM2 (graphite is soft because) the layers can slide IGNORE mention of\nover one another intermolecular forces\nbetween layers in\ngraphite",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:7-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1143,7 +1737,7 @@
      "problem_md": "The first stage is to convert ethene into 1,2-dichloroethane, C₂H₄Cl₂ Ethene is reacted with hydrogen chloride and oxygen. Complete the chemical equation for this reaction C₂H₄ + HCl + O₂ → C₂H₄Cl₂ + H₂O",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2 C₂H₄ + 4 HCl + (1) O₂ → 2C₂H₄Cl₂ + 2H₂O ACCEPT multiples and\nfractions",
+     "solution_md": "**Answer: 2C₂H₄ + 4HCl + O₂ → 2C₂H₄Cl₂ + 2H₂O (multiples and fractions accepted).**\n\nBalance one element at a time on the skeleton C₂H₄ + HCl + O₂ → C₂H₄Cl₂ + H₂O:\n\n- *Chlorine:* C₂H₄Cl₂ carries 2 Cl, so HCl needs a 2.\n- *Hydrogen:* left = 4 (from C₂H₄) + 2 (from 2HCl) = 6; right = 4 (in C₂H₄Cl₂) + 2c, so c = 1 H₂O.\n- *Oxygen:* 1 O on the right needs half an O₂, so ½ O₂.\n\nThat gives C₂H₄ + 2HCl + ½O₂ → C₂H₄Cl₂ + H₂O; doubling every coefficient clears the fraction: **2C₂H₄ + 4HCl + O₂ → 2C₂H₄Cl₂ + 2H₂O**.",
      "mark_points": [
       {
        "id": "2019-06-8-a-MP1",
@@ -1162,6 +1756,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2 C₂H₄ + 4 HCl + (1) O₂ → 2C₂H₄Cl₂ + 2H₂O ACCEPT multiples and\nfractions",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:8-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1171,7 +1787,7 @@
      "problem_md": "In the second stage, 1,2-dichloroethane is converted into chloroethene. C₂H₄Cl₂ → C₂H₃Cl + HCl This is a thermal decomposition reaction. State what is meant by the term thermal decomposition.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "breaking down by heating OWTTE",
+     "solution_md": "**Answer: breaking down (decomposing) by heating.**\n\n\"Thermal\" tells you the energy source is heat and \"decomposition\" tells you one substance breaks into simpler ones. So thermal decomposition is breaking a compound down into simpler substances by heating it — here C₂H₄Cl₂ splits into C₂H₃Cl and HCl when heated.",
      "mark_points": [
       {
        "id": "2019-06-8-b-MP1",
@@ -1190,6 +1806,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "breaking down by heating OWTTE",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:8-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1199,7 +1837,7 @@
      "problem_md": "State why chloroethene is described as an unsaturated compound.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(it) contains a (carbon to carbon) double bond",
+     "solution_md": "**Answer: it contains a carbon-to-carbon double bond.**\n\n\"Unsaturated\" means the molecule has at least one C=C double bond. Chloroethene, CH₂=CHCl, has exactly that — its two carbons are joined by a double bond.",
      "mark_points": [
       {
        "id": "2019-06-8-c-i-MP1",
@@ -1232,6 +1870,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(it) contains a (carbon to carbon) double bond",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:8-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1241,7 +1901,7 @@
      "problem_md": "Describe a test to show that chloroethene is unsaturated.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 add bromine water/solution ACCEPT Br₂(aq) as\nlong as the state\nsymbol is present\nM2 (bromine water/solution) is decolourised/ IGNORE clear\nturns (from orange to) colourless\nREJECT discoloured\nIf initial colour of\nbromine water given it\nmust be correct-\nALLOW any\ncombination of\norange/yellow/brown\nM2 dep on M1 or near\nmiss\nALLOW\nM1 add acidified\npotassium\nmanganate(VII)\nM2 potassium\nmanganate(VII) is\ndecolourised/turns\n(from purple) to\ncolourless\nREJECT any other\ninitial colour",
+     "solution_md": "**Answer: add bromine water — it is decolourised.**\n\n*M1:* add bromine water (Br₂(aq)) to the chloroethene.\n\n*M2:* the orange bromine water is **decolourised** (turns colourless). The C=C double bond opens up and reacts with the bromine in an addition reaction, consuming the bromine that gives bromine water its colour. A saturated compound would leave the colour unchanged.",
      "mark_points": [
       {
        "id": "2019-06-8-c-ii-MP1",
@@ -1265,6 +1925,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 add bromine water/solution ACCEPT Br₂(aq) as\nlong as the state\nsymbol is present\nM2 (bromine water/solution) is decolourised/ IGNORE clear\nturns (from orange to) colourless\nREJECT discoloured\nIf initial colour of\nbromine water given it\nmust be correct-\nALLOW any\ncombination of\norange/yellow/brown\nM2 dep on M1 or near\nmiss\nALLOW\nM1 add acidified\npotassium\nmanganate(VII)\nM2 potassium\nmanganate(VII) is\ndecolourised/turns\n(from purple) to\ncolourless\nREJECT any other\ninitial colour",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:8-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1274,7 +1956,7 @@
      "problem_md": "Name the polymer formed from chloroethene.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "poly(chloroethene) /polychloroethene ACCEPT polyvinyl\nchloride\nALLOW PVC",
+     "solution_md": "**Answer: poly(chloroethene) — PVC (polyvinyl chloride / polychloroethene).**\n\nThe chloroethene monomers add onto each other in an addition-polymerisation reaction; the polymer is named by prefixing \"poly\" to the monomer's name in brackets: poly(chloroethene), commonly known as PVC.",
      "mark_points": [
       {
        "id": "2019-06-8-d-MP1",
@@ -1293,6 +1975,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "poly(chloroethene) /polychloroethene ACCEPT polyvinyl\nchloride\nALLOW PVC",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:8-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1316,7 +2020,7 @@
      "problem_md": "Show, by calculation, that the empirical formula of this compound is CBrF₃",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 C 8.05 ÷ 12 OR 0.671\nand Br 53.69 ÷ 80 OR 0.671\nand F 38.26 ÷ 19 OR 2.01\nM2 divide all numbers by 0.671 ALLOW ECF from M1\n(to obtain ratio 1 : 1 : 3)\nIf division by atomic numbers\nor numerators and\ndenominators reversed 0\nmarks\nAlternative method\nM1 Mr (of CBrF₃) = 149\nM2 12 x 100 = 8.05 (%)\n149\nand 80 x 100 = 53.69 (%)\n149\nand 57 x 100 = 38.26 (%)\n149",
+     "solution_md": "**Answer: worked through the moles — the ratio comes out 1 : 1 : 3, i.e. CBrF₃.**\n\nDivide each percentage by the relative atomic mass:\n\n- C: 8.05 ÷ 12 = 0.671\n- Br: 53.69 ÷ 80 = 0.671\n- F: 38.26 ÷ 19 = 2.01\n\nDivide all three by the smallest (0.671): C 1, Br 1, F 3 → the empirical formula is **CBrF₃**, as required.",
      "mark_points": [
       {
        "id": "2019-06-9-a-MP1",
@@ -1340,6 +2044,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 C 8.05 ÷ 12 OR 0.671\nand Br 53.69 ÷ 80 OR 0.671\nand F 38.26 ÷ 19 OR 2.01\nM2 divide all numbers by 0.671 ALLOW ECF from M1\n(to obtain ratio 1 : 1 : 3)\nIf division by atomic numbers\nor numerators and\ndenominators reversed 0\nmarks\nAlternative method\nM1 Mr (of CBrF₃) = 149\nM2 12 x 100 = 8.05 (%)\n149\nand 80 x 100 = 53.69 (%)\n149\nand 57 x 100 = 38.26 (%)\n149",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:9-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1349,7 +2075,7 @@
      "problem_md": "The diagram shows the displayed formula of a molecule of Halon 1301. F Br C F F Draw a dot-and-cross diagram to show all the outer electrons in this molecule.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ACCEPT any combination of\ndots and crosses\nM1 all four bonding pairs correct\nM2 rest of electrons correct IGNORE inner shell electrons\neven if incorrect\nM2 DEP on M1",
+     "solution_md": "**Answer: carbon bonds to Br and 3 F atoms — four bonding pairs, full outer shells.**\n\nDraw the carbon atom in the centre with four bonding pairs (one to each of the Br and the three F atoms) — each pair is one dot from carbon and one cross from the other atom. Then complete the outer shells: Br needs three more lone pairs, and each F needs three lone pairs. Carbon shares all four of its outer electrons; the inner shells are not needed (and are ignored in the marking).",
      "mark_points": [
       {
        "id": "2019-06-9-b-MP1",
@@ -1385,6 +2111,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ACCEPT any combination of\ndots and crosses\nM1 all four bonding pairs correct\nM2 rest of electrons correct IGNORE inner shell electrons\neven if incorrect\nM2 DEP on M1",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:9-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1394,7 +2142,7 @@
      "problem_md": "The boiling point of Halon 1301 is −58 °C. Explain why Halon 1301 has a low boiling point.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following\ntwo points:\nM1 the intermolecular forces (of attraction) are ACCEPT London\nweak forces/dispersion\nforces/dipole-dipole\nforces\nALLOW\nintermolecular bonds\nM2 therefore little energy is required to ALLOW little energy is\novercome the forces required to separate\nthe molecules\nALLOW little energy is\nrequired to break the\nbonds as long as it is\nclear that the bonds\nare between\nmolecules\nIGNORE less energy\nAny mention of\ncovalent bonds/ionic\nbonds/metallic bonds\nbreaking scores 0 out\nof 2",
+     "solution_md": "**Answer: its intermolecular forces are weak, so little energy is needed to separate the molecules.**\n\n*M1:* although the C–Br and C–F covalent bonds inside the molecule are strong, the forces *between* one Halon-1301 molecule and the next are weak intermolecular forces (of attraction).\n\n*M2:* boiling only separates molecules — it does not break covalent bonds — so only a little energy is needed to overcome these weak forces. That is why the substance boils at just −58 °C.",
      "mark_points": [
       {
        "id": "2019-06-9-c-MP1",
@@ -1418,6 +2166,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following\ntwo points:\nM1 the intermolecular forces (of attraction) are ACCEPT London\nweak forces/dispersion\nforces/dipole-dipole\nforces\nALLOW\nintermolecular bonds\nM2 therefore little energy is required to ALLOW little energy is\novercome the forces required to separate\nthe molecules\nALLOW little energy is\nrequired to break the\nbonds as long as it is\nclear that the bonds\nare between\nmolecules\nIGNORE less energy\nAny mention of\ncovalent bonds/ionic\nbonds/metallic bonds\nbreaking scores 0 out\nof 2",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:9-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1437,7 +2207,7 @@
      "problem_md": "State what is meant by the term isomers.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (compounds/molecules) with the same ACCEPT same number\nmolecular formula and same type of\natoms\nREJECT elements for\ncompounds/molecules\nonce only\nM2 but with different structural/displayed ACCEPT different\nformula structures\nACCEPT atoms\narranged differently\nREJECT contradicting\nstatements, e.g. same\ndisplayed formula but\ndifferent structures\nscores 0 out of 2",
+     "solution_md": "**Answer: isomers are compounds with the same molecular formula but different structural (displayed) formulae.**\n\nBoth marks are needed: *M1* — the same molecular formula (same number and type of atoms), *and* *M2* — a different arrangement of those atoms, i.e. different structural or displayed formulae. \"Elements\" instead of compounds is rejected.",
      "mark_points": [
       {
        "id": "2019-06-10-a-i-MP1",
@@ -1476,6 +2246,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (compounds/molecules) with the same ACCEPT same number\nmolecular formula and same type of\natoms\nREJECT elements for\ncompounds/molecules\nonce only\nM2 but with different structural/displayed ACCEPT different\nformula structures\nACCEPT atoms\narranged differently\nREJECT contradicting\nstatements, e.g. same\ndisplayed formula but\ndifferent structures\nscores 0 out of 2",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:10-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1485,7 +2277,7 @@
      "problem_md": "Draw the displayed formula for another isomer of C₅H₁₂",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "OR\nM1 correct carbon skeleton\nM2 all hydrogen atoms and all bonds shown\nM2 dep on M1",
+     "solution_md": "**Answer: any straight-chain or branched C₅H₁₂ that differs from the one shown.**\n\nC₅H₁₂ has three isomers: pentane, 2-methylbutane and 2,2-dimethylpropane. Draw the displayed formula showing **every** atom and bond for one you have not been shown — *M1* is a correct carbon skeleton with the right branching, *M2* is all the hydrogens and all the bonds shown (M2 depends on M1).",
      "mark_points": [
       {
        "id": "2019-06-10-a-ii-MP1",
@@ -1510,6 +2302,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "OR\nM1 correct carbon skeleton\nM2 all hydrogen atoms and all bonds shown\nM2 dep on M1",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:10-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1519,7 +2333,7 @@
      "problem_md": "Complete the equation for this reaction. C₅H₁₂ + Br₂ → +",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(C₅H₁₂ + Br₂) → C₅H₁₁Br + HBr deduct 1 mark if cases\nor subscripts incorrect\nACCEPT multiple\nM1 correct formula of organic product substitutions of\nbromine\nC₅H₁₀Br₂ + H₂ scores\nM2 HBr as a product and correctly balanced M1",
+     "solution_md": "**Answer: C₅H₁₂ + Br₂ → C₅H₁₁Br + HBr.**\n\nIn a substitution reaction one H of the pentane is swapped for a Br, so the organic product is **C₅H₁₁Br** (M1 — the correct formula of the organic product), and the displaced hydrogen joins the second bromine atom as **HBr** (M2). Check the balance: C 5 = 5, H 12 = 11 + 1, Br 2 = 1 + 1. Deduct a mark for incorrect cases or subscripts.",
      "mark_points": [
       {
        "id": "2019-06-10-b-i-MP1",
@@ -1543,6 +2357,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(C₅H₁₂ + Br₂) → C₅H₁₁Br + HBr deduct 1 mark if cases\nor subscripts incorrect\nACCEPT multiple\nM1 correct formula of organic product substitutions of\nbromine\nC₅H₁₀Br₂ + H₂ scores\nM2 HBr as a product and correctly balanced M1",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:10-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1552,7 +2388,7 @@
      "problem_md": "Give the name of this type of reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution",
+     "solution_md": "**Answer: substitution.**\n\nA bromine atom has replaced (substituted for) a hydrogen atom of the alkane — that is the defining feature of a substitution reaction.",
      "mark_points": [
       {
        "id": "2019-06-10-b-ii-MP1",
@@ -1572,6 +2408,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:10-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1598,7 +2456,7 @@
      "problem_md": "Calculate the mass of oxygen required to react with 32 g of methane. [Mr of methane = 16] mass of oxygen = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• calculate moles of methane\n• calculate mass of oxygen\nExample calculation\nM1 n[CH₄] = 32 ÷ 16 OR 2 (mol)\nM2 mass of O₂ = 128 (g)\nOR answer to M1 x 2 x 32\nOR\nM1 16 g (of methane) require 64 g (of oxygen)\nM2 32 g require 128 (g) correct answer\nscores 2",
+     "solution_md": "**Answer: 128 g of oxygen.**\n\n*Step 1 — moles of methane:* n(CH₄) = 32 ÷ 16 = 2 mol.\n\n*Step 2 — moles of oxygen:* from CH₄ + 2O₂ → CO₂ + 2H₂O, each mole of methane needs 2 moles of oxygen, so n(O₂) = 2 × 2 = 4 mol.\n\n*Step 3 — mass of oxygen:* mass = moles × Mr = 4 × 32 = 128 g.",
      "mark_points": [
       {
        "id": "2019-06-11-a-MP1",
@@ -1617,6 +2475,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• calculate moles of methane\n• calculate mass of oxygen\nExample calculation\nM1 n[CH₄] = 32 ÷ 16 OR 2 (mol)\nM2 mass of O₂ = 128 (g)\nOR answer to M1 x 2 x 32\nOR\nM1 16 g (of methane) require 64 g (of oxygen)\nM2 32 g require 128 (g) correct answer\nscores 2",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:11-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1626,7 +2506,7 @@
      "problem_md": "Explain why water collects in the U-tube.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following two\npoints:\nM1 the water vapour/steam condenses\nM2 because it is cooled (by the mixture of ice and ACCEPT because\nwater) (mixture of ice and\nwater) is at a low\ntemperature/ is\ncold\nALLOW (the\nmixture of ice and\nwater) is below the\nboiling point of\nwater/below 100 oC",
+     "solution_md": "**Answer: the steam cools and condenses in the U-tube.**\n\n*M1:* the water vapour (steam) produced in the reaction condenses — it turns from gas to liquid.\n\n*M2:* because the U-tube is cooled by the surrounding mixture of ice and water, which is at 0 °C. Hot vapour entering the cold tube loses energy, so it condenses and collects as liquid water.",
      "mark_points": [
       {
        "id": "2019-06-11-b-i-MP1",
@@ -1665,6 +2545,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following two\npoints:\nM1 the water vapour/steam condenses\nM2 because it is cooled (by the mixture of ice and ACCEPT because\nwater) (mixture of ice and\nwater) is at a low\ntemperature/ is\ncold\nALLOW (the\nmixture of ice and\nwater) is below the\nboiling point of\nwater/below 100 oC",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:11-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1674,7 +2576,7 @@
      "problem_md": "Describe how anhydrous copper(II) sulfate is used to test for water.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that links together the following two\npoints:\nM1 white (anhydrous copper(II) sulfate)\nM2 turns blue (in the presence of water)",
+     "solution_md": "**Answer: add the anhydrous copper(II) sulfate to the sample — white turns blue if water is present.**\n\n*M1:* anhydrous copper(II) sulfate is a white powder.\n\n*M2:* if water is present it turns **blue** (forming hydrated copper(II) sulfate). So you add it to the liquid/gas being tested and look for the white → blue colour change; that confirms water.",
      "mark_points": [
       {
        "id": "2019-06-11-b-ii-MP1",
@@ -1698,6 +2600,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that links together the following two\npoints:\nM1 white (anhydrous copper(II) sulfate)\nM2 turns blue (in the presence of water)",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:11-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1707,7 +2631,7 @@
      "problem_md": "Explain the change in appearance of the limewater.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following\nthree points:\nM1 the limewater turns milky ACCEPT cloudy\nALLOW white\nprecipitate forms\nM2 (because) carbon dioxide /CO₂ (is present)\nM3 (and) calcium carbonate/CaCO₃/ an insoluble A word or chemical\nsubstance is formed equation scores\nM2 and M3",
+     "solution_md": "**Answer: the limewater turns milky because CO₂ makes insoluble calcium carbonate.**\n\n*M1:* the limewater turns milky (cloudy — a white precipitate forms).\n\n*M2:* because carbon dioxide (CO₂) from the combustion products is present — CO₂ is the gas that reacts with limewater.\n\n*M3:* and the cloudiness is calcium carbonate, CaCO₃ — an insoluble substance formed in the reaction: CO₂ + Ca(OH)₂ → CaCO₃ + H₂O.",
      "mark_points": [
       {
        "id": "2019-06-11-b-iii-MP1",
@@ -1736,6 +2660,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following\nthree points:\nM1 the limewater turns milky ACCEPT cloudy\nALLOW white\nprecipitate forms\nM2 (because) carbon dioxide /CO₂ (is present)\nM3 (and) calcium carbonate/CaCO₃/ an insoluble A word or chemical\nsubstance is formed equation scores\nM2 and M3",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:11-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1759,7 +2705,7 @@
      "problem_md": "Use the results of the experiment to explain what type of reaction is taking place when ammonium nitrate is added to water.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together\nM1 the reaction is endothermic REJECT exothermic for both\nmarks\nand either of the following points:\nM2 it takes in thermal energy/heat\n(from the surroundings)\nOR\nALLOW references to\nM3 as shown by the decrease in\ncooling\ntemperature (of the reaction mixture)\nNo M2 or M3 if the\nstatements contradict each\nother",
+     "solution_md": "**Answer: the reaction is endothermic — it takes in energy, because the temperature fell.**\n\n*M1:* the reaction is **endothermic** (the mark is lost if you write exothermic).\n\n*M2:* evidence from the results: the temperature of the solution **decreased** when the ammonium nitrate dissolved (20.0 °C → 14.2 °C). A fall in temperature means the mixture took in heat energy from its surroundings — the defining sign of an endothermic change.",
      "mark_points": [
       {
        "id": "2019-06-12-a-MP1",
@@ -1794,6 +2740,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together\nM1 the reaction is endothermic REJECT exothermic for both\nmarks\nand either of the following points:\nM2 it takes in thermal energy/heat\n(from the surroundings)\nOR\nALLOW references to\nM3 as shown by the decrease in\ncooling\ntemperature (of the reaction mixture)\nNo M2 or M3 if the\nstatements contradict each\nother",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:12-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1803,7 +2771,7 @@
      "problem_md": "Show that the heat energy change, Q, is about 2400 J. [mass of 1.00 cm³ of solution = 1.00 g] [for the solution, c = 4.18 J/g/ °C ] Q = J",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• calculation of temperature change\n• substitution into Q = mcΔT\n• evaluation\nExample calculation\nM1 14.2 – 20.0 = (-)5.8\nM2 Q = 100 × 4.18 × (‒)5.8\n100 x 4.18 x (20 – 14.2)\nscores M1 and M2\nM3 = (‒) 2420 (J)\nACCEPT any number of sig\nfigs greater than 2\nCalculator answer is 2424.4\nNegative sign not required\nIf answer in kJ unit must be\ngiven.\nUse of 108 can score M1\nand M3 (= 2618)\n2400 alone scores 0\nALLOW use of 4.2 for all 3",
+     "solution_md": "**Answer: Q ≈ 2400 J (calculation gives −2420 J).**\n\n*Step 1 — temperature change:* ΔT = 14.2 − 20.0 = −5.8 °C.\n\n*Step 2 — substitute into Q = mcΔT:* the solution's mass is 100 cm³ × 1.00 g/cm³ = 100 g, so\nQ = 100 × 4.18 × (−5.8) = −2420 J.\n\n*Step 3:* −2420 J is \"about 2400 J\", as the question asks. The negative sign shows the energy came *out of* the surroundings — consistent with the endothermic dissolution.",
      "mark_points": [
       {
        "id": "2019-06-12-b-MP1",
@@ -1832,6 +2800,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• calculation of temperature change\n• substitution into Q = mcΔT\n• evaluation\nExample calculation\nM1 14.2 – 20.0 = (-)5.8\nM2 Q = 100 × 4.18 × (‒)5.8\n100 x 4.18 x (20 – 14.2)\nscores M1 and M2\nM3 = (‒) 2420 (J)\nACCEPT any number of sig\nfigs greater than 2\nCalculator answer is 2424.4\nNegative sign not required\nIf answer in kJ unit must be\ngiven.\nUse of 108 can score M1\nand M3 (= 2618)\n2400 alone scores 0\nALLOW use of 4.2 for all 3",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:12-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1841,7 +2831,7 @@
      "problem_md": "Use your answer to part (b) to calculate the enthalpy change, ∆H, in kilojoules per mole of ammonium nitrate. [Mr of ammonium nitrate = 80.0] Include a sign in your answer. ∆H = kJ/mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• calculation of moles (n) of\nammonium nitrate\n• division of Q by n\n• conversion of J to kJ\n• answer given with + sign\nExample calculation\nM1 n[NH₄NO₃] = 8.00 ÷ 80 OR 0.1(00)\n(mol)\nM2 Q OR 2420 OR answer to b ACCEPT any number of sig\nn 0.1(00) answer to M1 figs in the numerator\nexcept 1\nM3 ΔH = (+) 24.2 (kJ/mol) ACCEPT any number of sig\nfigs except 1\nM4 positive sign included ALLOW ecf from M2\ncorrect answer with no\nworking and no sign or\nincorrect sign scores 3\ncorrect answer with no\nworking and correct sign\nscores 4",
+     "solution_md": "**Answer: ΔH = +24.2 kJ/mol.**\n\n*Step 1 — moles of ammonium nitrate:* n = 8.00 ÷ 80.0 = 0.100 mol.\n\n*Step 2 — energy per mole:* 2420 J ÷ 0.100 mol = 24200 J/mol = 24.2 kJ/mol (any number of significant figures accepted).\n\n*Step 3 — sign:* the mixture cooled, so the dissolving is endothermic and ΔH is **positive: ΔH = +24.2 kJ/mol**. (A correct answer with no working and no/incorrect sign scores 3 of the 4 marks.)",
      "mark_points": [
       {
        "id": "2019-06-12-c-MP1",
@@ -1875,6 +2865,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• calculation of moles (n) of\nammonium nitrate\n• division of Q by n\n• conversion of J to kJ\n• answer given with + sign\nExample calculation\nM1 n[NH₄NO₃] = 8.00 ÷ 80 OR 0.1(00)\n(mol)\nM2 Q OR 2420 OR answer to b ACCEPT any number of sig\nn 0.1(00) answer to M1 figs in the numerator\nexcept 1\nM3 ΔH = (+) 24.2 (kJ/mol) ACCEPT any number of sig\nfigs except 1\nM4 positive sign included ALLOW ecf from M2\ncorrect answer with no\nworking and no sign or\nincorrect sign scores 3\ncorrect answer with no\nworking and correct sign\nscores 4",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:12-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1894,7 +2906,7 @@
      "problem_md": "Plot the student’s results on the grid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "all points plotted\ncorrectly to + or\n– half a square",
+     "solution_md": "**Answer: plot each point exactly on its values — within half a small square.**\n\nEvery (time, volume) pair from the table must be plotted correctly to within ± half a square on the grid. A slip of more than half a square on either axis loses the mark, so count squares carefully from the origin.",
      "mark_points": [
       {
        "id": "2019-06-13-a-i-MP1",
@@ -1925,6 +2937,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "all points plotted\ncorrectly to + or\n– half a square",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:13-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1934,7 +2968,7 @@
      "problem_md": "Draw a curve of best fit. 100 Volume of hydrogen in cm³ 0 20 40 60 80 Time in s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "curve of best fit\ndrawn for points\nplotted",
+     "solution_md": "**Answer: draw a smooth curve of best fit through the plotted points.**\n\nThe curve should pass as close as possible to all the points (points evenly split above/below), start at the origin, rise steeply at first and then level off. It must be a single smooth curve — not dot-to-dot straight segments.",
      "mark_points": [
       {
        "id": "2019-06-13-a-ii-MP1",
@@ -1952,6 +2986,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "curve of best fit\ndrawn for points\nplotted",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:13-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1961,7 +3017,7 @@
      "problem_md": "The student repeats the experiment using ● 0.043 g of magnesium ribbon ● 50 cm³ of 2.00 mol/dm³ hydrochloric acid Draw, on the grid in part (a), the curve you would expect in this experiment. Label this curve Y.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 curve Y starting at origin and below original\ncurve\nM2 levelling off at 42 cm³ to + or – half a square",
+     "solution_md": "**Answer: curve Y starts at the origin below the original curve and levels off at 42 cm³.**\n\nThe magnesium is halved (0.086 g → 0.043 g), so only half as much hydrogen can form: the original curve levels off at 84 cm³, so curve Y must level off at **42 cm³** (± half a square). The acid is still in excess, so curve Y has the same initial gradient shape — starting at the origin — but sits below the original curve.",
      "mark_points": [
       {
        "id": "2019-06-13-b-i-MP1",
@@ -2000,6 +3056,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 curve Y starting at origin and below original\ncurve\nM2 levelling off at 42 cm³ to + or – half a square",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:13-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2009,7 +3087,7 @@
      "problem_md": "The student repeats the experiment again, using ● 0.086 g of magnesium ribbon ● 50 cm³ of 2.00 mol/dm³ hydrochloric acid ● a slightly higher temperature than the first experiment Draw, on the grid in part (a), the curve you would expect in this experiment. Label this curve Z.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 curve Z starting at origin and above original\ncurve\nM2 levelling off at 84 cm³ to + or – half a square\nACCEPT curves\nunlabelled\nIf curves labelled\nincorrectly then\ndeduct 1 mark",
+     "solution_md": "**Answer: curve Z starts at the origin above the original curve and still levels off at 84 cm³.**\n\nThe magnesium is back at 0.086 g — double part (b)(i)'s 0.043 g — but the acid was already in excess for the original 84 cm³, so the **same final volume — 84 cm³ (± half a square)**. The slightly higher temperature makes collisions more energetic and successful, so curve Z rises more steeply than the original (above it), starting at the origin, then flattens at the same plateau.",
      "mark_points": [
       {
        "id": "2019-06-13-b-ii-MP1",
@@ -2048,6 +3126,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 curve Z starting at origin and above original\ncurve\nM2 levelling off at 84 cm³ to + or – half a square\nACCEPT curves\nunlabelled\nIf curves labelled\nincorrectly then\ndeduct 1 mark",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:13-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2057,7 +3157,7 @@
      "problem_md": "The expected volume of gas produced in the first experiment is 86 cm³. Suggest why the volume collected is less than the expected volume.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any one from:\nM1 some gas escapes before the bung is IGNORE gas\nreplaced/ before the syringe is connected escapes\nunqualified\nM2 the magnesium is impure/ the magnesium IGNORE\nribbon has an oxide coating magnesium\ndidn’t fully react\n/reaction didn’t\ngo to completion\nALLOW some\ngas dissolves in\nthe\nsolution/acid/wa\nter",
+     "solution_md": "**Answer: any one — gas escapes before the bung is replaced; or the magnesium is impure.**\n\n*M1:* some hydrogen escapes before the bung is replaced (before the syringe is connected) — the first moments of bubbling are lost.\n\n*M2:* or the magnesium is impure — part of the 0.086 g is not magnesium, so less hydrogen forms than the theoretical 86 cm³.",
      "mark_points": [
       {
        "id": "2019-06-13-c-MP1",
@@ -2076,6 +3176,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any one from:\nM1 some gas escapes before the bung is IGNORE gas\nreplaced/ before the syringe is connected escapes\nunqualified\nM2 the magnesium is impure/ the magnesium IGNORE\nribbon has an oxide coating magnesium\ndidn’t fully react\n/reaction didn’t\ngo to completion\nALLOW some\ngas dissolves in\nthe\nsolution/acid/wa\nter",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:13-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2085,7 +3207,7 @@
      "problem_md": "The student uses a graduated beaker to measure the volume of dilute hydrochloric acid. Explain why it is not necessary to use a measuring cylinder in this experiment.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following two\npoints:\nM1 the acid is in excess\nM2 therefore a precise/ an accurate measurement\nof the volume is not required\nM2 dep on M1",
+     "solution_md": "**Answer: the acid is in excess, so its exact volume doesn't affect the result.**\n\n*M1:* the hydrochloric acid is in excess — there is more than enough to react with all the magnesium (the magnesium is the limiting reactant).\n\n*M2:* therefore the volume of gas produced depends only on the magnesium, and a precise/accurate measurement of the acid volume is not required — a rough measure from the graduated beaker cannot change the 86 cm³ the reaction produces.",
      "mark_points": [
       {
        "id": "2019-06-13-d-MP1",
@@ -2109,6 +3231,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following two\npoints:\nM1 the acid is in excess\nM2 therefore a precise/ an accurate measurement\nof the volume is not required\nM2 dep on M1",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:13-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2118,7 +3262,7 @@
      "problem_md": "The ionic equation for the reaction between magnesium and hydrochloric acid is Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g) Use the information in this equation, and the particle collision theory, to explain why the rate of reaction decreases during each of the experiments.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following points:\nM1 the concentration of the acid/hydrogen ions/H+ ALLOW there are\n(ions) decreases fewer hydrogen\nions/H+ (ions) in the\nsame volume\nALLOW the surface\narea of the\nmagnesium\ndecreases\nM2 therefore there are fewer (successful) collisions less frequent\n(between the hydrogen ions/H+ ions and the collisions/ slower\nmagnesium atoms) collision rate scores\nM2 and M3\nM3 per second/per unit time\nM3 dep on M2\nIGNORE less\nchance of collision\nMAX 1 if reference\nto energy of\nparticles changing",
+     "solution_md": "**Answer: as the reaction proceeds the acid's H⁺ concentration falls, so collisions become less frequent per second.**\n\n*M1:* the concentration of the acid — the hydrogen ions, H⁺(aq) — decreases as the reaction uses them up.\n\n*M2:* the particle collision theory links concentration to collision frequency: fewer H⁺ ions in solution means the frequency of collisions between H⁺ ions and magnesium atoms decreases (fewer collisions between H⁺ and Mg).\n\n*M3:* per second (per unit time), so the rate of reaction falls — which is why the graph's gradient decreases and the curve flattens as the reaction finishes.",
      "mark_points": [
       {
        "id": "2019-06-13-e-MP1",
@@ -2147,6 +3291,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following points:\nM1 the concentration of the acid/hydrogen ions/H+ ALLOW there are\n(ions) decreases fewer hydrogen\nions/H+ (ions) in the\nsame volume\nALLOW the surface\narea of the\nmagnesium\ndecreases\nM2 therefore there are fewer (successful) collisions less frequent\n(between the hydrogen ions/H+ ions and the collisions/ slower\nmagnesium atoms) collision rate scores\nM2 and M3\nM3 per second/per unit time\nM3 dep on M2\nIGNORE less\nchance of collision\nMAX 1 if reference\nto energy of\nparticles changing",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:13-e"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -2166,7 +3332,7 @@
      "problem_md": "State why the acid is warmed in stage 2.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "to increase the rate of reaction ACCEPT to make\nthe reaction\nfaster/ to speed\nup the reaction\nREJECT any\nreference to\nincreasing the\nsolubility of\ncopper(II) oxide",
+     "solution_md": "**Answer: to increase the rate of reaction (make it faster).**\n\nWarming the acid gives the particles more energy, so collisions between the acid and the copper(II) oxide are more frequent and more successful — the oxide dissolves/reacts faster. (Do not say it increases solubility of copper — the marks are for rate.)",
      "mark_points": [
       {
        "id": "2019-06-14-a-MP1",
@@ -2185,6 +3351,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "to increase the rate of reaction ACCEPT to make\nthe reaction\nfaster/ to speed\nup the reaction\nREJECT any\nreference to\nincreasing the\nsolubility of\ncopper(II) oxide",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:14-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2194,7 +3382,7 @@
      "problem_md": "State how the student would know that the copper(II) oxide is in excess in stage 4.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(the copper(II) oxide/it) stops disappearing ALLOW stops\ndissolving\nOR\nmixture turns cloudy (black) REJECT any other\ncolour\nOR\n(black) solid settles (at the bottom of the beaker) REJECT any other\ncolour\nALLOW copper(II)\noxide/ it settles (at\nthe bottom of the\nbeaker)\nIGNORE\nprecipitate",
+     "solution_md": "**Answer: some black solid remains and will not dissolve any more — the copper(II) oxide stops disappearing.**\n\nWhen all the acid has reacted, adding more copper(II) oxide changes nothing: the excess black solid sits in the mixture. You know the oxide is in excess when the added black powder **stops disappearing** (the mixture stops clearing) — some solid stays visible. An alternative accepted sign is a black solid settling out / the mixture staying cloudy black.",
      "mark_points": [
       {
        "id": "2019-06-14-b-MP1",
@@ -2213,6 +3401,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(the copper(II) oxide/it) stops disappearing ALLOW stops\ndissolving\nOR\nmixture turns cloudy (black) REJECT any other\ncolour\nOR\n(black) solid settles (at the bottom of the beaker) REJECT any other\ncolour\nALLOW copper(II)\noxide/ it settles (at\nthe bottom of the\nbeaker)\nIGNORE\nprecipitate",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:14-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2222,7 +3432,7 @@
      "problem_md": "State why the mixture is filtered in stage 5.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "to remove excess/unreacted copper(II) ACCEPT to\noxide/solid/base (from the mixture) separate the\ncopper(II) sulfate\nsolution (from the\ncopper(II)\noxide/unreacted\nsolid/excess solid)",
+     "solution_md": "**Answer: to remove the excess (unreacted) copper(II) oxide from the mixture.**\n\nThe copper(II) sulfate product is dissolved in the filtrate; the black copper(II) oxide is an insoluble solid. Filtration separates the two: the solid stays on the filter paper and the copper(II) sulfate solution (the filtrate) runs through.",
      "mark_points": [
       {
        "id": "2019-06-14-c-MP1",
@@ -2241,6 +3451,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "to remove excess/unreacted copper(II) ACCEPT to\noxide/solid/base (from the mixture) separate the\ncopper(II) sulfate\nsolution (from the\ncopper(II)\noxide/unreacted\nsolid/excess solid)",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:14-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2250,7 +3482,7 @@
      "problem_md": "State the colour of the filtrate obtained in stage 5.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "blue",
+     "solution_md": "**Answer: blue.**\n\nThe filtrate is a solution of copper(II) sulfate, and hydrated Cu²⁺ ions are blue in solution.",
      "mark_points": [
       {
        "id": "2019-06-14-d-MP1",
@@ -2270,6 +3502,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "blue",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:14-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2279,7 +3533,7 @@
      "problem_md": "Describe how the student could obtain a pure, dry sample of hydrated copper(II) sulfate crystals from the filtrate in stage 6.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 heat/boil the filtrate NOTE: If the solution\nis heated to remove\nall the water then\nonly M1 can be\nawarded\nNOTE If the solution\nis left to evaporate all\nthe water without\nheating only 1 mark\ncan be awarded\nM2 until crystals form in a cooled sample/ on a ACCEPT to\nglass rod crystallisation point\n/to form a saturated\nsolution\n/until crystals start to\nform /to remove\nsome of the water\nM2 dep on M1\nM3 leave the solution to cool/crystallise NOTE: If the solution\nis left to completely\nevaporate after\nheating then award\nMAX 3\nM4 filter (to remove the crystals) ACCEPT decant the\n(excess) solution\nIGNORE references\nto washing the\ncrystals\nM5 dry the crystals on filter paper/on paper REJECT hot oven or\ntowel/in a warm oven /in a desiccator /leave to any method of direct\ndry heating e.g. Bunsen\nburner\nNo M5 if crystals\nwashed after drying",
+     "solution_md": "**Answer: heat to crystallisation point, cool, filter and dry — never heat to dryness.**\n\n*Step 1:* heat/boil the filtrate to evaporate some of the water — but only until crystals form in a cooled sample (test a drop on a cool glass rod). If you heat to dryness the water of crystallisation is lost and only M1 can be awarded.\n\n*Step 2:* leave the solution to cool and crystallise slowly — the hydrated crystals form as the solubility falls.\n\n*Step 3:* filter the mixture to remove (separate) the crystals from the remaining liquid (decanting also accepted).\n\n*Step 4:* dry the crystals by dabbing them on filter paper — never in a hot oven (that would drive off the water of crystallisation).",
      "mark_points": [
       {
        "id": "2019-06-14-e-MP1",
@@ -2319,6 +3573,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 heat/boil the filtrate NOTE: If the solution\nis heated to remove\nall the water then\nonly M1 can be\nawarded\nNOTE If the solution\nis left to evaporate all\nthe water without\nheating only 1 mark\ncan be awarded\nM2 until crystals form in a cooled sample/ on a ACCEPT to\nglass rod crystallisation point\n/to form a saturated\nsolution\n/until crystals start to\nform /to remove\nsome of the water\nM2 dep on M1\nM3 leave the solution to cool/crystallise NOTE: If the solution\nis left to completely\nevaporate after\nheating then award\nMAX 3\nM4 filter (to remove the crystals) ACCEPT decant the\n(excess) solution\nIGNORE references\nto washing the\ncrystals\nM5 dry the crystals on filter paper/on paper REJECT hot oven or\ntowel/in a warm oven /in a desiccator /leave to any method of direct\ndry heating e.g. Bunsen\nburner\nNo M5 if crystals\nwashed after drying",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:14-e"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2328,7 +3604,7 @@
      "problem_md": "In an experiment, a student completely reacts 9.54 g copper(II) oxide. Show that the maximum possible mass of CuSO₄.5H₂O crystals that can be obtained is about 30 g. [Mr of CuO = 79.5 Mr of CuSO₄.5H₂O = 249.5] Give your answer to an appropriate number of significant figures. mass = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• calculate the moles of CuO\n• calculate the mass of CuSO₄.5H₂O\n• give the answer to an appropriate number of\nsignificant figures\nExample calculation\nM1 n[CuO] = 9.54 ÷ 79.5 OR 0.120 (mol)\nM2 mass of CuSO₄.5H₂O = 0.120 × 249.5 OR 29.94\n(g)\nM3 = 29.9 Final answer must\nbe to 3 sig figs\nOR\nM1 79.5 (g) → 249.5 (g)\nM2 9.94 (g) → (249.5 ÷ 79.5) × 9.54 (g) OR 29.94 (g)\nM3 = 29.9 Final answer must\nbe to 3 sig figs\n29.94 with no\nworking scores 2\n29.9 with no\nworking scores 3",
+     "solution_md": "**Answer: about 30 g — 9.54 g CuO gives 0.120 mol, so 0.120 × 249.5 = 29.9 g (3 s.f.).**\n\n*Step 1 — moles of CuO:* n = 9.54 ÷ 79.5 = 0.120 mol.\n\n*Step 2 — moles of CuSO₄·5H₂O:* the copper ratio is 1 : 1 (CuO → CuSO₄·5H₂O), so n = 0.120 mol.\n\n*Step 3 — mass:* mass = 0.120 × 249.5 = 29.94 g, quoted as **29.9 g** — the final answer must be to 3 significant figures, which is the \"about 30 g\" the question asks for.",
      "mark_points": [
       {
        "id": "2019-06-14-f-i-MP1",
@@ -2347,6 +3623,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• calculate the moles of CuO\n• calculate the mass of CuSO₄.5H₂O\n• give the answer to an appropriate number of\nsignificant figures\nExample calculation\nM1 n[CuO] = 9.54 ÷ 79.5 OR 0.120 (mol)\nM2 mass of CuSO₄.5H₂O = 0.120 × 249.5 OR 29.94\n(g)\nM3 = 29.9 Final answer must\nbe to 3 sig figs\nOR\nM1 79.5 (g) → 249.5 (g)\nM2 9.94 (g) → (249.5 ÷ 79.5) × 9.54 (g) OR 29.94 (g)\nM3 = 29.9 Final answer must\nbe to 3 sig figs\n29.94 with no\nworking scores 2\n29.9 with no\nworking scores 3",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:14-f-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2356,7 +3654,7 @@
      "problem_md": "In this experiment, the actual yield of CuSO₄.5H₂O crystals is 23.92 g. Calculate the percentage yield of CuSO₄.5H₂O percentage yield = %",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (23.92 ÷ 29.9) × 100\nOR (23.92 ÷ M3 from (i)) × 100\nM2 = 80(%) ALLOW use of M2\nfrom (i)\n29.94 gives 79.89%\nALLOW any\nnumber of sig figs\nACCEPT answer of\n79.7(3)% using 30g\nCorrect answer\nwithout working\nscores 2",
+     "solution_md": "**Answer: (23.92 ÷ 29.9) × 100 = 80%.**\n\nPercentage yield = actual yield ÷ theoretical yield × 100 = 23.92 ÷ 29.9 × 100 = 80% (using the more precise 29.94 gives 79.89%, which rounds to 80% — any number of significant figures accepted).",
      "mark_points": [
       {
        "id": "2019-06-14-f-ii-MP1",
@@ -2380,6 +3678,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (23.92 ÷ 29.9) × 100\nOR (23.92 ÷ M3 from (i)) × 100\nM2 = 80(%) ALLOW use of M2\nfrom (i)\n29.94 gives 79.89%\nALLOW any\nnumber of sig figs\nACCEPT answer of\n79.7(3)% using 30g\nCorrect answer\nwithout working\nscores 2",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:14-f-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -2403,7 +3723,7 @@
      "problem_md": "Complete the table to show the observation made in each test.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Test Observation\naddition of acidified 1 mark for each\nbarium chloride white precipitate correct observation\nsolution\naddition of sodium brown precipitate ALLOW red-brown\nhydroxide solution /foxy brown\n/orange-brown\nAddition of sodium IGNORE red or\nhydroxide and gas (universal indicator) turns orange alone\ntested with universal blue/indigo/purple\nindicator paper ALLOW litmus turns\nblue\nPenalise\neffervescence once\nonly in tests 1 and 2",
+     "solution_md": "**Answer: white precipitate, brown (foxy-brown) precipitate, and the gas turns universal indicator blue.**\n\n- Acidified **barium chloride** solution → a **white precipitate** (barium sulfate — the sulfate ions present).\n- **Sodium hydroxide** solution → a **brown precipitate** (red-brown/foxy-brown also credited — iron(III) hydroxide, showing Fe³⁺ ions).\n- The gas given off with **sodium hydroxide**, tested with **universal indicator (paper)** → turns **blue/indigo/purple** — an alkaline gas (ammonia, from the ammonium ions).\n\nOne mark for each correct observation (effervescence is only penalised once across tests 1 and 2).",
      "mark_points": [
       {
        "id": "2019-06-15-a-MP1",
@@ -2437,6 +3757,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Test Observation\naddition of acidified 1 mark for each\nbarium chloride white precipitate correct observation\nsolution\naddition of sodium brown precipitate ALLOW red-brown\nhydroxide solution /foxy brown\n/orange-brown\nAddition of sodium IGNORE red or\nhydroxide and gas (universal indicator) turns orange alone\ntested with universal blue/indigo/purple\nindicator paper ALLOW litmus turns\nblue\nPenalise\neffervescence once\nonly in tests 1 and 2",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:15-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2446,7 +3788,7 @@
      "problem_md": "Calculate the mass of (NH₄)₂SO₄.Fe₂(SO₄)₃ produced by heating. mass of (NH₄)₂SO₄.Fe₂(SO₄)₃ = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "6.65 (g)",
+     "solution_md": "**Answer: 6.65 g.**\n\nThe crystals left after heating are the compound minus its water of crystallisation:\n\n- mass of hydrated compound = 34.09 − 22.04 = 12.05 g\n- mass of crystals = (tube + crystals) − empty tube = 28.69 − 22.04 = 6.65 g.",
      "mark_points": [
       {
        "id": "2019-06-15-b-i-MP1",
@@ -2492,6 +3834,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "6.65 (g)",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:15-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2501,7 +3865,7 @@
      "problem_md": "Calculate the mass of water produced. mass of water = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "5.4(0) (g)",
+     "solution_md": "**Answer: 5.40 g.**\n\nThe mass lost on heating is the water driven off: mass of water = 34.09 − 28.69 = 5.40 g.",
      "mark_points": [
       {
        "id": "2019-06-15-b-ii-MP1",
@@ -2520,6 +3884,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "5.4(0) (g)",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:15-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2529,7 +3915,7 @@
      "problem_md": "Calculate the value of x. [Mr of (NH₄)₂SO₄.Fe₂(SO₄)₃ = 532 and Mr of H₂O = 18] Give your answer to the nearest whole number. value of x =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "•calculate moles of (NH₄)₂SO₄.Fe₂(SO₄)₃\n•calculate moles of H₂O\n•divide moles of water by moles of\n(NH₄)₂SO₄.Fe₂(SO₄)₃\n• give the value of x to the nearest whole number\nExample calculation\nM1 n[(NH₄)₂SO₄.Fe₂(SO₄)₃] = 6.65 ÷ 532 OR 0.0125\n(mol)\nM2 n[H₂O] = 5.4(0) ÷ 18 OR 0.3(00) (mol)\nM3 x = 0.3(00) ÷ 0.0125\nM4 x = 24\nOR\nM2 ÷ M1 evaluated correctly and quoted to the correct answer\nnearest whole number without working\nscores 4",
+     "solution_md": "**Answer: x = 24.**\n\n*Step 1 — moles of crystals:* divide the mass of crystals by the Mr:\nn((NH₄)₂SO₄·Fe₂(SO₄)₃) = 6.65 ÷ 532 = 0.0125 mol.\n\n*Step 2 — moles of water:* divide the mass of water by the Mr of water:\nn(H₂O) = 5.40 ÷ 18 = 0.300 mol.\n\n*Step 3 — divide moles of water by moles of crystals* (the 1 : x ratio of the formula (NH₄)₂SO₄·Fe₂(SO₄)₃·xH₂O):\n0.300 ÷ 0.0125 = 24 → **x = 24** (to the nearest whole number).",
      "mark_points": [
       {
        "id": "2019-06-15-b-iii-MP1",
@@ -2548,6 +3934,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "•calculate moles of (NH₄)₂SO₄.Fe₂(SO₄)₃\n•calculate moles of H₂O\n•divide moles of water by moles of\n(NH₄)₂SO₄.Fe₂(SO₄)₃\n• give the value of x to the nearest whole number\nExample calculation\nM1 n[(NH₄)₂SO₄.Fe₂(SO₄)₃] = 6.65 ÷ 532 OR 0.0125\n(mol)\nM2 n[H₂O] = 5.4(0) ÷ 18 OR 0.3(00) (mol)\nM3 x = 0.3(00) ÷ 0.0125\nM4 x = 24\nOR\nM2 ÷ M1 evaluated correctly and quoted to the correct answer\nnearest whole number without working\nscores 4",
+      "source_reference": "MS of record for 2019-06/1C (sha256 2429332c17d99190… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/1C QP (extracted part of record)",
+       "2019-06/1C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-1C:15-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

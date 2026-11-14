@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:35:24Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2022-01 paper=2CR",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2022-01 paper=2CR + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2022-01:4CH1/2CR",
  "source": {
   "qp_sha256": "3909b340a2ac15a881876b16c511aafdac591dcae133312aefa0ee9b41bb86c9",
@@ -34,7 +34,7 @@
      "problem_md": "Two substances are needed to cause iron to rust. Name these two substances. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 oxygen ALLOW air\nM2 water / water vapour ALLOW moisture\nALLOW answers in\neither order",
+     "solution_md": "**Answer: oxygen and water.**\n\nIron rusting is a chemical process that requires two substances: oxygen (which can come from air) and water (or water vapor/moisture). These two substances react with iron to form hydrated iron(III) oxide, which we call rust. The question allows either order of these two answers.",
      "mark_points": [
       {
        "id": "2022-01-1-a-MP1",
@@ -58,6 +58,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 oxygen ALLOW air\nM2 water / water vapour ALLOW moisture\nALLOW answers in\neither order",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:1-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -67,7 +89,7 @@
      "problem_md": "Give the name of a non-metallic element.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "iodine",
+     "solution_md": "**Answer: iodine.**\n\nIodine is a non-metallic element from the given list. It is a purple solid at room temperature and is located in Group 7 of the Periodic Table, which is the halogen group (non-metals).",
      "mark_points": [
       {
        "id": "2022-01-1-b-i-MP1",
@@ -86,6 +108,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "iodine",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:1-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -95,7 +139,7 @@
      "problem_md": "Give the name of a compound.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "methane",
+     "solution_md": "**Answer: methane.**\n\nMethane is a compound from the given list. It is a chemical substance formed when carbon atoms bond with hydrogen atoms (chemical formula: CH₄). Unlike elements, compounds are made up of two or more different types of chemically bonded atoms.",
      "mark_points": [
       {
        "id": "2022-01-1-b-ii-MP1",
@@ -114,6 +158,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "methane",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:1-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -123,7 +189,7 @@
      "problem_md": "Give the name of the metal that is lowest in the reactivity series.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "gold",
+     "solution_md": "**Answer: gold.**\n\nGold is the metal that is lowest in the reactivity series from the given list. The reactivity series ranks metals according to how easily they lose electrons to form positive ions. Gold is very unreactive, which is why it is often found in its native (pure) state in nature and doesn't corrode easily.",
      "mark_points": [
       {
        "id": "2022-01-1-b-iii-MP1",
@@ -142,6 +208,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "gold",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:1-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -165,7 +253,7 @@
      "problem_md": "This passage is about the industrial separation of crude oil. Complete the passage by adding the missing words. Crude oil is to form vapour. The vapour is passed through a column. The refinery gases are collected at the top of the column because they have low",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 heated ALLOW boiled\nIGNORE\nvapourised/evaporated\nM2 fractionating ACCEPT fractional\ndistillation\nM3 boiling point(s) ACCEPT boiling\ntemperature(s)\nIGNORE melting\npoint(s)/low density",
+     "solution_md": "**Answer:** heated, fractionating, boiling point(s). Crude oil is heated to form vapour. The vapour is passed through a fractionating column. The refinery gases are collected at the top of the column because they have low boiling point(s).",
      "mark_points": [
       {
        "id": "2022-01-2-a-MP1",
@@ -194,6 +282,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 heated ALLOW boiled\nIGNORE\nvapourised/evaporated\nM2 fractionating ACCEPT fractional\ndistillation\nM3 boiling point(s) ACCEPT boiling\ntemperature(s)\nIGNORE melting\npoint(s)/low density",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -203,7 +313,7 @@
      "problem_md": "Bitumen is collected at the bottom of the column. Give one use of bitumen.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "road surfacing / roofing ALLOW roads",
+     "solution_md": "**Answer: road surfacing (bitumen is also used for roofing).**\n\nBitumen is the fraction with the highest boiling point, so it is tapped off at the bottom of the fractionating column; its thick, sticky, waterproof character makes it ideal for surfacing roads.",
      "mark_points": [
       {
        "id": "2022-01-2-b-MP1",
@@ -222,6 +332,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "road surfacing / roofing ALLOW roads",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -231,7 +363,7 @@
      "problem_md": "Give the name of this alkane.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "pentane",
+     "solution_md": "**Answer: pentane.**\n\nThe structural formula CH₃CH₂CH₂CH₂CH₃ is an unbranched chain of five carbon atoms: 'pent-' names five, and with only single bonds it is an alkane, so the name ends in '-ane' — pentane.",
      "mark_points": [
       {
        "id": "2022-01-2-c-i-MP1",
@@ -250,6 +382,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "pentane",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:2-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -259,7 +413,7 @@
      "problem_md": "Calculate the relative molecular mass (Mr) of this alkane. Mr =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(Mr = 5 x 12 + 12 x 1 =) 72",
+     "solution_md": "**Answer:** 72. *Step 1:* calculate the total mass of carbon atoms: 5 × 12 = 60. *Step 2:* calculate the total mass of hydrogen atoms: 12 × 1 = 12. *Step 3:* add them together: 60 + 12 = 72.",
      "mark_points": [
       {
        "id": "2022-01-2-c-ii-MP1",
@@ -278,6 +432,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(Mr = 5 x 12 + 12 x 1 =) 72",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:2-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -287,7 +463,7 @@
      "problem_md": "Catalytic cracking is used to convert long-chain alkanes into shorter-chain alkanes. Give the name of the catalyst and the temperature used in catalytic cracking. catalyst temperature",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 alumina / silica ACCEPT aluminium\noxide / silicon dioxide /\nAl₂O₃ / SiO₂ / zeolite(s)\n/ aluminosilicate(s)\nM2 any temperature in the range 600 – 700 oC\ninclusive",
+     "solution_md": "**Answer:** catalyst: alumina/silica/zeolite(s), temperature: 600–700 °C. The catalyst used in catalytic cracking is alumina, silica, or zeolite(s). The temperature used is between 600 and 700 °C inclusive.",
      "mark_points": [
       {
        "id": "2022-01-2-d-MP1",
@@ -311,6 +487,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 alumina / silica ACCEPT aluminium\noxide / silicon dioxide /\nAl₂O₃ / SiO₂ / zeolite(s)\n/ aluminosilicate(s)\nM2 any temperature in the range 600 – 700 oC\ninclusive",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:2-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -320,7 +518,7 @@
      "problem_md": "Catalytic cracking also produces alkenes. Decane (C₁₀H₂₂) can undergo cracking to give C₄H₁₀ and two different alkenes. Complete the equation for this cracking process. C₁₀H₂₂ → C₄H₁₀ + +",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(C₁₀H₂₂ → C₄H₁₀) + C₂H₄ + C₄H₈ alkenes can be in either\norder\nM1 C₂H₄\nM2 C₄H₈ ALLOW 1 mark for\nC₆H₁₂ / 2C₃H₆\n/ C₃H₆ + C₃H₆\nALLOW correct\ndisplayed formulae",
+     "solution_md": "**Answer:** C₂H₄, C₄H₈. To complete the equation, we need to account for all atoms on both sides. C₁₀H₂₂ → C₄H₁₀ + ? + ?. The missing molecules must contain a total of 6 carbon atoms and 12 hydrogen atoms. The two different alkenes that satisfy this are C₂H₄ and C₄H₈. So the complete equation is C₁₀H₂₂ → C₄H₁₀ + C₂H₄ + C₄H₈.",
      "mark_points": [
       {
        "id": "2022-01-2-e-MP1",
@@ -344,6 +542,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(C₁₀H₂₂ → C₄H₁₀) + C₂H₄ + C₄H₈ alkenes can be in either\norder\nM1 C₂H₄\nM2 C₄H₈ ALLOW 1 mark for\nC₆H₁₂ / 2C₃H₆\n/ C₃H₆ + C₃H₆\nALLOW correct\ndisplayed formulae",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:2-e"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -367,7 +587,7 @@
      "problem_md": "The student wants to find the volume of sulfuric acid needed to neutralise 25.0 cm³ of the potassium hydroxide solution. Describe how the student should do this titration. Assume that all pieces of apparatus are clean and dry.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that includes six of the following\npoints\nM1 use the pipette to add (25 cm³ of) potassium\nhydroxide (solution) to the (conical) flask\nM2 add a few drops of methyl orange (to the\nflask)\nM3 add sulfuric acid to the burette and record ALLOW fill burette with\nthe initial burette reading sulfuric acid to “0” mark\nM4 add sulfuric acid (from the burette) to the ALLOW shaking (gently) /\nflask, swirling (continuously) stirring\nM5 until the (methyl orange) indicator turns\nred/orange\nM6 take the final burette reading and find ALLOW take final burette\nvolume of acid added (by finding difference reading only if previously\nbetween initial and final burette readings) filled burette to “0” mark\nM7 repeat (the titration) adding the acid ACCEPT repeat (the\ndropwise near the end-point / repeat (the titration) to obtain results\ntitration) to obtain concordant results within 0.2 cm³ of each\nother",
+     "solution_md": "**Answer:** The student should use a pipette to measure 25.0 cm³ of potassium hydroxide solution and add it to a conical flask. Then, they should add a few drops of methyl orange indicator to the flask. The sulfuric acid should be added to the burette and the initial burette reading should be recorded. The acid is then added from the burette to the flask, with continuous swirling. The addition should continue until the methyl orange indicator turns red/orange. The final burette reading should be taken and the volume of acid added is calculated by finding the difference between the initial and final readings. The titration should be repeated, adding the acid dropwise near the end-point, to obtain concordant results within 0.2 cm³ of each other.",
      "mark_points": [
       {
        "id": "2022-01-3-a-MP1",
@@ -400,6 +620,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that includes six of the following\npoints\nM1 use the pipette to add (25 cm³ of) potassium\nhydroxide (solution) to the (conical) flask\nM2 add a few drops of methyl orange (to the\nflask)\nM3 add sulfuric acid to the burette and record ALLOW fill burette with\nthe initial burette reading sulfuric acid to “0” mark\nM4 add sulfuric acid (from the burette) to the ALLOW shaking (gently) /\nflask, swirling (continuously) stirring\nM5 until the (methyl orange) indicator turns\nred/orange\nM6 take the final burette reading and find ALLOW take final burette\nvolume of acid added (by finding difference reading only if previously\nbetween initial and final burette readings) filled burette to “0” mark\nM7 repeat (the titration) adding the acid ACCEPT repeat (the\ndropwise near the end-point / repeat (the titration) to obtain results\ntitration) to obtain concordant results within 0.2 cm³ of each\nother",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:3-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -409,7 +651,7 @@
      "problem_md": "Calculate the amount, in moles, of KOH in 25.0 cm³ of potassium hydroxide solution of concentration 0.240 mol / dm³. amount of KOH = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 0.0250 x 0.240 OR 25.0 x 0.240 correct answer without\n1000 working scores 2\nM2 0.006(00) If no division by 1000\ngiving an answer of 6\naward 1 mark",
+     "solution_md": "**Answer: 0.00600 mol**\n\n*Step 1:* Convert the volume of potassium hydroxide solution from cm³ to dm³: 25.0 cm³ = 0.0250 dm³\n\n*Step 2:* Use the formula amount (mol) = concentration (mol/dm³) × volume (dm³)\namount of KOH = 0.240 mol/dm³ × 0.0250 dm³ = 0.00600 mol",
      "mark_points": [
       {
        "id": "2022-01-3-b-i-MP1",
@@ -434,6 +676,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 0.0250 x 0.240 OR 25.0 x 0.240 correct answer without\n1000 working scores 2\nM2 0.006(00) If no division by 1000\ngiving an answer of 6\naward 1 mark",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:3-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -443,7 +707,7 @@
      "problem_md": "Calculate the amount, in moles, of H₂SO₄ in 15.00 cm³ of the sulfuric acid. amount of H₂SO₄ = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(0.006 ÷ 2 =) 0.003 ALLOW ECF from (i)",
+     "solution_md": "**Answer: 0.00300 mol**\n\nFrom the balanced equation 2KOH + H₂SO₄ → K₂SO₄ + 2H₂O, the mole ratio of KOH to H₂SO₄ is 2:1. Therefore, the moles of H₂SO₄ = moles of KOH ÷ 2 = 0.00600 mol ÷ 2 = 0.00300 mol",
      "mark_points": [
       {
        "id": "2022-01-3-b-ii-MP1",
@@ -463,6 +727,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(0.006 ÷ 2 =) 0.003 ALLOW ECF from (i)",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:3-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -472,7 +758,7 @@
      "problem_md": "Calculate the concentration, in mol / dm³, of the sulfuric acid. concentration of sulfuric acid = mol / dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 0.003(00) x 1000\n15.00\nM2 0.2(00) ALLOW ECF from (ii)\ncorrect answer without\nworking scores 2\nanswer to (ii) ÷ 15.00\nscores 1\ndo not penalise not\nmultiplying by 1000 in (iii)\nif they have not divided by\n1000 in (i)",
+     "solution_md": "**Answer: 0.200 mol/dm³.**\n\n*Step 1 — moles of KOH:* 0.0250 × 0.240 = 0.006 mol (the 25.0 cm³ pipetted volume is 0.0250 dm³).\n\n*Step 2 — moles of H₂SO₄:* the equation 2KOH + H₂SO₄ → K₂SO₄ + 2H₂O shows KOH and H₂SO₄ react in a 2:1 ratio, so moles of acid = 0.006 ÷ 2 = 0.003 mol.\n\n*Step 3 — concentration:* 0.003 × 1000 ÷ 15.00 = 0.2 mol/dm³, quoted as 0.200 mol/dm³.",
      "mark_points": [
       {
        "id": "2022-01-3-b-iii-MP1",
@@ -497,6 +783,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 0.003(00) x 1000\n15.00\nM2 0.2(00) ALLOW ECF from (ii)\ncorrect answer without\nworking scores 2\nanswer to (ii) ÷ 15.00\nscores 1\ndo not penalise not\nmultiplying by 1000 in (iii)\nif they have not divided by\n1000 in (i)",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:3-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -520,7 +828,7 @@
      "problem_md": "The boxes give some information about a carboxylic acid. Complete the boxes by giving the missing information. structural formula CH₃COOH name CH₂O displayed formula",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3\n1 mark for each correct\nstructural CH₃COOH\nanswer\nformula\nname ethanoic acid\nALLOW acetic acid\nempirical CH₂O\nformula\nMust show O-H bond\ndisplayed\nformula",
+     "solution_md": "**Answer:** structural formula: CH₃COOH, name: ethanoic acid, empirical formula: CH₂O, displayed formula: \n\nThe structural formula CH₃COOH shows a methyl group (CH₃) attached to a carboxyl group (COOH). The name of this compound is ethanoic acid (also known as acetic acid). The empirical formula CH₂O gives the simplest whole number ratio of atoms in the molecule. The displayed formula must show the O-H bond in the carboxyl group, which looks like this: H−C(=O)−OH, with the carbon also bonded to two hydrogen atoms and another carbon atom.",
      "mark_points": [
       {
        "id": "2022-01-4-a-MP1",
@@ -551,6 +859,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "3\n1 mark for each correct\nstructural CH₃COOH\nanswer\nformula\nname ethanoic acid\nALLOW acetic acid\nempirical CH₂O\nformula\nMust show O-H bond\ndisplayed\nformula",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -560,7 +890,7 @@
      "problem_md": "Give the names of the two reagents used in this oxidation reaction. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 potassium dichromate(VI) VI not essential for the\nmark\nACCEPT sodium\ndichromate(VI)\nALLOW K₂Cr₂O₇\nM2 (dilute) sulfuric acid ALLOW concentrated\nsulfuric acid\nALLOW H₂SO₄\nACCEPT reagents in\neither order",
+     "solution_md": "**Answer:** 1. potassium dichromate(VI), 2. (dilute) sulfuric acid\n\nThe oxidation of ethanol to ethanoic acid requires two reagents. The first is potassium dichromate(VI), which acts as the oxidizing agent. The second is (dilute) sulfuric acid, which provides the acidic conditions necessary for the reaction to proceed. These reagents can be listed in either order to receive both marks.",
      "mark_points": [
       {
        "id": "2022-01-4-b-i-MP1",
@@ -584,6 +914,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 potassium dichromate(VI) VI not essential for the\nmark\nACCEPT sodium\ndichromate(VI)\nALLOW K₂Cr₂O₇\nM2 (dilute) sulfuric acid ALLOW concentrated\nsulfuric acid\nALLOW H₂SO₄\nACCEPT reagents in\neither order",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -614,7 +966,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B orange to green\nA is incorrect as the colour does not change from\ngreen to orange\nC is incorrect as the colour does not change from\nred to yellow\nD is incorrect as the colour does not change from\nyellow to red",
+     "solution_md": "**Answer: B. orange to green**\n\nThe correct answer is B because potassium dichromate(VI) solution is orange in its oxidized state, and it turns green when reduced during the oxidation of ethanol. Option A is incorrect because the color change is from orange to green, not the reverse. Option C is incorrect because potassium dichromate(VI) is not red to begin with. Option D is incorrect because potassium dichromate(VI) is not yellow to begin with.",
      "mark_points": [
       {
        "id": "2022-01-4-b-ii-MP1",
@@ -633,6 +985,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B orange to green\nA is incorrect as the colour does not change from\ngreen to orange\nC is incorrect as the colour does not change from\nred to yellow\nD is incorrect as the colour does not change from\nyellow to red",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -642,7 +1016,7 @@
      "problem_md": "State why it is better to heat the mixture using a water bath rather than directly with a Bunsen burner flame.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "alcohols are flammable/might catch fire/might ignite ACCEPT esters/mixture\nare/is flammable/might\ncatch fire/might ignite\nALLOW alcohol/ester/\ncarboxylic acid might\nevaporate",
+     "solution_md": "**Answer:** Alcohols are flammable and might catch fire if heated directly with a Bunsen burner flame.\n\nUsing a water bath provides more gentle and even heating, which is necessary because alcohols are flammable substances. Direct heating with a Bunsen burner flame could cause the alcohol or the ester mixture to ignite or evaporate too quickly, leading to potential safety hazards or incomplete reaction.",
      "mark_points": [
       {
        "id": "2022-01-4-c-i-MP1",
@@ -659,6 +1033,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "alcohols are flammable/might catch fire/might ignite ACCEPT esters/mixture\nare/is flammable/might\ncatch fire/might ignite\nALLOW alcohol/ester/\ncarboxylic acid might\nevaporate",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:4-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -689,7 +1085,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "C methyl propanoate\nA ethyl methanoate is not the correct name of the\ncompound\nB methyl ethanoate is not the correct name of the\ncompound\nD propyl methanoate is not the correct name of the\ncompound",
+     "solution_md": "**Answer: C. methyl propanoate**\n\nThe correct answer is C because the name of an ester consists of two parts: the alkyl group from the alcohol (methyl from methanol) and the carboxylate name from the carboxylic acid (propanoate from propanoic acid). Option A is incorrect because ethyl would come from ethanol, not the methoxy group in this ester. Option B is incorrect because ethanoate would come from ethanoic acid, but this compound has a three-carbon chain. Option D is incorrect because propyl would come from propanol, not the methoxy group in this ester.",
      "mark_points": [
       {
        "id": "2022-01-4-c-ii-MP1",
@@ -708,6 +1104,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C methyl propanoate\nA ethyl methanoate is not the correct name of the\ncompound\nB methyl ethanoate is not the correct name of the\ncompound\nD propyl methanoate is not the correct name of the\ncompound",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:4-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -734,7 +1152,7 @@
      "problem_md": "State one environmental problem caused by the release of sulfur dioxide into the atmosphere.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(produces) acid rain ALLOW any detrimental\neffect of acid rain e.g.\nkills fish, damages\nlimestone buildings",
+     "solution_md": "**Answer: Acid rain.**\n\nSulfur dioxide released into the atmosphere can dissolve in rainwater to form sulfuric acid, which then falls as acid rain. This acid rain can have detrimental effects such as killing fish in lakes and rivers, and damaging limestone buildings and structures through chemical weathering.",
      "mark_points": [
       {
        "id": "2022-01-5-a-i-MP1",
@@ -753,6 +1171,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(produces) acid rain ALLOW any detrimental\neffect of acid rain e.g.\nkills fish, damages\nlimestone buildings",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:5-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -762,7 +1202,7 @@
      "problem_md": "A mass of 6.4 tonnes of sulfur is burned to produce sulfur dioxide gas. Calculate the maximum volume, in dm³, of sulfur dioxide gas that can be produced at rtp. [molar volume of sulfur dioxide gas at rtp = 24 dm³] [1 tonne = 106 g] Give your answer in standard form. maximum volume = dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• M1 find moles of sulfur\n• M2 multiply moles by 24\n• M3 answer in standard form\nExample calculation\nM1 6.4 x 106 ÷ 32 OR 2.0 x 105 / 200 000\nM2 2.0 x 105 x 24 / 200 000 x 24 / 4 800 000 ALLOW ECF as long as an\nattempt has been made\nto calculate moles\nM3 4.8 x 106\nCorrect answer without\nworking scores 3\n4 800 000 (dm³) without\nworking scores 2",
+     "solution_md": "**Answer: 4.8 × 10⁶ dm³.**\n\n*Step 1:* Calculate the number of moles of sulfur:\n6.4 tonnes = 6.4 × 10⁶ g\nMoles of sulfur = mass ÷ molar mass = 6.4 × 10⁶ g ÷ 32 g/mol = 2.0 × 10⁵ mol\n\n*Step 2:* Use the stoichiometry of the reaction to find moles of sulfur dioxide:\nFrom the equation S(s) + O₂(g) → SO₂(g), 1 mole of sulfur produces 1 mole of SO₂\nSo, moles of SO₂ = 2.0 × 10⁵ mol\n\n*Step 3:* Calculate the volume of sulfur dioxide at rtp:\nVolume = moles × molar volume = 2.0 × 10⁵ mol × 24 dm³/mol = 4.8 × 10⁶ dm³",
      "mark_points": [
       {
        "id": "2022-01-5-a-ii-MP1",
@@ -791,6 +1231,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• M1 find moles of sulfur\n• M2 multiply moles by 24\n• M3 answer in standard form\nExample calculation\nM1 6.4 x 106 ÷ 32 OR 2.0 x 105 / 200 000\nM2 2.0 x 105 x 24 / 200 000 x 24 / 4 800 000 ALLOW ECF as long as an\nattempt has been made\nto calculate moles\nM3 4.8 x 106\nCorrect answer without\nworking scores 3\n4 800 000 (dm³) without\nworking scores 2",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:5-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -800,7 +1262,7 @@
      "problem_md": "A catalyst is used in this reaction. Explain how a catalyst increases the rate of a reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points\nM1 provides an alternative (reaction) pathway/route\nM2 with a lower activation energy OWTTE\nACCEPT so more\nparticles/collisions have\nenergy greater than the\nactivation energy\nALLOW lowers the energy\nneeded to start the\nreaction",
+     "solution_md": "**Answer: A catalyst provides an alternative reaction pathway with a lower activation energy.**\n\nA catalyst works by providing an alternative reaction pathway that has a lower activation energy than the uncatalyzed reaction. This means that more particles in the reacting substances have sufficient energy to overcome this reduced activation energy barrier when they collide. As a result, a greater proportion of collisions result in a successful reaction, increasing the rate of reaction. The catalyst itself is not consumed in the reaction and remains unchanged at the end.",
      "mark_points": [
       {
        "id": "2022-01-5-b-i-MP1",
@@ -824,6 +1286,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points\nM1 provides an alternative (reaction) pathway/route\nM2 with a lower activation energy OWTTE\nACCEPT so more\nparticles/collisions have\nenergy greater than the\nactivation energy\nALLOW lowers the energy\nneeded to start the\nreaction",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:5-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -833,7 +1317,7 @@
      "problem_md": "The temperature is kept constant. Give a reason why increasing the pressure would increase the yield of sulfur trioxide.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "fewer moles (of gas) on RHS (than on (LHS) ALLOW 3 moles (of gas)\non LHS and 2 moles (of)\ngas on RHS\nALLOW fewer moles of\nproduct/SO₃ (gas) (than\nof reactants/SO₂ and O₂\n(gas))\nALLOW molecules in\nplace of moles\nIGNORE references to\nrate",
+     "solution_md": "**Answer: There are fewer moles of gas on the right-hand side of the equation than on the left-hand side.**\n\nAccording to Le Chatelier's principle, when a system at equilibrium is subjected to a change in pressure, the system will shift to counteract that change. In the reaction 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), there are 3 moles of gas on the left-hand side (2 moles of SO₂ and 1 mole of O₂) but only 2 moles of gas on the right-hand side (2 moles of SO₃). Increasing the pressure causes the equilibrium to shift toward the side with fewer moles of gas, which is the right-hand side, producing more sulfur trioxide and thus increasing the yield.",
      "mark_points": [
       {
        "id": "2022-01-5-b-ii-MP1",
@@ -852,6 +1336,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "fewer moles (of gas) on RHS (than on (LHS) ALLOW 3 moles (of gas)\non LHS and 2 moles (of)\ngas on RHS\nALLOW fewer moles of\nproduct/SO₃ (gas) (than\nof reactants/SO₂ and O₂\n(gas))\nALLOW molecules in\nplace of moles\nIGNORE references to\nrate",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:5-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -861,7 +1367,7 @@
      "problem_md": "Suggest why it is not necessary to increase the pressure in stage 2.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "as yield is approximately 98% /very high (it is not ALLOW reference to\nnecessary to increase the pressure ) OWTTE reaction rate (already\nhigh enough) as catalyst\nused OWTTE",
+     "solution_md": "**Answer: As the yield is already approximately 98% (very high), it is not necessary to increase the pressure.**\n\nThe yield of sulfur trioxide in stage 2 is already approximately 98%, which is very high. Since the reaction already produces almost the maximum possible amount of product, there is little benefit to increasing the pressure. Additionally, the reaction rate is already sufficiently fast due to the use of a catalyst, so there is no need to increase pressure to speed up the reaction.",
      "mark_points": [
       {
        "id": "2022-01-5-b-iii-MP1",
@@ -880,6 +1386,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "as yield is approximately 98% /very high (it is not ALLOW reference to\nnecessary to increase the pressure ) OWTTE reaction rate (already\nhigh enough) as catalyst\nused OWTTE",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:5-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -889,7 +1417,7 @@
      "problem_md": "In stage 3, the sulfur trioxide is reacted with concentrated sulfuric acid to form a liquid called oleum, H₂S₂O₇ The oleum is then added to water to form concentrated sulfuric acid. Complete the chemical equations for these two reactions + → H₂S₂O₇ H₂S₂O₇ + →",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ALLOW multiples\nM1 SO₃ + H₂SO₄ → H₂S₂O₇\nM2 H₂S₂O₇ + H₂O → 2H₂SO₄",
+     "solution_md": "**Answer: SO₃ + H₂SO₄ → H₂S₂O₇; H₂S₂O₇ + H₂O → 2H₂SO₄**\n\nIn the first reaction, sulfur trioxide (SO₃) reacts with concentrated sulfuric acid (H₂SO₄) to form oleum (H₂S₂O₇). In the second reaction, the oleum is then added to water (H₂O) to form two molecules of concentrated sulfuric acid (2H₂SO₄). These equations show the stepwise process of producing concentrated sulfuric acid from sulfur trioxide.",
      "mark_points": [
       {
        "id": "2022-01-5-c-MP1",
@@ -911,6 +1439,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ALLOW multiples\nM1 SO₃ + H₂SO₄ → H₂S₂O₇\nM2 H₂S₂O₇ + H₂O → 2H₂SO₄",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:5-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -920,7 +1470,7 @@
      "problem_md": "Sulfuric acid reacts with ammonia to form ammonium sulfate, (NH₄)₂SO₄ Calculate the percentage by mass of nitrogen in ammonium sulfate. [Mr of (NH₄)₂SO₄ = 132] percentage = %",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (2 x 14 ÷ 132) x 100\nM2 21.21 (%) ALLOW any number of sig\nfigs except 1\nALLOW ECF from M1 as\nlong as 132 used correctly\nCorrect answer without\nworking scores 2",
+     "solution_md": "**Answer: 21.21%**\n\n*Step 1:* Calculate the mass of nitrogen in ammonium sulfate:\nAmmonium sulfate has the formula (NH₄)₂SO₄, which contains 2 nitrogen atoms.\nMass of nitrogen = 2 × 14 = 28\n\n*Step 2:* Calculate the percentage by mass of nitrogen:\nPercentage = (mass of nitrogen ÷ molar mass of compound) × 100\nPercentage = (28 ÷ 132) × 100 = 21.21%",
      "mark_points": [
       {
        "id": "2022-01-5-d-MP1",
@@ -944,6 +1494,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (2 x 14 ÷ 132) x 100\nM2 21.21 (%) ALLOW any number of sig\nfigs except 1\nALLOW ECF from M1 as\nlong as 132 used correctly\nCorrect answer without\nworking scores 2",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:5-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -970,7 +1542,7 @@
      "problem_md": "Describe what the teacher should do next to obtain a pure, dry sample of lead(II) bromide.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that refers to the following three\npoints\nM1 filter\nM2 wash the precipitate/solid/lead(II) bromide\n/residue (with distilled water)\nM3 dry with filter paper/in a (warm) oven ALLOW leave to dry or\nany other suitable\nmethod\nREJECT direct heating\ne.g. with a Bunsen\nburner\nIf description relates to\npreparation of a soluble\nsalt allow 1 mark only\nfor M3 for a suitable\nmethod of drying the\nsolid",
+     "solution_md": "**Answer:** Filter the mixture, wash the precipitate with distilled water, and dry it with filter paper or in a warm oven.\n\nTo obtain a pure, dry sample of lead(II) bromide, the teacher should first filter the mixture to separate the solid lead(II) bromide precipitate from the liquid. Next, the precipitate should be washed with distilled water to remove any remaining soluble impurities such as sodium nitrate. Finally, the washed precipitate should be dried using filter paper or placed in a warm oven to remove any remaining water molecules, resulting in a pure, dry sample of lead(II) bromide. Direct heating with a Bunsen burner should be avoided as it may decompose the compound.",
      "mark_points": [
       {
        "id": "2022-01-6-a-MP1",
@@ -999,6 +1571,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that refers to the following three\npoints\nM1 filter\nM2 wash the precipitate/solid/lead(II) bromide\n/residue (with distilled water)\nM3 dry with filter paper/in a (warm) oven ALLOW leave to dry or\nany other suitable\nmethod\nREJECT direct heating\ne.g. with a Bunsen\nburner\nIf description relates to\npreparation of a soluble\nsalt allow 1 mark only\nfor M3 for a suitable\nmethod of drying the\nsolid",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:6-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1008,7 +1602,7 @@
      "problem_md": "The teacher then sets up a circuit in a fume cupboard using the pure, dry sample of lead(II) bromide. + − positive electrode negative electrode lead(II) bromide crucible Explain why the lamp does not light when the lead(II) bromide is solid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nM1 solid lead(II) bromide does not conduct ALLOW lead(II) bromide\nelectricity only conducts when\nmolten\nALLOW when lead(II)\nbromide is solid no\nelectricity/current\nflow(s) through the\ncircuit/lamp\nM2 because ions cannot move/are in fixed positions REJECT reference to\n(delocalised) electrons\n/atoms cannot move in\nsolid",
+     "solution_md": "**Answer:** Solid lead(II) bromide does not conduct electricity because its ions are fixed in place and cannot move.\n\nSolid lead(II) bromide does not conduct electricity because the ions (Pb²⁺ and Br⁻) are held in fixed positions within the crystal lattice and cannot move freely to carry electrical charge. For a substance to conduct electricity, charged particles must be able to move through it, which only happens when lead(II) bromide is molten, allowing the ions to move and complete the circuit.",
      "mark_points": [
       {
        "id": "2022-01-6-b-MP1",
@@ -1032,6 +1626,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nM1 solid lead(II) bromide does not conduct ALLOW lead(II) bromide\nelectricity only conducts when\nmolten\nALLOW when lead(II)\nbromide is solid no\nelectricity/current\nflow(s) through the\ncircuit/lamp\nM2 because ions cannot move/are in fixed positions REJECT reference to\n(delocalised) electrons\n/atoms cannot move in\nsolid",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:6-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1041,7 +1657,7 @@
      "problem_md": "State what observation would be made at the positive electrode.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "brown vapour/gas/fumes (of bromine) ALLOW orange/orange-\nbrown",
+     "solution_md": "**Answer:** Brown vapour/gas/fumes (of bromine) or orange/orange-brown.\n\nAt the positive electrode, brown vapour or orange-brown fumes of bromine would be observed. This is because bromide ions are oxidized to form bromine molecules, which are released as a colored gas at the electrode.",
      "mark_points": [
       {
        "id": "2022-01-6-c-i-MP1",
@@ -1060,6 +1676,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "brown vapour/gas/fumes (of bromine) ALLOW orange/orange-\nbrown",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:6-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1069,7 +1707,7 @@
      "problem_md": "Explain how bromide ions in the molten lead(II) bromide become bromine molecules at the positive electrode.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following four points\nPenalise incorrect use\nof ide/ine once only\nM1 bromide ions are negatively charged / Br – ALLOW bromide ions\nare anions\nM2 (so bromide ions/they) are attracted to the ALLOW anode\npositive electrode\nM3 (at the positive electrode) bromide ions/they ALLOW bromide ions\nlose/give up electron(s) (to form bromine atoms) are oxidised\nALLOW Br - → Br + e(-)\nM4 (bromine atoms) join in pairs to form bromine ALLOW Br + Br → Br₂\nmolecules/Br₂ OWTTE\n2Br - → Br₂ + 2e(-)\nscores M1 M3 and M4",
+     "solution_md": "**Answer:** Bromide ions are negatively charged and attracted to the positive electrode. At the positive electrode, bromide ions lose electrons (are oxidized) to form bromine atoms. These bromine atoms then join in pairs to form bromine molecules.\n\nBromide ions (Br⁻) are negatively charged and therefore attracted to the positive electrode (anode). At the positive electrode, each bromide ion loses an electron to form a bromine atom, a process known as oxidation. The bromine atoms then combine in pairs to form bromine molecules (Br₂), which is observed as brown vapor at the electrode. The overall reaction can be represented as 2Br⁻ → Br₂ + 2e⁻.",
      "mark_points": [
       {
        "id": "2022-01-6-c-ii-MP1",
@@ -1103,6 +1741,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following four points\nPenalise incorrect use\nof ide/ine once only\nM1 bromide ions are negatively charged / Br – ALLOW bromide ions\nare anions\nM2 (so bromide ions/they) are attracted to the ALLOW anode\npositive electrode\nM3 (at the positive electrode) bromide ions/they ALLOW bromide ions\nlose/give up electron(s) (to form bromine atoms) are oxidised\nALLOW Br - → Br + e(-)\nM4 (bromine atoms) join in pairs to form bromine ALLOW Br + Br → Br₂\nmolecules/Br₂ OWTTE\n2Br - → Br₂ + 2e(-)\nscores M1 M3 and M4",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:6-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1112,7 +1772,7 @@
      "problem_md": "Write an ionic half-equation for the reaction that occurs at the negative electrode. Include state symbols in your equation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Pb²⁺(l) + 2e(−) → Pb(s) ALLOW Pb(l)\nM1 formulae and balancing correct ALLOW multiples and\nfractions\nM2 both state symbols correct ALLOW M2 ECF if\ncharge on lead ion\nand/or balancing are\nincorrect",
+     "solution_md": "**Answer: Pb²⁺(l) + 2e⁻ → Pb(s).**\n\nAt the negative electrode the Pb²⁺ ions are attracted, and each ion gains two electrons to become a neutral lead atom — reduction. For the state symbols: the lead(II) bromide is molten, so the ions carry (l); the lead product is written (s) in the equation above, and (l) is equally fine because the metal may be molten in the hot crucible. The formulae are correct and the balancing checks out: one Pb on each side, and two electrons added to cancel the 2+ charge, giving a neutral charge overall on each side of the half-equation.",
      "mark_points": [
       {
        "id": "2022-01-6-d-MP1",
@@ -1136,6 +1796,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Pb²⁺(l) + 2e(−) → Pb(s) ALLOW Pb(l)\nM1 formulae and balancing correct ALLOW multiples and\nfractions\nM2 both state symbols correct ALLOW M2 ECF if\ncharge on lead ion\nand/or balancing are\nincorrect",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:6-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1159,7 +1841,7 @@
      "problem_md": "State the meaning of the term exothermic.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "gives out thermal energy/heat (energy)",
+     "solution_md": "**Answer:** gives out thermal energy/heat (energy)\n\nThe term exothermic means that the reaction releases thermal energy or heat into the surroundings. In this reaction between hydrogen and chlorine, energy is given out, making it exothermic.",
      "mark_points": [
       {
        "id": "2022-01-7-a-MP1",
@@ -1178,6 +1860,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "gives out thermal energy/heat (energy)",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:7-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1187,7 +1891,7 @@
      "problem_md": "The table gives the bond energies for the H H and H Cl bonds. Bond H H H Cl Bond energy in kJ / mol 436 431 Use the equation and information from the table to calculate the bond energy of the Cl Cl bond. bond energy = kJ / mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• M1 expression for Σ bond energies of\nreactants/bonds broken\n• M2 expression for Σ bond energies of\nproducts/bonds made or evaluation\n• M3 correct equation linking M1, M2 and value\nof ΔH\n• M4 evaluation of Cl-Cl bond energy\nExample calculation\nCorrect answer without\nworking scores 4\nM1 (Σ bond energies of reactants =) 436 + X ACCEPT E(Cl− Cl) or any\nsuitable symbol or\nexpression for X\nM2 (Σ bond energies of products =) 2 x 431 OR 862(kJ)\nM3 − 184 = 436 + X − 862 OR X = − 184 + 862 − 436\nALLOW M3 ECF if 431\nfor M2\nIf not used (-)184 in M3\ncan only score M1 M2\nM3 subsumes M1 M2\nM4 X = 242 (kJ/mol)\nALLOW M4 ECF on M3\nas long as M3 involves\n436, X, 862 (or 431) and\n(-)184",
+     "solution_md": "**Answer:** 242 kJ/mol\n\n*Step 1:* Write the expression for the sum of bond energies of the reactants (bonds broken):\nΣ bond energies of reactants = 436 + X (where X is the Cl-Cl bond energy)\n\n*Step 2:* Write the expression for the sum of bond energies of the products (bonds made):\nΣ bond energies of products = 2 × 431 = 862 kJ/mol\n\n*Step 3:* Set up the equation linking the bond energies and the enthalpy change:\nΔH = Σ bond energies of reactants - Σ bond energies of products\n-184 = (436 + X) - 862\n\n*Step 4:* Solve for X:\nX = -184 + 862 - 436\nX = 242 kJ/mol",
      "mark_points": [
       {
        "id": "2022-01-7-b-MP1",
@@ -1233,6 +1937,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• M1 expression for Σ bond energies of\nreactants/bonds broken\n• M2 expression for Σ bond energies of\nproducts/bonds made or evaluation\n• M3 correct equation linking M1, M2 and value\nof ΔH\n• M4 evaluation of Cl-Cl bond energy\nExample calculation\nCorrect answer without\nworking scores 4\nM1 (Σ bond energies of reactants =) 436 + X ACCEPT E(Cl− Cl) or any\nsuitable symbol or\nexpression for X\nM2 (Σ bond energies of products =) 2 x 431 OR 862(kJ)\nM3 − 184 = 436 + X − 862 OR X = − 184 + 862 − 436\nALLOW M3 ECF if 431\nfor M2\nIf not used (-)184 in M3\ncan only score M1 M2\nM3 subsumes M1 M2\nM4 X = 242 (kJ/mol)\nALLOW M4 ECF on M3\nas long as M3 involves\n436, X, 862 (or 431) and\n(-)184",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:7-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1242,7 +1968,7 @@
      "problem_md": "Explain why this reaction is exothermic. Refer to bond-breaking and bond-making in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following three points\nM1 energy needed to break bonds / bond-breaking is ALLOW energy is\nendothermic absorbed/taken in\nM2 energy given out when bonds are formed / ALLOW energy is released\nbond-forming is exothermic\nM3 energy given out is greater than energy needed\n(so exothermic) OWTTE M3 DEP M1 M2\nmore energy released\nwhen new bonds are\nformed (in products) than\nis needed to break the\nbonds (in reactants)\nOWTTE scores M1 M2 M3\nIf any contradictory\nstatements max 1",
+     "solution_md": "**Answer:** Energy is needed to break the bonds in the reactants (H-H and Cl-Cl bonds), which is an endothermic process. Energy is released when new bonds are formed in the products (H-Cl bonds), which is an exothermic process. More energy is released when the H-Cl bonds are formed than is needed to break the H-H and Cl-Cl bonds, so the overall reaction is exothermic.",
      "mark_points": [
       {
        "id": "2022-01-7-c-MP1",
@@ -1271,6 +1997,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following three points\nM1 energy needed to break bonds / bond-breaking is ALLOW energy is\nendothermic absorbed/taken in\nM2 energy given out when bonds are formed / ALLOW energy is released\nbond-forming is exothermic\nM3 energy given out is greater than energy needed\n(so exothermic) OWTTE M3 DEP M1 M2\nmore energy released\nwhen new bonds are\nformed (in products) than\nis needed to break the\nbonds (in reactants)\nOWTTE scores M1 M2 M3\nIf any contradictory\nstatements max 1",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:7-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1280,7 +2028,7 @@
      "problem_md": "Complete the reaction profile diagram to show the position of the products, the enthalpy change (ΔH) and the activation energy (Ea) for the reaction. Energy H₂ + Cl₂",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 horizontal line to show products below reactants\nand to the right of reactants and labelled 2HCl ALLOW products for 2HCl\nM2 vertical line from H₂ + Cl₂ level to 2HCl/products ACCEPT double headed\nlevel and labelled enthalpy change/ΔH/ -184 arrow or arrow pointing\nfrom H₂ + Cl₂ level to\n2HCl/products level\nREJECT arrow pointing\nfrom 2HCl/products level\nto H₂ + Cl₂ level\nM3 curve with hump/peak shown on diagram going\nup from H₂ + Cl₂ line and ending at 2HCl/products\nline\nM4 vertical line from H₂ + Cl₂ level to top of hump ACCEPT double headed\nlevel and labelled activation energy/Ea arrow or arrow pointing\nfrom H₂ + Cl₂ level to top\nof hump\nREJECT arrow pointing\nfrom top of hump to H₂ +\nCl₂ level\nIf endothermic diagram\nshown, can score M2 M3\n(peak/hump must be\nabove products line) and\nM4 Total 12",
+     "solution_md": "**Answer:** The reaction profile should show:\n- Products (2HCl) at a lower energy level than the reactants (H₂ + Cl₂)\n- An enthalpy change (ΔH) arrow pointing from the reactants level to the products level, labeled as ΔH or -184 kJ\n- A reaction curve with a peak/hump between the reactants and products\n- An activation energy (Ea) arrow pointing from the reactants level to the peak of the curve, labeled as Ea\n\nThe reaction profile diagram should have the reactants (H₂ + Cl₂) on the left at a higher energy level. The products (2HCl) should be on the right at a lower energy level, showing the exothermic nature of the reaction. A curve should connect these points with a peak in between. The enthalpy change (ΔH) should be shown as the vertical difference between the reactants and products levels, pointing downward. The activation energy (Ea) should be shown as the vertical difference between the reactants level and the peak of the curve.",
      "mark_points": [
       {
        "id": "2022-01-7-d-MP1",
@@ -1327,6 +2075,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 horizontal line to show products below reactants\nand to the right of reactants and labelled 2HCl ALLOW products for 2HCl\nM2 vertical line from H₂ + Cl₂ level to 2HCl/products ACCEPT double headed\nlevel and labelled enthalpy change/ΔH/ -184 arrow or arrow pointing\nfrom H₂ + Cl₂ level to\n2HCl/products level\nREJECT arrow pointing\nfrom 2HCl/products level\nto H₂ + Cl₂ level\nM3 curve with hump/peak shown on diagram going\nup from H₂ + Cl₂ line and ending at 2HCl/products\nline\nM4 vertical line from H₂ + Cl₂ level to top of hump ACCEPT double headed\nlevel and labelled activation energy/Ea arrow or arrow pointing\nfrom H₂ + Cl₂ level to top\nof hump\nREJECT arrow pointing\nfrom top of hump to H₂ +\nCl₂ level\nIf endothermic diagram\nshown, can score M2 M3\n(peak/hump must be\nabove products line) and\nM4 Total 12",
+      "source_reference": "MS of record for 2022-01/2CR (sha256 371e31a747194f00… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2CR QP (extracted part of record)",
+       "2022-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2CR:7-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-26T21:36:39Z",
- "generator": "official_examq_extract.py v0.24.0 (ADR-039) series=2023-01 paper=1PR",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2023-01 paper=1PR + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:physics:4ph1:2023-01:4PH1/1PR",
  "source": {
   "qp_sha256": "d518d13b432b3b6c6b8f64b5db0ed1285c1b1dfda98bf0ae6d164ee02c761d5d",
@@ -34,7 +34,7 @@
      "problem_md": "Which diagram shows a light ray correctly reflected from a mirror? mirror mirror A B mirror mirror C D",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C;\nA cannot be correct as the angle of reflection is not\nequal to the angle of reflection.\nB and D cannot be correct as the ray penetrates\ninto the mirror rather than reflects.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-1-a-MP1",
@@ -65,7 +65,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "C;\nA cannot be correct as the angle of reflection is not\nequal to the angle of reflection.\nB and D cannot be correct as the ray penetrates\ninto the mirror rather than reflects.",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)",
@@ -74,7 +83,7 @@
      "problem_md": "Name the equipment needed to measure the angle of incidence on a ray diagram.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "protractor;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-1-b-MP1",
@@ -107,7 +116,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "protractor;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(c)(i)",
@@ -116,7 +134,7 @@
      "problem_md": "Determine the time taken for the light to travel from the Earth to the Moon and back again. time taken = s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "attempt at measuring the (time) difference\nbetween the two peaks;\n2.5 s;\naward both marks if\ncorrect answer on\nanswer line",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-1-c-i-MP1",
@@ -135,7 +153,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "attempt at measuring the (time) difference\nbetween the two peaks;\n2.5 s;\naward both marks if\ncorrect answer on\nanswer line",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(c)(ii)",
@@ -144,7 +171,7 @@
      "problem_md": "The speed of light is 3.0 × 10⁵ km/s. Calculate the total distance travelled by the light from the laser. [average speed = distance moved ÷ time taken] total distance = km",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution and rearrangement into given eqn; ECF from (c)(i)\nevaluation;\ncorrect answer: 750 000 (km) accept answer given in\nstandard form\ne.g. distance = speed × time\ndistance = 300 000 × 2.5\ndistance = 750 000 (km)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-1-c-ii-MP1",
@@ -163,7 +190,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution and rearrangement into given eqn; ECF from (c)(i)\nevaluation;\ncorrect answer: 750 000 (km) accept answer given in\nstandard form\ne.g. distance = speed × time\ndistance = 300 000 × 2.5\ndistance = 750 000 (km)",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(c)(iii)",
@@ -172,7 +208,7 @@
      "problem_md": "Calculate the distance from the Earth to the Moon. distance = km",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "division of candidate’s answer for (ii) by 2;\ncorrect answer: 375 000 (km)\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-1-c-iii-MP1",
@@ -191,7 +227,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "division of candidate’s answer for (ii) by 2;\ncorrect answer: 375 000 (km)\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -214,7 +259,7 @@
      "problem_md": "Draw the orbit of the Earth’s Moon on the diagram.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any orbit around Earth;\ncircular orbit centred on Earth;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-2-a-i-MP1",
@@ -247,7 +292,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any orbit around Earth;\ncircular orbit centred on Earth;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(a)(ii)",
@@ -256,7 +310,7 @@
      "problem_md": "Draw the orbit of a comet on the diagram.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any elliptical orbit around Sun; accept incomplete or\nfull orbit;\nwith focus at Sun; accept\nparabolic/hyperbolic\npath with Sun at focus\nfor 2 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-2-a-ii-MP1",
@@ -289,7 +343,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any elliptical orbit around Sun; accept incomplete or\nfull orbit;\nwith focus at Sun; accept\nparabolic/hyperbolic\npath with Sun at focus\nfor 2 marks",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)",
@@ -298,7 +361,7 @@
      "problem_md": "Earth orbits the Sun in 365 days with an orbital radius of 150 000 000 km. Calculate the Earth’s orbital speed in km/s. orbital speed = km/s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "evidence of correct conversion from days to seconds;\nsubstitution into given formula;\ncorrect evaluation;\nCorrect answer: 30 km/s\ne.g.\n365 × 24 × 60 × 60 = 31.5 × 10⁶ s\nOrbital speed = (2 π r ) ÷ T\nOrbital speed = ( 2 x π ×150 000 000) / 31.5…. × 10⁶ s\nOrbital speed = 29.9 km/s",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-2-b-MP1",
@@ -317,7 +380,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "evidence of correct conversion from days to seconds;\nsubstitution into given formula;\ncorrect evaluation;\nCorrect answer: 30 km/s\ne.g.\n365 × 24 × 60 × 60 = 31.5 × 10⁶ s\nOrbital speed = (2 π r ) ÷ T\nOrbital speed = ( 2 x π ×150 000 000) / 31.5…. × 10⁶ s\nOrbital speed = 29.9 km/s",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(c)",
@@ -347,7 +419,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B – gravitational;\nA, C and D cannot be correct as only the gravitational\nforce is responsible for keeping planets in orbit\naround their star.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-2-c-MP1",
@@ -366,7 +438,16 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "B – gravitational;\nA, C and D cannot be correct as only the gravitational\nforce is responsible for keeping planets in orbit\naround their star.",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(d)",
@@ -375,7 +456,7 @@
      "problem_md": "Describe the evolution of the Sun from the first stage of its evolution to the final stage of its evolution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "starts as nebula/cloud (of gas);\nreference to main sequence;\nfinishes as white dwarf; ignore black dwarf\nPLUS at least ONE, in the correct place, from\nprotostar/red (super) giant/planetary nebula; reject supernova for\nthis mark\ne.g.\nnebula → protostar → main sequence → red giant →\nwhite dwarf and planetary nebula\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-2-d-MP1",
@@ -394,7 +475,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "starts as nebula/cloud (of gas);\nreference to main sequence;\nfinishes as white dwarf; ignore black dwarf\nPLUS at least ONE, in the correct place, from\nprotostar/red (super) giant/planetary nebula; reject supernova for\nthis mark\ne.g.\nnebula → protostar → main sequence → red giant →\nwhite dwarf and planetary nebula\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -413,7 +503,7 @@
      "problem_md": "Use information from the graph to determine the terminal velocity of the balloon and mass. terminal velocity = m/s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "8.2 (m/s) ;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-3-a-i-MP1",
@@ -446,7 +536,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "8.2 (m/s) ;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(a)(ii)",
@@ -455,7 +554,7 @@
      "problem_md": "Explain how the balloon reaches terminal velocity. You should use ideas about forces acting on the balloon in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any TWO from: ignore reference to upthrust\nMP1. reference to weight and drag; accept water friction or\nwater resistance for “drag”\naccept ‘gravitational force’\nfor ‘weight’\nMP2. weight greater than drag;\nMP3. resultant force causes acceleration; \"F=ma\" is insufficient by\nitself\nMP4. drag increases with speed;\nPLUS\nweight = drag at terminal velocity/eq;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-3-a-ii-MP1",
@@ -474,7 +573,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any TWO from: ignore reference to upthrust\nMP1. reference to weight and drag; accept water friction or\nwater resistance for “drag”\naccept ‘gravitational force’\nfor ‘weight’\nMP2. weight greater than drag;\nMP3. resultant force causes acceleration; \"F=ma\" is insufficient by\nitself\nMP4. drag increases with speed;\nPLUS\nweight = drag at terminal velocity/eq;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)(i)",
@@ -483,7 +591,7 @@
      "problem_md": "State the formula linking pressure difference, height, density and gravitational field strength.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "pressure difference = height × density × g ; accept depth for height\naccept accepted symbols\ne.g. p, h, d (for height), d or\nρ (for density),\naccept any correct\nrearrangement\nreject ‘gravity’ for ‘g’",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-3-b-i-MP1",
@@ -502,7 +610,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "pressure difference = height × density × g ; accept depth for height\naccept accepted symbols\ne.g. p, h, d (for height), d or\nρ (for density),\naccept any correct\nrearrangement\nreject ‘gravity’ for ‘g’",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)(ii)",
@@ -511,7 +628,7 @@
      "problem_md": "Calculate the increase in pressure on the balloon when it has reached a depth of 25 m in the water. [for water, density = 1000 kg/m³] pressure increase = Pa",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution; accept use of 9.8(1) for\n‘g’ giving 245 000 (Pa)\nevaluation;\ncorrect answer: 250 000 (Pa) POT error gives −1 except if\nno evidence of use of ‘g’\ne.g. pressure difference = height × density × g\npressure difference = 25 × 1000 × 10\npressure difference = 250 000 (Pa)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-3-b-ii-MP1",
@@ -530,7 +647,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution; accept use of 9.8(1) for\n‘g’ giving 245 000 (Pa)\nevaluation;\ncorrect answer: 250 000 (Pa) POT error gives −1 except if\nno evidence of use of ‘g’\ne.g. pressure difference = height × density × g\npressure difference = 25 × 1000 × 10\npressure difference = 250 000 (Pa)",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)(iii)",
@@ -539,7 +665,7 @@
      "problem_md": "At the surface, the atmospheric pressure on the balloon is 1.0 × 10⁵ Pa. Show that the total pressure on the balloon at a depth of 25 m is 3.5 × 10⁵ Pa.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "addition of 1.0 × 10⁵ to candidate’s answer to accept answer not given in\n(ii); standard form\ncorrect answer: 3.5 × 10 5 (Pa)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-3-b-iii-MP1",
@@ -558,7 +684,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "addition of 1.0 × 10⁵ to candidate’s answer to accept answer not given in\n(ii); standard form\ncorrect answer: 3.5 × 10 5 (Pa)",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)(iv)",
@@ -567,7 +702,7 @@
      "problem_md": "At the surface, where the pressure is 1.0 × 10⁵ Pa, the balloon has a volume of 0.46 m³. Calculate the volume of the balloon at a depth of 25 m. volume = m³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into given equation; subs and rearrange can be in\neither order;\nrearrangement;\ncorrect evaluation;\ncorrect answer: 0.13(14) (m³) condone use of 2.5 × 10⁵ Pa\ngiving V = 0.18… (m³) for 2\ne.g. p₁ × V₁ = p₂ × V₂ condone use of 2.45 × 10⁵ Pa\n1.0 × 10⁵ × 0.46 = 3.5 × 10⁵ × V₂ giving V = 0.188… (m³) for 2\nV₂ = (1.0 × 10⁵ × 0.46) ÷ (3.5 × 10⁵ ) marks\nV₂ = 0.1314 (m³)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-3-b-iv-MP1",
@@ -586,7 +721,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into given equation; subs and rearrange can be in\neither order;\nrearrangement;\ncorrect evaluation;\ncorrect answer: 0.13(14) (m³) condone use of 2.5 × 10⁵ Pa\ngiving V = 0.18… (m³) for 2\ne.g. p₁ × V₁ = p₂ × V₂ condone use of 2.45 × 10⁵ Pa\n1.0 × 10⁵ × 0.46 = 3.5 × 10⁵ × V₂ giving V = 0.188… (m³) for 2\nV₂ = (1.0 × 10⁵ × 0.46) ÷ (3.5 × 10⁵ ) marks\nV₂ = 0.1314 (m³)",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -609,7 +753,7 @@
      "problem_md": "Draw a circuit diagram that the student could use for this investigation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "correct symbols for all components;\ncomponents connected in a series circuit; ignore ammeter and\nvoltmeter\nammeter in series with lamp;\nvoltmeter in parallel with lamp;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-4-a-MP1",
@@ -638,7 +782,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "correct symbols for all components;\ncomponents connected in a series circuit; ignore ammeter and\nvoltmeter\nammeter in series with lamp;\nvoltmeter in parallel with lamp;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)(i)",
@@ -647,7 +800,7 @@
      "problem_md": "Plot the results on the grid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "all points plotted correctly; within half a small\nsquare",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-4-b-i-MP1",
@@ -678,7 +831,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "all points plotted correctly; within half a small\nsquare",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)(ii)",
@@ -687,7 +849,7 @@
      "problem_md": "Draw the curve of best fit. 1.0 0.8 0.6 Current in A 0.4 0.2 0.0 0.0 1.0 2.0 3.0 4.0 5.0 6.0 7.0 Voltage in V",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "curve passes within half a small square of all points; by eye",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-4-b-ii-MP1",
@@ -705,7 +867,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "curve passes within half a small square of all points; by eye",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(c)(i)",
@@ -714,7 +885,7 @@
      "problem_md": "Suggest how the student could improve their investigation to find out whether a straight line or curve is more appropriate.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea of taking more data at different voltages;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-4-c-i-MP1",
@@ -733,7 +904,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea of taking more data at different voltages;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(c)(ii)",
@@ -742,7 +922,7 @@
      "problem_md": "Explain why the student should not expect current to be proportional to voltage for this filament lamp.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any TWO from:\nMP1. current (in filament) heats up the filament; allow idea that\nhigher voltage will\nincrease the\ntemperature of the\nfilament\ncondone ‘lamp’ for\nfilament\nMP2. resistance changes with temperature;\nMP3. idea that change of resistance affects gradient\n(of graph);\nallow 'increasing\nresistance decreases\ncurrent for the same\nvoltage' for MP2 and\nMP3\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-4-c-ii-MP1",
@@ -761,7 +941,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any TWO from:\nMP1. current (in filament) heats up the filament; allow idea that\nhigher voltage will\nincrease the\ntemperature of the\nfilament\ncondone ‘lamp’ for\nfilament\nMP2. resistance changes with temperature;\nMP3. idea that change of resistance affects gradient\n(of graph);\nallow 'increasing\nresistance decreases\ncurrent for the same\nvoltage' for MP2 and\nMP3\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -787,7 +976,7 @@
      "problem_md": "Describe the difference between nuclear fusion and nuclear fission.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "fission is the splitting of a nucleus; allow “breaking down”,\n“dividing” for splitting\nfusion is the joining of (two) nuclei; allow “fusing”,\n“combining” for joining\nreject “atom” for\n“nucleus”\"",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-5-a-MP1",
@@ -806,7 +995,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "fission is the splitting of a nucleus; allow “breaking down”,\n“dividing” for splitting\nfusion is the joining of (two) nuclei; allow “fusing”,\n“combining” for joining\nreject “atom” for\n“nucleus”\"",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(b)(i)",
@@ -815,7 +1013,7 @@
      "problem_md": "Complete the nuclear equation for the fusion of hydrogen-3 and hydrogen-2. 1 H + H → He + 2 2 X",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "mass number = 1;\natomic number = 0;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-5-b-i-MP1",
@@ -834,7 +1032,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "mass number = 1;\natomic number = 0;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(b)(ii)",
@@ -843,7 +1050,7 @@
      "problem_md": "Discuss potential safety advantages of a fusion reactor compared with a fission reactor. You should refer to the products of this fusion reaction and to the fission reaction of uranium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any THREE from: accept RA\nMP1. idea that reactants are not (as) hazardous\nfor fusion;\nMP2. idea that products of fusion are not allow reference to no\nradioactive; gamma radiation from\nfusion\nMP3. (so) no {mutations/damage to\ncells/tissue/cancer} ;\nMP4. (so) no long-term storage problems;\nMP5. idea that no shielding is required;\nMP6. idea of lower or no risk of meltdown for\nfusion;\nMP7. idea that there is no runaway chain\nreaction for fusion;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-5-b-ii-MP1",
@@ -862,7 +1069,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any THREE from: accept RA\nMP1. idea that reactants are not (as) hazardous\nfor fusion;\nMP2. idea that products of fusion are not allow reference to no\nradioactive; gamma radiation from\nfusion\nMP3. (so) no {mutations/damage to\ncells/tissue/cancer} ;\nMP4. (so) no long-term storage problems;\nMP5. idea that no shielding is required;\nMP6. idea of lower or no risk of meltdown for\nfusion;\nMP7. idea that there is no runaway chain\nreaction for fusion;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(c)",
@@ -871,7 +1087,7 @@
      "problem_md": "The half-life of a radioactive isotope is 12 years. The activity of a sample of this isotope is 120 kBq. Calculate the activity of this sample after 48 years. activity = kBq",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "evidence of activity halved;\nevidence of activity halved four times only; allow reference to 4 half\nlives, including showing\nthat 48/12 = 4\ncorrect evaluation;\ncorrect answer: 7.5 (kBq)\ne.g. 120 ÷ 2 = 60\n$60 \\div 2 = 30$\n$30 \\div 2 = 15$\n$15 \\div 2 = 7.5$",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-5-c-MP1",
@@ -890,7 +1106,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "evidence of activity halved;\nevidence of activity halved four times only; allow reference to 4 half\nlives, including showing\nthat 48/12 = 4\ncorrect evaluation;\ncorrect answer: 7.5 (kBq)\ne.g. 120 ÷ 2 = 60\n$60 \\div 2 = 30$\n$30 \\div 2 = 15$\n$15 \\div 2 = 7.5$",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -913,7 +1138,7 @@
      "problem_md": "Explain the main method of heat transfer from the chip to the surroundings for case X.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any THREE from:\nMP1. correct reference to convection;\nMP2. fan aids convection;\nMP3. reference to conduction not being the main method;\nMP4. (since) {plastic/air} is a poor conductor/good\ninsulator;\nMP5. white (materials) are poor at emitting /eq; allow idea of\nheat reflecting\nback / not\nabsorbing well\nfrom this\ninterior white\nsurface",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-6-a-MP1",
@@ -932,7 +1157,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any THREE from:\nMP1. correct reference to convection;\nMP2. fan aids convection;\nMP3. reference to conduction not being the main method;\nMP4. (since) {plastic/air} is a poor conductor/good\ninsulator;\nMP5. white (materials) are poor at emitting /eq; allow idea of\nheat reflecting\nback / not\nabsorbing well\nfrom this\ninterior white\nsurface",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)",
@@ -941,7 +1175,7 @@
      "problem_md": "Explain the main method of heat transfer from the chip to the surroundings for case Y.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any THREE from:\nMP1. correct reference to conduction;\nMP2. since {metals/aluminium} conducts well;\nMP3. reference to convection not being the main method;\nMP4. as hot air particles can’t circulate (from inside to\noutside);\nMP5. black (materials) are good at emitting/eq; allow idea of\nheat being\nabsorbed well\nfrom the\ninterior black\nsurface",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-6-b-MP1",
@@ -960,7 +1194,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any THREE from:\nMP1. correct reference to conduction;\nMP2. since {metals/aluminium} conducts well;\nMP3. reference to convection not being the main method;\nMP4. as hot air particles can’t circulate (from inside to\noutside);\nMP5. black (materials) are good at emitting/eq; allow idea of\nheat being\nabsorbed well\nfrom the\ninterior black\nsurface",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(c)(i)",
@@ -969,7 +1212,7 @@
      "problem_md": "State the formula linking power, current and voltage.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "power = voltage × current; accept ‘P = IV’\naccept any\ncorrect\nrearrangement",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-6-c-i-MP1",
@@ -988,7 +1231,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "power = voltage × current; accept ‘P = IV’\naccept any\ncorrect\nrearrangement",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(c)(ii)",
@@ -997,7 +1249,7 @@
      "problem_md": "The small computer operates at a voltage of 5.1 V with a current of 2.9 A. Calculate the power of the small computer. Give the unit. power = unit",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution;\nevaluation;\nwatt or W as the unit;\ncorrect answer: 15 watts accept\n14.8,14.79 W\ne.g. power = voltage × current\npower = 5.1 × 2.9\npower = 14.8 watts\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-6-c-ii-MP1",
@@ -1016,7 +1268,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution;\nevaluation;\nwatt or W as the unit;\ncorrect answer: 15 watts accept\n14.8,14.79 W\ne.g. power = voltage × current\npower = 5.1 × 2.9\npower = 14.8 watts\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1056,7 +1317,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "C – 51°;\nAngle should be measured and cannot be either A, B\nor D.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-7-a-i-MP1",
@@ -1075,7 +1336,16 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "C – 51°;\nAngle should be measured and cannot be either A, B\nor D.",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(a)(ii)",
@@ -1084,7 +1354,7 @@
      "problem_md": "State the formula linking refractive index, angle of incidence and angle of refraction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "refractive index = sin (i)/sin (r); allow n, η for\nrefractive index",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-7-a-ii-MP1",
@@ -1103,7 +1373,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "refractive index = sin (i)/sin (r); allow n, η for\nrefractive index",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(a)(iii)",
@@ -1112,7 +1391,7 @@
      "problem_md": "The block has a refractive index of 1.52 Use the formula to show that the angle of refraction is about 30° for the ray at point K.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution; allow ECF from (i)\nrearrangement;\ncorrect evaluation;\ncorrect answer: 31 degrees answers of 26.66…,\n28.76…, 32.06… all\nscore 3 marks ECF\ne.g\nrefractive index = sin (i)/sin (r)\n1.52 = sin(51)/sin(r)\nsin(r) = sin(51)/1.52\nsin(r) = 0.511…\nr = sin⁻¹(0.511…) = 30.7… degrees",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-7-a-iii-MP1",
@@ -1131,7 +1410,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution; allow ECF from (i)\nrearrangement;\ncorrect evaluation;\ncorrect answer: 31 degrees answers of 26.66…,\n28.76…, 32.06… all\nscore 3 marks ECF\ne.g\nrefractive index = sin (i)/sin (r)\n1.52 = sin(51)/sin(r)\nsin(r) = sin(51)/1.52\nsin(r) = 0.511…\nr = sin⁻¹(0.511…) = 30.7… degrees",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(b)(i)",
@@ -1140,7 +1428,7 @@
      "problem_md": "The refractive index of the block is 1.52 Calculate the critical angle of the block.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "use of formula sin c = 1/n;\nsubstitution;\ncorrect evaluation;\ncorrect answer: 41 (degrees)\ne.g.\nsin c = 1/n\nsin c = 1/1.52\nc = sin−1(1/1.52) = 41.1 (degrees)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-7-b-i-MP1",
@@ -1159,7 +1447,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "use of formula sin c = 1/n;\nsubstitution;\ncorrect evaluation;\ncorrect answer: 41 (degrees)\ne.g.\nsin c = 1/n\nsin c = 1/1.52\nc = sin−1(1/1.52) = 41.1 (degrees)",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(b)(ii)",
@@ -1168,7 +1465,7 @@
      "problem_md": "State what happens to the ray at point L.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "total internal reflection (TIR) /\nangle of incidence is above the critical angle and so\nreflects;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-7-b-ii-MP1",
@@ -1187,7 +1484,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "total internal reflection (TIR) /\nangle of incidence is above the critical angle and so\nreflects;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1206,7 +1512,7 @@
      "problem_md": "Name the equipment the student could use to measure the mass of the balloon.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "balance; condone scales\nreject scale",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-8-a-i-MP1",
@@ -1225,7 +1531,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "balance; condone scales\nreject scale",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(a)(ii)",
@@ -1234,7 +1549,7 @@
      "problem_md": "Suggest how the student could improve the reliability of their data.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "take repeats and either\nfind mean, identify or remove anomalies;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-8-a-ii-MP1",
@@ -1253,7 +1568,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "take repeats and either\nfind mean, identify or remove anomalies;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(b)",
@@ -1262,7 +1586,7 @@
      "problem_md": "The table shows the student’s results. Mass of empty balloon in g 15.00 Mass of balloon when full of air in g 15.61 Volume of air in cm³ 490 Calculate the density of air to 2 significant figures. Give the unit. density = unit",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "mass of air is 0.61 g;\ncorrect use of formula: density = mass/volume;\ncorrect evaluation to 2 sf; −1 POT error\nappropriate unit i.e. g/cm³;\ncorrect answer = 0.0012 g/cm³ accept use of standard\nform i.e. 1.2(4) × 10⁻³\ng/cm³\ne.g.\nmass of air = 15.61 − 15.00 = 0.61\ndensity = mass ÷ volume\ndensity = 0.61 ÷ 490\ndensity = 0.00124 g/cm³\ndensity = 0.0012 g/cm³ to 2 sf",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-8-b-MP1",
@@ -1293,7 +1617,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "mass of air is 0.61 g;\ncorrect use of formula: density = mass/volume;\ncorrect evaluation to 2 sf; −1 POT error\nappropriate unit i.e. g/cm³;\ncorrect answer = 0.0012 g/cm³ accept use of standard\nform i.e. 1.2(4) × 10⁻³\ng/cm³\ne.g.\nmass of air = 15.61 − 15.00 = 0.61\ndensity = mass ÷ volume\ndensity = 0.61 ÷ 490\ndensity = 0.00124 g/cm³\ndensity = 0.0012 g/cm³ to 2 sf",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(c)",
@@ -1302,7 +1635,7 @@
      "problem_md": "Describe how the volume of the balloon full of air could be measured using a large beaker and some water. You may use a diagram to help your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any THREE from:\nMP1. any reference to displacement method;\nMP2. measure original volume of water;\nMP3. (fully) submerge balloon;\nMP4. re-measure volume of water;\nMP5. subtract one volume from the other;\nallow reference to\ndisplacement to a\ndifferent vessel and use\nof measuring cylinder or\nbeaker for three marks\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-8-c-MP1",
@@ -1321,7 +1654,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any THREE from:\nMP1. any reference to displacement method;\nMP2. measure original volume of water;\nMP3. (fully) submerge balloon;\nMP4. re-measure volume of water;\nMP5. subtract one volume from the other;\nallow reference to\ndisplacement to a\ndifferent vessel and use\nof measuring cylinder or\nbeaker for three marks\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1340,7 +1682,7 @@
      "problem_md": "State a precaution the teacher should take to make sure they are working safely with the radioactive sources.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any ONE from:\nwear gloves;\nuse tongs;\ndo not point source at anyone;\nkeep source at arm’s length; accept use of remote\ncontrol i.e. a robot\nkeep source in lead-lined box;\nkeep exposure time short; i.e. only have the\nsource out for as long as\nis necessary\nwear goggles;\nlead apron;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-9-a-i-MP1",
@@ -1359,7 +1701,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any ONE from:\nwear gloves;\nuse tongs;\ndo not point source at anyone;\nkeep source at arm’s length; accept use of remote\ncontrol i.e. a robot\nkeep source in lead-lined box;\nkeep exposure time short; i.e. only have the\nsource out for as long as\nis necessary\nwear goggles;\nlead apron;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(a)(ii)",
@@ -1368,7 +1719,7 @@
      "problem_md": "State the name of a detector the teacher could use to detect the radiation from each source.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Geiger-Muller tube (and counter); allow GM\ntube/counter/detector\ncondone ‘photographic\nfilm’",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-9-a-ii-MP1",
@@ -1387,7 +1738,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Geiger-Muller tube (and counter); allow GM\ntube/counter/detector\ncondone ‘photographic\nfilm’",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(b)",
@@ -1396,7 +1756,7 @@
      "problem_md": "Draw crosses (× ) in the table to show which type of radiation cannot penetrate each material in the table. Material Type of radiation 10 cm of air 2 cm of aluminium 10 cm of lead alpha beta gamma",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": ";;; each correct row scores\n1 mark",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-9-b-MP1",
@@ -1427,7 +1787,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": ";;; each correct row scores\n1 mark",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(c)(i)",
@@ -1436,7 +1805,7 @@
      "problem_md": "Calculate the kinetic energy (KE) of the alpha particle. KE = J",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "recall of KE = ½ m v²;\nsubstitution;\ncorrect evaluation; −1 POT error\ncorrect answer: 1.5 × 10⁻¹² (J)\ne.g.\nKE = ½ m v²\nKE = ½ × (6.6 × 10⁻²⁷) × (2.1 × 10⁷)²\nKE = 1.4553 x 10⁻¹² (J)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-9-c-i-MP1",
@@ -1455,7 +1824,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "recall of KE = ½ m v²;\nsubstitution;\ncorrect evaluation; −1 POT error\ncorrect answer: 1.5 × 10⁻¹² (J)\ne.g.\nKE = ½ m v²\nKE = ½ × (6.6 × 10⁻²⁷) × (2.1 × 10⁷)²\nKE = 1.4553 x 10⁻¹² (J)",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(c)(ii)",
@@ -1464,7 +1842,7 @@
      "problem_md": "State the work done on the alpha particle when its speed is reduced to 0 m/s by the sheet of paper. work done = J",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "candidate’s answer for (i)\ne.g. 1.5 × 10⁻¹² (J)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-9-c-ii-MP1",
@@ -1483,7 +1861,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "candidate’s answer for (i)\ne.g. 1.5 × 10⁻¹² (J)",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(c)(iii)",
@@ -1492,7 +1879,7 @@
      "problem_md": "State which energy store of the paper increases when the alpha particle is stopped.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "thermal;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-9-c-iii-MP1",
@@ -1511,7 +1898,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "thermal;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -1534,7 +1930,7 @@
      "problem_md": "Calculate the magnitude of the resultant force on the firework. magnitude of resultant force = N",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "26(.4) (N) ;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-10-a-i-MP1",
@@ -1553,7 +1949,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "26(.4) (N) ;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(a)(ii)",
@@ -1562,7 +1967,7 @@
      "problem_md": "State the formula linking resultant force, mass and acceleration.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(resultant) force = mass × acceleration; allow acceptable\nsymbols e.g. F, f,\nm, M, a, A\nallow any correct\nrearrangement;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-10-a-ii-MP1",
@@ -1581,7 +1986,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(resultant) force = mass × acceleration; allow acceptable\nsymbols e.g. F, f,\nm, M, a, A\nallow any correct\nrearrangement;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(a)(iii)",
@@ -1590,7 +2004,7 @@
      "problem_md": "The mass of the firework is 160 g. Calculate the acceleration of the firework. acceleration = m/s²",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "conversion of 160 g to 0.16 kg;\nrearrangement or substitution; allow ECF for\nincorrect resultant\nforce\ncorrect evaluation;\ncorrect answer: 165 (m/s²) Condone rounding\nto 160 or 170.\ne.g. acceleration = resultant force ÷ mass\nacceleration = 26.4 ÷ 0.16\nacceleration = 165 (m/s²)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-10-a-iii-MP1",
@@ -1609,7 +2023,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "conversion of 160 g to 0.16 kg;\nrearrangement or substitution; allow ECF for\nincorrect resultant\nforce\ncorrect evaluation;\ncorrect answer: 165 (m/s²) Condone rounding\nto 160 or 170.\ne.g. acceleration = resultant force ÷ mass\nacceleration = 26.4 ÷ 0.16\nacceleration = 165 (m/s²)",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(a)(iv)",
@@ -1618,7 +2041,7 @@
      "problem_md": "Explain how the acceleration of the firework changes between take‑off and running out of fuel. You can assume that the thrust force stays the same as the firework burns the fuel.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any THREE from: ignore references\nto running out of\nfuel reducing\nthrust/eq\nMP1. weight decreases; ignore references\nto energy\nMP2. air resistance increases;\nMP3. consistent inference of changing resultant force; DOP\nMP4. (therefore) changing acceleration; consistent with\nMP3",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-10-a-iv-MP1",
@@ -1637,7 +2060,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any THREE from: ignore references\nto running out of\nfuel reducing\nthrust/eq\nMP1. weight decreases; ignore references\nto energy\nMP2. air resistance increases;\nMP3. consistent inference of changing resultant force; DOP\nMP4. (therefore) changing acceleration; consistent with\nMP3",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(b)",
@@ -1646,7 +2078,7 @@
      "problem_md": "The firework makes a sound with constant frequency. As the firework moves upwards, people on the ground notice that the frequency of the sound they hear changes. This is called the Doppler effect. Explain how the Doppler effect causes the observed frequency of sound to change for the people on the ground.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any FOUR from: ignore references\nto region in front\nof rocket or an\napproaching rocket\nMP1. (observed) frequency decreases;\nMP2. speed of waves constant;\nMP3. wavefronts behind firework spread out/eq;\nMP4. causing an increased wavelength (at the\nobserver);\nMP5. reference to f = speed ÷ wavelength; allow any\nrearrangement\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-10-b-MP1",
@@ -1665,7 +2097,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any FOUR from: ignore references\nto region in front\nof rocket or an\napproaching rocket\nMP1. (observed) frequency decreases;\nMP2. speed of waves constant;\nMP3. wavefronts behind firework spread out/eq;\nMP4. causing an increased wavelength (at the\nobserver);\nMP5. reference to f = speed ÷ wavelength; allow any\nrearrangement\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1684,7 +2125,7 @@
      "problem_md": "Explain why the compass needles turn when the current is switched on.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "current provides a magnetic field/eq;\nmagnets in a magnetic field experience a\nforce/magnets line up along a field line/eq;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-11-a-i-MP1",
@@ -1703,7 +2144,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "current provides a magnetic field/eq;\nmagnets in a magnetic field experience a\nforce/magnets line up along a field line/eq;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(a)(ii)",
@@ -1712,7 +2162,7 @@
      "problem_md": "Using evidence from the compass needles in diagram 2, draw on diagram 2 the shape and direction of a magnetic field line produced by the current in the wire.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(circular) field line through all of the compass allow any circle\nneedles; concentric with the\nwire\narrow clockwise;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-11-a-ii-MP1",
@@ -1745,7 +2195,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(circular) field line through all of the compass allow any circle\nneedles; concentric with the\nwire\narrow clockwise;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(a)(iii)",
@@ -1754,7 +2213,7 @@
      "problem_md": "Suggest what happens to the magnetic field when the current in the wire is reversed.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "changes direction / eq;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-11-a-iii-MP1",
@@ -1773,7 +2232,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "changes direction / eq;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(b)",
@@ -1782,7 +2250,7 @@
      "problem_md": "The current in the wire is turned off. Diagram 3 shows the wire placed in a uniform magnetic field. wire N S power supply magnet Diagram 3 The current is now switched on. Draw an arrow to show the direction of the force on the wire.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "vertical;\nupwards;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-11-b-MP1",
@@ -1813,7 +2281,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "vertical;\nupwards;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(c)(i)",
@@ -1822,7 +2299,7 @@
      "problem_md": "When the wire is moved, a current is detected. Explain which direction the wire is moved in the magnetic field to produce a current in the wire.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "up / down; allow any inference of\nup/down\nidea of cutting field lines;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-11-c-i-MP1",
@@ -1841,7 +2318,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "up / down; allow any inference of\nup/down\nidea of cutting field lines;",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(c)(ii)",
@@ -1850,7 +2336,7 @@
      "problem_md": "Explain why a current is produced in the wire when the wire is moved in the magnetic field.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "cutting field lines induces a voltage across the allow emf or potential\nwire; difference or p.d. for\nvoltage\ncomplete circuit so voltage gives a current; allow idea of a force on\nelectron(s) causing\nthem to move\nPearson Education Limited. Registered company number 872828\nwith its registered office at 80 Strand, London, WC2R 0RL, United Kingdom",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-01-11-c-ii-MP1",
@@ -1869,7 +2355,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "cutting field lines induces a voltage across the allow emf or potential\nwire; difference or p.d. for\nvoltage\ncomplete circuit so voltage gives a current; allow idea of a force on\nelectron(s) causing\nthem to move\nPearson Education Limited. Registered company number 872828\nwith its registered office at 80 Strand, London, WC2R 0RL, United Kingdom",
+      "source_reference": "MS of record for 2023-01/1PR (sha256 78833cefc3e5eb91… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {

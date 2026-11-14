@@ -1,6 +1,6 @@
 # 4PH1/1PR — 2020-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-01:4PH1/1PR` · qp sha256 `04a650a3a37615aa…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-01:4PH1/1PR` · qp sha256 `04a650a3a37615aa…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -16,7 +16,10 @@ Which arrow represents the amplitude of the wave?
 - **(D)** S  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D – arrow S;
 > A is incorrect as arrow P shows twice the amplitude
@@ -36,7 +39,10 @@ Which arrow represents the wavelength of the wave?
 - **(D)** S
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B – arrow Q;
 > A is incorrect as arrow P shows twice the amplitude
@@ -56,7 +62,10 @@ What type of wave is this water wave?
 - **(D)** transverse  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D – transverse;
 > A is incorrect as water waves are not
@@ -73,7 +82,10 @@ What type of wave is this water wave?
 The time period of the wave is 2.7 s. Calculate the frequency of the wave. frequency= Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation ‘f= 1/T’;
 > evaluation;
@@ -95,7 +107,10 @@ The diagram shows a can filled with oil. oil
 The total pressure at the bottom of the can is 110 kPa. Atmospheric pressure is 101 kPa. Calculate the pressure difference due to the oil. pressure difference = kPa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9 (kPa);
 
@@ -106,7 +121,10 @@ The total pressure at the bottom of the can is 110 kPa. Atmospheric pressure is 
 State the formula linking pressure difference, height, density and gravitational field strength.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (liquid) pressure = depth (of liquid) × density × g; accept
 > d, h, height for depth
@@ -122,7 +140,10 @@ State the formula linking pressure difference, height, density and gravitational
 Calculate the height of the oil in the can. [density of oil = 960 kg/m³] height = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ecf from (a)
 > rearrangement;
@@ -161,7 +182,10 @@ Which of these factors affects thinking distance?
 - **(D)** condition of the road
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B – consumption of alcohol by the driver;
 > A is incorrect because condition of tyres only
@@ -183,7 +207,10 @@ Which of these factors affects both thinking distance and braking distance?
 - **(D)** speed of the vehicle  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D – speed of the vehicle;
 > A is incorrect because condition of brakes only
@@ -200,7 +227,10 @@ Which of these factors affects both thinking distance and braking distance?
 State the formula linking work done, force and distance moved.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > work done = force × distance; allow correct
 > rearrangements
@@ -216,7 +246,10 @@ State the formula linking work done, force and distance moved.
 The truck has 590 000 J of energy in its kinetic energy (KE) store before the driver applies the brakes. The braking force does work on the truck to reduce the KE store of the truck to 0 J. The braking distance is defined as the distance required for the KE store of the truck to reduce to 0 J when the brakes are applied. Calculate the braking distance of the truck. distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow subs and re-
 > arrange in either order
@@ -235,7 +268,10 @@ The truck has 590 000 J of energy in its kinetic energy (KE) store before the dr
 State the name of the energy store that has increased for the brakes.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > thermal;
 
@@ -246,7 +282,10 @@ State the name of the energy store that has increased for the brakes.
 State the method of energy transfer from the truck to the brakes.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > mechanic(ally);
 > Answer Notes Marks
@@ -263,7 +302,10 @@ Betelgeuse is a red supergiant star. Betelgeuse has a mass that is much larger t
 Betelgeuse is a red supergiant star. Betelgeuse has a mass that is much larger than the Sun. Describe the evolution of Betelgeuse through its entire life cycle.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1 nebula/gas cloud;
 > MP2 protostar;
@@ -288,7 +330,10 @@ A student drops a table tennis ball from rest. The ball falls 13 m to the ground
 > 🖼 crop required: table (qp.pdf p.11)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation v² = u² + (2 x a x s); accept mgh = 1/2mv²
 > evaluation of v2;
@@ -308,7 +353,10 @@ A student drops a table tennis ball from rest. The ball falls 13 m to the ground
 The student suggests that the ball will reach the ground with a speed that is less than 16 m/s because of air resistance. Use ideas about forces to justify the student’s suggestion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FIVE from:
 > MP1 ball has weight; allow ‘has
@@ -340,7 +388,10 @@ Complete the diagram by adding an instrument to measure the voltage of the LDR.
 ![diagram — official paper figure (qp.pdf p.12) — shared with asset_6_a_diagram_stem](assets/asset_6_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct symbol for voltmeter in parallel with any
 > component;
@@ -353,7 +404,10 @@ Complete the diagram by adding an instrument to measure the voltage of the LDR.
 State the formula linking voltage, current and resistance.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > V = I × R; allow any
 > re-arrangement
@@ -369,7 +423,10 @@ State the formula linking voltage, current and resistance.
 The current in the circuit is 7.8 mA. Calculate the voltage across the 73 ohm resistor. voltage across resistor = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation; POT error gives 1 mark
@@ -387,7 +444,10 @@ The current in the circuit is 7.8 mA. Calculate the voltage across the 73 ohm re
 Calculate the voltage across the LDR. voltage across LDR = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that voltages of two resistors in series adds up to
 > supply voltage;
@@ -405,7 +465,10 @@ Calculate the voltage across the LDR. voltage across LDR = V
 Describe the relationship between the resistance of the LDR and light intensity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > resistance decreases (with increasing L.I);
 > non-linear/decreasing rate/curve;
@@ -417,7 +480,10 @@ Describe the relationship between the resistance of the LDR and light intensity.
 The resistance of the LDR decreases. State the effect on the current in the circuit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > increases;
 
@@ -428,7 +494,10 @@ The resistance of the LDR decreases. State the effect on the current in the circ
 Explain why the voltage across the LDR decreases when the resistance of the LDR decreases.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > larger current means larger voltage across fixed resistor;
 > total voltage remains constant;
@@ -453,7 +522,10 @@ The unit of voltage is the volt. Which of these units is a volt?
 - **(D)** newton per coulomb
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B – joule per coulomb;
 > A is incorrect because this is not a correct unit for
@@ -469,7 +541,10 @@ The unit of voltage is the volt. Which of these units is a volt?
 State the formula linking energy transferred, voltage and charge.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > energy (transferred) = charge × voltage; allow standard symbols
 > and rearrangements
@@ -481,7 +556,10 @@ State the formula linking energy transferred, voltage and charge.
 Calculate the energy transferred to an electron when it passes through a voltage of 150 kV. [charge of electron = 1.6 × 10⁻¹⁹ C] energy transferred = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > conversion of kV to V;
@@ -497,7 +575,10 @@ Calculate the energy transferred to an electron when it passes through a voltage
 State the formula linking charge, current and time.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > charge = current × time; allow standard symbols
 > and rearrangements
@@ -509,7 +590,10 @@ State the formula linking charge, current and time.
 The charge on the generator discharges through the air as a spark. The charge takes a time of 0.68 ms to leave the generator. Calculate the mean (average) current in the air. mean current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution and re-arrangement;
 > conversion of ms to s;
@@ -537,7 +621,10 @@ A scientist investigates different samples of rock.
 The scientist wants to calculate the density of a rock sample. She needs to measure the mass and the volume of the rock. Describe how to obtain accurate measurements of the mass and the volume of the rock. You may draw a diagram to support your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FIVE from: ignore
 > • geometry
@@ -565,7 +652,10 @@ The scientist wants to calculate the density of a rock sample. She needs to meas
 State the formula linking density, mass and volume.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > density = mass / volume; accept correct
 > rearrangements
@@ -579,7 +669,10 @@ State the formula linking density, mass and volume.
 Rock X has a mass of 32 g and a volume of 12 cm³. Calculate the density of rock X. Give your answer to 2 significant figures. density = g/cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -599,7 +692,10 @@ Rock X is made from the same material as one of the samples in the table. Explai
 ![table — official paper figure (qp.pdf p.17) — shared with asset_8_b_table_stem](assets/asset_8_b_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > quartz;
 > as the density of rock X is the same as the density of quartz;
@@ -619,7 +715,10 @@ A deioniser is a device used in rooms where workers build sensitive electronic c
 Complete the equation that shows the alpha decay of polonium-210 into lead-206. 210 206 84 Po → 82 Pb + α
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4;
 > 2;
@@ -631,7 +730,10 @@ Complete the equation that shows the alpha decay of polonium-210 into lead-206. 
 The alpha particle ionises air molecules in the room. State what is meant by the term ionisation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > removal of electron(s) (from an atom); allow gaining
 > electron(s)
@@ -643,7 +745,10 @@ The alpha particle ionises air molecules in the room. State what is meant by the
 Explain why workers in the same room as the deioniser are not at risk from the alpha radiation it emits.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > alpha particles are absorbed by/cannot penetrate/ allow do not penetrate
 > stopped by a few cm in air; casing (of deionser)
@@ -658,7 +763,10 @@ Explain why workers in the same room as the deioniser are not at risk from the a
 State what is meant by the term half-life.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > time taken; accept any synonym
 > e.g. period/amount of
@@ -673,7 +781,10 @@ State what is meant by the term half-life.
 The initial activity of the polonium-210 source in the deioniser is 70 kBq. Calculate the activity of the source after 420 days. activity = kBq
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of halving of 70;
 > 420 days means 3 half-lives; accept however
@@ -696,7 +807,10 @@ This is a question about refraction.
 State the formula linking critical angle and refractive index.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > n =1/sin(c); accept any
 > rearrangement or word
@@ -709,7 +823,10 @@ State the formula linking critical angle and refractive index.
 Diamond has a critical angle of 26 degrees. Calculate the refractive index of diamond. refractive index =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -726,7 +843,10 @@ The diagram shows a light ray entering a block of diamond. Complete the diagram 
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_10_a_iii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct TIR at first boundary;
 > refraction at boundary at 7 o’clock; allow ECF for incorrect
@@ -742,7 +862,10 @@ The diagram shows a light ray entering a block of diamond. Complete the diagram 
 The student uses this equipment ● a ray box ● a rectangular glass block ● a protractor ● a pencil Describe how the student should collect her data. You may draw a diagram to support your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FOUR from:
 > MP1 any method of recording an incident ray; accept marks on a
@@ -763,7 +886,10 @@ The table shows the student’s results. sin(i) sin(r) 0.10 0.06 0.30 0.19 0.50 
 ![table — official paper figure (qp.pdf p.23)](assets/asset_10_b_ii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > axes labelled;
 > appropriate scale with data enclosed by 3 x 3 grid
@@ -777,7 +903,10 @@ The table shows the student’s results. sin(i) sin(r) 0.10 0.06 0.30 0.19 0.50 
 Draw a line of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > best fit straight line drawn with ruler; judge by eye
 
@@ -790,7 +919,10 @@ Use the graph to calculate the refractive index of the glass block. refractive i
 ![graph — official paper figure (qp.pdf p.23) — shared with 10(b)(ii)](assets/asset_10_b_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of gradient triangle used; accept markings on
 > graph or evidence of a
@@ -814,7 +946,10 @@ The diagram shows a model of the human breathing system. tube seal glass jar bal
 Explain, in terms of particles, why the pressure of the air inside the glass jar decreases.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from:
 > MP1 walls further apart;
@@ -837,7 +972,10 @@ Explain, in terms of particles, why the pressure of the air inside the glass jar
 Before the rubber sheet is pulled down, the air inside the jar is at atmospheric pressure. The volume of gas inside the jar increases from 110 cm³ to 140 cm³. Calculate the pressure inside the jar after the rubber sheet is pulled down. [atmospheric pressure = 101 kPa] pressure = Pa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation “p₁ × V₁ = p₂ × V₂”;
 > rearrangement to give p₂;
@@ -856,7 +994,10 @@ Before the rubber sheet is pulled down, the air inside the jar is at atmospheric
 The jar is sealed, but the balloons are open to the atmosphere. Before the rubber sheet is pulled down, the air inside the balloons is at atmospheric pressure. Explain why the balloons start to expand when the rubber sheet is pulled down.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from:
 > MP1 pressure outside balloon is lower than inside
@@ -889,7 +1030,10 @@ Diagram 2 shows four different arrangements of the apparatus. The symbol shows t
 ![diagram — official paper figure (qp.pdf p.26) — shared with asset_12_a_apparatus_stem](assets/asset_12_a_apparatus_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A – arrangement W;
 > B cannot be correct as arrangement X would give a
@@ -905,7 +1049,10 @@ Diagram 2 shows four different arrangements of the apparatus. The symbol shows t
 Calculate the weight of the wire. Give your answer in mN. weight = mN
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into “W = mg”; ignore POT for this mark
 > evaluation;
@@ -922,7 +1069,10 @@ Calculate the weight of the wire. Give your answer in mN. weight = mN
 There is an upwards magnetic force of 34 mN acting on the wire. Calculate the acceleration of the wire. acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > resultant force is difference between weight and
 > magnetic force;
@@ -949,7 +1099,10 @@ There is an upwards magnetic force of 34 mN acting on the wire. Calculate the ac
 Explain one method of increasing the magnitude of the magnetic force on the wire.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > EITHER
 > • increase the current; ignore unqualified
@@ -968,7 +1121,10 @@ Explain one method of increasing the magnitude of the magnetic force on the wire
 Explain how the circuit could be changed to make the wire vibrate.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use a.c. rather than d.c.;
 > since a.c. current has alternating/changing current

@@ -1,6 +1,6 @@
 # 4MB1/02 — 2024-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2024-06:4MB1/02` · qp sha256 `6173f2c4ca24c0df…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2024-06:4MB1/02` · qp sha256 `6173f2c4ca24c0df…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 ### 1(a) [1]
@@ -8,7 +8,10 @@
 Write 0.000 015 96 in standard form. The star, Sirius, is approximately 81 460 000 000 000 km from Earth. Light from Sirius takes approximately 3142.7 days to reach Earth.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.596 ×10−5 1 B1 ISW
 
@@ -19,7 +22,10 @@ Write 0.000 015 96 in standard form. The star, Sirius, is approximately 81 460 0
 Calculate the speed, in km/s to one significant figure, that light travels from Sirius to Earth. Give your answer in standard form. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 81460 000 000 000 4 M1 for use of Speed = distance / time. Condone
 > ⎡⎣ = 2.5920... ×1010 ⎤⎦
@@ -61,7 +67,10 @@ A B C The diagram shows triangle ABC Using ruler and compasses only and showing 
 the locus of the points that are 3 cm from B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a circle centre B with radius 3 cm 1 B1 full circle drawn. Use overlay
 
@@ -72,7 +81,10 @@ the locus of the points that are 3 cm from B
 the perpendicular bisector of AC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a correct perpendicular bisector of 2 B2 for a correct bisector with [2 pairs of arcs] or [2
 > AC with arcs shown arcs centre C and the cross drawn ] (use overlay)
@@ -90,7 +102,10 @@ the perpendicular bisector of AC
 the bisector of ∠ACB The region R consists of all the points inside the triangle that are closer to A than to C, closer to BC than to AC and more than 3 cm from B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a correct bisector with arcs shown 2 B2 for a correct bisector with arcs (use overlay)
 > (B1 for a bisector without arcs or correct arcs
@@ -104,7 +119,10 @@ the bisector of ∠ACB The region R consists of all the points inside the triang
 Show, by shading, the region R Label the region R
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct region shaded 1 B1ft only follow through if they have a circle
 > centre B of any radius (allow partial circle of any
@@ -133,7 +151,10 @@ Using all the information given, complete the Venn diagram giving the number of 
 ![figure — official paper figure (qp.pdf p.4)](assets/asset_3_3-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > B3 All 5 shaded regions correct
@@ -147,7 +168,10 @@ Using all the information given, complete the Venn diagram giving the number of 
 find the value of x One of the 220 students is chosen at random.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 16 + "48 − x "+ "20"+ "58"[ +0] = 105 oe or 2 M1 ft their values providing they are not blank or
 > 0 and at least one region contains an expression in
@@ -167,7 +191,10 @@ find the value of x One of the 220 students is chosen at random.
 Write down the probability that this student studies Biology only.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 16 1
 > B1 oe eg Allow 0.0727 or better. We will
@@ -181,7 +208,10 @@ Write down the probability that this student studies Biology only.
 Write down the probability that this student studies Chemistry but not Biology. E B C 16 15 A D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 43 1 15 + 28
 > B1 oe do not allow Allow 0.195 or
@@ -208,7 +238,10 @@ On the grid, draw and label triangle B Triangle A is transformed to triangle C b
 ![figure — official paper figure (qp.pdf p.6)](assets/asset_4_4-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct 2 B2 correct triangle drawn (–2, –3) (–7, –5)(–5,–1) Award 2 marks for a correct
 > triangle B triangle drawn irrespective of working in the working space.
@@ -229,7 +262,10 @@ On the grid, draw and label triangle C Triangle D is the image of triangle A und
 ![figure — official paper figure (qp.pdf p.6)](assets/asset_4_4-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct 2 B2 correct triangle drawn (3, 2) (5, 7)(1, 5)
 > triangle C (B1 for 2 points correct or for 90° clockwise rotation but incorrect position or for
@@ -242,7 +278,10 @@ On the grid, draw and label triangle C Triangle D is the image of triangle A und
 Describe fully this transformation. Triangle A is transformed to triangle E under the transformation with matrix M where M
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Enlargement 3 B1 allow enlarge. Do not allow bigger
 > B0 if multiple transformations stated. Multiple transformations are when more
@@ -263,7 +302,10 @@ On the grid, draw and label triangle E Triangle E is transformed to triangle B u
 ![figure — official paper figure (qp.pdf p.6)](assets/asset_4_4-d.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −1 −1 ⎞⎛ −2 −5 −7 ⎞ 3 M1 for the intention to multiply the right way. Points can be in any order.
 >  May be implied by writing the matrices in the correct order or correctly stating
@@ -287,7 +329,10 @@ Using a combination of transformation matrices or otherwise, find the matrix N.
 ![figure — official paper figure (qp.pdf p.6)](assets/asset_4_4-e.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −1 0.5 ⎞ 3 M1 for a correct inverse matrix for M or correct matrix for
 > M −1 = or reflection in the x-axis or for setting up a correct matrix
@@ -304,7 +349,7 @@ Using a combination of transformation matrices or otherwise, find the matrix N.
 > ⎢ ⎥
 > ⎢⎣ 2a − 10b = −7 ⎥⎦ ⎢⎣ 2c − 10d = −5⎥⎦
 > ⎛ −1 0.5 ⎞ A1 cao
->  0 0.5 
+>  0 0.5
 
 - **(3)** ⎛ −1 0.5 ⎞ 3 M1 for a correct inverse matrix for M or correct matrix for
 
@@ -318,7 +363,10 @@ Using a combination of transformation matrices or otherwise, find the matrix N.
 5A particle P is moving along a straight line. At time t seconds, the displacement, x metres, of P from a fixed point O on the line is given by x kt 2 t 3 When t = 2 the velocity of particle P is 24 m/s Particle P comes to instantaneous rest at the point A Find the distance, in metres, between O and A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dx 5 M1 Attempt to differentiate ie t n → t n −1 for at
 > = 2kt − 3t 2
@@ -348,7 +396,10 @@ The probability of a spinner landing on red is 0.6 This spinner is spun once.
 Write down the probability that the spinner does not land on red. This spinner is spun twice.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.4 1
 > B1 allow oe
@@ -360,7 +411,10 @@ Write down the probability that the spinner does not land on red. This spinner i
 Calculate the probability that the spinner does not land on red either time. This spinner is spun 140 times.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "0.4"× "0.4" 2 M1 ft their answer to part (a) If no working shown you may need
 > to check their answer follows form (a) for this mark eg if (a) is 0.6
@@ -375,7 +429,10 @@ Calculate the probability that the spinner does not land on red either time. Thi
 Calculate the expected number of times the spinner will land on red. A bag contains n counters. The counters are red or blue or green such that number of red counters : number of blue counters : number of green counters = 2 : 1 : 1 A sample of 3 counters is taken at random from the bag without replacement. The probability of getting 2 red counters followed by a blue counter is
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 84 1 B1
 
@@ -386,7 +443,10 @@ Calculate the expected number of times the spinner will land on red. A bag conta
 Calculate the probability of getting 3 green counters. Give your answer as a fraction. b b 2 4ac bx c 0 are x 2a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1
 > n 12 n − 1 14 n 6 M2 A fully correct expression.
@@ -464,7 +524,10 @@ E 100 cm Diagram NOT F accurately drawn H 40 cm D C A 30° B Figure 1 Figure 1 s
 Show that EH = 102.5 cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 3 M1 for a fully correct method or expression to find BF
 > 40 40 ⎛ 40 ⎞ + $40^2$ = 80 or
@@ -502,7 +565,10 @@ Show that EH = 102.5 cm
 Calculate, in degrees to 3 significant figures, ∠EHD [ Cosine rule: $a^2$ = $b^2$ + $c^2$ – 2bc cos A ]
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > X is a point on the line FC such that HX is horizontal and Y is a point on the line BC such that HY is vertical
 > 5 M1 for a fully correct method to find HX (the distance from
@@ -536,7 +602,10 @@ A Swiss company makes three different types of watches, diver, calendar and auto
 Calculate the number of diver watches the company makes in January. Mel works for the company. She earns 32 Swiss francs for each hour worked plus 6% of the value of the watches she sells. In January Mel works 120 hours and sells watches to the value of 13 000 Swiss francs.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 54 2 M1 for a correct method to find number of watches
 > × 4 oe
@@ -551,7 +620,10 @@ Calculate the number of diver watches the company makes in January. Mel works fo
 Calculate the total amount Mel earns in January. In February Mel works 150 hours and earns a total amount of 8040 Swiss francs.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 120 × 32 + 0.06 ×13000 [ = 3840 + 780] 2 M1 for a complete method to find Mel’s earnings.
 > 4620 A1
@@ -564,7 +636,10 @@ Calculate the total amount Mel earns in January. In February Mel works 150 hours
 Calculate the value of the watches Mel sells in February. In March the company makes 250 automatic watches. The cost to make each automatic watch is 80 Swiss francs. 64% of these automatic watches are sold for 140 Swiss francs each. The remaining automatic watches are sold in America for \$216 each. Using an exchange rate of 1 Swiss franc = \$1.08
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8040 − 150 × 32 [ = 3240] or 0.6w + 150 × 32 = 8040 3 M1 a correct expression to find the amount earnt on watches
 > or a correct equation
@@ -580,7 +655,10 @@ Calculate the value of the watches Mel sells in February. In March the company m
 calculate the total profit, in Swiss francs, the company makes on these 250 automatic watches.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.64 × 250 ×140 [ = 160 ×140 = 22400] 5 M1 for calculating the total selling price for watches sold in
 > Swiss francs
@@ -626,7 +704,10 @@ Complete the table of values for the graph.
 ![graph — official paper figure (qp.pdf p.25)](assets/asset_9_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –1.5, –1.75, 2 B2 All 3 values correct
 > –3.75 (B1 2 values correct or if have –1.5, –1.8, –3.8)
@@ -642,7 +723,10 @@ On the grid opposite, plot the points from your completed table and draw the gra
 | $y$ | $1.25$ | $-0.42$ |  |  | $-0.94$ | $-4.94$ |  | $-2.5$ | $-1.08$ | $0.75$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 B1 correct shape between x = –0.5 and x = 0 Points not joined and the
 > curve must go above the x – axis between –0.5 and 0 and not cross the
@@ -660,7 +744,10 @@ On the grid opposite, plot the points from your completed table and draw the gra
 Using your graph, find estimates, to one decimal place, of the solutions of the equation $\frac{x^2}{4} - 3 = \frac{1}{x}$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.6, –3.3, –0.3 1 B1 Allow ±0.1 Do not allow extra values
 
@@ -675,7 +762,10 @@ By drawing a suitable line on the grid, find the range of values, to one decimal
 ![grid — official paper figure (qp.pdf p.25) — shared with asset_9_a_graph](assets/asset_9_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Line y = −1 drawn 4 M1 for the line y = −1 drawn on the grid from –4 to 4
 > –2.5, –0.5, 3.1 A1 dep on M1 For 3 correct values allow ±0.2 must agree with their
@@ -709,7 +799,10 @@ f(x) 6 x³ (6 p 1) x 2 (5 p q ) x 2 where p and q are integers. Given that 2 x 1
 show that 2 p q Given that x p is also a factor of f(x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 1⎞
 > ⎛ 1⎞
@@ -728,7 +821,10 @@ show that 2 p q Given that x p is also a factor of f(x)
 find the value of p and the value of q Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 p − (6 p − 1) p − (5 p + q) p + 2 or
 > 3
@@ -773,7 +869,10 @@ find the value of p and the value of q Show clear algebraic working.
 Factorise fully f(x) b b 2 4ac bx c 0 are x 2a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 2 M1 ft their value of p must be of the form
 > ( 2 x + 1)( x − "2") 3x − 2 
@@ -795,7 +894,10 @@ f is the function such that f : x ↦ 2 x − 5 x > 1
 Find the value of m for which f(m) = 0 g is the function such that 7 8x g:xα 2x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2m − 5 = 0 2 M1 Setting f(m) = 0 allow any letter for m
 > cas 2.5 A1 oe eg 5/2 or f(2.5)[=0]
@@ -807,7 +909,10 @@ Find the value of m for which f(m) = 0 g is the function such that 7 8x g:xα 2x
 Find g(–1)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > cas –15 1 B1oe cao
 
@@ -818,7 +923,10 @@ Find g(–1)
 State the value of x which must be excluded from any domain for g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > cas 1 1 B1oe allow x = –0.5 or x ≠ –0.5 ISW
 > −
@@ -832,7 +940,10 @@ State the value of x which must be excluded from any domain for g
 Find the value for x, to 3 significant figures, for which f(x) = g(x) Show your working clearly. h is the function such that h : x ↦ 2 x 2 4 x 5 x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 2 x − 5)( 2 x + 1) = 7 − 8 x oe 4 M1 for a correct equation with the fraction removed.
 > Brackets may be expanded. Condone missing brackets
@@ -851,7 +962,10 @@ Find the value for x, to 3 significant figures, for which f(x) = g(x) Show your 
 Express h(x) in the form a x b c where a, b and c are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 2 5⎞ 3 M1 allow for a = 2 or b = 1 or c = 7 Allow these seen
 > 2 ( x 2 + 2 x ) − 5 or 2 ⎜ x + 2 x − ⎟
@@ -872,7 +986,10 @@ Express h(x) in the form a x b c where a, b and c are integers.
 Hence find the inverse function h–1 in the form h −1 : x ↦ ...
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y + "7" x + "7" 2 M1 Allow any 2 different letters to be used ft their a
 > = ( x + "1") or = ( y + "1") oe

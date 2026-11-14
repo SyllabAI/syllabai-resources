@@ -1,6 +1,6 @@
 # 4MB1/01 — 2023-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-01:4MB1/01` · qp sha256 `affb161c8077358b…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-01:4MB1/01` · qp sha256 `affb161c8077358b…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ The nth term of a sequence is given by 6n 2 − 5 Find the difference between th
 The nth term of a sequence is given by 6n 2 − 5 Find the difference between the 2nd term and the 4th term of the sequence.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 × 2 − 5 and 6 × 4 − 5 or
 
@@ -27,7 +30,10 @@ Find the Highest Common Factor (HCF) of 60 and 165 Show your working clearly.
 Find the Highest Common Factor (HCF) of 60 and 165 Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > 2 M1 Implied by an answer of 72 and/or –72
@@ -54,7 +60,10 @@ Factorise fully 6af + 30 f 2
 Factorise fully 6af + 30 f 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12 33 2 30 5
 
@@ -70,7 +79,10 @@ Factorise fully 6af + 30 f 2
 4Without using a calculator and showing all your working, calculate 1 1 4 ÷ 2 3 2 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 11 5 6 3 11
 > 2 3
@@ -103,7 +115,10 @@ Solve the inequality 5 x ≤ 3 x + 15
 Solve the inequality 5 x ≤ 3 x + 15
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 x − 3x 15 2 M1 For correctly collecting terms in x on one side and
 > numerical terms on the other side. Allow equation or
@@ -128,7 +143,10 @@ Calculate 4.2 1072 5.5 1075 Give your answer in standard form.
 Calculate 4.2 1072 5.5 1075 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg 23.1×10147 or 231×10146 or
 > For a correct answer not in standard form or for one
@@ -150,7 +168,10 @@ The price of a holiday is reduced by 4% in a sale. Haniya pays $600 of the sale 
 The price of a holiday is reduced by 4% in a sale. Haniya pays \$600 of the sale price when she books the holiday. She pays the remainder of the sale price in 4 equal monthly payments of \$180 Calculate the price of the holiday before the sale. \$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Sale price = 600 + 4 ×180 [=1320] 3 M1 Correct method to find total sale price. May be implied by
 > 1320 or 600 + 720
@@ -175,7 +196,10 @@ The straight line L1 has equation y + 4x = 5 The straight line L2 is parallel to
 The straight line L1 has equation y + 4x = 5 The straight line L2 is parallel to L1 and passes through the point (2, ‒6) Find the equation for L2 in the form y = mx + c
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y = −4 x ± c where c ≠ 5 or y = −4 x or 3 M1 For a correct gradient in the final equation
 > y − a = −4 ( x − b ) oe
@@ -202,7 +226,10 @@ y B A 4 −7 −6 −5 −4 −3 −2 −1 O 1 2 3 4 5 6 x Quadrilateral A and q
 ![grid — official paper figure (qp.pdf p.5)](assets/asset_9_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Must be as a single transformation
 > enlargement 3 B1 Condone words that clearly mean enlargement
@@ -225,7 +252,10 @@ Without using a calculator and showing your working clearly, find the value of t
 Without using a calculator and showing your working clearly, find the value of the integer a so that 2 300 108 a a =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡ 2 300 = ⎤ 2 3 × 100 or 2 3 ×102 or 2 22 × 3 × 52 3 M1 for one root/part expressed correctly
 > ⎣ ⎦
@@ -255,7 +285,10 @@ Without using a calculator and showing your working clearly, find the value of t
 Write down the value of a0 where a > 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a
 > allow 1 > 0, or 0 < 1 or or a 0 = 1
@@ -269,7 +302,10 @@ Write down the value of a0 where a > 0
 Simplify fully 2 w2 × 11w5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 22w7 1 B1 allow w7 22
 
@@ -280,7 +316,10 @@ Simplify fully 2 w2 × 11w5
 Simplify fully 4 y 8
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 y12 2 B2 B1 for a product with 1 part correct and 2 parts in total
 
@@ -301,7 +340,10 @@ A, B, C and D are points on a circle. EDF is the tangent to the circle at the po
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_12_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠DAB = 75 or ∠BDE = 180 − 75 [ = 105] or 3 M1 A correct first step – may be on diagram if not
 > seen on diagram needs to be labelled Allow
@@ -342,7 +384,10 @@ a t v = 8.91 to 3 significant figures. u = 5.82 to 3 significant figures. t = 9 
 a t v = 8.91 to 3 significant figures. u = 5.82 to 3 significant figures. t = 9 to 1 significant figure. Calculate the lower bound, to 3 significant figures, of a Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8.915, 8.905, 5.815, 5.825, 9.5, 8.5 3 B1 for one correct bound seen Allow equivalent eg
 > 8.91 ± 0.005
@@ -376,7 +421,10 @@ The diagram shows a regular pentagon ABCDE and three sides, FE, EG and GH, of a 
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_14_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 ⎡ 540 ⎤
 > 180 − = = 108 or M1 Correct method to find the interior angle or exterior angle
@@ -412,7 +460,10 @@ The diagram shows a sphere of radius r cm and a right circular cone with base ra
 ![diagram — official paper figure (qp.pdf p.11)](assets/asset_15_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 M1 For both volumes correct.
 > 4
@@ -445,7 +496,10 @@ P is inversely proportional to the square root of W P = 1600 when W = 1.96 Find 
 P is inversely proportional to the square root of W P = 1600 when W = 1.96 Find the value of W when P = 800 W =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Method 1 Method 2
 > k j 4 M1 oe for k 1 M2 for
@@ -493,9 +547,12 @@ Quadrilateral A is transformed to quadrilateral B under a reflection in the line
 Quadrilateral A is transformed to quadrilateral B under a reflection in the line y = − x 4 2 Quadrilateral B is transformed to quadrilateral C under the matrix 1 3 Quadrilateral C is the image of quadrilateral A under the matrix N Find the matrix N N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
 
->  0 −1 4 M1 Matrix for reflection in y = − x
+
+**Official mark scheme (evidence of record)**
+
+> 0 −1 4 M1 Matrix for reflection in y = − x
 > ⎝ −1 0 ⎠
 > M1 ⎛ 4 −2 ⎞⎛ a b ⎞
 > Allow 4 −2 ⎞⎛ 0 −1 ⎞ ⎝ 1 3 ⎠⎝ c d 1 3 ⎠⎝ −1 0 ⎠
@@ -521,7 +578,10 @@ Diagram NOT accurately drawn A B The diagram shows two mathematically similar so
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_18_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 4 M2 For a correct SF or ratio
 > ⎛ 1125 ⎞ ⎡ 25 = = 1.5625⎥ or 25 : 16 or
@@ -561,7 +621,10 @@ A X B Y D Scale: 1 cm represents 2 metres C The quadrilateral ABCD is a scale dr
 Construct the locus of all points inside the quadrilateral that are 10 metres from C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > for an arc of a circle inside the quadrilateral
 > Correct arc 1 B1 that is 5 cm from C Allow a circle. Must cross
@@ -574,7 +637,10 @@ Construct the locus of all points inside the quadrilateral that are 10 metres fr
 Using ruler and compasses only and showing all your construction lines, construct the locus of all points inside the quadrilateral that are equidistant from X and Y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B2 correct perpendicular bisector of XY, with 2
 > pairs of arcs the arcs in each pair must have the
@@ -591,7 +657,10 @@ Using ruler and compasses only and showing all your construction lines, construc
 Construct the locus of all points inside the quadrilateral that are 6 metres from AB Simon is going to place a light in the garden so that it is closer to X than to Y, more than 6 metres from AB and more than 10 metres from C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Line drawn parallel to AB at a Line drawn inside the quadrilateral that is 3 cm
 > 1 B1
@@ -604,7 +673,10 @@ Construct the locus of all points inside the quadrilateral that are 6 metres fro
 Show, by shading, the region where Simon can place the light. Label the region R
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dep on the perpendicular bisector drawn
 > within the permitted region shown; there must
@@ -637,7 +709,10 @@ Sarah records the number of visits to the cinema that each of the 19 students in
 Write down the mode of the number of visits to the cinema.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0 1 B1
 
@@ -648,7 +723,10 @@ Write down the mode of the number of visits to the cinema.
 Find the median number of visits to the cinema. Bhaskor joins Sarah’s class. The mean number of visits to the cinema, after Bhaskor joins the class, for the 20 students in June is 1.7
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 B1
 
@@ -659,7 +737,10 @@ Find the median number of visits to the cinema. Bhaskor joins Sarah’s class. T
 Calculate the number of visits to the cinema Bhaskor makes in June.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 Correct method to find the total of the 19
 > 1.7 × 20 [ = 34] or [ 0 × 6 + ]1× 4 + 2 × 5 + 3 × 3 + 4 ×1[ = 27 ] students (allow 1 error) may be seen on the table
@@ -685,7 +766,10 @@ Diagram NOT accurately drawn Speed (m/s) u 0 4 6 8 Time (t seconds) The diagram 
 Calculate the deceleration, in m/s2, for the last 2 seconds of this part of the cyclist’s journey m/s2 At time t = 0 seconds, the speed of the cyclist is u m/s The cyclist travelled a total distance of 65 m in the 8 seconds.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 2 M1
 > 8−6
@@ -698,7 +782,10 @@ Calculate the deceleration, in m/s2, for the last 2 seconds of this part of the 
 Calculate the value of u u =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > 4 1 M1 finding Area A or Area B in terms of u.
@@ -730,7 +817,10 @@ Calculate the percentage of students who downloaded more than 8 pieces of music 
 …………… %
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12 2 n
 > ×100 M1 for ×100 where 2 < n < 17
@@ -745,7 +835,10 @@ Calculate the percentage of students who downloaded more than 8 pieces of music 
 Calculate an estimate for the mean number of pieces of music each student downloaded last month.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 4 ×1) + ( 9 × 4 ) + ( 5 × 7 ) + ( 3 ×10 ) + ( 7 ×13) + ( 2 ×16 ) 4 M2 for correct calculation (need not be
 > evaluated) If no working shown then
@@ -775,7 +868,10 @@ Simplify x 3 x2 4 Show your working clearly.
 Simplify x 3 x² 4 Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x 2 − 5 x + 6 = ( x − 3)( x − 2 ) 5 M1 for factorising x 2 − 5 x + 6 . Allow a factorised
 > expression that expands to give 2 of 3 terms correct
@@ -810,7 +906,10 @@ Simplify x 3 x² 4 Show your working clearly.
 Use the factor theorem to show that x 1 is a factor of 18 x³ 9 x 2 17 x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 18 × ( −1) − 9 × ( −1) − 17 × ( −1) + 10
 > 3
@@ -826,7 +925,10 @@ Use the factor theorem to show that x 1 is a factor of 18 x³ 9 x 2 17 x
 Factorise fully 18 x³ 9 x 2 17 x Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 18 x 2 ... 4 M1 for a start to find the quadratic factor. This may be seen in
 > part (a)
@@ -851,7 +953,10 @@ A particle P is moving along a straight line that passes through the point O The
 Find an expression for v in terms of t v = The particle P comes to instantaneous rest at the point A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Differentiating. 2 M1 2 non-zero terms correct
 > Correct answer scores full marks (unless −3t 2 + 8t + 3 A1 accept 3t0 for 3
@@ -864,7 +969,10 @@ Find an expression for v in terms of t v = The particle P comes to instantaneous
 Find, in metres, the distance OA m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −3t 2 + 8t + 3 = 0 or 3t 2 − 8t − 3 = 0 oe 4 M1 Equating their part (a) to 0 or solving
 > their part (a) = 0. Allow for correct equation
@@ -893,7 +1001,10 @@ D Diagram NOT accurately drawn 60° 5 3 cm 5 15 cm A C 10 3 cm B The diagram sho
 Calculate the length, in cm to one decimal place, of AB cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 A correct method to find $AD^2$ or AD = 15 2
 > ( ) + (5 3 ) [= 450]
@@ -919,7 +1030,10 @@ Calculate the area, in cm² to 3 significant figures, of triangle ABC
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 M1 A correct method to find $BC^2$ or BC = 15 May
 > ( ) ( )

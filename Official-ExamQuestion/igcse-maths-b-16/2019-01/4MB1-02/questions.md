@@ -1,6 +1,6 @@
 # 4MB1/02 — 2019-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-01:4MB1/02` · qp sha256 `c17befeaaecf9d1c…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-01:4MB1/02` · qp sha256 `c17befeaaecf9d1c…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (4 marks)
 
@@ -15,7 +15,10 @@ D E C Diagram NOT accurately drawn B A Figure 1 Figure 1 shows part of a regular
 ![diagram — official paper figure (qp.pdf p.2)](assets/asset_1_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360
 > 180 − = 150 M1
@@ -40,7 +43,10 @@ Solve the simultaneous equations 3x – 2y = 7 x + 6y = 15 Show clear algebraic 
 Solve the simultaneous equations 3x – 2y = 7 x + 6y = 15 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3x − 2 y = 7 9 x − 6 y = 21 x = 15 − 6 y 2 y = 3x − 7 M1
 
@@ -58,7 +64,10 @@ The original price of each 6‑day ski pass is reduced by 15% in a sale. In the 
 Calculate the original price of each 6‑day ski pass. The price of each 3‑day ski pass is £110 The exchange rate is £1 = \$1.70
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 272
 > × 100 M1
@@ -71,7 +80,10 @@ Calculate the original price of each 6‑day ski pass. The price of each 3‑day
 Calculate how much Andrew will save by buying one 6‑day ski pass in the sale rather than two 3‑day ski passes.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 272
 > 220 × 1.7 or M1
@@ -90,7 +102,10 @@ Calculate how much Andrew will save by buying one 6‑day ski pass in the sale r
 Express 56 as the product of its prime factors. Trains to Watson leave Denby station every 56 minutes. Trains to Barbe leave Denby station every 24 minutes. A train to Watson and a train to Barbe both leave Denby station at 12 00.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 × 2 × 2 × 7 or 23 × 7 1 B1
 
@@ -101,7 +116,10 @@ Express 56 as the product of its prime factors. Trains to Watson leave Denby sta
 Find the next time that a train to Watson and a train to Barbe leave Denby station at the same time.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Method to find the LCM
 > 2× 2× 2×3
@@ -125,7 +143,10 @@ On the grid opposite, draw the graph of y = 3x + 2 for the values of x from 0 to
 ![grid — official paper figure (qp.pdf p.7) — shared with asset_5_a_graph](assets/asset_5_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1
 > Straight line with a gradient
@@ -143,7 +164,10 @@ Show, by shading on the grid, the region R defined by all of the inequalities y 
 ![grid — official paper figure (qp.pdf p.7) — shared with asset_5_a_graph](assets/asset_5_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Line y = 4 B1
 > Lines x = 2 and x = 4.5 B1
@@ -167,7 +191,10 @@ Using this information, complete the Venn diagram to show the number of elements
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_6_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6,17,20,0 3 B1
 > 8,17,7 B1
@@ -183,7 +210,10 @@ Using this information, complete the Venn diagram to show the number of elements
 n(G ∪ S)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 58 1 B1
 
@@ -193,7 +223,10 @@ n(G ∪ S)
 n(P ∩ Sʹ )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 37 1 B1
 
@@ -217,7 +250,10 @@ Vincent plays a game in which he can score 0, 1, 2, 3 or 4 each time he plays th
 Calculate the number of times he would expect to score 1 Vincent plays the game another two times and records his two scores. He adds these two scores together to get his Total.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 − 0.2 − 0.1 = 0.7 M1
 > "0.7"
@@ -232,7 +268,10 @@ Calculate the number of times he would expect to score 1 Vincent plays the game 
 Calculate the probability that Vincent’s Total is greater than 6 Given that for these two games Vincent has a Total greater than 6 points …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3,4 4,3 4,4 M1
 > 0.2 × 0.1 + 0.2 × 0.1 + 0.1 × 0.1 M1
@@ -245,7 +284,10 @@ Calculate the probability that Vincent’s Total is greater than 6 Given that fo
 calculate the probability that he got a score of 4 in the first of these two games.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.2 × 0.1 + 0.1 × 0.1 = 0.03 M1
 > 0.03 M1
@@ -264,7 +306,10 @@ A Diagram NOT accurately drawn C O P D B Q Figure 2 → → Figure 2 shows the t
 Find CD in terms of a and b. The point P is such that ODBP is a straight line and AP is parallel to CD. →
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > − a +... M1
@@ -277,7 +322,10 @@ Find CD in terms of a and b. The point P is such that ODBP is a straight line an
 Find OP in terms of b. → → The point Q is such that CD = DQ
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 2 ⎞
 > OP = 2a + k ⎜ − a + 2 b ⎟ M1
@@ -295,7 +343,10 @@ Find OP in terms of b. → → The point Q is such that CD = DQ
 Show that A, B and Q are collinear.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 ⎛ 2 ⎞ M1
 > AQ = − a + 2 × ⎜ " − a + 2 b " ⎟
@@ -334,7 +385,10 @@ On the grid opposite, draw and label triangle A. Triangle A is transformed to tr
 ![grid — official paper figure (qp.pdf p.17)](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct triangle drawn 1 B1
 > ⎛ 3 −4 ⎞ ⎛ 0 1 0 ⎞
@@ -348,9 +402,12 @@ On the grid, draw and label triangle B. The transformation with matrix M is equi
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
 
->  M1
+
+**Official mark scheme (evidence of record)**
+
+> M1
 > ⎝ 4 3 ⎠⎝0 0 2⎠
 > 0 3 −8 A1
 > ⎝0 4 6 ⎠
@@ -363,7 +420,10 @@ On the grid, draw and label triangle B. The transformation with matrix M is equi
 Calculate the value of k.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 32 + 4 2 M1
 > 5 2 A1
@@ -375,7 +435,10 @@ Calculate the value of k.
 Calculate the value, to one decimal place, of θ. Triangle B is transformed to triangle C under a reflection in the x‑axis.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > θ = tan −1 M1
 > 53.1 2 A1
@@ -389,7 +452,10 @@ On the grid, draw and label triangle C. Triangle A is transformed to triangle C 
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct triangle drawn 1 B1
 > ⎛1 0 ⎞⎛ 3 −4 ⎞ st
@@ -405,9 +471,12 @@ Find matrix T.
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
 
->  or 1 column correct M1
+
+**Official mark scheme (evidence of record)**
+
+> or 1 column correct M1
 > ⎝0 −1 ⎠ ⎝ 4 3 ⎠
 >  3 −4 2 A1
 > ⎝ −4 −3 ⎠
@@ -424,7 +493,10 @@ A rocket is launched from a point which is 5 m above horizontal ground. The rock
 Find an expression for v in terms of t.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Differentiate x → x
 > n n −1
@@ -438,7 +510,10 @@ Find an expression for v in terms of t.
 Find an expression for a in terms of t.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 18 − 6t 1 B1
 > "18 − 6t " = 0
@@ -450,7 +525,10 @@ Find an expression for a in terms of t.
 Find the time when the rocket stops accelerating upwards. The rocket is instantaneously at rest when it is at point A.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1
 > t =3
@@ -463,7 +541,10 @@ Find the time when the rocket stops accelerating upwards. The rocket is instanta
 Show that the height, in metres to one decimal place, of A above the ground is 131.2 m. The rocket now falls vertically downwards and hits the ground.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "3 + 18t − 3t 2 " = 0 M1
 > 6 ± 36 + 4
@@ -483,7 +564,10 @@ Show that the height, in metres to one decimal place, of A above the ground is 1
 Find the total distance, to the nearest metre, travelled by the rocket at the instant it hits the ground. ⎡ −b ± (b 2 − 4ac) ⎤ ⎢Solutions of ax 2 + bx + c = 0 are x = ⎥ ⎣⎢ 2a ⎦⎥
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1
 > awrt 257 2 A1
@@ -501,7 +585,10 @@ f (x) = 4x3 – 13x – 6
 Use the factor theorem to show that (2x + 1) is a factor of f (x).
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 × ⎜ − ⎟ − 13 × ⎜ − ⎟ − 6 M1
 > ⎝ 2⎠ ⎝ 2⎠
@@ -514,7 +601,10 @@ Use the factor theorem to show that (2x + 1) is a factor of f (x).
 Hence factorise f (x) fully. The curve C has equation y = f (x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > 2 x − ... M1
@@ -529,7 +619,10 @@ Hence factorise f (x) fully. The curve C has equation y = f (x)
 Find the coordinates of the points of intersection of C with the x‑axis.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 2 x + 1)( 2 x + 3 )( x − 2 ) = 0 M1
 > ⎛ 1 ⎞ ⎛ 3 − , 0 ⎟ , ⎜ − , 0 ⎟ , ( 2, 0 ) 2 A1
@@ -546,7 +639,10 @@ Find the coordinates, to 2 decimal places, of the turning points of $C$. The tab
 | $y$ | $-12$ | $-12$ | $-12$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dy
 > = 12 x 2 − 13 M1
@@ -563,7 +659,10 @@ On the grid opposite, draw the curve C for –2 ≤ x ≤ 2 Clearly label the co
 ![grid — official paper figure (qp.pdf p.25)](assets/asset_11_e_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -582,7 +681,10 @@ Find an expression for A in terms of π, a and b. Given that a = 6 5 and that th
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ A = ] 6ab + 2b 2 + ... or
 > M1
@@ -603,7 +705,10 @@ show that the exact value of b is 10 3 – 6 5 The paperweight is melted down to
 ![diagram — official paper figure (qp.pdf p.27)](assets/asset_12_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > π(6√5)² or π(6√5)b M1
 > π(6√5)² + π(6√5)b = 60π√15 M1
@@ -619,7 +724,10 @@ show that the exact value of b is 10 3 – 6 5 The paperweight is melted down to
 Calculate the size, to the nearest degree, of angle GAC. ⎡ Volume of cylinder πr 2 h ⎤ ⎢ ⎥ ⎣Curved surface area of cylinder 2πrh⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2abh = "2ab² + (1/2)πa²b" M1
 > (h = b + (1/4)πa)

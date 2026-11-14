@@ -1,6 +1,6 @@
 # 4MB1/02R — 2022-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-06:4MB1/02R` · qp sha256 `c53a6bb274613b75…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-06:4MB1/02R` · qp sha256 `c53a6bb274613b75…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -11,7 +11,10 @@ The Venn diagram shows information about the numbers of students in a school who
 Find the number of students who study Geography.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 41 1 B1
 
@@ -22,7 +25,10 @@ Find the number of students who study Geography.
 Find the number of students who study exactly two of the subjects History, Music and Geography.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 29 1 B1
 
@@ -35,7 +41,10 @@ On the Venn diagram above, shade the region that represents the set H ∩ G¢ E 
 ![diagram — official paper figure (qp.pdf p.2) — shared with asset_1_c_diagram_stem](assets/asset_1_c_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct region 1 B1 The region containing the 15 and 12 only
 > shaded
@@ -49,7 +58,10 @@ Use the information about the sets E, A and B to complete the Venn diagram below
 ![diagram — official paper figure (qp.pdf p.2) — shared with asset_1_c_diagram_stem](assets/asset_1_c_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct Venn 3 B3 all correct with no extra values
 > diagram B2 for three regions correct or 9 items placed
@@ -70,7 +82,10 @@ Use the information about the sets E, A and B to complete the Venn diagram below
 Find n(B)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 1 B1 or ft their Venn diagram
 > NB do not ft n(B) = 0
@@ -92,7 +107,10 @@ Diagram NOT 16‑sided accurately drawn polygon B 5 cm 5 cm P A C Figure 1 Figur
 ![diagram — official paper figure (qp.pdf p.3)](assets/asset_2_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 M1 for calculating the exterior angle of 16-sided
 > [= 22.5] or
@@ -139,7 +157,10 @@ Arup collects information about the time delay, in minutes, of some trains. He i
 Complete the table.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Time delay Freq Angle 2 B2 for all four correct entries
 > 1<t≤5 168 B1 for any two or three correct entries
@@ -155,7 +176,10 @@ Complete the table.
 Calculate an estimate, in minutes to 3 significant figures, for the mean time delay of these trains.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 3 × 42 ) + ( 7.5 × '23') + (15 ×15 ) + ( 22.5 × '8' ) + M2 for at least 3 correct products added (may ft their
 > frequencies and need not be evaluated) if ft
@@ -186,7 +210,10 @@ y C D A –10 –8 –6 –4 –2 O 2 4 6 8 10 x –2 –4 –6 B –8 –10 Tri
 triangle A onto triangle B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reflection B1 Accept reflect do not accept mirror.
 > NB do not award any marks in this part if 2
@@ -200,7 +227,10 @@ triangle A onto triangle B
 triangle A onto triangle C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > translation B1 Accept translate do not accept move or
 > transformation.
@@ -217,7 +247,10 @@ triangle A onto triangle C
 triangle A onto triangle D Triangle E is the image of triangle A under an enlargement with scale factor –2 and centre of enlargement (4, 0)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > rotation B1 Accept rotate do not accept turn
 > Give bod if rotation and another transformation
@@ -239,7 +272,10 @@ On the grid, draw and label triangle E
 ![grid — official paper figure (qp.pdf p.6)](assets/asset_4_d_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Triangle with vertices at ( −4, −2 ) , ( −4, −8 ) Triangle E 2 B2 for correct triangle E
 > B1 for two correct vertices plotted or
@@ -266,7 +302,10 @@ Complete the probability tree diagram. Squash Chess Dan wins Dan wins Dan does n
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_5_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B1 for correct first set of branches (squash)
 > 1 B1 for correct second set of branches (Chess)
@@ -279,7 +318,10 @@ Complete the probability tree diagram. Squash Chess Dan wins Dan wins Dan does n
 Find the probability that Dan will win exactly one game. Given that Dan won exactly one game …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 3 2 ⎞ ⎛ 2 1 ⎞ M1 Correct expression for the probability of
 > ⎜ ' '× ' ' ⎟ + ⎜ ' '× ' ' ⎟ or winning once. Allow correct values or ft their
@@ -304,7 +346,10 @@ Find the probability that Dan will win exactly one game. Given that Dan won exac
 calculate the probability that he won his game of squash.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 3 2 ⎞ M1 for correct product (correct or ft their tree
 > ⎜ ' '× ' ' ⎟ diagram) divided by their answer to part (b)
@@ -328,7 +373,10 @@ In 2018, a badminton club had 460 members. Of these members, A were younger than
 find the total number of members who were aged 30 or older in 2018 In 2018, the annual membership fee for each member who was older than 60 was \$65 The annual membership fee for each other member was \$135
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 460 M1 complete method to find the required
 > × ( 5 + 3) oe
@@ -342,7 +390,10 @@ find the total number of members who were aged 30 or older in 2018 In 2018, the 
 Calculate the total amount, in \$, that the 460 members paid in annual membership fees in 2018 The annual membership fee for each member who was older than 60 in 2019 was 4% greater than the annual membership fee for each member who was older than 60 in 2018
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 3 ⎞ ⎛ 7 ⎞ M1 complete method to find the fees. Give bod
 > ⎜ × 460 ⎟ × 65 + ⎜ × 460 ⎟ ×135 or for addition of values if a list of values seen with
@@ -366,7 +417,10 @@ Calculate the total amount, in \$, that the 460 members paid in annual membershi
 Calculate the annual membership fee for each member who was older than 60 in 2019 The badminton club buys 12 shuttlecocks for a total cost of \$5.10 The club then sells the shuttlecocks to members for \$0.50 each.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 65 ×1.04 or 65 + 2.6 oe M1 complete method to increase by 4% if 67.6 is
 > seen embedded with work award this mark or a
@@ -385,7 +439,10 @@ Calculate the percentage profit, to 3 significant figures, made by the club on e
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_6_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 12 ( 0.5 ) − 5.10 ⎞ 12 × 0.5 M1 Correct method to find percentage profit
 >  ×100 or ×100 − 100 or Correct values which you may see:
@@ -405,7 +462,10 @@ Calculate the percentage profit, to 3 significant figures, made by the club on e
 Calculate the upper bound, in cm², of the area of the net ABCD
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 155 → LB = 154.5,UB = 155.5 B1 for any one correct LB or UB seen allow
 > 76 → LB = 75.5, UB = 76.5 155.49[9…] or 610.49[9…]
@@ -436,7 +496,10 @@ Complete the table of values for v = +2+ 2 27 t Give your values of v to 2 decim
 ![figure — official paper figure (qp.pdf p.14)](assets/asset_7_7-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.42, 2.67, 3.05 2 B2 All values correct to 2 dp.
 > B1 At least 2 values correct to at least 1dp.
@@ -457,7 +520,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![figure — official paper figure (qp.pdf p.14)](assets/asset_7_7-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Curve drawn 3 M1 Attempts to plot at least 7 of their points with at
 > least 5 correct ±1 small square. (Allow if curve goes
@@ -476,7 +542,10 @@ On the grid opposite, plot the points from your completed table and join them to
 Using your curve, find an estimate, to one decimal place, for the speed of P when t = 1.75 The acceleration of P at time t seconds where 1 ≤ t ≤ 5 is a m/s2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.1 ± 0.1 1 B1ft their graph (answer must be consistent with
 > their graph ±1 small square) penalise answers
@@ -489,7 +558,10 @@ Using your curve, find an estimate, to one decimal place, for the speed of P whe
 Find an expression for a in terms of t
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2t M1 for attempt to differentiate with one term in t
 > or – 6t −3
@@ -509,7 +581,10 @@ Using your answer to part (d), find the value of t when P has its minimum speed 
 ![grid — official paper figure (qp.pdf p.15) — shared with asset_7_b_grid](assets/asset_7_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2t 6 M1 for setting their a equal to 0
 > − =0
@@ -533,7 +608,10 @@ The equation of the straight line L is y = 2 – 3x
 Find the exact coordinates of the points where L crosses the coordinate axes. The functions f and g are defined as f : x ↦ 2 – 3x 3+ x 1 g:x ↦ x≠ 1 − 2x 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 0, 2 ) B1 allow unambiguous equivalent
 > eg. y = 2 or cross y axis at 2
@@ -551,7 +629,10 @@ Find the exact coordinates of the points where L crosses the coordinate axes. Th
 Find g(–2)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 B1 (oe)
 
@@ -562,7 +643,10 @@ Find g(–2)
 Find the values of x for which ff(x) + g(x) = 0 Show your working clearly and give your answer in the form a± b c where a, b and c are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ff ( x ) = f ( 2 − 3x ) = 2 − 3 ( 2 − 3x )( = 9 x − 4 ) B1 for correct (unsimplified) expression for ff(x)
 > or ff (y) may be seen embedded within working
@@ -590,7 +674,10 @@ Find the values of x for which ff(x) + g(x) = 0 Show your working clearly and gi
 Express the inverse of the composite function fg in the form (fg)–1 : x ↦ ... ⎡ −b ± b 2 − 4ac ⎤ ⎢Solutions of ax + bx + c = 0 are x = ⎥ ⎢⎣ 2a ⎥⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡ ⎛ 3+ x ⎞ ⎤ ⎛ 3 + x ⎞ ⎡ 7x + 7 ⎤ M1 for correct order of operations for the
 > ⎢fg ( x ) = f ⎜ 1 − 2 x ⎟ = ⎥ 2 − 3 ⎜ 1 − 2 x = 2 x − 1 ⎥ composite function fg(x)
@@ -636,7 +723,10 @@ C Diagram NOT D accurately drawn E A O B Figure 3 Figure 3 shows three points A,
 AC (ii) CO (iii) DB E is the point such that CEO and DEB are straight lines. → → → → By considering both AD + DE and AC + CE →
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 2
 > b B1 oe accept 1 b do not accept b + b
@@ -649,7 +739,10 @@ AC (ii) CO (iii) DB E is the point such that CEO and DEB are straight lines. →
 find a simplified expression for AE in terms of a and b Given that ½ a½ = 7 cm and ½ b½ = 6 cm …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AE = AD + DE = b + μ ( '− b − 2a ' ) M1 with AD and their vector DB must include
 > an unknown parameter.
@@ -677,7 +770,10 @@ find a simplified expression for AE in terms of a and b Given that ½ a½ = 7 cm
 calculate the exact area, in cm², of ΔABC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 M1 Values 14 and 10 stated or used ft their AC
 > AB = 14, AC = ' '× 6 [ = 10]
@@ -715,7 +811,10 @@ A= B= −3k k + 1 3 k The determinant of matrix A is equal to the determinant of
 Show that k is a root of the equation 2k 3 + 5k 2 – 28k – 15 = 0 Given that f(k) = 2k 3 + 5k 2 – 28k – 15
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [det A =] 2k 2 ( k + 1) − ( −3k )( k − 9 ) M1 for at least one correct (may be unsimplified)
 > determinant of A or B
@@ -734,7 +833,10 @@ Show that k is a root of the equation 2k 3 + 5k 2 – 28k – 15 = 0 Given that 
 use the factor theorem to show that (k + 5) is a factor of f(k)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 ( −5) + 5 ( −5) − 28 ( −5) − 15
 > 3 2 M1 Attempt to find f (±5)
@@ -750,7 +852,10 @@ use the factor theorem to show that (k + 5) is a factor of f(k)
 Hence, factorise completely f(k) The transformation with matrix C, where C is a 2 × 2 matrix, is equivalent to the transformation with matrix A followed by the transformation with matrix B Given that k is positive …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡⎣( k + 5) ⎤⎦ ( 2k 2 − 5k − 3) or M1 (Gain any two terms of the quadratic factor.)
 > May be seen as part of long division or synthetic
@@ -780,7 +885,10 @@ Hence, factorise completely f(k) The transformation with matrix C, where C is a 
 find matrix C ⎡ ⎛ a b⎞ ⎤ ⎢ Determinant of matrix = ad − bc ⎥ ⎣ ⎝ c d⎠ ⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 2 × '3'2 '3'− 9 ⎞ ⎡ ⎛ 18 −6 ⎞ ⎤ M1 for substituting their positive k to obtain A
 > A= = and B
@@ -793,7 +901,7 @@ find matrix C ⎡ ⎛ a b⎞ ⎤ ⎢ Determinant of matrix = ad − bc ⎥ ⎣ �
 > in terms of k, ⎜ 2 ⎟)
 > ⎝ 3k k 2 + 4k − 27 ⎠
 > ⎛ 63 −26 ⎞ 3 A1
->  27 −6 
+>  27 −6
 
 - **(3)** ⎛ 2 × '3'2 '3'− 9 ⎞ ⎡ ⎛ 18 −6 ⎞ ⎤ M1 for substituting their positive k to obtain A
 
@@ -812,7 +920,10 @@ G Diagram NOT D C accurately drawn (4x – 8) cm A B θ° (2x + 3) cm E F (4x + 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_11_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ P =] 2 ( 2 x + 3) + 2 ( 4 x − 8) [ = 12 x − 10] B1 Expression for P may be unsimpified
 > h ⎛ 1 ⎞ M1 for equation/expression for the height of the

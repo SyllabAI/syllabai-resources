@@ -1,6 +1,6 @@
 # 4MB1/02 — 2023-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-11:4MB1/02` · qp sha256 `974699fa3a3e6dfc…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-11:4MB1/02` · qp sha256 `974699fa3a3e6dfc…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (11 marks)
 
@@ -23,7 +23,10 @@ Write 3.3 × 106 as an ordinary number. Elter Water is another lake and has a vo
 …………… m³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 300 000 1 B1
 
@@ -34,7 +37,10 @@ Write 3.3 × 106 as an ordinary number. Elter Water is another lake and has a vo
 Write 500 000 in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 ×105 1 B1
 
@@ -45,7 +51,10 @@ Write 500 000 in standard form.
 Calculate the difference, in standard form, between Windermere’s surface area and Wastwater’s surface area. Volume of water in Windermere k volume of water in Thirlmere
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.5 ×107 − 2.9 ×106 2 M1 Allow for 1.21×10n where n = 6 or 7
 > 1.21×107 A1cas condone a correct answer not in standard form
@@ -58,7 +67,10 @@ Calculate the difference, in standard form, between Windermere’s surface area 
 Work out the value of k The area of circle C is equal to the surface area of Ullswater.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.1×108 2 M1 Allow for 0.62 ×10n where n = 8 or 7 or 15
 > k=
@@ -73,7 +85,10 @@ Work out the value of k The area of circle C is equal to the surface area of Ull
 Find, in metres to 2 significant figures, the radius of C x 4 106 n where n is an integer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8.9 ×106 8.9 ×106 2 M1 for a correct expression for r or r2
 > or
@@ -88,7 +103,10 @@ Find, in metres to 2 significant figures, the radius of C x 4 106 n where n is a
 Find, in standard form, an expression for x 2 in terms of n
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 −2 or 10 −12 n 3 1 1
 > M1 for 2 or 12 n or May be embedded.
@@ -113,7 +131,10 @@ y 10 cm BC 3 x y 1 cm AD 2 x 9 y 14 cm CD 5 x 5 y 9 cm Calculate the length, in 
 y 10 cm BC 3 x y 1 cm AD 2 x 9 y 14 cm CD 5 x 5 y 9 cm Calculate the length, in cm, of the perimeter of the kite.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 x + 2 y − 10 = 3x + y + 1 or 6 M1 for equating one pair of sides
 > 3x + y = 11 oe M1 equating both pairs of sides (at least one equation simplified and
@@ -132,7 +153,10 @@ E is the universal set and A and B are two other sets. E 6, 7, 8, 9, 10, 11, 12,
 A ∩ B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12,13,14,15 1 B1
 
@@ -143,7 +167,10 @@ A ∩ B
 A B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 16, 17, 18, 19, 20 1 B1
 
@@ -154,7 +181,10 @@ A B
 A B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7,8,9,10,11,12,13,14,15,16,17,18,19,20 2 M1 Finding A ∪ B ignore any incorrect set notation
 > 6, 21 A1 cas
@@ -173,7 +203,10 @@ x 3 10 x 3 Given that y = x³
 show that y 2 3 y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > M1 replacing x by y in both terms to form a correct equation. Allow
@@ -211,7 +244,10 @@ show that y 2 3 y
 Solve the equation y 2 3 y 1 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > quadratic.
 > If using quadratic formula then must be correct substitution (condone
@@ -226,7 +262,10 @@ Solve the equation y 2 3 y 1 1
 Hence find the solutions to x³ 10 x 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x = 2 or x = ( −5 ) 2 M1 for cubing at least 1 of their y values. If y values incorrect, we need to
 > 3
@@ -247,7 +286,10 @@ A solid square-based cuboid is made of steel. The mass of the cuboid is 1500 gra
 show that the lower bound of the height of the cuboid is 1.2 cm to one decimal place. Show your working clearly. Another solid square-based cuboid is made of wood. The length of the side of the square base of this cuboid is 13 cm, to 2 significant figures. The height of the cuboid is 2.4 cm, to one decimal place.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1525, 1475, 12.5, 11.5, 7.985, 7.975 4 B1 for one correct UB or LB stated or used
 > 1475 M1 Correct method to find the volume using
@@ -279,7 +321,10 @@ show that the lower bound of the height of the cuboid is 1.2 cm to one decimal p
 Find, in cm² to one decimal place, the lower bound of the surface area of the cuboid. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2( s 2 + 2s × h) or 2 × s 2 + 4 × s × h oe 3 M1 for a correct expression in 2 variables. If the correct expression is
 > not seen allow if consistent positive values are used for s and h
@@ -311,7 +356,10 @@ The table gives information about the time, in minutes, spent in a supermarket b
 Write down the class interval that contains the median time.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 < t 25 1 B1 condone < for and for <
 
@@ -322,7 +370,10 @@ Write down the class interval that contains the median time.
 Calculate an estimate for the mean time spent by these 65 customers in the supermarket. Give your answer to one decimal place. One of the 65 customers is chosen at random.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7.5 ×15 + 20 × 21 + 27.5 × 20 + 35 × 8 + 50 [×1][ = 1412.5] 4 M2 for at least 3 correct products using midpoints
 > with intention to add. Allow 112.5 + 420 + 550 +
@@ -345,7 +396,10 @@ Calculate the probability that the customer spent more than 30 minutes in the su
 ![diagram — official paper figure (qp.pdf p.10)](assets/asset_6_c_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9 1 B1 awrt 0.14
 
@@ -356,7 +410,10 @@ Calculate the probability that the customer spent more than 30 minutes in the su
 Calculate the number of these 65 customers who spent more than 3 minutes in the queue.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Fd for 5 – 10 class = 3 or 3 M1 finding fd oe eg 12 medium square = 15
 > 1 small square = 0.05 or Implied by a frequency of 6, 14, 20 or 10 seen
@@ -388,7 +445,10 @@ On the grid opposite, triangle B is the image of triangle A under a single trans
 Describe fully the single transformation. Triangle B is transformed to triangle C by an enlargement with scale factor 2 centre (2, 7)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −5 ⎞ 2 M1 If multiple transformations given award M0. Multiple
 > Translation or transformation are when more than one of reflection, rotation
@@ -407,7 +467,10 @@ Draw and label triangle C The area of triangle A is x
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Triangle C 3 B3 (0, 1) (−4, −1)(−4, −5) plotted and triangle drawn
 > drawn (B2 2 points plotted correctly
@@ -420,7 +483,10 @@ Draw and label triangle C The area of triangle A is x
 Find, in terms of x, the area in cm², of triangle C 3 2 y 1 M= N = 5 4 2 2 Triangle B is transformed to triangle D under the transformation with matrix N Given that the determinant of M is equal to the determinant of N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4x 1 B1
 
@@ -437,7 +503,10 @@ draw and label triangle D. Show your working clearly.
 ![figure — official paper figure (qp.pdf p.12)](assets/asset_7_7-d.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 × 4 − 5 × 2 = 2 y − ( −1× −2 ) 5 M1 ISW for using the determinant to set up an equation. eg
 > 2 y − 2 = 2 We will condone 1 sign error eg 2 y + 2 = 2
@@ -465,7 +534,10 @@ Complete the table of values for y x 2 4 x x −2 −1 0 1 2 3 4 5 y 8 −4 −7
 ![figure — official paper figure (qp.pdf p.3)](assets/asset_8_8-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1, −8, 1 2 B2 all 3 correct
 > (B1 for 2 correct)
@@ -481,7 +553,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![figure — official paper figure (qp.pdf p.16)](assets/asset_8_8-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 Fully correct graph.
 > ( B1 All points plotted correctly or at least 4 points plotted
@@ -499,7 +574,10 @@ By drawing a suitable straight line on your grid, find estimates to one decimal 
 ![figure — official paper figure (qp.pdf p.16)](assets/asset_8_8-c.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Draw the line y = −2 x + 1 3 M1 Line should touch the curve or go through the curve at both
 > ends allow plus or minus one small square
@@ -519,7 +597,10 @@ By drawing a suitable straight line on your grid, find an estimate to the neares
 ![figure — official paper figure (qp.pdf p.16)](assets/asset_8_8-d_1.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A clear tangent drawn 2 M1 Accept a hand drawn line with the intention for it to be drawn
 > so it touches the curve once at x = -1
@@ -539,7 +620,10 @@ O Diagram NOT accurately drawn C E B D A Figure 2 → → Figure 2 shows triangl
 CA (ii) AB (iii) OD Given that CE λCA
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4a − 2b 4 B1
 
@@ -552,7 +636,10 @@ use a vector method to find the value of λ → → → → The point P is such 
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡→ → → ⎤ ⎛ 3 ⎞ 4 → → → →
 > ⎢CE = CO + OE = ⎥ − 2b + β ⎜ " 2a + 2 b " ⎟ M1 A correct method for CE (not using CE = λ CA ) ft their OD (see
@@ -578,7 +665,10 @@ use a vector method to find the value of λ → → → → The point P is such 
 find the area, in cm², of triangle APE
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 2 4 AP OC
 > SF = or SF = B2 stating or using the SF eg = 1.5 or = ft their lambda or
@@ -646,7 +736,10 @@ E Diagram NOT accurately drawn F A D H 4m G 1.5 m 2.4 m B 3m C Figure 3 Figure 3
 Calculate the volume, in m³, of the prism.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 2 M1 Correct method for area of trapezium eg 3 ×1.5 + 0.5 × 3 × ( 2.4 –1.5) May
 > [Area BCHG] = (1.5 + 2.4 ) [ = 5.85] oe
@@ -660,7 +753,10 @@ Calculate the volume, in m³, of the prism.
 Calculate the angle of depression, in degrees to one decimal place, of G from E
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ DB =] 4 + 3 [=5]
 > 2 2 3 M1 Finding the diagonal or [GE = ] 42 + 32 + 0.92 ⎡⎣ = 25.81 = 5.08...⎤⎦
@@ -692,7 +788,10 @@ Calculate the angle of depression, in degrees to one decimal place, of G from E
 Calculate the length, in metres to 3 significant figures, of AH The point P lies on the line GH such that GP = GH The point Q lies on the line BC such that BQ = BC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 + 3 + 2.4 or
 > 2 2
@@ -707,7 +806,10 @@ Calculate the length, in metres to 3 significant figures, of AH The point P lies
 Calculate, in degrees to one decimal place, ∠APQ Area of trapezium ( a b) h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 4 M1 using similar triangles to find PQ eg Both PQ and AQ May be seen
 > PQ = 1.5 + × ( 2.4 − 1.5 ) [ = 2.1] as part of
@@ -739,7 +841,10 @@ The function f is defined as f : x ↦ 2 x 2 + 3 x
 Find f(−2) df ( x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 1 B1
 
@@ -750,7 +855,10 @@ Find f(−2) df ( x)
 Find the value of x such that =0 dx x The function g is defined as g : x ↦ 4 x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4x + 3 3 M2 Correct differentiation (M1for one term correct)
 > −0.75 A1cas
@@ -762,7 +870,10 @@ Find the value of x such that =0 dx x The function g is defined as g : x ↦ 4 x
 State the value of x that must be excluded from any domain of the function g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −3 1 B1 for – 3 Allow x = −3 or x ≠ −3
 
@@ -773,7 +884,10 @@ State the value of x that must be excluded from any domain of the function g
 Find fg(5) The function h is such that 3x gh(x) x > 1 x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ x+7⎞
 > ⎛ x+7⎞ 2 M1 finding g(5) or fg(x)
@@ -789,7 +903,10 @@ Find fg(5) The function h is such that 3x gh(x) x > 1 x
 Find h(x) in its simplest form. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 3x − 4 ⎞ 7 ⎛ 3x − 4 ⎞
 > h ( x ) = g −1 Implied by subst into their g ( x )

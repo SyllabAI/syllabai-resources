@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-27T20:27:28Z",
- "generator": "official_examq_extract.py v0.29.0 (ADR-039) series=2026-06 paper=2C",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2026-06 paper=2C + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2026-06:4CH1/2C",
  "source": {
   "qp_sha256": "713f1fccc169d6b716b0a2713bc07bbf1aa94a34a25e298fd2e6c3b449dcc9a3",
@@ -34,7 +34,7 @@
      "problem_md": "The box gives some names used in polymerisation. addition alkane alkene condensation dicarboxylic acid poly(chloroethene) water Complete the table by choosing the correct name from the box that matches each description. Description Name a monomer used to make an addition polymer a monomer used to make a condensation polymer a type of polymer that biodegrades a product of condensation polymerisation",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "4\nDescription Name\na monomer used to alkene\nmake an addition\npolymer\na monomer used to dicarboxylic acid\nmake a condensation\npolymer\na type of polymer that condensation\nbiodegrades\na product of water\ncondensation\npolymerisation",
+     "solution_md": "**Answer: alkene — a monomer used to make an addition polymer; dicarboxylic acid — a monomer used to make a condensation polymer; condensation — the type of polymer that biodegrades; water — the product of condensation polymerisation.**\n\nAlkenes carry a C=C double bond, so many alkene molecules can open their double bonds and add together end-to-end into long addition-polymer chains. Condensation polymerisation instead joins two different monomers, and a dicarboxylic acid (a molecule with two -COOH groups) is one of the monomers used, usually linked with a diol. Condensation polymers such as polyesters can be broken down by micro-organisms, so this type of polymer biodegrades, unlike addition polymers. Every time two monomers join in condensation polymerisation a small molecule is lost, and that product is water.\n\nThe two names left over do not fit anywhere: an alkane has no double bond, so it cannot open up as an addition monomer, and poly(chloroethene) is itself a polymer — not a monomer and not a small-molecule product.",
      "mark_points": [
       {
        "id": "2026-06-1-a-MP1",
@@ -68,6 +68,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "4\nDescription Name\na monomer used to alkene\nmake an addition\npolymer\na monomer used to dicarboxylic acid\nmake a condensation\npolymer\na type of polymer that condensation\nbiodegrades\na product of water\ncondensation\npolymerisation",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:1-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -77,7 +99,7 @@
      "problem_md": "Which structure shows the correct repeating unit for poly(propene)?",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C\nA is not the correct answer because the repeating\nunit does not have three carbons in a row.\nB is not the correct answer because the repeating\nunit does not have a double bond.\nD is not the correct answer because the repeating\nunit does not have a double bond or three carbons\nin a row.",
+     "solution_md": "**Answer: C — it is the drawing that shows the repeating unit of poly(propene) correctly.**\n\nPoly(propene) is made by opening the C=C double bond of propene, so its repeating unit keeps all three carbons of propene joined in a row by single bonds, with no double bond anywhere in the unit. Check each drawing against that: A is not the correct answer because the repeating unit does not have three carbons in a row, so it cannot be the unit of poly(propene). B is not the correct answer because its drawing still shows a double bond that has not been opened up — a repeat unit must contain only single bonds, so it fails. D is not the correct answer because the repeating unit does not have a double bond or three carbons in a row that match the opened propene unit, so it fails on both counts.",
      "mark_points": [
       {
        "id": "2026-06-1-b-MP1",
@@ -111,6 +133,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C\nA is not the correct answer because the repeating\nunit does not have three carbons in a row.\nB is not the correct answer because the repeating\nunit does not have a double bond.\nD is not the correct answer because the repeating\nunit does not have a double bond or three carbons\nin a row.",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -120,7 +164,7 @@
      "problem_md": "Determine the molecular formula for butane‑1,4‑dioic acid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C₄H₆O₄",
+     "solution_md": "**Answer: C₄H₆O₄.** Count the atoms in the displayed formula of butane-1,4-dioic acid, HOOC–CH₂–CH₂–COOH: there are 4 carbon atoms, 4 oxygen atoms (two C=O and two O–H) and 6 hydrogen atoms (one on each carboxyl oxygen plus two on each of the two middle carbons). The molecular formula lists each element's total count, giving C₄H₆O₄.",
      "mark_points": [
       {
        "id": "2026-06-1-c-i-MP1",
@@ -154,6 +198,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C₄H₆O₄",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:1-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -163,7 +229,7 @@
      "problem_md": "Complete the chemical equation for the reaction between butane‑1,4‑dioic acid and sodium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "….. + 2 Na → …. + H₂\nM1 for Na and H₂/H-H\nM2 for correct balancing M2 dep on M1",
+     "solution_md": "**Answer: HOOC–CH₂–CH₂–COOH + 2Na → NaOOC–CH₂–CH₂–COONa + H₂.**\n\nSodium is more reactive than hydrogen, so each sodium atom pushes one acidic hydrogen out of a -COOH group. Butane-1,4-dioic acid has two -COOH groups, so two Na atoms are needed, and the two displaced hydrogens pair up into one H₂ molecule (H–H). Check the balancing: 2 Na on the left and 2 Na (one on each -COONa) on the right; of the acid's 6 hydrogens, 4 stay in the salt and the other 2 form the single H₂ — everything balances. The salt is the disodium salt of the acid, drawn in the paper as separate Na⁺ ions and ⁻OOC groups.",
      "mark_points": [
       {
        "id": "2026-06-1-c-ii-MP1",
@@ -202,6 +268,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "….. + 2 Na → …. + H₂\nM1 for Na and H₂/H-H\nM2 for correct balancing M2 dep on M1",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:1-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -211,7 +299,7 @@
      "problem_md": "Butane‑1,4‑dioic acid can react to form this polyester. Draw a circle around the part of the polyester that comes from a butane‑1,4‑dioic acid molecule.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nM1 for circling any 4 adjacent carbons If fewer/more than 4\ncarbons are circled then\n0 marks\nM2 for circling the correct 4 adjacent carbons IGNORE C-O- if circled\nincluding the two C=O\nM2 dep on M1\n_",
+     "solution_md": "**Answer: circle the four adjacent carbons -C(=O)-CH₂-CH₂-C(=O)- : the two carbonyl carbons plus the two -CH₂- carbons sitting between them.**\n\nThe polyester chain is built by joining the dicarboxylic acid to a diol, so each butane-1,4-dioic acid molecule contributes its whole carbon skeleton: both C=O carbons and the two -CH₂- carbons that sat between them in the acid. The circle must contain four adjacent carbons — if fewer or more than the four acid carbons are circled, the acid residue is wrong. The -O- links on either side came from the diol, so they do not have to be inside the circle, though circling them as well still keeps all four acid carbons in.",
      "mark_points": [
       {
        "id": "2026-06-1-c-iii-MP1",
@@ -250,6 +338,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nM1 for circling any 4 adjacent carbons If fewer/more than 4\ncarbons are circled then\n0 marks\nM2 for circling the correct 4 adjacent carbons IGNORE C-O- if circled\nincluding the two C=O\nM2 dep on M1\n_",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:1-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -273,7 +383,7 @@
      "problem_md": "Name a negative ion that always gives a salt that is soluble in water.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "nitrate ACCEPT NO₃\npenalise incorrect letter\ncases and subscripts",
+     "solution_md": "**Answer: nitrate, NO₃⁻.** Every nitrate dissolves in water, whatever metal ion it is paired with, so a nitrate always gives a salt that is soluble. That solubility rule is what makes nitrates so useful for making solutions in the lab. (Other negative ions are not so reliable — most chlorides, sulfates and carbonates have insoluble exceptions.)",
      "mark_points": [
       {
        "id": "2026-06-2-a-MP1",
@@ -292,6 +402,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "nitrate ACCEPT NO₃\npenalise incorrect letter\ncases and subscripts",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -301,7 +433,7 @@
      "problem_md": "A student sets up this apparatus to do a titration. bung burette 250 cm³ beaker The student makes two mistakes when setting up their apparatus. Suggest two changes to the student’s set up that need to be made if the titration is to be done correctly. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two answers from the following:\nM1 there should not be a bung (on the top of the\nburette)\nM2 a (conical) flask should be used (instead of a IGNORE size of conical\nbeaker) flask\nM3 – a white tile is needed IGNORE any comments\nrelated to the clamp\nstand/adding acid to\nburette/using pipette to\ntransfer alkali",
+     "solution_md": "**Answer: take the bung out of the top of the burette, and swap the 250 cm³ beaker for a conical flask.**\n\nA bung seated on the top of the burette is wrong: air cannot escape as liquid is added, the burette cannot be filled and drained smoothly, and drops would not run freely from the tap, so it should be removed altogether. A conical flask is the correct vessel for the titration mixture instead of a beaker — its narrow neck keeps splashing in when you swirl during the addition. A white tile placed under the flask is also worth adding, so a colour change at the endpoint is easy to spot against it.",
      "mark_points": [
       {
        "id": "2026-06-2-b-MP1",
@@ -333,6 +465,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two answers from the following:\nM1 there should not be a bung (on the top of the\nburette)\nM2 a (conical) flask should be used (instead of a IGNORE size of conical\nbeaker) flask\nM3 – a white tile is needed IGNORE any comments\nrelated to the clamp\nstand/adding acid to\nburette/using pipette to\ntransfer alkali",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -342,7 +496,7 @@
      "problem_md": "The student plans this method for their titration. • add 25.0 cm³ of an alkali to the beaker • add an acid to the burette until the level reaches 0.00 cm³ • open the burette tap and add acid to the beaker until there is a colour change • record the final reading on the burette • repeat the method until concordant results have been obtained. Give three improvements to the student’s method. Do not refer to changes in apparatus in your answer. 1 2 3",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 use an indicator (at the start) ACCEPT any suitable\nnamed indicator\nREJECT universal\nindicator for M1\nany two from the following:\nM2 Add 25.0 cm³ of NaOH using a pipette\nM3 rinse burette with acid solution (before filling)\nM4 make sure that the jet/space between tap and ALLOW remove bubbles\ntip contains liquid only in the burette\nM5 swirl/stir (when adding the acid)\nM6 add dropwise close to the endpoint/near the end IGNORE add dropwise\n(from the start)\nIGNORE doing a trial",
+     "solution_md": "**Answer: use an indicator, measure the alkali with a pipette, and rinse the burette with the acid before filling — then swirl and add dropwise near the end.**\n\n- Add a few drops of an indicator at the start so the endpoint shows (methyl orange or phenolphthalein both work); universal indicator is no use because it changes colour gradually instead of giving one sharp change.\n- Measure the 25.0 cm³ of alkali with a pipette rather than pouring, so the volume is measured accurately.\n- Rinse the burette with the acid solution before filling it, so water left inside cannot dilute the acid, and make sure the jet below the tap contains liquid only — no air bubbles.\n- Swirl the flask continuously while adding the acid so the two solutions mix and react instantly.\n- Close to the endpoint, add the acid dropwise so the exact drop that causes the colour change is not overshot.",
      "mark_points": [
       {
        "id": "2026-06-2-c-MP1",
@@ -361,6 +515,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 use an indicator (at the start) ACCEPT any suitable\nnamed indicator\nREJECT universal\nindicator for M1\nany two from the following:\nM2 Add 25.0 cm³ of NaOH using a pipette\nM3 rinse burette with acid solution (before filling)\nM4 make sure that the jet/space between tap and ALLOW remove bubbles\ntip contains liquid only in the burette\nM5 swirl/stir (when adding the acid)\nM6 add dropwise close to the endpoint/near the end IGNORE add dropwise\n(from the start)\nIGNORE doing a trial",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:2-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -370,7 +546,7 @@
      "problem_md": "Concordant results are those within 0.20 cm³ of each other. Add ticks (✓) to the table to show the concordant results.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ticks in boxes 1, 3 and 4 one incorrect or missing\ntick scores 0",
+     "solution_md": "**Answer: tick titrations 1, 3 and 4 (titration 2 is missing a tick).**\n\nConcordant means within 0.20 cm³ of each other. Titrations 1, 3 and 4 read 22.95, 23.05 and 22.90 cm³, and the biggest gap between them is 23.05 − 22.90 = 0.15 cm³, so they agree with each other. Titration 2, at 22.65 cm³, stays unticked: it is 23.05 − 22.65 = 0.40 cm³ away from titration 3 and 22.95 − 22.65 = 0.30 cm³ away from titration 1, so it is the odd result out.",
      "mark_points": [
       {
        "id": "2026-06-2-d-i-MP1",
@@ -403,6 +579,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ticks in boxes 1, 3 and 4 one incorrect or missing\ntick scores 0",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:2-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -412,7 +610,7 @@
      "problem_md": "Use the concordant results to calculate the mean volume of acid added. mean volume = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (22.95 + 23.05 + 22.90) ÷ 3 22.97 without working\nscores 2\nM2 = 22.97\n23.0 with or without\nworking scores 1\nIf no results ticked then\nonly use of 2 or 3\nconcordant titres can\nscores both marks in (ii)\nIf only one result ticked\nthen M2 can be scored\nfor averaging two or\nmore titre values\ncorrectly\nM1 consequential on\nresults ticked\nM2 consequential on\ncorrect calculation from\nM1\nanswer to M2 must be\ncorrect to 2 dp",
+     "solution_md": "**Answer: 22.97 cm³.**\n\n*Step 1 — add the concordant titres:* 22.95 + 23.05 + 22.90 = 68.90\n\n*Step 2 — divide by the number of results:* 68.90 ÷ 3 = 22.97 cm³, quoted to 2 decimal places like the burette readings themselves.\n\nOnly titrations 1, 3 and 4 belong in the mean — titration 2 is discarded because it is not concordant, and averaging it in would drag the answer away from the true titre.",
      "mark_points": [
       {
        "id": "2026-06-2-d-ii-MP1",
@@ -436,6 +634,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (22.95 + 23.05 + 22.90) ÷ 3 22.97 without working\nscores 2\nM2 = 22.97\n23.0 with or without\nworking scores 1\nIf no results ticked then\nonly use of 2 or 3\nconcordant titres can\nscores both marks in (ii)\nIf only one result ticked\nthen M2 can be scored\nfor averaging two or\nmore titre values\ncorrectly\nM1 consequential on\nresults ticked\nM2 consequential on\ncorrect calculation from\nM1\nanswer to M2 must be\ncorrect to 2 dp",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:2-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -445,7 +665,7 @@
      "problem_md": "Explain whether sodium hydroxide solution is an acid, an alkali or a salt.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 alkali\n_\nM2 contains hydroxide ions / OH ALLOW is a proton\nacceptor\nM2 dep on M1",
+     "solution_md": "**Answer: sodium hydroxide solution is an alkali.**\n\nAn alkali is a soluble base, and sodium hydroxide dissolves in water to give a solution containing hydroxide ions, OH⁻ — that is the defining feature of an alkali. It is not an acid, because it contains no H⁺ ions to donate, and it is not a salt, because it was not formed by neutralising an acid with a base; it is the substance you would run into a titration to make a salt.",
      "mark_points": [
       {
        "id": "2026-06-2-e-i-MP1",
@@ -469,6 +689,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 alkali\n_\nM2 contains hydroxide ions / OH ALLOW is a proton\nacceptor\nM2 dep on M1",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:2-e-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -478,7 +720,7 @@
      "problem_md": "Solid sodium hydroxide is dissolved in excess water to make a solution. This process is exothermic, with 47 kJ of energy released per mole. Calculate the energy released, in kJ, when 0.55 kg of solid sodium hydroxide is dissolved in excess water. [for sodium hydroxide Mr = 40] energy released = kJ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (0.55 × 1000 =) 550 (g)\nM2 amount of sodium hydroxide = 550 ÷ 40 ECF from M1\n(= 13.75 mol) 13.75 scores M1 and M2\nM3 energy released = 13.75 × 47 = 646(.25) ECF from M2\n0.646(25) scores 2\nACCEPT any number of\nSF except 1",
+     "solution_md": "**Answer: 646 kJ of energy released (646.25 kJ exactly).**\n\n*Step 1 — convert the mass to grams:* 0.55 kg = 0.55 × 1000 = 550 g.\n\n*Step 2 — moles of sodium hydroxide:* n = 550 ÷ 40 = 13.75 mol.\n\n*Step 3 — scale up the energy:* 13.75 × 47 = 646.25 kJ, so dissolving the 0.55 kg of solid releases 646 kJ to the surroundings — the process is exothermic.",
      "mark_points": [
       {
        "id": "2026-06-2-e-ii-MP1",
@@ -508,6 +750,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (0.55 × 1000 =) 550 (g)\nM2 amount of sodium hydroxide = 550 ÷ 40 ECF from M1\n(= 13.75 mol) 13.75 scores M1 and M2\nM3 energy released = 13.75 × 47 = 646(.25) ECF from M2\n0.646(25) scores 2\nACCEPT any number of\nSF except 1",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:2-e-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -534,7 +798,7 @@
      "problem_md": "Describe what is meant by the term covalent bond.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (electrostatic) attraction between the shared pair\nof electrons\nM2 and the (positive) nuclei REJECT nucleus for M2",
+     "solution_md": "**Answer: a covalent bond is the electrostatic attraction between a shared pair of electrons and the positive nuclei of the two bonded atoms.**\n\nTwo atoms each put one electron (or more) into a shared pair, and that negatively charged pair sits between the two nuclei, attracting both of them at once. This mutual electrostatic attraction between the shared pair of electrons and the positive nuclei is the force that holds the atoms together in the molecule.",
      "mark_points": [
       {
        "id": "2026-06-3-a-i-MP1",
@@ -558,6 +822,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (electrostatic) attraction between the shared pair\nof electrons\nM2 and the (positive) nuclei REJECT nucleus for M2",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -567,7 +853,7 @@
      "problem_md": "State why covalent compounds do not conduct electricity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "there are no electrons free to move/no delocalised IGNORE reference to\nelectrons ions/free electrons\nalone",
+     "solution_md": "**Answer: because there are no charged particles free to move through the structure.** Covalent compounds contain no delocalised electrons — every electron is locked into a shared pair or an inner shell — and no ions either. With nothing charged and free to move, no current can flow through them however large a voltage is applied, which is why covalent substances do not conduct electricity.",
      "mark_points": [
       {
        "id": "2026-06-3-a-ii-MP1",
@@ -586,6 +872,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "there are no electrons free to move/no delocalised IGNORE reference to\nelectrons ions/free electrons\nalone",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -595,7 +903,7 @@
      "problem_md": "During electrolysis, the lead(II) bromide is at a temperature of 400 °C. Explain a suitable material for the electrodes.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 graphite IGNORE carbon\nALLOW platinum/a\nnamed transition metal\nM2 conducts electricity / high melting point / ALLOW doesn’t react\nresistance to high temperature with product/is inert\nM1 and M2 mark\nindependently",
+     "solution_md": "**Answer: graphite — it conducts electricity and has a high melting point, so it copes with the 400 °C molten electrolyte.**\n\nThe electrodes dip into molten lead(II) bromide at 400 °C, so the electrode material must carry the current and survive the heat without melting or reacting. Graphite does all of this: it conducts electricity, it has a very high melting point, and it is unreactive so it does not react with the products formed at the electrodes. (Platinum or another unreactive, high-melting metal would also be a suitable choice.)",
      "mark_points": [
       {
        "id": "2026-06-3-b-i-MP1",
@@ -619,6 +927,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 graphite IGNORE carbon\nALLOW platinum/a\nnamed transition metal\nM2 conducts electricity / high melting point / ALLOW doesn’t react\nresistance to high temperature with product/is inert\nM1 and M2 mark\nindependently",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:3-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -628,7 +958,7 @@
      "problem_md": "The lead(II) ions in this electrolysis have a positive charge. Give the term used to refer to all positive ions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "cations\n_ _",
+     "solution_md": "**Answer: cations.** Positive ions are called cations — the name literally points at the electrode they move towards, because during electrolysis cations are attracted to the negative electrode (the cathode). The lead ions in this electrolysis are cations, and they collect lead metal at the cathode.",
      "mark_points": [
       {
        "id": "2026-06-3-b-ii-MP1",
@@ -647,6 +977,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "cations\n_ _",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:3-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -656,7 +1008,7 @@
      "problem_md": "Give the half‑equation for the reaction at the positive electrode.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2Br → Br₂ + 2e( )",
+     "solution_md": "**Answer: 2Br⁻ → Br₂ + 2e⁻.**\n\nAt the positive electrode each bromide ion loses its extra electron — that loss is oxidation — and the two bromine atoms produced pair up into one bromine molecule. The half-equation shows exactly that: two Br⁻ ions on the left, one Br₂ molecule plus two electrons released on the right, keeping the atoms and the charge balanced.",
      "mark_points": [
       {
        "id": "2026-06-3-b-iii-MP1",
@@ -675,6 +1027,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2Br → Br₂ + 2e( )",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:3-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -684,7 +1058,7 @@
      "problem_md": "Identify the particles that flow through the wires connecting the electrodes.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "electrons IGNORE delocalised/\ncharged particles\nREJECT (named) ions",
+     "solution_md": "**Answer: electrons.** Inside the wires that connect the two electrodes the moving charge is a flow of electrons, released at one electrode and consumed at the other. (The ions carry the current through the molten electrolyte instead — the two flows link up to complete the circuit.)",
      "mark_points": [
       {
        "id": "2026-06-3-b-iv-MP1",
@@ -703,6 +1077,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "electrons IGNORE delocalised/\ncharged particles\nREJECT (named) ions",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:3-b-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -712,7 +1108,7 @@
      "problem_md": "The table gives the products at the positive electrode for the electrolysis of sodium chloride under different conditions. Complete the table by giving the missing information. Product at Condition Product at negative electrode positive electrode molten sodium chloride chlorine aqueous sodium chloride chlorine",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 sodium / Na\nM2 hydrogen / H₂",
+     "solution_md": "**Answer: molten sodium chloride gives sodium at the negative electrode; aqueous sodium chloride gives hydrogen at the negative electrode.**\n\nIn the molten compound the only positive ion present is Na⁺, so sodium metal forms at the negative electrode. In the aqueous solution there is a second positive ion — the H⁺ ions from water — and because hydrogen is less reactive than sodium, the H⁺ ions are discharged instead and hydrogen gas bubbles off. (The table already shows chlorine at the positive electrode in both cases.)",
      "mark_points": [
       {
        "id": "2026-06-3-c-i-MP1",
@@ -748,6 +1144,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 sodium / Na\nM2 hydrogen / H₂",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:3-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -757,7 +1175,7 @@
      "problem_md": "Explain how chlorine gas forms at the positive electrode.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Penalise incorrect use\nof ide/ine once only\nM1 chloride ions are attracted to the positive\nelectrode/anode\n_ _\nM2 chloride ions lose/give up electrons (to form ALLOW Cl → Cl + e( )\nchlorine atoms)\nM3 and (combine in pairs to) form chlorine ALLOW\nmolecules/Cl₂ OWTTE _ _\n2Cl → Cl₂ + 2e( )\nScores M2 and M3",
+     "solution_md": "**Answer: chloride ions migrate to the positive electrode, lose their extra electrons, and the chlorine atoms pair up into chlorine molecules.**\n\n*Step 1 — attraction:* the negative Cl⁻ ions move through the solution towards the positive electrode (the anode), which attracts them.\n\n*Step 2 — electron loss:* each chloride ion gives up its extra electron to the electrode, so a neutral chlorine atom forms — Cl⁻ → Cl + e⁻.\n\n*Step 3 — pairing:* two chlorine atoms then combine in pairs to form chlorine molecules, Cl₂, which bubble off as gas. The overall half-equation is 2Cl⁻ → Cl₂ + 2e⁻.",
      "mark_points": [
       {
        "id": "2026-06-3-c-ii-MP1",
@@ -787,6 +1205,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Penalise incorrect use\nof ide/ine once only\nM1 chloride ions are attracted to the positive\nelectrode/anode\n_ _\nM2 chloride ions lose/give up electrons (to form ALLOW Cl → Cl + e( )\nchlorine atoms)\nM3 and (combine in pairs to) form chlorine ALLOW\nmolecules/Cl₂ OWTTE _ _\n2Cl → Cl₂ + 2e( )\nScores M2 and M3",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:3-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -796,7 +1236,7 @@
      "problem_md": "Molten sodium chloride is electrolysed to give 5000 mol of chlorine gas. Calculate the maximum volume, in dm³, of chlorine gas produced at rtp. [molar volume of chlorine at rtp = 24 000 cm³] maximum volume = dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Correct answer with or\nwithout working scores\n2\nM1 (5000 × 24 000 =) 120 000 000 (cm³)\nM2 120 000 (dm³) ALLOW\n5000 x 24 = 120 000\n(dm³) scores 2",
+     "solution_md": "**Answer: 120 000 dm³.**\n\n*Step 1 — volume in cm³:* volume of gas = moles × molar volume = 5000 × 24 000 = 120 000 000 cm³.\n\n*Step 2 — convert to dm³:* 120 000 000 cm³ is 120 000 dm³ — a dm³ is a thousand times larger than a cm³.\n\nSo the maximum volume of chlorine produced at room temperature and pressure is 120 000 dm³.",
      "mark_points": [
       {
        "id": "2026-06-3-c-iii-MP1",
@@ -820,6 +1260,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Correct answer with or\nwithout working scores\n2\nM1 (5000 × 24 000 =) 120 000 000 (cm³)\nM2 120 000 (dm³) ALLOW\n5000 x 24 = 120 000\n(dm³) scores 2",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:3-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -849,7 +1311,7 @@
      "problem_md": "A flame test is done on a sample of potassium chloride. State the colour of the flame.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "lilac (flame)",
+     "solution_md": "**Answer: lilac.** In a flame test the colour comes from the metal ions, so potassium chloride colours the flame lilac — the signature flame colour of potassium ions. The chloride part of the compound plays no part in the flame colour at all.",
      "mark_points": [
       {
        "id": "2026-06-4-a-MP1",
@@ -868,6 +1330,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "lilac (flame)",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -877,7 +1361,7 @@
      "problem_md": "Give a reason why adding blue litmus paper to a solution of potassium chloride is not a suitable test for chloride ions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "the test is for chlorine gas (not chloride ions)",
+     "solution_md": "**Answer: because the litmus test identifies chlorine gas, not chloride ions.**\n\nPotassium chloride solution contains chloride ions dissolved in water — there are no chlorine molecules in it, so there is nothing present that could bleach damp litmus paper. The litmus/bleaching behaviour belongs to the test for chlorine gas; applying it to a solution of chloride ions is testing for the wrong species entirely, and the paper would simply stay blue.",
      "mark_points": [
       {
        "id": "2026-06-4-b-i-MP1",
@@ -896,6 +1380,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "the test is for chlorine gas (not chloride ions)",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -905,7 +1411,7 @@
      "problem_md": "Give a suitable test for chloride ions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 add (nitric) acid and silver nitrate REJECT other named\nacids\nALLOW correct formulae\nM2 white precipitate M2 dep on silver nitrate\nin M1",
+     "solution_md": "**Answer: add dilute nitric acid and then silver nitrate solution — a white precipitate confirms chloride ions.**\n\n*Step 1:* add a few drops of dilute nitric acid to the solution first, which acidifies it so carbonate or sulfate impurities cannot give confusing precipitates.\n\n*Step 2:* add silver nitrate solution. Chloride ions react with silver ions to give a white precipitate of insoluble silver chloride: Ag⁺ + Cl⁻ → AgCl. (A cream precipitate would point to bromide and a yellow one to iodide, so the white colour is what specifically identifies chloride.)",
      "mark_points": [
       {
        "id": "2026-06-4-b-ii-MP1",
@@ -929,6 +1435,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 add (nitric) acid and silver nitrate REJECT other named\nacids\nALLOW correct formulae\nM2 white precipitate M2 dep on silver nitrate\nin M1",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -938,7 +1466,7 @@
      "problem_md": "A student is given a sample of solid potassium chloride. Describe a method that the student could use to make 250 cm³ of 0.500 mol/dm³ potassium chloride solution. Include suitable calculations and apparatus in your answer. [for potassium chloride Mr = 74.5]",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 amount of KCl (= 0.25 × 0.500 )= 0.125 mol\nM2 mass of KCl (= 0.125 × 74.5)= 9.31 g 9.3(1) scores M1 and M2\nECF for M2\nM3 measure out the (calculated mass of) KCl using ACCEPT (measuring)\na (mass) balance scales\nM4 place/transfer KCl into a suitable container ALLOW beaker\nM5 add (deionised) water until a total solution ALLOW add distilled\nvolume (of 250 cm³) is reached using a water to the line for M5\nmeasuring cylinder/pipette/burette when (250 cm³)\nvolumetric flask is given\nfor M4\nM6 stir (using a stirring rod) until KCl has ALLOW invert volumetric\ndissolved flask for M6",
+     "solution_md": "**Answer: weigh out 9.31 g of KCl and dissolve it to exactly 250 cm³ of solution.**\n\n*Step 1 — moles needed:* the volume is 250 cm³, which is 0.25 dm³, and the amount of KCl needed = concentration × volume = 0.500 × 0.25 = 0.125 mol.\n\n*Step 2 — mass needed:* mass = moles × Mr = 0.125 × 74.5 = 9.31 g.\n\n*Step 3 — weigh:* measure out 9.31 g of solid potassium chloride on a mass balance (weighing by difference keeps the reading accurate).\n\n*Step 4 — dissolve:* transfer the solid into a suitable container such as a beaker, add some deionised water and stir with a stirring rod until every crystal has dissolved.\n\n*Step 5 — make up to the volume:* pour the solution into a 250 cm³ volumetric flask, then add deionised water until the total solution volume reaches the 250 cm³ graduation line — the last drops can be added dropwise with a pipette or burette.\n\n*Step 6 — mix:* stopper the flask and invert it several times (or stir again) so the solution is uniform. You now have 250 cm³ of 0.500 mol/dm³ potassium chloride.",
      "mark_points": [
       {
        "id": "2026-06-4-c-MP1",
@@ -982,6 +1510,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 amount of KCl (= 0.25 × 0.500 )= 0.125 mol\nM2 mass of KCl (= 0.125 × 74.5)= 9.31 g 9.3(1) scores M1 and M2\nECF for M2\nM3 measure out the (calculated mass of) KCl using ACCEPT (measuring)\na (mass) balance scales\nM4 place/transfer KCl into a suitable container ALLOW beaker\nM5 add (deionised) water until a total solution ALLOW add distilled\nvolume (of 250 cm³) is reached using a water to the line for M5\nmeasuring cylinder/pipette/burette when (250 cm³)\nvolumetric flask is given\nfor M4\nM6 stir (using a stirring rod) until KCl has ALLOW invert volumetric\ndissolved flask for M6",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:4-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1001,7 +1551,7 @@
      "problem_md": "Complete the equation for the reaction between ethanoic acid and ethanol by adding the displayed formula of the missing reactant and the missing product. CH₃COOH + ⇌ + H₂O",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 If M1 and M2 not fully\ndisplayed/structural\nformulae, max 1 mark\nALLOW both correct\nstructural formulae scores\nM2 max 1 mark",
+     "solution_md": "**Answer: CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O.**\n\nThe missing reactant is ethanol, CH₃CH₂OH — drawn out fully, its two carbons sit in a row: carbon 1 carries three hydrogens, and carbon 2 carries two hydrogens plus the -OH group. The missing product is the ester ethyl ethanoate, CH₃COOCH₂CH₃ — drawn out fully, the CH₃-C(=O)-O- part of the acid is joined to the -CH₂CH₃ part of the ethanol. Both new formulae must be shown as fully displayed (or at least full structural) formulae, with every bond drawn, because the equation only earns full credit when the displayed structures are complete rather than condensed.",
      "mark_points": [
       {
        "id": "2026-06-5-a-MP1",
@@ -1040,6 +1590,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 If M1 and M2 not fully\ndisplayed/structural\nformulae, max 1 mark\nALLOW both correct\nstructural formulae scores\nM2 max 1 mark",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:5-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1049,7 +1621,7 @@
      "problem_md": "Ethanoic acid and ethanol are mixed in a beaker. ethanoic acid and ethanol Give a reason why this reaction is unlikely to reach equilibrium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "not a closed system/not a sealed container OR ALLOW reactants/products\nopen container could escape/evaporate\nALLOW no acid catalyst /\nno H₂SO₄\nIGNORE reference to rate\nof reaction",
+     "solution_md": "**Answer: a beaker is not a closed system.**\n\nEquilibrium can only establish itself in a sealed container. In an open beaker the reactants and products keep escaping into the air — ethanol and ethyl ethanoate are both volatile and evaporate easily — so the amounts of substances present never stop changing and the equilibrium position cannot settle. (There is no sulfuric acid catalyst added either, so even in a closed vessel the reaction would be far too slow to get anywhere near equilibrium.)",
      "mark_points": [
       {
        "id": "2026-06-5-b-MP1",
@@ -1068,6 +1640,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "not a closed system/not a sealed container OR ALLOW reactants/products\nopen container could escape/evaporate\nALLOW no acid catalyst /\nno H₂SO₄\nIGNORE reference to rate\nof reaction",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:5-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1077,7 +1671,7 @@
      "problem_md": "Explain how a catalyst works.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 provides an alternative pathway/route\nM2 with a lower activation energy M2 dep on M1\nIGNORE lowers the\nactivation energy",
+     "solution_md": "**Answer: a catalyst provides an alternative reaction pathway with a lower activation energy.**\n\nRather than forcing particles over the original high energy barrier, the catalyst offers a different route whose activation energy is lower. With the lower activation energy, many more collisions have energy equal to or greater than the minimum needed, so more collisions lead to reaction and both directions go faster. The catalyst is not consumed — it comes out unchanged at the end.",
      "mark_points": [
       {
        "id": "2026-06-5-c-i-MP1",
@@ -1101,6 +1695,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 provides an alternative pathway/route\nM2 with a lower activation energy M2 dep on M1\nIGNORE lowers the\nactivation energy",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1110,7 +1726,7 @@
      "problem_md": "Describe the effect of adding a catalyst on the yield of ethyl ethanoate at equilibrium. Give a reason for your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 the yield (of ethyl ethanoate) would not change\nM2 (the catalyst) increases the rate of the forward M2 dep on M1\nand backward reaction equally OWTTE",
+     "solution_md": "**Answer: the yield of ethyl ethanoate at equilibrium would not change.**\n\nA catalyst increases the rate of the forward reaction and the backward reaction equally — it provides a lower-energy route for both directions — so equilibrium is simply reached sooner while the position of equilibrium stays put. Since the equilibrium position is unchanged, the amount of ethyl ethanoate at equilibrium is unchanged too; the yield is exactly what it would have been without the catalyst, only arriving earlier.",
      "mark_points": [
       {
        "id": "2026-06-5-c-ii-MP1",
@@ -1134,6 +1750,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 the yield (of ethyl ethanoate) would not change\nM2 (the catalyst) increases the rate of the forward M2 dep on M1\nand backward reaction equally OWTTE",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1143,7 +1781,7 @@
      "problem_md": "The reaction between ethanoic acid and ethanol is exothermic. Explain the effect that increasing the temperature would have on • yield of ethyl ethanoate at equilibrium • rate at which equilibrium is reached.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "an explanation linking any 5 of the following points: M3 or M6 incorrect, max 4\nyield\nM1 (the forwards reaction is exothermic) therefore IGNORE favours\nthe backwards reaction is endothermic endothermic change\nM2 the reaction moves backwards/shifts to\nleft/reactants side to oppose the increase in\ntemperature\nM3 (therefore) yield decreases\nrate\nM4 particles have more/increased (kinetic) energy\nM5 so more frequent successful collisions\nOR so more frequent collisions that have energy\nequal to/greater than activation energy\nM6 rate increases",
+     "solution_md": "**Answer: raising the temperature lowers the equilibrium yield of ethyl ethanoate, but makes equilibrium arrive faster.**\n\n*Effect on yield:* the forwards reaction (ester formation) is exothermic, so the backwards reaction is endothermic. When the temperature is increased, the system opposes that change by favouring the direction that takes heat in — the endothermic, backwards direction — so the equilibrium position shifts to the left, towards the reactants, and the yield of ethyl ethanoate at equilibrium decreases.\n\n*Effect on rate:* at the higher temperature every particle has more kinetic energy and moves faster, so collisions become more frequent, and a bigger fraction of them involve energy equal to or greater than the activation energy — more frequent successful collisions. The rate therefore increases, and equilibrium is reached sooner even though there is less ester waiting at the end.",
      "mark_points": [
       {
        "id": "2026-06-5-d-MP1",
@@ -1162,6 +1800,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "an explanation linking any 5 of the following points: M3 or M6 incorrect, max 4\nyield\nM1 (the forwards reaction is exothermic) therefore IGNORE favours\nthe backwards reaction is endothermic endothermic change\nM2 the reaction moves backwards/shifts to\nleft/reactants side to oppose the increase in\ntemperature\nM3 (therefore) yield decreases\nrate\nM4 particles have more/increased (kinetic) energy\nM5 so more frequent successful collisions\nOR so more frequent collisions that have energy\nequal to/greater than activation energy\nM6 rate increases",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:5-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1185,7 +1845,7 @@
      "problem_md": "Give the formula for potassium sulfate. This method can be used to determine the solubility of potassium sulfate at different temperatures. • add a known mass of potassium sulfate to 25 cm³ of water in a boiling tube • warm the boiling tube until all the potassium sulfate has dissolved • cool the solution until crystals first appear, and record the temperature of the solution Repeat the method with different masses of potassium sulfate.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "K₂SO₄ penalise incorrect letter\ncases and subscripts",
+     "solution_md": "**Answer: K₂SO₄.** Potassium is in Group 1, so a potassium atom loses one electron to form a K⁺ ion, and the sulfate ion carries a 2− charge, so two potassium ions are needed to balance one sulfate ion. Write it with a capital K and a capital S, and put the 2 and the 4 as subscripts: K₂SO₄, never k₂so₄ with lower-case letters and never full-size digits in place of the subscripts.",
      "mark_points": [
       {
        "id": "2026-06-6-a-MP1",
@@ -1204,6 +1864,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "K₂SO₄ penalise incorrect letter\ncases and subscripts",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:6-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1213,7 +1895,7 @@
      "problem_md": "Give a suitable piece of equipment to measure the temperature of the solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "thermometer ALLOW digital\nthermometer/temperature\nprobe",
+     "solution_md": "**Answer: a thermometer.** A thermometer placed in the solution reads its temperature directly, which is exactly what the method needs at the moment crystals first appear. A digital thermometer or a temperature probe would do the same job just as well.",
      "mark_points": [
       {
        "id": "2026-06-6-b-MP1",
@@ -1232,6 +1914,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "thermometer ALLOW digital\nthermometer/temperature\nprobe",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:6-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1241,7 +1945,7 @@
      "problem_md": "State the independent variable in this method.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "mass (of potassium sulfate)",
+     "solution_md": "**Answer: the mass of potassium sulfate.** The quantity the student deliberately changes between repeats is the mass of potassium sulfate added to the water — each run uses a different known mass, and the temperature at which crystals first appear is then measured in response to that change. The volume of water stays fixed, so the mass of solute is the independent variable.",
      "mark_points": [
       {
        "id": "2026-06-6-c-MP1",
@@ -1260,6 +1964,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "mass (of potassium sulfate)",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:6-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1269,7 +1995,7 @@
      "problem_md": "State why this method is not suitable for determining the solubility of barium sulfate.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "barium sulfate is insoluble (in water)",
+     "solution_md": "**Answer: barium sulfate is insoluble in water.** The whole method depends on the salt dissolving when the water is warmed and then crystallising again as the solution cools. Barium sulfate will not dissolve in water at all, so it can never form a solution that gives crystals on cooling — the experiment would show nothing at any temperature.",
      "mark_points": [
       {
        "id": "2026-06-6-d-MP1",
@@ -1288,6 +2014,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "barium sulfate is insoluble (in water)",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:6-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1297,7 +2045,7 @@
      "problem_md": "Use data from the table to determine the mass of potassium sulfate dissolved in the boiling tube at 27.4 °C. mass = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 12.5 (g)\nM2 M1 ÷ 4 = 3.125 or 3.1(3) (g)",
+     "solution_md": "**Answer: 3.125 g of potassium sulfate.**\n\n*Step 1 — read the table:* at 27.4 °C the maximum mass of potassium sulfate that dissolves is 12.5 g per 100 cm³ of water.\n\n*Step 2 — scale down to the boiling tube:* the boiling tube holds 25 cm³ of water, which is one quarter of 100 cm³, so the mass it can hold in solution is 12.5 ÷ 4 = 3.125 g.\n\nThe table value is quoted per 100 cm³ and the tube holds a quarter of that volume, so the mass of potassium sulfate dissolved in the tube at 27.4 °C is 3.125 g (3.1 g to two significant figures).",
      "mark_points": [
       {
        "id": "2026-06-6-e-i-MP1",
@@ -1335,6 +2083,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 12.5 (g)\nM2 M1 ÷ 4 = 3.125 or 3.1(3) (g)",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:6-e-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1344,7 +2114,7 @@
      "problem_md": "A 200 cm³ saturated solution of potassium sulfate is cooled from 55.6 °C to 27.4 °C. Determine the mass, in g, of solid potassium sulfate that would crystallise. mass = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ALLOW alternative method\nM1 17.5 (g) M1 17.5 x 2 = 35.0\nM2 17.5 − 12.5 M2 12.5 x 2 = 25.0\nM3 (M1 − M2) x 2 = 10(.0) (g) M3 35 − 25 = 10(.0) (g)",
+     "solution_md": "**Answer: 10.0 g of solid potassium sulfate crystallises out.**\n\n*Step 1 — what is dissolved at 55.6 °C:* the table gives 17.5 g per 100 cm³ of water, so a 200 cm³ saturated solution holds 17.5 × 2 = 35.0 g.\n\n*Step 2 — what can stay dissolved at 27.4 °C:* the table gives 12.5 g per 100 cm³ of water, so in 200 cm³ only 12.5 × 2 = 25.0 g can remain in solution.\n\n*Step 3 — mass forced out of solution:* 35.0 − 25.0 = 10.0 g.\n\nWhen the saturated solution cools, the solubility falls, so the extra solid has no room to stay dissolved and forms the crystals.",
      "mark_points": [
       {
        "id": "2026-06-6-e-ii-MP1",
@@ -1373,6 +2143,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ALLOW alternative method\nM1 17.5 (g) M1 17.5 x 2 = 35.0\nM2 17.5 − 12.5 M2 12.5 x 2 = 25.0\nM3 (M1 − M2) x 2 = 10(.0) (g) M3 35 − 25 = 10(.0) (g)",
+      "source_reference": "MS of record for 2026-06/2C (sha256 a42a22c485294690… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/2C QP (extracted part of record)",
+       "2026-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-2C:6-e-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

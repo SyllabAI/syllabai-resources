@@ -1,6 +1,6 @@
 # 4CH1/1C — 2020-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2020-11:4CH1/1C` · qp sha256 `f3c860dbd4640525…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2020-11:4CH1/1C` · qp sha256 `f3c860dbd4640525…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -13,7 +13,14 @@ This question is about chemical elements. Use the Periodic Table to help you ans
 Identify the element with atomic number 5
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Boron/B.**
+
+The atomic number of an element is the number of protons in its nucleus. By looking at the Periodic Table, we can see that the element with atomic number 5 is Boron, which has the symbol B.
+
+
+**Official mark scheme (evidence of record)**
 
 > Boron/B
 > cler
@@ -25,7 +32,12 @@ Identify the element with atomic number 5
 Give the symbol of a metallic element in Period 3
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Na, Mg or Al — any metallic element of Period 3.** Period 3 runs from sodium to argon; Na (sodium), Mg (magnesium) and Al (aluminium) are its metals, before the ladder of metalloids and non-metals that ends with argon. Any one of those three symbols is a correct answer.
+
+
+**Official mark scheme (evidence of record)**
 
 > Na/Mg/Al
 > cler
@@ -37,7 +49,14 @@ Give the symbol of a metallic element in Period 3
 Identify the element whose atoms contain 14 protons.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Silicon/Si.**
+
+The number of protons in an atom is equal to its atomic number. The element with 14 protons has an atomic number of 14. By looking at the Periodic Table, we can identify this element as Silicon, which has the symbol Si.
+
+
+**Official mark scheme (evidence of record)**
 
 > Silicon/Si
 > cler
@@ -49,24 +68,38 @@ Identify the element whose atoms contain 14 protons.
 Identify the element whose atoms have the electronic configuration 2.5
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> Nitrogen/N ALLOW N2
+**Answer: Nitrogen/N.**
+
+The electronic configuration 2.5 indicates that an element has 2 electrons in its first shell and 5 electrons in its second shell. This gives a total of 7 electrons, meaning the element has an atomic number of 7. The element with atomic number 7 is Nitrogen, which has the symbol N.
+
+
+**Official mark scheme (evidence of record)**
+
+> Nitrogen/N ALLOW N₂
 > cler
 
-- **(1)** Nitrogen/N ALLOW N2
+- **(1)** Nitrogen/N ALLOW N₂
 
 ### 1(a)(v) [1]
 
 Give the name of the compound formed between oxygen and the element with atomic number 13
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> aluminium oxide ALLOW Al2O3
+**Answer: aluminium oxide.**
+
+The element with atomic number 13 is aluminium (Al). Aluminium is a metal that reacts with oxygen (a non-metal) to form an ionic compound. Aluminium has a valency of 3 and oxygen has a valency of 2, so they form aluminium oxide with the formula Al₂O₃.
+
+
+**Official mark scheme (evidence of record)**
+
+> aluminium oxide ALLOW Al₂O₃
 > cler
 
-- **(1)** aluminium oxide ALLOW Al2O3
+- **(1)** aluminium oxide ALLOW Al₂O₃
 
 ### 1(b)(i) [1]
 
@@ -78,7 +111,12 @@ Which group contains elements that are all unreactive?
 - **(D)** Group 0  ✔
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D — Group 0.** The Group 0 noble gases (helium, neon, argon and the rest) have full outer shells, so every element in the group is unreactive. A is wrong because Group 2 metals such as magnesium and calcium readily react — they burn in air and fizz in acid. B is wrong because Group 5 contains reactive non-metals (nitrogen and phosphorus take part in plenty of reactions). C is wrong because Group 6 is reactive too — oxygen supports combustion and sulfur combines with metals.
+
+
+**Official mark scheme (evidence of record)**
 
 > D Group 0 is correct because Group 0 contains
 > elements that are all unreactive comp
@@ -101,7 +139,12 @@ Which of these is the least reactive element in Group 1?
 - **(D)** sodium
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B — lithium.** Reactivity increases down Group 1: the atoms get bigger, the outer electron is further from the nucleus and is lost more easily. So of the four elements listed, caesium (A) is the most reactive, and potassium (C) and sodium (D) both react more vigorously than lithium — potassium melts into a ball and lights the hydrogen it makes. Lithium is nearest the top of the group, so it is the least reactive of the four.
+
+
+**Official mark scheme (evidence of record)**
 
 > B lithium is correct because lithhium
 > is the least reactive element in Group 1 comp
@@ -123,7 +166,20 @@ The boxes list changes that may happen in a laboratory and the names of some cha
 ![boxes — official paper figure (qp.pdf p.6)](assets/asset_2_a_boxes.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+
+diffusion → dissolving
+ice turns into water → melting
+solid carbon dioxide turns directly into a gas → sublimation
+freezing → ice turns into water
+a solute is stirred into a solvent → dissolving
+
+The student should draw straight lines connecting each change to its correct name. The correct pairings are: diffusion is when a solute is stirred into a solvent; ice turning into water is melting; solid carbon dioxide turning directly into a gas is sublimation; freezing is when a liquid turns into a solid; and dissolving is when a solute is stirred into a solvent.
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 mark for each
 > correct line form cler
@@ -141,7 +197,14 @@ The boxes list changes that may happen in a laboratory and the names of some cha
 A student has two solids, X and Y. One of these solids is a pure substance and the other is a mixture. Describe how the student could identify which solid is pure and which is a mixture by measuring a physical property of each solid.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+
+The student could measure the melting point of each solid. If one solid has a fixed or sharp melting point, it is the pure substance. If the other solid melts over a range of temperatures, it is the mixture.
+
+
+**Official mark scheme (evidence of record)**
 
 > a description including
 > grad
@@ -178,7 +241,12 @@ This question is about metals.
 Identify which of the metals P, Q, R or S could be gold.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Q.** Gold is so unreactive that it reacts with neither water nor dilute hydrochloric acid. Only Q shows no reaction with both, so Q could be gold. P does react (slowly) with dilute acid, and R and S react with water — the most reactive metals there are — so none of those could be gold.
+
+
+**Official mark scheme (evidence of record)**
 
 > Q
 > cler
@@ -190,7 +258,14 @@ Identify which of the metals P, Q, R or S could be gold.
 Suggest why the reaction between metal R and dilute hydrochloric acid was not done.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: The reaction might be explosive/dangerous/unsafe.**
+
+Metal R reacts very quickly with water, producing hydrogen gas rapidly. This suggests it is a very reactive metal. When such reactive metals are combined with dilute hydrochloric acid, they can produce hydrogen gas extremely quickly, potentially leading to an explosive or dangerous reaction. Therefore, the experiment was not done for safety reasons.
+
+
+**Official mark scheme (evidence of record)**
 
 > might be explosive/dangerous/unsafe
 > grad
@@ -204,7 +279,13 @@ Use the information in the table to place the metals in order of reactivity from
 ![table — official paper figure (qp.pdf p.8) — shared with asset_3_a_table_stem](assets/asset_3_a_table_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: R > S > P > Q — the order is RSPQ, from most reactive to least reactive.**
+R gives hydrogen very quickly with water, so it is the most reactive of the four. S also reacts with water, only a little more slowly. P shows no reaction with water at all, and with dilute hydrochloric acid it gives hydrogen only very slowly, so it is less reactive than S. Q shows no reaction with water or dilute hydrochloric acid either, which is the behaviour of a very unreactive metal. Reading the reactions in that way gives the reactivity order RSPQ.
+
+
+**Official mark scheme (evidence of record)**
 
 > RSPQ
 > cler
@@ -216,7 +297,14 @@ Use the information in the table to place the metals in order of reactivity from
 State the name of this method of preventing iron from rusting.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Galvanising/galvanisation.**
+
+Galvanising is the process of coating iron or steel with a layer of zinc to protect it from rusting. The zinc acts as a sacrificial metal, corroding in place of the iron and preventing it from coming into contact with oxygen and water, which are necessary for rusting to occur.
+
+
+**Official mark scheme (evidence of record)**
 
 > galvanising/galvanisation
 > grad
@@ -228,7 +316,14 @@ State the name of this method of preventing iron from rusting.
 State another method of preventing iron from rusting.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Paint/oil/grease/sacrificial protection.**
+
+Another method of preventing iron from rusting is to apply a barrier such as paint, oil, or grease to prevent oxygen and water from reaching the iron surface. Alternatively, sacrificial protection can be used where a more reactive metal (like magnesium or zinc) is attached to the iron and corrodes preferentially, protecting the iron.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any one from
 > grad
@@ -245,7 +340,14 @@ State another method of preventing iron from rusting.
 State how the reaction shows that zinc is more reactive than copper.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Zinc displaces copper from copper(II) oxide.**
+
+The reaction shows zinc is more reactive than copper because zinc displaces copper from copper(II) oxide. In this single displacement reaction, zinc takes the oxygen from copper(II) oxide, forming zinc oxide and leaving copper behind. This demonstrates that zinc is more reactive than copper.
+
+
+**Official mark scheme (evidence of record)**
 
 > zinc displaces copper ALLOW zinc replaces
 > copper/zinc takes grad
@@ -258,7 +360,15 @@ State how the reaction shows that zinc is more reactive than copper.
 Explain which substance is the oxidising agent.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Copper(II) oxide is the oxidising agent because it loses oxygen.**
+
+*Step 1:* Identify the oxidising agent as copper(II) oxide (CuO).
+*Step 2:* Explain that copper(II) oxide is the oxidising agent because it loses oxygen in the reaction. The oxygen from copper(II) oxide is transferred to zinc, forming zinc oxide. In redox reactions, the substance that loses oxygen (or gains electrons) is the oxidising agent.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 copper(II) oxide/CuO
 > M2 because copper(II) oxide/CuO/it loses oxygen ALLOW because expert
@@ -291,7 +401,14 @@ Sodium hydroxide dissolves in water, forming a strongly alkaline solution. Ammon
 Identify the ion that makes the sodium hydroxide solution alkaline.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: hydroxide/OH⁻**
+
+The hydroxide ion (OH⁻) is responsible for making sodium hydroxide solution alkaline. When sodium hydroxide dissolves in water, it dissociates into sodium ions (Na⁺) and hydroxide ions (OH⁻). The hydroxide ions increase the concentration of OH⁻ ions in solution, which makes the solution alkaline (basic).
+
+
+**Official mark scheme (evidence of record)**
 
 > hydroxide/OH ALLOW HO
 > grad
@@ -309,7 +426,14 @@ What is a possible pH of ammonia solution?
 - **(D)** 14
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C. 11**
+
+Option C (11) is correct because ammonia solution is slightly alkaline but less alkaline than sodium hydroxide solution. A pH of 11 falls within the alkaline range but is lower than the strongly alkaline pH of sodium hydroxide solution. Option A (3) is not correct because 3 is an acidic pH, not alkaline. Option B (6) is not correct because 6 is close to neutral pH, not alkaline. Option D (14) is not correct because 14 represents the strongest alkalis, and ammonia solution is only slightly alkaline.
+
+
+**Official mark scheme (evidence of record)**
 
 > C 11 is correct because 11 is a possible pH for
 > ammonia solution comp
@@ -332,7 +456,12 @@ How does the sulfuric acid act in this reaction?
 - **(D)** as a proton acceptor
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C — as a proton donor.** In this neutralisation the sulfuric acid hands a hydrogen ion, H⁺, over to the ammonia solution — and a hydrogen ion is nothing but a proton — so the acid is acting as a proton donor. A and B are wrong because neutrons stay locked in the nucleus and are never donated or accepted during an acid–base reaction. D is wrong because accepting a proton is the alkali's job: the ammonia molecule is the proton acceptor, taking H⁺ to become the ammonium ion.
+
+
+**Official mark scheme (evidence of record)**
 
 > C a proton donor is correct because an acid acts
 > as a proton donor comp
@@ -357,7 +486,14 @@ The diagram shows a beaker containing some ammonia solution and a few drops of p
 ![diagram — official paper figure (qp.pdf p.11)](assets/asset_4_b_ii_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C. pink colourless**
+
+Option C is correct because phenolphthalein indicator is pink in alkaline solutions (like ammonia solution) and turns colorless in acidic solutions. When sulfuric acid is added in excess, the solution becomes acidic, causing the indicator to change from pink to colorless. Option A is not correct because phenolphthalein is never orange in alkali and doesn't turn red in acid. Option B is not correct because phenolphthalein is never yellow in alkali and doesn't turn red in acid. Option D is not correct because phenolphthalein is not colorless in alkali and doesn't turn pink in acid.
+
+
+**Official mark scheme (evidence of record)**
 
 > C is correct because phenolphthalein is pink in alkali
 > and colourless in acid comp
@@ -372,28 +508,44 @@ The diagram shows a beaker containing some ammonia solution and a few drops of p
 
 ### 4(c)(i) [2]
 
-Explain why the chemical formula of ammonium sulfate is (NH4)2SO4 Refer to the charges on the ions in your answer.
+Explain why the chemical formula of ammonium sulfate is (NH₄)₂SO₄ Refer to the charges on the ions in your answer.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 ammonium ion is charged 1+ / NH4+
-> AND sulfate ion is charged 2- /SO42- grad
+**Answer: because the charges must cancel — two 1+ ammonium ions balance one 2− sulfate ion.**
+The ammonium ion, NH₄⁺, carries a single positive charge, while the sulfate ion, SO₄²⁻, carries two negative charges. An ionic compound is neutral overall, so the formula needs enough ammonium ions for their positive charges to balance the sulfate's negative charge: two charges of 1+ give 2+, which cancels the 2− exactly. That is why the formula is (NH₄)₂SO₄, with brackets round the NH₄ to show two whole ammonium ions for every sulfate ion.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 ammonium ion is charged 1+ / NH₄⁺
+> AND sulfate ion is charged 2- /SO₄²⁻ grad
 > M2 so charges balance/cancel (each other) OWTTE ALLOW so that
 > ammonium sulfate
 > has no overall
 > charge
 > M2 not dep on M1
 
-- **(1)** ammonium ion is charged 1+ / NH4+
+- **(1)** ammonium ion is charged 1+ / NH₄⁺
 - **(1)** so charges balance/cancel (each other) OWTTE ALLOW so that
 
 ### 4(c)(ii) [1]
 
-Calculate the relative formula mass of ammonium sulfate, (NH4)2SO4 relative formula mass =
+Calculate the relative formula mass of ammonium sulfate, (NH₄)₂SO₄ relative formula mass =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 132**
+
+*Step 1:* Calculate the mass of two ammonium groups (NH₄): 2 × (14 + 4 × 1) = 2 × 18 = 36
+*Step 2:* Add the mass of sulfur: 36 + 32 = 68
+*Step 3:* Add the mass of four oxygen atoms: 68 + (4 × 16) = 68 + 64 = 132
+The relative formula mass of ammonium sulfate is 132.
+
+
+**Official mark scheme (evidence of record)**
 
 > [ [2x(14+4) + 32 + (4x16)] = ] 132
 > exp
@@ -405,7 +557,16 @@ Calculate the relative formula mass of ammonium sulfate, (NH4)2SO4 relative form
 Calculate the mass, in grams, of nitrogen in 1.0 kg of ammonium sulfate. mass = g
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 212 g of nitrogen.**
+*Step 1 — nitrogen in one formula unit.* The relative formula mass of (NH₄)₂SO₄ is 132, and each unit contains two nitrogen atoms: 2 × 14 = 28, so every 132 g of ammonium sulfate contains 28 g of nitrogen.
+*Step 2 — scale up.* 1.0 kg = 1000 g, so mass of nitrogen = 1000 × 28 ÷ 132 = 212.12 g.
+*Step 3 — answer.* ≈ 212 g of nitrogen (3 significant figures).
+Check by moles: 1000 ÷ 132 = 7.58 mol of ammonium sulfate, and 7.58 × 28 = 212 g of nitrogen — the same result.
+
+
+**Official mark scheme (evidence of record)**
 
 > Example calculation mark CQ from (i)
 > exp
@@ -434,14 +595,21 @@ Calculate the mass, in grams, of nitrogen in 1.0 kg of ammonium sulfate. mass = 
 
 
 ## Question 5 (12 marks)
-**(b)** Chlorine reacts with methane to form CH3Cl and HCl
+**(b)** Chlorine reacts with methane to form CH₃Cl and HCl
 
 ### 5(a) [2]
 
 Chlorine, bromine and iodine are elements in the Periodic Table. Explain how the position of these elements in the Periodic Table depends on their electronic configurations.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Chlorine, bromine and iodine are all in Group 7 because they all have 7 electrons in their outer shell. The number of electron shells determines the Period they are in.
+
+The position of elements in the Periodic Table is determined by their electronic configurations. Elements in the same group have the same number of electrons in their outer shell. For chlorine, bromine and iodine, they all have 7 electrons in their outer shell, placing them in Group 7. The number of electron shells an element has determines which Period it belongs to, with elements having more shells being in higher Periods.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any two from
 > M1 all in Group 7/same group Grad
@@ -457,7 +625,14 @@ Chlorine, bromine and iodine are elements in the Periodic Table. Explain how the
 State the condition necessary for this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Ultraviolet radiation (or UV radiation).
+
+The reaction between chlorine and methane requires ultraviolet radiation to proceed. This provides the energy needed to break the chlorine-chlorine bond, allowing the reaction to start. Without this energy source, the reaction would not occur under normal conditions.
+
+
+**Official mark scheme (evidence of record)**
 
 > Ultraviolet radiation ALLOW UV radiation
 > ALLOW ultraviolet light cler
@@ -471,19 +646,33 @@ State the condition necessary for this reaction.
 Give the equation for this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> Cl2 + CH4 →CH3Cl + HCl ALLOW multiples
+**Answer:** Cl₂ + CH₄ → CH₃Cl + HCl.
+
+This balanced equation shows the reaction between chlorine (Cl₂) and methane (CH₄) to form chloromethane (CH₃Cl) and hydrogen chloride (HCl). The equation is balanced with one molecule of each reactant producing one molecule of each product.
+
+
+**Official mark scheme (evidence of record)**
+
+> Cl₂ + CH₄ →CH₃Cl + HCl ALLOW multiples
 > Grad
 
-- **(1)** Cl2 + CH4 →CH3Cl + HCl ALLOW multiples
+- **(1)** Cl₂ + CH₄ →CH₃Cl + HCl ALLOW multiples
 
 ### 5(b)(iii) [2]
 
-The bonds in a molecule of CH3Cl are covalent. Explain, in terms of electrostatic attractions, what is meant by a covalent bond.
+The bonds in a molecule of CH₃Cl are covalent. Explain, in terms of electrostatic attractions, what is meant by a covalent bond.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** A covalent bond is formed by the electrostatic attraction between a shared pair of electrons and the nuclei of the two atoms in the bond.
+
+In a covalent bond, atoms share electrons to achieve a stable electron configuration. The shared pair of electrons is attracted to the positively charged nuclei of both atoms involved in the bond. This electrostatic attraction holds the atoms together, forming the covalent bond.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 attraction between shared pair of electrons
 > Exp
@@ -501,12 +690,19 @@ The bonds in a molecule of CH3Cl are covalent. Explain, in terms of electrostati
 
 ### 5(b)(iv) [2]
 
-Draw a dot‑and‑cross diagram for a molecule of CH3Cl Show only the outer electrons of the atoms. H H C Cl H
+Draw a dot‑and‑cross diagram for a molecule of CH₃Cl Show only the outer electrons of the atoms. H H C Cl H
 
 ![diagram — official paper figure (qp.pdf p.15)](assets/asset_5_b_iv_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The dot-and-cross diagram should show four shared pairs of electrons between carbon and the other four atoms (three hydrogen atoms and one chlorine atom), with three lone pairs of electrons around the chlorine atom.
+
+The carbon atom has four valence electrons, which it shares with three hydrogen atoms and one chlorine atom. Each hydrogen contributes one electron to form a single bond with carbon. The chlorine atom contributes one electron to form a single bond with carbon and has three lone pairs of electrons remaining. The diagram can use dots and crosses to represent electrons from different atoms.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 the four shared pairs of electrons between
 > carbon and the other four atoms Grad
@@ -520,10 +716,17 @@ Draw a dot‑and‑cross diagram for a molecule of CH3Cl Show only the outer ele
 
 ### 5(b)(v) [2]
 
-CH3Cl has a simple molecular structure. Explain why CH3Cl has a low boiling point.
+CH₃Cl has a simple molecular structure. Explain why CH₃Cl has a low boiling point.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** CH₃Cl has a low boiling point because there are weak forces of attraction between molecules, and little energy is needed to overcome them.
+
+CH₃Cl has a simple molecular structure, meaning the molecules are held together by weak intermolecular forces rather than strong covalent bonds. These weak forces require little energy to overcome, which is why CH₃Cl has a low boiling point compared to substances with stronger bonding or structures.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 weak forces of attraction between ALLOW weak bonds
 > molecules/weak intermolecular forces between molecules Exp
@@ -544,7 +747,14 @@ Graphite is another substance that contains covalent bonds. The diagram shows th
 ![diagram — official paper figure (qp.pdf p.16)](assets/asset_5_c_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Graphite is able to conduct electricity because it has delocalized electrons that are free to move between the layers.
+
+In graphite, each carbon atom forms three covalent bonds with other carbon atoms, creating layers of hexagonal rings. The fourth electron from each carbon atom becomes delocalized and can move freely between the layers. These delocalized electrons can carry an electric current, making graphite a good conductor of electricity despite having covalent bonds.
+
+
+**Official mark scheme (evidence of record)**
 
 > Explanation including
 > M1 (one) electron (per carbon atom) delocalised IGNORE sea of Exp
@@ -562,7 +772,7 @@ Graphite is another substance that contains covalent bonds. The diagram shows th
 
 ## Question 6 (14 marks)
 
-The table shows the molecular formulae of six organic compounds, A, B, C, D, E and F. A B C D E F C2H4 C2H6 C3H6 C3H8 C4H8 C4H10
+The table shows the molecular formulae of six organic compounds, A, B, C, D, E and F. A B C D E F C₂H₄ C₂H₆ C₃H₆ C₃H₈ C₄H₈ C₄H₁₀
 
 **(c)** Compound C can be used to make a polymer.
 
@@ -571,7 +781,14 @@ The table shows the molecular formulae of six organic compounds, A, B, C, D, E a
 Explain which homologous series compound B belongs to.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Compound B belongs to the alkanes homologous series.**
+
+Compound B belongs to the alkanes because its molecular formula C₂H₆ fits the general formula for alkanes, which is CₙH₂ₙ₊₂. For n=2, the formula would be C₂H₆, which matches compound B exactly.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 alkanes
 > Grad
@@ -585,22 +802,39 @@ Explain which homologous series compound B belongs to.
 Give the letter of the compound that has the same empirical formula as its molecular formula.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> D ALLOW C3H8
+**Answer: D.** Compound D is C₃H₈ (propane), and its empirical formula — the simplest whole-number ratio of its atoms — is also C₃H₈, because 3 : 8 will not cancel down any further. Every other compound in the table can be simplified: C₄H₁₀ → C₂H₅, C₂H₆ → CH₃, C₂H₄ → CH₂ and C₄H₈ → CH₂. So D is the only compound whose empirical and molecular formulae are the same.
+
+
+**Official mark scheme (evidence of record)**
+
+> D ALLOW C₃H₈
 > cler
 
-- **(1)** D ALLOW C3H8
+- **(1)** D ALLOW C₃H₈
 
 ### 6(a)(iii) [3]
 
 Compound F exists as two isomers. Explain what is meant by the term isomers. Include the structures of the two isomers of compound F in your answer.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Isomers are compounds with the same molecular formula but different structural formulae.**
+
+For compound F (C₄H₁₀), the two isomers are:
+
+1. Butane: CH₃-CH₂-CH₂-CH₃
+2. Methylpropane: CH₃-CH(CH₃)-CH₃
+
+These compounds both have the molecular formula C₄H₁₀, but their atoms are arranged differently, making them structural isomers.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (compounds of F with same molecular formula
-> /C4H10) but different structural/displayed formulae Exp
+> /C₄H₁₀) but different structural/displayed formulae Exp
 > M2 structural/displayed formula of butane
 > M3 structural/displayed formulae of methylpropane
 
@@ -613,7 +847,16 @@ Compound F exists as two isomers. Explain what is meant by the term isomers. Inc
 Describe how compound D can be obtained from crude oil using the industrial process of fractional distillation.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: heat the crude oil until it vaporises, pass the vapour into a fractionating column, let the fractions separate by boiling point, and collect compound D at the top of the column in the refinery gas fraction.**
+*Step 1.* The crude oil is heated in a furnace so that it boils and vaporises.
+*Step 2.* The hot vapour passes into the fractionating column (tower), which is hottest at the bottom and cooler towards the top — a temperature gradient.
+*Step 3.* The column separates the mixture: each hydrocarbon condenses (or stays as a gas) at the height where the temperature matches its own boiling point, so the compounds in crude oil separate because of their different boiling points.
+*Step 4.* Compound D is propane (C₃H₈), whose molecules are small with very low boiling points, so it rises to the top without condensing and is collected there, in the refinery gas fraction.
+
+
+**Official mark scheme (evidence of record)**
 
 > a description including the following points
 > Exp
@@ -642,7 +885,14 @@ Describe how compound D can be obtained from crude oil using the industrial proc
 State the type of polymer formed from compound C.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: addition polymer.**
+
+Compound C (C₃H₆) undergoes addition polymerization because it's an alkene with a carbon-carbon double bond. In addition polymerization, small molecules (monomers) join together without losing any atoms, forming a long chain polymer.
+
+
+**Official mark scheme (evidence of record)**
 
 > addition (polymer) REJECT additional
 > Cler
@@ -654,7 +904,14 @@ State the type of polymer formed from compound C.
 Name the polymer formed from compound C.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: poly(propene) or polypropene.**
+
+The polymer formed from compound C (propene) is called poly(propene) or polypropene. This name comes from the monomer propene with the prefix 'poly-' indicating it's a polymer made from many propene units.
+
+
+**Official mark scheme (evidence of record)**
 
 > poly(propene) / polypropene ALLOW polypropylene
 > grad
@@ -666,12 +923,23 @@ Name the polymer formed from compound C.
 Draw the structure of this polymer. Include the displayed formula of the repeat unit.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: The structure of poly(propene) with the repeat unit is: [-CH₂-CH(CH₃)-]ₙ**
+
+*Step 1:* The repeat unit of poly(propene) is derived from propene (CH₂=CH-CH₃) by breaking the double bond and showing how the monomers connect.
+
+*Step 2:* The correct repeat unit is -CH₂-CH(CH₃)-, where the carbon from the original double bond now has bonds to two other carbon atoms in the polymer chain.
+
+*Step 3:* The full polymer structure is represented by placing the repeat unit in square brackets with a subscript 'n' to indicate many repeating units: [-CH₂-CH(CH₃)-]ₙ, with bonds extending beyond the brackets to show the polymer chain continues.
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > Exp
 > M1 correct repeat unit Ignore bond angles
-> ALLOW use of CH3
+> ALLOW use of CH₃
 > M2 brackets and n and extension bonds M2 DEP M1
 
 - **(1)** correct repeat unit Ignore bond angles
@@ -680,14 +948,21 @@ Draw the structure of this polymer. Include the displayed formula of the repeat 
 
 ## Question 7 (14 marks)
 
-Dilute hydrochloric acid reacts with a solution of sodium thiosulfate (Na2S2O3) to form a precipitate. The equation for the reaction is Na2S2O3(aq) + 2HCl(aq) → 2NaCl(aq) + S(s) + H2O(l) + SO2(g)
+Dilute hydrochloric acid reacts with a solution of sodium thiosulfate (Na₂S₂O₃) to form a precipitate. The equation for the reaction is Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + S(s) + H₂O(l) + SO₂(g)
 
 ### 7(a) [1]
 
 State the name of the precipitate that forms.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Sulfur.**
+
+The precipitate that forms in this reaction is sulfur (S). This is evident from the chemical equation provided: Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + S(s) + H₂O(l) + SO₂(g), where sulfur appears as a solid product (s).
+
+
+**Official mark scheme (evidence of record)**
 
 > Sulfur ALLOW sulphur
 > cler
@@ -696,14 +971,24 @@ State the name of the precipitate that forms.
 
 ### 7(b) [2]
 
-The reaction is often used to investigate rates of reaction. The diagram shows the apparatus a student uses to investigate the effect of temperature on the rate of the reaction. eye conical flask sodium thiosulfate solution paper with cross drawn on it This is the student’s method. ● pour 50 cm3 of cold sodium thiosulfate solution into a conical flask and heat it to 20 °C ● draw a cross (X) on a piece of paper and place it under the flask ● add 5 cm3 of dilute hydrochloric acid to the flask ● look at the cross from above and record the time taken until the cross cannot be seen The student repeats the experiment four times, using sodium thiosulfate solution at a different temperature each time. He keeps the volumes of sodium thiosulfate solution and hydrochloric acid constant in each experiment. Give two other factors that the student should keep constant. 1 2
+The reaction is often used to investigate rates of reaction. The diagram shows the apparatus a student uses to investigate the effect of temperature on the rate of the reaction. eye conical flask sodium thiosulfate solution paper with cross drawn on it This is the student’s method. ● pour 50 cm³ of cold sodium thiosulfate solution into a conical flask and heat it to 20 °C ● draw a cross (X) on a piece of paper and place it under the flask ● add 5 cm³ of dilute hydrochloric acid to the flask ● look at the cross from above and record the time taken until the cross cannot be seen The student repeats the experiment four times, using sodium thiosulfate solution at a different temperature each time. He keeps the volumes of sodium thiosulfate solution and hydrochloric acid constant in each experiment. Give two other factors that the student should keep constant. 1 2
 
 ![apparatus — official paper figure (qp.pdf p.20)](assets/asset_7_b_apparatus.png)
 
 ![diagram — official paper figure (qp.pdf p.20) — shared with 7(b)](assets/asset_7_b_apparatus.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+
+1. Concentration of hydrochloric acid
+2. Concentration of sodium thiosulfate solution
+
+The student should keep these factors constant to ensure that only temperature affects the rate of reaction. If the concentration of either reactant were to change, it would also affect the rate of reaction, making it difficult to determine the specific effect of temperature. Other factors that could be kept constant include the height of the observer's eye above the flask, the size of the conical flask, and the size and darkness of the cross on the paper.
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from
 > exp
@@ -726,7 +1011,12 @@ The table shows the student’s results. Temperature Time until cross in °C can
 ![table — official paper figure (qp.pdf p.21)](assets/asset_7_c_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** At temperatures higher than 60 °C, the sodium thiosulfate solution might cool down quickly and not remain at the required temperature, or some of the solution might evaporate, affecting the reaction conditions. Alternatively, the time measurements become very short at higher temperatures, leading to larger percentage errors in timing and making the results less accurate.
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from IGNORE
 > references to exp
@@ -751,7 +1041,21 @@ The student wants to compare the rates of the reaction at the different temperat
 ![table — official paper figure (qp.pdf p.22)](assets/asset_7_d_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+
+*Step 1:* Plot all the points from the table on the graph with temperature on the x-axis and rate of reaction on the y-axis:
+- (20 °C, 0.0025 s⁻¹)
+- (30 °C, 0.0053 s⁻¹)
+- (40 °C, 0.012 s⁻¹)
+- (50 °C, 0.023 s⁻¹)
+- (60 °C, 0.042 s⁻¹)
+
+*Step 2:* Draw a smooth curve of best fit through all the plotted points, ignoring any curve below 20 °C or above 60 °C as these are outside the experimental range.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 all points plotted correctly (to the nearest grid line)
 > exp
@@ -769,7 +1073,18 @@ Use the graph to determine a value for the rate of the reaction at 45 °C. Show 
 ![graph — official paper figure (qp.pdf p.22) — shared with 7(d)](assets/asset_7_d_grid.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** rate of reaction = 0.017 s⁻¹
+
+*Step 1:* Draw a vertical line from 45 °C on the x-axis to the curve of best fit.
+
+*Step 2:* From the point where the line meets the curve, draw a horizontal line to the y-axis to read the rate of reaction value.
+
+The rate of reaction at 45 °C is approximately 0.017 s⁻¹ (acceptable within ±0.0005 of this value).
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 line on graph from 45 ◦C to curve ALLOW mark on curve at 45
 > ◦C exp
@@ -784,7 +1099,15 @@ Use the graph to determine a value for the rate of the reaction at 45 °C. Show 
 Calculate the time that it would take for the cross not to be seen at 45 °C. time = s
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 62.5 s.**
+*Step 1 — take the rate.* From the graph in (e)(i), the rate of reaction at 45 °C is 0.016 s⁻¹ (readings close to this value are equally good).
+*Step 2 — rearrange.* The rate is found from rate = 1 ÷ time, so rearranging gives time = 1 ÷ rate.
+*Step 3 — substitute and calculate.* time = 1 ÷ 0.016 = 62.5 s, so the cross would disappear in about 62.5 seconds. If your graph reading was 0.017 s⁻¹, then time = 1 ÷ 0.017 = 58.8 s — either answer follows correctly from the graph you drew.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 substitute answer from (i) into (time = 1 ÷ rate)
 > exp
@@ -804,7 +1127,14 @@ Describe the relationship between rate of reaction and temperature shown by the 
 ![graph — official paper figure (qp.pdf p.22) — shared with 7(d)](assets/asset_7_d_grid.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** As temperature increases, the rate of reaction increases.
+
+The graph shows a positive correlation between temperature and rate of reaction, meaning that as temperature increases, the rate of reaction also increases. However, the relationship is not linear or directly proportional, as the rate of reaction increases at a faster rate at higher temperatures.
+
+
+**Official mark scheme (evidence of record)**
 
 > as temperature increases rate of reaction increases ORA
 > ALLOW positive correlation grad
@@ -818,7 +1148,18 @@ Describe the relationship between rate of reaction and temperature shown by the 
 Explain, in terms of particle collision theory, the effect that increasing the temperature has on the rate of a reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+
+*Step 1:* When temperature increases, the mean kinetic energy of the particles in the reactants increases, causing the particles to move faster.
+
+*Step 2:* This results in more frequent collisions between particles, and a higher proportion of these collisions will have energy equal to or greater than the activation energy required for the reaction to occur. Therefore, there are more successful collisions per unit time.
+
+*Step 3:* As a result of more successful collisions per unit time, the rate of reaction increases.
+
+
+**Official mark scheme (evidence of record)**
 
 > explanation including following points
 > (when temperature increases)
@@ -840,16 +1181,23 @@ Explain, in terms of particle collision theory, the effect that increasing the t
 
 ## Question 8 (14 marks)
 
-A student uses this apparatus to investigate the heat energy change when a salt dissolves in water to form a solution. polystyrene cup distilled water This is the student’s method. ● add 50 cm3 of distilled water to a polystyrene cup ● record the initial temperature of the water ● add a known mass of solid anhydrous copper(II) sulfate to the polystyrene cup and stir the solution with the thermometer until all the solid has dissolved ● record the maximum temperature of the copper(II) sulfate solution
+A student uses this apparatus to investigate the heat energy change when a salt dissolves in water to form a solution. polystyrene cup distilled water This is the student’s method. ● add 50 cm³ of distilled water to a polystyrene cup ● record the initial temperature of the water ● add a known mass of solid anhydrous copper(II) sulfate to the polystyrene cup and stir the solution with the thermometer until all the solid has dissolved ● record the maximum temperature of the copper(II) sulfate solution
 
-**(c)** In a second experiment, when a student dissolves the anhydrous copper(II) sulfate in 50 cm3 of distilled water, the increase in temperature is 3.3 °C.
+**(c)** In a second experiment, when a student dissolves the anhydrous copper(II) sulfate in 50 cm³ of distilled water, the increase in temperature is 3.3 °C.
 
 ### 8(a)(i) [1]
 
 Name the piece of apparatus the student should use to add the distilled water to the polystyrene cup.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: measuring cylinder.**
+
+The student should use a measuring cylinder to add the distilled water to the polystyrene cup. A measuring cylinder is the appropriate apparatus for measuring and transferring volumes of liquid like distilled water. A pipette or burette would also be acceptable alternatives for this purpose.
+
+
+**Official mark scheme (evidence of record)**
 
 > measuring cylinder ALLOW pipette/burette
 > cler
@@ -861,7 +1209,14 @@ Name the piece of apparatus the student should use to add the distilled water to
 The student stirs the solution to help the solid dissolve more quickly. Suggest another reason why the student stirs the solution.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: To ensure the temperature is the same throughout the solution.**
+
+The student stirs the solution to ensure the temperature is the same throughout the solution. This helps to ensure that heat is evenly distributed throughout the solution, allowing for an accurate measurement of the maximum temperature.
+
+
+**Official mark scheme (evidence of record)**
 
 > to ensure temperature same throughout solution ACCEPT to ensure heat
 > OWTTE evenly distributed grad
@@ -875,7 +1230,12 @@ The student stirs the solution to help the solid dissolve more quickly. Suggest 
 State the colour of the copper(II) sulfate solution.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: blue.** Anhydrous copper(II) sulfate is a white powder, but as it dissolves the copper(II) ions go into solution and the solution formed is blue. Seeing the water turn blue as the solid disappears is the sign that Cu²⁺ ions have gone into solution.
+
+
+**Official mark scheme (evidence of record)**
 
 > blue IGNORE qualifiers eg
 > light/dark cler
@@ -892,7 +1252,18 @@ The diagram shows the temperatures in one experiment. °C 25 °C 30 20 25 initia
 ![table — official paper figure (qp.pdf p.26)](assets/asset_8_b_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: maximum temperature in °C: 27.3, initial temperature in °C: 24.4, increase in temperature in °C: 2.9.**
+
+*Step 1:* From the diagram, the maximum temperature is 27.3 °C.
+
+*Step 2:* From the diagram, the initial temperature is 24.4 °C.
+
+*Step 3:* Calculate the increase in temperature: 27.3 °C - 24.4 °C = 2.9 °C.
+
+
+**Official mark scheme (evidence of record)**
 
 > If readings are correct
 > Maximum temperature in oC 27.3 but in reverse order grad
@@ -916,10 +1287,22 @@ The diagram shows the temperatures in one experiment. °C 25 °C 30 20 25 initia
 
 ### 8(c)(i) [2]
 
-Show that the heat energy change (Q) in this second experiment is approximately 700 J. [for water, c = 4.2 J/g/°C] [mass of 1.0 cm3 of water = 1.0 g]
+Show that the heat energy change (Q) in this second experiment is approximately 700 J. [for water, c = 4.2 J/g/°C] [mass of 1.0 cm³ of water = 1.0 g]
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Q = 50 × 4.2 × 3.3 = 693 J ≈ 700 J.**
+
+*Step 1:* Calculate the mass of water: 50 cm³ × 1.0 g/cm³ = 50 g.
+
+*Step 2:* Substitute into the formula Q = mcΔT, where m = 50 g, c = 4.2 J/g/°C, and ΔT = 3.3 °C:
+Q = 50 × 4.2 × 3.3 = 693 J
+
+*Step 3:* The value 693 J is approximately 700 J, as required by the question.
+
+
+**Official mark scheme (evidence of record)**
 
 > • substitution into Q = mcΔT
 > • calculation of heat energy in Joules exp
@@ -933,12 +1316,29 @@ Show that the heat energy change (Q) in this second experiment is approximately 
 
 ### 8(c)(ii) [4]
 
-In this experiment the student uses 1.70 g of the anhydrous copper(II) sulfate. Calculate the molar enthalpy change (ΔH) in kJ/mol. Include a sign in your answer. [Mr of CuSO4 = 159.5] ΔH = kJ/mol
+In this experiment the student uses 1.70 g of the anhydrous copper(II) sulfate. Calculate the molar enthalpy change (ΔH) in kJ/mol. Include a sign in your answer. [Mr of CuSO₄ = 159.5] ΔH = kJ/mol
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> • calculate the amount, in moles, of CuSO4 exp
+**Answer: ΔH = -64.8 kJ/mol.**
+
+*Step 1:* Calculate the amount, in moles, of CuSO₄:
+moles = mass / Mr = 1.70 g / 159.5 = 0.0107 mol
+
+*Step 2:* Calculate the heat energy change per mole of CuSO₄:
+ΔH = Q / moles = 693 J / 0.0107 mol = 64766 J/mol
+
+*Step 3:* Convert to kJ/mol:
+64766 J/mol = 64.8 kJ/mol
+
+*Step 4:* Since the temperature increased, the reaction is exothermic, so the sign is negative:
+ΔH = -64.8 kJ/mol
+
+
+**Official mark scheme (evidence of record)**
+
+> • calculate the amount, in moles, of CuSO₄ exp
 > • divide Q by the amount in moles
 > • conversion to KJ
 > • give the correct sign
@@ -972,7 +1372,14 @@ Another student does a similar experiment but uses hydrated copper(II) sulfate i
 ![table — official paper figure (qp.pdf p.27)](assets/asset_8_d_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: The temperature decreases, showing an endothermic energy change.**
+
+The results show that when hydrated copper(II) sulfate dissolves, the temperature decreases from 23.8 °C to 22.7 °C. A decrease in temperature indicates that the process is endothermic, meaning it absorbs heat energy from the surroundings.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 temperature decreases/falls
 > grad
@@ -985,7 +1392,7 @@ Another student does a similar experiment but uses hydrated copper(II) sulfate i
 
 ## Question 9 (12 marks)
 
-Sodium hydrogencarbonate (NaHCO3) is also known as baking soda. Baking soda can be used to make cakes increase in size in an oven. This is the equation for the reaction that takes place when baking soda is heated. 2NaHCO3(s) → Na2CO3(s) + CO2(g) + H2O(g)
+Sodium hydrogencarbonate (NaHCO₃) is also known as baking soda. Baking soda can be used to make cakes increase in size in an oven. This is the equation for the reaction that takes place when baking soda is heated. 2NaHCO₃(s) → Na₂CO₃(s) + CO₂(g) + H₂O(g)
 
 **(b)** A student uses this apparatus to investigate the reaction that takes place when sodium hydrogencarbonate is heated. sodium hydrogencarbonate crucible pipeclay triangle heat This is the student’s method. ● weigh a crucible and record the mass ● add some sodium hydrogencarbonate to the crucible, reweigh it and record the mass ● heat the crucible and contents for five minutes, then allow to cool before weighing and recording the mass ● heat the crucible and contents again for a further three minutes, then allow to cool before weighing and recording the mass
 
@@ -1003,7 +1410,14 @@ What type of reaction is this?
 - **(D)** reduction
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.**
+
+Decomposition is a reaction where a single compound breaks down into two or more simpler substances. In this case, sodium hydrogencarbonate (NaHCO₃) breaks down into sodium carbonate (Na₂CO₃), carbon dioxide (CO₂), and water (H₂O). Option A is incorrect because combustion requires a reaction with oxygen, which isn't happening here. Option C is incorrect because oxidation involves a loss of electrons, which isn't occurring in this reaction. Option D is incorrect because reduction involves a gain of electrons, which also isn't happening in this reaction.
+
+
+**Official mark scheme (evidence of record)**
 
 > B decomposition
 > comp
@@ -1024,7 +1438,14 @@ What type of reaction is this?
 Suggest why the reaction makes the cakes increase in size.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Carbon dioxide gas is produced.**
+
+When sodium hydrogencarbonate is heated, it decomposes to produce carbon dioxide gas. This gas gets trapped in the cake mixture, causing it to expand and increase in size as the cake bakes.
+
+
+**Official mark scheme (evidence of record)**
 
 > (because) carbon dioxide/gas is produced/given off
 > grad
@@ -1036,13 +1457,20 @@ Suggest why the reaction makes the cakes increase in size.
 Give a reason why the crucible and contents are heated for a further three minutes.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: To obtain a constant mass.**
+
+The crucible and contents are heated for a further three minutes to ensure that all the sodium hydrogencarbonate has decomposed completely. This is confirmed when the mass of the crucible and contents remains constant after the additional heating, indicating that no more carbon dioxide or water vapor is being released.
+
+
+**Official mark scheme (evidence of record)**
 
 > to obtain a constant mass OWTTE / ACCEPT to ensure only
-> to show the reaction is complete OWTTE Na2CO3 is left (in exp
+> to show the reaction is complete OWTTE Na₂CO₃ is left (in exp
 > crucible)
 > ACCEPT to ensure all
-> the NaHCO3 has
+> the NaHCO₃ has
 > reacted /decomposed
 
 - **(1)** to obtain a constant mass OWTTE / ACCEPT to ensure only
@@ -1052,23 +1480,39 @@ Give a reason why the crucible and contents are heated for a further three minut
 The student considered using a lid on the crucible in the experiment. Suggest an advantage and a disadvantage of using a lid on the crucible. advantage disadvantage
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 advantage: to stop any solid/Na2CO3/NaHCO3 REJECT references to
+**Answer: an advantage is that a lid stops solid being lost from the crucible; a disadvantage is that the gases made cannot escape as easily.**
+*Advantage.* Heating sodium hydrogencarbonate makes the solid fizz as gas is released, and fine particles can spit out of an open crucible. A lid stops any solid — the Na₂CO₃ product or unreacted NaHCO₃ — spitting out or being lost on draughts, so the final weighing is more reliable.
+*Disadvantage.* The decomposition gives off carbon dioxide and steam (CO₂ and H₂O). With a lid on, those gases cannot easily escape, so some linger inside the crucible and the mass loss you record is smaller than it should be.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 advantage: to stop any solid/Na₂CO₃/NaHCO₃ REJECT references to
 > spitting out/being lost stopping gases exp
 > escaping
-> M2 disadvantage: the gas(es)/CO2/H2O/steam could
+> M2 disadvantage: the gas(es)/CO₂/H₂O/steam could
 > not easily escape OWTTE
 
-- **(1)** advantage: to stop any solid/Na2CO3/NaHCO3 REJECT references to
-- **(1)** disadvantage: the gas(es)/CO2/H2O/steam could
+- **(1)** advantage: to stop any solid/Na₂CO₃/NaHCO₃ REJECT references to
+- **(1)** disadvantage: the gas(es)/CO₂/H₂O/steam could
 
 ### 9(c)(i) [1]
 
 Calculate the mass of sodium hydrogencarbonate that the student uses. mass = g
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 3.25 g.**
+
+To find the mass of sodium hydrogencarbonate, we subtract the mass of the empty crucible from the mass of the crucible containing the sodium hydrogencarbonate:
+
+29.75 g (mass of crucible and sodium hydrogencarbonate) - 26.50 g (mass of empty crucible) = 3.25 g
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.25 (g)
 > exp
@@ -1077,14 +1521,28 @@ Calculate the mass of sodium hydrogencarbonate that the student uses. mass = g
 
 ### 9(c)(ii) [3]
 
-Using this equation, calculate the maximum mass of sodium carbonate (Na2CO3) that could form in the student’s reaction. 2NaHCO3(s) → Na2CO3(s) + CO2(g) + H2O(g) [Mr of NaHCO3 = 84 Mr of Na2CO3 = 106] maximum mass = g
+Using this equation, calculate the maximum mass of sodium carbonate (Na₂CO₃) that could form in the student’s reaction. 2NaHCO₃(s) → Na₂CO₃(s) + CO₂(g) + H₂O(g) [Mr of NaHCO₃ = 84 Mr of Na₂CO₃ = 106] maximum mass = g
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> • calculate moles of NaHCO3
-> • use equation to determine moles of Na2CO3 exp
-> • multiply by Mr to find mass of Na2CO3
+**Answer: 2.05 g.**
+
+*Step 1:* Calculate the moles of sodium hydrogencarbonate (NaHCO₃):
+Moles = mass ÷ Mr = 3.25 g ÷ 84 = 0.0387 mol
+
+*Step 2:* Use the equation to determine the moles of sodium carbonate (Na₂CO₃) that would form. From the equation 2NaHCO₃ → Na₂CO₃, the mole ratio is 2:1.
+Moles of Na₂CO₃ = 0.0387 mol ÷ 2 = 0.01935 mol
+
+*Step 3:* Calculate the maximum mass of sodium carbonate:
+Mass = moles × Mr = 0.01935 mol × 106 = 2.05 g
+
+
+**Official mark scheme (evidence of record)**
+
+> • calculate moles of NaHCO₃
+> • use equation to determine moles of Na₂CO₃ exp
+> • multiply by Mr to find mass of Na₂CO₃
 > Example calculation:
 > mark CQ on (i)
 > M1 3.25 ÷ 84 OR 0.0387 (mol)
@@ -1095,24 +1553,35 @@ Using this equation, calculate the maximum mass of sodium carbonate (Na2CO3) tha
 > 4.1 (g) without working
 > scores 2 marks
 > OR
-> • use of equation to relate mass of NaHCO3 to
-> mass of Na2CO3
-> • shows how to find mass of Na2CO3 using 3.25g
-> NaHCO3
+> • use of equation to relate mass of NaHCO₃ to
+> mass of Na₂CO₃
+> • shows how to find mass of Na₂CO₃ using 3.25g
+> NaHCO₃
 > • correct evaluation of answer
 > Example calculation:
-> M1 (2x84)/168 (g) NaHCO3 → 106 (g) Na2CO3
-> M2 3.25 (g NaHCO3)→ (106÷168) x 3.25 (g Na2CO3) mark CQ on (i)
-> M3 2.05 (g Na2CO3)
+> M1 (2x84)/168 (g) NaHCO₃ → 106 (g) Na₂CO₃
+> M2 3.25 (g NaHCO₃)→ (106÷168) x 3.25 (g Na₂CO₃) mark CQ on (i)
+> M3 2.05 (g Na₂CO₃)
 
-- **(3)** • calculate moles of NaHCO3
+- **(3)** • calculate moles of NaHCO₃
 
 ### 9(d)(i) [2]
 
 Calculate the percentage yield from the student’s experiment. percentage yield = %
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 87.5%.**
+
+*Step 1:* Calculate the percentage yield using the formula:
+Percentage yield = (actual yield ÷ theoretical yield) × 100
+
+*Step 2:* Substitute the values:
+Percentage yield = (4.2 g ÷ 4.8 g) × 100 = 0.875 × 100 = 87.5%
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 percentage yield = 4.2÷4.8 OR 0.875
 > grad
@@ -1128,7 +1597,14 @@ Calculate the percentage yield from the student’s experiment. percentage yield
 Other than spillages, suggest a possible reason why the student’s actual yield is less than expected.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Not all sodium hydrogencarbonate reacted/decomposed.**
+
+The actual yield was less than expected because not all of the sodium hydrogencarbonate may have decomposed completely during the heating process. This could be due to insufficient heating time or temperature, leaving some unreacted sodium hydrogencarbonate in the crucible.
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from
 > grad
@@ -1142,7 +1618,7 @@ Other than spillages, suggest a possible reason why the student’s actual yield
 
 ## Question 10 (13 marks)
 
-The table gives information about some lead compounds. Compound Formula Appearance Solubility in water lead(II) oxide PbO yellow solid insoluble lead(IV) oxide PbO2 brown solid insoluble red lead oxide Pb3O4 red solid insoluble lead(II) nitrate Pb(NO3)2 white solid soluble
+The table gives information about some lead compounds. Compound Formula Appearance Solubility in water lead(II) oxide PbO yellow solid insoluble lead(IV) oxide PbO₂ brown solid insoluble red lead oxide Pb₃O₄ red solid insoluble lead(II) nitrate Pb(NO₃)₂ white solid soluble
 
 **(c)** Red lead oxide reacts with warm dilute nitric acid.
 
@@ -1151,7 +1627,13 @@ The table gives information about some lead compounds. Compound Formula Appearan
 When a sample of red lead oxide is heated, it changes into a yellow solid and a gas forms that relights a glowing splint. Complete the word equation for this reaction. red lead oxide → +
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: red lead oxide → lead(II) oxide + oxygen.**
+A gas that relights a glowing splint is oxygen, so oxygen is the gaseous product. The yellow solid left behind is the lead(II) oxide listed in the table — and the name must carry the Roman numeral (II), because lead forms more than one oxide (lead(IV) oxide, PbO₂, and red lead oxide, Pb₃O₄, are also in the table). The reaction is red lead oxide simply losing some of its oxygen on heating.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 red lead oxide → lead(II) oxide + must have (II)
 > grad
@@ -1159,7 +1641,7 @@ When a sample of red lead oxide is heated, it changes into a yellow solid and a 
 > ACCEPT answers in
 > either order
 > If formulae given allow 1
-> mark for O2 even if
+> mark for O₂ even if
 > formula for lead(II) oxide
 > is incorrect
 
@@ -1168,10 +1650,25 @@ When a sample of red lead oxide is heated, it changes into a yellow solid and a 
 
 ### 10(b) [3]
 
-A sample of one of the oxides of lead contains 86.6% lead and 13.4% oxygen by mass. Show by calculation that the sample is lead(IV) oxide, PbO2 [Ar of Pb = 207 Ar of O = 16]
+A sample of one of the oxides of lead contains 86.6% lead and 13.4% oxygen by mass. Show by calculation that the sample is lead(IV) oxide, PbO₂ [Ar of Pb = 207 Ar of O = 16]
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+
+*Step 1:* Divide the percentage composition by the relative atomic mass (Ar) of each element:
+For lead: 86.6 ÷ 207 = 0.42
+For oxygen: 13.4 ÷ 16 = 0.84
+
+*Step 2:* Divide both results by the smallest value to obtain the simplest ratio:
+For lead: 0.42 ÷ 0.42 = 1
+For oxygen: 0.84 ÷ 0.42 = 2
+
+This gives a ratio of 1:2 for lead to oxygen, which corresponds to the formula PbO₂, lead(IV) oxide.
+
+
+**Official mark scheme (evidence of record)**
 
 > • dividing percentages by Ar 0 marks if division by
 > • correct results of divisions atomic numbers or exp
@@ -1190,26 +1687,43 @@ A sample of one of the oxides of lead contains 86.6% lead and 13.4% oxygen by ma
 
 ### 10(c)(i) [2]
 
-Complete the chemical equation for the reaction. Pb3O4( ) + 4HNO3( ) → Pb(NO3)2(aq) + PbO2(s) + H2O(l)
+Complete the chemical equation for the reaction. Pb₃O₄( ) + 4HNO₃( ) → Pb(NO₃)₂(aq) + PbO₂(s) + H₂O(l)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 Pb3O4 (s) + 4HNO3 (aq) both state symbols
+**Answer: Pb₃O₄(s) + 4HNO₃(aq) → 2Pb(NO₃)₂(aq) + 2H₂O(l)**
+
+To complete the chemical equation, we need to balance it. Red lead oxide (Pb₃O₄) reacts with nitric acid (HNO₃) to form lead(II) nitrate (Pb(NO₃)₂), lead(IV) oxide (PbO₂), and water (H₂O). Balancing the equation requires 2 molecules of Pb(NO₃)₂ and 2 molecules of H₂O on the product side. State symbols are also required: (s) for solid, (aq) for aqueous, and (l) for liquid.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 Pb₃O₄ (s) + 4HNO₃ (aq) both state symbols
 > required grad
 > ALLOW upper case
 > letters for state symbols
-> M2 2Pb(NO3)2(aq) + 2H2O both numbers required
+> M2 2Pb(NO₃)₂(aq) + 2H₂O both numbers required
 
-- **(1)** Pb3O4 (s) + 4HNO3 (aq) both state symbols
-- **(1)** 2Pb(NO3)2(aq) + 2H2O both numbers required
+- **(1)** Pb₃O₄ (s) + 4HNO₃ (aq) both state symbols
+- **(1)** 2Pb(NO₃)₂(aq) + 2H₂O both numbers required
 
 ### 10(c)(ii) [6]
 
 A student is given a sample of solid red lead oxide and some dilute nitric acid. Describe how the student could obtain a pure dry sample of lead(II) nitrate crystals.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: warm the dilute nitric acid, add the red lead oxide and stir, filter off the insoluble solids, then crystallise the lead(II) nitrate from the filtrate by heating, cooling and filtering again, and dry the crystals gently.**
+*Step 1 — react.* Warm the dilute nitric acid in a beaker (gently — it must not be boiled) and add the red lead oxide a little at a time, stirring so the acid reaches all of the solid. The reaction forms lead(II) nitrate, which dissolves, while the insoluble lead(IV) oxide and any unreacted red lead oxide stay solid.
+*Step 2 — filter.* Filter the mixture. The filtrate is the lead(II) nitrate solution; the residue on the filter paper is the unwanted insoluble material.
+*Step 3 — concentrate.* Heat the filtrate in an evaporating basin to boil off some of the water. Every so often dip a glass rod in and let a drop cool on it: when small crystals form on the glass rod, stop heating.
+*Step 4 — crystallise.* Leave the concentrated solution to cool so more lead(II) nitrate crystals form as the solution becomes saturated, then filter the crystals off.
+*Step 5 — dry.* Dry the crystals by pressing them between filter papers or leaving them somewhere warm — never over a hot Bunsen flame, which would spit the crystals away or scorch them. That leaves a pure, dry sample of lead(II) nitrate crystals.
+
+
+**Official mark scheme (evidence of record)**
 
 > description that makes reference to the following
 > three points: exp
@@ -1218,10 +1732,10 @@ A student is given a sample of solid red lead oxide and some dilute nitric acid.
 > adding excess(red) lead
 > oxide
 > M3 filter to obtain lead(II) nitrate solution ALLOW to remove
-> lead(IV) oxide/PbO2
+> lead(IV) oxide/PbO₂
 > ALLOW to remove
 > (unreacted/excess) red
-> lead oxide/Pb3O4
+> lead oxide/Pb₃O₄
 > AND three of the following points:
 > M4 heat/boil (lead(II) nitrate) solution/filtrate If heat to dryness only
 > M4 can be scored

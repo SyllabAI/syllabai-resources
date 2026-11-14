@@ -1,6 +1,6 @@
 # 4PH1/1P — 2024-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2024-06:4PH1/1P` · qp sha256 `3c1e2eea09258259…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2024-06:4PH1/1P` · qp sha256 `3c1e2eea09258259…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -11,7 +11,10 @@ This question is about the motion of objects in the solar system.
 Draw a labelled diagram showing the Moon orbiting the Earth.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > labelled diagram showing a moon in circular orbit allow planet for Earth
 > around Earth; judge circular by eye
@@ -26,7 +29,10 @@ Draw a labelled diagram showing the Moon orbiting the Earth.
 Give the name of the force that causes the Moon to orbit the Earth.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > gravitational (force); allow gravity
 > ignore weight,
@@ -42,7 +48,10 @@ Give the name of the force that causes the Moon to orbit the Earth.
 Give the name of another object that orbits the Earth.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > satellite / space station; allow other suitable
 > object e.g. (rocket)
@@ -56,7 +65,10 @@ Give the name of another object that orbits the Earth.
 A planet and a comet both orbit a star. Give a difference between the orbit of a planet and the orbit of a comet.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > planet’s orbit is circular/slightly elliptical but clear comparison
 > comet’s orbit is elliptical/oval; needed
@@ -96,7 +108,10 @@ Which row of the table shows the nucleus of an atom that is a different isotope 
 - **(D)** 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (6 protons, 6 neutrons);
 > B is not the answer because it is the same isotope
@@ -115,7 +130,10 @@ Which type of radiation is a high-energy electron?
 - **(D)** neutron
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (beta);
 > A is not the answer because alpha is a helium nucleus
@@ -129,7 +147,10 @@ Which type of radiation is a high-energy electron?
 A nucleus emits radiation. This causes the mass number to decrease by one. The atomic number stays the same. Which type of radiation does the nucleus emit? A alpha B beta C gamma D neutron
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (neutron);
 > A is not the answer because this would decrease the atomic number and
@@ -151,7 +172,10 @@ The nucleus of an isotope of uranium can be represented using this symbol. U 238
 - **(D)** 238
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (90);
 > B is not the answer because this is a neutral atom
@@ -165,7 +189,10 @@ The nucleus of an isotope of uranium can be represented using this symbol. U 238
 A radioactive isotope has an initial activity of 400 Bq. The half-life of the isotope is 8 hours. What is the activity of the isotope after 16 hours? A 25 Bq B 50 Bq C 100 Bq D 200 Bq
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (100 Bq);
 > A is not the answer because this is 4 half-lives
@@ -187,7 +214,10 @@ The photograph shows infrared heating lamps being used to harden fresh paint on 
 Give a harmful effect of infrared waves.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > {skin / eye / tissue} burns; allow damage to surface
 > cells, skin damage
@@ -201,7 +231,10 @@ Give a harmful effect of infrared waves.
 Give two similar properties of visible light waves and infrared waves. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > • both electromagnetic waves; allow EM waves
@@ -222,7 +255,10 @@ Give two similar properties of visible light waves and infrared waves. 1 2
 Give two differences between the properties of visible light waves and infrared waves. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > • infrared has longer/higher wavelength; allow RA
 > • infrared has lower frequency; allow RA
@@ -236,7 +272,10 @@ Give two differences between the properties of visible light waves and infrared 
 The infrared heating lamps are placed 1.5 m from the car. Calculate the time taken for infrared waves emitted from a lamp to reach the car. [for infrared waves, speed = 3.0 × 10⁸ m/s] time taken = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into speed = distance / time;
 > rearrangement;
@@ -254,7 +293,10 @@ The infrared heating lamps are placed 1.5 m from the car. Calculate the time tak
 Paint takes less time to harden when it absorbs more energy from infrared radiation. A technician observes that white paint takes more time to harden than black paint. Explain this observation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > black is a better/good absorber (of infrared allow RA e.g. white is a
 > radiation); poor absorber
@@ -284,7 +326,10 @@ A main sequence star is created in a collapsing region of a nebula. The table gi
 ![table — official paper figure (qp.pdf p.8)](assets/asset_4_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct row;;;; reject mark for row if
 > more than one tick
@@ -297,7 +342,10 @@ A main sequence star is created in a collapsing region of a nebula. The table gi
 At the end of the main sequence stage of a star’s evolution, the star can become a red giant or a red supergiant. Give the property of a star that determines whether it becomes a red giant or a red supergiant.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > mass; ignore size, weight
 
@@ -308,7 +356,10 @@ At the end of the main sequence stage of a star’s evolution, the star can beco
 A red giant star eventually becomes a white dwarf star. Discuss the differences between a red giant star and a white dwarf star.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: allow RA for all marking
 > points
@@ -342,7 +393,10 @@ A metal spring obeys Hooke’s law. Sketch a graph to show that the spring obeys
 ![graph — official paper figure (qp.pdf p.11)](assets/asset_5_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > axes labelled “extension”/“elongation” and ignore units
 > “load”/“force”/”weight”; allow “distance/length
@@ -374,7 +428,10 @@ The object is pulled down and then released. Diagram 2 shows the forces acting o
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_5_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > magnitude = 1.2 (N);
 > direction = up(wards); allow arrow pointing up
@@ -388,7 +445,10 @@ The object is pulled down and then released. Diagram 2 shows the forces acting o
 The object has a mass of 0.20 kg. Calculate the acceleration of the object at the instant it is released. acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into F = m × a; allow ecf from (i)
 > rearrangement;
@@ -405,7 +465,10 @@ The object has a mass of 0.20 kg. Calculate the acceleration of the object at th
 Explain how the magnitude of the acceleration of the object changes, from the instant the object is released until the first time the object returns to its initial resting position. You should refer to the forces acting on the object in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > acceleration decreases (to zero); ignore decelerates
 > with any two from:
@@ -438,7 +501,10 @@ Draw two arrows on the field lines in diagram 1 to show the direction of the mag
 ![diagram — official paper figure (qp.pdf p.14) — shared with asset_6_a_diagram_stem](assets/asset_6_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > arrows drawn on at least two field lines pointing condone if arrows are
 > towards the south pole; not drawn on the
@@ -459,7 +525,10 @@ Which of these is attracted to the bar magnet if placed in the magnetic field?
 - **(D)** zinc
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (nickel);
 > A is incorrect because copper is not a magnetic
@@ -476,7 +545,10 @@ Which of these is attracted to the bar magnet if placed in the magnetic field?
 The strength of the magnetic field changes as the distance from the south pole increases. Explain how the magnetic field lines show this.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > field line spacing/density changes (with distance allow field lines aren’t
 > from south pole); parallel
@@ -494,7 +566,10 @@ Explain why the piece of iron experiences a force towards the south pole of the 
 ![diagram — official paper figure (qp.pdf p.15) — shared with asset_6_d_diagram_stem](assets/asset_6_d_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that a north pole is induced on the side of the allow if shown on
 > iron nearest the bar magnet; diagram
@@ -510,7 +585,10 @@ Explain why the piece of iron experiences a force towards the south pole of the 
 A student suggests that the piece of iron is now a permanent magnet. Explain why the student is incorrect.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > iron is a soft magnetic material; ignore iron is a soft
 > magnet
@@ -539,7 +617,10 @@ The diagram shows a domestic lighting circuit. 230 V mains voltage lamp 1 22 mA 
 Explain an advantage of using this circuit for domestic lighting.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that lamps can be controlled allow some lights on whilst
 > independently; others off / if one lamp blows
@@ -557,7 +638,10 @@ Explain an advantage of using this circuit for domestic lighting.
 Give the name of the charged particle that moves in an electric current.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > electron(s); allow ion(s), cation(s), anion(s)
 
@@ -568,7 +652,10 @@ Give the name of the charged particle that moves in an electric current.
 Show that lamp 1 has a power of about 5 W.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into formula; ignore units
 > conversion from mA to A; allow if 0.022 or ÷1000 seen
@@ -590,7 +677,10 @@ Show that lamp 1 has a power of about 5 W.
 Calculate the energy transferred by lamp 1 when it is on for 30 seconds. energy transferred = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into P = E/t; allow ecf from (ii)
 > allow use of E = V×I×t or other
@@ -610,7 +700,10 @@ Calculate the energy transferred by lamp 1 when it is on for 30 seconds. energy 
 State what is meant by the term voltage.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > energy (transferred) per unit charge allow V = E/Q only if all terms
 > (passed); defined
@@ -625,7 +718,10 @@ State what is meant by the term voltage.
 Switches 1 and 3 are closed, which turn on lamps 1 and 3. Switch 2 is open. Calculate the current in the mains supply. current = mA
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any attempt to add any currents together;
 > (current =) 39 (mA);
@@ -646,7 +742,10 @@ The diagram shows two rays of light, A and B, incident on the boundary between a
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_8_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any six from:
 > MP1. ray A is refracted and changes direction; may be shown on
@@ -688,7 +787,10 @@ During an aeroplane flight, a passenger drinks some water from a plastic bottle.
 ![diagram — official paper figure (qp.pdf p.20)](assets/asset_9_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 80 (kPa);
 
@@ -701,7 +803,10 @@ As the aeroplane descends, the air pressure inside the aeroplane changes. When t
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_9_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. pressure (in aeroplane) increases; allow idea that pressure
@@ -718,7 +823,10 @@ As the aeroplane descends, the air pressure inside the aeroplane changes. When t
 Explain how gas molecules in the air exert a pressure on the surface of the bottle.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: allow particles / atoms
 > for molecules
@@ -751,7 +859,10 @@ Diagram 1 shows the apparatus a student uses to investigate the bending of a woo
 The load has a mass of 250 g. Calculate the weight of the load. Use the formula weight = mass × gravitational field strength, g weight = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into formula; ignore units
 > evaluation; -1 for clear POT error in units of
@@ -767,7 +878,10 @@ The load has a mass of 250 g. Calculate the weight of the load. Use the formula 
 Give the independent and dependent variables in the investigation. independent variable dependent variable
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > independent variable = length (extending allow L/l
 > beyond table); condone length of wood(en strip)
@@ -780,7 +894,10 @@ Give the independent and dependent variables in the investigation. independent v
 Give two control variables in the investigation. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > • mass/weight of load; ignore “same load” on its own
@@ -795,7 +912,10 @@ Give two control variables in the investigation. 1 2
 Suggest how the student could accurately measure the height, h.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. use of (metre) rule; allow tape measure
@@ -821,7 +941,10 @@ Diagram 2 shows the wooden strip when L = 80 cm. wooden strip starting height ta
 ![table — official paper figure (qp.pdf p.24) — shared with asset_10_c_table_stem](assets/asset_10_c_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct measurement from diagram = 3.1 (cm); allow between 3(.0) and 3.2 (cm)
 > use of scale factor gives 31 (cm); allow ×10 seen in working
@@ -837,7 +960,10 @@ Plot a graph of the student’s results.
 ![graph — official paper figure (qp.pdf p.25)](assets/asset_10_c_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scale chosen (>50% of grid used); allow use of false origin
 > plotting correct to nearest half square; allow ecf from (i)
@@ -850,7 +976,10 @@ Plot a graph of the student’s results.
 Draw the curve of best fit. Height (h) in cm Length (L) in cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > acceptable curve of best fit drawn for data i.e. smooth curve with points
 > between 20cm and 120cm; distributed equally either side
@@ -867,7 +996,10 @@ Draw the curve of best fit. Height (h) in cm Length (L) in cm
 The student concludes that h is directly proportional to L. Evaluate the student’s conclusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that proportionality requires a straight line allow idea that relationship is not
 > (through the origin); linear / gradient is not constant
@@ -894,7 +1026,10 @@ The photograph shows a power bank used to recharge the battery in an electronic 
 The power bank stores charge. The charge stored can be measured in amp-hours (Ah). 1 Ah is the amount of charge transferred by a current of 1 A in a time of 1 hour. Calculate the charge stored in coulombs when the charge stored is 1 Ah. Use the formula charge stored = current × time taken charge stored = C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of hours into seconds; allow 3600 or 60×60
 > seen in working
@@ -910,7 +1045,10 @@ The power bank stores charge. The charge stored can be measured in amp-hours (Ah
 Calculate the time taken to recharge the electronic device. Give your answer in minutes. time = minutes
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement;
 > evaluation in seconds;
@@ -928,7 +1066,10 @@ Calculate the time taken to recharge the electronic device. Give your answer in 
 The electronic device is connected to the power bank using a long cable. Suggest how using a long cable affects the time taken to recharge the electronic device when compared with a short cable.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that longer cable has more resistance; ignore longer distance
 > (so) charging current will be less AND time taken both ideas needed for
@@ -943,7 +1084,10 @@ A student owns three electronic devices. Each electronic device stores a differe
 ![table — official paper figure (qp.pdf p.28)](assets/asset_11_c_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. determination of total charge needed for 27.8 (Ah) or 100 080 C
@@ -978,7 +1122,10 @@ A car accelerates with a constant driving force along a horizontal road and reac
 By drawing a tangent to the curve, determine the acceleration of the car at a time of 20 s. acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > appropriate attempt to draw tangent at 20s on the
 > graph;
@@ -995,7 +1142,10 @@ By drawing a tangent to the curve, determine the acceleration of the car at a ti
 Determine the distance travelled by the car during the first 80 s of its journey. distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > distance = area under line; seen explicitly or
 > implied by working
@@ -1016,7 +1166,10 @@ Determine the distance travelled by the car during the first 80 s of its journey
 Explain the motion of the car after 80 s.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > speed/velocity is constant; allow terminal velocity
 > idea that driving force of car = air resistance; allow forces are

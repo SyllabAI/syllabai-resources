@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-28T02:07:43Z",
- "generator": "official_examq_extract.py v0.29.1 (ADR-039) series=2023-06 paper=1CR",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2023-06 paper=1CR + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2023-06:4CH1/1CR",
  "source": {
   "qp_sha256": "0766bcd0d5a790a15faf486b6079067bbfa83f2869887ca1060556707cd2ef58",
@@ -35,7 +35,7 @@
      "problem_md": "Complete the diagram to show the arrangement of six more particles in a gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "six particles should be arranged randomly max of two particles\nshould touch\nALLOW between 5 and\n10 particles",
+     "solution_md": "**Answer: six more particles placed randomly in the empty space, with no more than two of them touching another particle.** A gas fills its container, so the extra particles must be scattered randomly around the box, well separated, rather than lined up in rows or clustered together. Draw each one spaced out from the others; at most two particles may touch, because a touching, packed arrangement would look like a solid or a liquid instead of a gas.",
      "mark_points": [
       {
        "id": "2023-06-1-a-i-MP1",
@@ -66,6 +66,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "six particles should be arranged randomly max of two particles\nshould touch\nALLOW between 5 and\n10 particles",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:1-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -75,7 +97,7 @@
      "problem_md": "Give a reason why a tank can store much more oxygen as a liquid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "particles are (much) closer together ALLOW the density is\n(much) greater / less\nspace between particles\n/ packed more tightly",
+     "solution_md": "**Answer: in a liquid the particles are much closer together than in a gas.** Closely packed particles leave far less empty space between them, so many more oxygen particles — and therefore much more mass — fit into the same tank: the density is much greater. In a gas most of the tank volume is empty space, so the same tank holds far fewer particles. That is why a tank stores much more oxygen as a liquid.",
      "mark_points": [
       {
        "id": "2023-06-1-a-ii-MP1",
@@ -94,6 +116,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "particles are (much) closer together ALLOW the density is\n(much) greater / less\nspace between particles\n/ packed more tightly",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:1-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -103,7 +147,7 @@
      "problem_md": "Identify a hazard when storing oxygen as a gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any one from:\nhigh pressure\nrisk of explosion\noxidising agent\nrisk in contact with combustible materials ALLOW risk of fire\nIGNORE flammable",
+     "solution_md": "**Answer: the oxygen is stored at very high pressure, so a damaged tank could explode.** Compressed gas cylinders hold oxygen under high pressure, which brings a risk of explosion if the tank is damaged or overheats. Oxygen is also an oxidising agent: it makes fires burn far more fiercely, so it is dangerous in contact with combustible materials such as oil or grease — a leak near a flame can start a violent fire.",
      "mark_points": [
       {
        "id": "2023-06-1-a-iii-MP1",
@@ -120,6 +164,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any one from:\nhigh pressure\nrisk of explosion\noxidising agent\nrisk in contact with combustible materials ALLOW risk of fire\nIGNORE flammable",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:1-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -129,7 +195,7 @@
      "problem_md": "Give one observation that can be made when sulfur burns in oxygen.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "blue flame ALLOW choking\n/pungent gas produced\n/ sulfur darkens",
+     "solution_md": "**Answer: sulfur burns with a blue flame.** You would also see the sulfur darken as it melts and spreads over the surface, and a choking, pungent gas — sulfur dioxide — is produced as the sulfur burns in oxygen.",
      "mark_points": [
       {
        "id": "2023-06-1-b-i-MP1",
@@ -148,6 +214,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "blue flame ALLOW choking\n/pungent gas produced\n/ sulfur darkens",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:1-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -157,7 +245,7 @@
      "problem_md": "Some universal indicator is added to sulfur dioxide. Explain the final colour of the universal indicator.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (final colour) red/orange/yellow IGNORE any original\ncolour\nM2 an acidic solution/an acid/sulfurous acid is ALLOW sulfuric acid\nformed\nALLOW sulfur dioxide is\nacidic\nACCEPT the solution\nformed contains\nhydrogen ions",
+     "solution_md": "**Answer: the universal indicator finally turns red, orange or yellow.** Sulfur dioxide dissolves in the water of the indicator solution and forms an acidic solution — sulfurous acid (H₂SO₃). Acids push universal indicator into its red–orange–yellow colours, so whatever colour the indicator started with, it ends up showing that the solution is acidic.",
      "mark_points": [
       {
        "id": "2023-06-1-b-ii-MP1",
@@ -181,6 +269,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (final colour) red/orange/yellow IGNORE any original\ncolour\nM2 an acidic solution/an acid/sulfurous acid is ALLOW sulfuric acid\nformed\nALLOW sulfur dioxide is\nacidic\nACCEPT the solution\nformed contains\nhydrogen ions",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:1-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -207,7 +317,7 @@
      "problem_md": "The box gives some techniques used to separate mixtures. crystallisation filtration fractional distillation simple distillation The table lists some substances and mixtures. Complete the table using words from the box to show the best technique to obtain the named substance from each mixture. Each technique may be used once, more than once or not at all. Substance Mixture Technique solid sodium chloride aqueous sodium chloride water aqueous copper(II) sulfate sand sand and water",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "crystallisation\nsimple distillation REJECT distillation\nfiltration",
+     "solution_md": "**Answer: crystallisation for the solid sodium chloride; simple distillation for the water; filtration for the sand.** Sodium chloride is dissolved in the water, so warm the solution and let the water evaporate until crystals of the salt form and can be dried — crystallisation recovers solid sodium chloride from aqueous sodium chloride. To obtain pure water from aqueous copper(II) sulfate, use simple distillation: boil the solution and condense the vapour, so the water leaves the dissolved salt behind. Sand is insoluble, so pour sand and water through filter paper — filtration catches the sand and lets the water run through.",
      "mark_points": [
       {
        "id": "2023-06-2-a-MP1",
@@ -238,6 +348,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "crystallisation\nsimple distillation REJECT distillation\nfiltration",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -247,7 +379,7 @@
      "problem_md": "State how the box represents a mixture.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(the box contains) (2) different substances IGNORE type of particle\n/elements\nREJECT compounds",
+     "solution_md": "**Answer: the box contains two different substances.** Two kinds of particle are shown sharing the same box, with no bonds joining one kind to the other — each keeps its own particles. That is exactly what a mixture is: different substances mingled together rather than chemically combined.",
      "mark_points": [
       {
        "id": "2023-06-2-b-MP1",
@@ -266,6 +398,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(the box contains) (2) different substances IGNORE type of particle\n/elements\nREJECT compounds",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -275,7 +429,7 @@
      "problem_md": "Food colourings are mixtures of food dyes. A student uses paper chromatography to separate the food dyes contained in food colouring D. The student places spots of three food dyes A, B and C and food colouring D on chromatography paper. The diagram shows the appearance of the paper after the experiment. A B C D Describe the composition of food colouring D.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two from:\nM1 D contains 3 food dyes\nM2 food colouring D contains A and C\nM3 food colouring D does not contain B\n/ food colouring D contains another dye (which is\nnot A. B or C)",
+     "solution_md": "**Answer: food colouring D is a mixture of three different food dyes.** On the chromatogram, D separates into three spots. Two of them line up exactly with the spots given by dyes A and C, so those two dyes are present in D. The spot for dye B appears nowhere in D's pattern, so B is not one of them. D's third spot matches neither A, B nor C, so the colouring also contains another dye of its own.",
      "mark_points": [
       {
        "id": "2023-06-2-c-MP1",
@@ -306,6 +460,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two from:\nM1 D contains 3 food dyes\nM2 food colouring D contains A and C\nM3 food colouring D does not contain B\n/ food colouring D contains another dye (which is\nnot A. B or C)",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:2-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -315,7 +491,7 @@
      "problem_md": "Determine the number of different elements in Ca(HCO₃)₂",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "4",
+     "solution_md": "**Answer: 4 different elements.** Reading the formula Ca(HCO₃)₂ element by element gives calcium (Ca), hydrogen (H), carbon (C) and oxygen (O) — four elements in total, even though H, C and O all appear inside the brackets.",
      "mark_points": [
       {
        "id": "2023-06-2-d-i-MP1",
@@ -334,6 +510,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "4",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:2-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -343,7 +541,7 @@
      "problem_md": "Determine the number of atoms in the formula of Ca(HCO₃)₂",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "11",
+     "solution_md": "**Answer: 11 atoms.** Each HCO₃ group holds 3 oxygen atoms, 1 carbon and 1 hydrogen, and the formula has 2 of these groups: counting gives 1 Ca, 2 H, 2 C and 6 O in total — 1 + 2 + 2 + 6 = 11 atoms in one formula unit.",
      "mark_points": [
       {
        "id": "2023-06-2-d-ii-MP1",
@@ -362,6 +560,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "11",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:2-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -406,7 +626,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "A (electron)\nB is not the correct answer because neutrons exist\nin the nucleus.\nC is not the correct answer because particle W is\nnot a nucleus.\nD is not the correct answer because protons exist in\nthe nucleus.",
+     "solution_md": "**Answer: A — electron.** Particle W sits on a shell well away from the heavy cluster at the centre, moving around the outside of the atom: that describes an electron. Option B (neutron) and option D (proton) are both wrong because neutrons and protons exist inside the nucleus in the middle of the atom, not on the orbiting shells. Option C (nucleus) is wrong because W is one tiny particle, not the whole central nucleus made of many protons and neutrons.",
      "mark_points": [
       {
        "id": "2023-06-3-a-i-MP1",
@@ -425,6 +645,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A (electron)\nB is not the correct answer because neutrons exist\nin the nucleus.\nC is not the correct answer because particle W is\nnot a nucleus.\nD is not the correct answer because protons exist in\nthe nucleus.",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -455,7 +697,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "C (25)\nA is not the correct answer as the proton number is\nB is not the correct answer as the number of\nneutrons is 13\nD is not the correct answer as the number of\nprotons, neutrons and electrons is not 49",
+     "solution_md": "**Answer: C — 25.** The mass number counts protons plus neutrons. This element has a proton number of 12, and the question states the atom contains 13 neutrons, so mass number = 12 + 13 = 25. Option A (12) is only the proton number — the tempting trap. Option B (13) is just the neutron count. Option D (49) wrongly tries to add up protons, neutrons and electrons together, but electrons are never counted in the mass number.",
      "mark_points": [
       {
        "id": "2023-06-3-a-ii-MP1",
@@ -474,6 +716,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C (25)\nA is not the correct answer as the proton number is\nB is not the correct answer as the number of\nneutrons is 13\nD is not the correct answer as the number of\nprotons, neutrons and electrons is not 49",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -483,7 +747,7 @@
      "problem_md": "State why atoms have no overall charge.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(atoms have the) same number of protons and\nelectrons",
+     "solution_md": "**Answer: atoms have no overall charge because they contain equal numbers of protons and electrons.** Each proton carries a 1+ charge and each electron a 1− charge, so when the numbers are the same the positive and negative charges cancel out exactly. The neutrons are neutral and do not affect the charge at all.",
      "mark_points": [
       {
        "id": "2023-06-3-a-iii-MP1",
@@ -502,6 +766,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(atoms have the) same number of protons and\nelectrons",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:3-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -532,7 +818,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B (2+)\nA is not the correct answer as this atom will not\nform an ion with a + charge.\nC is not the correct answer as this atom will not\nform an ion with a - charge.\nD is not the correct answer as this atom will not\nform an ion with a 2- charge.",
+     "solution_md": "**Answer: B — 2+.** The atom has 12 protons, which puts the element in Group 2 of the periodic table. Group 2 metals lose their two outer-shell electrons to reach a full outer shell, leaving two more protons than electrons, so the ion formed carries a 2+ charge. Option A (1+) would suit a Group 1 metal, which loses only one electron. Options C (1−) and D (2−) describe negative ions, but metal atoms lose electrons rather than gain them, so this element does not form anions.",
      "mark_points": [
       {
        "id": "2023-06-3-a-iv-MP1",
@@ -551,6 +837,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B (2+)\nA is not the correct answer as this atom will not\nform an ion with a + charge.\nC is not the correct answer as this atom will not\nform an ion with a - charge.\nD is not the correct answer as this atom will not\nform an ion with a 2- charge.",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:3-a-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -560,7 +868,7 @@
      "problem_md": "State why both isotopes react in the same way.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(both isotopes have) the same number of electrons IGNORE same number of\n/ the same electron configuration protons / same number\nof electrons in the\nouter shell",
+     "solution_md": "**Answer: both isotopes have the same electron configuration.** Chemical reactions involve electrons, and the number and arrangement of electrons is fixed by the proton number, which is 3 for both lithium isotopes. Lithium-6 and lithium-7 differ only in their neutron count, so every shell — including the outer shell that takes part in bonding — is identical in both atoms, and they react in exactly the same way.",
      "mark_points": [
       {
        "id": "2023-06-3-b-i-MP1",
@@ -579,6 +887,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(both isotopes have) the same number of electrons IGNORE same number of\n/ the same electron configuration protons / same number\nof electrons in the\nouter shell",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:3-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -588,7 +918,7 @@
      "problem_md": "A sample of lithium contains 7.60% 36Li and 92.4% 73Li Calculate the relative atomic mass, Ar , of this sample of lithium. Give your answer to two decimal places. Ar =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Answer of 6.92 scores 3\nM1 (7.60 × 6) + (92.4 × 7) ACCEPT (6 × 0.076) + (7\n× 0.924)\nM2 692.4÷100 OR 6.924\nM3 6.92 ALLOW ecf if use of 6\nand 7 in calculation",
+     "solution_md": "**Answer: Ar = 6.92.** *Step 1 — weighted sum:* multiply each mass number by its percentage and add: 7.60 × 6 + 92.4 × 7 = 692.4.\n*Step 2 — divide by 100:* 692.4 ÷ 100 = 6.924.\n*Step 3 — round:* to two decimal places, Ar = 6.92.\nThe answer sits much closer to 7 than to 6 because the heavier isotope makes up 92.4% of the sample, so it dominates the average.",
      "mark_points": [
       {
        "id": "2023-06-3-b-ii-MP1",
@@ -616,6 +946,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Answer of 6.92 scores 3\nM1 (7.60 × 6) + (92.4 × 7) ACCEPT (6 × 0.076) + (7\n× 0.924)\nM2 692.4÷100 OR 6.924\nM3 6.92 ALLOW ecf if use of 6\nand 7 in calculation",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:3-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -651,7 +1003,7 @@
       }
      ],
      "edit_status": "corrected",
-     "solution_md": "4\n| Information | Gas |\n| --- | --- |\n| the most abundant gas in air | nitrogen |\n| a toxic gas that is a product of incomplete combustion of hydrocarbons | carbon monoxide |\n| an unreactive gas that exists as atoms | helium |\n| a gas produced by the fractional distillation of crude oil | methane |",
+     "solution_md": "**Answer: nitrogen; carbon monoxide; helium; methane.** Nitrogen makes up about four fifths of the atmosphere, so it is the most abundant gas in air. Carbon monoxide, CO, is the toxic gas formed when hydrocarbons burn with too little oxygen — a product of incomplete combustion. Helium is a noble gas in Group 0: so unreactive that it exists as single atoms instead of molecules. Methane is the hydrocarbon that comes off in the refinery-gas fraction when crude oil is separated by fractional distillation.",
      "mark_points": [
       {
        "id": "2023-06-4-a-MP1",
@@ -682,6 +1034,34 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "4\n| Information | Gas |\n| --- | --- |\n| the most abundant gas in air | nitrogen |\n| a toxic gas that is a product of incomplete combustion of hydrocarbons | carbon monoxide |\n| an unreactive gas that exists as atoms | helium |\n| a gas produced by the fractional distillation of crude oil | methane |",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": [
+       {
+        "tool": "official_examq_extract.py v0.29.1 (F108 MS answer-grid parser)",
+        "kind": "structural-repair",
+        "evidence_ref": "LEDGER F108 (AUDIT-2026-10-27 Finding 5); printed MS answer grid reconstructed from the layout x-geometry — 4 rows, right column 'Gas'; verbatim tokens, rows reassembled"
+       }
+      ]
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -691,7 +1071,7 @@
      "problem_md": "State why the copper powder turns black.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "copper(II) oxide / CuO / copper oxide forms REJECT copper(I) oxide",
+     "solution_md": "**Answer: black copper(II) oxide, CuO, forms on the surface.** The hot copper reacts with oxygen from the air that is passed over it; copper atoms combine with oxygen atoms to make copper(II) oxide, which is the black substance you see coating the powder.",
      "mark_points": [
       {
        "id": "2023-06-4-b-i-MP1",
@@ -710,6 +1090,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "copper(II) oxide / CuO / copper oxide forms REJECT copper(I) oxide",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -719,7 +1121,7 @@
      "problem_md": "Give a reason why the remaining gas is allowed to cool before its volume is recorded.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "the volume of a gas changes with temperature / gas\nexpands when hot / heated / gas shrinks when cools\nOWTTE",
+     "solution_md": "**Answer: because the volume of a gas changes with temperature.** Straight after heating, the gas would still be expanded, so the reading would be too big. Gases expand when hot and shrink again as they cool, so letting the remaining gas cool back to room temperature before recording its volume makes the end reading directly comparable with the start volume — and the calculation accurate.",
      "mark_points": [
       {
        "id": "2023-06-4-b-ii-MP1",
@@ -738,6 +1140,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "the volume of a gas changes with temperature / gas\nexpands when hot / heated / gas shrinks when cools\nOWTTE",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -747,7 +1171,7 @@
      "problem_md": "At the start of the experiment, the total volume of air in the apparatus is 138 cm³. At the end of the experiment, the volume of gas remaining is 108 cm³. Calculate the percentage of oxygen in the sample of air. Assume that all the oxygen has reacted. percentage of oxygen = %",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 138 – 108 OR 30 (cm³)\nM2 ((30÷138) × 100 =) 21.7 ALLOW minimum 2\nsignificant figures\n21.7 / 21.74 / 22 scores 2\n78.3 / 78.26 / 78 scores 1",
+     "solution_md": "**Answer: 21.7% oxygen.** *Step 1 — volume of oxygen used:* the oxygen is the gas that reacted with the copper, so it is the difference between the start and end volumes: 138 − 108 = 30 cm³.\n*Step 2 — percentage:* 30 ÷ 138 × 100 = 21.7%.\nSo this sample of air is 21.7% oxygen; the remaining 78.3% is mostly nitrogen.",
      "mark_points": [
       {
        "id": "2023-06-4-b-iii-MP1",
@@ -785,6 +1209,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 138 – 108 OR 30 (cm³)\nM2 ((30÷138) × 100 =) 21.7 ALLOW minimum 2\nsignificant figures\n21.7 / 21.74 / 22 scores 2\n78.3 / 78.26 / 78 scores 1",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:4-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -808,7 +1254,7 @@
      "problem_md": "Name the two substances that iron reacts with when it rusts. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 water ALLOW moisture / H₂O\nM2 oxygen ALLOW air / O₂\nanswers can be in\neither order",
+     "solution_md": "**Answer: water (moisture) and oxygen (from the air).** Both are needed at once: iron left in completely dry air stays bright, and iron under water that contains no dissolved oxygen does not rust either. Rusting happens only where the iron is in contact with water, H₂O, and oxygen, O₂, together.",
      "mark_points": [
       {
        "id": "2023-06-5-a-i-MP1",
@@ -832,6 +1278,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 water ALLOW moisture / H₂O\nM2 oxygen ALLOW air / O₂\nanswers can be in\neither order",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:5-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -841,7 +1309,7 @@
      "problem_md": "State what type of reaction occurs when iron rusts.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "oxidation ALLOW oxidisation /\noxidising / redox",
+     "solution_md": "**Answer: oxidation.** Iron gains oxygen from the air as it rusts — iron atoms lose electrons to the oxygen. Gaining oxygen (and losing electrons) is oxidation, a redox process.",
      "mark_points": [
       {
        "id": "2023-06-5-a-ii-MP1",
@@ -860,6 +1328,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "oxidation ALLOW oxidisation /\noxidising / redox",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:5-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -869,7 +1359,7 @@
      "problem_md": "Explain how painting prevents iron from rusting.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 paint acts as a barrier / layer\nM2 which prevents air / oxygen / water getting to /\nreacting with the iron",
+     "solution_md": "**Answer: the paint acts as a barrier.** A coat of paint forms a protective layer over the metal, so the two reactants cannot reach it: air (oxygen) and water are kept away from the iron surface. With no oxygen or water available, the rusting reaction cannot happen.",
      "mark_points": [
       {
        "id": "2023-06-5-b-i-MP1",
@@ -893,6 +1383,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 paint acts as a barrier / layer\nM2 which prevents air / oxygen / water getting to /\nreacting with the iron",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:5-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -902,7 +1414,7 @@
      "problem_md": "Name the process used to coat iron with zinc.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "galvanising ALLOW galvanisation\nIGNORE sacrificial\nprotection",
+     "solution_md": "**Answer: galvanising.** The iron object is coated with a layer of zinc, giving a tough metal coat that protects even when scratched.",
      "mark_points": [
       {
        "id": "2023-06-5-b-ii-MP1",
@@ -921,6 +1433,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "galvanising ALLOW galvanisation\nIGNORE sacrificial\nprotection",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:5-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -930,7 +1464,7 @@
      "problem_md": "Explain why a layer of zinc protects iron from rusting, even if the layer of zinc is scratched.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 zinc is more reactive than iron\nM2 (therefore) is oxidised / reacts with oxygen / ALLOW corrodes instead\nloses electrons more readily / in preference to of iron\n/instead of iron\nREJECT zinc rusts",
+     "solution_md": "**Answer: because zinc is more reactive than iron, so the zinc corrodes in place of the iron.** Zinc loses its electrons more readily than iron does. So even where a scratch exposes the iron underneath, the zinc around the scratch is oxidised first — it reacts with oxygen in preference to the iron — and the iron itself stays intact. This is sacrificial protection: the more reactive metal is used up instead of the iron.",
      "mark_points": [
       {
        "id": "2023-06-5-b-iii-MP1",
@@ -954,6 +1488,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 zinc is more reactive than iron\nM2 (therefore) is oxidised / reacts with oxygen / ALLOW corrodes instead\nloses electrons more readily / in preference to of iron\n/instead of iron\nREJECT zinc rusts",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:5-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -963,7 +1519,7 @@
      "problem_md": "Explain what this reaction shows about the relative reactivities of aluminium and iron.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 aluminium is more reactive than iron / ORA\nM2 because aluminium displaces iron (from iron(III)\noxide)",
+     "solution_md": "**Answer: aluminium is more reactive than iron.** In 2Al + Fe₂O₃ → Al₂O₃ + 2Fe the aluminium takes the oxygen away from the iron(III) oxide: aluminium displaces iron from its oxide and builds aluminium oxide instead. A metal can only displace a less reactive metal from its compounds, so aluminium must sit above iron in the reactivity series.",
      "mark_points": [
       {
        "id": "2023-06-5-c-i-MP1",
@@ -987,6 +1543,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 aluminium is more reactive than iron / ORA\nM2 because aluminium displaces iron (from iron(III)\noxide)",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -996,7 +1574,7 @@
      "problem_md": "Explain which substance acts as an oxidising agent in this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 iron(III) oxide (is the oxidising agent) ALLOW iron oxide / iron\nions / Fe³⁺ ions\nthroughout\nM2 iron(III) oxide donates oxygen to aluminium ALLOW (iron(III) oxide /\niron ions / Fe³⁺ ions)\ntakes electrons from\naluminium\nALLOW (iron(III) oxide /\niron ions / Fe³⁺ ions)\ncauses aluminium to be\noxidised",
+     "solution_md": "**Answer: iron(III) oxide, Fe₂O₃, is the oxidising agent.** The oxidising agent is the substance that gives oxygen to the other reactant. Here the iron(III) oxide donates its oxygen to the aluminium, turning the aluminium into aluminium oxide — the iron(III) ions effectively take electrons from the aluminium atoms. The oxide itself loses oxygen, so it is reduced while the aluminium is oxidised.",
      "mark_points": [
       {
        "id": "2023-06-5-c-ii-MP1",
@@ -1020,6 +1598,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 iron(III) oxide (is the oxidising agent) ALLOW iron oxide / iron\nions / Fe³⁺ ions\nthroughout\nM2 iron(III) oxide donates oxygen to aluminium ALLOW (iron(III) oxide /\niron ions / Fe³⁺ ions)\ntakes electrons from\naluminium\nALLOW (iron(III) oxide /\niron ions / Fe³⁺ ions)\ncauses aluminium to be\noxidised",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1049,7 +1649,7 @@
      "problem_md": "Give a reason why the gas that collects in the gas syringe is not pure oxygen.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "the gas also contains air (displaced from the conical\nflask)",
+     "solution_md": "**Answer: the collected gas also contains air.** Before the reaction starts, the conical flask, delivery tube and gas syringe are full of air. As oxygen is produced it pushes this air ahead of itself into the syringe, so the gas that collects is a mixture of displaced air and freshly made oxygen.",
      "mark_points": [
       {
        "id": "2023-06-6-a-MP1",
@@ -1068,6 +1668,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "the gas also contains air (displaced from the conical\nflask)",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:6-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1077,7 +1699,7 @@
      "problem_md": "The rate of reaction can be increased by adding a catalyst to the hydrogen peroxide solution. Describe how a catalyst increases the rate of a reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 a catalyst provides an alternative (reaction)\npathway / route\nM2 of lower activation energy",
+     "solution_md": "**Answer: a catalyst provides an alternative reaction pathway of lower activation energy.** Instead of the ordinary route, the catalyst offers a new route that needs less energy for particles to react. With a lower activation energy, a much larger proportion of collisions between particles are successful, so the hydrogen peroxide decomposes faster. The catalyst itself is not used up — its mass is unchanged at the end.",
      "mark_points": [
       {
        "id": "2023-06-6-b-MP1",
@@ -1101,6 +1723,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 a catalyst provides an alternative (reaction)\npathway / route\nM2 of lower activation energy",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:6-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1110,7 +1754,7 @@
      "problem_md": "These solids catalyse the decomposition of hydrogen peroxide solution. • lead(IV) oxide • manganese(IV) oxide Describe a method that the student could use to find out which solid is the more effective catalyst.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 add hydrogen peroxide solution (to the conical\nflask) and add one of the catalysts\nM2 record the time taken to collect a fixed volume ALLOW record the time\nof gas OR record the volume of gas collected in a when no more gas\nfixed time produced\nAND any 2 from\nM3 repeat with the same volume / same ALLOW same amount\nconcentration of hydrogen peroxide solution\nM4 (repeat at) same temperature\nM5 use same mass / same surface area of each ALLOW same amount\ncatalyst\nAND\nM6 the most effective catalyst produces the ALLOW the least time\ngreatest volume of gas per unit time OR takes the taken to complete the\nleast time to produce a fixed volume of oxygen reaction is the most\neffective catalyst",
+     "solution_md": "**Answer: time how quickly each solid produces oxygen, with every other condition kept identical.**\n- Add a fixed volume of hydrogen peroxide solution to a conical flask and add a measured mass of one of the catalysts, lead(IV) oxide.\n- Stopper the flask at once and record the time taken to collect a fixed volume of oxygen in the gas syringe (for example 20 cm³).\n- Then repeat the experiment with the same volume and the same concentration of hydrogen peroxide solution at the same temperature, using exactly the same mass — and so the same surface area — of the second catalyst, manganese(IV) oxide.\n- The more effective catalyst is the one that produces the greater volume of gas in the fixed time, or that takes the least time to produce the fixed volume of oxygen.",
      "mark_points": [
       {
        "id": "2023-06-6-c-MP1",
@@ -1129,6 +1773,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 add hydrogen peroxide solution (to the conical\nflask) and add one of the catalysts\nM2 record the time taken to collect a fixed volume ALLOW record the time\nof gas OR record the volume of gas collected in a when no more gas\nfixed time produced\nAND any 2 from\nM3 repeat with the same volume / same ALLOW same amount\nconcentration of hydrogen peroxide solution\nM4 (repeat at) same temperature\nM5 use same mass / same surface area of each ALLOW same amount\ncatalyst\nAND\nM6 the most effective catalyst produces the ALLOW the least time\ngreatest volume of gas per unit time OR takes the taken to complete the\nleast time to produce a fixed volume of oxygen reaction is the most\neffective catalyst",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:6-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1138,7 +1804,7 @@
      "problem_md": "A student investigates the decomposition of a solution of hydrogen peroxide at different temperatures. The graph shows how the total volume of oxygen collected in the syringe changes with time when the solution is at a temperature of 20 °C. 160 140 120 100 Volume of oxygen in cm³ 0 20 40 60 80 100 120 Time in seconds On the grid, draw the curve the student would obtain at a temperature of 40 °C when all other conditions are kept the same.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 steeper curve starting at the origin\nM2 same volume of oxygen produced",
+     "solution_md": "**Answer: a steeper curve through the origin, levelling off at the same final volume of oxygen (160 cm³).** At 40 °C the particles have more kinetic energy than at 20 °C, so collisions are more frequent and more successful and the oxygen is collected faster — the curve climbs more steeply at the start. The quantity of hydrogen peroxide is unchanged, so the reaction still makes the same total amount of oxygen: the curve flattens out at the same final volume, 160 cm³, it simply reaches that level sooner.",
      "mark_points": [
       {
        "id": "2023-06-6-d-MP1",
@@ -1187,6 +1853,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 steeper curve starting at the origin\nM2 same volume of oxygen produced",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:6-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1206,7 +1894,7 @@
      "problem_md": "Explain the change in appearance that occurs in the limewater.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 limewater turns cloudy /milky ALLOW chalky / white\nprecipitate\nAND any one from:\nM2 because carbon dioxide / CO₂ is / produced ALLOW carbon dioxide /\n/one of the products CO₂ is present\nM3 which reacts with limewater forming calcium ALLOW forming an\ncarbonate insoluble product",
+     "solution_md": "**Answer: the limewater turns cloudy (milky).** Burning the liquid hydrocarbon produces carbon dioxide, CO₂, among the products of complete combustion. The carbon dioxide reacts with the dissolved calcium hydroxide in the limewater, forming insoluble calcium carbonate, CaCO₃, which hangs in the water as fine white solid — that is the cloudiness you see.",
      "mark_points": [
       {
        "id": "2023-06-7-a-MP1",
@@ -1240,6 +1928,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 limewater turns cloudy /milky ALLOW chalky / white\nprecipitate\nAND any one from:\nM2 because carbon dioxide / CO₂ is / produced ALLOW carbon dioxide /\n/one of the products CO₂ is present\nM3 which reacts with limewater forming calcium ALLOW forming an\ncarbonate insoluble product",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:7-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1249,7 +1959,7 @@
      "problem_md": "Determine the molecular formula of this alkene. [for H₂O, Mr = 18] molecular formula =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 amount of water = 2.16÷18 OR 0.12 mol\nM2 number of hydrogen atoms (0.12÷0.01)×2 OR 24 ALLOW 12H₂O\nM3 formula of alkene = C₁₂H₂₄\nCorrect answer of C₁₂H₂₄\nscores 3\nC₆H₁₂ scores 2",
+     "solution_md": "**Answer: C₁₂H₂₄.** *Step 1 — moles of water:* n(H₂O) = 2.16 ÷ 18 = 0.12 mol.\n*Step 2 — hydrogen atoms per alkene molecule:* the alkene sample is 0.0100 mol, so each molecule of alkene made 0.12 ÷ 0.0100 = 12 molecules of water, which is 12 × 2 = 24 hydrogen atoms.\n*Step 3 — formula:* an alkene follows CnH2n, so 24 hydrogen atoms means 24 ÷ 2 = 12 carbon atoms. The molecular formula is C₁₂H₂₄.",
      "mark_points": [
       {
        "id": "2023-06-7-b-i-MP1",
@@ -1278,6 +1988,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 amount of water = 2.16÷18 OR 0.12 mol\nM2 number of hydrogen atoms (0.12÷0.01)×2 OR 24 ALLOW 12H₂O\nM3 formula of alkene = C₁₂H₂₄\nCorrect answer of C₁₂H₂₄\nscores 3\nC₆H₁₂ scores 2",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:7-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1287,7 +2019,7 @@
      "problem_md": "Give a reason why the mass of pure water that collects in the U-tube is less than 2.16 g.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "some steam / water vapour is lost (to the ALLOW some steam\natmosphere) /water vapour does not\ncondense\nIGNORE references to\nincomplete combustion",
+     "solution_md": "**Answer: some of the steam escapes without condensing.** Not every molecule of water vapour is caught: some steam passes straight along the apparatus and is lost to the atmosphere before the ice-cold U-tube can condense it. The U-tube therefore weighs out less water than the combustion actually produced.",
      "mark_points": [
       {
        "id": "2023-06-7-b-ii-MP1",
@@ -1306,6 +2038,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "some steam / water vapour is lost (to the ALLOW some steam\natmosphere) /water vapour does not\ncondense\nIGNORE references to\nincomplete combustion",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:7-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1315,7 +2069,7 @@
      "problem_md": "Give a physical test to show that the water that collects in the U-tube is pure.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 heat (the water) / measure the boiling point ALLOW find the freezing\npoint /melting point\nREJECT evaporate\nM2 (if it) boils at 100 oC (it is pure water) / boiling ALLOW freezes/ melts at\npoint is 100 °C 0 oC",
+     "solution_md": "**Answer: heat the water and measure its boiling point.** Boil a small sample with a thermometer in it: if it boils at exactly 100 °C, the water is pure. Impure water boils above 100 °C and over a range of temperatures. The matching physical test is to find the freezing point — pure water freezes at 0 °C.",
      "mark_points": [
       {
        "id": "2023-06-7-b-iii-MP1",
@@ -1339,6 +2093,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 heat (the water) / measure the boiling point ALLOW find the freezing\npoint /melting point\nREJECT evaporate\nM2 (if it) boils at 100 oC (it is pure water) / boiling ALLOW freezes/ melts at\npoint is 100 °C 0 oC",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:7-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1348,7 +2124,7 @@
      "problem_md": "The teacher burns 30.0 g of heptane. This is the equation for the complete combustion of heptane. C₇H₁₆ + 11O₂ → 7CO₂ + 8H₂O Calculate the minimum mass of oxygen needed for the complete combustion of 30.0 g of heptane. [for C₇H₁₆ , Mr = 100 for O₂ , Mr = 32] minimum mass of oxygen = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (moles of heptane) = 30 ÷ 100 OR 0.3(0) Answer of 106 g OR 105.6\ng scores 3\nM2 (moles of oxygen) = 0.3(0) × 11 OR 3.3 ALLOW M1 × 11\nM3 (mass of oxygen) = (3.3 × 32) = 106 (g) ALLOW ecf from M2\nALLOW 2 or more\nOR significant figures for M3\nM1 11 x 32 OR 352 (g) of oxygen\nM2 so mass of oxygen = 352 x 30 ÷ 100\nM3 106 (g)\nAnswer of 9.6 (g) scores 2",
+     "solution_md": "**Answer: approximately 106 g of oxygen.** *Step 1 — moles of heptane:* n(C₇H₁₆) = 30.0 ÷ 100 = 0.3 mol.\n*Step 2 — moles of oxygen:* the equation C₇H₁₆ + 11O₂ → 7CO₂ + 8H₂O shows that each mole of heptane needs 11 moles of oxygen, so n(O₂) = 0.3 × 11 = 3.3 mol.\n*Step 3 — mass of oxygen:* mass = 3.3 × 32 = 105.6 g, which is 106 g to two significant figures.",
      "mark_points": [
       {
        "id": "2023-06-7-c-MP1",
@@ -1367,6 +2143,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (moles of heptane) = 30 ÷ 100 OR 0.3(0) Answer of 106 g OR 105.6\ng scores 3\nM2 (moles of oxygen) = 0.3(0) × 11 OR 3.3 ALLOW M1 × 11\nM3 (mass of oxygen) = (3.3 × 32) = 106 (g) ALLOW ecf from M2\nALLOW 2 or more\nOR significant figures for M3\nM1 11 x 32 OR 352 (g) of oxygen\nM2 so mass of oxygen = 352 x 30 ÷ 100\nM3 106 (g)\nAnswer of 9.6 (g) scores 2",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:7-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1390,7 +2188,7 @@
      "problem_md": "Explain why graphite conducts electricity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 graphite has delocalised electrons IGNORE sea of electrons\n/free electrons\nM2 that are able to flow throughout the structure ACCEPT are able to\nmove / are mobile\nIGNORE references to\ncarrying charge/\ncurrent\nM2 dep on mention of\nelectrons\nAny mention of ions in\ngraphite scores 0 out of\n2",
+     "solution_md": "**Answer: graphite has delocalised electrons that are free to flow.** Each carbon atom in graphite is bonded to only three neighbours, so one outer electron per atom is not used up in a bond. These delocalised electrons can move — flow — throughout the whole structure, and moving charged particles are an electric current. That is why graphite conducts electricity, unlike diamond, where every outer electron is locked into a covalent bond.",
      "mark_points": [
       {
        "id": "2023-06-8-a-MP1",
@@ -1429,6 +2227,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 graphite has delocalised electrons IGNORE sea of electrons\n/free electrons\nM2 that are able to flow throughout the structure ACCEPT are able to\nmove / are mobile\nIGNORE references to\ncarrying charge/\ncurrent\nM2 dep on mention of\nelectrons\nAny mention of ions in\ngraphite scores 0 out of\n2",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:8-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1438,7 +2258,7 @@
      "problem_md": "Explain why diamond is hard but graphite is soft.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (diamond is hard because) it has a 3D ALLOW 3D/ rigid/\nlattice/rigid lattice /tetrahedral lattice /every tetrahedral structure\ncarbon is bonded to four other carbons\nREJECT mention of\nintermolecular forces in\ndiamond\nM2 (graphite is soft because) the layers can slide IGNORE mention of\nover one another intermolecular forces\nbetween layers in\ngraphite",
+     "solution_md": "**Answer: diamond is hard because of its rigid 3D lattice; graphite is soft because its layers can slide.** In diamond every carbon atom is bonded to four other carbons in a giant tetrahedral lattice that extends in every direction, so scratching or cutting it means breaking many strong covalent bonds at once — diamond is extremely hard. In graphite the atoms sit in flat layers. The atoms within each layer are held by strong covalent bonds, but the layers themselves can slide over one another easily, so graphite is soft and slippery — it is even used as a lubricant.",
      "mark_points": [
       {
        "id": "2023-06-8-b-MP1",
@@ -1462,6 +2282,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (diamond is hard because) it has a 3D ALLOW 3D/ rigid/\nlattice/rigid lattice /tetrahedral lattice /every tetrahedral structure\ncarbon is bonded to four other carbons\nREJECT mention of\nintermolecular forces in\ndiamond\nM2 (graphite is soft because) the layers can slide IGNORE mention of\nover one another intermolecular forces\nbetween layers in\ngraphite",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:8-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1471,7 +2313,7 @@
      "problem_md": "Doctors use C₆₀ fullerene to deliver medicines to certain parts of the body, so that the medicine does not damage other parts of the body. Suggest why C₆₀ fullerene is suitable for this purpose.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any one from: ALLOW any acceptable\nanswer\n(the C₆₀ molecule/it) will not react ALLOW it is inert\nwith the blood/medicine /unreactive\n(the C₆₀ molecule/it) is non-toxic\nthe medicine can fit inside (the C₆₀\nmolecule)",
+     "solution_md": "**Answer: the hollow C₆₀ cage carries the medicine inside it and will not react with the body.** The cage-shaped fullerene molecule is hollow, so the medicine can fit inside and travel sealed away from the blood until it reaches the part of the body where it is needed, so healthy tissue is never exposed to the drug on the way. An extra benefit is that C₆₀ fullerene is unreactive (inert) and non-toxic, so it will not react with the blood or with the medicine while it travels through the body.",
      "mark_points": [
       {
        "id": "2023-06-8-c-MP1",
@@ -1490,6 +2332,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any one from: ALLOW any acceptable\nanswer\n(the C₆₀ molecule/it) will not react ALLOW it is inert\nwith the blood/medicine /unreactive\n(the C₆₀ molecule/it) is non-toxic\nthe medicine can fit inside (the C₆₀\nmolecule)",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:8-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1509,7 +2373,7 @@
      "problem_md": "Give the formula of each ion in calcium nitrate. calcium ion nitrate ion",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 Ca²⁺ Max 1 for use of incorrect\nsubscripts, case\nM2 NO₃⁻",
+     "solution_md": "**Answer: calcium ion Ca²⁺; nitrate ion NO₃⁻.** Calcium is a Group 2 metal and loses its two outer electrons to give the Ca²⁺ cation. The nitrate group stays together as one negative ion, NO₃⁻. Two nitrate ions (each 1−) balance one 2+ calcium ion, which is why the formula is Ca(NO₃)₂.",
      "mark_points": [
       {
        "id": "2023-06-9-a-i-MP1",
@@ -1533,6 +2397,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 Ca²⁺ Max 1 for use of incorrect\nsubscripts, case\nM2 NO₃⁻",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:9-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1542,7 +2428,7 @@
      "problem_md": "Explain why calcium nitrate has a high melting point. Refer to structure and bonding in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (calcium nitrate) has a giant ionic structure\n/lattice\nM2 strong electrostatic forces / attraction ALLOW strong ionic bonds\nM3 between oppositely charged ions /negative and No M2 or M3 if reference\npositive ions / anions and cations to sharing of electrons or\nintermolecular forces\nM4 which take a lot of energy to overcome (the IGNORE more\nforces) / break the bonds energy /heat",
+     "solution_md": "**Answer: calcium nitrate has a giant ionic lattice with strong electrostatic forces between oppositely charged ions, which take a lot of energy to overcome.** The Ca²⁺ and NO₃⁻ ions build a giant lattice in which every positively charged ion attracts all the negatively charged ions packed around it. These electrostatic attractions act in every direction throughout the crystal and are very strong, so a large amount of energy is needed to overcome the forces and break the lattice apart. That is why calcium nitrate melts only at a high temperature.",
      "mark_points": [
       {
        "id": "2023-06-9-a-ii-MP1",
@@ -1576,6 +2462,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (calcium nitrate) has a giant ionic structure\n/lattice\nM2 strong electrostatic forces / attraction ALLOW strong ionic bonds\nM3 between oppositely charged ions /negative and No M2 or M3 if reference\npositive ions / anions and cations to sharing of electrons or\nintermolecular forces\nM4 which take a lot of energy to overcome (the IGNORE more\nforces) / break the bonds energy /heat",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:9-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1585,7 +2493,7 @@
      "problem_md": "Calcium nitrate decomposes when heated. Complete the chemical equation for the decomposition of calcium nitrate Ca(NO₃)₂ → CaO + NO₂ + O₂",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2Ca(NO₃)₂ → 2CaO + 4NO₂ + O₂ ALLOW fractions and\nmultiples",
+     "solution_md": "**Answer: 2Ca(NO₃)₂ → 2CaO + 4NO₂ + O₂.** Two calcium atoms on the left call for 2CaO; the same two formula units hold four nitrate groups, so 4NO₂ accounts for all the nitrogen; a single O₂ then balances the oxygen that is left over.",
      "mark_points": [
       {
        "id": "2023-06-9-a-iii-MP1",
@@ -1604,6 +2512,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2Ca(NO₃)₂ → 2CaO + 4NO₂ + O₂ ALLOW fractions and\nmultiples",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:9-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1613,7 +2543,7 @@
      "problem_md": "A student has four unlabelled beakers, each containing a colourless solution of a different salt. These are the four salt solutions. • calcium bromide • calcium chloride • sodium chloride • sodium sulfate Describe a series of tests to identify each solution. Do not refer to safety precautions in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any 2 from M1, M2 and M3\nflame test\nM1 do a flame test ALLOW description of\nflame test\nM2 sodium chloride and sodium sulfate give a ALLOW sodium (ions)\nyellow flame\nM3 calcium chloride and calcium bromide give an ALLOW orange/brick-red\norange-red flame\nALLOW calcium (ions)\nAny 4 from M4 to M8\nhalide ion test REJECT any extra\nincorrect reagent for M4\nM4 add acidified silver nitrate / add nitric acid and REJECT hydrochloric or\nsilver nitrate sulfuric acid for M4\nM5 calcium bromide / bromide ions\ngives a cream precipitate\nM6 calcium chloride / sodium chloride /chloride M5 and M6 dep on silver\nions give a white precipitate nitrate in M4\nsulfate ion test REJECT any extra\nincorrect reagent for M7\nM7 add acidified barium chloride / barium nitrate ALLOW any named acid\nexcept sulfuric acid\nM8 sodium sulfate / sulfate ions gives a white M8 dep on barium\nprecipitate chloride / barium nitrate\nin M7",
+     "solution_md": "**Answer: use a flame test first, then a halide test, then a sulfate test.**\n*Step 1 — flame test:* dip a clean wire loop into each solution and hold it in the hottest part of a Bunsen flame. Sodium chloride and sodium sulfate both colour the flame yellow (sodium ions), while calcium chloride and calcium bromide give an orange-red, brick-red flame (calcium ions). The four solutions are now sorted into two sodium salts and two calcium salts.\n*Step 2 — halide test:* on fresh samples, add a few drops of dilute nitric acid followed by silver nitrate solution. Chloride ions give a white precipitate, so this identifies calcium chloride and sodium chloride; bromide ions give a cream precipitate, so the cream result is calcium bromide. The yellow-flame solution that gives the white precipitate is sodium chloride.\n*Step 3 — sulfate test:* the remaining solution is sodium sulfate — confirm it by adding dilute hydrochloric acid followed by barium chloride solution. Sulfate ions give a white precipitate of barium sulfate.",
      "mark_points": [
       {
        "id": "2023-06-9-b-MP1",
@@ -1633,6 +2563,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any 2 from M1, M2 and M3\nflame test\nM1 do a flame test ALLOW description of\nflame test\nM2 sodium chloride and sodium sulfate give a ALLOW sodium (ions)\nyellow flame\nM3 calcium chloride and calcium bromide give an ALLOW orange/brick-red\norange-red flame\nALLOW calcium (ions)\nAny 4 from M4 to M8\nhalide ion test REJECT any extra\nincorrect reagent for M4\nM4 add acidified silver nitrate / add nitric acid and REJECT hydrochloric or\nsilver nitrate sulfuric acid for M4\nM5 calcium bromide / bromide ions\ngives a cream precipitate\nM6 calcium chloride / sodium chloride /chloride M5 and M6 dep on silver\nions give a white precipitate nitrate in M4\nsulfate ion test REJECT any extra\nincorrect reagent for M7\nM7 add acidified barium chloride / barium nitrate ALLOW any named acid\nexcept sulfuric acid\nM8 sodium sulfate / sulfate ions gives a white M8 dep on barium\nprecipitate chloride / barium nitrate\nin M7",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:9-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1656,7 +2608,7 @@
      "problem_md": "The structural formula of propene is CH3CH CH₂ Complete the dot-and-cross diagram for a molecule of propene. H H H H C C C H H",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 four electrons between carbon 2 and carbon 3 ACCEPT any combination\nand two electrons between carbon 1 and carbon 2 of dots and crosses\nM2 two electrons between each carbon and Max 1 if any extra non-\nhydrogen bonding electrons added",
+     "solution_md": "**Answer: put four electrons between carbon 2 and carbon 3 (the C=C double bond), and two shared electrons in every other bond.** Propene, CH₃CH=CH₂, holds its double bond between the middle carbon and the end carbon: draw two dots and two crosses between carbon 2 and carbon 3, and just two shared electrons between carbon 1 and carbon 2. Each carbon–hydrogen bond then takes two electrons, one from each atom, until every hydrogen has its single pair and every carbon has four pairs in total.",
      "mark_points": [
       {
        "id": "2023-06-10-a-i-MP1",
@@ -1693,6 +2645,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 four electrons between carbon 2 and carbon 3 ACCEPT any combination\nand two electrons between carbon 1 and carbon 2 of dots and crosses\nM2 two electrons between each carbon and Max 1 if any extra non-\nhydrogen bonding electrons added",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:10-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1702,7 +2676,7 @@
      "problem_md": "Describe the forces of attraction that hold the atoms together in a molecule of propene.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 shared pair(s) of electrons\nM2 attracted to (two) nuclei REJECT nucleus. Must\nbe plural for M2\nOR\nM1 (two) nuclei REJECT nucleus. Must\nbe plural for M1\nM2 attracted to shared pair(s) of electrons",
+     "solution_md": "**Answer: covalent bonds — shared pairs of electrons attracted to both nuclei.** Within a propene molecule neighbouring atoms share one or more pairs of electrons. The attraction that holds the atoms together is the electrostatic pull between each shared pair of electrons and the two nuclei it sits between: both positive nuclei tug on the same negative shared pair, which is what locks the atoms into the molecule.",
      "mark_points": [
       {
        "id": "2023-06-10-a-ii-MP1",
@@ -1721,6 +2695,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 shared pair(s) of electrons\nM2 attracted to (two) nuclei REJECT nucleus. Must\nbe plural for M2\nOR\nM1 (two) nuclei REJECT nucleus. Must\nbe plural for M1\nM2 attracted to shared pair(s) of electrons",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:10-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1730,7 +2726,7 @@
      "problem_md": "The alkane pentadecane has the formula C₁₅H₃₂ Describe how propene can be produced from pentadecane.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two from:\nM1 cracking ALLOW a correct cracking\nequation including\npropene\nM2 heat to / at a temperature of 600-700°C\nM3 with a catalyst of silica/alumina ALLOW aluminosilicates /\naluminium oxide / silicon\noxide/Al₂O₃/SiO₂\n/zeolites",
+     "solution_md": "**Answer: crack pentadecane by heating its vapour to 600–700 °C over a silica/alumina catalyst.** Pass the C₁₅H₃₂ vapour over the hot catalyst (aluminium oxide, Al₂O₃, or silicon oxide, SiO₂): the long chain splits into shorter molecules, and propene is one of the products — for example C₁₅H₃₂ → C₁₂H₂₆ + C₃H₆. This splitting of a long alkane into shorter, useful molecules is called cracking.",
      "mark_points": [
       {
        "id": "2023-06-10-b-MP1",
@@ -1749,6 +2745,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two from:\nM1 cracking ALLOW a correct cracking\nequation including\npropene\nM2 heat to / at a temperature of 600-700°C\nM3 with a catalyst of silica/alumina ALLOW aluminosilicates /\naluminium oxide / silicon\noxide/Al₂O₃/SiO₂\n/zeolites",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:10-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1758,7 +2776,7 @@
      "problem_md": "Complete the equation for the formation of poly(propene).",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1\nH H ALLOW correct repeat\nI I unit with or without\n−C − C− extension bonds\nI I\nH CH₃\nM2 extension bonds, brackets and n to the right M2 dep on M1",
+     "solution_md": "**Answer: draw the repeat unit as the C–C backbone with H above and H below, and the CH₃ group on one carbon, then finish with brackets, extension bonds and n.** Propene adds on at its double bond: the C=C opens into a single bond, so each repeat unit keeps two carbons joined by a single bond, two H atoms attached, and the CH₃ side group carried over onto one carbon. Write the unit with its continuation (extension) bonds sticking out left and right, wrap it in square brackets, and put the subscript n at the right-hand bracket.",
      "mark_points": [
       {
        "id": "2023-06-10-c-i-MP1",
@@ -1792,6 +2810,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1\nH H ALLOW correct repeat\nI I unit with or without\n−C − C− extension bonds\nI I\nH CH₃\nM2 extension bonds, brackets and n to the right M2 dep on M1",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:10-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1801,7 +2841,7 @@
      "problem_md": "Explain why the disposal of poly(propene) in landfill sites is a problem.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (poly(propene)) remains for a long time (in ALLOW takes up a lot of\nlandfill) space\nM2 because it is inert/unreactive/non- ALLOW does not\nbiodegradable decompose",
+     "solution_md": "**Answer: poly(propene) is inert, so it stays in the landfill for a very long time.** The polymer's C–C backbone is unreactive and non-biodegradable: microorganisms cannot decompose it, so it does not rot away like natural materials. Discarded poly(propene) therefore remains in landfill sites for years, taking up space that could be reused.",
      "mark_points": [
       {
        "id": "2023-06-10-c-ii-MP1",
@@ -1825,6 +2865,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (poly(propene)) remains for a long time (in ALLOW takes up a lot of\nlandfill) space\nM2 because it is inert/unreactive/non- ALLOW does not\nbiodegradable decompose",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:10-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1834,7 +2896,7 @@
      "problem_md": "Compound X contains these percentages by mass. • carbon 60% • hydrogen 13.3% • oxygen 26.7% Compound X has an Mr of 60 Determine the molecular formula of compound X. molecular formula =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 C₃H₈O scores 3\nM2\nOR 3:8:1\nM3 (36 + 8 + 16 = 60 / 60 ÷ 60 = 1 so molecular atoms can be in any\nformula is) C₃H₈O order\nno marks for upside\ndown calculation or use\nof atomic numbers\nACCEPT alternative\nmethods",
+     "solution_md": "**Answer: C₃H₈O.** *Step 1 — mole ratio:* convert each percentage by mass into moles by dividing by the relative atomic mass of that element (carbon 60%, hydrogen 13.3%, oxygen 26.7%); the amounts come out in the simplest ratio of atoms 3 : 8 : 1.\n*Step 2 — empirical formula:* C₃H₈O.\n*Step 3 — check against the Mr:* the empirical formula mass is 36 + 8 + 16 = 60, and 60 ÷ 60 = 1, so the molecular formula needs no multiplying up — compound X is C₃H₈O. As a check on the calculation, the percentages also add to 100: 60 + 13.3 + 26.7 = 100.",
      "mark_points": [
       {
        "id": "2023-06-10-d-i-MP1",
@@ -1853,6 +2915,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 C₃H₈O scores 3\nM2\nOR 3:8:1\nM3 (36 + 8 + 16 = 60 / 60 ÷ 60 = 1 so molecular atoms can be in any\nformula is) C₃H₈O order\nno marks for upside\ndown calculation or use\nof atomic numbers\nACCEPT alternative\nmethods",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:10-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1862,7 +2946,7 @@
      "problem_md": "Propene and compound X both have simple molecular structures. Explain why compound X has a higher boiling point than propene.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 intermolecular forces in compound X are\nstronger\nAND any one from\nM2 so require more energy to overcome M2, M3, and M4 dep on\nM1\nM3 because the Mr / the surface area of the\nmolecule is higher\nM4 because the molecule has more electrons",
+     "solution_md": "**Answer: compound X has stronger intermolecular forces than propene.** Both substances are simple molecular, so their molecules are held to each other only by intermolecular forces. A molecule of X is larger than a molecule of propene (its Mr is 60) and carries more electrons, so the intermolecular forces between X molecules are stronger and more energy is needed to overcome them. That is why compound X boils at a higher temperature than propene.",
      "mark_points": [
       {
        "id": "2023-06-10-d-ii-MP1",
@@ -1881,6 +2965,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 intermolecular forces in compound X are\nstronger\nAND any one from\nM2 so require more energy to overcome M2, M3, and M4 dep on\nM1\nM3 because the Mr / the surface area of the\nmolecule is higher\nM4 because the molecule has more electrons",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:10-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1907,7 +3013,7 @@
      "problem_md": "Plot the student’s results on the grid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "all 9 points plotted ± half a square",
+     "solution_md": "**Answer: plot all 9 points from the results table, each sitting within half a small square of its correct position.**\nPut the mass of sodium hydrogencarbonate added (0 to 8 g) on the horizontal axis and the temperature (15 to 21 °C) on the vertical axis, then mark each reading as a small, sharp cross: (0, 20.8), (1, 19.4), (2, 18.1), (3, 18.0), (4, 16.4), (5, 15.8), (6, 15.3), (7, 15.3) and (8, 15.3). Check every cross against the table as you go — a mis-plotted point distorts both the anomalous-result spot and the curve you draw next.",
      "mark_points": [
       {
        "id": "2023-06-11-a-i-MP1",
@@ -1939,6 +3045,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "all 9 points plotted ± half a square",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:11-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1948,7 +3076,7 @@
      "problem_md": "Draw a circle around the anomalous result.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "circle around point at 3 g ALLOW 18 or 3 circled in\nthe table",
+     "solution_md": "**Answer: circle the point plotted at 3 g, the reading of 18.0 °C.**\nAt 3 g the temperature should continue the steady fall from 18.1 °C towards 16.4 °C, but the recorded 18.0 °C sits well above that pattern — it breaks the smooth trend of the other points, so it is the anomalous result. Circling the 18.0 or the 3 in the results table itself points out the same reading and is just as good.",
      "mark_points": [
       {
        "id": "2023-06-11-a-ii-MP1",
@@ -1965,6 +3093,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "circle around point at 3 g ALLOW 18 or 3 circled in\nthe table",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:11-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1974,7 +3124,7 @@
      "problem_md": "Draw a curve of best fit. Temperature in °C 0 1 2 3 4 5 6 7 8 Mass of sodium hydrogencarbonate in g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "points joined by curved line of best fit",
+     "solution_md": "**Answer: join the points with a single smooth curve of best fit.**\nThe results follow a curved pattern: the temperature falls steeply over the first few portions and then levels off at 15.3 °C, so a curved line — not a straight line — is the correct fit. Draw one thin, smooth curve that passes through or between the points, skipping the anomalous point at 3 g rather than forcing the line through it.",
      "mark_points": [
       {
        "id": "2023-06-11-a-iii-MP1",
@@ -1990,6 +3140,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "points joined by curved line of best fit",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:11-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1999,7 +3171,7 @@
      "problem_md": "Explain why using a polystyrene cup makes the results more accurate.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 polystyrene / it is a good insulator ALLOW poor conductor\n(of heat)\nM2 polystyrene / it reduces heat (energy) / thermal ALLOW polystyrene /it\nenergy gain / transfer from surroundings OWTTE does not absorb heat\n/stops heat entering (the\ncup)\nREJECT heat loss (to\nsurroundings)",
+     "solution_md": "**Answer: polystyrene is a good insulator, so the cup reduces the thermal energy transferred between the solution and the surroundings, giving more accurate results.**\nPolystyrene is a poor conductor of heat, so very little heat passes through the walls of the cup. Because this reaction takes heat in, the danger here is energy gain: heat flowing inwards from the warmer room into the solution. Insulating the mixture reduces that thermal energy transfer, so the temperature readings reflect the reaction alone and the results are more accurate.",
      "mark_points": [
       {
        "id": "2023-06-11-b-i-MP1",
@@ -2023,6 +3195,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 polystyrene / it is a good insulator ALLOW poor conductor\n(of heat)\nM2 polystyrene / it reduces heat (energy) / thermal ALLOW polystyrene /it\nenergy gain / transfer from surroundings OWTTE does not absorb heat\n/stops heat entering (the\ncup)\nREJECT heat loss (to\nsurroundings)",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:11-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2032,7 +3226,7 @@
      "problem_md": "Suggest a mistake the student might have made to cause the anomalous result.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "the student forgot to stir the mixture ALLOW took the\ntemperature reading too\nsoon\nREJECT the student\nadded too little or forgot\nto add the solid",
+     "solution_md": "**Answer: the student most likely forgot to stir the mixture after adding that portion of solid.**\nWithout stirring, the sodium hydrogencarbonate would not have mixed and reacted fully by the time the reading was taken, so the temperature sits higher than it should — exactly what the 18.0 °C reading at 3 g does. Taking the temperature reading too soon has the same effect. What does not explain it is adding too little or too much solid: every portion was measured as 1 g, and a wrong mass would show up as a wrong trend, not one odd point.",
      "mark_points": [
       {
        "id": "2023-06-11-b-ii-MP1",
@@ -2049,6 +3243,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "the student forgot to stir the mixture ALLOW took the\ntemperature reading too\nsoon\nREJECT the student\nadded too little or forgot\nto add the solid",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:11-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2058,7 +3274,7 @@
      "problem_md": "State how the results show the reaction is complete.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(the last three) results / temperatures are the same",
+     "solution_md": "**Answer: the last three readings are identical — 15.3 °C at 6 g, at 7 g and at 8 g — so adding more solid no longer changes the results.**\nIf the reaction were still running, each further 1 g portion would take in more heat and the temperature would keep falling. Because the temperature is exactly the same for three successive portions, there is no more reaction happening: all of the ethanoic acid has been used up, so the reaction is complete.",
      "mark_points": [
       {
        "id": "2023-06-11-b-iii-MP1",
@@ -2077,6 +3293,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(the last three) results / temperatures are the same",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:11-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2086,7 +3324,7 @@
      "problem_md": "State how the results show that the reaction is endothermic.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "because the temperature decreases ALLOW because heat /\nthermal energy is taken\nin",
+     "solution_md": "**Answer: the temperature of the mixture decreases, so the reaction must be taking heat in — it is endothermic.**\nEvery portion of solid lowers the reading, from 20.8 °C at the start down to 15.3 °C. A reaction that absorbs thermal energy from the solution leaves the solution cooler, and a temperature decrease is exactly the evidence for an endothermic change — heat is taken in from the surroundings rather than given out.",
      "mark_points": [
       {
        "id": "2023-06-11-b-iv-MP1",
@@ -2105,6 +3343,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "because the temperature decreases ALLOW because heat /\nthermal energy is taken\nin",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:11-b-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2114,7 +3374,7 @@
      "problem_md": "Use the results to calculate the heat energy change, Q, in joules. [for 1.0 cm³ of ethanoic acid solution, mass = 1.0 g] [for ethanoic acid solution, c = 4.2 J / g / °C] Q = J",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (ΔT =) 20.8 − 15.3 OR 5.5 (°C) Answer of 2310 scores 2\nM2 (Q = 100 x 4.2 x 5.5 =) 2 310 (J) ALLOW ecf if incorrect\ntemperature change\nIGNORE any sign given",
+     "solution_md": "**Answer: 2310 J.**\n*Step 1 — temperature change:* ΔT = 20.8 − 15.3 = 5.5 °C.\n*Step 2 — mass of solution:* the cup held 100 cm³ of ethanoic acid solution and each 1.0 cm³ has a mass of 1.0 g, so the mass of solution is 100 g.\n*Step 3 — heat energy change:* Q = mass × c × ΔT = 100 × 4.2 × 5.5 = 2310 J.\nThe specific heat capacity of the solution, c = 4.2 J / g / °C, is the energy needed to change the temperature of 1 g by 1 °C, so multiplying by the mass and by the 5.5 °C change gives the energy transferred. The temperature fell, so this energy moved out of the solution into the reaction.",
      "mark_points": [
       {
        "id": "2023-06-11-c-MP1",
@@ -2138,6 +3398,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (ΔT =) 20.8 − 15.3 OR 5.5 (°C) Answer of 2310 scores 2\nM2 (Q = 100 x 4.2 x 5.5 =) 2 310 (J) ALLOW ecf if incorrect\ntemperature change\nIGNORE any sign given",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:11-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -2147,7 +3429,7 @@
      "problem_md": "The student repeats the experiment starting with a different volume of ethanoic acid solution. The student uses 7.0 g of sodium hydrogencarbonate to neutralise the ethanoic acid solution. The heat energy change, Q, is 3200 J. Calculate the molar enthalpy change, ΔH, in kJ / mol. Include a sign with your answer. [for sodium hydrogencarbonate, Mr = 84] ΔH = kJ / mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 moles of NaHCO₃ = 7.0 ÷ 84 OR 0.0833\nM2 3 200 ÷ 0.0833 OR 38 400 (J)\nM3 38 400 ÷ 1000 OR 38.4 (kJ/mol)\nM4 +38.4 (kJ/mol)\nOR\nM1 moles of NaHCO₃ = 7.0 ÷ 84 OR 0.0833\nM2 3 200 ÷ 1 000 OR 3.20 (kJ)\nM3 3.20 ÷ 0.0833 OR 38.4 (kJ/mol)\nM4 +38.4 (kJ/mol)\nAnswer of +38.4 scores 4\nAnswer of 38.4 scores 3\nUse of 0.08 moles gives\n+40 which scores 4\nUse of 0.083 moles gives\n+38.6 which scores 4\nALLOW any number of sig\nfigs",
+     "solution_md": "**Answer: +38.4 kJ / mol.**\n*Step 1 — moles of sodium hydrogencarbonate:* Mr = 84, so n(NaHCO₃) = 7.0 ÷ 84 = 0.0833 mol.\n*Step 2 — energy per mole:* the heat energy change was Q = 3200 J, so ΔH = 3200 ÷ 0.0833 = 38 400 J per mole.\n*Step 3 — convert and fix the sign:* 38 400 ÷ 1000 = 38.4 kJ / mol. The reaction is endothermic — the mixture cools as the solid reacts — so the molar enthalpy change carries a positive sign: ΔH = +38.4 kJ / mol.",
      "mark_points": [
       {
        "id": "2023-06-11-d-MP1",
@@ -2166,6 +3448,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 moles of NaHCO₃ = 7.0 ÷ 84 OR 0.0833\nM2 3 200 ÷ 0.0833 OR 38 400 (J)\nM3 38 400 ÷ 1000 OR 38.4 (kJ/mol)\nM4 +38.4 (kJ/mol)\nOR\nM1 moles of NaHCO₃ = 7.0 ÷ 84 OR 0.0833\nM2 3 200 ÷ 1 000 OR 3.20 (kJ)\nM3 3.20 ÷ 0.0833 OR 38.4 (kJ/mol)\nM4 +38.4 (kJ/mol)\nAnswer of +38.4 scores 4\nAnswer of 38.4 scores 3\nUse of 0.08 moles gives\n+40 which scores 4\nUse of 0.083 moles gives\n+38.6 which scores 4\nALLOW any number of sig\nfigs",
+      "source_reference": "MS of record for 2023-06/1CR (sha256 9cc282f92e1f986a… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/1CR QP (extracted part of record)",
+       "2023-06/1CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-1CR:11-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

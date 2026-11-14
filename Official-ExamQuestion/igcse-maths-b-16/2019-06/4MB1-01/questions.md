@@ -1,6 +1,6 @@
 # 4MB1/01 — 2019-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-06:4MB1/01` · qp sha256 `84be5ea015c65808…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-06:4MB1/01` · qp sha256 `84be5ea015c65808…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 ### 1(a) [1]
@@ -8,7 +8,10 @@
 Write 8693 to 2 significant figures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8700 1 B1 oe
 
@@ -19,7 +22,10 @@ Write 8693 to 2 significant figures.
 Write 0.0374 to 2 significant figures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.037 1 B1 oe
 > Total 2 marks
@@ -36,7 +42,10 @@ Find the Lowest Common Multiple (LCM) of 18, 30 and 48 Show your working clearly
 Find the Lowest Common Multiple (LCM) of 18, 30 and 48 Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 18 = 2 × 32
 > or 18 = 6 × 3 or 2 18 30 48
@@ -67,7 +76,10 @@ A pattern is made with white squares and shaded squares.
 Shade one more square to make a pattern with exactly 1 line of symmetry.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Second row
 > 1 B1 Or row four third square
@@ -80,7 +92,10 @@ Shade one more square to make a pattern with exactly 1 line of symmetry.
 Shade one more square to make a pattern with rotational symmetry of order 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Second row
 > 1 B1
@@ -99,7 +114,10 @@ Work out 2 ÷3 4 6 Show your working clearly and give your answer as a fraction 
 Work out 2 ÷3 4 6 Show your working clearly and give your answer as a fraction in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9 6 9 23
 > × or ÷ M1 Or equivalent method for dividing two fractions
@@ -121,7 +139,10 @@ Given that y = 2 x 4 − 2 x dy find dx dy ……………= dx
 Given that y = 2 x 4 − 2 x dy find dx dy = dx
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 One term differentiated correctly
 > 8x 3 + 2 A1 oe (e.g. 8x3 + 6x−3 )
@@ -139,7 +160,10 @@ A straight line passes through the points with coordinates (2, –10) and (–3,
 A straight line passes through the points with coordinates (2, –10) and (–3, 5) Calculate the gradient of the line.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 − ( −10 )
 > M1 Condone one sign error or award if gradient of 3
@@ -159,7 +183,10 @@ Expand and simplify (4x – 5)(2x + 3)
 Expand and simplify (4x – 5)(2x + 3)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 Four terms seen with at least three correct (with signs)
 > 8x + 12x −10x −15 or two terms correct in a three term expression
@@ -180,7 +207,10 @@ The nth term of a sequence is given by 24 – 5n Find the sum of the 3rd term an
 The nth term of a sequence is given by 24 – 5n Find the sum of the 3rd term and the 10th term of the sequence.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Or both terms correct but not added. Terms are 9 and -
 > ( 24 − 5(3)) + ( 24 − 5(10))
@@ -199,7 +229,10 @@ Each exterior angle of a regular polygon is 9° Calculate the number of sides of
 Each exterior angle of a regular polygon is 9° Calculate the number of sides of the polygon.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360
 > or 9n = 360 or 180 ( n − 2 ) = 171n oe M1
@@ -218,7 +251,10 @@ In a sale, the price of a book is reduced by 15% The price of the book before th
 In a sale, the price of a book is reduced by 15% The price of the book before the sale was £7.60 Calculate the sale price of the book. £
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Or for working out 15% of £7.60 (=£1.14 or 114p) and
 > 7.60 × 0.85
@@ -234,7 +270,10 @@ In a sale, the price of a book is reduced by 15% The price of the book before th
 Simplify 2x2 q 3x5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6x 7 1 B1
 
@@ -245,7 +284,10 @@ Simplify 2x2 q 3x5
 Simplify (4a2b3)³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for two terms correct as part of a product. Do not ISW
 > 64a6b9 2 A1
@@ -265,7 +307,10 @@ The function f is defined for all values of x by f : x 6 x² – 2
 Write down the range of f. The function g is given by g : x 6 3 where x ≠ 3 − 4 x +4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B1 or y ≥ −2 or f ≥ −2 or set notation [-1, ∞) or
 > f ( x) ≥ − 2
@@ -278,7 +323,10 @@ Write down the range of f. The function g is given by g : x 6 3 where x ≠ 3 �
 Calculate fg(2)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12
 > 2 M1 Evidence of correct first step eg or g(2) = 1 or
@@ -299,7 +347,10 @@ Calculate fg(2)
 Find the value of 3c2 when c = –8
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 192 1 B1
 
@@ -310,7 +361,10 @@ Find the value of 3c2 when c = –8
 Factorise completely 3c2 + 6c
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 ( c + 2c ) or c ( 3c + 6 )
 > M1
@@ -328,7 +382,10 @@ Simplify fully 4 x 2 − 36
 Simplify fully 4 x 2 − 36
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( x − 3)( 3x + 1) M1 allow any one correct factorisation of numerator or
 > 4 ( x − 3)( x + 3) denominator 4 ( x 2 − 9 ) , ( 2 x + 6 )( 2 x − 6 ) ,
@@ -361,7 +418,10 @@ The diagram shows △ABC. APQR is a parallelogram where P is the midpoint of AB,
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_15_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Side/Angle Reason
 > BQ = QC Q is midpoint/bisection of BC
@@ -412,7 +472,10 @@ Calculate an estimate for the number of times the spinner will land on number 1
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_16_spinner.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 1 B1
 
@@ -423,7 +486,10 @@ Calculate an estimate for the number of times the spinner will land on number 1
 Calculate the probability that when the spinner is spun once it lands on number 6
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.05 + 0.1 + ( 2 x − 0.1) + 0.2 + 0.3 + ( 3x + 0.2 ) = 1 oe M1 Using Σ p = 1. You may award the mark if this is
 > seen in part (a) Award if they get x = 0.05 oe
@@ -451,7 +517,10 @@ Calculate the area, in cm², of △ABC cm² Here is △PQR. Q Diagram NOT accura
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_17_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1
 > ( 2 )( 6 ) sin 30 oe M1
@@ -464,7 +533,10 @@ Calculate the area, in cm², of △ABC cm² Here is △PQR. Q Diagram NOT accura
 Calculate the value, to 3 significant figures, of x. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 [(sin 90)] $12^2$ − $4^2$
 > cos x = or sin x° = or
@@ -487,7 +559,10 @@ There are 9 marbles in bag A and 11 marbles in bag B. In bag A, there are 3 red 
 There are 9 marbles in bag A and 11 marbles in bag B. In bag A, there are 3 red marbles, 2 yellow marbles and 4 green marbles. In bag B, there are 2 red marbles, 4 yellow marbles and 5 purple marbles. Ted takes at random one marble from bag A and one marble from bag B. Calculate the probability that the two marbles are not the same colour.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 2 2 4
 > M1 One of × or ×
@@ -524,7 +599,10 @@ The period, T seconds, of a simple pendulum of length L metres is given by the f
 The period, T seconds, of a simple pendulum of length L metres is given by the formula L T = 6.28 g L = 1.32 to 3 significant figures. g = 9.8 to 2 significant figures. Calculate the upper bound, to 3 significant figures, of T.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > UB of 1.32 is 1.325 B1 1.325 seen implied by correct answer
 > LB of 9.8 is 9.75 B1 9.75 seen implied by correct answer
@@ -560,7 +638,10 @@ Complete the histogram and the table.
 ![table — official paper figure (qp.pdf p.13)](assets/asset_20_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > fd = 1.6 , 0.5, 1.4, 0.6, 0.2 M1 for use of area to work out freq density. Implied by the
 > frequency of 30 – 45 being 9 or a bar drawn at the
@@ -585,7 +666,10 @@ Make x the subject of x x + 2y −5= 3 3w − 2 y Give your answer as a single f
 Make x the subject of x x + 2y −5= 3 3w − 2 y Give your answer as a single fraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x(3w − 2 y ) − 15(3w − 2 y ) = 3 ( x + 2 y ) or M1 Multiply through by ( 3w − 2 y ) and 3 – not necessarily
 > ( 3w − 2 y )( x − 15) = 3( x + 2 y ) at the same time
@@ -617,7 +701,10 @@ ABCDEF is a right triangular prism in which AB = 1.2 m BC = 2.3 m AF = 0.5 m ∠
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_22_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > M1 Award for 0.5 + 1.2 or 1.3 or correct method
@@ -646,7 +733,10 @@ Use the information to complete the Venn diagram. E H G L
 ![diagram — official paper figure (qp.pdf p.16)](assets/asset_23_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B3 for all 8 correct
 > B2 for 6 or 7 correct
@@ -662,7 +752,10 @@ Use the information to complete the Venn diagram. E H G L
 Find the number of students who study History but not Latin.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1ft Allow ft for "their 8"+ "their 6" but do not award ft
 > if one of the required areas is a blank or if in terms of x
@@ -674,7 +767,10 @@ Find the number of students who study History but not Latin.
 Find n(H′ ∩ [L ∪ G])
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1ft Allow ft for "their 17"+ "their 2"+ "their 3" but do
 > not award ft if one of the required areas is a blank
@@ -691,7 +787,10 @@ Y Diagram NOT Z accurately drawn –3a + 5b X 2a + 3b O → → The diagram show
 Find and simplify an expression, in terms of a and b, for YX . → 2 35 The point Z on YX is such that OZ = − a + b 9 9
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > YX = YO + OX or YX = OX − OY or 3a – 5b + 2a + 3b M1do not accept XY
 > 5a − 2b 2 A1 oe
@@ -703,7 +802,10 @@ Find and simplify an expression, in terms of a and b, for YX . → 2 35 The poin
 Calculate, in its simplest form, the ratio of YZ : ZX
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > YZ = OZ − OY = − a + b − ( −3a + 5b ) M1 any 1 correct method. ft their YX from part a. and their
@@ -732,7 +834,10 @@ A Diagram NOT B accurately drawn 62° C 126° O D In the diagram, A, B, C and D 
 Find the size, in degrees, of ∠BAD. Give a reason for your answer. ° ∠BAD =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 54 B1
 > B1 need bold – other reasons may be given - must be
@@ -748,7 +853,10 @@ Find the size, in degrees, of ∠BAD. Give a reason for your answer. ° ∠BAD =
 Find the size, in degrees, of ∠ODC. Give reasons for your working. ° ∠ODC =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 20 8
 > YZ = a − b and ZX = a − b
@@ -795,7 +903,10 @@ A=⎜ B=⎜ ⎝ −5 1⎟⎠ ⎝ 1 −1⎟⎠ The determinant of the matrix A2 �
 A= B= −5 1 1 −1 The determinant of the matrix A2 – AB is equal to 3k + 28 Find the value of k. k =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −11 9 ⎞
 > A2 = M1Condone one error
@@ -826,7 +937,10 @@ A 2x cm B Diagram NOT accurately drawn The diagram shows a semicircle, with diam
 ![diagram — official paper figure (qp.pdf p.20) — shared with asset_27_q_diagram_stem](assets/asset_27_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 2
 > Area of large semicircle = π x or half large semicircle = π x 2 M1
@@ -861,7 +975,10 @@ A particle P is moving along a straight line. At time t seconds, the displacemen
 Show that k = 21 Particle P comes to instantaneous rest at the point A.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 A three term expression is needed with 1 correct term
 > [v =] − 9t 2 + 12t + k or a 4 term expression with 2 terms correct
@@ -879,7 +996,10 @@ Show that k = 21 Particle P comes to instantaneous rest at the point A.
 Using k = 21, find the value of t when P is at A. t =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −9t 2 + 12t + 21 = 0 M1
 > M1 Solving their trinomial quadratic.
@@ -897,7 +1017,10 @@ Using k = 21, find the value of t when P is at A. t =
 Find, to the nearest metre, the distance OA m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1ft Substitute their positive t from part (b) into expression
 > OA = −3("7 / 3") + 6 ("7 / 3") + 21("7 / 3") + 4

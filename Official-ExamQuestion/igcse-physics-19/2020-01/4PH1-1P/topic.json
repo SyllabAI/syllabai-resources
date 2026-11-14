@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-26T21:35:57Z",
- "generator": "official_examq_extract.py v0.24.0 (ADR-039) series=2020-01 paper=1P",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2020-01 paper=1P + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:physics:4ph1:2020-01:4PH1/1P",
  "source": {
   "qp_sha256": "3ac1cfeed07669509e36628c29f10ac9cfc5b5ba244917104c9df4c452a4131d",
@@ -34,7 +34,7 @@
      "problem_md": "The passage describes some of the properties of magnets and magnetic fields. Use words from the box to complete the passage. aluminium copper hard negative north positive soft south steel Each word may be used once, more than once or not at all. The north pole of one magnet will repel the pole of another magnet. There is attraction between and magnets. Materials that are difficult to magnetise are called magnetic materials. The direction of the magnetic field lines for a magnet is from to south. Iron is a magnetic material.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "north; this order only\nsteel;\nhard;\nnorth;\nsoft;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-1-MP1",
@@ -53,7 +53,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "north; this order only\nsteel;\nhard;\nnorth;\nsoft;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -72,7 +81,7 @@
      "problem_md": "The upward force acting on the ship is called upthrust. This force is shown on the diagram. Draw another labelled arrow on the diagram to show the other vertical force acting on the ship.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "downward arrow labelled weight; ignore starting point of\narrow\nallow ‘gravitational\nforce’, ‘force due to\ngravity’\nreject ‘gravity’\ndownward arrow is equal in length to upthrust judge by eye\narrow;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-2-a-i-MP1",
@@ -105,7 +114,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "downward arrow labelled weight; ignore starting point of\narrow\nallow ‘gravitational\nforce’, ‘force due to\ngravity’\nreject ‘gravity’\ndownward arrow is equal in length to upthrust judge by eye\narrow;",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(a)(ii)",
@@ -114,7 +132,7 @@
      "problem_md": "Forces are vector quantities. State what is meant by the term vector quantity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(a quantity with) magnitude; allow size, amount\nignore quantity,\nmeasurement\nand direction;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-2-a-ii-MP1",
@@ -133,7 +151,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(a quantity with) magnitude; allow size, amount\nignore quantity,\nmeasurement\nand direction;",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(a)(iii)",
@@ -142,7 +169,7 @@
      "problem_md": "Give another example of a vector quantity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any correct vector; ignore force, any\nnamed force e.g.\nweight, upthrust etc\ne.g. velocity, displacement, acceleration,\nmomentum etc.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-2-a-iii-MP1",
@@ -161,7 +188,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any correct vector; ignore force, any\nnamed force e.g.\nweight, upthrust etc\ne.g. velocity, displacement, acceleration,\nmomentum etc.",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)(i)",
@@ -170,7 +206,7 @@
      "problem_md": "State the formula linking pressure difference, height, density and gravitational field strength (g).",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "pressure (difference) = height × density × g; allow standard symbols\nand rearrangements\ne.g. p = h × ρ × g\nallow d for density\nignore “gravity” for g",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-2-b-i-MP1",
@@ -189,7 +225,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "pressure (difference) = height × density × g; allow standard symbols\nand rearrangements\ne.g. p = h × ρ × g\nallow d for density\nignore “gravity” for g",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)(ii)",
@@ -198,7 +243,7 @@
      "problem_md": "The bottom of the ship is 15.8 m below the surface of the sea. Show that the pressure acting on the bottom of the ship is approximately 260 kPa. [density of seawater = 1030 kg/m³]",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution; allow g = 9.8, 9.81\nevaluation of pressure difference in Pa OR kPa to at -1 for POT error unless\nleast 3s.f.; due to physics error\naddition of surface pressure (100 kPa) to give reject this mark if\nanswer; inconsistent units used\nallow final answer in Pa\nor kPa\ne.g.\np = 15.8 × 1030 × 10\np = 162740 Pa OR 162.74 kPa\np = 162.74 + 100 (= 260 kPa) allow 262 740 (Pa)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-2-b-ii-MP1",
@@ -217,7 +262,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution; allow g = 9.8, 9.81\nevaluation of pressure difference in Pa OR kPa to at -1 for POT error unless\nleast 3s.f.; due to physics error\naddition of surface pressure (100 kPa) to give reject this mark if\nanswer; inconsistent units used\nallow final answer in Pa\nor kPa\ne.g.\np = 15.8 × 1030 × 10\np = 162740 Pa OR 162.74 kPa\np = 162.74 + 100 (= 260 kPa) allow 262 740 (Pa)",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)(iii)",
@@ -226,7 +280,7 @@
      "problem_md": "Explain why the bottom of the ship is deeper below the surface of the sea when the ship is fully loaded with cargo.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any two from:\nMP1. idea that {weight of ship / downwards allow ship is heavier,\nforce} is greater; ship has more mass\nMP2. larger pressure difference (when deeper in allow larger pressure\nwater); (on bottom of ship)\nMP3. larger upthrust force (needed to keep\nforces balanced);\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-2-b-iii-MP1",
@@ -245,7 +299,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any two from:\nMP1. idea that {weight of ship / downwards allow ship is heavier,\nforce} is greater; ship has more mass\nMP2. larger pressure difference (when deeper in allow larger pressure\nwater); (on bottom of ship)\nMP3. larger upthrust force (needed to keep\nforces balanced);\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -292,7 +355,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "A (current);\nB is incorrect because power is the rate of energy transferred\nC is incorrect because resistance is the ratio of voltage and current\nD is incorrect because voltage is the energy transferred per unit charge passed",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-3-a-MP1",
@@ -311,7 +374,16 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "A (current);\nB is incorrect because power is the rate of energy transferred\nC is incorrect because resistance is the ratio of voltage and current\nD is incorrect because voltage is the energy transferred per unit charge passed",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)",
@@ -341,7 +413,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "D (voltage);\nA is incorrect because current is the rate of flow of charge\nB is incorrect because power is the rate of energy transferred\nC is incorrect because resistance is the ratio of voltage and current",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-3-b-MP1",
@@ -360,7 +432,16 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "D (voltage);\nA is incorrect because current is the rate of flow of charge\nB is incorrect because power is the rate of energy transferred\nC is incorrect because resistance is the ratio of voltage and current",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(c)(i)",
@@ -369,7 +450,7 @@
      "problem_md": "On Diagram 1, draw a voltmeter to measure the voltage of resistor S.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "correct voltmeter symbol used;\nvoltmeter drawn in parallel with S; condone drawn in parallel\nwith R or the battery",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-3-c-i-MP1",
@@ -402,7 +483,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "correct voltmeter symbol used;\nvoltmeter drawn in parallel with S; condone drawn in parallel\nwith R or the battery",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(c)(ii)",
@@ -411,7 +501,7 @@
      "problem_md": "Deduce the readings on the ammeters. current measured by A₁ = A current measured by A₂ = A",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "0.20 (A); this order only\nallow 0.2 (A)\n0.60 (A); this order only\nallow 0.6 (A)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-3-c-ii-MP1",
@@ -429,7 +519,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "0.20 (A); this order only\nallow 0.2 (A)\n0.60 (A); this order only\nallow 0.6 (A)",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(c)(iii)",
@@ -438,7 +537,7 @@
      "problem_md": "Resistor R has a resistance of 11 Ω. Calculate the voltage across resistor R. voltage = V",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "voltage = current × resistance; formula should be seen or\nimplied by calculation\nallow standard symbols and\nrearrangements\nignore C, c for current\nsubstitution;\nevaluation;\ne.g.\n$V = I\\times R$\n(V =) 0.40 × 11\n(V =) 4.4 (V)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-3-c-iii-MP1",
@@ -457,7 +556,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "voltage = current × resistance; formula should be seen or\nimplied by calculation\nallow standard symbols and\nrearrangements\nignore C, c for current\nsubstitution;\nevaluation;\ne.g.\n$V = I\\times R$\n(V =) 0.40 × 11\n(V =) 4.4 (V)",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(c)(iv)",
@@ -466,7 +574,7 @@
      "problem_md": "Explain how the voltage across resistor R compares with the voltage across the battery.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that voltage across battery is the same as allow numerical value given\nvoltage across R; e.g. ‘voltage of battery =\n4.4V’\n(because) battery and R are connected in\nparallel / no other resistive components on\nloop with battery and R;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-3-c-iv-MP1",
@@ -485,7 +593,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that voltage across battery is the same as allow numerical value given\nvoltage across R; e.g. ‘voltage of battery =\n4.4V’\n(because) battery and R are connected in\nparallel / no other resistive components on\nloop with battery and R;",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(d)",
@@ -494,7 +611,7 @@
      "problem_md": "Diagram 2 shows a different circuit containing a battery, an ammeter and a thermistor. A Diagram 2 Explain how the thermistor can be used to vary the current in this circuit.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that resistance (of thermistor) changes; allow even if relationship is\nthe wrong way round\nwhen temperature increases, resistance ORA\ndecreases;\n(therefore) current increases when ORA\ntemperature increases;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-3-d-MP1",
@@ -525,7 +642,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that resistance (of thermistor) changes; allow even if relationship is\nthe wrong way round\nwhen temperature increases, resistance ORA\ndecreases;\n(therefore) current increases when ORA\ntemperature increases;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -548,7 +674,7 @@
      "problem_md": "State the formula linking weight, mass and gravitational field strength (g).",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "weight = mass × gravitational field strength; allow rearrangements and\nstandard symbols e.g. W =\nm×g\nignore ‘gravity’ for g",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-4-a-i-MP1",
@@ -567,7 +693,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "weight = mass × gravitational field strength; allow rearrangements and\nstandard symbols e.g. W =\nm×g\nignore ‘gravity’ for g",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(a)(ii)",
@@ -576,7 +711,7 @@
      "problem_md": "Calculate the mass of the student. mass = kg",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution or rearrangement;\nevaluation;\ne.g.\n520 = mass × 10 OR mass = W / g allow g = 9.8, 9.81\n(mass =) 52 (kg) allow 53.1, 53.0, 53",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-4-a-ii-MP1",
@@ -594,7 +729,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution or rearrangement;\nevaluation;\ne.g.\n520 = mass × 10 OR mass = W / g allow g = 9.8, 9.81\n(mass =) 52 (kg) allow 53.1, 53.0, 53",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)(i)",
@@ -603,7 +747,7 @@
      "problem_md": "The squares on the paper have a side length of 2 cm. Estimate the area of the student’s foot in contact with the ground. area = cm²",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "evidence of counting squares to find area; allow attempt to find\narea by splitting into\nrectangles / triangles\nnumber of squares in range 37-42;\nevaluation of area of one square; allow if 2 × 2 seen in\nworking\nevaluation of total area; allow ecf from incorrect\nnumber of squares\ne.g.\ndots seen in each square in diagram\nnumber of squares = 39\narea of one square = (2 × 2) = 4 cm²\ntotal area = (4 × 39) = 156 cm² allow 148-168",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-4-b-i-MP1",
@@ -622,7 +766,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "evidence of counting squares to find area; allow attempt to find\narea by splitting into\nrectangles / triangles\nnumber of squares in range 37-42;\nevaluation of area of one square; allow if 2 × 2 seen in\nworking\nevaluation of total area; allow ecf from incorrect\nnumber of squares\ne.g.\ndots seen in each square in diagram\nnumber of squares = 39\narea of one square = (2 × 2) = 4 cm²\ntotal area = (4 × 39) = 156 cm² allow 148-168",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)(ii)",
@@ -631,7 +784,7 @@
      "problem_md": "State the formula linking pressure, force and area.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "pressure = force / area; allow standard symbols\nand rearrangements e.g.\n$p = F/A$",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-4-b-ii-MP1",
@@ -650,7 +803,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "pressure = force / area; allow standard symbols\nand rearrangements e.g.\n$p = F/A$",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)(iii)",
@@ -659,7 +821,7 @@
      "problem_md": "The weight of the student is 520 N. Calculate the pressure the student exerts on the ground when she is standing on both feet. Give the unit. pressure = unit",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "dimensionally correct substitution; allow ecf from (b)(i)\nevidence of doubling area or halving pressure to\naccount for both feet;\nevaluation with matching unit; allow N/cm2, N/m² or Pa\nif no marks awarded for\ncalculation allow 1 mark\nif valid unit for pressure\ngiven\ne.g.\n(pressure =) 520 / 156\narea = 156 × 2 OR pressure = 3.2 ÷ 2\n(pressure =) 1.7 N/cm² allow 1.5-1.8 N/cm²\nallow 15 000-18 000 N/m²",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-4-b-iii-MP1",
@@ -678,7 +840,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "dimensionally correct substitution; allow ecf from (b)(i)\nevidence of doubling area or halving pressure to\naccount for both feet;\nevaluation with matching unit; allow N/cm2, N/m² or Pa\nif no marks awarded for\ncalculation allow 1 mark\nif valid unit for pressure\ngiven\ne.g.\n(pressure =) 520 / 156\narea = 156 × 2 OR pressure = 3.2 ÷ 2\n(pressure =) 1.7 N/cm² allow 1.5-1.8 N/cm²\nallow 15 000-18 000 N/m²",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -704,7 +875,7 @@
      "problem_md": "Give the letters of the sections where the bus is stationary.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "B, D, F; all required for the mark\nreject if additional\nsections listed",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-5-a-i-MP1",
@@ -723,7 +894,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "B, D, F; all required for the mark\nreject if additional\nsections listed",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(a)(ii)",
@@ -732,7 +912,7 @@
      "problem_md": "Calculate the speed of the bus during section C of the journey. Give your answer in m / s. speed = m / s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "use of speed = distance / time; seen anywhere\nallow symbols\nallow attempt to find\ngradient of line\ncorrectly read time or distance from graph;\nconversion from minutes to seconds or km to m;\ncorrect evaluation;\ne.g.\nv=s/t allow s = d / t\ndistance = 2.6 km or time = 2 minutes\ndistance = 2600 m or time = 120 s\n(v =) 22 (m/s) allow 21.7, 21.6… (m/s)\n0.0216…, 1300 = 3 marks\n1.3 = 2 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-5-a-ii-MP1",
@@ -751,7 +931,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "use of speed = distance / time; seen anywhere\nallow symbols\nallow attempt to find\ngradient of line\ncorrectly read time or distance from graph;\nconversion from minutes to seconds or km to m;\ncorrect evaluation;\ne.g.\nv=s/t allow s = d / t\ndistance = 2.6 km or time = 2 minutes\ndistance = 2600 m or time = 120 s\n(v =) 22 (m/s) allow 21.7, 21.6… (m/s)\n0.0216…, 1300 = 3 marks\n1.3 = 2 marks",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(a)(iii)",
@@ -760,7 +949,7 @@
      "problem_md": "Explain what the graph shows about the speed of the bus in section E compared with the speed of the bus in section A.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that speed of bus is greater in section A;\n(because) line is steeper / gradient is larger / eq;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-5-a-iii-MP1",
@@ -791,7 +980,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that speed of bus is greater in section A;\n(because) line is steeper / gradient is larger / eq;",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(b)",
@@ -800,7 +998,7 @@
      "problem_md": "Another bus travels a distance of 7.0 km in a time of 14 minutes. This bus travels at a constant velocity. Complete the velocity-time graph to show the motion of this bus. 0.6 0.4 Velocity in km / minute 0.2 0.0 0 2 4 6 8 10 12 14 Time in minutes",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "single horizontal line drawn; judge by eye\nline must extend the\nentire length of the time\naxis\nhorizontal line drawn at 0.5 km/minute for some\nperiod of time in journey;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-5-b-MP1",
@@ -833,7 +1031,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "single horizontal line drawn; judge by eye\nline must extend the\nentire length of the time\naxis\nhorizontal line drawn at 0.5 km/minute for some\nperiod of time in journey;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -856,7 +1063,7 @@
      "problem_md": "A teacher makes a hot drink. He puts the drink in a cup designed to keep the drink hot. The photograph and cross-section diagram both show the cup. plastic lid vacuum shiny metal outer surface shiny metal inner surface Explain how the design of the cup keeps the drink hot. Refer to methods of energy transfer in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any six from:\nMP1. cup slows down/stops energy transfer to allow idea that energy\nsurroundings; is trapped\nignore ‘heat is trapped’\nrelating to conduction:\nMP2. vacuum contains no particles;\nMP3. reducing/stopping conduction (through the\nsides);\nMP4. plastic (lid) is a poor conductor / good\ninsulator;\nrelating to convection:\nMP5. air is trapped by the lid;\nMP6. reducing/stopping convection (from the allow reducing/stopping\nsurface); evaporation\nrelating to radiation:\nMP7. (inner) shiny surface is poor absorber of allow idea that inner\ninfrared / radiation; surface reflects heat\nMP8. (outer) shiny surface is poor emitter of\ninfrared / radiation;\nMP9. energy transfer by radiation\nreduced/stopped;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-6-MP1",
@@ -889,7 +1096,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any six from:\nMP1. cup slows down/stops energy transfer to allow idea that energy\nsurroundings; is trapped\nignore ‘heat is trapped’\nrelating to conduction:\nMP2. vacuum contains no particles;\nMP3. reducing/stopping conduction (through the\nsides);\nMP4. plastic (lid) is a poor conductor / good\ninsulator;\nrelating to convection:\nMP5. air is trapped by the lid;\nMP6. reducing/stopping convection (from the allow reducing/stopping\nsurface); evaporation\nrelating to radiation:\nMP7. (inner) shiny surface is poor absorber of allow idea that inner\ninfrared / radiation; surface reflects heat\nMP8. (outer) shiny surface is poor emitter of\ninfrared / radiation;\nMP9. energy transfer by radiation\nreduced/stopped;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -908,7 +1124,7 @@
      "problem_md": "Diagram 2 shows the pressure gauge when the piston is at its initial position. 20 40 10 50 kPa 0 60 © Lubos Chlubny/Shutterstock Diagram 2 Determine the reading on the pressure gauge. pressure = kPa",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "24 (kPa);",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-7-a-MP1",
@@ -939,7 +1155,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "24 (kPa);",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(b)",
@@ -948,7 +1173,7 @@
      "problem_md": "The piston is pushed in so that the volume of trapped air in the syringe is halved. The temperature of the trapped air remains constant. Explain how the reading on the pressure gauge will change when the piston is pushed in.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any three from:\nMP1. reading increases / pressure increases;\nMP2. reading doubles / pressure doubles/ reading scores first 2 marks\nis 48 kPa;\nMP3. (because) air particles collide with walls\nmore often;\nMP4. (because) pressure × volume is constant; allow quoted formula\nallow (because)\npressure is inversely\nproportional to volume",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-7-b-MP1",
@@ -967,7 +1192,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any three from:\nMP1. reading increases / pressure increases;\nMP2. reading doubles / pressure doubles/ reading scores first 2 marks\nis 48 kPa;\nMP3. (because) air particles collide with walls\nmore often;\nMP4. (because) pressure × volume is constant; allow quoted formula\nallow (because)\npressure is inversely\nproportional to volume",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(c)(i)",
@@ -976,7 +1210,7 @@
      "problem_md": "State how the motion of air particles inside the syringe changes when the air is cooled.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "{speed / velocity / KE} of particles decreases; allow less frequent\ncollisions\nignore ‘motion /\nmovement decreases’",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-7-c-i-MP1",
@@ -995,7 +1229,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "{speed / velocity / KE} of particles decreases; allow less frequent\ncollisions\nignore ‘motion /\nmovement decreases’",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(c)(ii)",
@@ -1004,7 +1247,7 @@
      "problem_md": "Explain how the pressure of the trapped air inside the syringe changes when the air is cooled. Refer to particles in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "pressure decreases;\nparticles collide with walls less often;\nparticles collide with less force; allow particles colliding\nless hard\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-7-c-ii-MP1",
@@ -1023,7 +1266,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "pressure decreases;\nparticles collide with walls less often;\nparticles collide with less force; allow particles colliding\nless hard\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -1046,7 +1298,7 @@
      "problem_md": "State the formula linking acceleration, change in velocity and time taken.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "acceleration = change in velocity / time; allow rearrangements\nand standard symbols\ne.g. a = v-u / t,\n$a = \\Delta v/t, a = \\Delta v/\\Delta t$",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-8-a-i-MP1",
@@ -1065,7 +1317,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "acceleration = change in velocity / time; allow rearrangements\nand standard symbols\ne.g. a = v-u / t,\n$a = \\Delta v/t, a = \\Delta v/\\Delta t$",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(a)(ii)",
@@ -1074,7 +1335,7 @@
      "problem_md": "Calculate the time taken for the car to accelerate to 35 m/s. time = s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution;\nrearrangement;\nevaluation;\ne.g.\n1.2 = (35 – 26) / t\n$t = 9 / 1.2$\n(t =) 7.5 (s)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-8-a-ii-MP1",
@@ -1093,7 +1354,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution;\nrearrangement;\nevaluation;\ne.g.\n1.2 = (35 – 26) / t\n$t = 9 / 1.2$\n(t =) 7.5 (s)",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(b)",
@@ -1102,7 +1372,7 @@
      "problem_md": "A radar speed gun is used to measure the speed of the moving car. © Petar An/Shutterstock The radar speed gun emits radio waves towards the moving car. The moving car reflects the radio waves back to a detector on the gun. The detected radio waves have a different frequency from the emitted radio waves. This change in frequency is used to measure the speed of the moving car. Explain this change in frequency when the car is moving towards the radar speed gun.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any four from:\nMP1. frequency increases;\nMP2. due to Doppler effect;\nMP3. idea that car behaves as the source of the\n(reflected) waves;\nMP4. (reflected) wavefronts closer together; allow “waves become\nbunched up”\nMP5. (reflected) wavelength decreased;\nMP6. speed (of waves) stays constant; allow quotation of\n$v = f\\times \\lambda$",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-8-b-MP1",
@@ -1121,7 +1391,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any four from:\nMP1. frequency increases;\nMP2. due to Doppler effect;\nMP3. idea that car behaves as the source of the\n(reflected) waves;\nMP4. (reflected) wavefronts closer together; allow “waves become\nbunched up”\nMP5. (reflected) wavelength decreased;\nMP6. speed (of waves) stays constant; allow quotation of\n$v = f\\times \\lambda$",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -1144,7 +1423,7 @@
      "problem_md": "Name a suitable radiation detector that the teacher could use.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Geiger-Muller tube / GM tube; allow Geiger counter, Geiger\nmeter, GM detector",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-9-a-MP1",
@@ -1163,7 +1442,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Geiger-Muller tube / GM tube; allow Geiger counter, Geiger\nmeter, GM detector",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(b)",
@@ -1172,7 +1460,7 @@
      "problem_md": "State the independent variable in the teacher’s investigation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(absorbing) material; allow absorber",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-9-b-MP1",
@@ -1191,7 +1479,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(absorbing) material; allow absorber",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(c)",
@@ -1200,7 +1497,7 @@
      "problem_md": "Explain why every absorbing material used in the investigation has a thickness of 1 cm.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any two from:\nMP1. idea that thickness also affects the\ncount/results;\nMP2. idea that thickness is a control\nvariable;\nMP3. idea of making experiment valid; allow fair test for valid",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-9-c-MP1",
@@ -1219,7 +1516,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any two from:\nMP1. idea that thickness also affects the\ncount/results;\nMP2. idea that thickness is a control\nvariable;\nMP3. idea of making experiment valid; allow fair test for valid",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(d)",
@@ -1228,7 +1534,7 @@
      "problem_md": "Suggest one improvement the teacher could make to this method.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "measure count over longer time / take more allow quoted time longer\nrepeats / measure background count; than 3 seconds",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-9-d-MP1",
@@ -1247,7 +1553,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "measure count over longer time / take more allow quoted time longer\nrepeats / measure background count; than 3 seconds",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(e)(i)",
@@ -1256,7 +1571,7 @@
      "problem_md": "On the grid, plot a bar chart of the mean count rate for each absorbing material.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "suitable linear scale chosen (>50% of grid ignore orientation\nused); do not accept multiples of 30\nfor scale\naxes labelled with quantities and unit;\nall bar plotting correct to nearest half square;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-9-e-i-MP1",
@@ -1288,7 +1603,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "suitable linear scale chosen (>50% of grid ignore orientation\nused); do not accept multiples of 30\nfor scale\naxes labelled with quantities and unit;\nall bar plotting correct to nearest half square;",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(e)(ii)",
@@ -1318,7 +1642,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B (absorbing material is not a continuous variable);\nA is incorrect because absorbing material is not a continuous variable\nC is incorrect because line graphs are drawn for continuous variables\nD is incorrect because count rate is a continuous variable",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-9-e-ii-MP1",
@@ -1337,7 +1661,16 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "B (absorbing material is not a continuous variable);\nA is incorrect because absorbing material is not a continuous variable\nC is incorrect because line graphs are drawn for continuous variables\nD is incorrect because count rate is a continuous variable",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(e)(iii)",
@@ -1346,7 +1679,7 @@
      "problem_md": "A student concludes that plastic is the best absorber of gamma radiation because plastic gives the largest mean count rate. Evaluate the student’s conclusion.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ignore student is right/wrong\nidea that the lower the count, the better the allow RA\nabsorber;\nlead is the best absorber; allow that plastic is the\nworst absorber\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-9-e-iii-MP1",
@@ -1365,7 +1698,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "ignore student is right/wrong\nidea that the lower the count, the better the allow RA\nabsorber;\nlead is the best absorber; allow that plastic is the\nworst absorber\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -1388,7 +1730,7 @@
      "problem_md": "Describe what happens to the light ray when it enters the prism at point A.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "light {refracts, bends, changes direction,\nchanges speed, changes wavelength} = 1 mark;\nlight {refracts/bends towards normal, slows down,\nwavelength decreases} = 2 marks;;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-10-a-i-MP1",
@@ -1407,7 +1749,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "light {refracts, bends, changes direction,\nchanges speed, changes wavelength} = 1 mark;\nlight {refracts/bends towards normal, slows down,\nwavelength decreases} = 2 marks;;",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(a)(ii)",
@@ -1416,7 +1767,7 @@
      "problem_md": "State the name of line XY.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "normal;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-10-a-ii-MP1",
@@ -1435,7 +1786,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "normal;",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(a)(iii)",
@@ -1444,7 +1804,7 @@
      "problem_md": "State the formula linking critical angle and refractive index.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "sin(c) = 1/n; allow in words and\nrearrangements",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-10-a-iii-MP1",
@@ -1463,7 +1823,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "sin(c) = 1/n; allow in words and\nrearrangements",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(a)(iv)",
@@ -1472,7 +1841,7 @@
      "problem_md": "The refractive index for the glass in this prism is 1.6 Calculate the critical angle for the glass in this prism. critical angle = °",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution;\nrearrangement;\nevaluation;\ne.g.\nsin(c) = 1/1.6\n(c =) sin⁻¹(0.625)\n(c =) 39 (°) allow 38.68…",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-10-a-iv-MP1",
@@ -1491,7 +1860,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution;\nrearrangement;\nevaluation;\ne.g.\nsin(c) = 1/1.6\n(c =) sin⁻¹(0.625)\n(c =) 39 (°) allow 38.68…",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(a)(v)",
@@ -1500,7 +1878,7 @@
      "problem_md": "Complete Diagram 1 by continuing the path of the light ray from point B.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "TIR at the glass/air boundary; allow ecf from (iv) that\nwould suggest\nrefraction e.g. if\nanswer to (iv) is greater\nthan 50°\nangle of incidence = angle of reflection; judge by eye",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-10-a-v-MP1",
@@ -1533,7 +1911,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "TIR at the glass/air boundary; allow ecf from (iv) that\nwould suggest\nrefraction e.g. if\nanswer to (iv) is greater\nthan 50°\nangle of incidence = angle of reflection; judge by eye",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(b)",
@@ -1542,7 +1929,7 @@
      "problem_md": "Diagram 2 shows a similar prism that is made from a material with a different refractive index. The critical angle for the material of this prism is 55° Complete Diagram 2 by continuing the path of the light ray. air 40° light ray Diagram 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "light ray is refracted out into the air; ray does not need to\nshow deviation\nreject if ray emerges to\nthe left of the normal\nrefracting away from the normal;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-10-b-MP1",
@@ -1573,7 +1960,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "light ray is refracted out into the air; ray does not need to\nshow deviation\nreject if ray emerges to\nthe left of the normal\nrefracting away from the normal;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -1596,7 +1992,7 @@
      "problem_md": "Technetium-99m has a half-life of 6 hours. A sample of technetium-99m has an initial activity of 160 Bq. Complete the graph to show how the activity of this sample of technetium-99m changes over a period of 24 hours. 200 150 Activity 100 in Bq 0 5 10 15 20 25 Time in hours",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "activity shown to decrease over time;\ndescending curve getting shallower starting at\n(0,160);\nline passes through two other valid points;\n• (6,80)\n• (12,40)\n• (18,20)\n• (24,10)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-11-a-MP1",
@@ -1628,7 +2024,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "activity shown to decrease over time;\ndescending curve getting shallower starting at\n(0,160);\nline passes through two other valid points;\n• (6,80)\n• (12,40)\n• (18,20)\n• (24,10)",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(b)(i)",
@@ -1637,7 +2042,7 @@
      "problem_md": "Technetium-99m does not exist naturally. Suggest why technetium-99m is usually made at the hospital where it is used.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that it decays very quickly / activity will ignore ‘it has a short half-\nbe zero by the time it is injected / there will life’\nbe no technetium-99m left;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-11-b-i-MP1",
@@ -1656,7 +2061,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that it decays very quickly / activity will ignore ‘it has a short half-\nbe zero by the time it is injected / there will life’\nbe no technetium-99m left;",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(b)(ii)",
@@ -1665,7 +2079,7 @@
      "problem_md": "Explain why technetium-99m is an effective isotope to use as a medical tracer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any one from:\n• idea that gamma can penetrate out of the\nbody;\n• idea that gamma can be detected outside\nthe body;\nmarks must be from separate\nlists\nany one from:\n• idea that half-life is long enough to\ncomplete the procedure;\n• idea that activity will fall to safe level in a allow idea that technetium\nday / quickly; will not be in body for very\nlong",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-11-b-ii-MP1",
@@ -1684,7 +2098,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any one from:\n• idea that gamma can penetrate out of the\nbody;\n• idea that gamma can be detected outside\nthe body;\nmarks must be from separate\nlists\nany one from:\n• idea that half-life is long enough to\ncomplete the procedure;\n• idea that activity will fall to safe level in a allow idea that technetium\nday / quickly; will not be in body for very\nlong",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(c)",
@@ -1693,7 +2116,7 @@
      "problem_md": "The gamma radiation emitted by technetium-99m is potentially harmful to humans. Discuss the risks of using technetium-99m to doctors and to patients.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "harmful effect of gamma radiation given; e.g.\n• cancer\n• cell damage\n• cell mutation\nidea that patient will have procedure very allow suggestion that risk to\nrarely / only when necessary (so risk is low); patients is higher as they\nreceive greater dose\nidea that doctor will administer procedure allow idea that doctor\nregularly (so risk is higher) / doctor limits increases distance from\ntime exposure to patient (to reduce risk); patient (to reduce risk)\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-11-c-MP1",
@@ -1712,7 +2135,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "harmful effect of gamma radiation given; e.g.\n• cancer\n• cell damage\n• cell mutation\nidea that patient will have procedure very allow suggestion that risk to\nrarely / only when necessary (so risk is low); patients is higher as they\nreceive greater dose\nidea that doctor will administer procedure allow idea that doctor\nregularly (so risk is higher) / doctor limits increases distance from\ntime exposure to patient (to reduce risk); patient (to reduce risk)\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -1735,7 +2167,7 @@
      "problem_md": "The diagram shows the orbital paths of Mars and Saturn. Not to scale Saturn Sun Mars Draw an orbital path of a comet on the diagram.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "comet drawn in orbit around the Sun;\norbital path is elliptical; judge by eye\nallow partially drawn ellipse\nSun need not be at a focus of\nthe ellipse, but should not be at\nthe centre of the ellipse",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-12-a-MP1",
@@ -1766,7 +2198,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "comet drawn in orbit around the Sun;\norbital path is elliptical; judge by eye\nallow partially drawn ellipse\nSun need not be at a focus of\nthe ellipse, but should not be at\nthe centre of the ellipse",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "12(b)",
@@ -1775,7 +2216,7 @@
      "problem_md": "The table gives some information about the orbits of Mars and Saturn. Mars Saturn Orbital radius in km 2.28 × 10⁸ 1.43 × 10⁹ Orbital speed in km/s 24.1 9.70 Mars completes a number of orbits in the time it takes for Saturn to complete one orbit. Calculate the number of orbits that Mars completes in the time it takes for Saturn to complete one orbit. number of orbits =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "attempted use of orbital speed formula;\nvalid substitution into orbital speed formula; allow for either planet\ncorrect evaluation of time period for either\nplanet;\nattempt to divide T for Saturn by T for Mars;\ncorrect final evaluation of ratio;\ne.g.\nv=2×π×r/T seen anywhere in working\n24.1 = 2 × π × 2.28 × 10⁸ / T 9.70 = 2 × π × 1.43 × 10⁹ / T\nTMars = 5.94 × 10⁷ (s) OR TSaturn = 9.26 × 10⁸ (s) 5.944… 9.2628…\nn = TSaturn / TMars\n15.6 allow range of 15-16\nPearson Education Limited. Registered company number 872828\nwith its registered office at 80 Strand, London, WC2R 0RL, United Kingdom",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2020-01-12-b-MP1",
@@ -1806,7 +2247,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "attempted use of orbital speed formula;\nvalid substitution into orbital speed formula; allow for either planet\ncorrect evaluation of time period for either\nplanet;\nattempt to divide T for Saturn by T for Mars;\ncorrect final evaluation of ratio;\ne.g.\nv=2×π×r/T seen anywhere in working\n24.1 = 2 × π × 2.28 × 10⁸ / T 9.70 = 2 × π × 1.43 × 10⁹ / T\nTMars = 5.94 × 10⁷ (s) OR TSaturn = 9.26 × 10⁸ (s) 5.944… 9.2628…\nn = TSaturn / TMars\n15.6 allow range of 15-16\nPearson Education Limited. Registered company number 872828\nwith its registered office at 80 Strand, London, WC2R 0RL, United Kingdom",
+      "source_reference": "MS of record for 2020-01/1P (sha256 71f1bc8848772eac… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}

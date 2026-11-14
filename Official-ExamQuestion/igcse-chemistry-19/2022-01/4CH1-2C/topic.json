@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:35:20Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2022-01 paper=2C",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2022-01 paper=2C + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2022-01:4CH1/2C",
  "source": {
   "qp_sha256": "9e2169a9c8c40077f71fae338f566127710f72a1db443d275f165b41af01ed34",
@@ -34,7 +34,7 @@
      "problem_md": "State the meaning of the term hydrocarbon.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 a compound/substance/molecule containing no M1 if reference to\nhydrogen/H and carbon/C (atoms) element containing C\nand H OR C and H\nmolecules\nM2 only M2 dep on M1 or near\nmiss",
+     "solution_md": "**Answer: a hydrocarbon is a compound that contains carbon and hydrogen atoms only.**\n\nEthene is the example here: C₂H₄ is built from carbon atoms and hydrogen atoms and no other kind of atom. The word 'only' carries the second half of the definition — an answer that comes near by naming carbon and hydrogen but leaves out the exclusion of every other element is only a near miss, so 'only' (or 'no other elements') must be part of what you write.",
      "mark_points": [
       {
        "id": "2022-01-1-a-i-MP1",
@@ -71,6 +71,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 a compound/substance/molecule containing no M1 if reference to\nhydrogen/H and carbon/C (atoms) element containing C\nand H OR C and H\nmolecules\nM2 only M2 dep on M1 or near\nmiss",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:1-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -80,7 +102,7 @@
      "problem_md": "Give the reason why ethene is described as unsaturated.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ethene has a double bond",
+     "solution_md": "**Answer:** Ethene has a double bond.\n\nEthene is described as unsaturated because its molecules contain a carbon-carbon double bond. This double bond means that the carbon atoms can still form additional bonds with other atoms, unlike saturated hydrocarbons which only have single bonds.",
      "mark_points": [
       {
        "id": "2022-01-1-a-ii-MP1",
@@ -99,6 +121,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ethene has a double bond",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:1-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -129,7 +173,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "A colourless\nA is the only correct answer because alkenes such\nas ethene react with bromine water forming a\ncolourless solution\nB is not correct as bromine water is orange before\nit reacts with ethene\nC is not correct as the solution produced is not\npurple\nD is not correct as the solution produced is not red",
+     "solution_md": "**Answer:** A colourless\n\nThe correct answer is A (colourless) because ethene, being an alkene, reacts with bromine water in an addition reaction, forming a colourless solution. Bromine water is initially orange, but the orange color disappears as the reaction occurs.\n\nOption B is incorrect because bromine water is orange before it reacts with ethene, and the color disappears, not remains orange.\n\nOption C is incorrect because the solution produced is not purple; bromine water is orange, not purple.\n\nOption D is incorrect because the solution produced is not red; the orange color of bromine water disappears, leaving a colorless solution.",
      "mark_points": [
       {
        "id": "2022-01-1-b-MP1",
@@ -149,6 +193,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A colourless\nA is the only correct answer because alkenes such\nas ethene react with bromine water forming a\ncolourless solution\nB is not correct as bromine water is orange before\nit reacts with ethene\nC is not correct as the solution produced is not\npurple\nD is not correct as the solution produced is not red",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -158,7 +224,7 @@
      "problem_md": "State the temperature and pressure used in this reaction. temperature pressure",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "temperature = 300°C ACCEPT any value or\nrange of values\nbetween 250 and\n350°C If no unit given\nassume it is Celsius\nACCEPT equivalent\ntemperatures in other\nunits provided the\nunit is given\npressure = 60-70 atmospheres\nACCEPT any value or\nrange of values\nbetween 60 and 70\natm If no unit given\nassume it is atm\nACCEPT equivalent\npressures in other\nunits provided the\nunit is given",
+     "solution_md": "**Answer:** temperature = 300°C, pressure = 60-70 atmospheres\n\nThe industrial production of ethanol from ethene and steam is carried out at elevated conditions. The temperature used is typically around 300°C, with acceptable values ranging from 250°C to 350°C. The reaction is also conducted under high pressure, specifically 60-70 atmospheres, with acceptable values ranging from 60 to 70 atm.",
      "mark_points": [
       {
        "id": "2022-01-1-c-i-MP1",
@@ -177,6 +243,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "temperature = 300°C ACCEPT any value or\nrange of values\nbetween 250 and\n350°C If no unit given\nassume it is Celsius\nACCEPT equivalent\ntemperatures in other\nunits provided the\nunit is given\npressure = 60-70 atmospheres\nACCEPT any value or\nrange of values\nbetween 60 and 70\natm If no unit given\nassume it is atm\nACCEPT equivalent\npressures in other\nunits provided the\nunit is given",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:1-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -186,7 +274,7 @@
      "problem_md": "Give the molecular formula of ethanol.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C₂H₆O IGNORE size of\nnumbers\nREJECT C₂H₅OH",
+     "solution_md": "**Answer:** C₂H₆O\n\nThe molecular formula of ethanol is C₂H₆O. This formula shows that each molecule of ethanol contains 2 carbon atoms, 6 hydrogen atoms, and 1 oxygen atom. Note that while C₂H₅OH is also a way to represent ethanol, the question specifically asks for the molecular formula, which requires listing the actual number of each type of atom.",
      "mark_points": [
       {
        "id": "2022-01-1-c-ii-MP1",
@@ -205,6 +293,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C₂H₆O IGNORE size of\nnumbers\nREJECT C₂H₅OH",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:1-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -249,7 +359,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "D nitrogen\nD is the only correct answer as nitrogen is the most\nabundant gas in unpolluted air.\nA is not correct as there are only trace amounts of\nhydrogen in unpolluted air.\nB is not correct as there are only trace amounts of\nmethane in unpolluted air.\nC is not correct as there are only trace amounts of\nneon in unpolluted air.",
+     "solution_md": "**Answer: D — nitrogen.**\n\nGas Z is the biggest sector of the pie chart: dry, unpolluted air is roughly four-fifths nitrogen, making nitrogen by far the most abundant gas in the atmosphere.\nA is wrong: hydrogen is present only in trace amounts in unpolluted air.\nB is wrong: methane is only a trace gas.\nC is wrong: neon, a noble gas, is also only a trace gas.",
      "mark_points": [
       {
        "id": "2022-01-2-a-i-MP1",
@@ -283,6 +393,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "D nitrogen\nD is the only correct answer as nitrogen is the most\nabundant gas in unpolluted air.\nA is not correct as there are only trace amounts of\nhydrogen in unpolluted air.\nB is not correct as there are only trace amounts of\nmethane in unpolluted air.\nC is not correct as there are only trace amounts of\nneon in unpolluted air.",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:2-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -313,7 +445,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "C 21%\nC is the only correct answer as the percentage of\noxygen in the air is 21%\nA is not the correct answer as the percentage of\noxygen in the air is not 0.04%\nB is not the correct answer as the percentage of\noxygen in the air is not 0.9%\nD is not the correct answer as the percentage of\noxygen in the air is not 35%",
+     "solution_md": "**Answer: C.**\n\nOxygen makes up approximately 21% of dry, unpolluted air. Option A (0.04%) is approximately the percentage of carbon dioxide in the air, not oxygen. Option B (0.9%) is approximately the percentage of argon in the air, not oxygen. Option D (35%) is higher than the actual percentage of oxygen in the air.",
      "mark_points": [
       {
        "id": "2022-01-2-a-ii-MP1",
@@ -332,6 +464,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C 21%\nC is the only correct answer as the percentage of\noxygen in the air is 21%\nA is not the correct answer as the percentage of\noxygen in the air is not 0.04%\nB is not the correct answer as the percentage of\noxygen in the air is not 0.9%\nD is not the correct answer as the percentage of\noxygen in the air is not 35%",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:2-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -341,7 +495,7 @@
      "problem_md": "Identify two reactions that produce carbon dioxide by placing a tick (✓) in two boxes. cracking an alkane complete combustion of an alkane reaction between magnesium and hydrochloric acid rusting of iron thermal decomposition of copper(II) carbonate",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\ncracking an alkane\ncomplete combustion of\n✔\nan alkane\nreaction between magnesium and\nhydrochloric acid\nrusting of iron\nthermal decomposition of\n✔\ncopper(II) carbonate",
+     "solution_md": "**Answer: Complete combustion of an alkane and thermal decomposition of copper(II) carbonate.**\n\nThe complete combustion of an alkane produces carbon dioxide and water. For example, methane (CH₄) burns in oxygen to produce carbon dioxide: CH₄ + 2O₂ → CO₂ + 2H₂O. The thermal decomposition of copper(II) carbonate produces copper(II) oxide and carbon dioxide: CuCO₃ → CuO + CO₂. Cracking an alkane produces smaller alkanes and alkenes, not carbon dioxide. The reaction between magnesium and hydrochloric acid produces magnesium chloride and hydrogen gas, not carbon dioxide. Rusting of iron is an oxidation process that produces iron(III) oxide, not carbon dioxide.",
      "mark_points": [
       {
        "id": "2022-01-2-b-i-MP1",
@@ -374,6 +528,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\ncracking an alkane\ncomplete combustion of\n✔\nan alkane\nreaction between magnesium and\nhydrochloric acid\nrusting of iron\nthermal decomposition of\n✔\ncopper(II) carbonate",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:2-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -383,7 +559,7 @@
      "problem_md": "Name an environmental problem that is caused by the percentage of carbon dioxide increasing in the atmosphere.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any one from: ALLOW greenhouse\neffect\nM1 global warming ALLOW an effect of\nglobal warming/climate\nM2 climate change change e.g. wildfires/\nmelting of polar ice\ncaps/flooding",
+     "solution_md": "**Answer: global warming — an enhanced greenhouse effect, bringing climate change.**\n\nCarbon dioxide is a greenhouse gas: the larger its percentage in the atmosphere, the more infrared energy it traps near the surface, so the Earth's average temperature rises. The resulting climate change brings consequences such as melting polar ice caps, flooding and wildfires.",
      "mark_points": [
       {
        "id": "2022-01-2-b-ii-MP1",
@@ -402,6 +578,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any one from: ALLOW greenhouse\neffect\nM1 global warming ALLOW an effect of\nglobal warming/climate\nM2 climate change change e.g. wildfires/\nmelting of polar ice\ncaps/flooding",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:2-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -411,7 +609,7 @@
      "problem_md": "Name the trace gas with the highest percentage in dry, unpolluted air.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "argon",
+     "solution_md": "**Answer: Argon.**\n\nArgon is the trace gas with the highest percentage in dry, unpolluted air, making up approximately 0.9% of the atmosphere. Other trace gases include carbon dioxide (approximately 0.04%), neon, helium, methane, and krypton, but argon has the highest percentage among these trace gases.",
      "mark_points": [
       {
        "id": "2022-01-2-b-iii-MP1",
@@ -430,6 +628,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "argon",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:2-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -439,7 +659,7 @@
      "problem_md": "Give the name of the acid that forms when nitrogen dioxide dissolves in water.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "nitric acid ALLOW HNO₃/ nitrous\nacid /HNO₂",
+     "solution_md": "**Answer: Nitric acid.**\n\nWhen nitrogen dioxide (NO₂) dissolves in water, it reacts to form nitric acid (HNO₃). The chemical equation for this reaction is: 3NO₂ + H₂O → 2HNO₃ + NO. Nitric acid is a strong acid that contributes to the acidity of acid rain.",
      "mark_points": [
       {
        "id": "2022-01-2-c-i-MP1",
@@ -458,6 +678,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "nitric acid ALLOW HNO₃/ nitrous\nacid /HNO₂",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:2-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -467,7 +709,7 @@
      "problem_md": "Name another pollutant gas that also forms acid rain.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "sulfur dioxide ALLOW SO₂\nALLOW other oxides of\nnitrogen",
+     "solution_md": "**Answer: Sulfur dioxide.**\n\nSulfur dioxide (SO₂) is another pollutant gas that forms acid rain when it dissolves in water. The reaction produces sulfurous acid (H₂SO₃): SO₂ + H₂O → H₂SO₃. Sulfur dioxide is primarily released from the burning of fossil fuels that contain sulfur impurities, such as coal and oil. Other acceptable answers include other oxides of nitrogen, such as nitrogen monoxide (NO), which can also contribute to acid rain.",
      "mark_points": [
       {
        "id": "2022-01-2-c-ii-MP1",
@@ -486,6 +728,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "sulfur dioxide ALLOW SO₂\nALLOW other oxides of\nnitrogen",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:2-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -512,7 +776,7 @@
      "problem_md": "Determine the temperature at which copper(II) chloride and sodium chloride have the same solubility. Show on the graph how you obtained your answer. temperature = °C",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 working shown on graph\nM2 56 (°C) ALLOW any value\nbetween 56 and 57\ninclusive.",
+     "solution_md": "**Answer: 56 °C.**\n\nTo find the temperature at which copper(II) chloride and sodium chloride have the same solubility, locate the point where the two curves on the graph intersect. Draw a vertical line down from this intersection point to the temperature axis. The temperature where the lines cross is 56 °C, which is the answer.",
      "mark_points": [
       {
        "id": "2022-01-3-a-i-MP1",
@@ -550,6 +814,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 working shown on graph\nM2 56 (°C) ALLOW any value\nbetween 56 and 57\ninclusive.",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -559,7 +845,7 @@
      "problem_md": "A saturated solution of copper(II) chloride in 100 g of water is cooled from 40 °C to 10 °C. Determine the mass, in grams, of copper(II) chloride that crystallises. mass of copper(II) chloride = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 31-13\nM2 18 (g) ALLOW ecf if one\nincorrect reading in\nM1\ncorrect answer of\n18g with or without\nworking scores 2",
+     "solution_md": "**Answer: 18 g.**\n\n*Step 1:* Find the solubility of copper(II) chloride at 40 °C from the graph. The solubility is approximately 31 g per 100 g of water.\n\n*Step 2:* Find the solubility of copper(II) chloride at 10 °C from the graph. The solubility is approximately 13 g per 100 g of water.\n\n*Step 3:* Calculate the difference in solubility: 31 g - 13 g = 18 g. This is the mass of copper(II) chloride that crystallises when the solution is cooled from 40 °C to 10 °C.",
      "mark_points": [
       {
        "id": "2022-01-3-a-ii-MP1",
@@ -583,6 +869,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 31-13\nM2 18 (g) ALLOW ecf if one\nincorrect reading in\nM1\ncorrect answer of\n18g with or without\nworking scores 2",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -592,7 +900,7 @@
      "problem_md": "Calculate the mass of dry potassium chloride obtained. mass = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "5.1 (g)",
+     "solution_md": "**Answer: 5.1 g.**\n\nThe mass of dry potassium chloride is found by subtracting the mass of the evaporating basin from the mass of the evaporating basin and dry potassium chloride:\n\n63.2 g - 58.1 g = 5.1 g",
      "mark_points": [
       {
        "id": "2022-01-3-b-i-MP1",
@@ -611,6 +919,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "5.1 (g)",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:3-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -620,7 +950,7 @@
      "problem_md": "Calculate the mass of water removed. mass = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "15 (g)",
+     "solution_md": "**Answer: 15 g.**\n\nThe mass of water removed is found by subtracting the mass of the evaporating basin and dry potassium chloride from the mass of the evaporating basin and saturated potassium chloride solution:\n\n78.2 g - 63.2 g = 15 g",
      "mark_points": [
       {
        "id": "2022-01-3-b-ii-MP1",
@@ -638,6 +968,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "15 (g)",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:3-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -647,7 +999,7 @@
      "problem_md": "Calculate the solubility of potassium chloride in grams per 100 grams of water. solubility = g per 100 g of water",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 5.1÷15 OR 0.34 (g) OR answer to (i) ÷ answer to (ii)\nM2 34 (g) OR answer to M1 × 100\ncorrect answer of 34\n(g) with or without\nworking scores 2",
+     "solution_md": "**Answer: 34 g per 100 g of water.**\n\n*Step 1:* Calculate the mass of potassium chloride dissolved in 15 g of water. From part (i), this is 5.1 g.\n\n*Step 2:* Calculate the solubility per 100 g of water by scaling up the result:\n(5.1 g ÷ 15 g) × 100 g = 34 g per 100 g of water",
      "mark_points": [
       {
        "id": "2022-01-3-b-iii-MP1",
@@ -672,6 +1024,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 5.1÷15 OR 0.34 (g) OR answer to (i) ÷ answer to (ii)\nM2 34 (g) OR answer to M1 × 100\ncorrect answer of 34\n(g) with or without\nworking scores 2",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:3-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -681,7 +1055,7 @@
      "problem_md": "Suggest why the student’s method is not suitable for determining the solubility of hydrated copper(II) sulfate.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any one from\nM1 (hydrated) copper(II) sulfate would become ALLOW the\nanhydrous copper sulfate (hydrated) crystals\nwould decompose\nM2 (hydrated) copper(II) sulfate would lose water",
+     "solution_md": "**Answer: Hydrated copper(II) sulfate would lose water of crystallization when heated.**\n\nThe student's method involves heating the solution to remove the water. If hydrated copper(II) sulfate were used, heating would cause it to lose its water of crystallization, changing its chemical composition from the hydrated form to anhydrous copper(II) sulfate. This would result in an incorrect measurement of solubility because the mass obtained would not correspond to the original hydrated compound.",
      "mark_points": [
       {
        "id": "2022-01-3-b-iv-MP1",
@@ -700,6 +1074,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any one from\nM1 (hydrated) copper(II) sulfate would become ALLOW the\nanhydrous copper sulfate (hydrated) crystals\nwould decompose\nM2 (hydrated) copper(II) sulfate would lose water",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:3-b-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -726,7 +1122,7 @@
      "problem_md": "Give two other observations. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two from:\nM1 sodium moves (on the surface)\nM2 sodium turns into a sphere/ball ALLOW sodium melts\nM3 effervescence ALLOW fizzing / bubbles\nM4 sodium gets smaller ALLOW sodium\ndisappears / dissolves\nM5 white trail seen\nIGNORE references to a\nflame",
+     "solution_md": "**Answer: sodium moves on the surface and effervescence (bubbles/fizzing) is seen.**\n\nWhen sodium reacts with water, several observations can be made. The sodium moves around on the surface of the water because it's less dense than water. Additionally, effervescence occurs, meaning bubbles of hydrogen gas are produced and rise to the surface. Other possible observations include the sodium melting into a sphere, getting smaller as it reacts, or leaving a white trail as it moves.",
      "mark_points": [
       {
        "id": "2022-01-4-a-i-MP1",
@@ -744,6 +1140,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two from:\nM1 sodium moves (on the surface)\nM2 sodium turns into a sphere/ball ALLOW sodium melts\nM3 effervescence ALLOW fizzing / bubbles\nM4 sodium gets smaller ALLOW sodium\ndisappears / dissolves\nM5 white trail seen\nIGNORE references to a\nflame",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:4-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -753,7 +1171,7 @@
      "problem_md": "Give the final colour of the universal indicator.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "blue / purple IGNORE qualifiers\nALLOW violet/lilac",
+     "solution_md": "**Answer: blue or purple.**\n\nThe universal indicator changes to blue or purple because the reaction produces sodium hydroxide (NaOH), which is a strong alkali. Universal indicator turns blue or purple in alkaline solutions, with blue indicating a lower pH and purple indicating a higher pH.",
      "mark_points": [
       {
        "id": "2022-01-4-a-ii-MP1",
@@ -772,6 +1190,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "blue / purple IGNORE qualifiers\nALLOW violet/lilac",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:4-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -781,7 +1221,7 @@
      "problem_md": "Give a reason why lithium and sodium have similar reactions with water.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "same number of electrons/one electron in the outer ALLOW same number of\nshell. valence electrons/one\nvalence electron",
+     "solution_md": "**Answer: They have the same number of electrons in their outer shell (one valence electron).**\n\nLithium and sodium have similar reactions with water because they both have one electron in their outer shell (valence electron). This means they both tend to lose this single electron to form positive ions, resulting in similar chemical behavior.",
      "mark_points": [
       {
        "id": "2022-01-4-b-i-MP1",
@@ -800,6 +1240,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "same number of electrons/one electron in the outer ALLOW same number of\nshell. valence electrons/one\nvalence electron",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -809,7 +1271,7 @@
      "problem_md": "Explain why lithium is less reactive than sodium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 lithium (atom) has a smaller atomic radius ALLOW lithium is\nsmaller (atom)/lithium\n(atom) has fewer shells\n/energy levels\nALLOW outer electron\nin lithium (atom) is\ncloser to the nucleus\nM2 the outer shell electron is more strongly\nattracted to the nucleus OWTTE\nM3 so is less easily lost\nALLOW reverse\nargument for sodium",
+     "solution_md": "**Answer: Lithium has a smaller atomic radius, so its outer electron is more strongly attracted to the nucleus and less easily lost.**\n\nLithium is less reactive than sodium because it has a smaller atomic radius. This means the outer electron in lithium is closer to the nucleus. As a result, the electrostatic attraction between the positively charged nucleus and the negatively charged outer electron is stronger in lithium than in sodium. This stronger attraction makes it harder for lithium to lose its outer electron, making it less reactive than sodium.",
      "mark_points": [
       {
        "id": "2022-01-4-b-ii-MP1",
@@ -838,6 +1300,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 lithium (atom) has a smaller atomic radius ALLOW lithium is\nsmaller (atom)/lithium\n(atom) has fewer shells\n/energy levels\nALLOW outer electron\nin lithium (atom) is\ncloser to the nucleus\nM2 the outer shell electron is more strongly\nattracted to the nucleus OWTTE\nM3 so is less easily lost\nALLOW reverse\nargument for sodium",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -847,7 +1331,7 @@
      "problem_md": "The teacher adds 0.150 g of lithium to an excess of water and collects the hydrogen gas produced. The equation for the reaction is 2Li(s) + 2H₂O(l) → 2LiOH(aq) + H₂(g) The teacher collects 254 cm³ of hydrogen gas at room temperature and pressure (rtp). Show by calculation that 1 mol of hydrogen gas has a volume of approximately 24 000 cm³ at rtp.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 amount lithium = 0.150 ÷ 7 OR 0.0214 mol penalise 1 sig fig in M1\nM2 amount hydrogen = 0.0107 mol ALLOW M1÷2\nALLOW 2 or more sig\nfigs in answers to M1\nM3 254 ÷ 0.0107 and M2\nM4 23,738 ALLOW 2 or more sig\nfigs if all working shown\ncorrect answers in the\nrange 23,707 to 24,910\ncm³ to 3 or more\nsignificant figures,\nwithout working scores",
+     "solution_md": "**Answer: 254 ÷ 0.0107 = 23,738 cm³ ≈ 24,000 cm³.**\n\n*Step 1:* Calculate the amount of lithium in moles:\nAmount of Li = mass ÷ molar mass = 0.150 g ÷ 7 g/mol = 0.0214 mol\n\n*Step 2:* Determine the amount of hydrogen gas produced using the stoichiometry of the reaction:\nFrom the equation 2Li + 2H₂O → 2LiOH + H₂, 2 moles of Li produce 1 mole of H₂.\nAmount of H₂ = (0.0214 mol ÷ 2) = 0.0107 mol\n\n*Step 3:* Calculate the volume of 1 mole of hydrogen gas at rtp:\nVolume of 1 mol H₂ = (total volume collected) ÷ (moles of H₂ produced)\nVolume of 1 mol H₂ = 254 cm³ ÷ 0.0107 mol = 23,738 cm³\n\n*Step 4:* Compare to the given value:\nThe calculated volume of 23,738 cm³ is approximately 24,000 cm³, which matches the value we were asked to show.",
      "mark_points": [
       {
        "id": "2022-01-4-c-MP1",
@@ -881,6 +1365,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 amount lithium = 0.150 ÷ 7 OR 0.0214 mol penalise 1 sig fig in M1\nM2 amount hydrogen = 0.0107 mol ALLOW M1÷2\nALLOW 2 or more sig\nfigs in answers to M1\nM3 254 ÷ 0.0107 and M2\nM4 23,738 ALLOW 2 or more sig\nfigs if all working shown\ncorrect answers in the\nrange 23,707 to 24,910\ncm³ to 3 or more\nsignificant figures,\nwithout working scores",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:4-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -907,7 +1413,7 @@
      "problem_md": "Three different solids are catalysts for the decomposition of hydrogen peroxide solution. A student is given hydrogen peroxide solution and a sample of each of the solid catalysts. The student has a timer, a measuring cylinder, a balance and the apparatus shown in the diagram. Describe a method the student could use to find which of the three solids is the most effective catalyst for the decomposition of hydrogen peroxide solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that refers to any five of the following\npoints\nM1 add hydrogen peroxide to the conical flask and\nadd catalyst\nM2 start the timer\nM3 record volume of gas produced in a given time/\nrecord the time for certain volume of gas to be\nproduced\nM4 repeat with same mass of a different catalyst\nM5 and with same volume of hydrogen peroxide\nM6 plot the results on a graph and calculate\ngradient (for each catalyst)\nM7 the most effective catalyst gives the fastest rate\nof reaction OWTTE",
+     "solution_md": "**Answer:** Measure the volume of oxygen gas produced in a given time for each catalyst using the same mass of catalyst and volume of hydrogen peroxide. The most effective catalyst will produce the most oxygen gas in the same time.\n\nTo find the most effective catalyst, the student should first add a measured volume of hydrogen peroxide solution to the conical flask. Then, add a measured mass of one of the solid catalysts to the flask and immediately start the timer. Measure the volume of oxygen gas collected in a fixed time interval, such as 1 minute. Record this volume. Repeat the experiment using the same mass of a different solid catalyst and the same volume of hydrogen peroxide. Continue this for all three catalysts. To ensure reliability, repeat each experiment at least twice and calculate an average volume of gas for each catalyst. The most effective catalyst will be the one that produces the largest volume of oxygen gas in the given time, indicating the fastest rate of reaction.",
      "mark_points": [
       {
        "id": "2022-01-5-a-MP1",
@@ -953,6 +1459,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that refers to any five of the following\npoints\nM1 add hydrogen peroxide to the conical flask and\nadd catalyst\nM2 start the timer\nM3 record volume of gas produced in a given time/\nrecord the time for certain volume of gas to be\nproduced\nM4 repeat with same mass of a different catalyst\nM5 and with same volume of hydrogen peroxide\nM6 plot the results on a graph and calculate\ngradient (for each catalyst)\nM7 the most effective catalyst gives the fastest rate\nof reaction OWTTE",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:5-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -962,7 +1490,7 @@
      "problem_md": "Label the diagram to show the activation energy (Ea ) and the enthalpy change (ΔH) for this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 a vertical line from the level of the hydrogen the line does not need\nperoxide to the top of the curve labelled activation an arrow head\nenergy or Ea\nALLOW double headed\narrow\nREJECT arrow pointing\ndown\nM2 a vertical line from the level of the hydrogen ALLOW double headed\nperoxide to the level of the water and oxygen arrow\nlabelled enthalpy change or ΔH\nREJECT arrow pointing\nup",
+     "solution_md": "**Answer:** Activation energy (Ea) is the vertical line from the hydrogen peroxide level to the peak of the curve. Enthalpy change (ΔH) is the vertical line from the hydrogen peroxide level to the water and oxygen level.\n\nActivation energy (Ea) should be labeled on a vertical line drawn from the energy level of the reactants (hydrogen peroxide) up to the peak of the energy curve. This represents the minimum energy required for the reaction to occur. Enthalpy change (ΔH) should be labeled on a vertical line drawn from the energy level of the reactants (hydrogen peroxide) down to the energy level of the products (water and oxygen). This represents the difference in energy between the reactants and products, showing whether the reaction is exothermic or endothermic.",
      "mark_points": [
       {
        "id": "2022-01-5-b-i-MP1",
@@ -1000,6 +1528,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 a vertical line from the level of the hydrogen the line does not need\nperoxide to the top of the curve labelled activation an arrow head\nenergy or Ea\nALLOW double headed\narrow\nREJECT arrow pointing\ndown\nM2 a vertical line from the level of the hydrogen ALLOW double headed\nperoxide to the level of the water and oxygen arrow\nlabelled enthalpy change or ΔH\nREJECT arrow pointing\nup",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:5-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1009,7 +1559,7 @@
      "problem_md": "On the diagram, draw a curve to show the reaction profile for the same reaction when a catalyst is used.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "curve starting from hydrogen peroxide level, below\nthe peak of the original curve, and ending at water\nand oxygen level",
+     "solution_md": "**Answer:** A curve starting at the hydrogen peroxide energy level, reaching a lower peak than the original curve, and ending at the water and oxygen energy level.\n\nWhen a catalyst is used, the reaction profile curve should start at the same energy level as the reactants (hydrogen peroxide) but reach a lower peak than the original uncatalyzed reaction. The curve should then end at the same energy level as the products (water and oxygen). This lower peak represents the reduced activation energy when a catalyst is present, which speeds up the reaction without being consumed.",
      "mark_points": [
       {
        "id": "2022-01-5-b-ii-MP1",
@@ -1042,6 +1592,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "curve starting from hydrogen peroxide level, below\nthe peak of the original curve, and ending at water\nand oxygen level",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:5-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1065,7 +1637,7 @@
      "problem_md": "Plot the student’s results.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "all points plotted ± half a square",
+     "solution_md": "**Answer:** All points plotted correctly with coordinates (0,0.00), (1,0.15), (2,0.27), (3,0.34), (4,0.39), (5,0.41), (6,0.42), (7,0.42), (8,0.42) with a tolerance of ± half a square.\n\nTo plot these results, place each point on the graph according to its time (x-axis) and mass increase (y-axis) values. Ensure each point is positioned within half a square of the exact coordinate to receive full marks.",
      "mark_points": [
       {
        "id": "2022-01-6-a-i-MP1",
@@ -1082,6 +1654,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "all points plotted ± half a square",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:6-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1091,7 +1685,7 @@
      "problem_md": "Draw a curve of best fit. 0.50 0.40 0.30 Increase in mass in grams 0.20 0.10 0 1 2 3 4 5 6 7 8 Time in minutes",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "curved line of best fit",
+     "solution_md": "**Answer:** A curved line of best fit drawn through the plotted points.\n\nDraw a smooth curve that passes as close as possible to all the plotted points. The curve should show the general trend of the data, starting steep and then leveling off as time increases.",
      "mark_points": [
       {
        "id": "2022-01-6-a-ii-MP1",
@@ -1107,6 +1701,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "curved line of best fit",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:6-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1116,7 +1732,7 @@
      "problem_md": "Explain the shape of the graph.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points\nM1 curve shows increasing mass (of negative\nelectrode) because (more) copper deposits/forms\nM2 line becomes horizontal because there are no ALLOW line becomes\nmore copper(II) ions left in the solution/ all the horizontal as there is no\ncopper has been deposited/formed OWTTE copper sulfate solution\nleft",
+     "solution_md": "**Answer:** The graph shows increasing mass at the negative electrode because copper deposits onto it. The line becomes horizontal because all the copper(II) ions have been used up in the solution.\n\nInitially, the mass increases because copper ions from the solution gain electrons at the negative electrode and deposit as copper metal. After about 5 minutes, the line becomes horizontal because there are no more copper(II) ions left in the solution to be deposited, so no further increase in mass occurs.",
      "mark_points": [
       {
        "id": "2022-01-6-a-iii-MP1",
@@ -1153,6 +1769,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points\nM1 curve shows increasing mass (of negative\nelectrode) because (more) copper deposits/forms\nM2 line becomes horizontal because there are no ALLOW line becomes\nmore copper(II) ions left in the solution/ all the horizontal as there is no\ncopper has been deposited/formed OWTTE copper sulfate solution\nleft",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:6-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1162,7 +1800,7 @@
      "problem_md": "The student repeats the electrolysis using different apparatus. positive electrode negative electrode Describe how the student should collect a sample of pure oxygen at the positive electrode.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that refers to two of the following\npoints\nM1 fill a test tube/measuring cylinder with copper ALLOW fill a test tube/\nsulfate solution measuring cylinder with\nwater\nM2 place the tube over the positive electrode\nM3 collect gas/oxygen by displacement of\nsolution/water",
+     "solution_md": "**Answer:** Fill a test tube with copper sulfate solution and place it over the positive electrode to collect the oxygen gas by displacement of solution.\n\nFirst, fill a test tube with copper sulfate solution. Then, invert this test tube and place it over the positive electrode where oxygen is being produced. The oxygen gas will bubble up and displace the solution in the test tube, allowing you to collect a pure sample of oxygen.",
      "mark_points": [
       {
        "id": "2022-01-6-b-i-MP1",
@@ -1195,6 +1833,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that refers to two of the following\npoints\nM1 fill a test tube/measuring cylinder with copper ALLOW fill a test tube/\nsulfate solution measuring cylinder with\nwater\nM2 place the tube over the positive electrode\nM3 collect gas/oxygen by displacement of\nsolution/water",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:6-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1204,7 +1864,7 @@
      "problem_md": "Give an ionic half-equation for the formation of oxygen.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2H₂O → O₂ + 4H⁺ + 4e(-)\nM1 all formulae correct\nM2 correct balancing of correct formulae M2 dep on M1\nOR\n4OH⁻ → O₂ + 2H₂O + 4e(-)\nM1 all formulae correct\nM2 correct balancing of correct formulae M2 dep on M1",
+     "solution_md": "**Answer:** 2H₂O → O₂ + 4H⁺ + 4e⁻\n\nThe ionic half-equation for oxygen formation at the positive electrode shows water molecules being oxidized. Two water molecules lose four electrons to form one oxygen molecule, four hydrogen ions, and release oxygen gas. Alternatively, the equation 4OH⁻ → O₂ + 2H₂O + 4e⁻ is also correct if hydroxide ions are present.",
      "mark_points": [
       {
        "id": "2022-01-6-b-ii-MP1",
@@ -1223,6 +1883,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2H₂O → O₂ + 4H⁺ + 4e(-)\nM1 all formulae correct\nM2 correct balancing of correct formulae M2 dep on M1\nOR\n4OH⁻ → O₂ + 2H₂O + 4e(-)\nM1 all formulae correct\nM2 correct balancing of correct formulae M2 dep on M1",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:6-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1232,7 +1914,7 @@
      "problem_md": "Metals that are malleable can also be stretched to form long, thin wires. Suggest why metals can be stretched to form wires.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 layers (of atoms or ions) ALLOW sheets/rows\nM2 can slide over one another M2 dep on M1\nALLOW atoms/ions slide\nover each other for M2",
+     "solution_md": "**Answer:** Metals can be stretched to form wires because their layers of atoms can slide over one another.\n\nMetals consist of layers of positive ions arranged in a regular pattern. When a force is applied, these layers can slide past each other without breaking the metallic bonds between them, allowing the metal to be stretched into a thin wire.",
      "mark_points": [
       {
        "id": "2022-01-6-c-i-MP1",
@@ -1256,6 +1938,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 layers (of atoms or ions) ALLOW sheets/rows\nM2 can slide over one another M2 dep on M1\nALLOW atoms/ions slide\nover each other for M2",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:6-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1265,7 +1969,7 @@
      "problem_md": "Explain why metals conduct electricity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 delocalised electrons IGNORE sea of electrons\n/free electrons\nM2 are free to move (throughout the structure) M2 dep on mention of\nelectrons in M1\n0 marks if reference to\nions moving",
+     "solution_md": "**Answer:** Metals conduct electricity because they have delocalized electrons that are free to move throughout the structure.\n\nIn metals, the outer electrons are not bound to any particular atom but are delocalized and can move freely throughout the entire metal structure. When a voltage is applied, these delocalized electrons can drift in a particular direction, carrying an electric current through the metal.",
      "mark_points": [
       {
        "id": "2022-01-6-c-ii-MP1",
@@ -1289,6 +1993,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 delocalised electrons IGNORE sea of electrons\n/free electrons\nM2 are free to move (throughout the structure) M2 dep on mention of\nelectrons in M1\n0 marks if reference to\nions moving",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:6-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1318,7 +2044,7 @@
      "problem_md": "Draw a ring around the functional group in ester A.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "REJECT any other atoms\nin the ring.",
+     "solution_md": "**Answer: ring the ester functional group — the carbonyl carbon together with its double-bond oxygen and the single-bond oxygen that links the two carbon chains: the –C(=O)–O– linkage.**\n\nIn ester A this group sits between the CH₃–C(=O)– part and the –O–CH₂CH₃ part. Draw the ring tightly around those three atoms; if any other atom — a neighbouring carbon or hydrogen — is caught inside the ring, the ring is the wrong group and the point is lost.",
      "mark_points": [
       {
        "id": "2022-01-7-a-i-MP1",
@@ -1353,6 +2079,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "REJECT any other atoms\nin the ring.",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:7-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1362,7 +2110,7 @@
      "problem_md": "Give the name of ester A.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ethyl ethanoate ALLOW ethylethanoate\nALLOW ethyl acetate",
+     "solution_md": "**Answer:** ethyl ethanoate\n\nEster A is formed from ethanol (ethyl alcohol) and ethanoic acid. When naming esters, the alkyl part (from the alcohol) comes first, followed by the name of the acid with the '-ic' replaced by '-ate'. Therefore, ester A is ethyl ethanoate (also known as ethyl acetate).",
      "mark_points": [
       {
        "id": "2022-01-7-a-ii-MP1",
@@ -1381,6 +2129,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ethyl ethanoate ALLOW ethylethanoate\nALLOW ethyl acetate",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:7-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1390,7 +2160,7 @@
      "problem_md": "Describe a chemical test, other than using an indicator, to show that the reaction mixture contains ethanoic acid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 add a metal such as magnesium, aluminium, must be a named metal\nzinc or iron REJECT Group 1 metals\nM2 effervescence/bubbles/fizzing ACCEPT test gas with\nlighted splint which\npops\nM2 dep on reference to\nadding a metal\nOR\nM1 add a carbonate ACCEPT any named\ncarbonate\nM2 effervescence/bubbles/fizzing\nACCEPT test gas with\nlimewater which goes\ncloudy/milky\nM2 dep on M1",
+     "solution_md": "**Answer:** Add a piece of magnesium ribbon to the reaction mixture and observe for effervescence (bubbles).\n\n*Step 1:* Add a metal such as magnesium, aluminium, zinc or iron to the reaction mixture. (Group 1 metals are rejected as they would react too vigorously.)\n\n*Step 2:* Observe for effervescence (bubbles). This indicates that hydrogen gas is being produced, which confirms the presence of ethanoic acid. Alternatively, you could test the gas with a lighted splint, which would pop, confirming it is hydrogen.\n\nAlternatively, you could:\n*Step 1:* Add a named carbonate (like sodium carbonate) to the reaction mixture.\n*Step 2:* Observe for effervescence. The gas produced would turn limewater cloudy, confirming it is carbon dioxide, which also indicates the presence of ethanoic acid.",
      "mark_points": [
       {
        "id": "2022-01-7-a-iii-MP1",
@@ -1409,6 +2179,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 add a metal such as magnesium, aluminium, must be a named metal\nzinc or iron REJECT Group 1 metals\nM2 effervescence/bubbles/fizzing ACCEPT test gas with\nlighted splint which\npops\nM2 dep on reference to\nadding a metal\nOR\nM1 add a carbonate ACCEPT any named\ncarbonate\nM2 effervescence/bubbles/fizzing\nACCEPT test gas with\nlimewater which goes\ncloudy/milky\nM2 dep on M1",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:7-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1418,7 +2210,7 @@
      "problem_md": "Explain why the molar enthalpy change (ΔH) for the reaction between ester A and water is 0 kJ/mol. In your answer, refer to the bonds broken and the bonds formed.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 C-O and one / two O-H bonds are broken and ALLOW the same bonds\nformed are broken and formed\nM2 so the same amount of energy is needed to ALLOW energy of bonds\nbreak the bonds in the reactants as is given off formed equals energy of\nwhen the bonds in the products are formed bonds broken",
+     "solution_md": "**Answer:** The same bonds are broken as are formed, so the energy absorbed equals the energy released.\n\n*Step 1:* In the reaction between ester A and water, a C-O bond and one or two O-H bonds are broken in the reactants. At the same time, the same types of bonds (C-O and O-H) are formed in the products.\n\n*Step 2:* The same amount of energy is needed to break the bonds in the reactants as is given off when the bonds in the products are formed. Therefore, the overall energy change (ΔH) is 0 kJ/mol.",
      "mark_points": [
       {
        "id": "2022-01-7-b-MP1",
@@ -1442,6 +2234,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 C-O and one / two O-H bonds are broken and ALLOW the same bonds\nformed are broken and formed\nM2 so the same amount of energy is needed to ALLOW energy of bonds\nbreak the bonds in the reactants as is given off formed equals energy of\nwhen the bonds in the products are formed bonds broken",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:7-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1451,7 +2265,7 @@
      "problem_md": "Describe what is meant by dynamic equilibrium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 the rate of the forward reaction equals the rate\nof the backward reaction\nM2 the concentrations of reactants and products REJECT concentration\nremain constant of the reactants and\nproducts are the same",
+     "solution_md": "**Answer:** At dynamic equilibrium, the rate of the forward reaction equals the rate of the backward reaction, and the concentrations of reactants and products remain constant.\n\n*Step 1:* The rate of the forward reaction (ester + water → ethanoic acid + ethanol) is equal to the rate of the backward reaction (ethanoic acid + ethanol → ester + water).\n\n*Step 2:* Although the reactions are still happening, there is no overall change in the concentrations of the reactants and products because they are being formed and consumed at the same rate. The concentrations remain constant over time.",
      "mark_points": [
       {
        "id": "2022-01-7-c-i-MP1",
@@ -1475,6 +2289,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 the rate of the forward reaction equals the rate\nof the backward reaction\nM2 the concentrations of reactants and products REJECT concentration\nremain constant of the reactants and\nproducts are the same",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:7-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1484,7 +2320,7 @@
      "problem_md": "Explain why adding a catalyst does not change the position of equilibrium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 a catalyst increases the rate of forward and\nbackward reactions\nM2 equally M2 dep on M1",
+     "solution_md": "**Answer:** A catalyst increases the rate of both the forward and backward reactions equally.\n\n*Step 1:* A catalyst works by providing an alternative reaction pathway with a lower activation energy.\n\n*Step 2:* This increases the rate of both the forward and backward reactions to the same extent. Since both rates increase equally, the ratio of the rates remains the same, and therefore the position of equilibrium does not change.",
      "mark_points": [
       {
        "id": "2022-01-7-c-ii-MP1",
@@ -1508,6 +2344,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 a catalyst increases the rate of forward and\nbackward reactions\nM2 equally M2 dep on M1",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:7-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1517,7 +2375,7 @@
      "problem_md": "The ethanoic acid produced in the reaction is completely neutralised by 22.75 cm³ of 0.150 mol/dm³ barium hydroxide solution. The equation for the neutralisation reaction is 2CH₃COOH + Ba(OH)₂ → Ba(CH₃COO)₂ + 2H₂O Calculate the amount, in moles, of ethanoic acid neutralised. Give your answer to 3 significant figures. amount = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3\nexample calculation\nM1 moles barium hydroxide = (0.150 × 22.75)÷ 1000 M1 needs to be given to\nOR 0.0034125 at least 3 sig figs\nM2 moles ethanoic acid = 0.006825 ALLOW M1 × 2\nM3 moles ethanoic acid to 3 significant figures = ALLOW answer to M2 to\n0.00683 3 significant figures.\ncorrect answer of\n0.00683 moles with or\nwithout working scores\n3 marks\nACCEPT answer in\nstandard form\nACCEPT 0.00682 if M1\ngiven to 3 sig figs\n6.83 with or without\nworking scores 2 marks",
+     "solution_md": "**Answer:** amount = 0.00683 mol\n\n*Step 1:* Calculate the moles of barium hydroxide used:\nMoles of Ba(OH)₂ = concentration × volume (in dm³) = 0.150 mol/dm³ × (22.75 cm³ ÷ 1000) = 0.0034125 mol\n\n*Step 2:* Use the stoichiometry of the reaction to find the moles of ethanoic acid. The equation shows that 2 moles of CH₃COOH react with 1 mole of Ba(OH)₂.\nMoles of CH₃COOH = 2 × moles of Ba(OH)₂ = 2 × 0.0034125 = 0.006825 mol\n\n*Step 3:* Give the answer to 3 significant figures:\n0.006825 mol = 0.00683 mol",
      "mark_points": [
       {
        "id": "2022-01-7-d-MP1",
@@ -1546,6 +2404,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "3\nexample calculation\nM1 moles barium hydroxide = (0.150 × 22.75)÷ 1000 M1 needs to be given to\nOR 0.0034125 at least 3 sig figs\nM2 moles ethanoic acid = 0.006825 ALLOW M1 × 2\nM3 moles ethanoic acid to 3 significant figures = ALLOW answer to M2 to\n0.00683 3 significant figures.\ncorrect answer of\n0.00683 moles with or\nwithout working scores\n3 marks\nACCEPT answer in\nstandard form\nACCEPT 0.00682 if M1\ngiven to 3 sig figs\n6.83 with or without\nworking scores 2 marks",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:7-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1555,7 +2435,7 @@
      "problem_md": "The structures of two organic compounds are shown. These compounds react together to form a polymer. Give the repeat unit of the polymer formed.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\ncorrect answer scores 2 marks ALLOW structure\nwithout extension bonds\nIGNORE brackets and n\nand + H₂O\nM1 three carbons from the dicarboxylic acid and two\nfrom the diol and the ester linkage\nM2 -OH lost from the dicarboxylic acid and -H lost ALLOW -OH lost from\nfrom the diol diol and -H lost from\ndicarboxylic acid",
+     "solution_md": "**Answer:** The repeat unit is -O-CH₂-CH₂-C(=O)-O-CH₂-CH₂-C(=O)-\n\n*Step 1:* Identify the two reacting compounds. One is a diol (with two -OH groups) and the other is a dicarboxylic acid (with two -COOH groups).\n\n*Step 2:* In the polymerization reaction, an -OH group from the acid and a -H atom from the alcohol are removed to form a molecule of water, creating an ester linkage (-COO-).\n\n*Step 3:* The repeat unit of the polymer is formed by the three carbon atoms from the dicarboxylic acid and the two carbon atoms from the diol, connected by the ester linkages. The structure shows the repeating pattern without the end groups or the water molecule that was eliminated.",
      "mark_points": [
       {
        "id": "2022-01-7-e-MP1",
@@ -1594,6 +2474,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\ncorrect answer scores 2 marks ALLOW structure\nwithout extension bonds\nIGNORE brackets and n\nand + H₂O\nM1 three carbons from the dicarboxylic acid and two\nfrom the diol and the ester linkage\nM2 -OH lost from the dicarboxylic acid and -H lost ALLOW -OH lost from\nfrom the diol diol and -H lost from\ndicarboxylic acid",
+      "source_reference": "MS of record for 2022-01/2C (sha256 d9f765e85867d530… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-01/2C QP (extracted part of record)",
+       "2022-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-01-2C:7-e"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

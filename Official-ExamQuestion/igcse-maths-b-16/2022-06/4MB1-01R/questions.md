@@ -1,6 +1,6 @@
 # 4MB1/01R — 2022-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-06:4MB1/01R` · qp sha256 `3fc91d5e1aa2e714…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-06:4MB1/01R` · qp sha256 `3fc91d5e1aa2e714…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (1 marks)
 
@@ -11,7 +11,10 @@ Calculate the value of 12.3 − 9.91 Give your answer as a decimal to 5 signific
 Calculate the value of 12.3 − 9.91 Give your answer as a decimal to 5 significant figures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.2092 1 B0 for 1.20920 or 1.20921
 
@@ -27,7 +30,10 @@ The nth term of a sequence is given by 7 – 4n Determine whether –123 is a te
 The nth term of a sequence is given by 7 – 4n Determine whether –123 is a term of this sequence. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7 − 4n = −123 or 4n = 130 M1 for setting the given expression equal to −123
 > or getting 4n = 130. This mark can also be achieved
@@ -59,7 +65,10 @@ x° C B The diagram shows the position of two ports, A and B, and the position o
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_3_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 133 – 90 M1 oe eg 90 – (180 – 133) or for 90 – 47 (with the
 > 47 possibly seen on the diagram)
@@ -78,7 +87,10 @@ Without using a calculator and showing all your working, calculate 7 5 2 ×3 10 
 Without using a calculator and showing all your working, calculate 7 5 2 ×3 10 9 Give your answer as a mixed number in its simplest form. ………………………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7 5 27 32 M1 correct improper fractions or clear alternative
 > 2 ×3 = × oe or method – this stage must be shown to award any
@@ -106,7 +118,10 @@ Make h the subject of 2(h – 6) = 4g + 2
 Make h the subject of 2(h – 6) = 4g + 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4g + 2 M1 for either dividing both sides by 2 or expanding
 > h − 6 = 2 g + 1 or 2h = 4 g + 2 + 12 or h − 6 = brackets correctly and adding 12 to both sides
@@ -132,7 +147,10 @@ Solve the inequality 3 – 2x < 5 + 6x
 Solve the inequality 3 – 2x < 5 + 6x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg 8 x > −2 or −2 < 8x M1 oe (eg –8x < 2) for collecting like terms
 > correctly and getting to one term in x and one
@@ -154,7 +172,10 @@ Here is a list of six numbers. 20 4π 24 5 18 −3 5 9π 42 2 3 Write down the t
 Here is a list of six numbers. 20 4π 24 5 18 −3 5 9π 42 2 3 Write down the two numbers in the list that are natural numbers …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 20 2 4 2 B2 for both correct
 > and 2 B1 for one correct (no marks if more than 2
@@ -180,7 +201,10 @@ cm Diagram NOT accurately drawn 10 cm The diagram shows a right circular solid c
 ![diagram — official paper figure (qp.pdf p.5) — shared with asset_8_q_diagram_stem](assets/asset_8_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > π ( 4 ) (10 )
 > 2 M1 for complete correct method to find volume
@@ -204,7 +228,10 @@ cm Diagram NOT accurately drawn 10 cm The diagram shows a right circular solid c
 9 1 second = 106 microseconds. Change 4.5 × 1014 microseconds into hours. Give your answer in standard form hours
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4.5 ×1014 4.5 ×1014 4.5 ×1014
 > M1 oe e.g. , or for
@@ -228,7 +255,10 @@ Patrick sells a painting for 557.75 euros. He makes a profit of 15% on the price
 Patrick sells a painting for 557.75 euros. He makes a profit of 15% on the price he paid for the painting. Calculate the price Patrick paid for the painting euros
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 557.75 100
 > M1 oe correct method eg 557.75 × or
@@ -251,7 +281,10 @@ Here are the marks that Srinjoy scored in each of 7 tests. 21 24 25 18 28 25 20
 Write down the mode of these 7 marks. After taking an 8th test, Srinjoy’s mean mark for all 8 tests is 22.5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 25 1 B1
 > No marks if more than one answer given
@@ -263,7 +296,10 @@ Write down the mode of these 7 marks. After taking an 8th test, Srinjoy’s mean
 Calculate his mark for the 8th test.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 161 + x M1 for setting up a correct equation in x or
 > = 22.5 implying a fully correct method for finding the 8th
@@ -283,7 +319,10 @@ Calculate his mark for the 8th test.
 Find the value of 12xy – 15y when x = 2 and y = –3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −27 1 B1
 
@@ -294,7 +333,10 @@ Find the value of 12xy – 15y when x = 2 and y = –3
 Factorise completely 12xy – 15y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 y ( 4 x − 5) 2 B2
 > B1 for a correct partial factorisation ie
@@ -319,7 +361,10 @@ The diagram shows a trapezium. (2x – 1) cm Diagram NOT accurately drawn 4 cm (
 ![diagram — official paper figure (qp.pdf p.7) — shared with asset_13_q_diagram_stem](assets/asset_13_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 M1 for setting up a correct equation in x
 > ( 4 ) ⎡⎣( 2 x − 1) + ( 3x + 2 )⎤⎦ = 28
@@ -350,7 +395,10 @@ The diagram shows a farmer’s field that is in the shape of a ΔABC The farmer 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_14_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for construction lines and perpendicular
 > bisector of AB
@@ -384,7 +432,10 @@ y y–x=2 Diagram NOT accurately drawn R O x 3x + y = 15 The diagram shows part 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_15_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y−x 2 B1 condone strict inequalities eg y – x < 2 for all
 > three marks. Allow any re-arrangement provided
@@ -410,7 +461,10 @@ The diagram shows the square ACEF and the equilateral triangles ABC and CDE Prov
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_16_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > In ECB and ACD
 > AC = CE - sides of the square ACEF are equal
@@ -440,7 +494,10 @@ Without using a calculator and showing all your working, express 4−2 3 3 +1 in
 Without using a calculator and showing all your working, express 4−2 3 3 +1 in the form a 3 + b where a and b are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 − 2 3 ⎛ 4 − 2 3 ⎞⎛ 3 − 1 ⎞ M1 for multiplying numerator and denominator
 > = by 3 − 1 or 1 − 3
@@ -484,7 +541,10 @@ In the diagram, P, Q and R are points on a circle with centre O PRS is a straigh
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_18_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠POQ = 2 ( ∠PRQ ) M1 for a correct use of angle at centre theorem
 > ∠PRQ = 180 − 118 M1 for complete method to find ∠OQP
@@ -524,7 +584,10 @@ C Diagram NOT accurately drawn 6m B 24° O D A In the diagram A, B and C are poi
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_19_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 CD or AD
 > tan 24 = M1 oe eg = or any other
@@ -574,7 +637,10 @@ Use this information and the information in the histogram to complete the table.
 ![diagram — official paper figure (qp.pdf p.14) — shared with ?](assets/asset_20_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 25, 5, 15 2 B2 all correct
 > B1 for one correct
@@ -588,7 +654,10 @@ Use the information in the table to complete the histogram. ![histogram — offi
 ![diagram — official paper figure (qp.pdf p.14) — shared with ?](assets/asset_20_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Remaining frequency densities are 1, 0.75, 0.25 M1 for one correct bar or correctly stating all
 > Missing bars are 4, 3 and 1 square high three required frequency densities
@@ -615,7 +684,10 @@ The points A and B are such that the coordinates of A are (3, –2) and BA = 4
 Find the coordinates of point B ( …………… , …………… ) The point C has coordinates (m, n) where m > 3 → Given that ½ AC ½ = 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 3⎞ ⎛1⎞ M1 (oe) or for one correct coordinate or for
 > OB = + −2 ⎠ ⎝ −4 ⎠ ( −4, 6 )
@@ -628,7 +700,10 @@ Find the coordinates of point B ( …………… , …………… ) The point 
 find an expression for m in terms of n m =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ m − 3⎞ 2 M1 for obtaining a correct expression for AC
 >  ⇒ AC = ( m − 3) + ( n + 2 )
@@ -679,7 +754,10 @@ G H Diagram NOT accurately drawn F E cm³ − 8x B C 18 x cm A 3 cm D 1 − 2x T
 find the value of k Show your working clearly. k = Given that x = 0.3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 18 x M1 for a correct use of Pythagoras involving AC oe
 > $AD^2$ + $CD^2$ = $AC^2$ ⇒ $AC^2$ = 9 + 9
@@ -753,7 +831,10 @@ calculate the volume, in cm³, of the cuboid
 …………… cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 18 x ⎞ ⎛ ⎞ M1 for a correct expression for the volume (allow
 > k
@@ -781,7 +862,10 @@ A dice has eight faces numbered 1, 2, 3, 4, 5, 6, 7 and 8 The table shows inform
  When the dice is rolled once, the probability that the dice will land on the number 5 is 0.2 The dice is rolled 250 times. Calculate an estimate for the number of times the dice will land on an odd number.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 y − 1 = 0.2 M1 can be implied by a correct value of y seen
 > y = 0.4 A1
@@ -821,7 +905,10 @@ A= B= −3 4 2 2 Find
 A – B 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −5 −1⎞ 2 B2
 >  or B1 for a 2 × 2 matrix with 2 or 3 correct
@@ -835,7 +922,10 @@ A – B
 3A + 2B The matrix C is such that A = BC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛0 7⎞ 2 B2
 >  or B1 for a 2 × 2 matrix with 2 or 3 correct
@@ -849,7 +939,10 @@ A – B
 Find C C= 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 ⎛ 2 −2 ⎞ B2
 > B −1 = or B1 for correct determinant or B1 for
@@ -881,7 +974,10 @@ A Diagram NOT accurately drawn 5 cm B E x cm 15 cm 120° y cm D 7x cm C A, B, C 
 Find the value of x and the value of y Show your working clearly. x = y = Given that area of ΔABE : area of ΔCDE = 1 : n
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 y = 15 x ( ⇒ y = 3x ) M1 for correct application of intersecting chord
 > theorem
@@ -934,7 +1030,10 @@ Find the value of x and the value of y Show your working clearly. x = y = Given 
 find the value of n n =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AE 1 ED 5 M1 (oe e.g. EB : EC = x : y or their y (possibly in
 > AE : ED = 5 : 15 or or 3 or or terms of x from (a)) or consider
@@ -962,7 +1061,10 @@ The equation of a curve C is y = (kx 2 – 2)(x + 3), where k is a constant. The
 Show that the x coordinates of the stationary points on C satisfy the equation 3x2 + 6x – 1 = 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dy M1 for expanding to obtain a cubic in x with four
 > y = kx3 + 3kx 2 − 2 x − 6 ⇒ = ... terms and attempting to differentiate (with at least
@@ -995,7 +1097,10 @@ Show that the x coordinates of the stationary points on C satisfy the equation 3
 Write 3x 2 + 6x – 1 in the form a(x + b)² + c where a, b and c are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 ( x + 1) − 4
 > 3 B1 for a = 3, B1 for b = 1 and B1 for c = −4
@@ -1008,7 +1113,10 @@ Write 3x 2 + 6x – 1 in the form a(x + b)² + c where a, b and c are integers.
 Hence find the exact x coordinate of each of the stationary points on C Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 ( x + 1) = 4 ⇒ x = ...
 > 2 M1 for correct order of operations to find x from
@@ -1035,7 +1143,10 @@ x is directly proportional to w 3 y is inversely proportional to w y = 2 when x 
 x is directly proportional to w 3 y is inversely proportional to w y = 2 when x = Find the value of p and the value of q such that xy p = q p = q =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x = k1w3 M1 – the first two M marks can be awarded if
 > using the same letter for the constant of

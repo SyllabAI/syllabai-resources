@@ -251,6 +251,21 @@ python3 "$RES/scripts/official_examq_enrich_verify.py" \
   || { echo "ENRICH-VERIFY FAILED — corpus NOT shippable"; battery_end 1; finish_receipt; exit 1; }
 battery_end 0
 
+battery_begin "solution-contract"
+# T-OEQ-SOLUTION-CONTRACT-1: the canonical solution contract battery —
+# module laws + corpus shape + masquerade scan + sum law + coverage anchors +
+# migration receipts (scripts/official_examq_solution_contract_tests.py),
+# the S5 census artifacts (census/SOLUTION-CENSUS.{json,md}) and the G8
+# solution coverage & readiness audit (G8-SOLUTION-AUDIT.{json,md}).
+python3 "$RES/scripts/official_examq_solution_contract_tests.py" \
+  || { echo "SOLUTION-CONTRACT FAILED — corpus NOT shippable"; battery_end 1; finish_receipt; exit 1; }
+python3 "$RES/scripts/official_examq_solution_census.py" --root "$ROOT" \
+  --out "$ROOT/census/SOLUTION-CENSUS.json" --md "$ROOT/census/SOLUTION-CENSUS.md" --quiet \
+  || { echo "SOLUTION-CENSUS FAILED"; battery_end 1; finish_receipt; exit 1; }
+python3 "$RES/scripts/official_examq_g8_solution_audit.py" --root "$ROOT" \
+  || { echo "G8 SOLUTION AUDIT: structural violations — corpus NOT shippable (coverage gaps are disclosed data, structural violations are not)"; battery_end 1; finish_receipt; exit 1; }
+battery_end 0
+
 # gate: every canary must hold before this corpus is shippable
 battery_begin "g9-static"
 # G9 learner-surface static leg (benchmark/README.md): the frozen rendered-question

@@ -1,6 +1,6 @@
 # 4PH1/2P — 2020-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-06:4PH1/2P` · qp sha256 `c10b95175e0fbb0b…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-06:4PH1/2P` · qp sha256 `c10b95175e0fbb0b…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (13 marks)
 
@@ -15,7 +15,10 @@ The diagram shows the arrangement of particles in solid nitrogen. Draw the arran
 ![diagram — official paper figure (qp.pdf p.4)](assets/asset_1_a_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > particles with larger spaces between them; max space in body or
 > surface one of
@@ -30,7 +33,10 @@ The diagram shows the arrangement of particles in solid nitrogen. Draw the arran
 Describe the motion of the particles in liquid nitrogen.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > particles {slide/move/flow} past each other; ignore ‘more freely’
 
@@ -41,7 +47,10 @@ Describe the motion of the particles in liquid nitrogen.
 Give a safety precaution the teacher should take when pouring the liquid nitrogen.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > safety goggles/gauntlets/gloves/not splashing/eq;
 
@@ -54,7 +63,10 @@ State the name of the apparatus that the teacher should use to measure the mass 
 ![apparatus — official paper figure (qp.pdf p.4) — shared with 1(a)(i)](assets/asset_1_a_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > balance; condone ‘scales’
 > ignore ‘meter(s)’
@@ -68,7 +80,10 @@ The table shows the teacher’s results. mass of container in g 75 mass of conta
 ![table — official paper figure (qp.pdf p.5)](assets/asset_1_b_iii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 74 (g);
 
@@ -79,7 +94,10 @@ The table shows the teacher’s results. mass of container in g 75 mass of conta
 State the formula linking density, mass and volume.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > density = mass/volume; allow any accepted
 > letters for density,
@@ -93,7 +111,10 @@ State the formula linking density, mass and volume.
 Calculate the density of the liquid nitrogen. Give a suitable unit. density = unit =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; ECF for incorrect
 > mass
@@ -111,7 +132,10 @@ Calculate the density of the liquid nitrogen. Give a suitable unit. density = un
 Over time, the liquid nitrogen warms up and changes state from a liquid into a gas. Describe the changes to the arrangement and motion of particles when the liquid nitrogen changes state.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (particles) far apart / much further apart;
 > particles move with (much) higher speed / have allow KE for kinetic
@@ -133,7 +157,10 @@ This question is about a demonstration to show the link between current and char
 The two metal plates have no charge before the power supply is connected. When plate Y is connected to the positive terminal of the power supply, the plate becomes positively charged. Explain how plate Y gains a positive charge.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > plate loses negatively charged particles; reject response that
 > infers positive electrons
@@ -148,7 +175,10 @@ The two metal plates have no charge before the power supply is connected. When p
 The metal ball becomes positively charged when it touches plate Y. The metal ball then moves away from plate Y towards plate X. Explain why the metal ball moves away from plate Y.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > plate and ball have same (sign) charge;
 > (so there is a) repulsive force on the ball (from accept ‘attractive force
@@ -165,7 +195,10 @@ The metal ball becomes positively charged when it touches plate Y. The metal bal
 Give a reason why the ball is made of metal.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > metal is a conductor; allow ‘it conducts’
 
@@ -176,7 +209,10 @@ Give a reason why the ball is made of metal.
 State the formula linking charge transferred, current and time taken.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > charge (transferred) = current x time; allow standard symbols
 > and rearrangements
@@ -190,7 +226,10 @@ State the formula linking charge transferred, current and time taken.
 Calculate the current if the metal ball takes 0.45 seconds to travel from plate Y to plate X. current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution and rearrangement;
 > evaluation;
@@ -210,7 +249,10 @@ Calculate the current if the metal ball takes 0.45 seconds to travel from plate 
 Suggest why the current increases if the voltage of the power supply is increased.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any ONE of:
 > • larger charge transfer (per trip); ignore ‘V=IR’ argument
@@ -226,7 +268,10 @@ Give the name of the apparatus that can be used to measure current.
 ![apparatus — official paper figure (qp.pdf p.8) — shared with asset_2_c_apparatus_stem](assets/asset_2_c_apparatus_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ammeter;
 > Answer Notes Marks
@@ -245,7 +290,10 @@ The diagram shows some of the forces acting on a large rubbish bin on wheels. F 
 The weight of the bin acts through point G. Give the name of point G.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > centre of gravity; allow centre of mass
 
@@ -261,7 +309,10 @@ What is the weight of the bin?
 - **(D)** 23 000 N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (230 N);
 > A is not correct as this is the mass of the bin;
@@ -277,7 +328,10 @@ What is the weight of the bin?
 State the principle of moments.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (in equilibrium) sum of clockwise moments = sum condone ‘clockwise
 > of anticlockwise moments; moment = anticlockwise
@@ -290,7 +344,10 @@ State the principle of moments.
 A person applies force F to the bin to keep it stationary. Calculate the magnitude of force F. magnitude of force F = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > calculation of moment of weight or expression for ignore POT for this MP
 > moment of F;
@@ -311,7 +368,10 @@ A person applies force F to the bin to keep it stationary. Calculate the magnitu
 State the magnitude and direction of the force applied to the person by the bin. magnitude = N direction =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Magnitude=candidate’s answer for (iii); expect 87 N
 > direction: down(wards);
@@ -329,7 +389,10 @@ The photograph shows a solar power farm. © Alessandro Pierpaoli/Shutterstock
 Discuss the advantages and disadvantages of using solar power rather than fossil fuels to generate electricity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FOUR from:
 > advantages:
@@ -355,7 +418,10 @@ Solar panels produce direct current (d.c.). The National Grid in many countries 
 > 🖼 crop required: grid (qp.pdf p.13)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > d.c. travels in one direction only;
 > a.c. changes direction frequently/continuously;
@@ -373,7 +439,10 @@ This question is about using radio waves to track an aeroplane. aeroplane aerial
 Radio waves are emitted from an aerial at an airport, and are then reflected back to the aerial from an aeroplane. The time taken between emitting the radio waves and receiving the waves back at the aerial is 1.9 milliseconds. Show that the aeroplane is approximately 300 km away from the aerial. [speed of radio waves = 3.0 × 10⁵ km/s]
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use/substitution of distance = average speed x time; reject use of
 > $v = f\lambda$
@@ -395,7 +464,10 @@ Radio waves are emitted from an aerial at an airport, and are then reflected bac
 As the aeroplane travels away from the airport, it sends a signal to the airport using radio waves with a wavelength of 1.2 m. When the signal is received at the airport, the wavelength is 1.1 × 10⁻⁶ m longer than when it is emitted by the aeroplane. Calculate the speed of the aeroplane using the formula change of wavelength speed of aeroplane wavelength speed of radio wave [speed of radio waves = 3.0 × 10⁸ m/s] speed of aeroplane = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation Δλ/λ = v/c ;
 > rearrangement;
@@ -426,7 +498,10 @@ The Parker Solar Probe is a spacecraft that was launched in 2018 on a mission to
 Explain why the outer surface of the tile is painted white.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reference to reflection or absorption; ignore reference to
 > emission
@@ -439,7 +514,10 @@ Explain why the outer surface of the tile is painted white.
 Explain how the small pockets of trapped air help to reduce thermal energy transfer from the outer surface to the inner surface of the tile.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from:
 > air is a (good) insulator / poor conductor;
@@ -453,7 +531,10 @@ Explain how the small pockets of trapped air help to reduce thermal energy trans
 The electric circuits inside the spacecraft are cooled by 4.5 kg of water. The initial temperature of the water is 35 oC. The thermal store of the water increases by 210 kJ. Calculate the final temperature of the water. [specific heat capacity of water = 4200 J/kg oC] final temperature = oC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation (energy = mcΔθ);
 > rearrangement;
@@ -483,7 +564,10 @@ Diagram 1 shows a loop of wire connected to a power supply. loop of wire + − v
 Describe how to find the shape of the magnetic field produced by the loop of wire.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > EITHER
 > plotting compass;
@@ -508,7 +592,10 @@ Diagram 2 shows the view from above the card with two cross-sections of the loop
 ![diagram — official paper figure (qp.pdf p.19)](assets/asset_7_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one field line passing through middle from top to bottom;
 > circular/elliptical field lines around wires;
@@ -524,7 +611,10 @@ These diagrams show the magnetic field acting on a cross-section of wire when th
 ![diagram — official paper figure (qp.pdf p.20)](assets/asset_7_c_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A;
 > B is not right as the force cannot be generated by the LHR.
@@ -538,7 +628,10 @@ These diagrams show the magnetic field acting on a cross-section of wire when th
 The magnetic field acting on the cross-section of wire is produced by the current in the other side of the loop of wire. Explain why there is no effect on the direction of the force on the cross-section of wire when the direction of the current in the loop is reversed. (Total for Question 7 =10 marks)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > current (in one wire) and field (from other wire) both reversed;
 > the two effects cancel (so no change); DOP
@@ -559,7 +652,10 @@ Welding is a process where pieces of metal are melted and then joined together. 
 State the name of this type of transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > step-down;
 
@@ -570,7 +666,10 @@ State the name of this type of transformer.
 State the formula linking the turns ratio, the input voltage and the output voltage for a transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > input (primary) voltage primary turns allow V for
 > = ;
@@ -593,7 +692,10 @@ Use information from the table to calculate the output current of the transforme
 ![table — official paper figure (qp.pdf p.23) — shared with asset_8_c_table_stem](assets/asset_8_c_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into correct turns ratio equation;
 > rearrangement to find Vs;
@@ -615,7 +717,10 @@ Use information from the table to calculate the output current of the transforme
 A fuse is installed in the plug which supplies the input current. Which fuse should be used in this plug? A 3A B 5A C 10 A D 13 A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D;
 > A, B and C are all rated below the nominal current of the

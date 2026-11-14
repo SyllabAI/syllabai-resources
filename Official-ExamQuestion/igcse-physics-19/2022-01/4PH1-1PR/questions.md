@@ -1,6 +1,6 @@
 # 4PH1/1PR — 2022-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-01:4PH1/1PR` · qp sha256 `19c423c689cccd5b…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-01:4PH1/1PR` · qp sha256 `19c423c689cccd5b…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 ### 1(a) [1]
@@ -13,7 +13,10 @@ Bismuth‑207 is a gamma emitter and is represented by the symbol 207 83 Bi How 
 - **(D)** 290
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (124);
 > A is incorrect because this is the number of protons
@@ -32,7 +35,10 @@ Which of these gives the best description of gamma radiation?
 - **(D)** a subatomic particle with mass, but with no charge
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (a high frequency electromagnetic wave);
 > A is incorrect because this is the description of alpha radiation
@@ -48,7 +54,10 @@ A technician uses this method to investigate the penetration power of gamma radi
 ![table — official paper figure (qp.pdf p.5)](assets/asset_1_c_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all 4 rows correct = 3 marks;;;
 > 2-3 rows correct = 2 marks;;
@@ -73,7 +82,10 @@ Which of these is another example of ionising radiation?
 - **(D)** ultraviolet  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (ultraviolet);
 > A is incorrect because frequencies lower than visible light are non-ionising
@@ -87,7 +99,10 @@ Which of these is another example of ionising radiation?
 Give one use of x‑rays and one use of gamma rays. x‑rays gamma rays
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one use for x-rays;
 > e.g. taking photos or detecting of (broken) bones, allow treating cancer /
@@ -104,7 +119,10 @@ Give one use of x‑rays and one use of gamma rays. x‑rays gamma rays
 State the formula linking speed, frequency and wavelength of a wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > speed = frequency × wavelength; allow standard symbols and
 > rearrangements e.g.
@@ -118,7 +136,10 @@ State the formula linking speed, frequency and wavelength of a wave.
 Calculate the wavelength of a gamma ray with a frequency of 2.8 × 10¹⁹ Hz. [speed of gamma ray = 3.0 × 10⁸ m/s] wavelength = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -135,7 +156,10 @@ Calculate the wavelength of a gamma ray with a frequency of 2.8 × 10¹⁹ Hz. [
 X‑rays and gamma rays are electromagnetic waves. Which of these graphs is correct for waves travelling at a constant speed? frequency frequency 0 0 0 0 wavelength wavelength A B frequency frequency 0 0 0 0 wavelength wavelength C D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B;
 > A is incorrect because it shows an exponential relationship
@@ -159,7 +183,10 @@ Give a reason why the two magnets shown in the diagram will repel each other.
 ![diagram — official paper figure (qp.pdf p.8) — shared with asset_3_a_diagram_stem](assets/asset_3_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that like poles repel;
 
@@ -170,7 +197,10 @@ Give a reason why the two magnets shown in the diagram will repel each other.
 Give a reason why the top plate of the balance is not affected by the magnetic fields of the magnets.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > it is made of plastic / idea that plastic is non-
 > magnetic;
@@ -184,7 +214,10 @@ Complete the diagram by drawing the shape and direction of the magnetic field pa
 ![diagram — official paper figure (qp.pdf p.8) — shared with asset_3_a_diagram_stem](assets/asset_3_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct shape e.g. lines deviating away from both reject if any field lines touch
 > magnets; or cross except at pole
@@ -198,7 +231,10 @@ Complete the diagram by drawing the shape and direction of the magnetic field pa
 Explain how the balance reading will change if magnet A is brought closer to magnet B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reading will increase;
 > (because) magnetic field / (repulsive) force will be allow statement to the effect
@@ -212,7 +248,10 @@ Explain how the balance reading will change if magnet A is brought closer to mag
 Explain how the balance reading will change if the poles of magnet A are reversed but the distance between the magnets remains constant.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reading will decrease; allow reading will become
 > negative / zero ;
@@ -233,7 +272,10 @@ This question is about scalar quantities and vector quantities.
 Give a similarity and a difference for scalar quantities and vector quantities. similarity difference
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > both have magnitude;
 > (only) vectors have a direction;
@@ -245,7 +287,10 @@ Give a similarity and a difference for scalar quantities and vector quantities. 
 The box gives some physical quantities. Draw a circle around each physical quantity that is a scalar. acceleration charge force power temperature velocity weight
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > charge; if 4 circled,
 > 2 marks max.
@@ -262,7 +307,10 @@ The diagram shows four forces acting on an object. Calculate the size and direct
 ![diagram — official paper figure (qp.pdf p.10)](assets/asset_4_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (resultant force =) 6 (N); ignore sign
 > (direction =) left; allow indication of same
@@ -282,7 +330,10 @@ The chart shows the efficiencies of different methods of generating electricity.
 The chart shows that the geothermal power station has an efficiency of 15%. Explain what is meant by an efficiency of 15%.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that 15% of total energy; allow reverse argument e.g.
 > 85% of total energy is wasted
@@ -295,7 +346,10 @@ The chart shows that the geothermal power station has an efficiency of 15%. Expl
 A small hydroelectric power station has a useful energy output of 6.0 kJ. Calculate the total energy input for this power station using information from the chart. total energy input = kJ
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct efficiency read from graph;
 > substitution into efficiency formula; allow ecf from incorrect
@@ -319,7 +373,10 @@ A small hydroelectric power station has a useful energy output of 6.0 kJ. Calcul
 Name a fuel used in the reactor of a nuclear power station.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > uranium or plutonium; allow specifically named fuel
 > e.g. uranium-235, plutonium-
@@ -333,7 +390,10 @@ Name a fuel used in the reactor of a nuclear power station.
 These sentences describe the process of nuclear fission. Complete these sentences by writing a suitable word in each blank space. A nucleus absorbs a The nucleus formed splits because it is The nucleus splits into two smaller nuclei called nuclei and two or three The energy released is transferred into the energy store of the fission products.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > neutron;
 > unstable;
@@ -358,7 +418,10 @@ Stars can be classified using their surface temperature. Complete Table 2 by giv
 ![table — official paper figure (qp.pdf p.14)](assets/asset_6_a_i_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ;;;
 > all four stars in the correct positions = 3 marks
@@ -374,7 +437,10 @@ Name the star in Table 1 that does not follow a similar evolutionary path to the
 ![table — official paper figure (qp.pdf p.14) — shared with asset_6_a_table_stem](assets/asset_6_a_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Antares (A);
 
@@ -385,7 +451,10 @@ Name the star in Table 1 that does not follow a similar evolutionary path to the
 The life cycle of a star begins in a nebula. Describe how a main sequence star is formed from a nebula.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. nebula is (cold) cloud of dust/gas;
@@ -402,7 +471,10 @@ The life cycle of a star begins in a nebula. Describe how a main sequence star i
 Describe how a main sequence star becomes a white dwarf.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. idea that hydrogen fusion stops (in core); condone idea of hydrogen
@@ -433,7 +505,10 @@ Describe an experiment to determine the refractive index of a glass block. In yo
 > 🖼 crop required: diagram (qp.pdf p.16)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from MP1-MP7: allow marking points from
 > diagram
@@ -460,7 +535,10 @@ Describe an experiment to determine the refractive index of a glass block. In yo
 Give two uses of total internal reflection. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > optical fibres;
 > named prismatic use e.g. cats eye reflector,
@@ -480,7 +558,10 @@ Give two uses of total internal reflection. 1 2
 Name the wave behaviour that causes the sound waves to change direction when they reach the fish.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reflection;
 
@@ -493,7 +574,10 @@ The table gives some data about the sound waves used. frequency of sound waves 4
 ![table — official paper figure (qp.pdf p.18)](assets/asset_8_a_ii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into speed = distance / time; ignore units
 > condone incorrect conversion
@@ -522,7 +606,10 @@ The table gives some data about the sound waves used. frequency of sound waves 4
 Estimate the distance travelled by a 2 MHz wave when its amplitude is 25% of its original value. distance = cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.0 ± 0.5 (cm); accept ‘3’
 
@@ -535,7 +622,10 @@ Describe what the graph shows about the penetrating ability of high frequency so
 ![graph — official paper figure (qp.pdf p.19) — shared with asset_8_b_graph_stem](assets/asset_8_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. all frequencies show reduction in amplitude
@@ -572,7 +662,10 @@ A light emitting diode (LED) is represented using the symbol Draw a LED on the c
 ![diagram — official paper figure (qp.pdf p.20) — shared with asset_9_a_diagram_stem](assets/asset_9_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > LED drawn on branch of circuit containing only R1;
 > LED drawn in the correct orientation;
@@ -586,7 +679,10 @@ Draw an ammeter on the circuit diagram that will measure the current in the cell
 ![diagram — official paper figure (qp.pdf p.20) — shared with asset_9_a_diagram_stem](assets/asset_9_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct ammeter symbol drawn on main branch of
 > circuit and in series with cell;
@@ -598,7 +694,10 @@ Draw an ammeter on the circuit diagram that will measure the current in the cell
 The voltage across the cell is 4.5 V. Explain how the voltage across R2 compares with the voltage across the cell.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltage across R2 is the same / 4.5 V;
 > (because) they are in parallel; allow higher level answers in
@@ -612,7 +711,10 @@ The voltage across the cell is 4.5 V. Explain how the voltage across R2 compares
 State the formula linking energy transferred, charge and voltage.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > energy (transferred) = charge × voltage; allow standard symbols and
 > rearrangements
@@ -626,7 +728,10 @@ State the formula linking energy transferred, charge and voltage.
 The voltage across the cell stays constant at 4.5 V. Calculate the charge transferred through the cell when the cell transfers 4.1 J of energy. charge transferred = C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -643,7 +748,10 @@ The voltage across the cell stays constant at 4.5 V. Calculate the charge transf
 A student investigates how the current in resistor R2 varies with the voltage across it. Describe how the circuit could be modified for the student to do this investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that a voltmeter is needed;
 > voltmeter should be connected across / in parallel
@@ -670,7 +778,10 @@ A student does an experiment to determine the acceleration due to gravity, g. Th
 Show that the acceleration of the steel ball is approximately 9.6 m/s² . acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into a = ∆v / t;
 > evaluation to 3 or more s.f.;
@@ -685,7 +796,10 @@ Show that the acceleration of the steel ball is approximately 9.6 m/s² . accele
 Explain why the student’s value for the acceleration of the steel ball is lower than the accepted value for the acceleration due to gravity, g.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that air resistance / friction also acts on ball; allow drag
 > which opposes the ball’s weight; allow idea that frictional force
@@ -703,7 +817,10 @@ Explain why the student’s value for the acceleration of the steel ball is lowe
 Calculate the distance between the light gates. distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into v² = u² + 2×a×s; allow use of a=9.6, 9.8, 9.81 or
 > rearrangement;
@@ -729,7 +846,10 @@ Plot a graph of the student’s results on the grid.
 ![grid — official paper figure (qp.pdf p.24) — shared with 10(b)(i)](assets/asset_10_b_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable scale on both axes;
 > all points plotted correctly to nearest half square;
@@ -741,7 +861,10 @@ Plot a graph of the student’s results on the grid.
 Draw the curve of best fit. Distance between light gates in m Time taken in s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > smooth curve drawn with an even distribution of ECF candidate plotting
 > data points either side;
@@ -755,7 +878,10 @@ Explain how the graph shows that the steel ball is accelerating as it falls.
 ![graph — official paper figure (qp.pdf p.24) — shared with 10(b)(i)](assets/asset_10_b_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > gradient of graph is equal to the speed / velocity
 > of the ball;
@@ -782,7 +908,10 @@ The photograph shows a mechanic pumping air into a car tyre. (Source: Rido/Shutt
 Before being pumped into the tyre, some air has a volume of 0.0043 m³ at a pressure of 100 kPa. The pressure of this air inside the tyre is 270 kPa. Calculate the volume of this air inside the tyre, assuming the temperature of the air does not change. Give your answer in standard form. volume = m³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into p₁ × V₁ = p₂ × V₂ OR
 > rearrangement;
@@ -801,7 +930,10 @@ Before being pumped into the tyre, some air has a volume of 0.0043 m³ at a pres
 Using ideas about particles, explain why the air pressure inside the tyre is lower on a cold winter day than on a warm summer day.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that particles move more slowly at lower allow RA if clear
 > temp; allow lower kinetic energy
@@ -820,7 +952,10 @@ Using ideas about particles, explain why the air pressure inside the tyre is low
 The air pressure in the tyre is 270 kPa when the air temperature is 20 °C. On a cold winter day, the temperature is 2 °C. Determine whether the tyre pressure warning light will show in the car on the cold winter day. [assume tyre volume does not change]
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dimensionally correct substitution into ignore units
 > p₁ / T₁ = p₂ / T₂;
@@ -850,7 +985,10 @@ The photograph shows a recyclable box designed for transporting cold food. layer
 Give a reason why there is a net transfer of energy from the outside of the box to the inside of the box during transportation in a hot country.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that the temperature outside the box is however described
 > greater than the temperature inside the box;
@@ -864,7 +1002,10 @@ Give a reason why there is a net transfer of energy from the outside of the box 
 Explain how the box is designed to reduce energy transfer by conduction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. air / cardboard is a poor conductor / (good) ignore idea of trapped air
@@ -884,7 +1025,10 @@ Explain how the box is designed to reduce energy transfer by conduction.
 Explain how the box is designed to reduce energy transfer by convection.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that air (particles) cannot move around; e.g. air cannot flow or air
 > trapped
@@ -900,7 +1044,10 @@ Explain how the box is designed to reduce energy transfer by convection.
 A student suggests that painting the inner surfaces of the box a different colour would help to reduce the rate of energy transfer to the cold food. Explain which colour the inner surfaces of the box should be painted.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > white / silver ;
 > (because) these are poor emitters of infrared / accept ‘radiators’ for

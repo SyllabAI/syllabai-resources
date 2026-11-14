@@ -45,9 +45,20 @@ UPLOAD = Path(os.environ.get("EXAMQ_UPLOAD_DIR", "/home/z/my-project/upload"))
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 from official_examq_text_repairs import repair_source_text
+from official_examq_solution_contract import (
+    SOLUTION_STATUSES, SERVING_ALLOWED_REVIEW,
+    masquerade as _sc_masquerade, provenance_ok as _sc_provenance_ok,
+    part_ident as _sc_part_ident, mark_points_sum_ok as _sc_mp_sum_ok,
+)
 
-SCHEMA = "syllabai.official-paper-questions/0.2"
-CONVERTER_VERSION = "0.33.0"  # see Official-ExamQuestion/CHANGELOG.md + LEDGER.md
+SCHEMA = "syllabai.official-paper-questions/0.3"
+# 0.3 (T-OEQ-SOLUTION-CONTRACT-1): the canonical solution contract —
+# solution_md is the SyllabAI-authored teaching explanation (explicit
+# provenance, review-backed); the verbatim MS block relocates to
+# official_mark_scheme.text_md (evidence of record, never deleted);
+# solution_status is the explicit authorship/serving state. Additive and
+# backward-compatible; the laws live in Official-ExamQuestion/SOLUTION-CONTRACT.md.
+CONVERTER_VERSION = "0.34.0"  # see Official-ExamQuestion/CHANGELOG.md + LEDGER.md
 # v0.21.0 (F85, the QP-side wave): two 4PH1-gated QP parser fixes — (1) the
 # repeat-first-label print-defect completion in parse_mcq_block, (2) the
 # marks-law structural disqualification in finalize_part. Chemistry/4MB1
@@ -2695,6 +2706,12 @@ def main():
                     help="paper series folder, e.g. 2020-11 (baseline), 2019-06, 2020-01, 2021-06, 2022-06, 2024-06")
     ap.add_argument("--paper", default=None,
                     help="paper variant code (F34); defaults to the spec's default paper")
+    ap.add_argument("--enrichment", default=None,
+                    help="SOLUTION-ENRICH.json overlay path (v0.34.0 solution contract); "
+                         "default: the Official-ExamQuestion ledger of record when present")
+    ap.add_argument("--no-enrichment", action="store_true",
+                    help="disable the authored-solution overlay (proving-honest-missing mode; "
+                         "every part lands solution_status missing)")
     args = ap.parse_args()
     cfg = SPECS[args.spec]
     series = args.series
@@ -2708,6 +2725,18 @@ def main():
     ACTIVE_PUA_OVERRIDES = cfg.get("pua_overrides", {})
     ACTIVE_SPEC_CODE = cfg["spec_code"]
     ACTIVE_FOOTER_RE = re.compile(cfg["footer_re"])
+    # v0.34.0 solution contract: the authored-solution overlay of record.
+    global SOLUTION_ENRICH
+    SOLUTION_ENRICH = None
+    if not args.no_enrichment:
+        _enrich_path = (Path(args.enrichment) if args.enrichment
+                        else SCRIPTS_DIR.parent / "Official-ExamQuestion" / "SOLUTION-ENRICH.json")
+        if _enrich_path.exists():
+            SOLUTION_ENRICH = json.loads(_enrich_path.read_text()).get("entries", {})
+        elif args.enrichment:
+            raise SystemExit(f"--enrichment path does not exist: {_enrich_path}")
+        # absent default ledger -> no overlay; every part lands solution_status
+        # "missing" (honest, disclosed) — the contract never fabricates content.
     QP_PDF, MS_PDF = P["qp_pdf"], P["ms_pdf"]
     QP_TXT, MS_TXT = P["qp_txt"], P["ms_txt"]
     MANIFEST, OUT = P["manifest"], P["out"]
@@ -4721,6 +4750,71 @@ def main():
                     f"A–D run required the next letter; completed per the "
                     f"canonical printed run — MS of record corroborates; F85)")
 
+    # ---- solution contract assembly (v0.34.0, T-OEQ-SOLUTION-CONTRACT-1) -----
+    # SOLUTION-CONTRACT.md S-L1..S-L6: the verbatim MS block relocates to
+    # official_mark_scheme.text_md (evidence of record, never deleted);
+    # solution_md becomes the SyllabAI-authored teaching explanation only —
+    # from the reviewed enrichment overlay when one exists, else honestly
+    # missing (never MS text, never fabricated). Provenance is explicit;
+    # authorship is never inferred from edit_status or placement.
+    def _part_slug(pn):
+        return pn.replace("(", "-").replace(")", "")
+
+    def _solution_provenance(entry):
+        return {
+            "authorship": "syllabai",
+            "creation_method": "authored",
+            "source_references": [
+                f"{series}/{paper} QP (extracted part of record)",
+                f"{series}/{paper} MS (marking evidence: official_mark_scheme.text_md)",
+                f"SOLUTION-ENRICH.json#{entry['_ledger_key']}",
+            ],
+            "review_status": entry.get("review"),
+            "reviewed_by": ("official_examq_enrich_verify.py V1–V7 fail-closed "
+                            "build-time verification + evidence packs "
+                            "(run_all 'enrich-verify' leg)"),
+            "reviewed_at": None,  # review of record is the battery receipt, not a per-entry timestamp
+            "validation_version": "enrich-verify/0.1",
+        }
+
+    for _q in doc_questions:
+        for _p in _q["parts"]:
+            _sol_old = (_p.get("solution_md") or "").strip() or None
+            _corr = []
+            for _e in (_p.get("edits") or []):
+                if isinstance(_e, dict) and "solution_md" in (_e.get("field") or ""):
+                    _corr.append({"tool": _e.get("tool"), "kind": _e.get("kind"),
+                                  "evidence_ref": _e.get("evidence_ref")})
+            _vt_sol = (_p.get("value_trace") or {}).get("solution")
+            if _vt_sol:
+                _corr.append({"tool": "value_trace.solution (F47 ledger transcription)",
+                              "kind": "ledger-transcription", "evidence_ref": _vt_sol})
+            _p["official_mark_scheme"] = {
+                "text_md": _sol_old,
+                "source_reference": (f"MS of record for {series}/{paper} "
+                                     f"(sha256 verified at G0 against manifest.yaml)") if _sol_old else None,
+                "source_page": None,  # block-level linkage of record; page granularity is a filed follow-up
+                "extraction_method": "pdf-text" if _sol_old else None,
+                "transcription_status": "verbatim" if _sol_old else None,
+                "correction_history": _corr,
+            }
+            _entry = None
+            if SOLUTION_ENRICH:
+                _entry = SOLUTION_ENRICH.get(
+                    f"{series}-{paper}:{_part_slug(_p['part_number'])}")
+                if _entry:
+                    _entry = dict(_entry)
+                    _entry["_ledger_key"] = f"{series}-{paper}:{_part_slug(_p['part_number'])}"
+            if (_entry and _entry.get("review") in SERVING_ALLOWED_REVIEW
+                    and (_entry.get("solutionMd") or "").strip()):
+                _p["solution_md"] = _entry["solutionMd"]
+                _p["solution_status"] = "authored_verified"
+                _p["solution_provenance"] = _solution_provenance(_entry)
+            else:
+                _p["solution_md"] = None
+                _p["solution_status"] = "missing"
+                _p.pop("solution_provenance", None)
+
     # ---- gates ---------------------------------------------------------------
     def gate(name, ok, summary, details=None):
         report["gates"].append({"gate": name, "status": "PASS" if ok else "FAIL",
@@ -4949,10 +5043,26 @@ def main():
          f"{n_nospec} parts no-spec-point (terminal, documented per part)",
          {"violations": g6_bad, "allowed_gaps": sorted(cfg["allowed_gaps"])})
 
-    # G7 solution emission (v0.5): every linked part carries the verbatim MS
-    # block, and every mark_points split sums exactly to the part's marks.
+    # G7 solution contract (v0.34.0, T-OEQ-SOLUTION-CONTRACT-1): statuses
+    # explicit, authored content provenance-backed, no MS masquerade, official
+    # MS evidence preserved, mark_points sum law unchanged. G7 PASS = the
+    # solution CONTRACT is satisfied and every state is explicit — it does NOT
+    # mean the corpus is teaching-complete: missing solutions are disclosed
+    # per part in the coverage census + review queue (G8 owns readiness).
+    # The detectors are the shared module laws (official_examq_solution_contract.py).
+    def _prov_ok(p):
+        return _sc_provenance_ok(p, _sc_part_ident(series, paper, p["part_number"]))
+
     sol_parts = [p for p in parts_all if p.get("answer_status") == "linked"]
-    no_sol = [p["part_number"] for p in sol_parts if not p.get("solution_md")]
+    st_absent = [p["part_number"] for p in parts_all if p.get("solution_status") is None]
+    st_bad = [p["part_number"] for p in parts_all
+              if p.get("solution_status") is not None
+              and p["solution_status"] not in SOLUTION_STATUSES]
+    auth_parts = [p for p in parts_all if p.get("solution_status") == "authored_verified"]
+    prov_bad = [p["part_number"] for p in auth_parts if not _prov_ok(p)]
+    masq = [p["part_number"] for p in parts_all if _sc_masquerade(p)]
+    ev_seen = sum(1 for p in sol_parts
+                  if ((p.get("official_mark_scheme") or {}).get("text_md") or "").strip())
     sum_bad = []
     for p in parts_all:
         mp = p.get("mark_points")
@@ -4985,12 +5095,31 @@ def main():
                            "mp_texts": [ (m.get("text_md") or "")[:40] for m in mp ]})
             report["review_queue"].append({"part": p["part_number"],
                                            "reason": "mark-point answer gap: MPs are margin-note fragments / marks digit (MS answer is a printed drawing)"})
-    gate("G7-solution-emission", not no_sol and not sum_bad,
-         f"solution_md on {len(sol_parts) - len(no_sol)}/{len(sol_parts)} linked parts; "
-         f"mark_points sum == part marks everywhere: {not sum_bad}; "
-         f"MS marks-column digit read for {ms_seen} parts, agrees with QP marks on {ms_agree}; "
-         f"{len(mp_gap)} mark-point answer gaps (census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
-         {"missing_solution": no_sol, "sum_mismatches": sum_bad,
+    # the honest-coverage census: every linked part without an authored,
+    # serving-allowed teaching solution is disclosed on the record.
+    n_unauthored = len(sol_parts) - len([p for p in sol_parts
+                                         if p.get("solution_status") == "authored_verified"])
+    for p in sol_parts:
+        if p.get("solution_status") != "authored_verified":
+            report["review_queue"].append({
+                "part": p["part_number"],
+                "reason": f"solution contract: teaching solution {p.get('solution_status')} of record "
+                          f"(no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"})
+    gate("G7-solution-contract", (not st_absent and not st_bad and not prov_bad
+                                  and not masq and not sum_bad),
+         f"solution contract: solution_status explicit on "
+         f"{len(parts_all) - len(st_absent)}/{len(parts_all)} parts; authored_verified "
+         f"{len(auth_parts)} with valid provenance {len(auth_parts) - len(prov_bad)}/{len(auth_parts)}; "
+         f"MS masquerade {len(masq)} (0 lawful); official_mark_scheme evidence present on "
+         f"{ev_seen}/{len(sol_parts)} linked parts; mark_points sum == part marks everywhere: "
+         f"{not sum_bad}; MS marks-column digit read for {ms_seen} parts, agrees with QP marks "
+         f"on {ms_agree}; authored teaching coverage {len(auth_parts)}/{len(sol_parts)} linked parts "
+         f"({n_unauthored} missing disclosed per part); {len(mp_gap)} mark-point answer gaps "
+         f"(census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
+         {"missing_solution_status": st_absent, "bad_solution_status": st_bad,
+          "provenance_violations": prov_bad, "ms_masquerade": masq,
+          "evidence_blocks": ev_seen, "authored_verified": len(auth_parts),
+          "missing_sum": sum_bad,
           "ms_marks_seen": ms_seen, "ms_marks_agree": ms_agree,
           "ms_marks_disagree": ms_disagree, "mp_answer_gap": mp_gap})
 
@@ -5095,6 +5224,118 @@ def main():
         next(p for q in nc3["questions"] for p in q["parts"])["spec_point_codes"] = [cfg["nc_fake_code"]]
         g6_nc = any(c not in registry for q in nc3["questions"] for p in q["parts"] for c in p["spec_point_codes"])
         nc_results.append({"id": "N3-fake-spec-code", "expected_gate": "G6", "detected": g6_nc})
+
+    # ---- solution-contract controls (v0.34.0, T-OEQ-SOLUTION-CONTRACT-1) -----
+    # Deterministic detectors = the shared module laws
+    # (official_examq_solution_contract.py), applied to synthetic mutations of
+    # the topic of record. A control counts only when its target exists; an
+    # inapplicable control reports applicable=False (never a silent vacuous
+    # PASS — the F104 law).
+    def _nc_prov_ok(p):
+        return _sc_provenance_ok(p, _sc_part_ident(series, paper, p["part_number"]))
+
+    _nc_linked = [p for p in flat_parts if p.get("answer_status") == "linked"]
+    # N4: a verbatim MS block placed in solution_md must be DETECTED.
+    _n4_tgt = next((p for p in _nc_linked
+                    if ((p.get("official_mark_scheme") or {}).get("text_md") or "").strip()), None)
+    if _n4_tgt is not None:
+        nc4 = copy.deepcopy(topic)
+        _t4 = next(p for q in nc4["questions"] for pp in q["parts"] if pp["part_number"] == _n4_tgt["part_number"])
+        _t4["solution_md"] = _t4["official_mark_scheme"]["text_md"]
+        _t4["solution_status"] = "authored_verified"
+        _t4["solution_provenance"] = {"authorship": "syllabai", "creation_method": "authored",
+                                      "source_references": [_sc_part_ident(series, paper, _t4["part_number"])],
+                                      "review_status": "authored-r0", "reviewed_by": "negative-control"}
+        nc_results.append({"id": "N4-ms-verbatim-in-solution_md",
+                           "expected_gate": "G7/masquerade", "applicable": True,
+                           "detected": _sc_masquerade(_t4)})
+    else:
+        nc_results.append({"id": "N4-ms-verbatim-in-solution_md",
+                           "expected_gate": "G7/masquerade", "applicable": False, "detected": None})
+    # N5: a lightly adapted MS block (one-word substitution) in solution_md
+    # must still be DETECTED (the paraphrase-resistant containment law).
+    if _n4_tgt is not None:
+        nc5 = copy.deepcopy(topic)
+        _t5 = next(p for q in nc5["questions"] for pp in q["parts"] if pp["part_number"] == _n4_tgt["part_number"])
+        _words = _t5["official_mark_scheme"]["text_md"].split()
+        _i = next((j for j in range(len(_words)) if len(_words[j]) > 4 and _words[j].isalpha()), None)
+        if _i is not None:
+            _words[_i] = "qxqqx"
+            _t5["solution_md"] = " ".join(_words)
+            _t5["solution_status"] = "authored_verified"
+            _t5["solution_provenance"] = {"authorship": "syllabai", "creation_method": "authored",
+                                          "source_references": [_sc_part_ident(series, paper, _t5["part_number"])],
+                                          "review_status": "authored-r0", "reviewed_by": "negative-control"}
+            nc_results.append({"id": "N5-adapted-ms-in-solution_md",
+                               "expected_gate": "G7/masquerade", "applicable": True,
+                               "detected": _sc_masquerade(_t5)})
+        else:
+            nc_results.append({"id": "N5-adapted-ms-in-solution_md",
+                               "expected_gate": "G7/masquerade", "applicable": False, "detected": None})
+    # N6: authored_verified with no review provenance must FAIL the provenance law.
+    if _nc_linked:
+        nc6 = copy.deepcopy(topic)
+        _t6 = next(p for q in nc6["questions"] for pp in q["parts"] if pp["part_number"] == _nc_linked[0]["part_number"])
+        _t6["solution_status"] = "authored_verified"
+        _t6["solution_provenance"] = {}
+        nc_results.append({"id": "N6-authored-without-provenance",
+                           "expected_gate": "G7/provenance", "applicable": True,
+                           "detected": not _nc_prov_ok(_t6)})
+    # N7: a part with NO solution_status must FAIL the explicit-status law.
+    if _nc_linked:
+        nc7 = copy.deepcopy(topic)
+        _t7 = next(p for q in nc7["questions"] for pp in q["parts"] if pp["part_number"] == _nc_linked[0]["part_number"])
+        _t7.pop("solution_status", None)
+        nc_results.append({"id": "N7-status-missing-cannot-pass",
+                           "expected_gate": "G7/explicit-status", "applicable": True,
+                           "detected": _t7.get("solution_status") is None})
+    # N8: a mark_points total that diverges from the part marks must FAIL the sum law.
+    if _nc_linked and any(p.get("mark_points") for p in _nc_linked):
+        nc8 = copy.deepcopy(topic)
+        _t8 = next(p for q in nc8["questions"] for pp in q["parts"]
+                   if pp.get("mark_points") and pp.get("marks") is not None)
+        _t8["mark_points"][0]["marks"] = (_t8["mark_points"][0]["marks"] or 0) + 1
+        _sum_bad = sum(x["marks"] for x in _t8["mark_points"]) != _t8["marks"]
+        nc_results.append({"id": "N8-mark-point-sum-divergence",
+                           "expected_gate": "G7/sum-law", "applicable": True,
+                           "detected": _sum_bad})
+    # N9: provenance citing ANOTHER part's identity must FAIL the identity law.
+    if _nc_linked:
+        nc9 = copy.deepcopy(topic)
+        _t9 = next(p for q in nc9["questions"] for pp in q["parts"] if pp["part_number"] == _nc_linked[0]["part_number"])
+        _t9["solution_status"] = "authored_verified"
+        _t9["solution_provenance"] = {"authorship": "syllabai", "creation_method": "authored",
+                                      "source_references": [f"{series}-{paper}:WRONG-PART"],
+                                      "review_status": "authored-r0", "reviewed_by": "negative-control"}
+        nc_results.append({"id": "N9-wrong-part-linkage",
+                           "expected_gate": "G7/provenance-identity", "applicable": True,
+                           "detected": not _nc_prov_ok(_t9)})
+    # P1/P2/P3 (positive controls): a genuine authored part passes provenance +
+    # masquerade laws; the MS evidence stays accessible; factual overlap with
+    # the MS (same answer tokens) is NOT itself a violation.
+    _auth_real = [p for p in flat_parts if p.get("solution_status") == "authored_verified"]
+    if _auth_real:
+        _p1 = _auth_real[0]
+        _shares_answer = False
+        _sol_toks = set(re.sub(r"[^a-z0-9\s]", " ", (_p1.get("solution_md") or "").lower()).split())
+        _ev_toks = set(re.sub(r"[^a-z0-9\s]", " ", (((_p1.get("official_mark_scheme") or {}).get("text_md")) or "").lower()).split())
+        if _ev_toks:
+            _common = _sol_toks & _ev_toks
+            _shares_answer = any(len(t) >= 3 for t in _common)
+        nc_results.append({"id": "P1-authored-passes", "expected_gate": "G7", "positive": True,
+                           "detected": _nc_prov_ok(_p1) and not _sc_masquerade(_p1)})
+        nc_results.append({"id": "P2-ms-evidence-accessible", "expected_gate": "G7", "positive": True,
+                           "detected": bool(((_p1.get("official_mark_scheme") or {}).get("text_md") or "").strip()
+                                            or _p1.get("answer_status") != "linked")})
+        nc_results.append({"id": "P3-factual-overlap-allowed", "expected_gate": "G7", "positive": True,
+                           "detected": _shares_answer and not _sc_masquerade(_p1)})
+    else:
+        nc_results.append({"id": "P1-authored-passes", "expected_gate": "G7", "positive": True,
+                           "applicable": False, "detected": None})
+        nc_results.append({"id": "P2-ms-evidence-accessible", "expected_gate": "G7", "positive": True,
+                           "applicable": False, "detected": None})
+        nc_results.append({"id": "P3-factual-overlap-allowed", "expected_gate": "G7", "positive": True,
+                           "applicable": False, "detected": None})
     report["negative_controls"] = nc_results
     report["mcq_keys_applied"] = mcq_keys_applied
     report["ms_link_overrides_applied"] = ms_link_applied
@@ -5180,8 +5421,16 @@ def write_questions_md(topic, path):
                 else:
                     out += [f"> 🖼 crop required: {a['mention']} (qp.pdf p.{a['page']})", ""]
             if p.get("solution_md"):
-                out += ["", "**Mark scheme answer**", ""]
-                out += ["> " + ln for ln in p["solution_md"].splitlines()]
+                out += ["", "**Worked solution (SyllabAI-authored)**", ""]
+                out += [ln for ln in p["solution_md"].splitlines()]
+                out += [""]
+            elif p.get("solution_status"):
+                out += ["", f"*Worked solution: `{p['solution_status']}` of record — no serving-allowed "
+                            f"authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official "
+                            f"mark scheme below is grading evidence, not the teaching solution).*", ""]
+            if ((p.get("official_mark_scheme") or {}).get("text_md") or "").strip():
+                out += ["", "**Official mark scheme (evidence of record)**", ""]
+                out += ["> " + ln for ln in p["official_mark_scheme"]["text_md"].splitlines()]
                 out += [""]
                 for pt in p.get("mark_points") or []:
                     out += [f"- **({pt['marks']})** {pt['text_md'].splitlines()[0]}"]

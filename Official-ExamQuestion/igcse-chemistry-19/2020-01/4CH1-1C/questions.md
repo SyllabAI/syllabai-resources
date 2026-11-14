@@ -1,6 +1,6 @@
 # 4CH1/1C — 2020-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2020-01:4CH1/1C` · qp sha256 `37247459b838d799…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2020-01:4CH1/1C` · qp sha256 `37247459b838d799…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -15,7 +15,14 @@ This question is about gases in the atmosphere.
 Identify a noble gas.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: argon (or helium) — Ar or He accepted.**
+
+Noble gases make up about 1% of dry air, mostly argon. Any Group 0 gas is credited.
+
+
+**Official mark scheme (evidence of record)**
 
 > argon / helium ACCEPT Ar / He
 
@@ -26,51 +33,86 @@ Identify a noble gas.
 Identify a gas that makes up about 78% of the atmosphere.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> nitrogen ACCEPT N2
+**Answer: nitrogen, N₂.**
 
-- **(1)** nitrogen ACCEPT N2
+Nitrogen makes up about 78% of the atmosphere — the largest single component of dry air.
+
+
+**Official mark scheme (evidence of record)**
+
+> nitrogen ACCEPT N₂
+
+- **(1)** nitrogen ACCEPT N₂
 
 ### 1(a)(iii) [1]
 
 Identify a greenhouse gas.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> carbon dioxide ACCEPT CO2
+**Answer: carbon dioxide, CO₂.**
 
-- **(1)** carbon dioxide ACCEPT CO2
+CO₂ absorbs infrared radiation re-emitted from the Earth's surface, which is why it is the classic greenhouse gas (methane and water vapour also qualify in general, but CO₂ is the keyed answer here).
+
+
+**Official mark scheme (evidence of record)**
+
+> carbon dioxide ACCEPT CO₂
+
+- **(1)** carbon dioxide ACCEPT CO₂
 
 ### 1(a)(iv) [1]
 
 Identify a gas produced by the thermal decomposition of calcium carbonate.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> carbon dioxide ACCEPT CO2
+**Answer: carbon dioxide, CO₂.**
 
-- **(1)** carbon dioxide ACCEPT CO2
+Thermal decomposition of calcium carbonate is CaCO₃ → CaO + CO₂ — the limestone breaks down on heating and releases CO₂.
+
+
+**Official mark scheme (evidence of record)**
+
+> carbon dioxide ACCEPT CO₂
+
+- **(1)** carbon dioxide ACCEPT CO₂
 
 ### 1(b)(i) [1]
 
 Write a chemical equation for this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> S + O2 → SO2
+**Answer: S + O₂ → SO₂.**
 
-- **(1)** S + O2 → SO2
+Sulfur burns in oxygen to form sulfur dioxide. The formula is balanced as written: 1 S and 2 O on each side.
+
+
+**Official mark scheme (evidence of record)**
+
+> S + O₂ → SO₂
+
+- **(1)** S + O₂ → SO₂
 
 ### 1(b)(ii) [1]
 
 State an environmental problem caused when sulfur dioxide gas dissolves in water in the atmosphere.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: acid rain (any adverse effect of acid rain credited).**
+
+Dissolved sulfur dioxide forms acidic solutions in the atmosphere that fall as **acid rain**. An adverse effect is credited — for example killing fish in lakes, damaging plants, or corroding limestone/marble buildings and statues. (Toxicity/pollution alone is ignored — the mark is the acidity.)
+
+
+**Official mark scheme (evidence of record)**
 
 > acid rain ACCEPT an adverse
 > effect of acid rain
@@ -94,7 +136,17 @@ Complete the table by giving the missing information about this atom. name of th
 ![table — official paper figure (qp.pdf p.4)](assets/asset_2_a_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: nucleus; 12 protons; group 2; period 3; 2+ ion charge.**
+
+- The part labelled Z (the central cluster) is the **nucleus**.
+- The atom has **12 protons** (from the atom's identity — 12 p in the nucleus).
+- 12 protons means the element is magnesium: its electron arrangement 2,8,2 puts it in **group 2** (2 outer electrons) of **period 3** (3 shells).
+- Losing those 2 outer electrons leaves a **2+ ion** (Mg²⁺).
+
+
+**Official mark scheme (evidence of record)**
 
 > name of the part of the atom nucleus
 > labelled Z
@@ -105,7 +157,7 @@ Complete the table by giving the missing information about this atom. name of th
 > number of the period that
 > contains this element
 > charge on the ion formed from 2+
-> this atom ACCEPT +2 / Mg2+
+> this atom ACCEPT +2 / Mg²⁺
 
 - **(5)** name of the part of the atom nucleus
 
@@ -116,7 +168,22 @@ This element has three isotopes. The table shows the mass number and percentage 
 ![table — official paper figure (qp.pdf p.5)](assets/asset_2_b_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 24.3 (one decimal place).**
+
+*Step 1 — weighted sum:* multiply each mass number by its percentage abundance:
+24 × 79.2 = 1900.8
+25 × 10.0 = 250.0
+26 × 10.8 = 280.8
+Add the three products — 1900.8 + 250.0 + 280.8 — to get 2431.6.
+
+*Step 2 — divide by 100:* 2431.6 ÷ 100 = 24.316
+
+*Step 3 — round:* **24.3** to one decimal place.
+
+
+**Official mark scheme (evidence of record)**
 
 > • calculate sum of mass numbers multiplied by
 > percentage abundances
@@ -157,7 +224,14 @@ Name the process used to coat iron with zinc.
 ![iron bars A and B, B zinc-coated — official paper figure (qp.pdf p.6)](assets/asset_3_stem_iron-bars.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: galvanising.**
+
+Coating iron with a layer of zinc is called galvanising — the zinc acts as a barrier and, because zinc is more reactive than iron, it also sacrificially protects the iron if the coating is scratched.
+
+
+**Official mark scheme (evidence of record)**
 
 > galvanising ACCEPT galvanisation
 
@@ -168,7 +242,14 @@ Name the process used to coat iron with zinc.
 Give the common name for the brown solid.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: rust.**
+
+The brown solid formed when iron is left in damp air is rust — hydrated iron(III) oxide.
+
+
+**Official mark scheme (evidence of record)**
 
 > rust
 
@@ -179,22 +260,36 @@ Give the common name for the brown solid.
 Give the names of the two substances that react with the iron to form the brown solid. 1 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 oxygen / air ACCEPT O2
+**Answer: oxygen (from the air) and water.**
+
+Rusting needs **both** reactants: oxygen (or air) and water (moisture) — either order. Remove either one and the iron does not rust, which is exactly how sacrificial coatings and oiling work.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 oxygen / air ACCEPT O₂
 > IGNORE O
-> M2 water ACCEPT H2O/moisture
+> M2 water ACCEPT H₂O/moisture
 > ACCEPT in either order
 
-- **(1)** oxygen / air ACCEPT O2
-- **(1)** water ACCEPT H2O/moisture
+- **(1)** oxygen / air ACCEPT O₂
+- **(1)** water ACCEPT H₂O/moisture
 
 ### 3(c)(i) [1]
 
 State the meaning of the term exothermic.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a reaction that gives out (releases) heat energy (thermal energy) to the surroundings.**
+
+The temperature of the surroundings rises in an exothermic change. (Mentioning heat/thermal energy is required — "energy" alone without the heat reference is not enough.)
+
+
+**Official mark scheme (evidence of record)**
 
 > (a reaction which) gives out / produces / releases IGNORE energy without
 > heat (energy) / thermal energy mention of heat or
@@ -204,10 +299,19 @@ State the meaning of the term exothermic.
 
 ### 3(c)(ii) [2]
 
-The equation for the reaction between aluminium and iron(III) oxide is 2Al + Fe2O3 → 2Fe + Al2O3 Explain what this reaction shows about the relative reactivities of aluminium and iron.
+The equation for the reaction between aluminium and iron(III) oxide is 2Al + Fe₂O₃ → 2Fe + Al₂O₃ Explain what this reaction shows about the relative reactivities of aluminium and iron.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: aluminium is more reactive than iron — it displaces iron from its oxide.**
+
+*M1:* the reaction shows **aluminium is more reactive than iron** (aluminium is higher in the reactivity series).
+
+*M2:* the evidence: aluminium **displaces** iron from iron(III) oxide — the more reactive metal takes the oxygen and pushes the less reactive metal out of its compound (2Al + Fe₂O₃ → 2Fe + Al₂O₃).
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links the following two points
 > M1 aluminium/Al is more reactive than iron/Fe ACCEPT aluminium/Al
@@ -226,14 +330,25 @@ The equation for the reaction between aluminium and iron(III) oxide is 2Al + Fe2
 Explain why the reaction between aluminium and iron(III) oxide is a redox reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: aluminium is oxidised and iron oxide is reduced — both happen, so it is redox.**
+
+*M1:* aluminium is oxidised **and** iron(III) oxide is reduced — oxidation and reduction occur together.
+
+*M2:* aluminium **gains oxygen** (Al → Al₂O₃) — that is oxidation.
+
+*M3:* iron oxide **loses oxygen** (Fe₂O₃ → Fe) — that is reduction. Since one substance's oxidation is always coupled to another's reduction, the reaction is a redox reaction.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links the following three points
 > M1 aluminium is oxidised and iron/iron oxide is ALLOW both oxidation
 > reduced and reduction occur
 > M2 aluminium gains oxygen ALLOW aluminium/Al
 > loses electrons
-> M3 iron oxide/iron loses oxygen ALLOW iron ions /Fe3+
+> M3 iron oxide/iron loses oxygen ALLOW iron ions /Fe³⁺
 > gains electrons
 > ALLOW correct
 > references to changes
@@ -242,16 +357,16 @@ Explain why the reaction between aluminium and iron(III) oxide is a redox reacti
 
 - **(1)** aluminium is oxidised and iron/iron oxide is ALLOW both oxidation
 - **(1)** aluminium gains oxygen ALLOW aluminium/Al
-- **(1)** iron oxide/iron loses oxygen ALLOW iron ions /Fe3+
+- **(1)** iron oxide/iron loses oxygen ALLOW iron ions /Fe³⁺
 
 
 ## Question 4 (9 marks)
 
 This question is about ionic compounds.
 
-**(a)** The table shows the formulae of some positive and negative ions, and the formulae of some compounds containing these ions. + + Mg2 Al3 NH4+ − S2 MgS Al2S3 NO3− Al(NO3)3 NH4NO3 − CO32 MgCO3 (NH4)2CO3
+**(a)** The table shows the formulae of some positive and negative ions, and the formulae of some compounds containing these ions. + + Mg2 Al3 NH₄⁺ − S2 MgS Al₂S₃ NO₃⁻ Al(NO₃)₃ NH₄NO₃ − CO32 MgCO₃ (NH₄)₂CO₃
 
-**(b)** Sodium oxide, Na2O, is an ionic compound. The sodium and oxide ions are held together by ionic bonds.
+**(b)** Sodium oxide, Na₂O, is an ionic compound. The sodium and oxide ions are held together by ionic bonds.
 
 ### 4(a)(i) [3]
 
@@ -260,23 +375,41 @@ Complete the table by giving the three missing formulae.
 ![table — official paper figure (qp.pdf p.8) — shared with asset_4_a_table_stem](assets/asset_4_a_table_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the three missing formulae are MgS, Al(NO₃)₃ and NH₄NO₃.**
+
+Balance the charges in each ionic formula:
+
+- Mg²⁺ with S²⁻: charges 2+ and 2− cancel one-to-one → **MgS**.
+- Al³⁺ with NO₃⁻: three 1− ions are needed to balance 3+ → **Al(NO₃)₃** (brackets around the nitrate because there are three of them).
+- NH₄⁺ with NO₃⁻: one of each, 1+ and 1− → **NH₄NO₃**.
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
-> Mg2+ Al3+ NH4+
+> Mg²⁺ Al³⁺ NH₄⁺
 > 1 mark for each correct
-> S2- MgS Al2S3 (NH4)2S formula
-> NO3- Mg(NO3)2 Al(NO3)3 NH4NO3
-> CO32- MgCO3 Al2(CO3)3 (NH4)2CO3
+> S²⁻ MgS Al₂S₃ (NH₄)₂S formula
+> NO₃⁻ Mg(NO₃)₂ Al(NO₃)₃ NH₄NO₃
+> CO₃²⁻ MgCO₃ Al₂(CO₃)₃ (NH₄)₂CO₃
 
 - **(3)** 3
 
 ### 4(a)(ii) [1]
 
-Give the name of the compound with the formula NH4NO3
+Give the name of the compound with the formula NH₄NO₃
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: ammonium nitrate.**
+
+NH₄⁺ is the ammonium ion and NO₃⁻ is the nitrate ion, so NH₄NO₃ is ammonium nitrate — the familiar fertiliser/explosive compound.
+
+
+**Official mark scheme (evidence of record)**
 
 > ammonium nitrate
 
@@ -287,7 +420,16 @@ Give the name of the compound with the formula NH4NO3
 State the meaning of the term ionic bond.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the electrostatic attraction between oppositely charged ions.**
+
+*M1:* an ionic bond is an **electrostatic (force of) attraction**.
+
+*M2:* it acts **between oppositely charged ions** (positive and negative) — the positive ion attracts the negative ion, holding them in the lattice.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 electrostatic (force of) attraction ALLOW electrostatic
 > force
@@ -309,7 +451,18 @@ The diagram shows the arrangement of the electrons in a sodium atom and in an ox
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_4_b_ii_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Na⁺ 2,8 twice; O²⁻ 2,8 with charges shown.**
+
+Each sodium atom (2,8,1) loses its one outer electron → both Na⁺ ions have the electron arrangement **2,8** and are drawn with a **[ ]⁺** charge.
+
+The oxygen atom (2,6) gains those two electrons → the oxide ion has **2,8** (a full outer shell) and is drawn with a **[ ]²⁻** charge.
+
+*M1* is the two sodium ions' arrangements, *M2* the oxide ion's, and *M3* the correct charges on all three ions (with or without square brackets).
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > M1 correct electron arrangement of both sodium
@@ -345,7 +498,14 @@ Give the letter of the compound that is not a hydrocarbon.
 ![six displayed formulae PQRSTU — official paper figure (qp.pdf p.10)](assets/asset_5_stem_displayed-formulae.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: S.**
+
+A hydrocarbon contains carbon and hydrogen only. Compound S's displayed formula contains a **bromine** atom (it is bromoethane, C₂H₅Br), so S is the compound that is **not** a hydrocarbon.
+
+
+**Official mark scheme (evidence of record)**
 
 > S
 
@@ -356,7 +516,14 @@ Give the letter of the compound that is not a hydrocarbon.
 Give the letters of the two compounds that have the same empirical formula.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: T and U.**
+
+The empirical formula is the simplest whole-number ratio of atoms. T (ethene, C₂H₄) and U (propene, C₃H₆) both simplify to the same ratio **CH₂** — one carbon for every two hydrogens — so those two compounds share an empirical formula.
+
+
+**Official mark scheme (evidence of record)**
 
 > T and U
 
@@ -367,7 +534,14 @@ Give the letters of the two compounds that have the same empirical formula.
 Give the letter of the compound that is used to manufacture poly(propene).
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: U.**
+
+Poly(propene) is made by addition polymerisation of **propene** — and U's displayed formula is propene (CH₂=CH–CH₃).
+
+
+**Official mark scheme (evidence of record)**
 
 > U
 
@@ -378,11 +552,24 @@ Give the letter of the compound that is used to manufacture poly(propene).
 Describe a test that can be used to distinguish between compounds Q and T. test result with compound Q result with compound T
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: add bromine water — Q leaves it orange, T decolourises it.**
+
+*M1:* add **bromine water** (Br₂(aq)) to samples of both compounds.
+
+*M2:* with **Q** (propane, saturated) there is **no change — the bromine water stays orange** (no reaction).
+
+*M3:* with **T** (an alkene, C=C) the bromine water is **decolourised** — it changes from orange to colourless as the double bond opens up in an addition reaction.
+
+The contrast in results distinguishes the saturated from the unsaturated compound. (Acidified potassium manganate(VII) — purple → colourless vs stays purple — is equally accepted.)
+
+
+**Official mark scheme (evidence of record)**
 
 > A description that makes reference to the following
 > three points
-> M1 (add) bromine water ACCEPT Br2 (aq)
+> M1 (add) bromine water ACCEPT Br₂ (aq)
 > M2 no change / stays orange ALLOW no reaction
 > If initial colour of bromine
 > water is given in M2 or M3
@@ -409,7 +596,7 @@ Describe a test that can be used to distinguish between compounds Q and T. test 
 > M3 decolourised / goes
 > colourless
 
-- **(1)** (add) bromine water ACCEPT Br2 (aq)
+- **(1)** (add) bromine water ACCEPT Br₂ (aq)
 - **(1)** no change / stays orange ALLOW no reaction
 - **(1)** (bromine water) decolourised / changes (from IGNORE clear
 
@@ -418,11 +605,25 @@ Describe a test that can be used to distinguish between compounds Q and T. test 
 Compounds P, Q and R are members of the same homologous series. Give two characteristics of a homologous series. 1 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: any two of: general formula; successive members differ by CH₂; similar chemical properties; same functional group.**
+
+A homologous series:
+
+1. can be represented by a **general formula** (e.g. CnH2n for the alkenes);
+2. has successive members that **differ by a CH₂ group**;
+3. members show **similar chemical properties** (they react in the same way);
+4. share the **same functional group**.
+
+Any two of these score the two marks.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any two of the following points
 > M1 (can be represented by a) general formula
-> M2 each member differs from the next by a CH2
+> M2 each member differs from the next by a CH₂
 > group OWTTE
 > M3 (each member has) same functional group
 > M4 (each member has) similar/same chemical ACCEPT react in
@@ -441,7 +642,14 @@ Compounds P, Q and R are members of the same homologous series. Give two charact
 Give the name of alkene V.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: but-1-ene (1-butene accepted).**
+
+Alkene V's displayed formula shows four carbons with the double bond starting at the first carbon: CH₂=CH–CH₂–CH₃ — that is but-1-ene.
+
+
+**Official mark scheme (evidence of record)**
 
 > but-1-ene ALLOW 1-butene
 
@@ -452,7 +660,14 @@ Give the name of alkene V.
 Draw the displayed formula of another alkene that is an isomer of alkene V.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: draw but-2-ene (CH₃–CH=CH–CH₃) — the same formula, double bond moved.**
+
+Any alkene isomer of C₄H₈ is credited: the cis or trans form of **but-2-ene** (the double bond between the middle two carbons) is the standard answer. Displayed formulae of *cyclic* alkanes are rejected — the question asks for an alkene isomer.
+
+
+**Official mark scheme (evidence of record)**
 
 > Either
 > ACCEPT cis or trans
@@ -466,10 +681,23 @@ Draw the displayed formula of another alkene that is an isomer of alkene V.
 
 ### 5(e)(i) [2]
 
-Show that the empirical formula of the compound is CH2F
+Show that the empirical formula of the compound is CH₂F
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: CH₂F — divide each percentage by its Ar, then divide by the smallest.**
+
+*Step 1 — divide by relative atomic masses:*
+
+- C: 36.36 ÷ 12 = 3.03
+- H: 6.06 ÷ 1 = 6.06
+- F: 57.58 ÷ 19 = 3.03
+
+*Step 2 — divide by the smallest (3.03):* C 1, H 2, F 1 → the empirical formula is **CH₂F**. (Dividing by atomic *numbers*, or upside down, scores zero.)
+
+
+**Official mark scheme (evidence of record)**
 
 > • Divide percentages by relative atomic masses 0 marks if division by
 > • Divide results by smallest value to obtain ratio atomic numbers or
@@ -490,7 +718,16 @@ Show that the empirical formula of the compound is CH2F
 The relative molecular mass (Mr) of the compound is 66. Determine the molecular formula of the compound. molecular formula =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C₂H₄F₂.**
+
+*Step 1 — empirical formula mass:* 12 + 2 + 19 = 33, so Mr ÷ empirical mass = 66 ÷ 33 = 2.
+
+*Step 2 — multiply the empirical formula by 2:* (CH₂F)₂ = **C₂H₄F₂**.
+
+
+**Official mark scheme (evidence of record)**
 
 > • divide relative molecular mass by empirical
 > formula mass
@@ -498,15 +735,15 @@ The relative molecular mass (Mr) of the compound is 66. Determine the molecular 
 > Example calculation
 > M1 66 OR 66 OR 2
 > 12 + 2 + 19
-> M2 C2H4F2 ACCEPT symbols in
+> M2 C₂H₄F₂ ACCEPT symbols in
 > any order
 > correct answer without
 > working scores 2
 > marks.
-> 2CH2F scores 1
+> 2CH₂F scores 1
 
 - **(1)** 66 OR 66 OR 2
-- **(1)** C2H4F2 ACCEPT symbols in
+- **(1)** C₂H₄F₂ ACCEPT symbols in
 
 
 ## Question 6 (12 marks)
@@ -522,7 +759,14 @@ A student uses this method to investigate the reaction of dilute hydrochloric ac
 Write a word equation for the reaction of dilute hydrochloric acid with zinc.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: zinc + hydrochloric acid → zinc chloride + hydrogen.**
+
+A metal plus an acid gives a salt plus hydrogen: the zinc displaces hydrogen from the acid, forming the salt zinc chloride (plus the fully correct chemical equation Zn + 2HCl → ZnCl₂ + H₂ is equally accepted).
+
+
+**Official mark scheme (evidence of record)**
 
 > zinc + hydrochloric acid → zinc chloride + hydrogen ACCEPT fully correct
 > chemical equation
@@ -538,7 +782,14 @@ The diagram shows the thermometer readings for this reaction. 20 25 °C °C 15 2
 ![table — official paper figure (qp.pdf p.15) — shared with asset_6_b_table_stem](assets/asset_6_b_table_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: after = 22.4 °C, before = 17.7 °C, change = +4.7 °C.**
+
+Read each thermometer to the nearest 0.1 °C using the 1 °C subdivisions: the "after" reading is **22.4 °C** and the "before" reading is **17.7 °C**. The temperature change is 22.4 − 17.7 = +4.7 °C (M3).
+
+
+**Official mark scheme (evidence of record)**
 
 > If readings are correct
 > temperature in oC after 22.4 but in wrong order
@@ -566,7 +817,20 @@ The diagram shows the thermometer readings for this reaction. 20 25 °C °C 15 2
 This student uses a polystyrene cup instead of a glass beaker. Explain why a polystyrene cup is better than a glass beaker in this investigation.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: polystyrene insulates, so less heat escapes and the reading is closer to the true value.**
+
+Any two of:
+
+- *M1:* polystyrene is an **insulator** — a poor conductor of heat.
+- *M2:* so it **reduces heat loss** from the reaction mixture to the surroundings (keeps the heat in).
+- *M3:* therefore the measured **temperature rise is closer to the true value** — the result is more accurate/valid.
+
+A glass beaker conducts heat away, understating the temperature change.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links any two of the following points
 > M1 polystyrene is an insulator ALLOW is not a
@@ -589,7 +853,14 @@ This student uses a polystyrene cup instead of a glass beaker. Explain why a pol
 Give three factors that the student should keep constant in this investigation. 1 2 3
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: any three of: mass/amount of metal; concentration of acid; volume of acid; temperature; stirring.**
+
+Control variables (any three): the **amount/mass of metal** (and its surface area), the **concentration of the acid**, the **volume of acid**, the starting **temperature**, and the stirring rate. Keeping these constant makes the temperature change depend only on the metal being tested — a fair test.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any three from
 > M1 amount/mass of metal ALLOW size / surface
@@ -608,7 +879,14 @@ Give three factors that the student should keep constant in this investigation. 
 State why there is no temperature change for copper.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: no reaction occurred between copper and the dilute hydrochloric acid.**
+
+Copper is **below hydrogen in the reactivity series** — it cannot displace hydrogen from the acid, so no reaction happens, no heat is released, and the temperature stays the same.
+
+
+**Official mark scheme (evidence of record)**
 
 > no reaction (occurred between copper and IGNORE copper is unreactive
 > hydrochloric acid) ALLOW copper is less
@@ -621,7 +899,14 @@ State why there is no temperature change for copper.
 Predict the temperature change for iron. temperature change = °C
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: any value between 1.5 and 5.0 °C.**
+
+The trend from the data (zinc 4.7 °C, tin lower) places iron between zinc and tin. Any prediction in the **1.5–5.0 °C** window is credited — the mark is for a sensible interpolation of the trend, not an exact value.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any value between 1.5 and 5.0 oC inclusive
 
@@ -632,7 +917,14 @@ Predict the temperature change for iron. temperature change = °C
 Deduce the order of reactivity of the five metals. most reactive least reactive
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: magnesium > zinc > iron > tin > copper (most → least reactive).**
+
+The bigger the temperature rise, the more reactive the metal (more heat released per given mass). Magnesium gave the largest rise and copper none, giving the order: **magnesium (most reactive), zinc, iron, tin, copper (least reactive)** — the standard reactivity-series order for these five metals.
+
+
+**Official mark scheme (evidence of record)**
 
 > most reactive magnesium ACCEPT symbols
 > zinc
@@ -659,7 +951,14 @@ Which element is a liquid at room temperature?
 - **(D)** iodine
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B — bromine.**
+
+At room temperature: chlorine is a gas, bromine is the only **liquid**, and astatine and iodine are solids. So the liquid halogen is bromine. A is incorrect as astatine is a solid; C is incorrect as chlorine is a gas; D is incorrect as iodine is a solid.
+
+
+**Official mark scheme (evidence of record)**
 
 > B bromine
 > A is incorrect as astatine is a solid
@@ -678,7 +977,14 @@ Which element has the palest colour?
 - **(D)** iodine
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C — chlorine (it is pale green).**
+
+Going down Group 7 the halogens darken: chlorine is pale green, bromine brown, iodine dark grey, astatine black. The **palest** is chlorine. A is incorrect as astatine is black (the darkest, not the palest); B is incorrect as bromine is brown; D is incorrect as iodine is dark grey.
+
+
+**Official mark scheme (evidence of record)**
 
 > C chlorine (as it is pale green)
 > A is incorrect as astatine is black
@@ -697,7 +1003,14 @@ Which element is the least reactive?
 - **(D)** iodine
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: A — astatine.**
+
+Reactivity **decreases** down Group 7 (the outer shell is further from the nucleus, so gaining an electron is harder). Astatine is the lowest halogen shown, so it is the **least reactive**. B is incorrect as bromine is more reactive than astatine; C is incorrect as chlorine is more reactive than astatine; D is incorrect as iodine is more reactive than astatine.
+
+
+**Official mark scheme (evidence of record)**
 
 > A astatine
 > B is incorrect as bromine is more reactive than astatine
@@ -713,7 +1026,17 @@ Complete the table by predicting the missing results.
 ![table — official paper figure (qp.pdf p.17) — shared with asset_7_b_table_stem](assets/asset_7_b_table_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: chlorine + potassium bromide → brown; chlorine + potassium iodide → brown.**
+
+A more reactive halogen displaces a less reactive one, and bromine/iodine solutions are brown:
+
+- chlorine + potassium bromide: the colourless solution **turns brown** (bromine displaced).
+- chlorine + potassium iodide: the colourless solution **turns brown** (iodine displaced) — the solution stays brown / no further change for the second row, as printed.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (colourless solution turns) brown
 > M2 (solution stays) brown / no change ALLOW no reaction
@@ -726,7 +1049,14 @@ Complete the table by predicting the missing results.
 State why the teacher does not add bromine solution to sodium bromide solution.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: bromine cannot displace itself — it would not react with sodium bromide.**
+
+A displacement reaction needs a *more* reactive halogen taking the halide's place. Bromine and sodium bromide both already contain bromide (Br⁻), so **bromine cannot displace itself** — there would be no reaction and no colour change to observe.
+
+
+**Official mark scheme (evidence of record)**
 
 > bromine would not react with (sodium) bromide / ALLOW bromine
 > bromine cannot displace itself OWTTE cannot react with
@@ -748,22 +1078,48 @@ State why the teacher does not add bromine solution to sodium bromide solution.
 The word equation for the reaction of bromine with sodium iodide is bromine + sodium iodide → iodine + sodium bromide Write a chemical equation for this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> Br2 + 2NaI → 2NaBr + I2 ACCEPT correct
+**Answer: Br₂ + 2NaI → 2NaBr + I₂ (ionic form Br₂ + 2I⁻ → 2Br⁻ + I₂ also accepted; multiples/fractions allowed).**
+
+Balance the sodium and iodine: 2 NaI supplies 2 Na and 2 I, so the products need 2NaBr and I₂. Check: Na 2 = 2, Br 2 = 2, I 2 = 2.
+
+
+**Official mark scheme (evidence of record)**
+
+> Br₂ + 2NaI → 2NaBr + I₂ ACCEPT correct
 > ionic equation
-> Br2 + 2I- → 2Br- + I2
+> Br₂ + 2I⁻ → 2Br⁻ + I₂
 > ALLOW multiples
 > and fractions
 
-- **(1)** Br2 + 2NaI → 2NaBr + I2 ACCEPT correct
+- **(1)** Br₂ + 2NaI → 2NaBr + I₂ ACCEPT correct
 
 ### 7(c) [6]
 
 A technician sees an unlabelled bottle containing a liquid. He knows that the liquid is a solution of one of these compounds. ● copper(II) chloride ● copper(II) bromide ● iron(II) chloride ● iron(II) bromide Describe chemical tests that the technician could use to identify the compound in the solution.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: two test-tube tests — NaOH for the cation, AgNO₃ for the anion.**
+
+**Test for the cation (Cu²⁺ or Fe²⁺):**
+
+- *M1:* add **sodium hydroxide solution** (ammonia solution also accepted) to a sample.
+- *M2:* a **blue precipitate** forms → the solution contains **copper(II) ions** (copper(II) chloride or bromide).
+- *M3:* a **green precipitate** forms → the solution contains **iron(II) ions** (iron(II) chloride or bromide).
+
+**Test for the anion (Cl⁻ or Br⁻):**
+
+- *M4:* add **silver nitrate solution** to a fresh sample (acidified with nitric acid).
+- *M5:* a **white precipitate** forms → the solution contains **chloride ions** (the "chloride" compound).
+- *M6:* a **cream precipitate** forms → the solution contains **bromide ions** (the "bromide" compound).
+
+Combining the results identifies the compound: e.g. blue precipitate + cream precipitate = copper(II) bromide.
+
+
+**Official mark scheme (evidence of record)**
 
 > A description that makes reference to the following
 > 6 points
@@ -771,10 +1127,10 @@ A technician sees an unlabelled bottle containing a liquid. He knows that the li
 > M1 add sodium hydroxide (solution) ALLOW ammonia
 > solution
 > M2 if blue precipitate forms solution contains IGNORE qualifiers
-> copper(II) ion(s) / contains Cu2+ / is a copper REJECT other colours
+> copper(II) ion(s) / contains Cu²⁺ / is a copper REJECT other colours
 > compound
 > M3 if green precipitate forms solution contains IGNORE qualifiers
-> iron(II) ion(s) / contains Fe2+ / is an iron compound REJECT other colours
+> iron(II) ion(s) / contains Fe²⁺ / is an iron compound REJECT other colours
 > If no reagent or
 > incorrect reagent but
 > correct M2 and M3
@@ -787,7 +1143,7 @@ A technician sees an unlabelled bottle containing a liquid. He knows that the li
 > (flame)
 > solution contains
 > copper(II) ion(s) /
-> contains Cu2+ / is a
+> contains Cu²⁺ / is a
 > copper compound
 > No M3 for this test
 > ALLOW
@@ -838,7 +1194,14 @@ A technician sees an unlabelled bottle containing a liquid. He knows that the li
 Give the name of the change of state from solid to gas.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: sublimation (subliming).**
+
+Sublimation is the change of state straight from **solid to gas** without melting in between (dry ice does exactly this).
+
+
+**Official mark scheme (evidence of record)**
 
 > sublimation / subliming
 
@@ -849,7 +1212,16 @@ Give the name of the change of state from solid to gas.
 Describe the test for carbon dioxide gas.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: bubble it through limewater — the limewater turns cloudy/milky.**
+
+*M1:* add the gas to (bubble it into) **limewater**.
+
+*M2:* carbon dioxide turns limewater **cloudy or milky** (a white precipitate of calcium carbonate forms). M2 depends on M1 — the reagent must be named first.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (add to/bubble into) limewater
 > M2 (limewater) turns cloudy/milky ACCEPT forms white
@@ -864,7 +1236,16 @@ Describe the test for carbon dioxide gas.
 Carbon dioxide is a simple molecular covalent substance. Explain why carbon dioxide turns from a solid to a gas at a very low temperature.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the intermolecular forces between CO₂ molecules are weak, so little energy overcomes them.**
+
+*M1:* carbon dioxide is simple molecular — between the molecules there are only **weak forces of attraction** (weak intermolecular forces). (The covalent bonds inside each CO₂ molecule are strong, but they are not what breaks when it sublimes.)
+
+*M2:* therefore only a **little energy** is needed to overcome those weak forces and separate the molecules — which is why CO₂ goes straight from solid to gas at a very low temperature.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links the following two points
 > M1 weak forces (of attraction) between ALLOW weak
@@ -887,7 +1268,28 @@ Carbon dioxide is a simple molecular covalent substance. Explain why carbon diox
 Diamond and graphite are both giant covalent substances made up of carbon atoms. ● diamonds are used in cutting tools ● graphite is used in pencils to make marks on paper Explain, with reference to structure and bonding, why each substance is suitable for its particular use.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: diamond — 4 bonds, rigid tetrahedral lattice, strong bonds → hard; graphite — 3 bonds, layers with weak forces → layers slide off onto paper.**
+
+**Diamond (any three):**
+
+- *M1:* each carbon atom is covalently bonded to **four** other carbon atoms.
+- *M2:* in a giant, rigid **tetrahedral lattice** (3D network).
+- *M3:* the covalent bonds are **very strong** (lots of them, lots of energy to break).
+- *M4:* therefore diamond is **very hard** — which is why it suits cutting tools.
+
+(Any mention of intermolecular forces in diamond caps it at 2 of the 3 marks.)
+
+**Graphite (any three):**
+
+- *M5:* each carbon atom is covalently bonded to **three** other carbon atoms.
+- *M6:* the structure forms **layers** (sheets).
+- *M7:* there are only **weak forces between the layers**.
+- *M8:* the **layers can slide over each other** — so graphite rubs off onto paper and makes marks — which is why it suits pencils.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any explanation that links any three of the
 > following points for diamond
@@ -934,7 +1336,7 @@ Diamond and graphite are both giant covalent substances made up of carbon atoms.
 
 ## Question 9 (15 marks)
 
-A student uses this apparatus to investigate the heat energy released when a liquid fuel is burned. thermometer copper can water spirit burner liquid fuel This is the student’s method. ● measure the mass of the spirit burner and fuel ● add 100 cm3 of water to the copper can ● record the temperature of the water ● use the spirit burner to heat the water until the temperature rises by 30 °C ● immediately measure the new mass of the spirit burner and fuel
+A student uses this apparatus to investigate the heat energy released when a liquid fuel is burned. thermometer copper can water spirit burner liquid fuel This is the student’s method. ● measure the mass of the spirit burner and fuel ● add 100 cm³ of water to the copper can ● record the temperature of the water ● use the spirit burner to heat the water until the temperature rises by 30 °C ● immediately measure the new mass of the spirit burner and fuel
 
 **(b)** When the fuel is burned, the student notices that a black solid forms on the bottom of the copper can.
 
@@ -945,7 +1347,14 @@ A student uses this apparatus to investigate the heat energy released when a liq
 Suggest why the student measures the mass of the spirit burner and fuel immediately after heating the water.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: to minimise the evaporation of fuel (mass loss) after heating.**
+
+The burner is still hot when heating stops; if weighing is delayed, fuel evaporates and the measured mass loss is too big. Weighing **immediately** keeps the measured mass of fuel burned accurate.
+
+
+**Official mark scheme (evidence of record)**
 
 > to minimise/prevent (mass loss by) evaporation of ALLOW to find mass
 > the (liquid) fuel OWTTE of fuel used/burned
@@ -957,7 +1366,14 @@ Suggest why the student measures the mass of the spirit burner and fuel immediat
 Identify the black solid.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: soot (carbon).**
+
+The black solid deposited on the can is soot — elemental carbon from the flame. (Copper oxide is rejected.)
+
+
+**Official mark scheme (evidence of record)**
 
 > soot/carbon REJECT copper oxide
 
@@ -968,7 +1384,16 @@ Identify the black solid.
 Explain why the black solid forms.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: incomplete combustion — the oxygen supply is limited.**
+
+*M1:* **incomplete combustion** occurs in the flame.
+
+*M2:* because the **air/oxygen supply is limited** — without enough oxygen the fuel cannot burn completely to CO₂ and H₂O, and carbon (soot) is released instead.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links the following two points.
 > M1 incomplete combustion (occurs)
@@ -989,10 +1414,20 @@ Explain why the black solid forms.
 
 ### 9(c)(i) [3]
 
-Show that the heat energy change, Q, to raise the temperature of 100 cm3 of water by 30 °C is approximately 13 kJ. [mass of 1.0 cm3 of water = 1.0 g] [c for water = 4.2 J/g/ °C]
+Show that the heat energy change, Q, to raise the temperature of 100 cm³ of water by 30 °C is approximately 13 kJ. [mass of 1.0 cm³ of water = 1.0 g] [c for water = 4.2 J/g/ °C]
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Q = 100 × 4.2 × 30 = 12 600 J ≈ 13 kJ.**
+
+*Step 1:* substitute into Q = mcΔT with m = 100 g (100 cm³ × 1.0 g/cm³), c = 4.2 J/g/°C, ΔT = 30 °C:
+Q = 100 × 4.2 × 30 = 12600 J.
+
+*Step 2:* convert: 12600 J = 12.6 kJ, which is approximately 13 kJ as the question asks.
+
+
+**Official mark scheme (evidence of record)**
 
 > • substitution into Q = mcΔT
 > • calculation of heat energy in Joules
@@ -1014,10 +1449,21 @@ Show that the heat energy change, Q, to raise the temperature of 100 cm3 of wate
 
 ### 9(c)(ii) [3]
 
-The student burns 0.96 g of methanol, CH3OH Calculate the molar enthalpy change, ΔH , in kJ/mol, for the combustion of methanol. Include a sign in your answer. [Mr of methanol = 32] ΔH = kJ/mol
+The student burns 0.96 g of methanol, CH₃OH Calculate the molar enthalpy change, ΔH , in kJ/mol, for the combustion of methanol. Include a sign in your answer. [Mr of methanol = 32] ΔH = kJ/mol
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: ΔH = −420 kJ/mol.**
+
+*Step 1 — moles of methanol:* n = 0.96 ÷ 32 = 0.030 mol.
+
+*Step 2 — energy per mole:* 12.6 kJ ÷ 0.030 mol = 420 kJ/mol.
+
+*Step 3 — sign:* combustion releases energy (exothermic), so **ΔH = −420 kJ/mol**.
+
+
+**Official mark scheme (evidence of record)**
 
 > • calculate the amount, in moles, of methanol
 > • divide Q by the amount in moles
@@ -1044,7 +1490,16 @@ Plot the data values from the table on the grid. Draw a straight line of best fi
 ![table — official paper figure (qp.pdf p.24) — shared with asset_9_d_table_stem](assets/asset_9_d_table_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: plot the points correctly and draw a ruled straight line of best fit.**
+
+*M1:* all six (carbon atoms, ΔH) points plotted correctly.
+
+*M2:* a single **straight line of best fit drawn with a ruler**, passing as close as possible to the points (evenly distributed either side). It does not need to pass through (0,0).
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 all points plotted correctly
 > M2 line of best fit drawn with a ruler does not need to start at
@@ -1060,7 +1515,16 @@ Deduce the value of ΔH for an alcohol with six carbon atoms per molecule. Show 
 ![graph — official paper figure (qp.pdf p.25) — shared with 9(d)(i)](assets/asset_9_d_i_grid.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: extend the line to 6 carbon atoms and read ΔH (negative).**
+
+*M1:* extrapolate the straight line up to **6 carbon atoms** (marking an extra point on the line there is allowed).
+
+*M2:* read the ΔH value off the graph at that point — the answer must carry the **negative sign** (combustion enthalpies are negative, and the graph's axis runs to about −4500 kJ/mol).
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 straight line extrapolated up to 6 carbon atoms ALLOW extra point
 > shown at 6 carbon
@@ -1075,7 +1539,14 @@ Deduce the value of ΔH for an alcohol with six carbon atoms per molecule. Show 
 State the relationship between ΔH and the number of carbon atoms per molecule.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the more carbon atoms per molecule, the greater (more negative) ΔH.**
+
+ΔH is directly proportional to the number of carbon atoms per molecule: each extra CH₂ added to the chain releases more energy on combustion, so the magnitude of the (negative) enthalpy change grows steadily along the line.
+
+
+**Official mark scheme (evidence of record)**
 
 > The greater the number of carbon atoms (per ALLOW ΔH is (directly)
 > molecule) the greater (the magnitude/ value of) ΔH proportional to the
@@ -1091,25 +1562,39 @@ State the relationship between ΔH and the number of carbon atoms per molecule.
 
 ## Question 10 (12 marks)
 
-Nitric acid (HNO3) is used in the production of fertilisers. Nitric acid is manufactured in three stages. Stage 1	ammonia reacts with oxygen in the presence of a platinum catalyst to produce nitrogen monoxide gas, NO, and water. Stage 2	nitrogen monoxide gas reacts with more oxygen to produce nitrogen dioxide gas, NO2. Stage 3	nitrogen dioxide gas reacts with water to produce nitric acid and more nitrogen monoxide gas.
+Nitric acid (HNO₃) is used in the production of fertilisers. Nitric acid is manufactured in three stages. Stage 1	ammonia reacts with oxygen in the presence of a platinum catalyst to produce nitrogen monoxide gas, NO, and water. Stage 2	nitrogen monoxide gas reacts with more oxygen to produce nitrogen dioxide gas, NO₂. Stage 3	nitrogen dioxide gas reacts with water to produce nitric acid and more nitrogen monoxide gas.
 
 ### 10(a)(i) [1]
 
-Complete the chemical equation for the reaction in stage 1 NH3 + O2 ⇌ NO + H2O
+Complete the chemical equation for the reaction in stage 1 NH₃ + O₂ ⇌ NO + H₂O
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> 4NH3 + 5O2 ⇌ 4NO + 6H2O ACCEPT multiples and fractions
+**Answer: 4NH₃ + 5O₂ ⇌ 4NO + 6H₂O (multiples and fractions accepted).**
 
-- **(1)** 4NH3 + 5O2 ⇌ 4NO + 6H2O ACCEPT multiples and fractions
+Balance over the skeleton NH₃ + O₂ ⇌ NO + H₂O: put 4 in front of NH₃ to match 4 NO (4 N), which needs 12 H → 6 H₂O; that requires 5 O₂ (10 O atoms = 4 from NO + 6 from H₂O). Check: N 4 = 4, H 12 = 12, O 10 = 10.
+
+
+**Official mark scheme (evidence of record)**
+
+> 4NH₃ + 5O₂ ⇌ 4NO + 6H₂O ACCEPT multiples and fractions
+
+- **(1)** 4NH₃ + 5O₂ ⇌ 4NO + 6H₂O ACCEPT multiples and fractions
 
 ### 10(a)(ii) [1]
 
 Give the meaning of the symbol ⇌
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the reaction is reversible — it goes in both directions.**
+
+The ⇌ symbol means a reversible reaction: as the forward reaction makes products, the reverse reaction simultaneously converts products back to reactants. (References to equilibrium are ignored — the mark is the reversibility.)
+
+
+**Official mark scheme (evidence of record)**
 
 > reversible (reaction) ACCEPT reaction that goes
 > both ways / both forwards and
@@ -1124,7 +1609,14 @@ Give the meaning of the symbol ⇌
 State the purpose of the platinum catalyst.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: to increase the rate of the reaction (speed it up).**
+
+The platinum catalyst provides a surface for the reaction and a lower-energy pathway, so the rate increases. (Statements about lowering the activation energy are ignored if given alone — the mark is the rate.)
+
+
+**Official mark scheme (evidence of record)**
 
 > to increase the rate of the reaction / to speed IGNORE references to lowering
 > up the reaction OWTTE the activation energy
@@ -1136,31 +1628,51 @@ State the purpose of the platinum catalyst.
 Give a chemical equation for the reaction of nitrogen monoxide and oxygen in stage 2.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> 2NO + O2 → 2NO2 ACCEPT multiples and fractions
+**Answer: 2NO + O₂ → 2NO₂ (multiples and fractions accepted).**
 
-- **(1)** 2NO + O2 → 2NO2 ACCEPT multiples and fractions
+Nitrogen monoxide plus oxygen gives nitrogen dioxide: balance N first (2 NO → 2 NO₂), which then needs 1 O₂ to supply the two extra O atoms. Check: N 2 = 2, O 4 = 4.
+
+
+**Official mark scheme (evidence of record)**
+
+> 2NO + O₂ → 2NO₂ ACCEPT multiples and fractions
+
+- **(1)** 2NO + O₂ → 2NO₂ ACCEPT multiples and fractions
 
 ### 10(c)(i) [4]
 
-The equation for the reaction in stage 3 is 3NO2 + H2O → 2HNO3 + NO Calculate the maximum mass, in tonnes, of nitric acid that could be produced in this reaction from 11.5 tonnes of nitrogen dioxide. [1 tonne = 1.0 × 106g] mass of nitric acid = tonnes
+The equation for the reaction in stage 3 is 3NO₂ + H₂O → 2HNO₃ + NO Calculate the maximum mass, in tonnes, of nitric acid that could be produced in this reaction from 11.5 tonnes of nitrogen dioxide. [1 tonne = 1.0 × 106g] mass of nitric acid = tonnes
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> • calculate Mr of NO2 and HNO3
-> • calculate the amount, in moles, of NO2
+**Answer: about 10.5 tonnes of HNO₃.**
+
+*Step 1 — Mr values:* Mr(NO₂) = 46, Mr(HNO₃) = 63.
+
+*Step 2 — moles of NO₂:* n = 11.5 tonnes ÷ 46 g/mol = 250 000 mol (working in megamoles also fine).
+
+*Step 3 — moles of HNO₃:* from 3NO₂ + H₂O → 2HNO₃ + NO, the ratio is 3 : 2, so n(HNO₃) = 250 000 × 2⁄3 ≈ 167 000 mol.
+
+*Step 4 — mass:* 167 000 × 63 g ≈ 10.5 tonnes (the calculator value rounds to 10.5 tonnes).
+
+
+**Official mark scheme (evidence of record)**
+
+> • calculate Mr of NO₂ and HNO₃
+> • calculate the amount, in moles, of NO₂
 > • calculate the amount, in moles, of
-> HNO3
-> • calculate the mass in tonnes of HNO3
+> HNO₃
+> • calculate the mass in tonnes of HNO₃
 > Example calculation
-> M1 Mr of NO2 = 46 Mr of HNO3 = 63
-> M2 n(NO2) = 11.5 x 106 ÷ 46 OR 250 000 (mol) ALLOW working in megamoles
+> M1 Mr of NO₂ = 46 Mr of HNO₃ = 63
+> M2 n(NO₂) = 11.5 x 106 ÷ 46 OR 250 000 (mol) ALLOW working in megamoles
 > i.e. 11.5 ÷ 46 OR 0.25
 > ALLOW ECF from incorrect Mr
-> of NO2
-> M3 n(HNO3) = 2 x 25 0000 OR 167 000 / 170 000
+> of NO₂
+> M3 n(HNO₃) = 2 x 25 0000 OR 167 000 / 170 000
 > 3 calculator answer 166666.66
 > ALLOW working in megamoles
 > i.e. 2 x 0.25 OR 0.167 / 0.17
@@ -1171,11 +1683,11 @@ The equation for the reaction in stage 3 is 3NO2 + H2O → 2HNO3 + NO Calculate 
 > ACCEPT 10.7 (if 170 000 used)
 > ALLOW ECF from M3
 > ALLOW ECF from incorrect Mr
-> of HNO3
+> of HNO₃
 
-- **(1)** Mr of NO2 = 46 Mr of HNO3 = 63
-- **(1)** n(NO2) = 11.5 x 106 ÷ 46 OR 250 000 (mol) ALLOW working in megamoles
-- **(1)** n(HNO3) = 2 x 25 0000 OR 167 000 / 170 000
+- **(1)** Mr of NO₂ = 46 Mr of HNO₃ = 63
+- **(1)** n(NO₂) = 11.5 x 106 ÷ 46 OR 250 000 (mol) ALLOW working in megamoles
+- **(1)** n(HNO₃) = 2 x 25 0000 OR 167 000 / 170 000
 - **(1)** (167 000 x 63 g) = 10.5 (tonnes) 10.5 (tonnes) with no working
 
 ### 10(c)(ii) [1]
@@ -1183,7 +1695,14 @@ The equation for the reaction in stage 3 is 3NO2 + H2O → 2HNO3 + NO Calculate 
 Suggest what use can be made of the nitrogen monoxide gas formed in stage 3.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the nitrogen monoxide can be recycled — reused in stage 2 to make more nitrogen dioxide (and so more nitric acid).**
+
+NO is an intermediate of the process, not waste: feeding it back into stage 2 (2NO + O₂ → 2NO₂) converts it into more NO₂ for stage 3, increasing the overall yield of nitric acid.
+
+
+**Official mark scheme (evidence of record)**
 
 > can be (re)used in stage 2 / to make more IGNORE can be
 > nitrogen dioxide (in stage 2) / can be used to recycled/reused unless
@@ -1193,10 +1712,23 @@ Suggest what use can be made of the nitrogen monoxide gas formed in stage 3.
 
 ### 10(d) [3]
 
-When copper(II) oxide reacts with dilute nitric acid, copper(II) nitrate is produced. The equation for the reaction is CuO + 2HNO3 → Cu(NO3)2 + H2O 0.200 mol of nitric acid reacts with excess copper(II) oxide. A mass of 15.3 g of copper(II) nitrate is produced. Calculate the percentage yield of copper(II) nitrate. [Mr of copper(II) nitrate = 187.5] percentage yield = %
+When copper(II) oxide reacts with dilute nitric acid, copper(II) nitrate is produced. The equation for the reaction is CuO + 2HNO₃ → Cu(NO₃)₂ + H₂O 0.200 mol of nitric acid reacts with excess copper(II) oxide. A mass of 15.3 g of copper(II) nitrate is produced. Calculate the percentage yield of copper(II) nitrate. [Mr of copper(II) nitrate = 187.5] percentage yield = %
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 81.6% (82% accepted).**
+
+*Step 1 — moles of copper(II) nitrate actually formed:* n = mass ÷ Mr = 15.3 ÷ 187.5 = 0.0816 mol.
+
+*Step 2 — theoretical moles:* from CuO + 2HNO₃ → Cu(NO₃)₂ + H₂O, the acid : nitrate ratio is 2 : 1, so the 0.200 mol of acid could make at most 0.200 ÷ 2 = 0.100 mol.
+
+*Step 3 — percentage yield:* (0.0816 ÷ 0.100) × 100 = 81.6% (82% accepted; M3 is marked on your own M1 and M2 — 40.8 signals the 2 : 1 ratio was forgotten).
+
+*Alternative route:* theoretical mass = 0.100 × 187.5 = 18.75 g, then 15.3 ÷ 18.75 × 100 = 81.6% — the same answer.
+
+
+**Official mark scheme (evidence of record)**
 
 > • calculate the amount, in moles, of copper(II)
 > nitrate
@@ -1204,8 +1736,8 @@ When copper(II) oxide reacts with dilute nitric acid, copper(II) nitrate is prod
 > copper(II) nitrate
 > • calculate the percentage yield
 > Example calculation
-> M1 nCu(NO3)2 formed = 15.3 ÷ 187.5 OR 0.0816 ALLOW 0.082
-> M2 theoretical nCu(NO3)2 = 0.200 ÷ 2 OR 0.100
+> M1 nCu(NO₃)₂ formed = 15.3 ÷ 187.5 OR 0.0816 ALLOW 0.082
+> M2 theoretical nCu(NO₃)₂ = 0.200 ÷ 2 OR 0.100
 > M3 (% yield) = (0.0816 x 100) = 81.6 (%) ACCEPT 82 (%)
 > (0.100)
 > Mark M3 CSQ on M1
@@ -1218,7 +1750,7 @@ When copper(II) oxide reacts with dilute nitric acid, copper(II) nitrate is prod
 > nitrate that should be formed
 > • calculate the percentage yield
 > Example calculation
-> M1 theoretical nCu(NO3)2 = 0.200 ÷ 2 OR 0.100
+> M1 theoretical nCu(NO₃)₂ = 0.200 ÷ 2 OR 0.100
 > M2 theoretical mass of copper nitrate = 0.1 x 187.5
 > = 18.75 ALLOW 18.8
 > M3 (% yield) = 15.3 x 100 = 81.6 (%)

@@ -1,6 +1,6 @@
 # 4PH1/1PR — 2022-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-06:4PH1/1PR` · qp sha256 `83f74e40760af826…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-06:4PH1/1PR` · qp sha256 `83f74e40760af826…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (4 marks)
 
@@ -16,7 +16,10 @@ Which of these do planets orbit?
 - **(D)** a star  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D – a star;
 > A and C cannot be correct because satellites orbit
@@ -35,7 +38,10 @@ Which of these has the largest diameter?
 - **(D)** the universe  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D – universe;
 > A cannot be correct because there are billions of
@@ -56,7 +62,10 @@ Which of these has the smallest diameter?
 - **(D)** the Solar System
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B – moon;
 > A cannot be correct as there are billions of stars
@@ -73,7 +82,10 @@ Which of these has the smallest diameter?
 At the surface of the Earth, the gravitational field strength is 10 N/kg. At the surface of the Moon, the gravitational field strength is 1.7 N/kg. Give a reason for the difference in gravitational field strength.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Earth has a larger mass than the Moon; accept reverse
 > argument
@@ -99,7 +111,10 @@ This question is about electromagnetic waves.
 Draw a straight line from each electromagnetic wave to its correct use. One has been done for you. Electromagnetic wave Use detecting broken bones infrared inside the body detecting forged banknotes radio using fluorescent lamps ultraviolet television broadcasts x‑ray human vision visible light cooking food
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ;;;;
 
@@ -110,7 +125,10 @@ Draw a straight line from each electromagnetic wave to its correct use. One has 
 State a hazard to humans of excessive exposure to infrared waves.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > skin burns; apply ‘list’ principle
 > allow 'damage to
@@ -123,7 +141,10 @@ State a hazard to humans of excessive exposure to infrared waves.
 State a precaution that would reduce a person’s risk of exposure to ultraviolet waves.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reduce time of exposure/
 > increase distance from source/ apply ‘list’ principle
@@ -151,7 +172,10 @@ Add another component to the diagram to measure the voltage of component X.
 ![diagram — official paper figure (qp.pdf p.5) — shared with asset_3_a_diagram_stem](assets/asset_3_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltmeter in parallel with component X;
 
@@ -162,7 +186,10 @@ Add another component to the diagram to measure the voltage of component X.
 Give the name of component X.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > light dependent resistor / LDR;
 
@@ -175,7 +202,10 @@ Use the graph to determine the resistance of component X when the light intensit
 ![graph — official paper figure (qp.pdf p.6) — shared with asset_3_b_graph_stem](assets/asset_3_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of use of graph;
 > 1700 (ohms); accept range 1650-1750 (ohms)
@@ -188,7 +218,10 @@ Use the graph to determine the resistance of component X when the light intensit
 The current in the circuit is 0.0018 A. Calculate the voltage across component X at a light intensity of 4.0 arbitrary units. voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of use of voltage = current x allow use of standard
 > resistance; symbols e.g. V = I × R
@@ -208,7 +241,10 @@ The current in the circuit is 0.0018 A. Calculate the voltage across component X
 Explain what happens to the brightness of the lamp when component X is covered with a dark sheet of paper.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > brightness decreases; reject reference to covering the
 > lamp reducing the brightness of
@@ -233,7 +269,10 @@ Diagram 1 shows an ice cube floating at rest in a beaker of water. ice cube wate
 State the value of the resultant force on the ice cube. resultant force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > zero/0 (N);
 
@@ -244,7 +283,10 @@ State the value of the resultant force on the ice cube. resultant force = N
 State the formula linking pressure difference, height, density and gravitational field strength.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure = depth × density × gravitational field strength; allow use of standard
 > symbols e.g. p = h × ρ × g
@@ -259,7 +301,10 @@ State the formula linking pressure difference, height, density and gravitational
 The bottom of the ice cube is 0.041 m below the surface of the water. The density of water is 1000 kg/m³. Show that the pressure difference between the bottom of the ice cube and the surface of the water is about 400 Pa.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation; -1 POT error
@@ -275,7 +320,10 @@ The bottom of the ice cube is 0.041 m below the surface of the water. The densit
 State the formula linking pressure, force and area.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure = force ÷ area; allow use of standard
 > symbols e.g.P = F ÷ A
@@ -287,7 +335,10 @@ State the formula linking pressure, force and area.
 The area of the base of the ice cube is 0.0017 m². Calculate the upward force on the bottom of the cube from the water due to the pressure difference. upward force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution or re-arrangement; substitution and
 > rearrangement in either
@@ -309,7 +360,10 @@ The area of the base of the ice cube is 0.0017 m². Calculate the upward force o
 Explain why the ice cube will accelerate upwards when force X is removed.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > upwards force greater than weight of cube;
 > resultant force upwards;
@@ -333,7 +387,10 @@ Complete table 2 by giving the stars in order of increasing surface temperature.
 ![table — official paper figure (qp.pdf p.10)](assets/asset_5_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ;;; 1 star in correct place
 > scores 1 mark
@@ -357,7 +414,10 @@ Complete table 2 by giving the stars in order of increasing surface temperature.
 A star has a much larger mass than the Sun. Describe the evolution of this star after it has left the main sequence.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from
 > MP1. red supergiant; allow super red giant
@@ -378,7 +438,10 @@ The graph shows the relationship between the peak wavelength of light emitted by
 ![graph — official paper figure (qp.pdf p.11)](assets/asset_5_c_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any pair of readings from the graph;
 > correct substitution into formula to find constant; allow ECF for this mark
@@ -410,7 +473,10 @@ Diagram 1 shows a simple loudspeaker. The coil is connected to an alternating cu
 Describe how the loudspeaker produces sound.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FOUR from: ignore references to
 > MP1. idea of magnetic field around coil (when induction
@@ -433,7 +499,10 @@ Describe how the loudspeaker produces sound.
 The total voltage across the two loudspeakers is 0.75 V and the current in the circuit is 0.15 A. Show that the total power of the two loudspeakers is about 0.1 W. [power = current × voltage]
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation; -1 for POT error
@@ -452,7 +521,10 @@ A student varies the resistance of the variable resistor. The table shows the po
 ![table — official paper figure (qp.pdf p.14)](assets/asset_6_b_ii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scale chosen (>50% of grid used); ignore orientation
 > axes labelled with quantities and units;
@@ -465,7 +537,10 @@ A student varies the resistance of the variable resistor. The table shows the po
 Draw a curve of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > attempt at fitting first two points and fitting rest of ecf candidate’s
 > points separately; plotting
@@ -483,7 +558,10 @@ Diagram 3 shows the loudspeakers connected in series to a cell. Diagram 4 shows 
 ![diagram — official paper figure (qp.pdf p.15)](assets/asset_6_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FOUR from:
 > MP1. for diagram 4, cell voltage no longer shared; accept voltages in
@@ -521,7 +599,10 @@ Radon is a radioactive gas that contributes to background radiation.
 Describe what is meant by the term background radiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of radiation from sources in the environment; allow idea of ‘no other
 > sources present’
@@ -534,7 +615,10 @@ Describe what is meant by the term background radiation.
 State what is meant by the term half‑life.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > time taken; allow "how long it
 > and either of takes"
@@ -552,7 +636,10 @@ Use the graph to determine the half‑life of radon‑222. half‑life = days
 ![graph — official paper figure (qp.pdf p.16) — shared with asset_7_b_graph_stem](assets/asset_7_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of graph used correctly; i.e. line drawn across
 > 3.8 (days); from 600 to curve and
@@ -567,7 +654,10 @@ Use the graph to determine the half‑life of radon‑222. half‑life = days
 Radon‑222 is formed by multiple alpha decays of uranium‑234. Complete the nuclear equation by giving the missing information. 234 92 U → 222Rn + 3 α
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 (for alpha nucleon number);
 > 2 (for alpha proton number);
@@ -582,7 +672,10 @@ Radon‑222 is formed by multiple alpha decays of uranium‑234. Complete the nu
 Radon‑222 also emits alpha radiation. Explain the hazard to humans of breathing in air contaminated with radon‑222.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from:
 > MP1. idea of irradiation of internal organs; allow idea that there is
@@ -607,7 +700,10 @@ Hailstones are small pieces of ice that sometimes fall to the ground during stor
 Describe how to determine the density of a hailstone. Assume that hailstones are spherical.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FOUR from: condone reference to
 > letting the ice melt
@@ -634,7 +730,10 @@ Describe how to determine the density of a hailstone. Assume that hailstones are
 The mean volume of a hailstone is 1.1 cm³. The mean mass of a hailstone is 0.94 g. Calculate the mean density of a hailstone. Give the unit. density = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into equation density = mass ÷ volume; allow use of standard
 > symbols e.g. D = M ÷ V
@@ -659,7 +758,10 @@ Hailstones can be lifted to the top of clouds. The diagram shows the movement of
 ![diagram — official paper figure (qp.pdf p.19)](assets/asset_8_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from: allow ‘cloud’ for ‘air’
 > MP1. warm air rises;
@@ -684,7 +786,10 @@ The diagram shows an empty metal container that has a hole in the top. container
 Describe how the air molecules in the container exert a pressure on its inner walls.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > molecules collide with walls; allow particles or
 > atoms
@@ -699,7 +804,10 @@ Describe how the air molecules in the container exert a pressure on its inner wa
 The container is heated for a long time. Explain what happens to the number of air molecules in the container.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from:
 > MP1. number of molecules in container decreases; allow particles or
@@ -715,7 +823,10 @@ The container is heated for a long time. Explain what happens to the number of a
 A lid is placed on the hot container. The lid seals the hole and the container is allowed to cool. As the container cools, it collapses. container collapsed with lid container Explain why the container collapses.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from: accept RA throughout
 > MP1. idea fewer collisions per unit time gives accept "lower
@@ -748,7 +859,10 @@ Diagram 1 shows a trolley seen from above. A copper rod is attached to the front
 A voltage is induced in the copper rod as the trolley moves through the magnetic field. Explain why the sign of the voltmeter reading changes as the trolley moves backwards and forwards.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from: condone current for
 > trolley changes direction; voltage
@@ -766,7 +880,10 @@ A voltage is induced in the copper rod as the trolley moves through the magnetic
 Give a reason why the magnitude of the induced voltage might change.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > speed may change/
 > magnetic field may not be uniform; accept idea that
@@ -782,7 +899,10 @@ Give a reason why the magnitude of the induced voltage might change.
 Calculate the mean current in the resistor. mean current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; substitution and
 > re-arrangement; rearrangement in either
@@ -801,7 +921,10 @@ Calculate the mean current in the resistor. mean current = A
 The thermal energy store of the resistor increases by 2.3 × 10⁻⁶ J as energy is transferred to it electrically. Calculate the mean voltage across the resistor when a charge of 1.4 × 10⁻⁴ C transfers this energy. mean voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow use of standard
 > symbols e.g. E = Q × V
@@ -830,7 +953,10 @@ The thermal energy store of the resistor increases by 2.3 × 10⁻⁶ J as energ
 Draw the normal at the point where the direction of travel of the waves meets the side of the boat.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line drawn at 90 degrees to side of boat at point where ignore normal inside
 > direction of travel touches boat; boat
@@ -842,7 +968,10 @@ Draw the normal at the point where the direction of travel of the waves meets th
 Measure the angle of incidence of the water waves. angle of incidence = degrees
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 66 (degrees); accept in range 64-68
 > degrees
@@ -856,7 +985,10 @@ Complete the diagram to show the wavefronts after they reflect off the side of t
 ![diagram — official paper figure (qp.pdf p.24) — shared with asset_11_a_diagram_stem](assets/asset_11_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > three wavefronts parallel and constant wavelength; by eye;
 > condone different
@@ -875,7 +1007,10 @@ Complete the diagram to show the wavefronts after they reflect off the side of t
 Surface water waves are transverse. Describe the difference between transverse waves and longitudinal waves.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > transverse (waves/particles) vibrate at right angles to allow
 > the direction of travel of the wave; ‘vibrations/oscillates
@@ -897,7 +1032,10 @@ Diagram 2 shows the boat moving towards an observer. boat observer Diagram 2 Exp
 ![diagram — official paper figure (qp.pdf p.25)](assets/asset_11_b_ii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > wavelength or distance between wavefronts smaller;
 > speed of waves is constant;
@@ -922,7 +1060,10 @@ This question is about a parachutist.
 A parachutist leaves a helicopter that is hovering above the ground. The parachutist is initially at rest and falls vertically downwards. Calculate the speed of the parachutist after they have fallen through a distance of 1300 m. Ignore the effect of air resistance. speed = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of u=0 (m/s); accept loss of GPE =
 > gain in KE
@@ -948,7 +1089,10 @@ A parachutist leaves a helicopter that is hovering above the ground. The parachu
 Explain the change in speed of the parachutist. Use ideas about forces in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from: ignore ‘upthrust’
 > MP1. reference to weight and air resistance; accept drag for AR
@@ -970,7 +1114,10 @@ Explain the change in speed of the parachutist. Use ideas about forces in your a
 It is observed that from when the parachute opens to just before the parachutist touches the ground, the GPE store and the KE store of the parachutist both decrease, yet energy is still conserved. Justify these observations.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from:
 > MP1. GPE reduces as height above ground

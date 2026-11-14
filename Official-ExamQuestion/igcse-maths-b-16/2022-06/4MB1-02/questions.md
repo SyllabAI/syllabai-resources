@@ -1,6 +1,6 @@
 # 4MB1/02 — 2022-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-06:4MB1/02` · qp sha256 `0f34c6d69edd9716…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-06:4MB1/02` · qp sha256 `0f34c6d69edd9716…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -21,7 +21,10 @@ Complete the table below, giving each value to 2 significant figures.
 | World |  | $7.67 \times 10^9$ | 11 400 |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > For this question we will allow the correct answer in any form( Allow incorrect standard form) in the table or in their
 > working. ISW ie ignore any incorrect rounding if a correct more accurate value is seen.
@@ -51,7 +54,10 @@ E is the universal set and A, B and C are three sets. E = { p, q, r, s, t } A = 
 A ∩ B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > q 3 B1
 
@@ -61,7 +67,10 @@ A ∩ B
 A ∪ B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > p, q, r, s, t B1 condone a letter appearing more than once
 
@@ -71,7 +80,10 @@ A ∪ B
 A¢ ∩ B Given that A ∩ C = {r}
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > p, t B1 condone a letter appearing more than once
 
@@ -82,7 +94,10 @@ A¢ ∩ B Given that A ∩ C = {r}
 write down all the possibilities for set C One of the possibilities for set C is selected at random.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > {r},{p, r}, 2 B2 for the 4 correct sets and no incorrect extra.
 > {r, t},{p, r, t} B1 for (2 correct sets and no incorrect sets) or
@@ -97,7 +112,10 @@ write down all the possibilities for set C One of the possibilities for set C is
 Find the probability that this set C is such that B ∩ C = ∅
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Indicate only {r} gives desired 2 M1ft either indicates just {r} or ft their list from (b) ie lists their sets
 > outcome without p, q and t but do not ft if their answer for (b)
@@ -120,7 +138,10 @@ Given that 2 x × 4 y = 128
 show that x + 2y = 7 8x Given that = 32 4y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 x × ( 2 ) = 27
 > 2 y 3 M1 for writing both 4 and 128 as powers of 2 with at least one
@@ -140,7 +161,10 @@ show that x + 2y = 7 8x Given that = 32 4y
 show that 3x – 2y = 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 23 x ÷ 22 y = 25 2 M1 express as powers of 2 eg 23 x × 2−2 y = 25 or 23 x = 22 y × 25
 > 23 x−2 y = 25 3x – 2y = 5 A1 We must see 23 x−2 y = 25 oe eg 23 x = 22 y+5
@@ -153,7 +177,10 @@ show that 3x – 2y = 5
 Hence, or otherwise, solve the simultaneous equations 2 x × 4 y = 128 8x = 32 4y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4x = 12 or 8y = 16 or 3 M1 Forming any correct un-simplified equation in one variable eg
 > x x
@@ -176,7 +203,10 @@ Sophie conducted a survey on the time spent on the internet per day. There were 
 Write down the class interval that contains the median time spent on the internet per day.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 60 t < 120 1 B1
 
@@ -196,7 +226,10 @@ Calculate an estimate for the mean time spent on the internet per day. Sophie dr
 | $240 \le t < 360$ | 8 |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 × "5"+ 7 × "20"+ 15 × "45"+ 4 M2 for correct calculation (need not be evaluated)
 > 36 × "90"+ 19 × "180"+ 8 × "300" If no working shown then figures must be correct
@@ -218,7 +251,10 @@ Calculate an estimate for the mean time spent on the internet per day. Sophie dr
 find the value of w and the value of h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > w=2 3 B1
 > Area of bar for 10 t < 30 =
@@ -241,7 +277,10 @@ A closed box is in the shape of a hollow cuboid. The dimensions of the cuboid ar
 Determine if this tin of paint is definitely enough to cover the 6 outside faces of the closed box.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12.5 × 4.05 [ = 50.625] 4 M2 Any 2 valid areas l × w or l × h or w × h calculated
 > using
@@ -263,7 +302,10 @@ Determine if this tin of paint is definitely enough to cover the 6 outside faces
 Calculate the length of the longest straight rod that can definitely fit inside the box. Give your answer to 3 significant figures. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 11.5, 12.5, 3.95, 4.05, 2.95, 3.05 4 M1 Any 3 of these values seen in the question (parts (a)
 > and (b)) Allow 12.49…, 3.049…, 4.049…
@@ -289,7 +331,10 @@ A, P and B are three points on horizontal ground. A is 1 km due south of P PQ is
 Show that the height of the tower, in metres to 3 significant figures, is 304 m. B is 2 km due east of P BC is a vertical radio mast. The angle of elevation of Q from C, the top of the radio mast, is 8.2°
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > QP 2 M1 suitable equation for height, eg tan16.9 = QP or
 > tan16.9 = or oe
@@ -317,7 +362,10 @@ Show that the height of the tower, in metres to 3 significant figures, is 304 m.
 Calculate the size, in degrees to one decimal place, of the angle of elevation of C from A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2000 × tan 8.2 [ = 288.20...] or 5 M1 Allow awrt 288 or 0.288
 > 2 × tan 8.2 [ = 0.28820...] ⎛ 2000 ⎞ 2000sin 8.2
@@ -345,7 +393,10 @@ B Diagram NOT C accurately drawn A E D Figure 1 → → Figure 1 shows quadrilat
 show that AB is parallel to DC → Given also that λ is a scalar such that BE = λb – a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > → 1 2 → →
 > DC = −b + a + b − a M1 Correct method to find DC or CD
@@ -363,7 +414,10 @@ show that AB is parallel to DC → Given also that λ is a scalar such that BE =
 find the value of λ The area of triangle ABE is x square units. Given that the area of quadrilateral ABCD is P square units …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > → → 2 M1 allow
 > AB 3
@@ -385,7 +439,10 @@ find the value of λ The area of triangle ABE is x square units. Given that the 
 find an expression for P in terms of x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > ⎛ "2" ⎞ ⎛ "2" ⎞
@@ -420,7 +477,10 @@ Diagram NOT accurately drawn 0.9 m 1.2 m 2.1 m Figure 2 Figure 2 shows the desig
 Calculate the area, in m² to 3 significant figures, of one of the flower beds. Each flower bed needs to be filled with compost to a depth of 10 cm. The compost is sold in bags containing 50 litres of compost.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > 2.1 − 1.2 3 M1 correct method to find h awrt 0.78Allow other
@@ -443,7 +503,10 @@ Calculate the area, in m² to 3 significant figures, of one of the flower beds. 
 Show that 16 bags of compost will be needed to fill all six flower beds to a depth of 10 cm. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Volume of 1 bed = "1.29"× 0.1 or "1.29"×10⁴ M1 for multiplying by 10 or 0.1 Allow if (a) × by 10n if
 > not part of a unit conversion
@@ -494,7 +557,10 @@ Show that 16 bags of compost will be needed to fill all six flower beds to a dep
 Find the area of the circular pond. Give your answer in m² to 3 significant figures. Area of trapezium = (a + b)h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 60º or 30º or 120 º used or 1.2 used as 4 M1 Implied by a correct value of r or correct method to
 > hypotenuse or these may be seen in correct place find r
@@ -523,7 +589,10 @@ On the grid opposite, draw and label quadrilateral A Quadrilateral A is transfor
 ![grid — official paper figure (qp.pdf p.21)](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A correctly 1 B1
 > drawn
@@ -539,7 +608,10 @@ On the grid opposite, draw and label quadrilateral B Quadrilateral B is transfor
 ![grid — official paper figure (qp.pdf p.21) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B correctly 2 B2ft follow through their shape
 > drawn B1ft for 3 points correct. (or a shape the correct size and shape
@@ -556,7 +628,10 @@ On the grid opposite, draw and label quadrilateral C
 ![grid — official paper figure (qp.pdf p.21) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛1 3 ⎞⎛ −1 −4 −6 −3 ⎞ 3 M1ft their B. For intention to multiply matrices the right way
 >  round. At least one co-ordinate pair the right way round in the
@@ -585,7 +660,10 @@ On the grid opposite, draw and label quadrilateral C
 Calculate the determinant of M
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –2 1 B1
 
@@ -602,7 +680,10 @@ Calculate the area of quadrilateral A.
 ![grid — official paper figure (qp.pdf p.21) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Area of A = 5 × 3 − 2 × ( 2 + 2 + 1.5) 2 M1 finding “area of their C “÷”2” or
 > or "2 × 4"÷ 2 oe finding the area of their A eg 0.5 22 + 22 × 12 + 12
@@ -633,7 +714,10 @@ cm x cm Figure 3 Figure 4 Figure 3 shows a rectangle with dimensions 20 cm by 10
 Show that V = 4x 3 – 60x 2 + 200x dV
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > V = x (10 – 2 x )( 20 − 2 x ) 2 M1 Condone x (10 – x )( 20 − x )
 > x ( 200 − 40 x − 20 x + 4 x 2 ) or V = 4 x³ − 60 x 2 + 200 x A1 must see one of the 2 given lines of working followed by the
@@ -648,7 +732,10 @@ Show that V = 4x 3 – 60x 2 + 200x dV
 Find, to 3 significant figures, the value of x such that =0 dx 2a Question 10 parts (c), (d), (e) and (f) continue on page 26
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡ dV ⎤ 2 4 M1 Attempt to differentiate at least 1 term correct
 > ⎢⎣ dx = ⎥⎦ 12 x − 120 x + 200
@@ -671,7 +758,10 @@ Complete the following table of values for $V = 4x^3 - 60x^2 + 200x$
 | $V$ | $0$ | $144$ | $178.5$ | $187.5$ |  | $136.5$ |  | $0$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 168, 96 2 B2
 
@@ -690,7 +780,10 @@ On the grid opposite, plot the points from your completed table and, using your 
 ![grid — official paper figure (qp.pdf p.27)](assets/asset_10_d_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 Fully correct graph. Allow max at 1.5 < x 2.5 (Allow if
 > curve goes through points even if you can't see the point
@@ -709,7 +802,10 @@ By drawing on the grid a tangent to the curve, find an estimate of the gradient 
 ![grid — official paper figure (qp.pdf p.27) — shared with asset_10_d_grid](assets/asset_10_d_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Tangent drawn at 1.5 2 M1 attempt to draw tangent at 1.5
 > 40 – 55 A1 must see tangent drawn.
@@ -725,7 +821,10 @@ find, by drawing a suitable straight line on the grid, estimates, to one decimal
 ![grid — official paper figure (qp.pdf p.27) — shared with asset_10_d_grid](assets/asset_10_d_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y = 200 − 25 x 3 M1 for indicating that 200 – 25x is the line. Implied by correct
 > line drawn
@@ -763,7 +862,10 @@ The function f is defined as 3x + 1 f:x ↦ x −1
 Find f(3)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3× 3 +1 2 M1 implied by correct value
 > 3 −1
@@ -776,7 +878,10 @@ Find f(3)
 State the value of x that must be excluded from any domain of the function f
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 B1
 
@@ -787,7 +892,10 @@ State the value of x that must be excluded from any domain of the function f
 Find the inverse of the function f Give your answer in its simplest form. The function g is such that x −1 fg( x) = 3x + 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > xy – y = 3x + 1 xy – y = 3x + 1 4 M1 For a correct expression. May use 2 other letters eg yx − x = 3 y + 1
 > xy − 3x = y + 1 − y − 1 = 3x − xy M1 Collect all of their x terms on one side. (must be more than
@@ -808,7 +916,10 @@ Find the inverse of the function f Give your answer in its simplest form. The fu
 Find the value of a such that gf(a) = fg(a)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a −1 7 M1 ft Their part (c) using g(a) = f-1(fg(a)) ie substituting
 > a −1

@@ -1,5 +1,38 @@
 # CHANGELOG — official_examq_extract.py (ADR-037 converter)
 
+## converter v0.34.0 — 2026-11-13/14 · the canonical solution contract (T-OEQ-SOLUTION-CONTRACT-1, F-SC1)
+
+- The contract (`SOLUTION-CONTRACT.md`, law of record): schema bumps to
+  `syllabai.official-paper-questions/0.3` — `solution_md` is the
+  SyllabAI-authored teaching explanation (explicit authorship + review
+  provenance, serving-allowed only at `authored_verified`); the verbatim MS
+  block relocates to `official_mark_scheme.text_md` (grading evidence of
+  record, never deleted, `correction_history` carried); `mark_points[]`
+  unchanged (official awardable criteria, sum law intact).
+- Converter: `build_solution` relocates the MS block per S-L4 and emits
+  `solution_status`/`solution_provenance` (the enrichment-ledger overlay
+  stamps authored_verified where a reviewed SOLUTION-ENRICH entry exists —
+  honest `missing` otherwise, never padded); G7 rebuilt as the
+  solution-contract gate (status declaration + provenance + no-masquerade +
+  evidence presence + sum law); negative controls re-targeted (N1/N2/N3
+  plus the contract battery L1–L7).
+- Migration tool `scripts/official_examq_solution_migrate.py` (deterministic,
+  idempotent — dry-run 175/175 already-0.3): 175 topic.json converted,
+  receipts agg relocated 4,689 + authored 2,607 + preserved_pending 2 +
+  already_absent 6; questions.md re-rendered under the 0.3 renderer law.
+- G8 becomes the authored-coverage & readiness audit
+  (`scripts/official_examq_g8_solution_audit.py` →
+  `G8-SOLUTION-AUDIT.{json,md}`): chemistry SERVING-READY (2,607/2,607),
+  physics + maths-B honestly NOT (missing disclosed, never fabricated).
+- Exporter: precedence law (authored_verified → authored solutionMd, else
+  null + additive `solutionStatus`; 0.2 corpora keep the F-W20-3 bridge) and
+  the S-L1 masquerade refusal FAIL-CLOSED at the emitted string
+  (`export_masquerade_refusal`, containment ≥0.95 vs the part's own MS
+  evidence — run-001 addendum: comment-only before, now enforced + tested).
+- CI: the solution-contract battery (L1–L7, 21 checks) wired into
+  scripts-tests.yml corpus-gates (+ `Official-ExamQuestion/census` in
+  sparse-checkout).
+
 ## exporter-v6+F127 — 2026-10-31 · the Mode-A notation pass (T-OEQ-NOTATION-1) — converter & exporter unchanged
 
 - The wave: flat print notation (PDF text layer flattened the QP's true sub/superscripts) repaired

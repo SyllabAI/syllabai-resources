@@ -1,6 +1,6 @@
 # 4MB1/01R — 2022-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-01:4MB1/01R` · qp sha256 `b9399889197dd9a3…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-01:4MB1/01R` · qp sha256 `b9399889197dd9a3…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Without using a calculator and showing all your working, evaluate 3 5 3 ÷ 4 8 G
 Without using a calculator and showing all your working, evaluate 3 5 3 ÷ 4 8 Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 8 30 5 2 M1oe for a start to the calculation
 > × or ÷ oe
@@ -36,7 +39,10 @@ The nth term of a sequence is given by Determine whether 222 is a term of this s
 The nth term of a sequence is given by Determine whether 222 is a term of this sequence. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > n2 + 3 2 M1 for a correct calculation for n²
 > = 222 , n² = 2 × 222 − 3
@@ -54,7 +60,10 @@ Express 450 millilitres as a fraction of 3 litres. Give your answer in its simpl
 Express 450 millilitres as a fraction of 3 litres. Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 450 ml = 0.45 l or 3 l = 3000 ml or 2 M1
 > 450 0.45
@@ -74,7 +83,10 @@ All the people at a meeting were asked where they had been for their last holida
 All the people at a meeting were asked where they had been for their last holiday. All the people gave one answer. Elton recorded the continent of each person’s answer. Elton drew an accurate pie chart for his results. Elton’s results showed that 40 people had been to Europe for their last holiday. The angle in the pie chart for Europe is 64° Calculate the number of people at the meeting.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 2 M1
 > × 40 oe
@@ -94,7 +106,10 @@ The bearing of P from Q is 063° Calculate the bearing of Q from P
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 180 + 63 or 2 M1
 > a clear diagram showing P and Q clearly
@@ -118,7 +133,10 @@ The diagram shows triangle ABC and triangle ADE. The point D lies on AB and the 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_6_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > BC 21 12 2 M1 a correct expression for BC
 > = oe or BC = 5 × + 12oe
@@ -137,7 +155,10 @@ A=2 ×3 ×5 3 2 4 B=2 ×3 ×5 2 3 n Given that the Lowest Common Multiple (LCM) 
 A=2 ×3 ×5 3 2 4 B=2 ×3 ×5 2 3 n Given that the Lowest Common Multiple (LCM) of A and B is 3 375 000 find the value of the integer n. Show your working clearly. n =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 375 000 ÷ (23 × 33) (= 15625)oe or 2 M1
 > 3 375 000 = 23 × 33 × 56
@@ -157,7 +178,10 @@ y = 4x 5 − x² dy Find dx dy = ……………dx
 y = 4x 5 − x² dy Find dx dy = dx
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 16 2 B2 fully correct, B1 for one term correct
 > 20x 4 + oe, eg 20x4 + 16x−3
@@ -180,7 +204,10 @@ A, B, C and D are four points on a circle. The chord AC intersects the chord BD 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_9_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > PC 9 2 M1 for a correct equation involving PC
 
@@ -196,7 +223,10 @@ M = ⎜ ⎝ − 0.5 −1.5⎟⎠ Given that the determinant of matrix M is 0.5 f
 M = − 0.5 −1.5 Given that the determinant of matrix M is 0.5 find the value of x. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > × PC = 9 × 7 oe eg =
 > 7 10
@@ -220,7 +250,10 @@ In the diagram, AB, BD and DE are three sides of a regular polygon with n sides.
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_11_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 180 − 150 3 M1 shown on diagram or stated
 > CBD or CDB = (= 15)
@@ -243,7 +276,10 @@ At the end of a college course, Pierre has to take five examinations. Each exami
 At the end of a college course, Pierre has to take five examinations. Each examination is marked out of 100 Pierre has to get an overall mean mark of 80% or more for the five examinations in order to pass the course. After taking the first four examinations, Pierre’s mean mark for these four examinations is 78% Calculate the lowest mark Pierre can get in his fifth examination so that he passes the course.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 × 80 or 4 × 78 or 4 × 2 = 8 3 M1
 > 5 × 80 – 4 × 78 or 80 + “8” M1
@@ -262,7 +298,10 @@ Solve − = 7 5 5 Show clear algebraic working. x = . . . . . . . . . . . . . . 
 Solve − = 7 5 5 Show clear algebraic working. x = ……………Solve − = 7 5 5 Show clear algebraic working. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5(6 x − 3) − 7(2 x − 3) 6 3 M1 for writing fractions over the same correct
 > (= ) oe or common denominator or for showing correct
@@ -290,7 +329,10 @@ In the diagram, A, B and C are points on a circle. DAE is the tangent to the cir
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_14_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠ ABC = 63 or ∠ BAD = 180 – 52 − 63 (= 65) 3 M1
 > 65 A1
@@ -312,7 +354,10 @@ Given that m and n are integers, write in the form m + n 5 5−2 Show each stage
 Given that m and n are integers, write in the form m + n 5 5−2 Show each stage of your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (4 + √20)/(√5 − 2) × (√5 + 2)/(√5 + 2) oe M1 multiply numerator and denominator by √5 + 2
 > (4√5 + 8 + √100 + 2√20)/(5 − 4) oe M1dep on first M1 expand numerator with three terms correct – allow (√5 − 2)(√5 + 2) = 1
@@ -330,7 +375,10 @@ P=a− c a = 15 to the nearest 5 b = 8.5 to one decimal place c = 5 to one signi
 P=a− c a = 15 to the nearest 5 b = 8.5 to one decimal place c = 5 to one significant figure Calculate the lower bound of P Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12.5, 17.5, 8.45, 8.55, 4.5 or 5.5 3 B1 for the upper or lower bound of one of the values
 > 8.55 UBb
@@ -351,7 +399,10 @@ Given that, for all values of x, 8x 2 − 48x +10 = a(x + b) 2 + c where a, b an
 Given that, for all values of x, 8x 2 − 48x +10 = a(x + b) 2 + c where a, b and c are integers, find the value of a, the value of b and the value of c. Show your working clearly. a = b = c =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8[(x – 3)² − 9] + 10 oe or 3 M1 or for one of a, b, c correct
 > (RHS=) ax² + 2abx +(ab² + c)
@@ -373,7 +424,10 @@ The volume of a solid right circular cylinder is 225 cm³ The height of the cyli
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > π × r 2 × 7 = 225 4 M1
 > 225 M1dep on first M mark
@@ -401,7 +455,10 @@ The diagram shows a right-angled triangle ABC in which ∠ ABC = 90° D is the p
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_19_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( AB = ) $18^2$ − $5^2$ (= 299 = 17.29...) or 4 M1
 > Assuming ADC is a right-angle scores no
@@ -432,7 +489,10 @@ Make x the subject of the formula y=5+ 7−x Give your answer in its simplest fo
 Make x the subject of the formula y=5+ 7−x Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( y − 5)( 7 − x ) = 3x + 4 oe 4 M1 but y(7 x) 5 3x 4 is no marks
 > 7y – xy – 35 + 5x = 3x + 4 oe M1 expand correctly
@@ -459,7 +519,10 @@ The diagram shows triangle ABC and triangle EDC. AB is parallel to DE. AC = 16 c
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_21_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 16 4 M1 use of area SF – no marks if not using
 > eg 16² : 12² or 4² : 3² or oe
@@ -502,7 +565,10 @@ The table shows information about the lengths of time, in minutes, that 70 peopl
 Write down the modal class.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0 < m ≤10 1 B1 oe eg 0 - 10
 
@@ -513,7 +579,10 @@ Write down the modal class.
 Calculate an estimate, to one decimal place, of the mean number of minutes waited minutes
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5×25 + 15×16 + 25×14 + 35×11 + 45×4 3 M1 for xf calculated for at least 4 class
 > (125 + 240 + 350 + 385 + 180) (=1280) intervals where x is a number in the range.
@@ -534,7 +603,10 @@ The students who go to Crown Academy either live in village A or in village B su
 The students who go to Crown Academy either live in village A or in village B such that number of students from village A : number of students from village B = 5 : 7 15% of the students from village A travel by bus to Crown Academy. of the students from village B travel by bus to Crown Academy. Of the students from village A and village B who do not travel by bus to Crown Academy, walk to Crown Academy. Find what fraction of the students walk to Crown Academy.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 1 4 5 17 5 7
 > 0.15 × 5 (= 0.75) or 0.15 × (= ) (=0.0625) M1 oe e.g., for 0.85 or
@@ -567,7 +639,10 @@ Find the two values of x such that 123 x × 34 x −3 x × 3 = 27 242 x Show you
 Find the two values of x such that 123 x × 34 x −3 x × 3 = 27 242 x Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > For 2 of: 4 M1
 > 123x = (4 × 3)³x
@@ -593,7 +668,10 @@ Find the two values of x such that 123 x × 34 x −3 x × 3 = 27 242 x Show you
 A ∩ B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3, 6, 9 1 B1 all present, no duplicates and none missing
 
@@ -604,7 +682,10 @@ A ∩ B
 A ∪ B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2, 3, 4, 5, 6, 9,10, 12 1 B1 all present, no duplicates and none missing
 
@@ -615,7 +696,10 @@ A ∪ B
 Aʹ C = {5, 6, 7}
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1, 4, 7, 8, 11, 12 1 B1 all present, no duplicates and none missing
 
@@ -626,7 +710,10 @@ Aʹ C = {5, 6, 7}
 Write down all the subsets of C.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Ø{5}(6}{7}{5,6} 3 B3 all sets with no duplicates (B2 for 6 or 7
 > {5,7}{6,7}{5,6,7}oe correct, B1 for 4 or 5 correct)
@@ -640,7 +727,10 @@ Write down all the subsets of C.
 Solve the inequality 7d + 3 ≤ 5d
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7d – 5d ≤ −3 or 2d ≤ −3 or 2 M1
 > 3 ≤ 5d – 7d or 3 ≤ −2d oe
@@ -653,7 +743,10 @@ Solve the inequality 7d + 3 ≤ 5d
 Expand and simplify 5a(2a − 3) − 4a(3a + 1) 30 x³ y 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10a² − 15a – 12a² − 4a 2 M1 for 3 terms correct
 > −2a² − 19a A1 ISW if attempt to factorise but A0 if
@@ -666,7 +759,10 @@ Expand and simplify 5a(2a − 3) − 4a(3a + 1) 30 x³ y 4
 Simplify fully 5 xy 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6x²y 2 B2 (B1 for 2 of 3 terms correct as part of a
 > product)
@@ -678,7 +774,10 @@ Simplify fully 5 xy 3
 Factorise 15n 2 − 11n − 14
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for 2 factors that when multiplied give 2 out
 > of 3 terms correct
@@ -702,7 +801,10 @@ The diagram shows quadrilateral ABCD such that AB = 8.2 m BC = 5.2 m AD = 6.7 m 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_27_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6.7 5 M1
 > ( AC =) × sin(180 − 48 − 59) (=7.47...)
@@ -736,7 +838,10 @@ The curve C has equation y = 2x 3 − x + 12x + 5 The points P and Q lie on C. P
 The curve C has equation y = 2x 3 − x + 12x + 5 The points P and Q lie on C. P is the point with coordinates (1, 8.5) The gradient of the tangent to C at the point P is equal to the gradient of the tangent to C at the point Q. Calculate the gradient of the line PQ. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dy M1 for two terms correct
 > = 6 x 2 − 21x + 12
@@ -762,7 +867,10 @@ Given that (x − 5) is a factor of 3x 3 − 20x 2 + kx + 10 where k is a consta
 use the factor theorem to show that k = 23
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 × 5³ − 20 × 5² + 5k + 10 = 0 or M1
 > 3 × 5³ − 20 × 5² + 5× 23 + 10
@@ -777,7 +885,10 @@ use the factor theorem to show that k = 23
 Solve the equation 3x 3 − 20x 2 + 23x + 10 = 0 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (x – 5)(3x² ...............) M1
 > (x – 5)(3x² − 5x – 2) A1

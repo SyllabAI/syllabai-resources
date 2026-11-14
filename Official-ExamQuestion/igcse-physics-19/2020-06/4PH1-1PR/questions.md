@@ -1,6 +1,6 @@
 # 4PH1/1PR — 2020-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-06:4PH1/1PR` · qp sha256 `a8576c46ea59dc7c…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-06:4PH1/1PR` · qp sha256 `a8576c46ea59dc7c…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -13,7 +13,10 @@ This question is about astrophysics.
 Complete the sentences by writing a suitable word or phrase in each blank space. Space and all the galaxies in it is called the A large collection of billions of stars is called a The Sun and its collection of planets and moons is called the
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Universe;
 > galaxy allow named galaxy e.g. Milky
@@ -27,7 +30,10 @@ Complete the sentences by writing a suitable word or phrase in each blank space.
 At which point in its orbit is the comet moving fastest? A B C D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A;
 > B is incorrect because it is further from the Sun and speed decreases with distance
@@ -41,7 +47,10 @@ At which point in its orbit is the comet moving fastest? A B C D
 Name the force that keeps the comet in orbit around the Sun.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > gravity; allow gravitational force,
 > gravitational pull
@@ -57,7 +66,10 @@ The boxes give some units of time and some definitions. Draw a straight line fro
 ![boxes — official paper figure (qp.pdf p.5)](assets/asset_1_c_boxes.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct line;; -1 for each additional line
 > Answer Notes Marks
@@ -76,7 +88,10 @@ Uranium-235 is an isotope of uranium that can undergo nuclear fission. The table
 ![table — official paper figure (qp.pdf p.6)](assets/asset_2_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all three correct ticks = 3 marks;;; -1 for 4 ticks
 > two correct ticks = 2 marks;; -2 for 5 ticks
@@ -89,7 +104,10 @@ Uranium-235 is an isotope of uranium that can undergo nuclear fission. The table
 State which product of nuclear fission causes the next uranium-235 nucleus to split in the chain reaction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > neutron / n / neutrons;
 
@@ -105,7 +123,10 @@ Uranium-235 is radioactive and emits alpha radiation. Which of these statements 
 - **(D)** a high energy neutron
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (a helium nucleus);
 > A is incorrect because this describes gamma radiation
@@ -119,7 +140,10 @@ Uranium-235 is radioactive and emits alpha radiation. Which of these statements 
 Some of the products of nuclear fission are radioactive because their nuclei have too many neutrons. These nuclei become more stable when a neutron changes into a proton. State which type of radiation is emitted by radioactive nuclei with too many neutrons.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > beta (minus); accept β, β-
 > reject beta plus
@@ -139,7 +163,10 @@ When a meteor explodes, light waves and sound waves are produced at the same tim
 State the formula linking average speed, distance moved and time taken.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (average) speed = distance / time; allow standard symbols and
 > rearrangements e.g.
@@ -154,7 +181,10 @@ State the formula linking average speed, distance moved and time taken.
 A person standing 1860 m away from the site of a meteor explosion hears the sound of the explosion 5.6 s later. Calculate the speed of sound in air. speed of sound = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -169,7 +199,10 @@ A person standing 1860 m away from the site of a meteor explosion hears the soun
 A scientist stands a long way from the meteor explosion. Explain why he hears the explosion at a different time to when he sees it.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > light travels faster than sound; allow idea that they travel at
 > different speeds but not that
@@ -184,7 +217,10 @@ A scientist stands a long way from the meteor explosion. Explain why he hears th
 Sound is a longitudinal wave. Describe what is meant by the term longitudinal wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > vibrations (of particles) are parallel; allow oscillations for
 > vibrations
@@ -199,7 +235,10 @@ Sound is a longitudinal wave. Describe what is meant by the term longitudinal wa
 State the formula linking kinetic energy, mass and speed.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > kinetic energy = ½ × mass × speed²; allow standard symbols and
 > rearrangements e.g.
@@ -212,7 +251,10 @@ State the formula linking kinetic energy, mass and speed.
 Calculate the energy in the kinetic store of the meteor just before the meteor exploded. energy in kinetic store = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation; -1 for POT error
@@ -239,7 +281,10 @@ Stars can appear as different colours because of their different surface tempera
 - **(D)** yellow
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (blue-white);
 > B is incorrect because orange stars are cooler than blue-white stars
@@ -253,7 +298,10 @@ Stars can appear as different colours because of their different surface tempera
 Describe how a star is formed in a nebula.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > gas collapses / gas particles attract each other; condone ‘dust’ for ‘gas’
@@ -267,7 +315,10 @@ Describe how a star is formed in a nebula.
 Rigel is a main sequence star. A star joins the main sequence when nuclear fusion of hydrogen starts in its core. Describe the process of nuclear fusion in a star.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > two (small) nuclei;
 > join together (to produce a large nucleus);
@@ -285,7 +336,10 @@ Which property of a star determines whether it will become a supernova?
 - **(D)** temperature
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (mass);
 > A is incorrect because colour is determined by the surface temperature
@@ -299,7 +353,10 @@ Which property of a star determines whether it will become a supernova?
 Describe the evolution of Rigel after it leaves the main sequence.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. Rigel will become a red supergiant;
@@ -321,7 +378,10 @@ A toaster is an electrical device used for toasting bread. © Levent Konuk/Shutt
 Give a reason why the wires in the toaster are connected in parallel.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > wires have a higher current / voltage; allow idea that if one breaks
 > the rest will keep working /
@@ -335,7 +395,10 @@ Give a reason why the wires in the toaster are connected in parallel.
 State the formula linking power, current and voltage.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > power = current × voltage; allow standard symbols and
 > rearrangements e.g.
@@ -350,7 +413,10 @@ State the formula linking power, current and voltage.
 The power rating of the toaster is 2.8 kW. Calculate the total current in the toaster. [mains voltage = 230 V] current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement; in either order
@@ -367,7 +433,10 @@ The power rating of the toaster is 2.8 kW. Calculate the total current in the to
 The toaster contains 48 thin metal wires. Calculate the current in each of the thin metal wires. current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (current = 12 / 48 =) 0.25 (A) allow ecf from (ii)
 > Answer Notes Marks
@@ -384,7 +453,10 @@ A student needs to identify a sample of an unknown liquid. She decides to do thi
 Describe how the student should measure the mass of the liquid.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > using a balance; ignore weighing scales /
 > scales
@@ -406,7 +478,10 @@ Describe how the student should measure the mass of the liquid.
 Describe how the student should use a measuring cylinder to obtain an accurate measurement of the liquid’s volume.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore idea of ‘repeat and
 > average’
@@ -429,7 +504,10 @@ The table gives the values of the densities for some liquids. Liquid Density in 
 ![table — official paper figure (qp.pdf p.15)](assets/asset_6_c_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of density formula;
 > evaluation of density of liquid;
@@ -452,7 +530,10 @@ The photographs show two different breeds of cat. © Kucher Serhii/Shutterstock 
 The photographs show two different breeds of cat. © Kucher Serhii/Shutterstock © Eric Isselee/Shutterstock Cat X Cat Y Cat X has no fur and light-coloured skin. Cat Y has thick, black fur. Both cats have the same body temperature and transfer energy to their surroundings when they are outside on a cold day. Compare how cat X and cat Y transfer energy to their surroundings. Refer to conduction, convection and radiation in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any six from: allow RA
 > throughout
@@ -484,7 +565,10 @@ A student uses this apparatus to investigate how the efficiency of an electric m
 State how the student could improve the reliability of her results.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > take repeats and find the mean; allow ‘average’ for ‘mean’
 
@@ -495,7 +579,10 @@ State how the student could improve the reliability of her results.
 Give two control variables for the investigation. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore ‘same motor’
 > MP1. mass (being lifted); condone weight
@@ -510,7 +597,10 @@ Give two control variables for the investigation. 1 2
 Show that the gravitational store of the 1.0 kg mass increases by 5.0 J when it is lifted through a distance of 50 cm.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of cm to m;
 > substitution into GPE = mass × g × height;
@@ -525,7 +615,10 @@ Show that the gravitational store of the 1.0 kg mass increases by 5.0 J when it 
 Calculate the motor efficiency when the power supply is set to a voltage of 10 V. efficiency = %
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > efficiency formula seen;
 > substitution;
@@ -546,7 +639,10 @@ Plot a graph of the motor efficiency on the y-axis against the power supply volt
 ![graph — official paper figure (qp.pdf p.21)](assets/asset_8_d_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scale chosen (>50% of grid used); ignore orientation
 > axes labelled with quantities and unit;
@@ -559,7 +655,10 @@ Plot a graph of the motor efficiency on the y-axis against the power supply volt
 Draw a curve of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > acceptable curve of best fit drawn up to a voltage i.e. curved line with even
 > of 6V; distribution of points either
@@ -576,7 +675,10 @@ Using the graph, determine the minimum power supply voltage that will allow the 
 ![graph — official paper figure (qp.pdf p.21) — shared with 8(d)(ii)](assets/asset_8_d_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correctly read voltage from graph consistent with allow range 5.4V – 6.6V
 > candidate’s curve of best fit;
@@ -599,7 +701,10 @@ Draw a voltmeter on the diagram to measure the voltage of the 4500 Ω resistor.
 ![diagram — official paper figure (qp.pdf p.22) — shared with asset_9_a_diagram_stem](assets/asset_9_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct voltmeter symbol;
 > voltmeter connected in parallel with resistor;
@@ -611,7 +716,10 @@ Draw a voltmeter on the diagram to measure the voltage of the 4500 Ω resistor.
 Give the name of component X.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > light dependent resistor; allow LDR
 
@@ -622,7 +730,10 @@ Give the name of component X.
 Calculate the voltage across the 4500 Ω resistor. voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9(.0) (V);
 
@@ -633,7 +744,10 @@ Calculate the voltage across the 4500 Ω resistor. voltage = V
 Calculate the current in the circuit. [voltage = current × resistance] current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement; allow ecf from (i)
 > evaluation;
@@ -649,7 +763,10 @@ Calculate the current in the circuit. [voltage = current × resistance] current 
 Calculate the resistance of component X. Give your answer in kΩ. resistance = kΩ
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement; allow ecf from (ii)
 > evaluation in Ω;
@@ -667,7 +784,10 @@ Calculate the resistance of component X. Give your answer in kΩ. resistance = 
 Explain where a lamp should be connected in this circuit, so that the voltage across it increases as the light received by component X decreases.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > lamp should be connected in parallel with
 > component X / LDR;
@@ -691,7 +811,10 @@ This question is about bar magnets.
 Describe an investigation to show the shape and direction of the magnetic field for a bar magnet. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all marks may be awarded
 > from a labelled diagram
@@ -714,7 +837,10 @@ Describe an investigation to show the shape and direction of the magnetic field 
 The dynamo is connected to the lights on the bicycle. Explain how the dynamo causes the lights to turn on when the bicycle is moving.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. idea that core gains a magnetic field;
@@ -730,7 +856,10 @@ The dynamo is connected to the lights on the bicycle. Explain how the dynamo cau
 Suggest a disadvantage of using the dynamo to power the bicycle lights.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > MP1. idea that dynamo-wheel friction makes
@@ -755,7 +884,10 @@ A car has an initial speed of 35 m/s. The brakes are applied and the car comes t
 ![graph — official paper figure (qp.pdf p.28) — shared with asset_11_a_graph_stem](assets/asset_11_a_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > value of braking distance correctly read from graph; allow 77-79 m
 > substitution into v² = u² + 2as; allow ecf incorrect distance
@@ -776,7 +908,10 @@ Evaluate how the thinking distance and the braking distance vary for different v
 ![graph — official paper figure (qp.pdf p.28) — shared with asset_11_a_graph_stem](assets/asset_11_a_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from:
 > MP1. thinking distance OR braking distance
@@ -817,7 +952,10 @@ This question is about refraction.
 Calculate the critical angle for the boundary between acetone, and air. critical angle = °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 47 (°);
 
@@ -828,7 +966,10 @@ Calculate the critical angle for the boundary between acetone, and air. critical
 State the formula linking critical angle and refractive index.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sin(c) = 1 / n;
 
@@ -839,7 +980,10 @@ State the formula linking critical angle and refractive index.
 Calculate the refractive index of acetone. refractive index =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement; allow ecf from (i)
 > evaluation;
@@ -859,7 +1003,10 @@ Diagram 2 shows a ray of light incident on the boundary between water and air. a
 ![diagram — official paper figure (qp.pdf p.31)](assets/asset_12_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ray is refracting / angle of incidence is less than
 > critical angle;
@@ -893,7 +1040,10 @@ This question is about pressure in gases.
 Calculate the temperature of the air in the flask in kelvin. temperature = K
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 358 (K);
 
@@ -904,7 +1054,10 @@ Calculate the temperature of the air in the flask in kelvin. temperature = K
 Describe how the motion of the molecules in the flask changes when the temperature of the air inside the flask increases.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that speed / KE increases;
 > mean speed / mean KE increases; allow average for mean
@@ -916,7 +1069,10 @@ Describe how the motion of the molecules in the flask changes when the temperatu
 The pressure of the air in the flask does not change when the temperature of the air increases. State what happens to the number of air molecules in the flask when the temperature of the air inside the flask increases.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > number of molecules decreases; however expressed
 
@@ -927,7 +1083,10 @@ The pressure of the air in the flask does not change when the temperature of the
 Photograph 2 shows a boiled egg, without its shell, placed in the top of the conical flask containing hot air. The flask is no longer being heated. The egg seals the flask so that no air escapes. Photograph 3 shows the egg and the flask a short time later. Photograph 2 Photograph 3 Explain why the egg moves down into the flask and then stops moving. Refer to ideas about pressure in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. air in flask cools;

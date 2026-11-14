@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-26T11:30:52Z",
- "generator": "official_examq_extract.py v0.21.1 (ADR-039) series=2018-06 paper=02",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2018-06 paper=02 + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:mathematics-b:4mb1:2018-06:4MB1/02",
  "source": {
   "qp_sha256": "c56feff316165c2445ebf604f399d1917ffbdfefd390537e4883a70d60322ae6",
@@ -34,7 +34,7 @@
      "problem_md": "For concerts in a theatre, people can buy tickets in the Stalls, in the Dress Circle and in the Balcony. The number of seats in the Stalls is S, the number of seats in the Dress Circle is D and the number of seats in the Balcony is B where S : D : B = 12 : 9 : 4 Given that B = 600\n\nfind the total number of seats in the theatre. The following table gives information about the cost of tickets and the number of tickets sold for a concert held in the theatre in 2017 Cost of each ticket Number of tickets sold Stalls \\$65 S Dress Circle \\$40 90% of D Balcony \\$25 1 4B\n\n![figure — official paper figure (qp.pdf p.0)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2018-06/4MB1-02/assets/asset_1_1-a.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Full method to find total M1\n600\n× (12 + 9 + 4 ) oe number of seats\n3750 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-1-a-MP1",
@@ -62,7 +62,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Full method to find total M1\n600\n× (12 + 9 + 4 ) oe number of seats\n3750 A1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)",
@@ -71,7 +80,7 @@
      "problem_md": "Calculate the total amount of money, in \\$, paid for all the tickets sold for this concert. For a concert held in 2018, the total amount of money paid for all the tickets sold was \\$175 000 For this concert in 2018, the costs of each ticket for a seat in the Stalls, in the Dress Circle and in the Balcony were the same as the costs in 2017 Also for this concert, the number of tickets sold for seats in the Stalls was the same as in 2017 and the number of tickets sold for seats in the Dress Circle was the same as in 2017",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Stalls: 1800 Dress Circle: 1350 B1\n( ''1800''× 65) + ( 0.9 × ( ''1350''× 40 ) ) + ( 0.25 × ( 600 × 25) ) M1\n\\$169,350 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-1-b-MP1",
@@ -88,7 +97,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Stalls: 1800 Dress Circle: 1350 B1\n( ''1800''× 65) + ( 0.9 × ( ''1350''× 40 ) ) + ( 0.25 × ( 600 × 25) ) M1\n\\$169,350 A1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(c)",
@@ -97,7 +115,7 @@
      "problem_md": "Calculate the number of tickets sold for seats in the Balcony for the concert in 2018",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "175000 − ''169350 '' M1\n(= 226) or\n175000 − \"117000\"− \"48600\"\n376 A1 2\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-1-c-MP1",
@@ -114,7 +132,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "175000 − ''169350 '' M1\n(= 226) or\n175000 − \"117000\"− \"48600\"\n376 A1 2\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -134,7 +161,7 @@
      "choices": [],
      "implicit_single_part": true,
      "answer_status": "linked",
-     "solution_md": "AC=\n52 + 122 or AC = 13 or Correct method to find M1\n6² + 2.5² (=42.25) side of triangle in first\nstage to find height of\n3 51\n(E to middle of BC)² = 11² − 2.5² or E-midBC = pyramid\n(E to middle of AB)² = 11² − 6² or E-midAB = 85\nOE 2 =112 − ( (0.5 × \"13\") 2 ) or 11² − 2.5² − 6² oe\nCorrect statement for\n(OE)² oe M1\nAllow 8.87(41...) A1\n3 35\nOE =\n1 (dep on M2) or for an M1\nV = (12 )( 5 )( OE )",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-2-MP1",
@@ -161,7 +188,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "AC=\n52 + 122 or AC = 13 or Correct method to find M1\n6² + 2.5² (=42.25) side of triangle in first\nstage to find height of\n3 51\n(E to middle of BC)² = 11² − 2.5² or E-midBC = pyramid\n(E to middle of AB)² = 11² − 6² or E-midAB = 85\nOE 2 =112 − ( (0.5 × \"13\") 2 ) or 11² − 2.5² − 6² oe\nCorrect statement for\n(OE)² oe M1\nAllow 8.87(41...) A1\n3 35\nOE =\n1 (dep on M2) or for an M1\nV = (12 )( 5 )( OE )",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -181,7 +217,7 @@
      "choices": [],
      "implicit_single_part": true,
      "answer_status": "linked",
-     "solution_md": "answer of 177.(4823...)\nOr p = 30, q = 35 A1\n30 35\nQuestion Working Answer Notes Mark Sub- Total\nTotal\n⎛ a 2 + 12 3a − 3 ⎞\nA = (-1 eeoo)\n⎝ 4a − 4 13 ⎠\nλI\nTheir A 2 − B = M1\n⎛ a 2 + 12 3a − 3 ⎞ ⎛13 3 ⎞ ⎛1 0 − =λ 4a − 4 13 ⎠ ⎝ 4 10 ⎠ ⎝0 1⎠\na=2 A1\nλ =3 A1\nQuestion Working Answer Notes Mark Sub- Total",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-3-MP1",
@@ -197,7 +233,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "answer of 177.(4823...)\nOr p = 30, q = 35 A1\n30 35\nQuestion Working Answer Notes Mark Sub- Total\nTotal\n⎛ a 2 + 12 3a − 3 ⎞\nA = (-1 eeoo)\n⎝ 4a − 4 13 ⎠\nλI\nTheir A 2 − B = M1\n⎛ a 2 + 12 3a − 3 ⎞ ⎛13 3 ⎞ ⎛1 0 − =λ 4a − 4 13 ⎠ ⎝ 4 10 ⎠ ⎝0 1⎠\na=2 A1\nλ =3 A1\nQuestion Working Answer Notes Mark Sub- Total",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -216,7 +261,7 @@
      "problem_md": "X ∩ Y",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "{h, l} B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-4-a-MP1",
@@ -232,7 +277,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "{h, l} B1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)",
@@ -241,7 +295,7 @@
      "problem_md": "(X ∪ Y ) ∩ Z′ Find",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "{a, b, c, f, g, h} B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-4-b-MP1",
@@ -257,7 +311,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "{a, b, c, f, g, h} B1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(c)",
@@ -266,7 +329,7 @@
      "problem_md": "n([X ∪ Y ]′)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "4 B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-4-c-MP1",
@@ -282,7 +345,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "4 B1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(d)",
@@ -291,7 +363,7 @@
      "problem_md": "n([X ∩ Z ] ∪ Y′) Here are five symbols used in connection with sets. ∈ ∅ ⊂ ∉ ∩",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "10 B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-4-d-MP1",
@@ -307,7 +379,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "10 B1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(e)",
@@ -316,7 +397,7 @@
      "problem_md": "Use one of these symbols to complete the following statement correctly {d, e} Z A letter is chosen at random from E",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "⊂ B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-4-e-MP1",
@@ -333,7 +414,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "⊂ B1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(f)",
@@ -342,7 +432,7 @@
      "problem_md": "Find the probability that this letter is in set Y given that it is in set X.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2 Decimals or % to 2dp B1 1\n7 truncated or rounded\n0.28(5714...)\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-4-f-MP1",
@@ -359,7 +449,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "2 Decimals or % to 2dp B1 1\n7 truncated or rounded\n0.28(5714...)\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -378,7 +477,7 @@
      "problem_md": "Find the value of a for which f(a) = 0",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3 + 5a =\n0 M1\na = −0.6 oe A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-5-a-MP1",
@@ -395,7 +494,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "3 + 5a =\n0 M1\na = −0.6 oe A1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(b)",
@@ -404,7 +512,7 @@
      "problem_md": "Write down the range of f",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Accept any equivalent B1\nf(x) < 3\nnotation but not x < 3",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-5-b-MP1",
@@ -421,7 +529,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Accept any equivalent B1\nf(x) < 3\nnotation but not x < 3",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(c)",
@@ -430,7 +547,7 @@
      "problem_md": "State the value of x that must be excluded from any domain of g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2 B1\nx=",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-5-c-MP1",
@@ -447,7 +564,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "2 B1\nx=",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(d)",
@@ -456,7 +582,7 @@
      "problem_md": "Find the value of x for which f(x) = g(x) Show your working clearly. Give your answer to 3 significant figures.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "( 3 + 5 x )( 3x − 2 ) =5 − 4 x Removing denominator M1oe\nin a correct equation\n15 x 2 + 3 x − 11 =\n0 A1\nSolving their 3 term M1oe\n−3 ± 32 − 4 (15 )( −11) −3 ± 69\n= quadratic\n2 (15 )\n0.762... and/or −0.962... Or A1\nawrt −0.962 −0.962 Rejection of positive root A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-5-d-MP1",
@@ -473,7 +599,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "( 3 + 5 x )( 3x − 2 ) =5 − 4 x Removing denominator M1oe\nin a correct equation\n15 x 2 + 3 x − 11 =\n0 A1\nSolving their 3 term M1oe\n−3 ± 32 − 4 (15 )( −11) −3 ± 69\n= quadratic\n2 (15 )\n0.762... and/or −0.962... Or A1\nawrt −0.962 −0.962 Rejection of positive root A1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(e)",
@@ -482,7 +617,7 @@
      "problem_md": "Express the inverse function g–1 in the form g–1 : x 6 … ⎡ 2 −b ± b 2 − 4ac ⎤ ⎢Solutions of ax + bx + c = 0 are x = ⎥ ⎣⎢ 2a ⎦⎥",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Write in x or y in terms of M1\ny= x= y or x and multiply\n3x − 2 3y − 2\ny(3x – 2) = 5 – 4x\nx(3y – 2) = 5 – 4y\n3xy – 2y = 5 – 4x 3xy – 2x = 5 – 4y expand and isolate terms M1\n3xy + 4x = 5 + 2y 3xy + 4y = 5 + 2x in x or y\nx(3y + 4) = 5 + 2y y(3x + 4) = 5 + 2x Factorise out x or y and M1\n5 + 2x divide.\n5+ 2y\nx= y=\n3y + 4 3x + 4\n5 + 2x Correct answer written in A1 4\ng −1 : x →\n3x + 4 fully correct form.\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-5-e-MP1",
@@ -499,7 +634,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Write in x or y in terms of M1\ny= x= y or x and multiply\n3x − 2 3y − 2\ny(3x – 2) = 5 – 4x\nx(3y – 2) = 5 – 4y\n3xy – 2y = 5 – 4x 3xy – 2x = 5 – 4y expand and isolate terms M1\n3xy + 4x = 5 + 2y 3xy + 4y = 5 + 2x in x or y\nx(3y + 4) = 5 + 2y y(3x + 4) = 5 + 2x Factorise out x or y and M1\n5 + 2x divide.\n5+ 2y\nx= y=\n3y + 4 3x + 4\n5 + 2x Correct answer written in A1 4\ng −1 : x →\n3x + 4 fully correct form.\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -518,7 +662,7 @@
      "problem_md": "Find the value of x and the value of y.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "B1indep\nx+ y =\nM1indep\nx + y + y + 12 + ( x + y ) + 12\n= 9.5\nTerms in x and y and A1\neg 2 x + 3 y =\nnumerical terms\nsimplified\n2 x + 3 (12 − x ) =\nSolve simultaneous M1 dep\nequations (dependent on\nprevious M mark)\n=\nx 3,=\ny 9 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-6-a-MP1",
@@ -535,7 +679,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "B1indep\nx+ y =\nM1indep\nx + y + y + 12 + ( x + y ) + 12\n= 9.5\nTerms in x and y and A1\neg 2 x + 3 y =\nnumerical terms\nsimplified\n2 x + 3 (12 − x ) =\nSolve simultaneous M1 dep\nequations (dependent on\nprevious M mark)\n=\nx 3,=\ny 9 A1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)",
@@ -544,7 +697,7 @@
      "problem_md": "Hence find the median of the six numbers.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "\"9\"+ 12 Correct calculation with M1ft\nMedian =\n2 their value of y\n10.5 cao A1 2\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-6-b-MP1",
@@ -561,7 +714,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "\"9\"+ 12 Correct calculation with M1ft\nMedian =\n2 their value of y\n10.5 cao A1 2\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -580,7 +742,7 @@
      "problem_md": "On the grid, draw and label triangle A. Triangle A is transformed to triangle B by a reflection in the line with equation x = –2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Triangle A drawn Penalise labelling B1\nONCE only",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-7-a-MP1",
@@ -609,7 +771,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Triangle A drawn Penalise labelling B1\nONCE only",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(b)",
@@ -618,7 +789,7 @@
      "problem_md": "On the grid, draw and label triangle B. ⎛ 1⎞ Triangle B is transformed to triangle C under the translation −3⎠\n\n![grid — official paper figure (qp.pdf p.19) (same figure as asset_7_a_grid)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2018-06/4MB1-02/assets/asset_7_a_grid.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "x = −2 drawn Implied by correct B1\ntriangle or two correct\ncoordinates\nTriangle B drawn\n( −5,1) , ( −5,3) , ( −4,3) B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-7-b-MP1",
@@ -649,7 +820,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "x = −2 drawn Implied by correct B1\ntriangle or two correct\ncoordinates\nTriangle B drawn\n( −5,1) , ( −5,3) , ( −4,3) B1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(c)",
@@ -658,7 +838,7 @@
      "problem_md": "On the grid, draw and label triangle C. Triangle C is transformed to triangle D under the transformation with matrix M where ⎛ −2 0 ⎞ M= 0 −2 \n\n![grid — official paper figure (qp.pdf p.19) (same figure as asset_7_a_grid)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2018-06/4MB1-02/assets/asset_7_a_grid.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "( −4, −2 ) , ( −4,0 ) , ( −3,0 ) Triangle C drawn ft from their B B2 (-1 ee)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-7-c-MP1",
@@ -689,7 +869,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "( −4, −2 ) , ( −4,0 ) , ( −3,0 ) Triangle C drawn ft from their B B2 (-1 ee)",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(d)",
@@ -698,7 +887,7 @@
      "problem_md": "On the grid, draw and label triangle D.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "NB: coordinates may be M1ft\n⎛ −2 0 ⎞ ⎛ −4 −4 −3 '' '' in any order\n⎝ 0 −2 ⎠ ⎝ −2 0 0 ⎠\nA1ft\n⎛8 8 6 4 0 0⎠\nTriangle D drawn cao A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-7-d-MP1",
@@ -729,7 +918,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "NB: coordinates may be M1ft\n⎛ −2 0 ⎞ ⎛ −4 −4 −3 '' '' in any order\n⎝ 0 −2 ⎠ ⎝ −2 0 0 ⎠\nA1ft\n⎛8 8 6 4 0 0⎠\nTriangle D drawn cao A1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(e)",
@@ -738,7 +936,7 @@
      "problem_md": "Find the inverse matrix, M–1, of the matrix M",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "B1 for one correct row B2\n⎛ −0.5 0 ⎞ 1 ⎛ −2 0 \n−0.5 oe or column & correct\n⎝ 0 4 ⎝ 0 −2 ⎠\nexpression for det.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-7-e-MP1",
@@ -755,7 +953,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "B1 for one correct row B2\n⎛ −0.5 0 ⎞ 1 ⎛ −2 0 \n−0.5 oe or column & correct\n⎝ 0 4 ⎝ 0 −2 ⎠\nexpression for det.",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(f)",
@@ -764,7 +971,7 @@
      "problem_md": "Describe fully the single transformation represented by the matrix M⁻¹.\n\n[The inverse of matrix $\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ is $\\frac{1}{ad-bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$]\n\n![grid — official paper figure (qp.pdf p.19) (same figure as asset_7_a_grid)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2018-06/4MB1-02/assets/asset_7_a_grid.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "enlargement\nscale factor −0.5 oe B1\ncentre (0, 0) oe B1\nB1\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-7-f-MP1",
@@ -795,7 +1002,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "enlargement\nscale factor −0.5 oe B1\ncentre (0, 0) oe B1\nB1\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -814,7 +1030,7 @@
      "problem_md": "The equation of a curve is y = x ( x − 1) − x³ + 11x + 2 3 3 The point A on the curve has coordinates (p, q) The gradient of the curve at A is 5\n\nShow that p is a root of the equation 2p3 – 5p2 – p + 6 = 0",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Expanding(at least1 M1\n1 4 1 2 5 3\ny= x − x − x + 11x + term correct) and\n2 2 3\ndifferentiating (at least\none term correct)\nSets their derivative = 5 M1\ndy dy\n= 2 x 3 − x − 5 x 2 + 11 and = 5 when x = p with at least two terms\ndx dx\ndifferentiated correctly\ngiving 2 p 3 − p − 5 p 2 + 11 =\nDep on M2 A1\n2 p3 − 5 p 2 − p + 6 =0\nNB: answer given",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-8-a-MP1",
@@ -831,7 +1047,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Expanding(at least1 M1\n1 4 1 2 5 3\ny= x − x − x + 11x + term correct) and\n2 2 3\ndifferentiating (at least\none term correct)\nSets their derivative = 5 M1\ndy dy\n= 2 x 3 − x − 5 x 2 + 11 and = 5 when x = p with at least two terms\ndx dx\ndifferentiated correctly\ngiving 2 p 3 − p − 5 p 2 + 11 =\nDep on M2 A1\n2 p3 − 5 p 2 − p + 6 =0\nNB: answer given",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(b)",
@@ -840,7 +1065,7 @@
      "problem_md": "Show that (2p – 3) is a factor of 2p3 – 5p2 – p + 6",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Substitute 1.5 into cubic M1\n2 (1.5 ) − 5 (1.5 ) − (1.5 ) + 6\n3\nor by algebraic division\nShowing that the A1\n2 (1.5 ) − 5 (1.5 ) − (1.5 ) + 6 = 0\n3\nremainder is zero",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-8-b-MP1",
@@ -857,7 +1082,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Substitute 1.5 into cubic M1\n2 (1.5 ) − 5 (1.5 ) − (1.5 ) + 6\n3\nor by algebraic division\nShowing that the A1\n2 (1.5 ) − 5 (1.5 ) − (1.5 ) + 6 = 0\n3\nremainder is zero",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(c)",
@@ -866,7 +1100,7 @@
      "problem_md": "Hence factorise completely 2p3 – 5p2 – p + 6 Given that p >",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "p²....... Showing division with M1\nat least p² in quotient\np² − p – 2 Fully correct quotient A1\np² − p – 2 correctly\n( p + 1)( p − 2 ) M1\nfactorised\n( 2 p − 3)( p + 1)( p − 2 ) Fully factorised A1\nexpression\n( 2 ) ( 22 − 1) − ( 2 ) + 11( 2 ) +",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-8-c-MP1",
@@ -883,7 +1117,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "p²....... Showing division with M1\nat least p² in quotient\np² − p – 2 Fully correct quotient A1\np² − p – 2 correctly\n( p + 1)( p − 2 ) M1\nfactorised\n( 2 p − 3)( p + 1)( p − 2 ) Fully factorised A1\nexpression\n( 2 ) ( 22 − 1) − ( 2 ) + 11( 2 ) +",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(d)",
@@ -892,7 +1135,7 @@
      "problem_md": "find the value of q.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "1 5 1 substitution of 2 into y to M1\n=\n2\nq\n2 3 3 give q\n15 A1\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-8-d-MP1",
@@ -909,7 +1152,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "1 5 1 substitution of 2 into y to M1\n=\n2\nq\n2 3 3 give q\n15 A1\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -928,7 +1180,7 @@
      "problem_md": "AB (ii) CF",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "b−a Must be lower case a, b B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-9-a-i-MP1",
@@ -944,7 +1196,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "b−a Must be lower case a, b B1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(b)(i)",
@@ -953,7 +1214,7 @@
      "problem_md": "CD (ii) AE → → Given that AE = 4CD",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "→ → M1ft\nCD = '− 2a '+ λb + µa or AE= 3' ( b − a ) '+ λb\n→ → Expressions for A1ft\nCD = '− 2a '+ λb + µa and AE= 3' ( b − a ) '+ λb → →\nCD and AE",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-9-b-i-MP1",
@@ -969,7 +1230,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "→ → M1ft\nCD = '− 2a '+ λb + µa or AE= 3' ( b − a ) '+ λb\n→ → Expressions for A1ft\nCD = '− 2a '+ λb + µa and AE= 3' ( b − a ) '+ λb → →\nCD and AE",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(c)",
@@ -978,7 +1248,7 @@
      "problem_md": "find the value of μ and the value of λ. Given also that ]a] = 4 cm, ]b] = 1 cm and that the area of the trapezium CDEF is 5\n\n…………… cm²",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Forming equation for a M1ft\n−3\n5 A1\nµ= oe\n4λ = 3 + λ Forming equation for b M1ft\nλ =1 A1\n→",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-9-c-MP1",
@@ -994,7 +1264,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Forming equation for a M1ft\n−3\n5 A1\nµ= oe\n4λ = 3 + λ Forming equation for b M1ft\nλ =1 A1\n→",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(d)",
@@ -1003,7 +1282,7 @@
      "problem_md": "calculate the size, in degrees to 3 significant figures, of ∠CFE. ⎡ 1 ⎤ ⎢⎣ Area of trapezium = 2 (a + b)h ⎥⎦",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "1\n( 4µ + −2a ) h =5 oe eg ½(5 + 8)h = 5 Using their\nµ\nCF and M1\n10 A1\nh=\nh 10 M1\nsin ∠CFE = =\nλ\n50.3° A1 4\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-9-d-MP1",
@@ -1020,7 +1299,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "1\n( 4µ + −2a ) h =5 oe eg ½(5 + 8)h = 5 Using their\nµ\nCF and M1\n10 A1\nh=\nh 10 M1\nsin ∠CFE = =\nλ\n50.3° A1 4\nQuestion Working Answer Notes Mark Sub- Total\nTotal",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -1046,7 +1334,7 @@
      "problem_md": "The equation of a curve is given by $y = x^2 - 5x + \\frac{8}{x}$\n\nComplete the table of values for $y$, giving your values of $y$ to 2 decimal places where necessary.\n\n| $x$ | $0.8$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| $y$ |  | $4$ | $-2$ |  | $-2$ |  | $7.33$ |",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "6.64, −3.33, 1.6 Penalise rounding once B1,B1,B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-10-a-MP1",
@@ -1078,7 +1366,16 @@
        "tool": "run-039 corpus rider discharge vs plane of record 817674ccd6d33f37 (T-OEQ-MATHSB-SERVE-1; riders of runs 035/036/037/038 + RN-DEBRIS-7)",
        "evidence_ref": "plane of record 817674ccd6d33f37 (v2 main official-papers.json); change of record 6405c9d3 (run-035) [problem_md]"
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "6.64, −3.33, 1.6 Penalise rounding once B1,B1,B1",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(b)",
@@ -1087,7 +1384,7 @@
      "problem_md": "On the grid, plot the points from your completed table and join them to form a smooth curve.\n\n![grid — official paper figure (qp.pdf p.31) (same figure as 10(b))](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2018-06/4MB1-02/assets/asset_10_b_grid.png)\n\n| $x$ | $0.8$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| $y$ |  | $4$ | $-2$ |  | $-2$ |  | $7.33$ |",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Curve -1 mark for straight line segments A correct curve B3 ft\nEach point missed (−1 eeoo)\nEach missed segment\nEach point incorrectly plotted\nTramlines\nVery poor curve\nN.B. Accuracy for both plotting and drawing is\n± ss",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-10-b-MP1",
@@ -1132,7 +1429,16 @@
        "tool": "run-039 corpus rider discharge vs plane of record 817674ccd6d33f37 (T-OEQ-MATHSB-SERVE-1; riders of runs 035/036/037/038 + RN-DEBRIS-7)",
        "evidence_ref": "plane of record 817674ccd6d33f37 (v2 main official-papers.json); change of record 08158508 (run-036) [problem_md]"
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "Curve -1 mark for straight line segments A correct curve B3 ft\nEach point missed (−1 eeoo)\nEach missed segment\nEach point incorrectly plotted\nTramlines\nVery poor curve\nN.B. Accuracy for both plotting and drawing is\n± ss",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(c)",
@@ -1141,7 +1447,7 @@
      "problem_md": "By drawing a suitable straight line on the grid, find an estimate, to 1 decimal place, for the range of values of x in 0.8 - x - 6 for which 4x3 – 21x2 – 12x + 32\n\n![graph — official paper figure (qp.pdf p.31) (same figure as asset_10_b_grid)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2018-06/4MB1-02/assets/asset_10_b_grid.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1\nx² − 5x + = ax + b or x 2 + 8 < 21 x + 3 oe\nx x 4\n4 x³ + 4 ( −5 − a ) x 2 − 4bx + 32 =0 oe\nRe-arrange and attempt M1\nto solve for a and b\n8 1\nOr x 2 − 5 x + < x+3\nx 4\nand b = 3 Draw line A1\na=\n4\n=\ny x+3\n1.1 and 5.5 A1\n1.1 < x < 5.5 Dep on previous marks A1 5\nft their graph. Must be\ncorrect inequality signs\nQuestion Working Answer Notes Mark Sub- Total",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-10-c-MP1",
@@ -1185,7 +1491,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "M1\nx² − 5x + = ax + b or x 2 + 8 < 21 x + 3 oe\nx x 4\n4 x³ + 4 ( −5 − a ) x 2 − 4bx + 32 =0 oe\nRe-arrange and attempt M1\nto solve for a and b\n8 1\nOr x 2 − 5 x + < x+3\nx 4\nand b = 3 Draw line A1\na=\n4\n=\ny x+3\n1.1 and 5.5 A1\n1.1 < x < 5.5 Dep on previous marks A1 5\nft their graph. Must be\ncorrect inequality signs\nQuestion Working Answer Notes Mark Sub- Total",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1204,7 +1519,7 @@
      "problem_md": "Complete the probability tree diagram. First coin Second coin Third coin 5 cent 10 cent",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "5 9 Ignore extra branches B1\n,\n14 14 completed\n3 4 B1\n,\n7 7 oe\n4 9 B1\n,\n13 13",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-11-a-MP1",
@@ -1233,7 +1548,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "5 9 Ignore extra branches B1\n,\n14 14 completed\n3 4 B1\n,\n7 7 oe\n4 9 B1\n,\n13 13",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(b)",
@@ -1242,7 +1566,7 @@
      "problem_md": "Calculate the probability that exactly two coins are taken from the bag. A is the event that the total value of the coins taken from the bag is 15 cents. B is the event that the total value of the coins taken from the bag is 20 cents.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2 9 3 3 3 4 3 6 5 ft their tree diagram M1\n× ' ' or × ' ' or × ' ' or ×1 or ×\n5 14 5 7 5 7 5 15 14\n2 9 3 3 3 4 6 5 ft their tree diagram M1dep\n× ' '+ × ' '+ × ' ' or 1 − ×\n5 14 5 7 5 7 15 14\noe 0.85(714...) decimals A1\n7 and % to 2dp truncated\nor rounded",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-11-b-MP1",
@@ -1259,7 +1583,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "2 9 3 3 3 4 3 6 5 ft their tree diagram M1\n× ' ' or × ' ' or × ' ' or ×1 or ×\n5 14 5 7 5 7 5 15 14\n2 9 3 3 3 4 6 5 ft their tree diagram M1dep\n× ' '+ × ' '+ × ' ' or 1 − ×\n5 14 5 7 5 7 15 14\noe 0.85(714...) decimals A1\n7 and % to 2dp truncated\nor rounded",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(c)",
@@ -1268,7 +1601,7 @@
      "problem_md": "Determine which of the events, A or B, is the more likely. Show your working clearly.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Complete method to M1ft\n⎛2 9 ⎞ ⎛2 5 4 ⎞ ⎛3 3 ⎞\nP(A): ⎜ × ' ' ⎟ + ⎜ × ' '× ' ' ⎟ + ⎜ × ' ' ⎟ oe calculate either 15 (A) or\n⎝ 5 14 ⎠ ⎝ 5 14 13 ⎠ ⎝ 5 7 ⎠ 20 (B) cents removed\n= 254\n455 0.55(824...)\nCorrect probability for A1ft\n⎛2 5 9 ⎞ ⎛3 4 ⎞\nP(B): ⎜ × ' '× ' ' ⎟ + ⎜ × ' ' ⎟ oe = 201 either 15 or 20 ft\n⎝ 5 14 13 ⎠ ⎝ 5 7 ⎠ 455\n0.44(175...)\nA is more likely as Correct conclusion with A1 cao\n254 201 correct reason dep on\n>\n455 455 both A and B correct",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2018-06-11-c-MP1",
@@ -1285,7 +1618,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Complete method to M1ft\n⎛2 9 ⎞ ⎛2 5 4 ⎞ ⎛3 3 ⎞\nP(A): ⎜ × ' ' ⎟ + ⎜ × ' '× ' ' ⎟ + ⎜ × ' ' ⎟ oe calculate either 15 (A) or\n⎝ 5 14 ⎠ ⎝ 5 14 13 ⎠ ⎝ 5 7 ⎠ 20 (B) cents removed\n= 254\n455 0.55(824...)\nCorrect probability for A1ft\n⎛2 5 9 ⎞ ⎛3 4 ⎞\nP(B): ⎜ × ' '× ' ' ⎟ + ⎜ × ' ' ⎟ oe = 201 either 15 or 20 ft\n⎝ 5 14 13 ⎠ ⎝ 5 7 ⎠ 455\n0.44(175...)\nA is more likely as Correct conclusion with A1 cao\n254 201 correct reason dep on\n>\n455 455 both A and B correct",
+      "source_reference": "MS of record for 2018-06/02 (sha256 94fd0367cf89c154… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}

@@ -1,6 +1,6 @@
 # 4PH1/1PR — 2023-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-06:4PH1/1PR` · qp sha256 `79221e982c6f0ff9…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-06:4PH1/1PR` · qp sha256 `79221e982c6f0ff9…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -15,7 +15,10 @@ The table gives some statements about the electromagnetic spectrum. Place three 
 ![table — official paper figure (qp.pdf p.4)](assets/asset_1_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 correct ticks;;;
 > 2 correct ticks;;
@@ -34,7 +37,10 @@ The table gives some statements about the electromagnetic spectrum. Place three 
 Give one use and one harmful effect of microwaves. use harmful effect
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > microwaves:
 > one valid use;
@@ -53,7 +59,10 @@ Give one use and one harmful effect of microwaves. use harmful effect
 Give one use and one harmful effect of gamma rays. use harmful effect
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > gamma rays:
 > one valid use;
@@ -88,7 +97,10 @@ The ISS orbits the Earth in a circular orbit. Which of these also orbits the Ear
 - **(D)** the Sun
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (the Moon);
 > A is incorrect because comets orbit stars
@@ -108,7 +120,10 @@ Which of these forces causes the ISS to orbit the Earth?
 - **(D)** gravitational  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (gravitational);
 > A is incorrect because there is no air in space;
@@ -123,7 +138,10 @@ Which of these forces causes the ISS to orbit the Earth?
 The orbital radius of the ISS is 6.8 × 10³ km. Calculate the orbital speed of the ISS in km / s. orbital speed = km / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula (v= 2πr/T);
 > conversion of minutes to seconds; mark independently
@@ -144,7 +162,10 @@ The orbital radius of the ISS is 6.8 × 10³ km. Calculate the orbital speed of 
 Show that the ISS completes approximately 15 orbits of the Earth each day.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > successful conversion of orbital period and a day e.g.
 > into the same unit; 1 day = 24 hours = 1440
@@ -176,7 +197,10 @@ A model electric motor is used to lift a load through a vertical height. power s
 State the formula linking gravitational potential energy, mass, gravitational field strength (g) and height.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > GPE = mass × g × height; allow standard symbols
 > and rearrangements e.g.
@@ -190,7 +214,10 @@ State the formula linking gravitational potential energy, mass, gravitational fi
 Calculate the height the load is lifted. height = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement; in either order
@@ -214,7 +241,10 @@ Calculate the height the load is lifted. height = m
 State the amount of useful work done on the load by the motor when the load is lifted through this height. work done = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.2 (J); this answer only
 
@@ -227,7 +257,10 @@ The load is lifted at a constant speed. Diagram 1 shows the lifting force acting
 ![diagram — official paper figure (qp.pdf p.10)](assets/asset_3_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > downward arrow labelled “weight”/”W”/”mg”; ignore starting position of
 > arrow
@@ -249,7 +282,10 @@ The load is lifted at a constant speed. Diagram 1 shows the lifting force acting
 Calculate the efficiency of the motor. efficiency =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > recall of efficiency formula; may be implied from
 > substitution
@@ -270,7 +306,10 @@ Calculate the efficiency of the motor. efficiency =
 Justify why 7.8 J of energy must be dissipated into the thermal store of the surroundings as the load is lifted.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that energy must be conserved; comparison in words e.g
 > total = useful + wasted /eq
@@ -285,7 +324,10 @@ Diagram 2 is an incomplete Sankey diagram. Complete the Sankey diagram to show t
 ![diagram — official paper figure (qp.pdf p.11)](assets/asset_3_c_iii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > only one additional arrow drawn pointing to the
 > right;
@@ -316,7 +358,10 @@ Which of these substances is not attracted to a bar magnet?
 - **(D)** nickel
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (copper);
 > A is incorrect because it is magnetic
@@ -332,7 +377,10 @@ Diagram 1 shows a bar magnet. NS Diagram 1 Draw magnetic field lines on diagram 
 ![diagram — official paper figure (qp.pdf p.13) — shared with asset_4_b_diagram_stem](assets/asset_4_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > field line connecting one pole to the other; allow small gap where
 > field line joins magnet
@@ -355,7 +403,10 @@ Diagram 1 shows a bar magnet. NS Diagram 1 Draw magnetic field lines on diagram 
 Some bar magnets are made of steel. Explain why steel is a good material for making bar magnets.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > steel is magnetic / eq;
 > (therefore) magnet stays magnetised (for a long period allow ‘steel is a hard
@@ -373,7 +424,10 @@ Draw an arrow on diagram 2 to show the direction of the force on the wire due to
 ![diagram — official paper figure (qp.pdf p.13) — shared with asset_4_b_diagram_stem](assets/asset_4_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > arrow drawn is horizontal; ignore starting position
 > of arrow
@@ -389,7 +443,10 @@ State two changes that could be made that would decrease the magnitude of the fo
 ![diagram — official paper figure (qp.pdf p.13) — shared with asset_4_b_diagram_stem](assets/asset_4_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any two from:
 > MP1 reference to weaker field
@@ -413,7 +470,10 @@ A car is travelling in a straight line along a road. The car passes a person sta
 A car is travelling in a straight line along a road. The car passes a person standing at the side of the road. Before passing the person, the driver of the car presses the car’s horn. The horn makes a loud sound of constant frequency. The horn continues to make a sound until after the car has passed the person. Discuss the differences in the frequencies of the sound heard by • the driver of the car • the person at the side of the road
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > at least one from:
 > in relation to driver:
@@ -456,7 +516,10 @@ The student has access to this equipment • 12 V battery • ammeter and voltme
 > 🖼 crop required: diagram (qp.pdf p.15)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > resistor, battery, voltmeter, ammeter all present in a all four symbols drawn
 > complete circuit correctly
@@ -481,7 +544,10 @@ The student has access to this equipment • 12 V battery • ammeter and voltme
 Describe a suitable method the student could use for this investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. measure voltage and current;
@@ -506,7 +572,10 @@ Complete the current–voltage graph by drawing a line that shows the expected r
 ![graph — official paper figure (qp.pdf p.16)](assets/asset_6_c_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line passes through origin;
 > line is straight throughout; by eye
@@ -521,7 +590,10 @@ The student repeats their investigation with a 120 Ω resistor. Explain how a cu
 ![graph — official paper figure (qp.pdf p.16) — shared with 6(c)(i)](assets/asset_6_c_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. line will be same shape / straight line through allow (still) directly
@@ -553,7 +625,10 @@ Protactinium is an element with several different radioactive isotopes.
 Give a suitable unit for activity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > becquerel(s); allow kilobecquerels, Bq,
 > kBq, curie, Ci
@@ -570,7 +645,10 @@ On the axes below, sketch a graph for the decay of the sample of protactinium‑
 ![graph — official paper figure (qp.pdf p.19)](assets/asset_7_a_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > evidence that sketch starts at (0,800) accept plotted point
@@ -586,7 +664,10 @@ When protactinium‑234 undergoes beta ( β –) decay it becomes uranium‑234.
 ![boxes — official paper figure (qp.pdf p.19)](assets/asset_7_a_iii_boxes.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > both numbers for beta correct;
 > atomic number of protactinium = 91;
@@ -604,7 +685,10 @@ Which of these is the dependent variable in the investigation?
 - **(D)** time the count is measured
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (count measured by the detector);
 > B is incorrect because this is a control variable
@@ -618,7 +702,10 @@ Which of these is the dependent variable in the investigation?
 The student’s method does not allow for background radiation. Describe how the student’s method should be modified to allow for background radiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of removing source (from the experiment); e.g. pointing source
 > away, keeping source in
@@ -635,7 +722,10 @@ The student’s method does not allow for background radiation. Describe how the
 Describe how the student’s method could be modified to improve the reliability of the results.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of repeating measurements (of count);
 > to determine a mean value; allow idea of using
@@ -651,7 +741,10 @@ Describe how the student’s method could be modified to improve the reliability
 Evaluate the data from the experiment to conclude the type of radiation emitted by protactinium‑231.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > count decreases (significantly) using paper;
 > no (additional) effect on the count when using aluminium both must be mentioned
@@ -680,7 +773,10 @@ Diagram 1 shows a set of masses attached to a spring, which is suspended from a 
 Calculate the original length of the spring. original length = cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.1 (cm);
 
@@ -691,7 +787,10 @@ Calculate the original length of the spring. original length = cm
 The student removes the masses and notices that the spring does not show elastic behaviour. Predict a value for the new length of the spring after the masses have been removed. new length of spring = cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any value above candidate’s answer for (a)(i) up to
 > and including 14.6cm;
@@ -705,7 +804,10 @@ Explain how the gradient of the graph shows that the masses accelerate as they v
 ![graph — official paper figure (qp.pdf p.25)](assets/asset_8_b_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that speed is the gradient/slope of the graph;
 > gradient is not constant; e.g. “it’s a curve”/”it’s
@@ -726,7 +828,10 @@ Add crosses (X) to the distance–time graph to show all the times when the mass
 ![graph — official paper figure (qp.pdf p.25) — shared with 8(b)(i)](assets/asset_8_b_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any cross drawn at a peak/trough on the curve; reject if contradicted
 > by a cross drawn in an
@@ -750,7 +855,10 @@ The driver of a racing car makes a pit stop during a race to change the tyres on
 The mass of the racing car is 830 kg. The maximum braking force is 41 000 N. Show that the maximum deceleration of the racing car is approximately 50 m / s².
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > recall of (unbalanced) force = mass × acceleration; allow symbols
 > can be implied from
@@ -770,7 +878,10 @@ The mass of the racing car is 830 kg. The maximum braking force is 41 000 N. Sho
 The racing car is travelling at an initial speed of 72 m / s. Calculate the minimum distance needed to decrease the speed of the racing car from 72 m / s to 26 m / s. distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into v² = u² + 2as; allow ecf from (i)
 > rearrangement;
@@ -791,7 +902,10 @@ The racing car is travelling at an initial speed of 72 m / s. Calculate the mini
 The racing car slows down using its brakes. The brakes work using friction. The brakes become very hot when the racing car slows down. Using ideas about energy, explain why the brakes become hot.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > kinetic energy (store) of car decreases; kinetic energy/ KE of
 > car
@@ -813,7 +927,10 @@ The racing car slows down using its brakes. The brakes work using friction. The 
 The tyres of the racing car also get very hot during a race. A mechanic has to handle the hot tyres during the pit stop. They wear protective gloves which have several layers of insulating materials. Explain how the layers of insulating materials in the gloves reduce the risk of the mechanic burning their hands on the hot tyres.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea that insulating materials are poor
@@ -843,7 +960,10 @@ A dam is a structure designed to hold water in a reservoir. dam water in a reser
 State the formula linking pressure difference, height, density and g.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure difference = height × density × g; allow in words or standard
 > symbols
@@ -857,7 +977,10 @@ State the formula linking pressure difference, height, density and g.
 Atmospheric pressure at the surface of the reservoir is 100 kPa. Calculate the total pressure at the bottom of the reservoir. [for water, density = 1000 kg / m³] pressure = kPa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation of pressure difference in kPa; allow 343 (kPa) for use of
@@ -890,7 +1013,10 @@ Atmospheric pressure at the surface of the reservoir is 100 kPa. Calculate the t
 State the formula linking pressure, force and area.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure = force ÷ area; allow in words or standard
 > symbols
@@ -903,7 +1029,10 @@ State the formula linking pressure, force and area.
 Calculate the area of the camera lens. Give a suitable unit. area = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; condone pressure in Pa or
 > kPa
@@ -926,7 +1055,10 @@ Calculate the area of the camera lens. Give a suitable unit. area = unit
 Sea water has a density of 1030 kg / m³. Explain how the design of the dam would need to be changed to hold the same depth of sea water safely.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure (at bottom) is greater than before / eq;
 > wider base /eq; allow stronger material/eq
@@ -947,7 +1079,10 @@ A student finds this formula in a textbook, which links distance from the centre
 ![table — official paper figure (qp.pdf p.30) — shared with asset_11_a_table_stem](assets/asset_11_a_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula;
 > evaluation of constant; allow any consistent
@@ -965,7 +1100,10 @@ A student finds this formula in a textbook, which links distance from the centre
 Olympus Mons is the tallest mountain on Mars. The distance between the centre of Mars and the peak of Olympus Mons is 3410 km. Calculate the gravitational field strength at the peak of Olympus Mons. gravitational field strength = N / kg
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > rearrangement of given formula;
 > substitution of constant and distance; allow ecf from (a)
