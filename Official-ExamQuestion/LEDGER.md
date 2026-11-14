@@ -1174,3 +1174,46 @@ Implementation of record (this branch, `t-oeq-solution-contract-1/run-001`):
   authored waves are the disclosed follow-up work — until they land, those
   lanes serve honest `missing` states, not fabricated explanations; the
   hub-bundle re-export for physics/maths-B planes rides their next waves.
+
+## 2026-11-14 — F-IAL-1: the IAL Physics lane (T-OEQ-IAL-PHYSICS-1) — Wave D executed; the Wave-B/C rebuild disclosed
+
+Lane of record: `Official-ExamQuestion/ial-physics-19/` (Edexcel IAL Physics 2018
+spec, WPH11 Unit 1), landed on the solution-contract base (schema 0.3, honest
+`missing`). DISCLOSURE OF RECORD: the RUN-001 lane landing and the approved
+Wave-B (broken-symbol evidence pack) / Wave-C (MCQ classifier calibration)
+outputs were lost in the 2026-11-14 sandbox recycle before any commit — the
+staging layers and the governance survived, the lane content did not. Wave D
+re-derived the whole chain from the byte-identical staging (G0 sha256 vs the
+archive manifests) and re-executed it with the full gate battery; the rebuild
+is disclosed here and in the run receipts (RUN-002/003/004).
+
+- **RUN-002 (Wave B rebuild)**: `scripts/official_examq_wph11_rulegen.py` —
+  the F48 evidence chain (pilot renders pp2-4/pp16/pp25 + 2019/2020 tranche
+  renders + physics-formula apposition: Stokes 6πηrv, ΣF=ma, ΔW=FΔs,
+  F=0.45ρAv², strain ε=Δx/x, the printed suvat law s=(u+v)t/2, the 2020-06
+  radical-option render '√75g − √30g') → the F52 sha1-guarded repair table
+  (keys = exact staged filenames under the staging_prefixed law; 341 rules
+  across 17 QP layers + the radical-row restorations). Pilot G1 80/80
+  parts-sum GREEN; G2-D 30/30 parts ≥0.95 5-gram `extracted`.
+- **RUN-003 (Wave C rebuild, F-IAL-4)**: the Section A MCQ laws (article-A
+  stems, bare labels, strict label strips, fraction stacks, inverted
+  positives, the QoWC-asterisk markers) → the pilot G3 10/10 DETECTED AND
+  KEYED; negative controls N1-N9 9/9 DETECTED (the N4/N5 target-selection fix:
+  the paraphrase law needs ≥104-word blocks; honest inapplicable otherwise).
+- **RUN-004 (Wave D)**: the 27-slice tranche — **14 GREEN** (G0-G7 all PASS,
+  NC 9/9, G3 10/10 keyed on every green slice), **1 RED** (2019-10: F41
+  image-only pages 8+27 — Q13 Σ 5/11; OCR-layer remedy queued), **12
+  fail-closed** to the render-adjudication queue (the polysemous cid-0x1F
+  class beyond the evidenced contexts, deep-column table fragments, the 01A
+  doubled-page census, the manifest-defective None slice). Fail-closed = the
+  converter refuses to serve an unadjudicated layer; nothing silent.
+- Artifacts of record: `Official-ExamQuestion/ial-physics-19/LANE-STATUS.md`
+  (the disclosure + open-work list), the per-slice validation-reports under
+  `ial-physics-19/<series>/WPH11-01/`, the repair table
+  `scripts/official_examq_text_repairs.json` (WPH11 file keys), the generator
+  `scripts/official_examq_wph11_rulegen.py` + the batch driver
+  `scripts/official_examq_wph11_wave_d_batch.py` (the P1 law: committed,
+  re-runnable, receipted), converter v0.35.0 (CHANGELOG above).
+- Author does not self-merge: the lane sits on task branch
+  `t-oeq-ial-physics-1/wave-d` for operator review; PR materials in the wave
+  dossier (`download/ial-physics-lane/`).

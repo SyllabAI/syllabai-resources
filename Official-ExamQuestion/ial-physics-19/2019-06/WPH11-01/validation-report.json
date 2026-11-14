@@ -1,0 +1,817 @@
+{
+ "schema": "syllabai.official-paper-questions.validation/0.2",
+ "generated_utc": "2026-11-14T20:01:16Z",
+ "series": "2019-06",
+ "paper": "01",
+ "gates": [
+  {
+   "gate": "G0-identity",
+   "status": "PASS",
+   "summary": "paper_id=pearson-edexcel:international-a-level:physics:wph11:2019-06:WPH11/01; series=2019-06; printed='June 2019; June 2019'; sha256 qp/ms match manifest: True; manifest variant '01' == requested '01': True",
+   "details": {
+    "qp_sha256": "ccd2244bd5cd2d8d8b1ada9591379e8d10b4136356c551d22a168ae9fabac022",
+    "ms_sha256": "64a4a33f04fc7cf2d225603b99b99bd7b435a880c9d0f61df502069ad3f5a58d",
+    "registry_paper_id": "pearson-edexcel:international-a-level:physics:wph11:2019-06:WPH11/01"
+   }
+  },
+  {
+   "gate": "G1-structure",
+   "status": "PASS",
+   "summary": "18 questions; Σ question totals=80/80; parts-sum == printed total for all questions: True",
+   "details": {
+    "mismatches": [],
+    "unattributed": [],
+    "inferred_totals": {},
+    "footer_gaps": [],
+    "image_only_pages": [],
+    "count_expected": null
+   }
+  },
+  {
+   "gate": "G2-D-disclosure",
+   "status": "PASS",
+   "summary": "provenance matches reality for all 30 parts (0 disclosed, 30 extracted at ≥0.95 5-gram): True",
+   "details": {
+    "violations": [],
+    "min_ratio": 1.0
+   }
+  },
+  {
+   "gate": "G3-mcq-integrity",
+   "status": "PASS",
+   "summary": "10 MCQ parts; all have printed A–D and MS-keyed answer: True; 0 drawing-option MCQ candidates (census, F94)",
+   "details": {
+    "issues": [],
+    "drawing_option_mcq_candidates": []
+   }
+  },
+  {
+   "gate": "G4-figure-resolution",
+   "status": "PASS",
+   "summary": "10 asset records cover every table/diagram/grid/apparatus mention: 4 cropped to assets/*.png (150 dpi), 6 remain crop-required; 10 parts without page anchor; 0 drawing-linearization gaps (census, F96)",
+   "details": {
+    "dangling": [],
+    "pages_unanchored": 10,
+    "crop_stats": {
+     "crops": 4,
+     "pending": 6,
+     "shared": 1
+    },
+    "drawing_gaps": []
+   }
+  },
+  {
+   "gate": "G5-answer-linkage",
+   "status": "PASS",
+   "summary": "MS linkage 28/30 (93%)",
+   "details": {
+    "unmatched": [
+     "16(c)",
+     "17(a)(ii)"
+    ]
+   }
+  },
+  {
+   "gate": "G6-registry-codes",
+   "status": "PASS",
+   "summary": "all emitted codes ∈ spec_point_resolution registry (0 codes) or documented gaps→review; 30 parts pending-llm tagging; 0 parts no-spec-point (terminal, documented per part)",
+   "details": {
+    "violations": [],
+    "allowed_gaps": []
+   }
+  },
+  {
+   "gate": "G7-solution-contract",
+   "status": "PASS",
+   "summary": "solution contract: solution_status explicit on 30/30 parts; authored_verified 0 with valid provenance 0/0; MS masquerade 0 (0 lawful); official_mark_scheme evidence present on 28/28 linked parts; mark_points sum == part marks everywhere: True; MS marks-column digit read for 19 parts, agrees with QP marks on 18; authored teaching coverage 0/28 linked parts (28 missing disclosed per part); 0 mark-point answer gaps (census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
+   "details": {
+    "missing_solution_status": [],
+    "bad_solution_status": [],
+    "provenance_violations": [],
+    "ms_masquerade": [],
+    "evidence_blocks": 28,
+    "authored_verified": 0,
+    "missing_sum": [],
+    "ms_marks_seen": 19,
+    "ms_marks_agree": 18,
+    "ms_marks_disagree": [
+     "7 (ms=2 qp=1)"
+    ],
+    "mp_answer_gap": []
+   }
+  }
+ ],
+ "negative_controls": [
+  {
+   "id": "N1-mark-bump",
+   "expected_gate": "G2-D/value-trace",
+   "detected": true
+  },
+  {
+   "id": "N2-paraphrase",
+   "expected_gate": "G2-D/edits[]",
+   "detected": true,
+   "target": "16(b)"
+  },
+  {
+   "id": "N3-fake-spec-code",
+   "expected_gate": "G6",
+   "detected": true
+  },
+  {
+   "id": "N4-ms-verbatim-in-solution_md",
+   "expected_gate": "G7/masquerade",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N5-adapted-ms-in-solution_md",
+   "expected_gate": "G7/masquerade",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N6-authored-without-provenance",
+   "expected_gate": "G7/provenance",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N7-status-missing-cannot-pass",
+   "expected_gate": "G7/explicit-status",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N8-mark-point-sum-divergence",
+   "expected_gate": "G7/sum-law",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N9-wrong-part-linkage",
+   "expected_gate": "G7/provenance-identity",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "P1-authored-passes",
+   "expected_gate": "G7",
+   "positive": true,
+   "applicable": false,
+   "detected": null
+  },
+  {
+   "id": "P2-ms-evidence-accessible",
+   "expected_gate": "G7",
+   "positive": true,
+   "applicable": false,
+   "detected": null
+  },
+  {
+   "id": "P3-factual-overlap-allowed",
+   "expected_gate": "G7",
+   "positive": true,
+   "applicable": false,
+   "detected": null
+  }
+ ],
+ "review_queue": [
+  {
+   "part": "4",
+   "reason": "figure crop required (table, page None)"
+  },
+  {
+   "part": "6",
+   "reason": "figure crop required (graph, page None)"
+  },
+  {
+   "part": "9",
+   "reason": "figure crop required (diagram, page None)"
+  },
+  {
+   "part": "13(a)",
+   "reason": "figure crop required (graph, page None)"
+  },
+  {
+   "part": "13(b)(ii)",
+   "reason": "figure crop required (graph, page 11)"
+  },
+  {
+   "part": "14(a)(ii)",
+   "reason": "figure crop emitted — human verify (assets/asset_14_a_ii_graph.png)"
+  },
+  {
+   "part": "16(b)",
+   "reason": "figure crop emitted — human verify (assets/asset_16_b_graph.png)"
+  },
+  {
+   "part": "18(a)(i)",
+   "reason": "figure crop required (diagram, page 22)"
+  },
+  {
+   "part": "18(b)(i)",
+   "reason": "figure crop emitted — human verify (assets/asset_18_b_i_diagram.png)"
+  },
+  {
+   "part": "16(c)",
+   "reason": "answer not auto-linked to MS"
+  },
+  {
+   "part": "17(a)(ii)",
+   "reason": "answer not auto-linked to MS"
+  },
+  {
+   "part": "1",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "2",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "3",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "4",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "5",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "6",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "7",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "8",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "9",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "10",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "11",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "12",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "13(a)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "13(b)(i)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "13(b)(ii)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "14(a)(i)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "14(a)(ii)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "14(b)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "15(a)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "15(b)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "16(a)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "16(b)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "17(a)(i)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "17(b)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "18(a)(i)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "18(a)(ii)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "18(b)(i)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "18(b)(ii)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  }
+ ],
+ "ocr_pages": [],
+ "text_repairs": {
+  "qp": {
+   "applied": 114,
+   "fffc_stripped": 0,
+   "table_sha256": "2b3a0c74960c50085842573b905b6bbd5100ddec5a537df8e685438445ef74e9",
+   "rules": [
+    {
+     "line": 75,
+     "sha1_12": "ad577e6b719d"
+    },
+    {
+     "line": 76,
+     "sha1_12": "657e078429ca"
+    },
+    {
+     "line": 77,
+     "sha1_12": "6c566f7d6956"
+    },
+    {
+     "line": 78,
+     "sha1_12": "d62ebbf38852"
+    },
+    {
+     "line": 92,
+     "sha1_12": "a9e2ac2af288"
+    },
+    {
+     "line": 93,
+     "sha1_12": "02e4dcb1b3a0"
+    },
+    {
+     "line": 94,
+     "sha1_12": "f62cd44ac7c3"
+    },
+    {
+     "line": 95,
+     "sha1_12": "fffcbc04d68f"
+    },
+    {
+     "line": 111,
+     "sha1_12": "6da910d7604a"
+    },
+    {
+     "line": 124,
+     "sha1_12": "057d210abb05"
+    },
+    {
+     "line": 125,
+     "sha1_12": "926ddea99813"
+    },
+    {
+     "line": 126,
+     "sha1_12": "93a08d035e37"
+    },
+    {
+     "line": 127,
+     "sha1_12": "3f529d550b3b"
+    },
+    {
+     "line": 135,
+     "sha1_12": "2c8bf7cbecbf"
+    },
+    {
+     "line": 152,
+     "sha1_12": "d515e1d1e5b1"
+    },
+    {
+     "line": 153,
+     "sha1_12": "1e4135932980"
+    },
+    {
+     "line": 154,
+     "sha1_12": "610d2b6071ea"
+    },
+    {
+     "line": 155,
+     "sha1_12": "7104447487bf"
+    },
+    {
+     "line": 156,
+     "sha1_12": "3e135ffbb632"
+    },
+    {
+     "line": 157,
+     "sha1_12": "f7a529547ea4"
+    },
+    {
+     "line": 187,
+     "sha1_12": "44b7e728004d"
+    },
+    {
+     "line": 191,
+     "sha1_12": "cef8e623d20e"
+    },
+    {
+     "line": 206,
+     "sha1_12": "416e444d78c5"
+    },
+    {
+     "line": 227,
+     "sha1_12": "0d83a9067b36"
+    },
+    {
+     "line": 228,
+     "sha1_12": "384f7978619d"
+    },
+    {
+     "line": 288,
+     "sha1_12": "de6f8c452f51"
+    },
+    {
+     "line": 289,
+     "sha1_12": "bcee74238227"
+    },
+    {
+     "line": 295,
+     "sha1_12": "97e3320695a9"
+    },
+    {
+     "line": 300,
+     "sha1_12": "b1dc0030d821"
+    },
+    {
+     "line": 304,
+     "sha1_12": "6d2b05995227"
+    },
+    {
+     "line": 305,
+     "sha1_12": "2c04cf32ebfa"
+    },
+    {
+     "line": 333,
+     "sha1_12": "c4787d3634ce"
+    },
+    {
+     "line": 341,
+     "sha1_12": "1e5031d92636"
+    },
+    {
+     "line": 342,
+     "sha1_12": "45a05783c9f4"
+    },
+    {
+     "line": 343,
+     "sha1_12": "fec5799df783"
+    },
+    {
+     "line": 447,
+     "sha1_12": "a2d7d185d156"
+    },
+    {
+     "line": 454,
+     "sha1_12": "6bd70a4f02cc"
+    },
+    {
+     "line": 455,
+     "sha1_12": "a0b67ad5fb2f"
+    },
+    {
+     "line": 461,
+     "sha1_12": "f1b751765267"
+    },
+    {
+     "line": 462,
+     "sha1_12": "1e47742b8ba0"
+    },
+    {
+     "line": 463,
+     "sha1_12": "7d6fc7a4bb49"
+    },
+    {
+     "line": 526,
+     "sha1_12": "84ab93a28b5d"
+    },
+    {
+     "line": 535,
+     "sha1_12": "1d208d2eea12"
+    },
+    {
+     "line": 539,
+     "sha1_12": "77fc0b200f0b"
+    },
+    {
+     "line": 541,
+     "sha1_12": "593c9b768b67"
+    },
+    {
+     "line": 543,
+     "sha1_12": "269a3fb66109"
+    },
+    {
+     "line": 545,
+     "sha1_12": "c2b05dcda839"
+    },
+    {
+     "line": 569,
+     "sha1_12": "1a181a17e1ee"
+    },
+    {
+     "line": 575,
+     "sha1_12": "623a7be31698"
+    },
+    {
+     "line": 576,
+     "sha1_12": "ec46af4dfe03"
+    },
+    {
+     "line": 593,
+     "sha1_12": "6c3f2ce76cec"
+    },
+    {
+     "line": 603,
+     "sha1_12": "ddaa82b28167"
+    },
+    {
+     "line": 617,
+     "sha1_12": "b7445f628fb7"
+    },
+    {
+     "line": 618,
+     "sha1_12": "8d0d88ba155b"
+    },
+    {
+     "line": 625,
+     "sha1_12": "29b34eb69b84"
+    },
+    {
+     "line": 630,
+     "sha1_12": "64454204fb38"
+    },
+    {
+     "line": 641,
+     "sha1_12": "1ec9d3005b60"
+    },
+    {
+     "line": 645,
+     "sha1_12": "3597a6180ba8"
+    },
+    {
+     "line": 683,
+     "sha1_12": "623a7be31698"
+    },
+    {
+     "line": 684,
+     "sha1_12": "8e2c2debdd34"
+    },
+    {
+     "line": 685,
+     "sha1_12": "534cd81415b2"
+    },
+    {
+     "line": 706,
+     "sha1_12": "dc406c260a44"
+    },
+    {
+     "line": 708,
+     "sha1_12": "3bc33ec62605"
+    },
+    {
+     "line": 723,
+     "sha1_12": "7c822d906dd4"
+    },
+    {
+     "line": 745,
+     "sha1_12": "20e5b02e1f83"
+    },
+    {
+     "line": 752,
+     "sha1_12": "957eda0a0e58"
+    },
+    {
+     "line": 818,
+     "sha1_12": "8558bf37a213"
+    },
+    {
+     "line": 833,
+     "sha1_12": "f19274e4473d"
+    },
+    {
+     "line": 860,
+     "sha1_12": "7fb278a824a4"
+    },
+    {
+     "line": 861,
+     "sha1_12": "48dc45119ef7"
+    },
+    {
+     "line": 869,
+     "sha1_12": "75222eb2c097"
+    },
+    {
+     "line": 870,
+     "sha1_12": "007690d8f5bf"
+    },
+    {
+     "line": 989,
+     "sha1_12": "d75528d79edd"
+    },
+    {
+     "line": 993,
+     "sha1_12": "49509264d52e"
+    },
+    {
+     "line": 1004,
+     "sha1_12": "a6eaf8a0beaa"
+    },
+    {
+     "line": 1008,
+     "sha1_12": "de51d8b10490"
+    },
+    {
+     "line": 1050,
+     "sha1_12": "5e89c639d89a"
+    },
+    {
+     "line": 1051,
+     "sha1_12": "5fec94b1b532"
+    },
+    {
+     "line": 1062,
+     "sha1_12": "e7d283fa6996"
+    },
+    {
+     "line": 1068,
+     "sha1_12": "3779631935ba"
+    },
+    {
+     "line": 1215,
+     "sha1_12": "1f0f33302e4a"
+    },
+    {
+     "line": 1218,
+     "sha1_12": "924e28da9df5"
+    },
+    {
+     "line": 1220,
+     "sha1_12": "b17736e64e4a"
+    },
+    {
+     "line": 1221,
+     "sha1_12": "a6521b134213"
+    },
+    {
+     "line": 1304,
+     "sha1_12": "1ef3ef79a742"
+    },
+    {
+     "line": 1305,
+     "sha1_12": "4a3aa2b92539"
+    },
+    {
+     "line": 1306,
+     "sha1_12": "cfdb89e9ac71"
+    },
+    {
+     "line": 1312,
+     "sha1_12": "7e8433bc2ae9"
+    },
+    {
+     "line": 1315,
+     "sha1_12": "be38e993172d"
+    },
+    {
+     "line": 1316,
+     "sha1_12": "ca8da1ac3df0"
+    },
+    {
+     "line": 1322,
+     "sha1_12": "39b21e5da21b"
+    },
+    {
+     "line": 1326,
+     "sha1_12": "99f8bf1f4523"
+    },
+    {
+     "line": 1352,
+     "sha1_12": "86132f0b6702"
+    },
+    {
+     "line": 1458,
+     "sha1_12": "59f46b46b4f7"
+    },
+    {
+     "line": 1507,
+     "sha1_12": "875ce530a7cf"
+    },
+    {
+     "line": 1508,
+     "sha1_12": "dee04d125f5a"
+    },
+    {
+     "line": 1509,
+     "sha1_12": "f38140b34cab"
+    },
+    {
+     "line": 1510,
+     "sha1_12": "a72d7cf3030b"
+    },
+    {
+     "line": 1511,
+     "sha1_12": "49ad49064718"
+    },
+    {
+     "line": 1589,
+     "sha1_12": "e79c13fd134f"
+    },
+    {
+     "line": 1636,
+     "sha1_12": "7a0a8c69a9c8"
+    },
+    {
+     "line": 1643,
+     "sha1_12": "d33a2cae9301"
+    },
+    {
+     "line": 1651,
+     "sha1_12": "244b7d27c0a6"
+    },
+    {
+     "line": 1653,
+     "sha1_12": "238016601151"
+    },
+    {
+     "line": 1654,
+     "sha1_12": "626e33b5e345"
+    },
+    {
+     "line": 1666,
+     "sha1_12": "0cd1b38abf8b"
+    },
+    {
+     "line": 1668,
+     "sha1_12": "b055c78bd0a2"
+    },
+    {
+     "line": 1670,
+     "sha1_12": "3d1a32f93a67"
+    },
+    {
+     "line": 1685,
+     "sha1_12": "fd1cb24d35c8"
+    },
+    {
+     "line": 1692,
+     "sha1_12": "a50b1db480bc"
+    },
+    {
+     "line": 1693,
+     "sha1_12": "7abfd4cc0ddf"
+    },
+    {
+     "line": 1695,
+     "sha1_12": "d7c40665228a"
+    },
+    {
+     "line": 1701,
+     "sha1_12": "446e11420845"
+    },
+    {
+     "line": 1704,
+     "sha1_12": "3202495a2815"
+    }
+   ]
+  },
+  "ms": {
+   "applied": 0,
+   "fffc_stripped": 0,
+   "table_sha256": "2b3a0c74960c50085842573b905b6bbd5100ddec5a537df8e685438445ef74e9",
+   "rules": []
+  }
+ },
+ "mcq_keys_applied": [],
+ "ms_link_overrides_applied": [],
+ "spec_tagging": {
+  "tagged": 0,
+  "parts": 30,
+  "pending_llm": 30,
+  "no_spec_point": 0
+ }
+}

@@ -1,5 +1,41 @@
 # CHANGELOG — official_examq_extract.py (ADR-037 converter)
 
+## converter v0.35.0 — 2026-11-14 · the IAL Physics lane (T-OEQ-IAL-PHYSICS-1, Wave D, F-IAL-1)
+
+- The WPH11 lane lands as SPECS["wph11"] (lane ial-physics-19, 2018 spec Unit 1
+  Mechanics and Materials): paper_totals {"01": 80, "01A": 80}; footer law
+  '(Total for Question N = X marks?)' (the 4MB1 singular-mark family);
+  staging_prefixed txt/manifest law (official-WPH11-<paper>-<series>-*.txt /
+  manifest-WPH11-<series>-<paper>.yaml — the F52 repair-table keys) with
+  per-layer fallback; the 4MB1 implicit-single-part law generalized to the
+  lane flag; G6 no-registry posture (documented gap, honest pending-llm).
+- Wave B (RUN-002): the source-layer repair generator
+  `scripts/official_examq_wph11_rulegen.py` — the F48/F52 class decode for the
+  -29 ASCII shift + custom-cmap glyph slots (í→−, ò→½, ¶→’, î→×, ı→σ, İ→ε,
+  ș→θ, Ș→η, ȡ→ρ, Ȉ→Σ, \u05cb→θ, ±(cid 0xB1)→−, (cid:3032)→invisible,
+  (cid:652)→π, (cid:117)→×), the font-aware difflib alignment on raw byte
+  values, PDF-only broken-char recoveries (the wrap-split '9' of '9.81', the
+  dropped '(' of bracketed expressions — size-gated against the box-edge
+  furniture), top-band visual-line clustering (raised superscripts must sort
+  with their base line), and per-line sha1-guarded rules into the text-repairs
+  table. 2020 radical-option rows restored render-evidenced ('√75g − √30g' —
+  the F52 ∠ precedent). Visual-line separator controls (\x1c-\x1f) are
+  shifted printables, not whitespace.
+- Wave C (RUN-003, F-IAL-4): the Section A MCQ laws — the article-'A' stem
+  cannot hijack the option run (WPH11 last-complete-run selection), bare-label
+  option rows, whole-label-strip rows (STRICT expected sequence after the
+  2022-10 'A E' energy-symbol lesson), stacked-fraction content tolerance,
+  the inverted positive '<L> is the only correct answer' (2022-01 MS law),
+  the L1_RE QoWC-asterisk tolerance ('*(c)'), and the N4/N5 control target
+  selection (the paraphrase-resistance law bites at ≥104-word blocks;
+  shorter corpora report N5 honestly inapplicable). WPH11 staged streams
+  FAIL CLOSED on any surviving C0 byte; the page-level figure-anchoring path
+  decodes the same shift class instead (raw+0x1D).
+- Wave D (RUN-004): the tranche matrix — 14/27 slices GREEN (G0-G7 + NC 9/9 +
+  G3 10/10 keyed on every green slice), 1 RED (2019-10 F41 image-only pages),
+  12 fail-closed to the render-adjudication queue. `LANE-STATUS.md` is the
+  disclosure of record; the receipts live in the wave dossier.
+
 ## converter v0.34.0 — 2026-11-13/14 · the canonical solution contract (T-OEQ-SOLUTION-CONTRACT-1, F-SC1)
 
 - The contract (`SOLUTION-CONTRACT.md`, law of record): schema bumps to

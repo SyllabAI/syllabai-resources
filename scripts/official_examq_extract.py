@@ -252,6 +252,76 @@ SPECS = {
         "\uf033": "3",         # SymbolMT digit 3 (2020-01 02R decode) - maths evidence wins here
     },
 ),
+# --- T-OEQ-IAL-PHYSICS-1 (Wave D, RUN-004): the Edexcel IAL Physics lane ---
+# --- WPH11 (2018 spec, Unit 1 Mechanics and Materials), pilot slice 2019-06 ---
+# --- landed in the RUN-001 wave of record; this SPECS entry is the wave-D ---
+# --- re-derivation (the run-001 converter state was lost in the 2026-11-14 ---
+# --- environment recycle; see the RUN-002/003/004 receipts for the rebuild ---
+# --- disclosure). Governance unchanged: ADR-039, G0-G9, sha1-guarded text ---
+# --- repairs (F52), F48 render evidence, author-does-not-self-merge. ---
+"wph11": dict(
+    lane="ial-physics-19",
+    spec_code="WPH11",
+    # WPH11/01 is an 80-mark paper across the era (printed 'The total mark for
+    # this paper is 80', cover-verified per slice by G1); 01A is the Answer-Book
+    # variant of the same total (its staged text layer carries a DOUBLED page
+    # census — see the wave-D per-slice matrix for its honest gate outcome).
+    paper_totals={"01": 80, "01A": 80},
+    # footers print '(Total for Question N = 1 mark)' singular on 1-mark
+    # questions across the era — the 4MB1 'marks?' law applies
+    footer_re=r"\(Total for Question (\d{1,2}) = (\d{1,2}) marks?\)",
+    # counts filled per slice only after the footer census is measured and
+    # verified; unknown series run with the count gate skipped (the 4PH1 law)
+    expect_questions={},
+    seeds={},                        # no spec-point registry joined in this wave
+    seeds_paper="01",
+    allowed_gaps=set(),
+    course_id="ial-physics-19",
+    # IAL SME spec-point registry not joined in this wave (the SME ial-physics-19
+    # corpus carries no spec_point_resolution.json in this checkout) — the 4MB1
+    # no-registry posture: G6 vacuous with a documented gap, all parts honest
+    # pending-llm, never invented codes.
+    spec_resolution=False,
+    nc_fake_code="4PH1-9.99",        # N-family fake-code parity with the physics lane
+    default_paper="01",
+    crop_review_legacy=False,
+    labels_prefixed=True,
+    # the IAL MS is a row table (Question Number | Answer | Mark) with
+    # 'The only correct answer is X' MCQ rows — parse_ms, chemistry shape
+    ms_layout="row",
+    keep_bare_numerals=True,
+    # T-OEQ-IAL-PHYSICS-1 staging law: the staged text layers and manifests
+    # carry the spec prefix (official-WPH11-<paper>-<series>-{qp,ms}.txt /
+    # manifest-WPH11-<series>-<paper>.yaml — the F52 repair-table keys); the
+    # generic archive names remain the fallback for series staged before the
+    # prefix law (byte-identical copies, sha-verified in the wave receipts).
+    staging_txt_prefixed=True,
+    staging_manifest_prefixed=True,
+    # Section A MCQs (questions 1-10) print single-part questions with no
+    # (a)/(b) markers — the 4MB1 implicit-single-part law applies
+    implicit_single_part=True,
+    # lane-scoped PUA overrides (F48 render evidence of record):
+    #   F072: the pilot MS p18 prints 'Use of ρ = m/V and W = mg' — the
+    #         chemistry/Wingdings3 Delta evidence does not apply on this lane;
+    #   F073: SymbolMT sigma — 'Use of σ = F/A and ε = ...' + '(may be
+    #         explained in terms of E, σ and ε)' (pilot MS pp14-15);
+    #   F098/F0BF/F0C0/F0C2/F0EE: cover furniture — the candidate-number box
+    #         marks and the paper-reference corner circles (2022-01 p1 render
+    #         eyeballed; the F0EE maths curly-hook evidence is 4MB1-scoped).
+    pua_overrides={
+        "\uf072": "\u03c1",
+        "\uf073": "\u03c3",
+        # F0CD: SymbolMT multiply — 2021-01 MS p9-10 apposition of record
+        # 'mass × speed = 300 kg <F0CD> 37.1 m s−1' (the row NAMES the operation
+        # in words before the equation); 25 instances, all operator contexts
+        "\uf0cd": "\u00d7",
+        "\uf098": "",
+        "\uf0bf": "",
+        "\uf0c0": "",
+        "\uf0c2": "",
+        "\uf0ee": "",
+    },
+),
 }
 
 
@@ -280,17 +350,36 @@ def paths_for(series: str, paper: str, cfg: dict) -> dict:
     # extraction names were NOT paper-suffixed before v0.8 (a 1C/2C staging
     # collision); fall back to the legacy bare name so pre-0.8 staging areas
     # keep working for the default paper.
+    # T-OEQ-IAL-PHYSICS-1: the WPH11 lane's staging law prefers the spec-
+    # prefixed txt/manifest names (official-WPH11-<paper>-<series>-*.txt /
+    # manifest-WPH11-<series>-<paper>.yaml — the F52 repair-table keys of
+    # record); the generic archive names remain the fallback.
     qp_txt = UPLOAD / f"official-{series}-{paper}-qp.txt"
     ms_txt = UPLOAD / f"official-{series}-{paper}-ms.txt"
     legacy_qp_txt = UPLOAD / f"official-{series}-qp.txt"
     legacy_ms_txt = UPLOAD / f"official-{series}-ms.txt"
+    if cfg.get("staging_txt_prefixed"):
+        # per-layer independence: the pilot wave prefixed BOTH layers; later
+        # slices carry the prefixed QP with the generic-name MS (byte-identical
+        # archive copies) — a missing prefixed layer must fall back, not fail
+        p_qp_txt = UPLOAD / f"official-{cfg['spec_code']}-{paper}-{series}-qp.txt"
+        p_ms_txt = UPLOAD / f"official-{cfg['spec_code']}-{paper}-{series}-ms.txt"
+        if p_qp_txt.exists():
+            qp_txt = p_qp_txt
+        if p_ms_txt.exists():
+            ms_txt = p_ms_txt
     outroot = RES_DIR / "Official-ExamQuestion" / cfg["lane"]   # ALWAYS inside the checkout
+    manifest = UPLOAD / f"manifest-{series}-{paper}.yaml"
+    if cfg.get("staging_manifest_prefixed"):
+        p_manifest = UPLOAD / f"manifest-{cfg['spec_code']}-{series}-{paper}.yaml"
+        if p_manifest.exists():
+            manifest = p_manifest
     return {
         "qp_pdf": UPLOAD / f"official-{cfg['spec_code']}-{paper}-{series}-qp.pdf",
         "ms_pdf": UPLOAD / f"official-{cfg['spec_code']}-{paper}-{series}-ms.pdf",
         "qp_txt": qp_txt if (qp_txt.exists() or not legacy_qp_txt.exists()) else legacy_qp_txt,
         "ms_txt": ms_txt if (ms_txt.exists() or not legacy_ms_txt.exists()) else legacy_ms_txt,
-        "manifest": UPLOAD / f"manifest-{series}-{paper}.yaml",
+        "manifest": manifest,
         # v0.10 (F41): optional OCR source layer for image-only pages
         "ocr_index": UPLOAD / "ocr" / f"{series}-{paper}" / "ocr-pages.json",
         "out": outroot / series / f"{cfg['spec_code']}-{paper}",
@@ -568,7 +657,7 @@ ACTIVE_SPEC_CODE = "4ch1"
 ACTIVE_FOOTER_RE = None   # per-run lane footer, set in main() (clean_lines anchor)
 
 
-def normalize_pua(s: str) -> str:
+def normalize_pua(s: str, page_level: bool = False) -> str:
     """F48: map every known PUA char to its real Unicode form; REFUSE unknown
     PUA (fail-closed — a new symbol font must earn an evidenced mapping entry
     above, it must not silently leak into served content).
@@ -589,6 +678,23 @@ def normalize_pua(s: str) -> str:
     # run-004 union: lane-scoped to 4mb1 — the branch census ran on maths-B
     # texts; chemistry carries ZERO C0 controls of record and physics/chemistry
     # must keep v0.19.0 behavior byte-exactly.
+    if (ACTIVE_SPEC_CODE == "WPH11"
+            and any((ord(c) < 0x20 and c not in "\t\n\r\x0c") for c in s)):
+        # T-OEQ-IAL-PHYSICS-1: the STAGED-STREAM path (clean_lines) FAILS
+        # CLOSED on surviving C0 bytes — the sha1-guarded repair table (F52)
+        # covers every broken line of the staged layers of record; a surviving
+        # control byte means the staged layer drifted off the adjudicated
+        # table and the run must not serve. The PAGE-LEVEL path (figure
+        # anchoring: pg.get_text()) reads the PDF's own stream, which carries
+        # the same shift class un-repaired by construction — decode there
+        # (raw+0x1D, the evidenced ARITH law) instead of failing.
+        if page_level:
+            s = "".join(chr(ord(c) + 0x1D) if (ord(c) < 0x20 and c not in "\t\n\r\x0c") else c
+                        for c in s)
+        else:
+            raise ValueError(
+                "WPH11 C0 control byte survived the repair table (fail-closed) — "
+                f"staged layer drifted off the F52 table of record: {s[:80]!r}")
     if (ACTIVE_SPEC_CODE == "4MB1"
             and any((ord(c) < 0x20 and c not in "\t\n\r\x0c") for c in s)):
         s = "".join((_ctl_note(hex(ord(c))) or " ") if (ord(c) < 0x20 and c not in "\t\n\r\x0c") else c
@@ -926,9 +1032,9 @@ def clean_lines(raw: str, keep_bare_numerals: bool = False):
 # module constant below is kept only as the chemistry-of-record reference.
 FOOTER_RE = re.compile(r"\(Total for Question (\d{1,2}) = (\d{1,2}) marks\)")
 QSTART_RE = re.compile(r"^\s*(\d{1,2})\s+([A-Za-z(].*)$")   # remainder must start alpha/'(' (indent-tolerant)
-L1_RE = re.compile(r"^\s*\(([a-h])\s*\)\s*(.*)$")
+L1_RE = re.compile(r"^\s*\*?\s*\(([a-h])\s*\)\s*(.*)$")   # WPH11: the QoWC asterisk prefixes the marker (2019-06 16(c))
 L2_RE = re.compile(r"^\s*\((i{1,3}|iv|v|vi{1,3})\s*\)\s+(.*)$")   # romans i..viii
-L2_INLINE_RE = re.compile(r"^\(([Ii]{1,3}|[Ii][Vv]|[Vv]|[Vv][Ii]{1,3})\s*\)\s+(.*)$")
+L2_INLINE_RE = re.compile(r"^\*?\s*\(([Ii]{1,3}|[Ii][Vv]|[Vv]|[Vv][Ii]{1,3})\s*\)\s+(.*)$")
 MARK_RE = re.compile(r"^\s*\((\d{1,2})\)\s*$")
 OPT_RE = re.compile(r"^\s*([A-E])\s+(\S.*?)\s*$")
 ROMAN = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii"]
@@ -947,11 +1053,95 @@ def strip_leading_command(text):
 
 
 def parse_mcq_block(lines):
-    """Return (choices, consumed_idx_set) for a consecutive A,B,C,... option run."""
+    """Return (choices, consumed_idx_set) for a consecutive A,B,C,... option run.
+
+    T-OEQ-IAL-PHYSICS-1 (Wave C, F-IAL-4 calibration, WPH11-gated): the IAL
+    Section A stems routinely OPEN with the article 'A' ('A sphere of weight
+    2.5 N floats...', 'A ball rolls off a table...', 'A student walked 12 km...')
+    — OPT_RE reads that stem line as a label-A option row, the run then breaks
+    on the second 'A' stem line (expect==1), and the part serves structured
+    with no choices: exactly the F-IAL-4 missed-MCQ class (2019-06 Q3-Q10).
+    The WPH11 law therefore selects the LAST complete A..D/E run in the part —
+    options print after the stem — instead of the first. Other lanes keep the
+    v0.15.0 first-run behavior byte-identically (chemistry parity law)."""
+    if ACTIVE_SPEC_CODE == "WPH11":
+        _bare_re = re.compile(r"^\s*([A-D])\s*$")
+        # the whole-label-strip row: 'A     B     C     D' — diagram/graph
+        # option rows print ALL labels on ONE line (2019-06 Q8/Q9 render)
+        _strip_re = re.compile(r"^\s*([A-E])(?:\s{2,}[A-E])+\s*$")
+        starts = [i for i, ln in enumerate(lines)
+                  if OPT_RE.match(ln) or _bare_re.match(ln) or _strip_re.match(ln)]
+        best = None
+        for si in starts:
+            run, consumed, expect = [], set(), 0
+            for j, ln in enumerate(lines):
+                if j < si:
+                    continue
+                m = OPT_RE.match(ln)
+                ms_ = _strip_re.match(ln)
+                mb = None if (m or ms_) else _bare_re.match(ln)
+                if ms_:
+                    labels = ms_.group(0).split()
+                    if (ord(labels[0]) - 65 == expect
+                            and all(ord(lab) - 65 == expect + k for k, lab in enumerate(labels))):
+                        # T-OEQ-IAL-PHYSICS-1: STRICT expected sequence — an
+                        # option-content letter riding the row (2022-10 Q8
+                        # 'A     E' where E is the elastic-energy SYMBOL of the
+                        # fraction option) must never masquerade as a label run
+                        for k, lab in enumerate(labels):
+                            run.append({"label": lab, "text_md": ""})
+                            consumed.add(j)
+                            expect += 1
+                        continue
+                if m and ord(m.group(1)) - 65 == expect:
+                    run.append({"label": m.group(1), "text_md": m.group(2).strip()})
+                    consumed.add(j)
+                    expect += 1
+                elif (mb and ord(mb.group(1)) - 65 == expect):
+                    # WPH11 bare-label option row (graph-curve / diagram options,
+                    # 2019-06 Q6/Q9 render) — the figure rides problem_md verbatim
+                    run.append({"label": mb.group(1), "text_md": ""})
+                    consumed.add(j)
+                    expect += 1
+                elif (m and len(run) == 3 and expect == 3
+                      and m.group(1) == run[0]["label"]):
+                    # repeat-first-label print-defect completion (F85 shape)
+                    run.append({"label": chr(65 + expect), "text_md": m.group(2).strip(),
+                                "_relabel": m.group(1)})
+                    consumed.add(j)
+                    expect += 1
+                elif run and expect < 4:
+                    # WPH11: stacked-fraction options interleave content rows
+                    # with the label rows (2019-06 Q7: numerator / 'A' /
+                    # denominator / 'B' ...); the label sequence continues
+                    # across content rows, which ride problem_md verbatim
+                    continue
+                elif run:
+                    break
+            if len(run) >= 3:
+                best = (run, consumed)   # keep scanning: the LAST complete run wins
+        if best is not None:
+            return best
+        return [], set()
     choices, consumed = [], set()
     expect = 0  # index into A,B,C,D,E
     for i, ln in enumerate(lines):
         m = OPT_RE.match(ln)
+        # T-OEQ-IAL-PHYSICS-1 (Wave C, F-IAL-4 calibration): the WPH11 Section
+        # A prints BARE-LABEL option rows when the options are graph curves or
+        # diagrams (2019-06 Q6/Q9 render: 'A'/'B'/'C'/'D' alone under the
+        # figure). OPT_RE demands text; without the bare acceptance the run is
+        # refused and the question served structured with no choices — the
+        # F-IAL-4 missed-MCQ class. The label row carries no text_md (the
+        # figure mention rides problem_md verbatim).
+        if (m is None and ACTIVE_SPEC_CODE == "WPH11"
+                and re.match(r"^\s*([A-D])\s*$", ln)):
+            lab = re.match(r"^\s*([A-D])\s*$", ln).group(1)
+            if ord(lab) - 65 == expect:
+                choices.append({"label": lab, "text_md": ""})
+                consumed.add(i)
+                expect += 1
+                continue
         if m and ord(m.group(1)) - 65 == expect:
             choices.append({"label": m.group(1), "text_md": m.group(2).strip()})
             consumed.add(i)
@@ -2863,7 +3053,7 @@ def main():
         seg = segment_question(qnum, [l for l in region if l.strip()])
         stem_md = re.sub(r"\s{2,}", " ", " ".join(seg["stem_lines"])).strip()
         questions_parts = []
-        if (cfg["spec_code"] == "4MB1"  # run-004 union: lane-guarded (physics sole parts keep the v0.19.0 path)
+        if (cfg.get("implicit_single_part")  # run-004 union (4MB1) + T-OEQ-IAL-PHYSICS-1 (WPH11 Section A): lane-flagged
                 and not seg["group_order"] and printed_total):
             # F65 (v0.16.0, igcse-maths-b-16 tranche-1): the maths-B QP prints
             # single-part questions with NO (a)/(b) markers — the marks appear
@@ -3301,7 +3491,14 @@ def main():
                     # and stay subject to the single-distinct-positive rule.
                     pos_sent = re.search(
                         r"(?<![A-Za-z])(?:the\s+)?(?:only\s+)?correct\s+answer\s+is\s+([A-E])\b(?!\s+not\b)", s)
-                    chosen = (pos or pos_sent)
+                    # T-OEQ-IAL-PHYSICS-1 (Wave C calibration, 2022-01 MS law):
+                    # the INVERTED sentence form '<L> is the only correct
+                    # answer' — letter-prefixed, authoritative, same standing
+                    # as the F36 sentence positive (the row asserts THIS
+                    # option; stray elimination-row letters cannot outrank it)
+                    pos_inv = re.match(
+                        r"^\s*([A-E])\s+is\s+(?:the\s+)?only\s+correct\b", s)
+                    chosen = (pos_inv or pos or pos_sent)
                     if chosen and chosen.group(1) in labels:
                         positives.append(chosen.group(1))
                     hit = m or g
@@ -3458,7 +3655,7 @@ def main():
     # both dropped to source_page None + crop-required downgrade before this
     # mirror). Same pattern as the F70 BEL-strip mirror.
     _tick_sub = re.compile(r"(?<=\bticks\s\()ü(?=\))")
-    page_norm = [norm(_tick_sub.sub("✓", normalize_pua(pg.get_text())).replace("\x07", "")) for pg in pdf]
+    page_norm = [norm(_tick_sub.sub("✓", normalize_pua(pg.get_text(), page_level=True)).replace("\x07", "")) for pg in pdf]
     # v0.10 (F41): OCR-covered pages contribute their prepared text to the
     # page-normalized index, so mentions on recovered pages anchor with real
     # page attribution.
@@ -5236,8 +5433,21 @@ def main():
 
     _nc_linked = [p for p in flat_parts if p.get("answer_status") == "linked"]
     # N4: a verbatim MS block placed in solution_md must be DETECTED.
-    _n4_tgt = next((p for p in _nc_linked
-                    if ((p.get("official_mark_scheme") or {}).get("text_md") or "").strip()), None)
+    # T-OEQ-IAL-PHYSICS-1: the N5 paraphrase-resistance test (one-word swap)
+    # only preserves the ≥0.95 5-gram containment signature on blocks of
+    # ≥104 words (0.05·n ≥ 5.2 destroyed grams) — on shorter blocks the swap
+    # legitimately drops BELOW the masquerade threshold and the control would
+    # report a false MISS. Target selection therefore takes the LONGEST MS-
+    # evidence block (the law under test bites where its signature survives);
+    # a corpus whose longest block is still <104 words reports the control
+    # honestly inapplicable (the F104 law), never a vacuous pass.
+    _nc_ev_parts = [p for p in _nc_linked
+                    if ((p.get("official_mark_scheme") or {}).get("text_md") or "").strip()]
+    _n4_tgt = (max(_nc_ev_parts,
+                   key=lambda p: len(((p.get("official_mark_scheme") or {}).get("text_md") or "").split()))
+               if _nc_ev_parts else None)
+    if _n4_tgt is not None and len(((_n4_tgt.get("official_mark_scheme") or {}).get("text_md") or "").split()) < 104:
+        _n4_tgt = None   # the N5 leg cannot stress the containment signature here
     if _n4_tgt is not None:
         nc4 = copy.deepcopy(topic)
         _t4 = next(p for q in nc4["questions"] for pp in q["parts"] if pp["part_number"] == _n4_tgt["part_number"])
@@ -5256,7 +5466,14 @@ def main():
     # must still be DETECTED (the paraphrase-resistant containment law).
     if _n4_tgt is not None:
         nc5 = copy.deepcopy(topic)
-        _t5 = next(p for q in nc5["questions"] for pp in q["parts"] if pp["part_number"] == _n4_tgt["part_number"])
+        _t5 = None
+        for _q5 in nc5["questions"]:
+            for _pp5 in _q5["parts"]:
+                if _pp5["part_number"] == _n4_tgt["part_number"]:
+                    _t5 = _pp5
+                    break
+            if _t5 is not None:
+                break
         _words = _t5["official_mark_scheme"]["text_md"].split()
         _i = next((j for j in range(len(_words)) if len(_words[j]) > 4 and _words[j].isalpha()), None)
         if _i is not None:
