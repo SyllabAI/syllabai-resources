@@ -885,5 +885,5 @@ An athlete reaches the finish line at a velocity of 33 m s–1. She then applies
 > 51728 J = (95 kg × 9.81 N kg−1 × sin 11.3° × L) + (240 N × L)
 > L = 122 m
 
-- **(6)** Either (Energy)
+- **(5)** Either (Energy)
 

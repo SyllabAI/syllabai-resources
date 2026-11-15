@@ -905,5 +905,5 @@ The student heated the liquid and repeated the experiment. The ball‑bearing to
 > Drag force (at terminal velocity) is unchanged (1)
 > Terminal velocity is greater (and ball-bearing takes less time to fall) (1)
 
-- **(5)** At higher temperature the viscosity will be less (1)
+- **(4)** At higher temperature the viscosity will be less (1)
 

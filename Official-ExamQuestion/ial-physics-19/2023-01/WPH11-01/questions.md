@@ -826,5 +826,5 @@ To lift the heavy object from the seabed, a diver used a ‘lift bag’. The div
 > Until drag force plus weight equals upthrust (1)
 > (Resultant force is then zero) so the object stops accelerating (1)
 
-- **(4)** Drag force increases as velocity increases (1)
+- **(3)** Drag force increases as velocity increases (1)
 

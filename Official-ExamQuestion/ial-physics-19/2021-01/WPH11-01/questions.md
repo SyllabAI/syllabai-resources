@@ -814,5 +814,5 @@ For Stokes’ law to be valid the speed of the bead through the oil must be less
 > v = 2.96 × 10−4 N / (6π × 4.9 × 10−2 Pa s × 2.0 × 10−3 m) = 1.60 × 10-1 m s−1
 > vR = 10 × 4.9 × 10−2 Pa s / (930 kg m−3 × 4.0 × 10−3 m)= 1.32× 10−1 m s−1
 
-- **(6)** • States D = U – W
+- **(5)** • States D = U – W
 

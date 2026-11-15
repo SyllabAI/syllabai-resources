@@ -1013,5 +1013,5 @@ ACSR cables consist of a steel core surrounded by strands of aluminium cable. Th
 > (0.0005)
 > For Steel, Δe = 0.0005 × 270 m = 0.14 m
 
-- **(4)** • Use of graph to obtain the strain in steel
+- **(3)** • Use of graph to obtain the strain in steel
 

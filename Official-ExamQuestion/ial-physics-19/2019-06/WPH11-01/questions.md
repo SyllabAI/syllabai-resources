@@ -913,5 +913,5 @@ Water falls from a leaf at a steady rate of five drops per second. As each drop 
 > Example of calculation
 > s = ½ ×9.81 N kg−1× (0.8 s)2 = 3.14 m
 
-- **(4)** • Use of s = ut + ½ at2 with u = 0 (1)
+- **(3)** • Use of s = ut + ½ at2 with u = 0 (1)
 

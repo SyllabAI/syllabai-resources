@@ -908,5 +908,5 @@ Explain how air resistance would affect the jump.
 > The (maximum) height reached by the motorcyclist is reduced (1)
 > Horizontal distance travelled is reduced (dependent on MP1 or MP2) (1)
 
-- **(4)** Air resistance act to oppose the motion of the motorcyclist (1)
+- **(3)** Air resistance act to oppose the motion of the motorcyclist (1)
 

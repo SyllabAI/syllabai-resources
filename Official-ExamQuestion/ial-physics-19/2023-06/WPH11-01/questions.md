@@ -911,5 +911,5 @@ The original cable is replaced with a new cable made from a different material. 
 > (And as) force and extension both increase, work done to break the new
 > cable is greater than that for the original cable [independent mark] (1)
 
-- **(5)** New cable has a greater cross sectional area, (but same breaking stress) so
+- **(4)** New cable has a greater cross sectional area, (but same breaking stress) so
 

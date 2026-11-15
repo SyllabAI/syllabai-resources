@@ -944,5 +944,5 @@ The water was replaced with the same mass of oil and the experiment repeated. Th
 > (MP2 dependent on MP1)
 > (2)
 
-- **(3)** • Upthrust less in oil or weight of displaced oil less or downward force of sphere (1)
+- **(2)** • Upthrust less in oil or weight of displaced oil less or downward force of sphere (1)
 

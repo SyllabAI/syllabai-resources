@@ -864,5 +864,5 @@ A scientist used the viscometer to measure the viscosity of blood. The viscosity
 > proportional to r (1)
 > (With smaller sphere) forces will still balance at low speed (1)
 
-- **(6)** Viscosity of blood is much lower (1)
+- **(5)** Viscosity of blood is much lower (1)
 

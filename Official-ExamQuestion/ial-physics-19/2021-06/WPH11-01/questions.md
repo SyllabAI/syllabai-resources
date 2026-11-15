@@ -887,5 +887,5 @@ The constant k is given by k= (ρ − ρ )gg s 18η where η is the viscosity of
 > 18𝑘𝑘 18 ×6 m−1 s−1
 > = 99.0 Pa s
 
-- **(3)** �𝜌𝜌𝑔𝑔 −𝜌𝜌𝑠𝑠 �𝑔𝑔
+- **(2)** �𝜌𝜌𝑔𝑔 −𝜌𝜌𝑠𝑠 �𝑔𝑔
 

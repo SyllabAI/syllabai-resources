@@ -1217,3 +1217,70 @@ is disclosed here and in the run receipts (RUN-002/003/004).
 - Author does not self-merge: the lane sits on task branch
   `t-oeq-ial-physics-1/wave-d` for operator review; PR materials in the wave
   dossier (`download/ial-physics-lane/`).
+
+## 2026-11-15 — F-IAL-2: the N-control selector free-variable defect (Wave E corrected) + F-IAL-1 Wave E (RUN-005): the render-adjudication queue cleared
+
+**F-IAL-2 (defect of record, corrected in Wave E)**: the N-family control
+target selectors were written `next(p for q in nc["questions"] for pp in
+q["parts"] if <predicate on pp>)` — the yield expression `p` is a FREE
+VARIABLE (the enclosing main() scope's last loop binding — concretely, the
+final part of the G7 census), not the predicate-matched part. Consequences of
+record: (a) the N4/N6/N7/N9 controls validated the WRONG part (their verdicts
+were coincidentally DETECTED because the laws fail for any part, but the
+control targets of record were mislabeled); (b) the N8 control mutated the
+SERVED topic (its selector returned the original topic's part object while the
+control intended the deep copy) — `_t8["mark_points"][0]["marks"] += 1`
+poisoned `topic.json`/`questions.md` AFTER the gates evaluated, so every
+Wave-D-committed slice shipped with exactly one corrupted mark_point (the last
+part: +1 mark, e.g. 2023-01 18(b) 4 vs part marks 3 — 15 slices × 1 part,
+censused exactly in the Wave-E review). Wave E corrections of record: all five
+selectors (N4/N6/N7/N8/N9) yield the matched part; a **post-control corpus
+integrity re-check** re-evaluates the sum law after the controls and aborts
+before the dump (fail-closed against any future control side-effect); the
+landed layer was re-derived from the unchanged staging and the 15 corrupted
+mark_points are corrected to the true values. The corruption never reached a
+learner surface (no export consumed the Wave-D lane corpus).
+
+**Wave E (RUN-005)**: the 12-slice render-adjudication queue cleared GREEN —
+26/27 slices GREEN end-to-end (G0–G7 all PASS, NC 9/9 DETECTED, G3 keyed),
+1 honest RED (2019-10, OCR remedy queued). Evidence and laws of record:
+
+- **Per-line render adjudication** (`RENDER_ADJUDICATED` in the rulegen;
+  explicit / byte-map / suppress forms, sha1-guarded per the F52 rules diff):
+  the 2024+ SymbolMT subsets are re-encoded per document — the same cid
+  carries different truths per slice (0x1F = '−' 2025-10, '°' 2024-10,
+  '×' 2026-06 p5, '=' 2026-06 p8, 'Δ' 01A formula sheet) and within one slice
+  per line (2024-06 Q6: '−' B / '+' C / '−' D — the render is the only
+  separator). 18 renders of record committed under
+  `ial-physics-19/evidence/wave-e/`; the 2026-01:01A density fractions carry
+  VECTOR-DRAWN digits (invisible to pdftotext AND pdfplumber) transcribed
+  eyes-on from the 300dpi render, disclosed per rule.
+- **The 01A Answer-Book apparatus law**: every question's footer prints twice
+  (question page + the answer-recording apparatus — the Section A checkbox
+  grid and the Section B write-in blocks); the first occurrence is the
+  question of record, the apparatus blocks blank out of the assembly layer;
+  render of record `2025-10-01A_p19_answer-grid.png`. Before the law the 01A
+  census doubled (38 questions, Σ 160/80).
+- **The 01A part-marker law**: the question pages repeat the question number
+  in every part marker ('13 (a) (i)' for '(a)(i)'; the QoWC shape '*16 (b)')
+  — normalized for the part parser (22-23 lines per slice).
+- **The WPH11 MCQ law**: an MCQ part prints exactly A–D; partial label runs
+  are the table-rows class (2026-06 16(b): the three-row beam table) and
+  demote to structured with an edits[] disclosure.
+- **The manifest fallback law**: schema-v1 manifests without
+  series.normalized fall back to series.type (the specimen slice), disclosed
+  in G0; the output dir resolves via `dir_series_override` (`specimen/`); the
+  slice's missing MS text staging was prepared (pdftotext -layout from its
+  pinned ms.pdf — the law of the other 26 slices).
+- Repair table of record: 765 rules (413 WPH11 across 27 staged files + 352
+  maths-B legacy, byte-unchanged), sha256 `55c4a852…`. Converter v0.36.0.
+- Reproducibility: the 15 Wave-D-landed slices re-run byte-stable under
+  v0.36.0 (238 files identical + 30 timestamp-only + 0 drift) modulo the
+  F-IAL-2 corrections; the 12 queue slices re-run GREEN with NC 9/9.
+- Artifacts: `LANE-STATUS.md` (Wave E verdict + open work), the Wave-E batch
+  driver `scripts/official_examq_wph11_wave_e_batch.py`, the evidence dir,
+  per-slice validation reports (queue slices), converter CHANGELOG v0.36.0.
+- Author does not self-merge: the lane sits on task branch
+  `t-oeq-ial-physics-1/wave-e` for operator review; PR materials in the wave
+  dossier (`download/ial-physics-lane/wave-e/`).
+

@@ -834,5 +834,5 @@ Explain why there will be a maximum speed at which the car can travel.
 > (When) frictional forces are equal to the (driving) force of engine/car (1)
 > There is no resultant/net/unbalanced force and no acceleration (1) (3)
 
-- **(4)** As velocity increases the air resistance increases (1)
+- **(3)** As velocity increases the air resistance increases (1)
 

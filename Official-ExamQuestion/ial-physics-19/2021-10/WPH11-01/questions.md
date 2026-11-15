@@ -961,5 +961,5 @@ To prevent the parasol from toppling, a rope is attached to the parasol at 1.50 
 > Vertical component of T = 43.2 N × cos 44° = 31.1 N
 > Total downward force = 110 N + 31.1 N = 141.1 N
 
-- **(6)** Horizontal component = T × sin 44°
+- **(5)** Horizontal component = T × sin 44°
 

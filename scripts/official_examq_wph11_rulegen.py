@@ -140,6 +140,192 @@ CONTEXT_GLYPHS = [
 RADICAL_ROW_RE = re.compile(r"^(\s*[A-D]\s+)(\d{1,4}) ?g( \x1f (\d{1,4}) ?g)?\s*$")
 
 
+# --- Wave E (RUN-005): per-line render-adjudicated repairs -------------------
+# The SymbolMT subsets are RE-ENCODED per document: the same raw cid carries
+# different printed truths in different slices (0x1F = '−' in 2025-10 YBODUM,
+# '°' in 2024-10 VGEQIS, '×' in 2026-06 HQQKGA, '=' in 2026-06 ZZPOYQ-p8,
+# '+' in 2026-06 JTPWIW, 'Δ' on the 01A formula sheet) — and within ONE slice
+# the same cid can carry two truths on different lines (2024-06 Q6: 0x1F is
+# '−' in option B's '(q − p) × R', '+' in option C's '(q + p) × R' and '−'
+# again in option D). The -29 ARITH law (cid+0x1D) was evidenced ONLY for the
+# TimesNewRomanPSMT subsets of the 2019 pilot; applying it to the SymbolMT
+# subsets produced the wrong decodes of record (label 'A' → ';', radicals →
+# '9', '+' → '8', '∝' → '‘'). Wave E replaces those with per-line, eyes-on
+# repairs (F48: 150/300dpi renders of record live in
+# Official-ExamQuestion/ial-physics-19/evidence/wave-e/). Every entry is
+# guarded by the staged line's sha1_12 at generation time; a drifted staged
+# layer aborts the slice (fail-closed). Lines whose repaired text equals the
+# raw line SUPPRESS the alignment's wrong recoveries by emitting no rule.
+#
+# Transcription disclosure: the 2026-01:01A density fractions carry their
+# digits as VECTOR-DRAWN objects in the archive PDF — invisible to pdftotext
+# AND pdfplumber; those digits are transcribed eyes-on from the 150/300dpi
+# renders of record and flagged as such in the evidence strings.
+RENDER_ADJUDICATED = {
+    # 2024-01 Q8 (cube side length): options are stacked fractions with big
+    # parens + superscript 3 — (ρg/W)³, ∛(ρg/W), (W/ρg)³, ∛(W/ρg). The staged
+    # layer spread the structure over whitespace lines; the ARITH decodes and
+    # ';' recoveries of record were wrong.
+    "official-WPH11-01-2024-01-qp.txt": {
+        275: {"byte_map": {"\x1f": "("}, "evidence": "2024-01 p5 render: option A numerator '(ρg' — the 0x1F glyph is the big opening paren"},
+        277: {"suppress": True, "evidence": "2024-01 p5 render: option label row 'A' — the ';' recovery is an artifact paren piece, suppressed"},
+        280: {"byte_map": {"\x1b": "", "\x1a": ")"}, "evidence": "2024-01 p5 render: option A denominator row 'W)' — 0x1B prints nothing (bar remnant), 0x1A is the closing paren"},
+        287: {"byte_map": {"\x1f": "("}, "evidence": "2024-01 p5 render: option C numerator '(W' — 0x1F is the big opening paren"},
+        289: {"suppress": True, "evidence": "2024-01 p5 render: option label row 'C' — ';' recovery suppressed"},
+        292: {"byte_map": {"\x1b": "", "\x1a": ")"}, "evidence": "2024-01 p5 render: option C denominator row 'ρg)' — 0x1B prints nothing, 0x1A is the closing paren"},
+    },
+    # 2024-06 Q6 (work done): stacked fractions (p×R)/2, ((q−p)×R)/2,
+    # ((q+p)×R)/2, (q−p)×R. THE SAME 0x1F is '−' (B), '+' (C) and '−' (D) —
+    # only the render separates them; the context classes cannot.
+    "official-WPH11-01-2024-06-qp.txt": {
+        208: {"repaired": "(p × R)", "evidence": "2024-06 p4 render: option A numerator '(p × R)' (parens drawn, dropped by pdftotext)"},
+        212: {"repaired": "(q − p)", "evidence": "2024-06 p4 render: option B numerator '(q − p)' — 0x1F is minus here"},
+        214: {"repaired": " × R", "evidence": "2024-06 p4 render: B numerator continues '× R' — the dropped operator is '×'"},
+        218: {"repaired": "(q + p)", "evidence": "2024-06 p4 render: option C numerator '(q + p) × R' — THE SAME 0x1F IS PLUS on this line"},
+        220: {"repaired": " × R", "evidence": "2024-06 p4 render: C numerator continues '× R'"},
+        225: {"repaired": "(q − p)", "evidence": "2024-06 p4 render: option D numerator '(q − p) × R' — 0x1F is minus again"},
+        227: {"repaired": " × R", "evidence": "2024-06 p4 render: D numerator continues '× R'"},
+        1029: {"byte_map": {"\x1f": "°"}, "evidence": "degree-sign class (2024-06 p18 '55°' render); projectile-diagram angle cell"},
+        1104: {"byte_map": {"\x1f": "°"}, "evidence": "degree-sign class (2024-06 p18 '55°' render); second '55°' angle cell"},
+        1410: {"byte_map": {"\x1f": "°"}, "evidence": "degree-sign class (2024-06 p24 '144°' render); cable-force angle cell"},
+    },
+    # 2024-10: the \x07 bytes are the printed answer-boxes of the option rows
+    # (the checkbox prints before each option label); 'forwards 31°'/'27°' are
+    # the ship-diagram bearing labels (2024-10 p6 render).
+    "official-WPH11-01-2024-10-qp.txt": {
+        187: {"repaired": "             A", "evidence": "2024-10 p4 render: label row 'A'; the trailing 'T' of 'The' belongs to the option text row"},
+        188: {"repaired": "               The component of the weight parallel to the slope is equal to the sum of the", "evidence": "2024-10 p4 render: option A text 'The component…'; the 0x07 byte is the printed answer-box (no character)"},
+        191: {"repaired": "             B The component of the weight parallel to the slope is greater than the sum of the", "evidence": "2024-10 p4 render: the 0x07 byte is the printed answer-box (no character)"},
+        194: {"repaired": "             C The component of the weight perpendicular to the slope is equal to the sum of", "evidence": "2024-10 p4 render: the 0x07 byte is the printed answer-box (no character)"},
+        197: {"repaired": "             D The component of the weight perpendicular to the slope is greater than the sum", "evidence": "2024-10 p4 render: the 0x07 byte is the printed answer-box (no character)"},
+        298: {"repaired": "forwards           31°", "evidence": "2024-10 p6 render: ship-diagram labels 'forwards 31°' — 0x1F is the degree sign in this subset"},
+        300: {"repaired": "27°", "evidence": "2024-10 p6 render: bearing label '27°'"},
+    },
+    # 2025-01: trailing-numeral degree labels on diagram/graph cells.
+    "official-WPH11-01-2025-01-qp.txt": {
+        421: {"repaired": "14°", "evidence": "degree-sign class (2024-10 p6 '31°/27°', 2024-06 p18 '55°' renders); diagram-angle context"},
+        660: {"repaired": "55°", "evidence": "degree-sign class (2024-06 p18 '55°' render); diagram-angle context"},
+        1011: {"repaired": "25°", "evidence": "degree-sign class (2024-06 p24 '144°' render); diagram-angle context"},
+        1130: {"repaired": "22°", "evidence": "degree-sign class (2024-10 p6 '31°/27°' renders); diagram-angle context"},
+    },
+    # 2025-06: the helicopter resultant options (difference class ✓) plus the
+    # '9'-recovery damage; the rail-moment diagram labels are degrees.
+    "official-WPH11-01-2025-06-qp.txt": {
+        258: {"repaired": "15 000 − 14 500 ", "evidence": "2025-06 render class (difference '15 000 − 14 500' J); the '99' head was an artifact recovery"},
+        260: {"repaired": " 200", "evidence": "the '9200' head was an artifact recovery; the staged row is the extraction of record"},
+        261: {"repaired": "                     2         2           2", "evidence": "the trailing ';' was an artifact recovery; superscript-2 row stays as extracted"},
+        269: {"repaired": " 200", "evidence": "the '290' swap was an artifact recovery"},
+        1217: {"repaired": "18° 160 N", "evidence": "2025-06 p25 rail-moment diagram: force 160 N at 18° — 0x1F is the degree sign here"},
+        1223: {"repaired": "42°", "evidence": "2025-06 p25 rail-moment diagram: handle angle 42°"},
+        1039: {"byte_map": {"\x1f": "°"}, "evidence": "degree-sign class (2024-06 p18/p24 renders); graph-axis angle cell"},
+    },
+    # 2025-10 Q4 (Atwood machine): A ((0.5 − 0.4) × 9.81)/0.5, B /(0.5 + 0.4),
+    # C (0.5 × 9.81)/(0.5 − 0.4), D /(0.5 + 0.4) — render-decisive for '−',
+    # '+' (0x1B) and the paren recoveries.
+    "official-WPH11-01-2025-10-qp.txt": {
+        187: {"repaired": "             A", "evidence": "2025-10 p4 render: label 'A'; the ';' recovery was an artifact paren piece"},
+        189: {"repaired": " (0.5 − 0.4)", "evidence": "2025-10 p4 render: A numerator '(0.5 − 0.4)' — 0x1F is minus; parens drawn, dropped by pdftotext"},
+        191: {"repaired": " × 9.81", "evidence": "2025-10 p4 render: A numerator continues '× 9.81' — the dropped operator is '×'"},
+        195: {"repaired": "             B", "evidence": "2025-10 p4 render: label 'B'; ';' recovery suppressed"},
+        197: {"repaired": " (0.5 − 0.4)", "evidence": "2025-10 p4 render: B numerator '(0.5 − 0.4)'"},
+        199: {"repaired": " × 9.81", "evidence": "2025-10 p4 render: B numerator continues '× 9.81'"},
+        200: {"repaired": "                      (0.5 + 0.4)", "evidence": "2025-10 p4 render: B denominator '(0.5 + 0.4)' — 0x1B IS PLUS in this subset"},
+        204: {"repaired": " (0.5 −", "evidence": "2025-10 p4 render: C denominator '(0.5 − 0.4)' spans two staged rows"},
+        205: {"repaired": " 0.4)", "evidence": "2025-10 p4 render: C denominator closes after '0.4'"},
+        209: {"repaired": " (0.5 +", "evidence": "2025-10 p4 render: D denominator '(0.5 + 0.4)' spans two staged rows"},
+        210: {"repaired": " 0.4)", "evidence": "2025-10 p4 render: D denominator closes after '0.4'"},
+        382: {"repaired": "120°", "evidence": "degree-sign class; boat-force diagram angle (2024-10 p6 render class)"},
+    },
+    # 2026-01: 's ∝ t' proportionality options (µ → ∝, None-slice render
+    # class), energy-option differences ✓ (kept), degree labels, '3' restores.
+    "official-WPH11-01-2026-01-qp.txt": {
+        79: {"repaired": "             A s ∝ t –1", "evidence": "proportionality class (None p3 render 'W ∝ v'): µ is ∝ in the SymbolMT subsets; '‘' was the pilot's quote-pair truth"},
+        81: {"repaired": "             B s ∝       t", "evidence": "proportionality class (None p3 render)"},
+        82: {"repaired": "             C s∝t", "evidence": "proportionality class (None p3 render)"},
+        84: {"repaired": "             D s ∝ t2", "evidence": "proportionality class (None p3 render)"},
+        300: {"repaired": "3", "evidence": "the ';3' head was an artifact recovery; exponent row stays as extracted"},
+        305: {"repaired": "3", "evidence": "artifact recovery suppressed"},
+        310: {"repaired": "3", "evidence": "artifact recovery suppressed"},
+        616: {"repaired": "55°", "evidence": "degree-sign class; graph/diagram angle (2024-06 p18 render class)"},
+        981: {"repaired": "22°", "evidence": "degree-sign class; track diagram angle (2024-10 p6 render class)"},
+    },
+    # 2026-06: the rocket-velocity options B/C/D ((t1 × amax/2) + …), the
+    # helicopter resultant options ((C − A)² + (D − B)² family), the wire
+    # diameter options 'd = √(…)'. \x1A is the enclosing-paren close on the
+    # denominator rows, \x18 '+', \x17 '−', \x1B '−' between (t2 … t1), 0x1F
+    # '×' (p5), '−' (p7), '=' (p8).
+    "official-WPH11-01-2026-06-qp.txt": {
+        207: {"repaired": "      amax ", "evidence": "2026-06 p5 render: B fraction numerator 'a_max'; the trailing 0x1B prints nothing (enclosing-paren piece)"},
+        209: {"repaired": " t1 ×      + (t2 × amax )", "evidence": "2026-06 p5 render: B = '(t1 × amax/2) + (t2 × amax)' — 0x1F is '×', 0x18 is '+', 0x19 prints nothing (bar piece)"},
+        211: {"repaired": "       2 )", "evidence": "2026-06 p5 render: B denominator row '2)' — 0x1A is the enclosing-paren close"},
+        214: {"repaired": "     a ", "evidence": "2026-06 p5 render: C fraction numerator 'a' (the 'max' subscript extracts onto the main row)"},
+        216: {"repaired": " t1 × max + (t2 − t1 ) × amax", "evidence": "2026-06 p5 render: C = '(t1 × amax/2) + (t2 − t1) × amax' — 0x17 is '−'"},
+        218: {"repaired": "      2 )", "evidence": "2026-06 p5 render: C denominator row '2)'"},
+        222: {"repaired": " (t1 × amax )", "evidence": "2026-06 p5 render: D = '(t1 × amax) + (t2 − t1) × amax/2' — parens drawn, dropped by pdftotext"},
+        224: {"repaired": " + (t2 − t1 ) ×", "evidence": "2026-06 p5 render: D second term '+ (t2 − t1) ×' — 0x1B is '−' here"},
+        251: {"repaired": "35°", "evidence": "degree-sign class; rail/bridge diagram angle next to '1.8 m' label"},
+        294: {"repaired": "A     (C − A) 2 ", "evidence": "2026-06 p7 render: A '√((C − A)² + (D − B)²)' — 0x1F is '−'; the radical is drawn over the stacked group"},
+        295: {"repaired": " + ( D − B ) 2", "evidence": "2026-06 p7 render: the dropped '+' joins the two squared groups"},
+        298: {"repaired": "B   (C − A) 2 ", "evidence": "2026-06 p7 render: B '(C − A)² + (D − B)²'"},
+        299: {"repaired": " + ( D − B ) 2", "evidence": "2026-06 p7 render: dropped '+' restored"},
+        302: {"repaired": "C     C 2 − A2 ", "evidence": "2026-06 p7 render: C '√(C² − A² + D² − B²)'"},
+        303: {"repaired": " + D 2 − B 2", "evidence": "2026-06 p7 render: dropped '+' restored"},
+        305: {"repaired": "D C 2 − A2 ", "evidence": "2026-06 p7 render: D 'C² − A² + D² − B²'"},
+        306: {"repaired": " + D 2 − B 2", "evidence": "2026-06 p7 render: dropped '+' restored"},
+        331: {"repaired": "A d =", "evidence": "2026-06 p8 render: A 'd = √(4m/(πlρ))' — 0x1F is '=' in this subset; the radical is drawn over the stacked fraction"},
+        335: {"repaired": "B d =", "evidence": "2026-06 p8 render: B 'd = √(m/(πlρ))'"},
+        339: {"repaired": "C d =", "evidence": "2026-06 p8 render: C 'd = √(2m/(πlρ))'"},
+        343: {"repaired": "D d =", "evidence": "2026-06 p8 render: D 'd = √(m/(4πlρ))'"},
+        964: {"repaired": "42.0°", "evidence": "degree-sign class; 'Not to scale' diagram angle"},
+    },
+    # None (specimen): µ is ∝ in the option font ('W ∝ v', 'W ∝ v²',
+    # 'W ∝ 1/v', 'W ∝ 1/v²'); the '‘' quote insertions on the preamble rows
+    # were the printed answer-box glyph — suppressed (the preamble serves no
+    # content and every landed slice drops the box glyph there too).
+    "official-WPH11-01-None-qp.txt": {
+        119: {"repaired": "                                       A W∝v", "evidence": "None p3 render: option A 'W ∝ v' — µ is ∝ in this subset"},
+        120: {"repaired": "                                       B W ∝ v2", "evidence": "None p3 render: option B 'W ∝ v²'"},
+        123: {"repaired": "                                       C W∝", "evidence": "None p3 render: option C 'W ∝ 1/v' (the 1/v fraction extracts on the following rows)"},
+        126: {"repaired": "                                       D W∝", "evidence": "None p3 render: option D 'W ∝ 1/v²'"},
+        71: {"suppress": True, "evidence": "None p2/p3: the recovered '‘' is the printed answer-box glyph on the instruction banner — suppressed"},
+        74: {"suppress": True, "evidence": "answer-box glyph on the preamble — suppressed"},
+        76: {"suppress": True, "evidence": "answer-box glyph on the preamble — suppressed"},
+        78: {"suppress": True, "evidence": "answer-box glyph on the preamble — suppressed"},
+    },
+    # 2025-10:01A: trailing-numeral degree labels.
+    "official-WPH11-01A-2025-10-qp.txt": {
+        296: {"repaired": "30°", "evidence": "degree-sign class (2024-10 p6 render class); diagram-angle context"},
+        497: {"repaired": "30°", "evidence": "degree-sign class; diagram-angle context"},
+    },
+    # 2026-01:01A Q5 (density): A (9.81 × 1.32 × 10⁻³)/35.0, B (1.32 × 10⁻³)/
+    # (35.0 × 9.81), C 35.0/(9.81 × 1.32 × 10⁻³), D (35.0 × 9.81)/(1.32 × 10⁻³).
+    # The C/D denominator digits are VECTOR-DRAWN in the archive PDF (invisible
+    # to pdftotext AND pdfplumber) — transcribed eyes-on from the 150/300dpi
+    # renders of record; the dropped exponent '−' is stream-evidenced
+    # (y=127 '10(cid:30)3').
+    "official-WPH11-01A-2026-01-qp.txt": {
+        129: {"repaired": "             9.81 × 1.32 × 10−", "evidence": "2026-01:01A p4 render: A numerator '9.81 × 1.32 × 10⁻³' — 0x1F is '×'; the exponent '−' is stream-evidenced"},
+        130: {"repaired": "3", "evidence": "artifact recovery suppressed; exponent row stays as extracted"},
+        134: {"repaired": "             1.32 × 10−", "evidence": "2026-01:01A p4 render: B numerator '1.32 × 10⁻³'"},
+        135: {"repaired": "3", "evidence": "artifact recovery suppressed"},
+        144: {"repaired": " × 1.32 × 10−", "evidence": "2026-01:01A p4 300dpi render: C denominator '9.81 × 1.32 × 10⁻³' — the digits are VECTOR-DRAWN (invisible to both extractors), transcribed eyes-on; 0x1F is '×', 0x1B prints nothing"},
+        145: {"repaired": "3", "evidence": "2026-01:01A p4 300dpi render: the exponent '3' of C's denominator — the staged bytes (0x1A/0x19) are invisible artifacts"},
+        148: {"repaired": "35.0 × 9.81", "evidence": "2026-01:01A p4 render: D numerator '35.0 × 9.81'; the '9' head was an artifact recovery"},
+        141: {"byte_map": {"\x1f": "×"}, "evidence": "2026-01:01A p4 render + pdf stream y=240 '9.81(cid:31)…': C denominator starts '9.81 ×' — 0x1F is '×' in this subset"},
+        153: {"repaired": "1.32 × 10−", "evidence": "2026-01:01A p4 300dpi render: D denominator '1.32 × 10⁻³' — digits vector-drawn, transcribed eyes-on"},
+        154: {"repaired": "3", "evidence": "2026-01:01A p4 300dpi render: the exponent '3' of D's denominator"},
+        157: {"repaired": "                                       (Total for Question 5 = 1 mark)", "evidence": "artifact recovery suppressed"},
+        643: {"repaired": "25°", "evidence": "degree-sign class; diagram-angle context"},
+    },
+    # 2026-06:01A: degree labels + the formula-sheet strain law (Δx/x — the
+    # existing rule is CORRECT and stays).
+    "official-WPH11-01A-2026-06-qp.txt": {
+        253: {"repaired": "25°                25°", "evidence": "2026-06:01A two-wire tension diagram: both wire angles are 25°"},
+        472: {"repaired": "35°                                path of water", "evidence": "2026-06:01A hosepipe diagram: jet angle 35° beside the 'path of water' label"},
+    },
+}
+
+
 def _radical_line_repair(line: str):
     m = RADICAL_ROW_RE.match(line)
     if not m:
@@ -426,6 +612,30 @@ def generate_for_slice(txt_path: Path, pdf_path: Path):
         print("DEBUG decisions:", len(decision), "recoveries:", len(recoveries),
               "sample keys:", sorted(decision)[:5], "gidx_end:", gidx)
 
+    # Wave E (RUN-005): apply the per-line render adjudications. Explicit
+    # repairs replace the line; 'suppress' reverts any generator change on the
+    # line (the wrong recoveries of record); 'byte_map' decodes the named
+    # bytes in place. The rules diff below guards every changed line with its
+    # sha1_12 per the F52 law, so a drifted staged layer fails closed at apply
+    # time exactly like any other rule.
+    adj = RENDER_ADJUDICATED.get(txt_path.name) or {}
+    adj_report = {"applied": 0, "suppressed": 0, "bytemap": 0}
+    adj_evidence = {}
+    for ln_no, spec in sorted(adj.items()):
+        if not (1 <= ln_no <= len(slines)):
+            return None, {"error": f"render-adjudicated line out of range: {txt_path.name} L{ln_no}"}
+        adj_evidence[ln_no] = spec.get("evidence", "")
+        if spec.get("suppress"):
+            new_lines[ln_no - 1] = slines[ln_no - 1]
+            adj_report["suppressed"] += 1
+        elif spec.get("byte_map"):
+            new_lines[ln_no - 1] = "".join(spec["byte_map"].get(ch, ch)
+                                           for ch in slines[ln_no - 1])
+            adj_report["bytemap"] += 1
+        else:
+            new_lines[ln_no - 1] = spec["repaired"]
+            adj_report["applied"] += 1
+
     # suspect-line census: lines touched by a recovery insertion or with a
     # bracket imbalance after repair carry eyes-on-adjudication flags (F48:
     # the render decides; the generator proposes). Fraction-layout option rows
@@ -456,6 +666,17 @@ def generate_for_slice(txt_path: Path, pdf_path: Path):
                 })
     for i, (old, new) in enumerate(zip(slines, new_lines)):
         if old != new:
+            ln = i + 1
+            if ln in adj_evidence:
+                rules.append({
+                    "sha1_12": hashlib.sha1(old.encode("utf-8")).hexdigest()[:12],
+                    "raw": old,
+                    "repaired": new,
+                    "line": ln,
+                    "suspect": True,
+                    "flag": "render-adjudicated (Wave E RUN-005): " + adj_evidence[ln],
+                })
+                continue
             bal = (new.count("(") - new.count(")")) - (old.count("(") - old.count(")"))
             rules.append({
                 "sha1_12": hashlib.sha1(old.encode("utf-8")).hexdigest()[:12],
@@ -472,6 +693,7 @@ def generate_for_slice(txt_path: Path, pdf_path: Path):
         "align_ratio": round(stats["ratio_sum"] / max(len(spages), 1), 4),
         "cid_fonts": dict(cid_fonts),
         "stats": dict(stats),
+        "render_adjudicated": adj_report,
         "rules": len(rules),
     }
     return rules, report

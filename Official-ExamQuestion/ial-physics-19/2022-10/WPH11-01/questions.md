@@ -884,5 +884,5 @@ At the top of the slope, the road becomes horizontal. The cyclist continues to p
 > No backward force due to gravity so resultant force acts (1)
 > Speed increases [MP2 dependent on MP1] (1)
 
-- **(3)** No work done against (force of) gravity
+- **(2)** No work done against (force of) gravity
 

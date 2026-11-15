@@ -1,5 +1,46 @@
 # CHANGELOG — official_examq_extract.py (ADR-037 converter)
 
+## converter v0.36.0 — 2026-11-15 · the IAL Physics lane Wave E (T-OEQ-IAL-PHYSICS-1, RUN-005, F-IAL-1/F-IAL-2)
+
+- **The render-adjudication queue cleared**: all 12 Wave-D fail-closed slices
+  convert GREEN (G0–G7 + NC 9/9 + G3 keyed) — the tranche stands at 26/27
+  GREEN, 1 honest RED (2019-10 OCR remedy queued). The repair-rule generator
+  gains the per-line render-adjudication law (`RENDER_ADJUDICATED`, explicit /
+  byte-map / suppress forms, sha1-guarded per the F52 rules diff): the 2024+
+  SymbolMT subsets are re-encoded per document, so cid truths are adjudicated
+  per line against 150/300dpi renders of record
+  (`Official-ExamQuestion/ial-physics-19/evidence/wave-e/`) — the same 0x1F is
+  '−' in 2025-10, '°' in 2024-10, '×' in 2026-06 p5, '=' in 2026-06 p8, 'Δ' on
+  the 01A formula sheet, and within 2024-06 Q6 it is '−' (option B), '+' (option
+  C) and '−' (option D) on three lines the context classes cannot separate.
+- **Wave-E structural laws (converter)**: the 01A Answer-Book apparatus law
+  (the footer census dedupes to the first occurrence per question number; the
+  apparatus blocks — the answer grid + write-in pages — blank out of the
+  assembly layer; disclosed as `answer_book_apparatus`); the 01A part-marker
+  law (repeated-number markers '13 (a) (i)' and the QoWC shape '*16 (b)'
+  normalized for the part parser; disclosed as `answer_book_part_markers`);
+  the WPH11 MCQ law (an MCQ part prints exactly A–D — partial label runs are
+  the table-rows class and demote to structured with an edits[] disclosure —
+  2026-06 16(b)); the manifest fallback law (schema-v1 manifests without
+  series.normalized fall back to series.type, disclosed in G0; output dir
+  resolves through `dir_series_override` — the specimen slice lands at
+  `specimen/`).
+- **F-IAL-2 (defect finding, corrected)**: the N-family control selectors
+  carried a free variable (`next(p for q … for pp … if <pred on pp>)` yields
+  the enclosing-scope `p` — the G7 census loop's last part — instead of the
+  predicate-matched part). The N8 control therefore mutated the SERVED topic
+  (not its deep copy): every Wave-D-committed slice shipped with the last
+  part's mark_points bumped by +1 (15 slices × 1 part) while G7 had already
+  evaluated. All five selectors (N4/N6/N7/N8/N9) now yield the matched part;
+  a **post-control corpus integrity re-check** re-evaluates the sum law after
+  the controls and aborts before the dump (fail-closed). The landed layer was
+  re-derived: the 15 corrupted mark_points are corrected to the true values
+  (e.g. 2023-01 18(b) 4→3), disclosed per slice in the Wave-E receipts.
+- Repair table of record: 765 rules (413 WPH11 across 27 staged files + 352
+  maths-B legacy), sha256 `55c4a852…`; the maths-B rules byte-unchanged.
+- Version-constant note: the Wave-D release declared v0.35.0 while the
+  constant stayed 0.34.0 — bumped to 0.36.0 here (label-only defect).
+
 ## converter v0.35.0 — 2026-11-14 · the IAL Physics lane (T-OEQ-IAL-PHYSICS-1, Wave D, F-IAL-1)
 
 - The WPH11 lane lands as SPECS["wph11"] (lane ial-physics-19, 2018 spec Unit 1
