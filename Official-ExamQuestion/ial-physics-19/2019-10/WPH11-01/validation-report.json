@@ -1,6 +1,6 @@
 {
  "schema": "syllabai.official-paper-questions.validation/0.2",
- "generated_utc": "2026-11-15T06:15:30Z",
+ "generated_utc": "2026-11-15T20:33:15Z",
  "series": "2019-10",
  "paper": "01",
  "gates": [
@@ -16,36 +16,26 @@
   },
   {
    "gate": "G1-structure",
-   "status": "FAIL",
-   "summary": "17 questions; Σ question totals=80/80; parts-sum == printed total for all questions: False",
+   "status": "PASS",
+   "summary": "17 questions; Σ question totals=80/80; parts-sum == printed total for all questions: True",
    "details": {
-    "mismatches": [
-     {
-      "question": 13,
-      "parts_sum": 5,
-      "printed": 11
-     }
-    ],
-    "unattributed": [
-     {
-      "question": 13,
-      "parts_sum": 5,
-      "printed": 11
-     }
-    ],
+    "mismatches": [],
+    "unattributed": [],
     "inferred_totals": {},
     "footer_gaps": [],
-    "image_only_pages": [
+    "image_only_pages": [],
+    "count_expected": null,
+    "blank_pages": [
      8,
+     17,
      27
-    ],
-    "count_expected": null
+    ]
    }
   },
   {
    "gate": "G2-D-disclosure",
    "status": "PASS",
-   "summary": "provenance matches reality for all 31 parts (0 disclosed, 31 extracted at ≥0.95 5-gram): True",
+   "summary": "provenance matches reality for all 32 parts (0 disclosed, 32 extracted at ≥0.95 5-gram): True",
    "details": {
     "violations": [],
     "min_ratio": 1.0
@@ -63,10 +53,10 @@
   {
    "gate": "G4-figure-resolution",
    "status": "PASS",
-   "summary": "9 asset records cover every table/diagram/grid/apparatus mention: 5 cropped to assets/*.png (150 dpi), 2 remain crop-required; 21 parts without page anchor; 0 drawing-linearization gaps (census, F96)",
+   "summary": "9 asset records cover every table/diagram/grid/apparatus mention: 5 cropped to assets/*.png (150 dpi), 2 remain crop-required; 22 parts without page anchor; 0 drawing-linearization gaps (census, F96)",
    "details": {
     "dangling": [],
-    "pages_unanchored": 21,
+    "pages_unanchored": 22,
     "crop_stats": {
      "crops": 5,
      "pending": 2,
@@ -78,9 +68,10 @@
   {
    "gate": "G5-answer-linkage",
    "status": "PASS",
-   "summary": "MS linkage 28/31 (90%)",
+   "summary": "MS linkage 28/32 (88%)",
    "details": {
     "unmatched": [
+     "13(b)",
      "14(a)(i)",
      "15(b)(i)",
      "17(a)(iii)"
@@ -90,7 +81,7 @@
   {
    "gate": "G6-registry-codes",
    "status": "PASS",
-   "summary": "all emitted codes ∈ spec_point_resolution registry (0 codes) or documented gaps→review; 31 parts pending-llm tagging; 0 parts no-spec-point (terminal, documented per part)",
+   "summary": "all emitted codes ∈ spec_point_resolution registry (0 codes) or documented gaps→review; 32 parts pending-llm tagging; 0 parts no-spec-point (terminal, documented per part)",
    "details": {
     "violations": [],
     "allowed_gaps": []
@@ -99,7 +90,7 @@
   {
    "gate": "G7-solution-contract",
    "status": "PASS",
-   "summary": "solution contract: solution_status explicit on 31/31 parts; authored_verified 0 with valid provenance 0/0; MS masquerade 0 (0 lawful); official_mark_scheme evidence present on 28/28 linked parts; mark_points sum == part marks everywhere: True; MS marks-column digit read for 7 parts, agrees with QP marks on 1; authored teaching coverage 0/28 linked parts (28 missing disclosed per part); 0 mark-point answer gaps (census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
+   "summary": "solution contract: solution_status explicit on 32/32 parts; authored_verified 0 with valid provenance 0/0; MS masquerade 0 (0 lawful); official_mark_scheme evidence present on 28/28 linked parts; mark_points sum == part marks everywhere: True; MS marks-column digit read for 7 parts, agrees with QP marks on 1; authored teaching coverage 0/28 linked parts (28 missing disclosed per part); 0 mark-point answer gaps (census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
    "details": {
     "missing_solution_status": [],
     "bad_solution_status": [],
@@ -209,6 +200,10 @@
   {
    "part": "12(a)",
    "reason": "figure crop required (graph, page None)"
+  },
+  {
+   "part": "13(b)",
+   "reason": "answer not auto-linked to MS"
   },
   {
    "part": "14(a)(i)",
@@ -340,7 +335,7 @@
   "qp": {
    "applied": 168,
    "fffc_stripped": 0,
-   "table_sha256": "80e74f2e187eea1f6976fae4421c3dc3d5793451c75e0347366a6bf3651cf859",
+   "table_sha256": "a32d2a4a92e2a4a13def8c96fe40b5896eda25e7da497399610fd2af2818ddde",
    "rules": [
     {
      "line": 70,
@@ -1019,23 +1014,16 @@
   "ms": {
    "applied": 0,
    "fffc_stripped": 0,
-   "table_sha256": "80e74f2e187eea1f6976fae4421c3dc3d5793451c75e0347366a6bf3651cf859",
+   "table_sha256": "a32d2a4a92e2a4a13def8c96fe40b5896eda25e7da497399610fd2af2818ddde",
    "rules": []
   }
- },
- "source_defects": {
-  "image_only_pages": [
-   8,
-   27
-  ],
-  "affected_questions": []
  },
  "mcq_keys_applied": [],
  "ms_link_overrides_applied": [],
  "spec_tagging": {
   "tagged": 0,
-  "parts": 31,
-  "pending_llm": 31,
+  "parts": 32,
+  "pending_llm": 32,
   "no_spec_point": 0
  }
 }

@@ -369,7 +369,7 @@ The photograph shows an area of land where golfers can practise their golf shots
 
 ### 13(a) [5]
 
-A ball is given an initial velocity of 33 m s−1 at an angle of 28° to the horizontal. When hit from the lower level, this ball travels a horizontal distance of 92 m before landing. Use of the higher level increases the horizontal distance travelled before landing by 10 m. Deduce whether an upper level at a height of 4.5 m would be sufficient to produce this increase. You should ignore air resistance. *( b ) Your answer to part (a ) did not consider the effect of air resistance. The trajectories of the motion of the golf ball with air resistance and without air resistance are shown. Trajectory without air resistance Trajectory with air resistance Explain the differences between the two paths. (6)
+A ball is given an initial velocity of 33 m s−1 at an angle of 28° to the horizontal. When hit from the lower level, this ball travels a horizontal distance of 92 m before landing. Use of the higher level increases the horizontal distance travelled before landing by 10 m. Deduce whether an upper level at a height of 4.5 m would be sufficient to produce this increase. You should ignore air resistance.
 
 
 *Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
@@ -459,6 +459,13 @@ A ball is given an initial velocity of 33 m s−1 at an angle of 28° to the hor
 > Or opposing/balancing the moment caused by the wind (1) (2)
 
 - **(5)** Method 1 – Calculate the vertical displacement at 102 m.
+
+### 13(b) [6]
+
+Your answer to part (a ) did not consider the effect of air resistance. The trajectories of the motion of the golf ball with air resistance and without air resistance are shown. Trajectory without air resistance Trajectory with air resistance Explain the differences between the two paths.
+
+
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
 
 
 ## Question 14 (11 marks)

@@ -58,7 +58,7 @@ SCHEMA = "syllabai.official-paper-questions/0.3"
 # official_mark_scheme.text_md (evidence of record, never deleted);
 # solution_status is the explicit authorship/serving state. Additive and
 # backward-compatible; the laws live in Official-ExamQuestion/SOLUTION-CONTRACT.md.
-CONVERTER_VERSION = "0.36.0"  # see Official-ExamQuestion/CHANGELOG.md + LEDGER.md
+CONVERTER_VERSION = "0.37.0"  # see Official-ExamQuestion/CHANGELOG.md + LEDGER.md
 # v0.21.0 (F85, the QP-side wave): two 4PH1-gated QP parser fixes — (1) the
 # repeat-first-label print-defect completion in parse_mcq_block, (2) the
 # marks-law structural disqualification in finalize_part. Chemistry/4MB1
@@ -1039,7 +1039,7 @@ def clean_lines(raw: str, keep_bare_numerals: bool = False):
 # module constant below is kept only as the chemistry-of-record reference.
 FOOTER_RE = re.compile(r"\(Total for Question (\d{1,2}) = (\d{1,2}) marks\)")
 QSTART_RE = re.compile(r"^\s*(\d{1,2})\s+([A-Za-z(].*)$")   # remainder must start alpha/'(' (indent-tolerant)
-L1_RE = re.compile(r"^\s*\*?\s*\(([a-h])\s*\)\s*(.*)$")   # WPH11: the QoWC asterisk prefixes the marker (2019-06 16(c))
+L1_RE = re.compile(r"^\s*\*?\s*\(\s*([a-h])\s*\)\s*(.*)$")   # WPH11: the QoWC asterisk prefixes the marker (2019-06 16(c)); v0.37.0 (Wave F RUN-006): inner marker-cell padding tolerated — '*(  b )' (2019-10 13(b): the rulegen's positional reconstruction puts the staged layout spaces inside the parens; the QoWC star is the PDF-side recovery; same stray-padding class acknowledged MS-side via pdftotext '(a )' shapes)
 L2_RE = re.compile(r"^\s*\((i{1,3}|iv|v|vi{1,3})\s*\)\s+(.*)$")   # romans i..viii
 L2_INLINE_RE = re.compile(r"^\*?\s*\(([Ii]{1,3}|[Ii][Vv]|[Vv]|[Vv][Ii]{1,3})\s*\)\s+(.*)$")
 MARK_RE = re.compile(r"^\s*\((\d{1,2})\)\s*$")
@@ -3755,8 +3755,18 @@ def main():
             page_norm[e["page"] - 1] = norm(t.replace("\x07", ""))   # F70 parity
     # source-defect census: rasterized pages carry no text layer (seen in 2019-06:
     # 8 image-only pages; Q7 lost entirely, Q1/Q11/Q12/Q13/Q15 partly)
+    # v0.37.0 (Wave F RUN-006): PRINTED BLANK PAGES are a distinct class — the
+    # archive PDFs print their own blank filler pages ('BLANK PAGE' + page
+    # furniture, 2019-10 pp8/17/27); they carry no lost content and must not
+    # wear the F41 image-only label (the Wave-D/E 2019-10 G1 label
+    # 'image-only pages 8+27' was this misclassification — the real defect was
+    # the 13(b) marker padding, fixed by the L1_RE law). Blank pages are
+    # disclosed here and excluded from defect attribution.
     IMG_ONLY_CHARS = 40
-    image_only_pages = [i + 1 for i, pg in enumerate(pdf) if len(pg.get_text().strip()) < IMG_ONLY_CHARS]
+    _pg_texts = [pg.get_text() for pg in pdf]
+    blank_pages = [i + 1 for i, t in enumerate(_pg_texts) if "BLANK PAGE" in t.upper()]
+    image_only_pages = [i + 1 for i, t in enumerate(_pg_texts)
+                        if (i + 1) not in blank_pages and len(t.strip()) < IMG_ONLY_CHARS]
     ocr_covered = {e["page"] for e in ocr_pages}   # F41: recovered, not lost
     footer_page = {}
     for i, pg in enumerate(pdf):
@@ -5161,6 +5171,8 @@ def main():
     _g1_details = {"mismatches": g1_bad, "unattributed": unattributed_bad,
                    "inferred_totals": inferred_totals, "footer_gaps": footer_gaps,
                    "image_only_pages": content_img_pages, "count_expected": expect_q}
+    if blank_pages:
+        _g1_details["blank_pages"] = blank_pages   # v0.37.0 (Wave F RUN-006): the printed-blank-page census
     if sole_part_inferred:
         _g1_details["sole_part_marks_inferred"] = sole_part_inferred   # v0.17.0 disclosure
     report["gates"].append({

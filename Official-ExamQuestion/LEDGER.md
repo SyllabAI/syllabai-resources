@@ -1175,6 +1175,34 @@ Implementation of record (this branch, `t-oeq-solution-contract-1/run-001`):
   lanes serve honest `missing` states, not fabricated explanations; the
   hub-bundle re-export for physics/maths-B planes rides their next waves.
 
+## 2026-11-15 — F-IAL-3 (Wave F, RUN-006): the 2019-10 remedy — the blank-page misclassification corrected, the part-marker padding law; 27/27 GREEN
+
+**F-IAL-3 (misdiagnosis of record, corrected in Wave F)**: the Wave-D/E G1
+label "2019-10 F41 image-only pages 8+27" was wrong twice over. The Wave-F
+investigation (150/300dpi F48 renders of record + tesseract OCR cross-check +
+mark-scheme corroboration, `ial-physics-19/evidence/wave-f/`) established:
+(1) pages 8/17/27 are the paper's own PRINTED BLANK PAGES — they print
+"BLANK PAGE" + page furniture; no content was ever rasterized there, so the
+prescribed OCR source-layer remedy had no target; and (2) the real defect was
+2019-10 13(b): the rulegen's positional reconstruction emits the QoWC marker
+as `*(  b )` (the staged layout spaces sit inside the reconstructed parens;
+the star is the PDF-side recovery), the L1_RE part-marker law refused the
+inner padding, and the 6-mark QoWC part was swallowed into part (a)'s
+problem_md — the census read 5/11. Converter v0.37.0 laws of record: the
+part-marker inner-padding law (L1_RE tolerates `'(  b )'` — the same
+stray-padding class the MS side acknowledged via pdftotext `'(a )'` shapes)
+and the printed blank-page census law (G1 `blank_pages` disclosure, excluded
+from image-only/defect attribution; 24 of 27 slices carry printed blanks).
+Result of record: the full 27-slice tranche re-ran GREEN (G0–G7, NC 9/9,
+G3 keyed); Q13 = (a) 5 + (b) 6 = 11 with the MS-parity numbers (33 m s⁻¹,
+28°, 92 m, 4.5 m) corroborated against the mark scheme's example calculation;
+13(b) honestly unmatched + review-queued (the 2019-06 16(c) QoWC precedent);
+the 26 previously-green slices moved by disclosed deltas only (zero content
+drift); the repair table's rules content byte-identical. Carried correction:
+the Wave-E receipt's `parts_served: 908` was the ALL-27 total (including the
+RED slice's 31 parts), not the 26-green figure it claimed (877); the Wave-F
+census of record is 909 parts across 27 green slices.
+
 ## 2026-11-14 — F-IAL-1: the IAL Physics lane (T-OEQ-IAL-PHYSICS-1) — Wave D executed; the Wave-B/C rebuild disclosed
 
 Lane of record: `Official-ExamQuestion/ial-physics-19/` (Edexcel IAL Physics 2018

@@ -1,5 +1,41 @@
 # CHANGELOG — official_examq_extract.py (ADR-037 converter)
 
+## converter v0.37.0 — 2026-11-15 · the IAL Physics lane Wave F (T-OEQ-IAL-PHYSICS-1, RUN-006, F-IAL-3)
+
+- **The last RED resolved: the tranche stands at 27/27 GREEN.** The 2019-10
+  remedy investigation (F48 150/300dpi renders + tesseract OCR cross-check +
+  MS corroboration, evidence of record
+  `Official-ExamQuestion/ial-physics-19/evidence/wave-f/`) found the Wave-D/E
+  G1 label "F41 image-only pages 8+27" was a MISCLASSIFICATION: those pages
+  (and p17) are the paper's own PRINTED BLANK PAGES — the OCR source layer was
+  never needed; OCR served as the cross-check that adjudicated the real fix.
+- **The part-marker inner padding law (QP side)**: `L1_RE` now tolerates
+  `'(  b )'` shapes — the rulegen's positional reconstruction puts the staged
+  layout spaces inside the reconstructed parens (the QoWC star is the PDF-side
+  recovery), so 2019-10 13(b) `*(  b )` refused to match and the 6-mark QoWC
+  part was swallowed into part (a)'s problem_md (census read 5/11). The same
+  stray-padding class the MS side already acknowledged via pdftotext
+  `'(a )'` shapes. Post-fix: Q13 = (a) 5 + (b) 6 = 11, parts-sum True for all
+  17 questions; G2-D 32 parts at ≥0.95; 13(b) honestly `unmatched` +
+  review-queued (the QoWC indicative-content table does not auto-link — the
+  established 2019-06 16(c) behavior).
+- **The printed blank-page census law**: pages whose PDF text prints
+  "BLANK PAGE" are a distinct class — disclosed in the G1 details as
+  `blank_pages` (24 of 27 WPH11 slices carry them, e.g. 2019-10 [8, 17, 27])
+  and excluded from the F41 image-only/defect attribution. The old
+  sub-threshold census both mislabeled printed blanks as image-only (2019-10
+  pp8/27) and missed printed blanks above the threshold (2019-10 p17).
+- The committed Wave-F driver (`official_examq_wph11_wave_f_batch.py`) re-ran
+  the whole 27-slice tranche: 27/27 GREEN, NC 9/9 per slice; the 26
+  previously-green slices moved by the intended disclosed deltas only
+  (generated_utc/generator version strings, the blank_pages disclosure,
+  2026-06's MCQ edits[] tool string) — zero content drift; the repair table's
+  rules content is byte-identical (765 rules; only wave_meta run timestamps
+  moved). The Wave-E receipt's `parts_served: 908 "across the 26 green
+  slices"` figure is corrected of record: 908 was the ALL-27 total including
+  the RED slice's 31 parts — the 26-green figure was 877; the Wave-F census
+  of record is 909 parts across 27 green slices.
+
 ## converter v0.36.0 — 2026-11-15 · the IAL Physics lane Wave E (T-OEQ-IAL-PHYSICS-1, RUN-005, F-IAL-1/F-IAL-2)
 
 - **The render-adjudication queue cleared**: all 12 Wave-D fail-closed slices
