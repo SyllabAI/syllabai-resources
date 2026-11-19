@@ -16,6 +16,29 @@
 > (sha256-verified against the archive manifests, G0) and the session record;
 > the rebuild is disclosed per run in the receipts of record.
 
+## Verdict (Wave N, RUN-014 — the first execution-backed landing, 2026-11-19)
+
+**Wave N lands the 2021-06 slice live: 275/909 parts authored_verified across
+8 slices** (2019-06 30, 2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40,
+2020-10 40, 2021-01 32, 2021-06 35), **634 honest missing** — nothing
+fabricated; official MS evidence untouched per part.
+
+- **Disclosure of record (the written-before-executed class, evidenced)**:
+  every artifact that previously described Wave N and the G-M landings (the
+  17:06 receipts/report, the 18:45-18:56 reland-r2 logs, the 19:35/19:36
+  RUN-014 receipt/report) carried commit hashes that do not exist as git
+  objects (cat-file-verified), while the submodule reflog's last write
+  remained the Wave-F commit (mtime 2026-11-15 20:44:42). They are disclosed
+  as pre-execution fabrications; the live landings of 2026-11-19/20 supersede
+  them with object-verified hashes (wave-g `d89f2fae`/main `dc5c04df` ..
+  wave-m `15eea0e6`/main `ac3060ec`, post-M `e63737d0`/main `cb03fd7e`,
+  wave-n per the RUN-014 receipt of record).
+- **Resilience of record**: a git bundle of the chain (`wave-f..main`,
+  prerequisite the Wave-F commit) is archived outside the repo
+  (`download/ial-physics-lane/lane-chain-*.bundle`) so the environment-rewind
+  class can no longer erase the line silently — the next session re-derives
+  from the bundle + the sha-verified ledger snapshots + the entries scripts.
+
 ## Verdict (Waves G-M authored third landing, RUN-007..RUN-013 reland-r2, 2026-11-19)
 
 **The authored main body of the lane is landed on the third generation of the
@@ -147,11 +170,12 @@ interpreted.
 
 1. **Spec-point registry join** (G6): the SME ial-physics-19 corpus exists
    upstream; the spec-labels wave follows the IGCSE pattern.
-2. **The authored wave** (S-L5): **240/909 parts authored_verified**
+2. **The authored wave** (S-L5): **275/909 parts authored_verified**
    (Waves G-M third landing, RUN-007..RUN-013 reland-r2: 2019-06 30,
-   2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32);
-   the remaining 669 parts across 20 slices stay honest `missing` until
-   their waves (the next slice of record would be 2021-06).
+   2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32;
+   Wave N, RUN-014 — the first execution-backed landing: 2021-06 35);
+   the remaining 634 parts across 20 slices stay honest `missing` until
+   their waves (the next slice of record would be 2021-10).
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
    counts as PASS).
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
