@@ -5,14 +5,58 @@
 > part enters with explicit `solution_status` — honest `missing` for this lane
 > until its authored wave (S-L5; nothing fabricated).
 > **This file re-lands the lane in Wave D (T-OEQ-IAL-PHYSICS-1, RUN-004,
-> 2026-11-14), updates it for Wave E (RUN-005, 2026-11-15) and for Wave F
-> (RUN-006, 2026-11-15).** The
+> 2026-11-14), updates it for Wave E (RUN-005, 2026-11-15), for Wave F
+> (RUN-006, 2026-11-15) and for the Waves G-M authored line (third landing,
+> RUN-007..RUN-013 reland-r2, 2026-11-19; the r1 landing of 2026-11-19
+> was erased by the third strike of the environment-rewind class).** The
 > RUN-001/Wave-A artifacts of record were lost in the 2026-11-14 sandbox
 > recycle (the environment restored /home/z/my-project from its last committed
 > state; the lane content and the Wave-B/C outputs were never committed).
 > Everything below was re-derived from the byte-identical staging layers
 > (sha256-verified against the archive manifests, G0) and the session record;
 > the rebuild is disclosed per run in the receipts of record.
+
+## Verdict (Waves G-M authored third landing, RUN-007..RUN-013 reland-r2, 2026-11-19)
+
+**The authored main body of the lane is landed on the third generation of the
+line: 240/909 parts authored_verified** (Wave-G 2019-06 30 + Wave-H 2019-01 32
++ Wave-I 2019-10 32 + Wave-J 2020-01 34 + Wave-K 2020-06 40 + Wave-L 2020-10 40
++ Wave-M 2021-01 32), the remaining 669 honestly `missing` — nothing
+fabricated.
+
+- **Why a third landing**: the environment-rewind class struck again after the
+  RUN-007-013 reland of 2026-11-19 — the repo reverted to the Wave-F commit
+  `8bcfb955` and the r1 landing (wave-g `97ae104e` merged as `1df45908` ...
+  wave-m `4ec6e88a`, post-M `3017af12`) ceased to exist as git objects.
+  Everything outside the repo survived: the archived receipts/reviews/evidence
+  (`download/ial-physics-lane/`), the cumulative ledger snapshots
+  (sha-verified against the receipt lineage 30=`7fbeb033` .. 240=`5b9ba659`),
+  the entries scripts, the verifier backups and the drivers of record.
+- **How it re-derived**: evidence-first on entry (279 tracked files mode-only
+  `100644->100755`, the disclosed residue class, `core.fileMode=false` set
+  repo-local, 0 content drift); the lane ledger mounted from the sha-verified
+  snapshot of record at every wave leg; each authored slice regenerated
+  through the explicit-mount driver (rulegen `--apply` + converter v0.37.0,
+  `--enrichment` SOLUTION-ENRICH.json); per-wave fail-closed legs: G0-G7 8/8
+  PASS, NC N1-N9 9/9 DETECTED, drift audit PASS (0 binary drift, 0 other
+  content), review battery ALL LEGS PASS (V1-V7 scoped+full, chemistry spot
+  2/2, S-L2 byte identity, provenance, carried preservation, renderer
+  surface, G7 census, contract L1-L7). The full tranche re-ran post-M:
+  **27/27 GREEN**, authored census 240/909, every non-authored slice moved by
+  disclosed deltas only. The ledger chain equivalence re-proved: all 7
+  snapshots (30..240) run clean on the final corpus.
+- **Disclosed normalizations of this landing** (nothing content-bearing): the
+  verifier of record commits as the Wave-H verifier + the additive Wave-J law
+  5b (reconstructed per the Wave-J review of record); each wave commits its
+  own scripts at its own leg (the r1 sweep shape not reproduced); the merges
+  re-land as commit-tree plumbing equivalents (sparse-checkout-blocked
+  worktree merges; identical tree + parents).
+- **Carried findings of record**: the Wave-L reprint disclosure (2020-10 is a
+  reprint of 2020-06, 40/40 identical problems, entries freshly worded
+  against the 2020-10 sources); the Wave-J law 5b finding (the bare formula
+  stub `Answer A: t =`); the swallowed-MS parts of 2020-01 author from the
+  sibling official blocks (the Wave-G law-3 evidence class).
+- **Receipts of record**: `download/ial-physics-lane/wave-{g..m}-reland-r2/`.
 
 ## Verdict (Wave F, RUN-006)
 
@@ -103,8 +147,11 @@ interpreted.
 
 1. **Spec-point registry join** (G6): the SME ial-physics-19 corpus exists
    upstream; the spec-labels wave follows the IGCSE pattern.
-2. **The authored wave** (S-L5): 0/909 parts authored across the 27 green
-   slices; honest `missing` until then.
+2. **The authored wave** (S-L5): **240/909 parts authored_verified**
+   (Waves G-M third landing, RUN-007..RUN-013 reland-r2: 2019-06 30,
+   2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32);
+   the remaining 669 parts across 20 slices stay honest `missing` until
+   their waves (the next slice of record would be 2021-06).
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
    counts as PASS).
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
