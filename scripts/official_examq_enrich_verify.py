@@ -32,6 +32,31 @@ Checks per ledger entry (fail-closed):
 Entries of a previous wave (the original ledger shipped before this script)
 are out of scope: pass --base-ledger to exclude them.
 
+Wave G (T-OEQ-IAL-PHYSICS-1 RUN-007) lane extension — additive only:
+  - key resolution gains the ial-physics-19 WPH11 layout (series dirs carry
+    WPH11-01/01A paper dirs; the specimen slice lands at dir 'specimen' while
+    its series of record is 'None' per the Wave-E manifest fallback law); the
+    chemistry loader is unchanged;
+  - 0.3 corpora: the MS cell of record for the V2 identical-check and the
+    evidence corpus is official_mark_scheme.text_md (legacy 0.2 corpora keep
+    the solution_md-is-the-MS-block behavior). This also un-breaks chemistry
+    re-verification post-migration and closes the migration-era circularity
+    where a part's own authored text sat in its own evidence corpus;
+  - sibling evidence gains the sibling official MS blocks (additive: only
+    ever widens what counts as backed, never invalidates a passing entry);
+  - (law 4, found during the RUN-007 post-commit review): in a 0.3 corpus an
+    honest-unmatched part (official_mark_scheme key present, text_md None)
+    has NO MS cell — V2 compares against nothing there and ms stays empty for
+    the evidence corpus; the legacy solution_md fallback applies only to 0.2
+    corpora (the key absent entirely). Comparing the entry against its own
+    converter-joined solution_md re-opened the migration-era circularity and
+    would have let the authored text back its own number census. 
+>   Wave H (RUN-008) law 5, additive only: a bare keyed-option mark point
+>   ('Answer C:' with no descriptor) is covered iff the entry's own Answer
+>   line keys exactly that letter (the credited letter IS the content; a
+>   wrong key stays uncovered and fails - a real cross-check, never a
+>   blanket pass).
+
 Usage:
     python3 official_examq_enrich_verify.py --corpus <OE dir> --evidence <dir> \
         [--ledger SOLUTION-ENRICH.json] [--base-ledger SOLUTION-ENRICH.json] \
@@ -463,6 +488,35 @@ def coverage_problems(mark_points, text):
             labels = [x for x in re.findall(r"(?<![A-Za-z])([A-Z])(?![A-Za-z])", t) if x not in ("A", "I")]
             if labels and all(re.search(rf"(?<![A-Za-z]){x}(?![A-Za-z])", raw) for x in labels):
                 covered = True
+        if not covered:
+            # Wave H (RUN-008) law 5, additive: a bare keyed-option mark point
+            # ("Answer C:" with no descriptor) carries no substantive content
+            # to cover — the credited option letter IS the content. Cover it
+            # only when the entry's own Answer line keys exactly that letter:
+            # a real cross-check of the authored key against the credited one
+            # (a wrong key stays uncovered and fails, so this never masks a
+            # defect). Chemistry mark points are unaffected (no bare-key shape).
+            _mk = re.match(r"^Answer\s+([A-E])\s*:?\s*$", t)
+            if _mk:
+                _keyed = re.search(r"\*\*Answer:\s*([A-E])\b", raw)
+                if _keyed and _keyed.group(1) == _mk.group(1):
+                    covered = True
+        if not covered:
+            # Wave J (RUN-010) law 5b, additive only (reconstructed per the
+            # Wave-J review of record): a keyed-option mark point whose
+            # credited content is a bare formula stub ("Answer A: t =" — the
+            # printed fraction did not survive extraction into the option
+            # rows) has no keyword-bearing words, so the keyword route finds
+            # no real keywords and law 5's bare-only shape cannot reach it.
+            # Cover it iff the entry's own Answer line keys exactly that
+            # letter — the same authored-key vs credited-key cross-check as
+            # law 5. Substantive mark points still demand coverage; a wrong
+            # authored key still fails; chemistry unaffected (no such shape).
+            _mk5b = re.match(r"^Answer\s+([A-E])\s*:\s*\S", t)
+            if _mk5b and not real:
+                _keyed5b = re.search(r"\*\*Answer:\s*([A-E])\b", raw)
+                if _keyed5b and _keyed5b.group(1) == _mk5b.group(1):
+                    covered = True
         if not covered and (keywords(t) or labels or mp_formula_tokens(t)):
             problems.append(f"coverage: marking point '{t[:70]}' under-covered")
         # else: a pure-guidance fragment ('only', 'OH-' with nothing else)
@@ -483,21 +537,43 @@ def load_evidence(evdir):
 
 
 def load_corpus_parts(oedir):
+    """Key resolution per lane. Chemistry keeps its original loader exactly;
+    the ial-physics-19 lane (Wave G, RUN-007) adds the WPH11 layout: series
+    dirs carry WPH11-01/01A paper dirs, the specimen slice lands at dir
+    'specimen' while its series of record is 'None' (the Wave-E manifest
+    fallback law), and ledger keys join as f"{series}-{paper}:{slug}"."""
     corpus = {}
     base = Path(oedir) / "igcse-chemistry-19"
-    for d in sorted(base.iterdir()):
-        if not d.is_dir():
-            continue
-        for pd in sorted(d.iterdir()):
-            if not pd.name.startswith("4CH1-"):
+    if base.is_dir():
+        for d in sorted(base.iterdir()):
+            if not d.is_dir():
                 continue
-            paper = pd.name.split("-")[1]
-            t = json.loads((pd / "topic.json").read_text())
-            for q in t["questions"]:
-                for p in q["parts"]:
-                    slug = p["part_number"].replace("(", "-").replace(")", "")
-                    pid = f"offp_{d.name}_{paper.lower()}_{slug}"
-                    corpus[pid] = (d.name, paper, q, p)
+            for pd in sorted(d.iterdir()):
+                if not pd.name.startswith("4CH1-"):
+                    continue
+                paper = pd.name.split("-")[1]
+                t = json.loads((pd / "topic.json").read_text())
+                for q in t["questions"]:
+                    for p in q["parts"]:
+                        slug = p["part_number"].replace("(", "-").replace(")", "")
+                        pid = f"offp_{d.name}_{paper.lower()}_{slug}"
+                        corpus[pid] = (d.name, paper, q, p)
+    phys = Path(oedir) / "ial-physics-19"
+    if phys.is_dir():
+        for d in sorted(phys.iterdir()):
+            if not d.is_dir():
+                continue
+            series = "None" if d.name == "specimen" else d.name
+            for pd in sorted(d.iterdir()):
+                if not pd.is_dir() or not pd.name.startswith("WPH11-"):
+                    continue
+                paper = pd.name.split("-", 1)[1]
+                t = json.loads((pd / "topic.json").read_text())
+                for q in t["questions"]:
+                    for p in q["parts"]:
+                        slug = p["part_number"].replace("(", "-").replace(")", "")
+                        pid = f"offp_{series}_{paper.lower()}_{slug}"
+                        corpus[pid] = (series, paper, q, p)
     return corpus
 
 
@@ -561,9 +637,25 @@ def main():
             plist.append("does not resolve to a corpus part")
             continue
         _, _, q, p = part
-        ms = clean(p.get("solution_md"))
-        if clean(text) == ms:
-            plist.append("identical to MS cell")
+        # 0.3 corpora: the official MS cell of record is
+        # official_mark_scheme.text_md (the authored text in solution_md is
+        # the entry under test — it must never sit in its own evidence
+        # corpus). A 0.3 honest-unmatched part has NO MS cell at all (the
+        # official_mark_scheme key is present with text_md None): comparing
+        # the entry against its own converter-joined solution_md there would
+        # re-open the migration-era circularity this law closed, so V2 has
+        # nothing to compare against and ms stays empty (keeping the authored
+        # text out of its own evidence corpus for the V4 census too).
+        # Legacy 0.2 corpora (no official_mark_scheme key at all) keep the
+        # old solution_md-is-the-MS-block behavior.
+        if "official_mark_scheme" in p:
+            ms = clean((p.get("official_mark_scheme") or {}).get("text_md"))
+            if ms and clean(text) == ms:
+                plist.append("identical to MS cell")
+        else:
+            ms = clean(p.get("solution_md"))
+            if clean(text) == ms:
+                plist.append("identical to MS cell")
 
         # evidence corpus (authoring and verify see identical evidence)
         # + sibling parts of the same question (MS cross-reference chains like
@@ -573,6 +665,9 @@ def main():
             if sp2 is p:
                 continue
             sib.append(sp2.get("solution_md") or "")
+            _sib_oms = clean((sp2.get("official_mark_scheme") or {}).get("text_md"))
+            if _sib_oms:
+                sib.append(_sib_oms)   # additive: 0.3 corpora relocated the MS block
             sib.extend(m["text_md"] for m in (sp2.get("mark_points") or []))
         pack = ev.get(key)
         if pack:

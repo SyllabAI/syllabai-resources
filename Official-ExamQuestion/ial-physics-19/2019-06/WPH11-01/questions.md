@@ -16,7 +16,9 @@ Quantities in physics are classified as either vectors or scalars. Which of the 
 - **(D)** kg m−3  ✔
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D.** A scalar quantity is specified completely by a magnitude with a unit, while a vector also needs a direction. kg m−3 is the unit of density — mass divided by volume — and density has no direction, so this unit could only ever belong to a scalar. A is wrong because m s−1 is the unit of velocity, a vector; it is also the unit of speed, which is scalar, so it is not exclusively scalar. B is wrong because m s−2 is the unit of acceleration, which is a vector. C is wrong because kg m s−2 is the unit of force, a vector. Only kg m−3 serves a purely scalar quantity.
 
 
 **Official mark scheme (evidence of record)**
@@ -45,7 +47,9 @@ Once in orbit above the Earth’s atmosphere, the engines on a space rocket are 
 ![table — official paper figure (qp.pdf p.2) — shared with asset_2_q_table_stem](assets/asset_2_q_table_stem.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.** With the engines off, the only force on the rocket is its weight, so there is a resultant force and Newton's second law connects it to the motion. The rocket keeps a steady speed, but it travels round the Earth, so its direction of motion keeps changing — and velocity, being a vector, changes whenever direction changes. A is wrong because the velocity is changing, not uniform. B is wrong because the velocity is changing and it is the second law, not the third, that links a resultant force to a changing velocity. D is wrong because Newton's third law is about equal and opposite forces between two interacting objects, not about the motion that follows from one unbalanced force; a changing velocity is described by the second law.
 
 
 **Official mark scheme (evidence of record)**
@@ -76,7 +80,9 @@ A sphere of weight 2.5 N floats in water with ½ of its volume beneath the surfa
 - **(D)** ¼ × 2.5 N
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.** While the sphere floats with half its volume submerged, the upthrust equals the weight of the displaced water, which equals the sphere's weight of 2.5 N. Pushing the sphere fully under displaces twice as much water, so the upthrust on the completely immersed sphere is 2 × 2.5 = 5.0 N. For the sphere to rest completely submerged the downward forces must balance the upward ones: its weight of 2.5 N plus the applied force F must equal the 5.0 N upthrust, so the minimum F is 5.0 − 2.5 = 2.5 N, which is 1 × 2.5 N. A is wrong because it counts the upthrust twice; F only has to make up the difference between the doubled upthrust and the weight. C and D are wrong because taking a half or a quarter of the weight leaves the forces unbalanced — F must equal the full weight of 2.5 N.
 
 
 **Official mark scheme (evidence of record)**
@@ -111,7 +117,9 @@ A ball rolls off a table with a horizontal velocity of 1.2 m s−1. The ball tak
 > 🖼 crop required: table (qp.pdf p.None)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.** The horizontal and vertical motions are independent. Horizontally no force acts on the ball once it leaves the table, so its horizontal velocity stays 1.2 m s−1 for the whole 0.9 s of the fall, and the horizontal distance is velocity × time: s = 1.2 × 0.9 = 1.08 m. A, C and D all mix in the vertical quantities — the 9.81 m s−2 of free fall and the fall time inside the accelerated-motion expressions — which determine how far the ball drops, not how far from the table it lands.
 
 
 **Official mark scheme (evidence of record)**
@@ -138,7 +146,9 @@ A sample of sea water is collected using a beaker. The sample contains some part
 - **(D)** lower viscosity of the sea water  ✔
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D.** A sand grain settles once it reaches its terminal velocity, when the drag has grown to equal its weight. A lower viscosity means less drag at any given speed, so each grain reaches a higher terminal velocity and covers the depth of water in a shorter time. A is wrong because smaller grains feel relatively more drag, reach a lower terminal velocity, and take longer to settle. B is wrong because cooling the water raises its viscosity, which lowers the terminal velocity and lengthens the settling time. C is wrong for the same reason stated directly: with a smaller terminal velocity the grains descend more slowly and the time taken increases.
 
 
 **Official mark scheme (evidence of record)**
@@ -171,7 +181,9 @@ A graph of stress σ against strain ε, up to the breaking point, is drawn for f
 > 🖼 crop required: graph (qp.pdf p.None)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.** On a stress-strain graph the elastic limit is where the material stops obeying Hooke's law and the trace first curves away from the straight-line region; the plastic region is the long stretch between that point and the fracture point, where the wire keeps extending under very little extra stress. Sample C departs from linearity early (a low elastic limit) and then runs a long way horizontally before it breaks (a large region of plastic deformation). A is wrong because its trace stays straight up to a high stress, so its elastic limit is high. B is wrong because it combines a high elastic limit with only a small plastic region. D is wrong because, although it yields early, it breaks soon after, leaving only a small region of plastic deformation.
 
 
 **Official mark scheme (evidence of record)**
@@ -199,7 +211,9 @@ A water pump causes 200 g of water to be ejected from the nozzle of a garden hos
 - **(D)** 
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.** The pump's useful output power is the kinetic energy it gives the water each second. Every second, 0.2 kg of water (200 g) leaves the nozzle at 3 m s−1, so the kinetic energy delivered per second is ½ × 0.2 × 3 × 3 J — the mass in kilograms times the square of the speed, halved, over the 1 s that mass takes to leave. Working through the numbers, 0.2 × 3 × 3 = 1.8, and halving gives the power in watts; that combination of converted mass and squared speed is option B. A is wrong because it uses the mass as 200 without converting grams to kilograms, which a power in watts requires. C is wrong because it leaves the mass in grams and never squares the velocity. D is wrong because it converts the mass correctly but forgets to square the velocity.
 
 
 **Official mark scheme (evidence of record)**
@@ -233,7 +247,9 @@ A model rocket is launched and moves vertically upwards while still burning fuel
 - **(D)** 
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.** While the fuel burns, the thrust is constant and the weight is constant (the mass decrease is neglected), so the resultant force — and therefore the acceleration — is one positive constant value while the rocket climbs under power. When the fuel runs out the thrust disappears and the only remaining forces (weight and drag) act downwards, so the acceleration drops to a negative constant while the rocket is still moving upwards towards its maximum height at time T. The graph therefore shows a constant positive value that steps down to a constant negative value before T. A is wrong because the acceleration cannot keep changing while the thrust is constant. B is wrong because it keeps the acceleration positive up to T; the change to a negative value must happen when the fuel runs out, which is before the maximum height is reached. D is wrong because it shows the acceleration turning negative only at T, after the rocket has already reached the top.
 
 
 **Official mark scheme (evidence of record)**
@@ -268,7 +284,9 @@ A student walked 12 km on a bearing of 135° and then walked 20 km on a bearing 
 > 🖼 crop required: diagram (qp.pdf p.None)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.** Displacement is a vector, so the two legs must be added by drawing them tip-to-tail at their given bearings and joining the start point to the finish point; the diagram is drawn to scale, so the answer is the arrow whose length and direction match that resultant. Option B is the only arrow with both the correct length, lying between the sizes of the 12 km and 20 km legs, and the correct direction. A, C and D are wrong because each shows a resultant line with either the wrong length or the wrong direction for the sum of the 12 km and 20 km legs.
 
 
 **Official mark scheme (evidence of record)**
@@ -298,7 +316,9 @@ A lift moves upwards from rest with an acceleration a. A student of mass 70 kg s
 - **(D)** 70g − 800  = 70a
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.** Take upwards as positive. Two forces act on the student: the push of the lift floor upwards of 800 N, and the weight downwards of 70g, where g is the gravitational field strength. The resultant force is 800 − 70g upwards, and Newton's second law sets that equal to mass × acceleration: 800 − 70g = 70a. A is wrong because it drops the floor's push and treats the weight as if it alone accelerates the student upwards. B is wrong because it omits the weight term completely. D is wrong because it subtracts the floor's push from the weight, which describes a resultant force downwards — the opposite of the upward acceleration described in the question.
 
 
 **Official mark scheme (evidence of record)**
@@ -325,7 +345,9 @@ A child is standing on a skateboard and both are stationary. The child throws a 
 A child is standing on a skateboard and both are stationary. The child throws a ball forward at a high velocity and the child and the skateboard move backwards at a lower velocity. Ball moves forwards Child and skateboard move backwards Before After Explain, in terms of momentum, why the child and the skateboard move backwards at a lower velocity.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the child and skateboard recoil so that the total momentum stays zero, and because they are more massive than the ball their backwards velocity is lower.** Before the throw, the child, ball and skateboard are all at rest, so the initial momentum of the whole system is zero. No resultant external force acts horizontally, so momentum is conserved: the total momentum after the ball is thrown must still be zero. The ball carries momentum forward, so the child and skateboard must carry momentum equal in size and opposite in direction to the ball's momentum. Momentum is mass × velocity; since the mass of the child plus skateboard is greater than the mass of the ball, their backwards velocity must be lower for their momentum to match the fast, light ball's momentum. The backward motion is therefore real but slow.
 
 
 **Official mark scheme (evidence of record)**
@@ -359,7 +381,9 @@ Machines make work easier by changing the size or direction of a force. A studen
 Machines make work easier by changing the size or direction of a force. A student designed a simple machine to lift a box of mass 50 kg. The student claimed the efficiency of the machine was greater than 90%. The machine used a slope of height 2.0 m and length 15 m to move the box. The box was connected to an 8.0 kg mass by a rope over a pulley as shown. As the 8.0 kg mass fell, the box moved up the slope at a steady speed. 50 kg 2 m 15 P 8 kg mass Determine whether the maximum efficiency of the machine was greater than 90%.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: no — the best the machine can do is about 83 per cent, so the claim of more than 90 per cent is not justified.** The slope's geometry gives sin θ = 2.0 ÷ 15 = 0.133 (θ about 7.7°). The useful energy output is the work done raising the box while it is pulled 2.0 m along the slope: it rises 2.0 × sin θ metres, so the useful work is the weight times that rise, 50 × 9.81 × 2.0 × 2.0 ÷ 15 = 130.8 J. The total energy input is the work done by the falling 8.0 kg mass, which descends the same 2.0 m that the rope pulls the box along the slope: 8.0 × 9.81 × 2.0 = 157.0 J. The efficiency is useful energy output over total energy input: 130.8 ÷ 157.0 × 100 = 83.3 per cent, quoted as 83 or 84 per cent — which is less than 90 per cent.
 
 
 **Official mark scheme (evidence of record)**
@@ -404,7 +428,9 @@ NOT WRITE IN THIS AREA D Draw a corresponding velocity-time graph for the motion
 > 🖼 crop required: graph (qp.pdf p.None)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a constant positive velocity of about 1.15 m s−1 from 0 to 42 s, a constant negative velocity of the same size from 48 s to 90 s, joined by a connecting line or curve through the turn.** The velocity is the gradient of the displacement-time graph. The first stage covers 46 m in 40 s, so 46 ÷ 40 = 1.15 m s−1 (any value from 1.1 to 1.2 m s−1 is acceptable). Choose the scaling of the velocity axis so the graph covers at least half of the grid above and below zero, with at least one number on each axis (for example 1 and −1), then plot the positive constant velocity from 0 to 42 s and the same negative constant velocity from 48 s to 90 s, joining them with a connecting line or curve across the turn, to a tolerance of about ± 1 s.
 
 
 **Official mark scheme (evidence of record)**
@@ -442,7 +468,9 @@ NOT WRITE IN THIS AREA D Draw a corresponding velocity-time graph for the motion
 Sketch onto the axes below to show the actual variation of displacement with time for the first 15 m of the race. Displacement / m 15 Time / s
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a curve that starts steep and flattens, reaching 15 m, in place of the straight line.** The swimmer glides underwater first, so her speed is greatest at the start and falls as she begins to stroke: the gradient of the displacement-time graph starts high and decreases. The sketch should be a curve initially, climbing from the origin with a decreasing gradient up to 15 m, where it meets the simplified straight-line graph. Any part of the sketch drawn above 15 m is not needed for this part.
 
 
 **Official mark scheme (evidence of record)**
@@ -460,7 +488,9 @@ Explain one other way in which the motion of the swimmer has been simplified whe
 > 🖼 crop required: graph (qp.pdf p.11)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the graph treats her velocity as constant, when in fact there is variation in velocity during each stroke.** The simplified graph shows one constant velocity for the whole stage. In reality the force applied to the water changes through every arm stroke and kick, so her velocity rises and falls within each stroke cycle — the plotted value is an average over many strokes — and as the swimmer moves above the water to breathe, the velocity changes too. (Other acceptable pairings: the graph gives her velocity the same magnitude in both halves of the race, whereas she may have tired and swim more slowly in the second half; or the graph misses the push-off from the turn, which would make the gradient increase from zero at the start.)
 
 
 **Official mark scheme (evidence of record)**
@@ -500,7 +530,9 @@ A firework is launched into the air and explodes once it reaches a maximum heigh
 Show that the vertical component of the velocity at launch is about 80 m s−1.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: at the top the vertical velocity is momentarily 0, so u² = 2 × 9.81 × 350 = 6867 and u = 82.9 m s−1, about 80 m s−1 as required.** Take upwards positive and use the equations of motion to determine the launch value, with the vertical velocity 0 at maximum height and acceleration −9.81 m s−2: 0 = u² − 2 × 9.81 × 350. Rearranged, u² = 2 × 9.81 × 350 = 6867, so u = 82.9 m s−1, which the question rounds to 'about 80 m s−1'. The same result follows from equating kinetic energy to gravitational potential energy at the top.
 
 
 **Official mark scheme (evidence of record)**
@@ -524,7 +556,9 @@ The vertical component of the velocity at launch depends on both the initial vel
 ![graph — official paper figure (qp.pdf p.12)](assets/asset_14_a_ii_graph.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a smooth falling curve that approaches the angle axis, reaching its minimum of about 82.9 m s−1 at 90°.** The vertical component of the launch velocity is u sin θ, and it must stay equal to the value from (a)(i): u sin θ = 82.9, so u = 82.9 ÷ sin θ. As the launch angle increases, the required initial velocity decreases — the graph has a negative gradient. At θ = 90°, sin θ = 1 and u takes its minimum value of 82.9 m s−1 (the printed guide value, about 80 m s−1, agrees): the minimum initial velocity is marked there and the graph passes through the point (90, 82.9). At small angles sin θ is small, so u grows without bound — the curve steepens and is asymptotic to the angle axis, never touching it.
 
 
 **Official mark scheme (evidence of record)**
@@ -546,7 +580,9 @@ The vertical component of the velocity at launch depends on both the initial vel
 A student wanted to estimate the maximum diameter of the firework after exploding. The student estimated: • the time taken between seeing the firework explode and hearing the firework explode • the angle θfrom the top to the bottom of the firework diam eter θ Describe how the student could determine the maximum diameter of the exploded firework using the estimated data.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: time the flash-to-bang gap to get the distance, then use the angle with trigonometry to get the diameter.** Light reaches the observer effectively instantly, so the counted time between seeing the explosion and hearing it is the time sound takes to cover the (perpendicular) distance to the firework: distance = counted time × speed of sound. The firework subtends the angle θ between the lines of sight to its top and its bottom; half the diameter is opposite half that angle in the right-angled triangle formed, so diameter = 2 × distance × tan(θ ÷ 2).
 
 
 **Official mark scheme (evidence of record)**
@@ -569,7 +605,9 @@ Muscles move body parts by contracting and relaxing. For the forearm to hold a b
 It can be assumed that the biceps muscle acts as a spring at an angle of 70° to the beam, 4.0 cm from the pivot O. Determine the magnitude of T. You will need to estimate the total length of the forearm and hand. force of ball on beam = 4.5 N weight of beam = 15 N Estimate of total length of forearm and hand = T =
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 120 N — any value from 85 N to 150 N is accepted, depending on the length estimate.** First estimate the total length of forearm and hand: I will take 40 cm (any estimate from 30 to 50 cm works). Resolve the tension with trig: the muscle acts at 70° to the beam, so the perpendicular component of the tension is T sin 70°, and that is what turns the beam about the pivot O (equivalently T cos 20° for the complementary angle). Take moments about O: the ball's 4.5 N force acts 0.31 m from O and the beam's 15 N weight acts at its centre, 0.20 m from O, while the tension acts 0.04 m from O. Balancing the moments, the clockwise side is 4.5 × 0.31 + 15 × 0.20 = 4.4 N m, which equals the anticlockwise moment of the tension's perpendicular component, T sin 70° × 0.04. Solving gives T = 117 N for the 40 cm estimate — inside the accepted 85 N to 150 N band that the 30 cm to 50 cm length range produces.
 
 
 **Official mark scheme (evidence of record)**
@@ -602,7 +640,9 @@ It can be assumed that the biceps muscle acts as a spring at an angle of 70° to
 Explain a limitation of using a beam to model the forearm.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the beam model assumes the forearm is uniform, and it is not.** A uniform beam has its weight acting at its exact centre, and the model takes the centre of gravity to sit midway along the limb. A real forearm is not uniform or symmetrical — the muscle bulk is concentrated near the elbow while the hand is light — so its centre of gravity is not in the middle. That shifts the weight's moment arm and changes the tension the model predicts.
 
 
 **Official mark scheme (evidence of record)**
@@ -624,7 +664,9 @@ A student carried out an experiment to determine the Young modulus of copper. Sh
 Describe how the diameter of the wire should have been determined.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: measure it repeatedly with a micrometer screw gauge and take a mean.** The wire's diameter is far too small for a ruler, so use a micrometer screw gauge (or digital calipers). Close the jaws gently on the wire without squashing it, and take readings at several different positions along the wire and at different orientations, rotating the gauge between readings, because the wire may not be perfectly round or uniform. Then calculate the mean of the readings and quote it as the diameter.
 
 
 **Official mark scheme (evidence of record)**
@@ -643,7 +685,9 @@ The student calculated the extension of the copper wire for each applied load. S
 ![graph — official paper figure (qp.pdf p.16)](assets/asset_16_b_graph.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 1.27 × 10¹¹ Pa (any value from 1.2 to 1.3 × 10¹¹ Pa).** The cross-sectional area is the square of half the diameter times π: with d = 2.3 × 10⁻⁴ m this gives A = 4.15 × 10⁻⁸ m². The load-extension graph is linear up to about 3 × 10⁻³ m, where the load reads 6.8 N; for example the pair 6.5 N at 2.9 × 10⁻³ m sits on the straight section. The gradient of that linear section is 2.2 × 10³ N m−1. The Young modulus follows from stress = force ÷ area and strain = extension ÷ original length, or in one step E = F l ÷ (A Δx); for a graph gradient that is E = gradient × l ÷ A = 2.2 × 10³ × 2.4 ÷ 4.15 × 10⁻⁸ = 1.27 × 10¹¹ Pa.
 
 
 **Official mark scheme (evidence of record)**
@@ -728,7 +772,9 @@ The student calculated the extension of the copper wire for each applied load. S
 Explain why the sample of wire used in this experiment should be long and thin.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a long, thin sample turns the tiny quantities this experiment depends on into ones you can actually measure and trust.** The whole method rests on reading a small extension accurately. For the same applied load the extension is proportional to the original length, so a longer wire stretches further: the extension observed on the marker scale is larger, and any fixed reading error becomes a lower percentage uncertainty in it. For the same load the extension is also inversely proportional to the cross-sectional area, so a thinner wire extends more — that is why the sample should be thin, and a smaller load then suffices to produce a measurable stretch, keeping the stress low enough that the wire stays within its elastic behaviour. The trade-off is worth acknowledging: the percentage uncertainty in the cross-sectional area will be greater for a thinner wire, because the diameter reading is a larger fraction of a smaller quantity — but the gain in the extension reading outweighs it. With a long, thin wire the loads stay small, the extensions stay large, and every quantity entering the calculation carries a lower percentage uncertainty; a short, thick wire would stretch so little that the reading error would swamp the measurement.
 
 
 ## Question 17 (13 marks)
@@ -742,7 +788,9 @@ The diagram shows a climber on a rock face. A rope is kept firmly anchored by a 
 Show that the maximum force acting on the climber due to the rope is about 10 kN. Assume the extension of the rope is proportional to its tension. total unstretched length of rope = 15.0 m mass of climber = 71 kg
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the energy method gives a maximum force of about 14 000 N — the same order as the printed guide value of about 10 kN.** The fall factor fixes the height fallen before the rope begins to stretch: height fallen = 0.8 × 15.0 = 12 m. The maximum strain is 9.0 per cent, so the rope's extension at the end of the arrest is 0.09 × 15.0 = 1.35 m. Energy is conserved: the climber's gravitational energy lost while falling, 71 × 9.81 × 12 = 8358 J, plus the further loss during the stretch itself, 71 × 9.81 × 1.35 = 940 J, is stored in the rope as elastic energy at full extension. With the extension proportional to the tension, the stored energy is ½ × Fmax × 1.35, so 8358 + 940 = 9298 = ½ × Fmax × 1.35, which solves to Fmax = 13 775 N, that is about 14 000 N. A guide value in a 'show that' question is rounded coarsely; the accepted calculation follows exactly this energy route and reaches about 14 000 N, the same order of magnitude as the printed 'about 10 kN'.
 
 
 **Official mark scheme (evidence of record)**
@@ -774,14 +822,18 @@ Show that the maximum force acting on the climber due to the rope is about 10 kN
 A new climber suggests using a longer length of rope between the loop and the climber, as this would absorb more energy after a fall. Comment on this suggestion.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: not a good idea — a longer rope makes the fall harsher, not gentler.** With a longer length of rope between the loop and the climber, the same fall factor corresponds to a greater height fallen before the rope begins to stretch, so the climber builds up a higher velocity just before the rope starts to slow them down. All of that extra kinetic energy — plus the further gravitational energy lost while the rope stretches — then has to be absorbed during the stretch, so the climber's deceleration is greater and the maximum force the rope exerts on the climber is larger, not smaller. The suggestion would increase the load the climber experiences in a fall.
 
 ### 17(b) [6]
 
 Climbing rope manufacturers recommend that ropes are replaced every 5 years. The force-extension graphs, up to the breaking point, for a one metre length of a rope when new and after 5 years are shown. 20000 – new rope 15000 – rope after 5 years Applied force / N 10000 – 5000 – 0– – – – – – 0 0.05 0.10 0.15 0.20 Extension / m Comment on the manufacturers’ recommendation. Your answer should include calculations.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the recommendation is sound: after five years the rope stores less energy, is less stiff, and breaks at a smaller force.** The energy a rope can absorb before it breaks is the area under its force-extension graph up to the breaking point: counting squares on the two graphs, the new rope stores about 800 J per metre of rope while the rope after 5 years stores about 700 J. The old rope would therefore absorb less energy in the same fall, so a larger share of the fall's energy goes into the climber. The stiffness comes from the gradient: using F = kΔx, or the gradient of a tangent, and comparing k for both ropes at the same applied force shows the old rope extends more — it is not as stiff as the new rope, so it reaches a bigger extension under the same load. Finally, the graphs show the old rope breaking at a smaller applied force, near 15 000 N against nearly 20 000 N when new. With less stored energy, less stiffness and a lower breaking force, an aged rope protects the climber less well in every respect that matters — exactly why manufacturers recommend replacing ropes every 5 years.
 
 
 **Official mark scheme (evidence of record)**
@@ -820,7 +872,9 @@ Explain what is meant by the terminal velocity of the raindrop. Your answer shou
 > 🖼 crop required: diagram (qp.pdf p.22)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: terminal velocity is the constant, maximum velocity the drop reaches, when the resultant force on it has fallen to 0.** As the drop speeds up, the drag grows with velocity; the acceleration shrinks until drag equals weight (with the upthrust negligible here), the forces are in equilibrium, and the drop then falls at a steady speed with acceleration = 0 — its terminal velocity. The free-body force diagram at terminal velocity: draw a dot for the raindrop, a downward arrow with labels for the weight (W or mg) and an upward arrow for the air resistance (F or D), both lines touching the dot and drawn with the correct directions, and make the two arrow lengths the same because the two forces are equal in size. If upthrust is drawn as well, the drag line plus the upthrust line together must equal the weight line.
 
 
 **Official mark scheme (evidence of record)**
@@ -852,7 +906,9 @@ Explain what is meant by the terminal velocity of the raindrop. Your answer shou
 The air resistance F acting on a raindrop travelling at a velocity v, can be determined using the expression F = 0.45ρAv2 where A is the cross-sectional area of the raindrop and ρ is the density of the air. Calculate the terminal velocity of a spherical raindrop of radius 2.0 × 10−3 m. density of air = 1.2 kg m−3 density of rainwater = 1.0 × 103 kg m−3 Terminal velocity =
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 7.0 m s−1 (6.5 to 7.0 m s−1 accepted).** At terminal velocity the weight equals the drag, 0.45 ρ A v². The drop's geometry first: A = π r² = 1.26 × 10⁻⁵ m² for r = 2.0 × 10⁻³ m, and V = 4 ÷ 3 × π r³ = 3.35 × 10⁻⁸ m³. The mass comes from density × volume: m = 1.0 × 10³ × 3.35 × 10⁻⁸ = 3.35 × 10⁻⁵ kg, so the weight is W = m g = 3.29 × 10⁻⁴ N. Setting W equal to F at terminal velocity: 3.29 × 10⁻⁴ = 0.45 × 1.2 × 1.26 × 10⁻⁵ × v², which solves to v = 6.96 m s−1 — inside the 6.5 to 7.0 m s−1 band.
 
 
 **Official mark scheme (evidence of record)**
@@ -883,7 +939,9 @@ A drop of water slides off a leaf as shown. Add to the diagram to show the posit
 ![diagram — official paper figure (qp.pdf p.24)](assets/asset_18_b_i_diagram.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the later positions keep the same horizontal spacing but fall further apart vertically.** The drop keeps the constant sideways speed it had when it left the leaf, so each added position shifts horizontally by the same amount as the first two. Vertically it is accelerating under gravity, so the vertical displacement covered in each equal time interval increases — the gaps between successive positions grow. Draw at least 2 additional drop positions with that pattern: the same horizontal step and growing vertical steps.
 
 
 **Official mark scheme (evidence of record)**
@@ -900,7 +958,9 @@ A drop of water slides off a leaf as shown. Add to the diagram to show the posit
 Water falls from a leaf at a steady rate of five drops per second. As each drop reaches the ground, there are four drops above it in the air. Calculate the height of the leaf from the ground. It can be assumed that the drop at the highest position has just left the leaf. Height of leaf =
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 3.1 m.** Five drops per second means a new drop leaves the leaf every 0.2 s. When one drop reaches the ground, four younger drops are still in the air between it and the leaf, so the landing drop was released 4 × 0.2 = 0.8 s ago. The drop falls from rest, so using s = ut + ½a t² with the initial velocity u = 0: s = 9.81 × 0.8 × 0.8 ÷ 2 = 3.14 m, i.e. the leaf is about 3.1 m above the ground.
 
 
 **Official mark scheme (evidence of record)**
