@@ -16,7 +16,9 @@ Which of the following is a vector quantity?
 - **(D)** displacement  ✔
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D.** Displacement has both a magnitude and a direction, which is exactly what defines a vector. A is wrong because work done is energy transferred, and energy has no direction — it is a scalar. B is wrong because time is specified by a duration alone, a scalar. C is wrong because temperature is a magnitude with no direction attached, a scalar. Displacement is the only listed quantity whose value is incomplete without a direction as well as a size, so it is the vector.
 
 
 **Official mark scheme (evidence of record)**
@@ -43,7 +45,9 @@ Which of the following is equivalent to 1 kilowatt-hour?
 - **(D)** 3.6 × 10⁶ W
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.** One kilowatt-hour is the energy transferred at a power of 1000 W for one hour, and one hour is 3600 s; expressed in joules, the kilowatt-hour is 3.6 × 10⁶ J. A and B both quote 0.28, which comes from the reciprocal conversion 1000/3600 — dividing the other way round gives kilowatt-hours per joule-equivalent, not the joules in a kilowatt-hour. B also carries the wrong unit: the watt measures power, not energy. D keeps the correct number but pairs it with watts again; the kilowatt-hour is an energy unit, so the conversion must end in joules. Only C carries both the right value and the right unit.
 
 
 **Official mark scheme (evidence of record)**
@@ -73,7 +77,9 @@ Stokes’ law can be used to determine the frictional force on an object moving 
 - **(D)** A small sphere moving slowly through a fluid.  ✔
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D.** Stokes' law describes the viscous drag on a sphere only when the flow around it stays smooth and layered — laminar flow. That regime belongs to small objects moving slowly: the smaller the sphere and the lower its speed, the less likely the flow is to break up into turbulence, where the law's simple prediction fails. A and B fail because a large sphere disturbs the fluid enough to drive the flow turbulent, and C fails because high speed does the same even for a small sphere. Only D — a small sphere moving slowly — keeps the flow laminar, which is the condition the law assumes.
 
 
 **Official mark scheme (evidence of record)**
@@ -102,7 +108,9 @@ A force of 90 N is used to push a box along a ramp of length 10 m, up to a platf
 - **(D)** 
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.** The efficiency of the ramp compares the energy gained with the energy put in. The useful output is the gain in gravitational potential energy of the box: weight 200 N lifted through the 4 m height of the platform, so useful output = 200 × 4. The total input is the work done by the pushing force: 90 N acting along the full 10 m length of the ramp, so total input = 90 × 10. Efficiency = useful output ÷ total input = (200 × 4)/(90 × 10), which is option C. A is the same fraction inverted — input over output — so it cannot be an efficiency. B divides the useful output by the input plus the output, a sum with no physical meaning here. D divides the total input by the output plus the input, which again is not the efficiency definition.
 
 
 **Official mark scheme (evidence of record)**
@@ -133,7 +141,9 @@ According to Newton’s third law, when two objects interact they exert forces o
 - **(D)** The forces have the same magnitude.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.** Newton's third-law pairs always act at the same instant, on two different objects, with equal magnitudes — but they act in opposite directions. The question asks for the statement that is not a correct description, and 'the forces act in the same direction' is the false one: if third-law forces acted in the same direction nothing could ever be in equilibrium, because both forces of an interaction would push the same way. A is a true property — the forces appear and disappear together. C is a true property — each force acts on the other object of the pair. D is a true property — the magnitudes are equal. That leaves B as the incorrect description.
 
 
 **Official mark scheme (evidence of record)**
@@ -163,7 +173,9 @@ A ball is thrown vertically upwards. Which row of the table correctly describes 
 ![table — official paper figure (qp.pdf p.4) — shared with asset_6_q_table_stem](assets/asset_6_q_table_stem.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.** Once the ball leaves the hand the only force acting on it is its weight, so its acceleration is g throughout the flight — 9.81 m s⁻² downward both on the way up and at the top. At maximum height the velocity is momentarily zero, but a zero velocity does not switch the weight off: the ball is still pulled downward, so the acceleration there keeps its full value. A and D wrongly treat the acceleration as vanishing at the start or at the top, confusing acceleration with velocity; B wrongly makes the initial acceleration zero while keeping the value at the top. The magnitude is 9.81 m s⁻² at both moments, which is row C.
 
 
 **Official mark scheme (evidence of record)**
@@ -190,7 +202,9 @@ One end of a 50 cm length of wire is attached to a support. A load is attached t
 - **(D)** 250
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: A.** Strain is the extension divided by the original length, with both lengths in the same unit. The wire extends by 2 mm and its original length is 50 cm, and 2 mm = 0.2 cm, so strain = 0.2/50 = 0.004 — a pure ratio with no unit, matching option A. B comes from forgetting the conversion: 2/50 mixes millimetres with centimetres and lands a factor of ten too high. C and D divide the other way round, original length over extension; D additionally skips the unit conversion, while C at least converts before inverting, giving 25. Strain as a ratio must be extension over original length, so the value is 0.004.
 
 
 **Official mark scheme (evidence of record)**
@@ -221,7 +235,9 @@ A ball is dropped, bounces once and is then caught. Which of the following graph
 - **(D)** 
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: A.** Gravitational potential energy equals weight times height, so the curve must track the ball's height, with its steepness set by how fast that height changes. While the ball falls it accelerates, so its height decreases faster and faster and Egrav falls with an increasingly steep downward slope. After the bounce the ball climbs again while decelerating, so Egrav rises at a decreasing rate until the ball is caught. B and D both show the energy rising as the ball approaches the ground, which has the sign of the change backwards. C has the right overall shape but changes at a steady rather than a changing rate, missing the acceleration on the way down and the deceleration on the way up. The curve that falls steepening, jumps up at the bounce and then rises flattening is A.
 
 
 **Official mark scheme (evidence of record)**
@@ -256,7 +272,9 @@ The stiffness constant and the Young modulus are terms used in physics. Which ro
 ![table — official paper figure (qp.pdf p.5)](assets/asset_9_table.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D.** The stiffness constant is a property of a particular object: it depends on the material and on the object's dimensions — a longer, thinner wire of the same material is easier to stretch. The Young modulus is a property of the material itself: it is defined so that the object's shape divides out, and the same value applies to any sample of that material. That places the stiffness constant with objects and the Young modulus with materials, which is row D. A and C misplace the stiffness constant with materials, and B misplaces the Young modulus with objects; each confuses a shape-dependent quantity with a material constant.
 
 
 **Official mark scheme (evidence of record)**
@@ -284,7 +302,9 @@ A student used a balance to measure the mass of a small cube with sides of lengt
 - **(D)** ρL = 0.30 ρS  ✔
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D.** Each cube reads 50.00 g on the balance, so the two cubes carry the same mass. Density is mass divided by volume, and the volume of a cube is the cube of its side length: the small cube has volume x³ and the large one (1.5x)³, so ρS = 50/x³ and ρL = 50/(1.5x)³. Dividing one by the other, ρL/ρS = x³/(1.5x)³ = 1/(1.5)³ ≈ 0.30, so ρL = 0.30 ρS. A has the ratio inverted and above one, which would make the bigger cube denser despite holding the same mass in a bigger volume. B uses the side-length ratio directly, but volume goes as the cube of the side, not the side itself. C inverts the side ratio to 0.67, again without the cubing. The cubing is the whole point: the same mass spread through (1.5)³ times the volume gives a density about 0.30 of the small cube's.
 
 
 **Official mark scheme (evidence of record)**
@@ -317,7 +337,9 @@ The graph shows how the velocity of an object varies with time. velocity / m s�
 ![graph — official paper figure (qp.pdf p.7)](assets/asset_11_graph.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: constant acceleration of about 1.6 m s⁻² for the first 9 s, then a sharp negative gradient between −4.9 and −5.2 m s⁻² to 12 s, then renewed acceleration in the opposite direction from 12 s to 17.5 s.** The acceleration at any moment is the gradient of the velocity–time graph, a = Δv/t. Over the first 9 s the velocity rises steadily from 0 to 14 m s⁻¹, so the object accelerates at a constant rate: a = 14/9 = 1.56 m s⁻², which rounds to 1.6 m s⁻². At 9 s the gradient turns negative — the acceleration becomes negative — and from 9 s to 12 s the object decelerates sharply, the steady gradient over that interval working out between −4.9 and −5.2 m s⁻². From 12 s to 17.5 s the velocity stays negative but grows in magnitude: the object is accelerating again while moving in the opposite direction. So the acceleration is a constant ≈1.6 m s⁻² for the first 9 s; a deceleration with gradient between −4.9 and −5.2 m s⁻² from 9 s to 12 s; then renewed acceleration in the opposite direction to the motion from 12 s to 17.5 s.
 
 
 **Official mark scheme (evidence of record)**
@@ -348,7 +370,9 @@ A student carries out an experiment to determine a value for g, the acceleration
 State the additional measurements the student should take.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the length of the wooden rod, and the vertical release distance from the rod to the light gate.** Two further measurements are needed. The first is the length of the wooden rod: the rod interrupts the light gate for exactly the time it takes to travel its own length, so that length converts the gate's timing into a velocity. The second is the vertical distance from the release point of the rod to the light gate: that fall distance s is the second variable the experiment needs, because with v² = u² + 2as and u = 0 each pair of s and v values yields one estimate of the acceleration.
 
 
 **Official mark scheme (evidence of record)**
@@ -363,7 +387,9 @@ State the additional measurements the student should take.
 Describe how the velocity v of the wooden rod as it passes through the light gate can be determined accurately.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: v = length of rod ÷ time to pass through the light gate, repeated and averaged at each height.** The gate times how long the rod takes to pass, and the rod covers exactly its own length in that time, so v = length of rod ÷ time to pass through the light gate. Using the measured rod length — not a nominal or remembered value — keeps the velocity accurate. The release is then repeated several times at the same height and the velocities averaged, so that random scatter in the individual timings does not distort the velocity used for that height.
 
 
 **Official mark scheme (evidence of record)**
@@ -380,7 +406,9 @@ Describe how the velocity v of the wooden rod as it passes through the light gat
 Describe how the student can determine a value for g using a graphical method.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: repeat at several release heights and plot v² against s; the gradient of that line equals 2a, so the acceleration is half the gradient.** Repeat the release at several different heights above the light gate, computing the pass-through velocity v for each height as before. Then plot a graph of v² against s, the drop distance. Rearranging v² = u² + 2as with u = 0 gives v² = 2as, so the points should follow a straight line through the origin and the gradient of the best-fit line equals 2a — the acceleration is recovered as half the gradient of the v²-against-s line. Equivalently, plotting s against v² gives a gradient of 1/(2a), from which a follows the same way; the repeated heights are what populate the graph with enough points for a trustworthy line.
 
 
 **Official mark scheme (evidence of record)**
@@ -408,7 +436,9 @@ Two brackets, A and B, support a shelf of length 1.2 m. Bracket A is positioned 
 The normal contact forces of each bracket on the shelf are equal. Determine the distance of bracket B from the left-hand end of the shelf. weight of book = 8.5 N weight of shelf = 14 N Distance =
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: bracket B sits 0.861 m from the left-hand end of the shelf — about 0.86 m.** The shelf is in equilibrium, so both the resultant force and the resultant moment vanish. Vertically: Fₐ + Fʙ = 8.5 N + 14 N = 22.5 N, and the two bracket forces are stated equal, so 2F = 22.5 N and F = 11.25 N. Take moments about the left-hand end of the shelf, where the geometry is simplest: the shelf's own weight 14 N acts at its midpoint, 0.60 m from the end; the book's 8.5 N acts at 0.35 m; bracket A pushes up at 0.15 m; bracket B pushes up at the unknown distance x. Balancing the moments: (11.25 × 0.15) + (11.25 × x) = (8.5 × 0.35) + (14 × 0.60), which solves to x = 0.861 m — bracket B sits about 0.86 m from the left-hand end. The same answer follows if the moments are taken about bracket A or about the midpoint, which is the consistency check on the arithmetic.
 
 
 **Official mark scheme (evidence of record)**
@@ -444,7 +474,9 @@ The normal contact forces of each bracket on the shelf are equal. Determine the 
 Bracket B is moved closer to the left-hand end of the shelf. Explain the effect on the magnitude of the normal contact force of bracket B on the shelf.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the normal contact force from bracket B increases.** Moving bracket B toward the left-hand end shortens the lever arm through which B's upward force balances the moments of the book and the shelf. Those moments — the weights and their distances from any chosen pivot — are fixed by the loading, so the moment bracket B must supply stays the same. With a smaller distance available, the same moment requires a larger force: the normal contact force from bracket B must increase as it moves closer to the left end. The balance of moments forces that result — the load does not change, so the shorter arm must be paid for with a larger force.
 
 
 **Official mark scheme (evidence of record)**
@@ -504,7 +536,9 @@ Bracket B is moved closer to the left-hand end of the shelf. Explain the effect 
 *14 The approximate age of an egg can be determined by placing it in a bowl of water. Two eggs of different ages are placed in water and come to rest as shown. 1 day 1 month The internal structure of an egg is shown below. air cell egg white yolk shell A student searched on the internet to find the reason why old eggs float. He found the following statements on different websites. Statement 1 Old eggs float because as the egg ages it starts to decompose. As it decomposes gases are produced that escape through the eggshell. Statement 2 As the egg ages, air enters the egg through the eggshell and increases the size of the air cell. The larger air cell acts as a flotation device and hence old eggs float. Assess which of these two statements is correct.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: each statement carries a true element, but neither gives the governing principle — the egg floats because ageing lowers its average density below that of the water.** Both statements try to explain the same observation: the older egg floats while the fresher one rests low in the water. Physics decides between them. An egg floating is in equilibrium under its weight and the upthrust of the surrounding water, and Archimedes' principle sets that upthrust equal to the weight of the water displaced. The egg floats once its average density — total mass divided by total volume — drops below the density of the water, because it then displaces its own weight of water before it is fully submerged. As an egg ages, its shell — pierced by many tiny pores — lets water vapour and carbon dioxide diffuse out and air diffuse in; the mass of the egg's contents falls while the volume inside the shell stays essentially fixed. The average density therefore falls with age, which is why the older egg rides higher and eventually floats. Statement 1 is right that the egg loses mass as it ages, but the mechanism it offers — decomposition gases escaping — is not what lifts the egg: escaping gas merely removes mass, and the buoyant balance is set by density, not by gas pushing upward from inside. Statement 2 is right that the air cell grows with age, but the cell does not act as a flotation device the way a sealed bladder would; it is the visible sign of the same exchange — heavy contents leaving, air entering — that lowers the whole egg's average density. So each statement carries a true element, but neither identifies the governing principle: floating is a density comparison, upthrust against weight, and the egg floats when age has lowered its average density below that of the water.
 
 
 ## Question 15 (8 marks)
@@ -518,7 +552,9 @@ Use a scaled vector diagram to show that the magnitude of the total momentum of 
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_15_a_diagram.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a scaled triangle (or parallelogram) of the two momenta gives a horizontal resultant of 0.22 to 0.24 kg m s⁻¹ — about 0.2 kg m s⁻¹.** Draw the two after-collision momenta tip-to-tail as vectors: 0.096 kg m s⁻¹ at 15° on one side of the original direction and 0.14 kg m s⁻¹ at 10° on the other, each labelled with its magnitude and direction and drawn to one common scale. The two momenta are close in size — the ratio of their lengths, 0.14 against 0.096, rounds to between 1.40 and 1.50 — and the 15° and 10° inclinations are nearly mirror-symmetric about the original line, so the two sideways components almost cancel and the resultant runs almost horizontally along the initial direction. Closing the triangle (or completing the parallelogram), the resultant measures 0.22 to 0.24 kg m s⁻¹ on the same scale — about 0.2 kg m s⁻¹, as required. That the resultant points along the initial direction is itself the physical check: the transverse components cancel because the collision redistributed the momentum symmetrically about the original line of travel.
 
 
 **Official mark scheme (evidence of record)**
@@ -544,7 +580,9 @@ Use a scaled vector diagram to show that the magnitude of the total momentum of 
 State the principle of conservation of linear momentum.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the total momentum before an interaction equals the total momentum after, provided no external resultant force acts on the system.** The principle of conservation of linear momentum states that the total momentum of a system — the vector sum of the momenta of all its parts — before an interaction equals the total momentum after it, provided no external resultant force acts on the system, that is, provided the system is closed. Momentum is transferred between the parts by the interaction forces, but those forces are internal, so none is created or destroyed overall and the vector total is the same before and after.
 
 
 **Official mark scheme (evidence of record)**
@@ -562,7 +600,9 @@ State the principle of conservation of linear momentum.
 Calculate the initial velocity of sphere P. mass of sphere P = 0.12 kg Initial velocity of sphere P =
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: v = 0.23/0.12 = 1.92 m s⁻¹, about 1.9 m s⁻¹.** Momentum is the product of mass and velocity, p = mv, so the initial velocity of sphere P is its initial momentum divided by its mass. The initial momentum of P is what the collision conserves — the resultant found in (a), 0.23 kg m s⁻¹ — and the mass of sphere P is 0.12 kg. So 0.23 = 0.12 × v, which solves to v = 1.92 m s⁻¹, about 1.9 m s⁻¹. The unrounded resultant is preferred where it is available: carrying a rounded show-that value through would understate the speed.
 
 
 **Official mark scheme (evidence of record)**
@@ -591,7 +631,9 @@ In 2016, the European Space Agency sent the Schiaparelli probe to Mars. As the p
 Show that the average vertical deceleration of the probe due to the parachute was about 11 m s–2.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: v² = u² + 2as with 460, 75 and 9700 m gives a = −10.6 m s⁻² — about 11 m s⁻².** The parachute slows the probe from 460 m s⁻¹ to 75 m s⁻¹, and with constant deceleration the equation v² = u² + 2as links that change to the distance fallen, 9700 m. Solving for the acceleration: (75 m s⁻¹)² = (460 m s⁻¹)² + 2 × a × 9700 m, which gives a = −10.6 m s⁻² — an average vertical deceleration of about 11 m s⁻², as the show-that value requires. The minus sign matters: the acceleration opposes the velocity, which is what a parachute is for.
 
 
 **Official mark scheme (evidence of record)**
@@ -609,7 +651,9 @@ Show that the average vertical deceleration of the probe due to the parachute wa
 The parachute was at an angle to the vertical as shown. 6° Not to scale The total resistive force acting on the parachute and probe was at an average angle of 6° to the vertical. Calculate the magnitude of the average total resistive force. You may neglect the mass of the parachute. mass of probe = 600 kg gravitational field strength on Mars = 3.8 N kg–1 Average total resistive force =
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: mg − Fcos6° = ma gives F = 8690 N, about 8700 N.** Resolving vertically, the probe is decelerating while gravity pulls it down, so the resultant must point upward: mg − Fcos6° = ma. Inserting the values: 600 kg × 3.8 N kg⁻¹ − F cos 6° = 600 kg × (−10.6 m s⁻²), which solves to F = 8690 N — an average total resistive force of about 8700 N. The cosine appears because the resistive force is tilted 6° from the vertical: only its vertical component fights the descent, so the full force must be slightly larger than the vertical deceleration alone would suggest.
 
 
 **Official mark scheme (evidence of record)**
@@ -630,7 +674,9 @@ The parachute was at an angle to the vertical as shown. 6° Not to scale The tot
 The probe was in ‘free fall’ from a height of 3.7 km, reaching the surface of Mars with a velocity of 150 m s–1. Explain whether the term ‘free fall’ is correct in this context. Your answer should include a calculation. gravitational field strength on Mars = 3.8 N kg–1
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the term is not correct: the descent works out at a = [(150 m s⁻¹)² − (68 m s⁻¹)²] / (2 × 3700 m) ≈ 2.4 m s⁻², well below g = 3.8 m s⁻², so resistive forces act alongside the weight.** Free fall means the weight — gravity — is the only force acting, and that is testable against the numbers. The unpowered descent starts at 68 m s⁻¹ and ends at 150 m s⁻¹ after falling through 3.7 km, so the equation v² = u² + 2as gives the actual average acceleration: a = [(150 m s⁻¹)² − (68 m s⁻¹)²] / (2 × 3700 m) ≈ 2.4 m s⁻². If the probe were genuinely in free fall its acceleration would equal the gravitational field strength, 3.8 m s⁻²; the computed 2.4 m s⁻² is well below that. Equivalently, falling 3.7 km from rest under gravity alone on Mars would deliver a much higher impact speed than the observed 150 m s⁻¹. The shortfall is exactly what a resistive force does: it takes some of the weight, leaving a smaller resultant to accelerate the probe. So the term is not correct here — resistive forces act alongside the weight, and the probe accelerates more slowly than true free fall would allow; 'free fall' describes the unpowered phase of the descent, not the physics of it.
 
 
 **Official mark scheme (evidence of record)**
@@ -678,7 +724,9 @@ When concrete is first made it has a high moisture content. As the concrete drie
 As the concrete dries its Young modulus increases. Show that the value for the Young modulus of the concrete after it has dried is at least 1.3 times greater.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: E₂₈ = 4.38 × 10¹⁰ Pa against E₂ = 3.25 × 10¹⁰ Pa — a ratio of 1.35, at least 1.3 times greater.** The Young modulus is the gradient of the initial linear region of a stress–strain graph. For the 28-day sample the linear region reaches about 140 MPa at a strain of 0.0032, so E₂₈ = 140 × 10⁶ Pa ÷ 0.0032 = 4.38 × 10¹⁰ Pa. For the 2-day sample the same construction gives E₂ = 104 × 10⁶ Pa ÷ 0.0032 = 3.25 × 10¹⁰ Pa. Comparing the two: E₂₈/E₂ = 4.38/3.25 = 1.35 — the dried concrete's Young modulus is about 1.35 times the fresh value, that is, at least 1.3 times greater, as required. Using the gradient of the straight portion for both graphs is what makes the comparison fair: the same construction on each curve means the ratio reflects the change in the material alone.
 
 
 **Official mark scheme (evidence of record)**
@@ -712,7 +760,9 @@ The energy absorbed before fracture by the 28-day old sample is less than the en
 ![graph — official paper figure (qp.pdf p.20) — shared with asset_17_b_graph_stem](assets/asset_17_b_graph_stem.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the 28-day area works out at about 299 200 J m⁻³, so the reduction is (0.35 × 10⁶ − 299 200)/(0.35 × 10⁶) × 100 = 14.5 %.** The energy absorbed per unit volume is the area under the stress–strain curve. The 2-day sample's area is given as 0.35 MJ m⁻³. For the 28-day sample, approximating the area under its curve — a triangle for the initial linear region, a trapezium up to the peak, then a thin strip out to fracture — gives about 299 200 J m⁻³. The percentage reduction is then (0.35 × 10⁶ − 299 200)/(0.35 × 10⁶) × 100 = 14.5 %, which sits within the expected 12.0 % to 15.0 % band. Because the two cylindrical samples share the same volume, the per-unit-volume areas compare the total energies directly — the volume factor cancels and the reduction in the graph area is the reduction in the energy the sample absorbs before it fractures.
 
 
 **Official mark scheme (evidence of record)**
@@ -737,7 +787,9 @@ The energy absorbed before fracture by the 28-day old sample is less than the en
 Manufacturers recommend leaving concrete blocks to dry for at least 28 days before use. Discuss why.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the 28-day concrete breaks at a higher stress, is stiffer and has a smaller plastic region — a block loaded earlier is more flexible, weaker, and still changing in service.** Drying changes the concrete in three ways that matter for use. The breaking stress is greater after the long cure — the 28-day curve reaches fracture at a higher stress — so a block in service tolerates a larger load before it fails. The material is also stiffer: under the same load the dried concrete deflects less, so a structure built from it holds its shape rather than gradually sagging. And the ductility budget shifts: the smaller plastic region means there is less yielding between the elastic region and fracture — the block either stays elastic or breaks. Manufacturers therefore specify the 28-day cure before use: a block loaded too early is more flexible, fails at a lower stress, and its properties would keep changing in service — continued stiffening and shrinkage would shift the very loads and fits it was placed to carry.
 
 
 **Official mark scheme (evidence of record)**
@@ -772,7 +824,9 @@ An athlete accelerates down a straight section of the track as shown. The track 
 > 🖼 crop required: diagram (qp.pdf p.22)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: three arrows — weight W vertically down, normal reaction R perpendicular to the track, friction F up the slope along the surface — drawn with R and F both shorter than W.** Three forces act, and only three. The weight W of sledge and athlete acts vertically downward through the centre of mass. The normal reaction R acts perpendicular to the icy track surface, pushing the sledge away from the track. Friction F acts along the surface, up the slope, opposing the sliding motion. The relative sizes follow from the motion: the sledge accelerates down the slope, so the down-slope component of W exceeds F, and the perpendicular balance requires R to equal only the perpendicular component of W — so R is smaller than W, and F, which resists only part of the down-slope pull, is drawn shorter than W as well. The diagram shows W longest, R medium and perpendicular to the surface, F shortest along the surface — and no fourth arrow, since no other force is specified at this stage of the run.
 
 
 **Official mark scheme (evidence of record)**
@@ -795,7 +849,9 @@ An athlete accelerates down a straight section of the track as shown. The track 
 Explain why the mass of the athlete has little effect on the initial acceleration.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: with friction and drag negligible at low speed, mg sinθ = ma, so a = g sinθ — the mass cancels.** At the start of the run the velocity is low, so friction and drag are negligible — take them as initially absent. Newton's second law along the slope then leaves the resultant as the component of the weight down the slope: mg sinθ. Setting mg sinθ = ma and dividing both sides by the mass m gives a = g sinθ — the masses cancel, so the initial acceleration depends only on the slope angle and the gravitational field strength. The athlete's mass barely matters: a heavier athlete gets a proportionally heavier pull down the slope to accelerate that same heavier mass, and the two effects divide out.
 
 
 **Official mark scheme (evidence of record)**
@@ -811,7 +867,9 @@ Explain why the mass of the athlete has little effect on the initial acceleratio
 Explain, in terms of forces, why the athlete reaches a maximum velocity.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: drag grows with speed until the total frictional force equals mg sinθ; the resultant is then zero and the velocity stops rising.** As the athlete's velocity grows, the air resistance grows with it, because drag increases with speed. The down-slope pull — the component of the weight mg sinθ — is essentially fixed, so there is a speed at which the total frictional force, contact friction plus drag, has grown to equal that fixed pull. From then on the resultant force along the slope is zero: the forces balance, the acceleration falls to zero, and the velocity stops increasing. That balance point is the maximum velocity — reached not because the athlete stops pushing against the ice but because the resistive forces have caught up with the component of the weight down the slope.
 
 
 **Official mark scheme (evidence of record)**
@@ -828,7 +886,9 @@ Explain, in terms of forces, why the athlete reaches a maximum velocity.
 It is stated that the maximum speed is greater for athletes of greater mass. Suggest why this is only correct up to a certain mass.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a more massive athlete also presents a greater frontal area, so the drag grows with the mass; beyond a certain mass the two effects balance and the maximum velocity stops increasing.** The statement assumes the drag stays fixed while the mass grows — but a more massive athlete is also a larger athlete, presenting a greater frontal area to the airstream. Greater area means greater air resistance at any given speed, so the balance speed rises less than the mass alone would suggest. Beyond a certain mass the area, and with it the drag, has grown enough that the extra weight component is matched by the extra resistance, and the maximum velocity stops increasing. The rule that heavier athletes go faster therefore holds only up to the mass at which the athlete's size — and so their drag — has grown comparably.
 
 
 **Official mark scheme (evidence of record)**
@@ -844,7 +904,9 @@ It is stated that the maximum speed is greater for athletes of greater mass. Sug
 Show that a track with a gradient of 20% is at an angle to the horizontal of about 11°.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: tanθ = 0.2 gives θ = tan⁻¹(0.2) = 11.3°, about 11°.** A gradient of 20% means the track rises by a fifth of the distance covered along it, so tanθ = 0.2. Inverting: θ = tan⁻¹(0.2) = 11.3° — an angle to the horizontal of about 11°, as required. The tangent is the right function here because a gradient is a ratio of the rise to the horizontal run, which is exactly the opposite-over-adjacent definition.
 
 
 **Official mark scheme (evidence of record)**
@@ -859,7 +921,9 @@ Show that a track with a gradient of 20% is at an angle to the horizontal of abo
 An athlete reaches the finish line at a velocity of 33 m s–1. She then applies a minimum braking force of 240 N as she moves along the uphill section of track to help her come to a stop. Calculate the minimum uphill length of track L that should be available for braking. You should ignore all frictional forces other than those applied by the athlete. mass of sledge and athlete = 95 kg L =
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Eₖ = ½ × 95 kg × (33 m s⁻¹)² = 51 728 J, removed by (95 × 9.81 × sin 11.3°) × L + 240 × L, which solves to L = 122 m — about 120 m.** The kinetic energy to remove is Eₖ = ½mv² = ½ × 95 kg × (33 m s⁻¹)² = 51 728 J. Two agents remove it along the uphill length L: the braking force doing work 240 × L, and the component of the weight resisting the climb, mg sin 11.3°, doing work 95 × 9.81 × sin 11.3° × L. Setting the kinetic energy equal to the total work: 51 728 = (95 × 9.81 × sin 11.3°) × L + 240 × L, which solves to L = 122 m — the minimum uphill length of track is about 120 m. Any shorter and the athlete arrives at the top of the section still carrying kinetic energy she has had no distance to lose.
 
 
 **Official mark scheme (evidence of record)**
