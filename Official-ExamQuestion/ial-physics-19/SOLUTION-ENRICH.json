@@ -1,7 +1,7 @@
 {
  "schema": "syllabai.official-solution-enrichment/0.1",
  "lane": "ial-physics-19",
- "wave": "T-OEQ-IAL-PHYSICS-1 Wave G (RUN-007) pilot: 2019-06 WPH11-01 + Wave H (RUN-008): 2019-01 WPH11-01 + Wave I (RUN-009): 2019-10 WPH11-01 + Wave J (RUN-010): 2020-01 WPH11-01",
+ "wave": "T-OEQ-IAL-PHYSICS-1 Wave G (RUN-007) pilot: 2019-06 WPH11-01 + Wave H (RUN-008): 2019-01 WPH11-01 + Wave I (RUN-009): 2019-10 WPH11-01 + Wave J (RUN-010): 2020-01 WPH11-01 + Wave K (RUN-011): 2020-06 WPH11-01",
  "entries": {
   "2019-06-01:1": {
    "solutionMd": "**Answer: D.** A scalar quantity is specified completely by a magnitude with a unit, while a vector also needs a direction. kg m−3 is the unit of density — mass divided by volume — and density has no direction, so this unit could only ever belong to a scalar. A is wrong because m s−1 is the unit of velocity, a vector; it is also the unit of speed, which is scalar, so it is not exclusively scalar. B is wrong because m s−2 is the unit of acceleration, which is a vector. C is wrong because kg m s−2 is the unit of force, a vector. Only kg m−3 serves a purely scalar quantity.",
@@ -642,6 +642,206 @@
    "solutionMd": "**Answer: C.** Each marked point names a different stage of the wire's behaviour. The limit of proportionality is where the straight-line region ends and force stops being proportional to extension; the elastic limit is the point beyond which the wire no longer returns to its original length when unloaded; and the yield point is where the wire continues to extend under almost no extra force. On the printed graph P marks the yield point, Q the elastic limit and R the limit of proportionality, which is exactly the identification in row C. A is wrong because every one of its three columns misidentifies its point. B is wrong because it swaps the P and Q columns, calling the first bend the elastic limit when the graph's first feature is the yield behaviour. D is wrong because it swaps the Q and R columns, placing the limit of proportionality in the middle of the curve where the elastic limit actually sits.",
    "review": "authored-r0",
    "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave J (2020-01)"
+  },
+  "2020-06-01:1": {
+   "solutionMd": "**Answer: C.** The newton is the unit of force, and force is the one quantity here that is always a vector: it carries the direction in which it pushes or pulls, and the whole apparatus of vector addition (resultants, components, equilibrium triangles) is built around it. A is wrong because the joule measures energy or work done, and energy has no direction — it is a scalar. B is wrong because the metre measures distance, the scalar twin of displacement. D is wrong because the watt measures power, the rate of energy transfer, which is again a scalar: a lamp's power rating says nothing about direction. Only the newton belongs exclusively to a vector quantity.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:10": {
+   "solutionMd": "**Answer: C.** On a displacement-time graph the gradient is the velocity, and the ball's velocity changes continuously through the fall and the rebound: it grows during the drop, reverses at the floor, and shrinks during the rise. The curve must therefore be smoothly curved in both stages, steepening as the ball speeds up and flattening as it slows — exactly what option C shows. B is wrong because its straight-line segments mean a constant velocity through each stage, which contradicts the continuous speeding up and slowing down. D is wrong for the same reason: straight sections cannot represent the changing velocity of a ball under gravity. A is wrong because its displacement jumps apparently instantly, which would require an enormous velocity that nothing in this slow, gravity-driven motion supports.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:11-a": {
+   "solutionMd": "**Answer: each litre releases 32 MJ and the journey burned 65 litres, so the fuel supplied 32 × 65 = 2080 MJ of energy in total. The journey lasted 8 hours, which is 8 × 3600 = 28 800 s. Power is energy transferred divided by time, so dividing the 2080 MJ of fuel energy by the 28 800 s journey time gives the average power input: 72.2 kW, which rounds down to the guide value of about 70 kW.** The rate of energy supply is what the engine receives from the fuel each second, and the division shows the input sits a little above 70 kW, comfortably consistent with the printed guide value.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:11-b": {
+   "solutionMd": "**Answer: the work the engine delivers is its average force times the distance travelled: the 2.1 kN force acts over the 730 km journey, giving 1.53 × 10⁶ kJ of delivered work in total. The journey time is 8 × 3600 = 28 800 s, and dividing the delivered work by that time gives the average power output: 53.2 kW — about 50 kW as the guide value suggests.** The average force acting over the whole distance gives the useful mechanical energy the engine delivered, and dividing it by the journey time turns that energy into a power. The result lands just above 50 kW, consistent with the printed guide value.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:11-c": {
+   "solutionMd": "**Answer: the efficiency is the useful power output divided by the total power input: 53.2 ÷ 72.2 = 0.74, so the engine is 74 percent efficient.** The engine receives 72.2 kW from the burning fuel but delivers only 53.2 kW of useful mechanical power to the wheels, so roughly a quarter of the fuel's energy leaves as heat and sound rather than motion. Expressing the ratio as a fraction gives 0.74, and as a percentage it is 74 — the efficiency of the engine, quoted to the two figures the input and output values support.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:12-a": {
+   "solutionMd": "**Answer: no — R and W are not a Newton's third law pair.** W is the weight: the gravitational pull of the Earth on the rider and unicycle, a non-contact field force. R is the push of the ground on the unicycle, a contact reaction force. A true third-law pair must be the two halves of one interaction: the same type of force, equal in size, acting on two different bodies. Here R and W are different types of force (gravitational versus contact), and they act on the same object — the rider-plus-unicycle — rather than on each other's bodies. The genuine partners are different forces altogether: the pull of the rider-unicycle on the Earth balances W, and the push of the unicycle on the ground balances R. So the two vertical forces are an equilibrium pair, not a third-law pair.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:12-b": {
+   "solutionMd": "**Answer: the unicycle moves at constant speed in a straight line because the resultant force on it is zero in both directions.** Vertically, the upward push R from the ground balances the downward weight W exactly, so there is no vertical acceleration and the unicycle stays at the same height. Horizontally, the forward frictional force from the ground on the wheel (the push that keeps the unicycle moving) is balanced by the backward drag of the air and any rolling resistance, so the horizontal resultant is zero too. With zero resultant force in every direction, Newton's first law applies: the unicycle continues at its constant forward speed, neither speeding up, slowing down, nor changing direction.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:13-a": {
+   "solutionMd": "**Answer: X is the tension in the aluminium wire pulling the flagpole toward the wall; Y is the push (reaction) of the hinge on the flagpole at O; Z is the weight of the flagpole, the gravitational pull acting down through its centre of gravity.** A free-body diagram shows only the external forces acting on the body itself. The wire can only pull, so X is a tension directed along the wire away from the pole. The hinge supports the pole and can push in any direction the wall requires, so Y is the contact force at the hinge. Z is the weight, the one non-contact force in the diagram, drawn vertically downward from the pole's centre of gravity. Labelled that way, the three arrows are the complete set of forces exerted on the flagpole by the wire, the hinge and the Earth.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:13-b": {
+   "solutionMd": "**Answer: no — the wire will not break: the tension works out at about 322.7 N, below the 350 N breaking value.** Take moments about the hinge O, using the principle of moments. The weight of the flagpole and flag, 15 kg × 9.81 = 147.15 N, acts at the centre of the 1.2 m pole, 0.6 m from O, giving a clockwise moment of 15 × 9.81 × 0.6 = 88.29 N m. The wire, attached 0.8 m from the wall at 20° to the pole, supplies an anticlockwise moment of T × 0.8 × sin 20° — only the component of T perpendicular to the pole turns it, and 0.8 × sin 20° = 0.2736 m is the perpendicular lever arm. Setting the moments equal, 88.29 ÷ 0.2736 = 322.7 N. That is comfortably below 350 N, so the wire survives; the comparison can also be made in moments, since the greatest moment the wire could supply before breaking is 350 × 0.2736 = 95.77 N m, still larger than the 88.29 N m the weight demands.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:14": {
+   "solutionMd": "**Answer: the graph starts at g because the skydiver begins from rest with only weight acting, then falls toward zero as drag grows, dips sharply negative when the parachute opens at t1, and returns to zero at a lower speed — the second, slower terminal velocity — before landing at t2.** At the moment of exit the vertical speed is zero, so the air resistance is zero and the resultant force is the full weight: the acceleration is a maximum, g downward. As she speeds up, the air resistance grows with speed, the downward resultant shrinks, and the acceleration falls smoothly toward zero: the forces are then balanced and the first, faster terminal velocity is reached. Opening the parachute at t1 suddenly makes the air resistance greater than the weight, so the resultant points upward: the acceleration flips negative and the skydiver decelerates. As her speed falls, the drag falls with it, until drag and weight balance again — the second terminal velocity, lower than the first because the balance now happens at a smaller speed. The acceleration then stays at zero through the steady descent to landing at t2.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:15-a-i": {
+   "solutionMd": "**Answer: so that the sphere has already reached its terminal velocity by the time it reaches the top band.** A sphere released at the surface starts with no viscous drag acting, because drag only appears once the sphere moves through the oil. It therefore accelerates at first, and it needs some distance of travel through the oil before the growing drag builds up to balance the weight — that is where the falling becomes constant-velocity motion. If the top band sat at the surface itself, the timed run would include this early accelerating stage, and the measured time would not correspond to steady motion. Placing the band a short distance down lets the transient part of the fall happen above the timed section, so the timing measures the uniform terminal velocity the viscosity calculation depends on.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:15-a-ii": {
+   "solutionMd": "**Answer: a third band makes the timing self-checking — it lets the student compare the average velocities over two separate distances and so confirm that terminal velocity really has been reached.** With three bands there are two timed sections instead of one, so more than one distance can be timed for the same fall. An average value for the time, and hence for the speed, can then be calculated across the sections, which improves the precision of the result. More importantly, if the sphere has genuinely reached terminal velocity, the two sections must yield the same velocity; a disagreement between them would show that the sphere was still accelerating, warning the student that the constant-velocity assumption behind the viscosity calculation is not yet valid. Either benefit — averaging for precision, or the consistency check for the terminal-velocity assumption — justifies adding the band.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:15-b-i": {
+   "solutionMd": "**Answer: the weight of the solid sphere.** The volume of a sphere is 4πr³/3, and multiplying that volume by the density ρs of the sphere's material gives its mass; multiplying the mass by g turns it into the gravitational force on the sphere — its weight. Every factor in the expression points to that reading: the cube of the radius builds the volume, the sphere's density converts volume to mass, and g converts mass to weight. This is the downward force in the force balance the experiment sets up.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:15-b-ii": {
+   "solutionMd": "**Answer: the weight of the oil displaced by the sphere — in other words, the upthrust.** The same spherical volume, 4πr³/3, filled this time with the oil's density ρo, is exactly the mass of oil the submerged sphere has pushed out of the way, and multiplying by g gives the weight of that displaced oil. That is precisely what Archimedes' principle calls the upthrust: the upward force the fluid exerts on a submerged body equals the weight of the fluid the body displaces. So the expression is the upward member of the force balance, opposing the sphere's weight.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:15-b-iii": {
+   "solutionMd": "**Answer: the viscous drag on the sphere — the frictional force the oil exerts on it as it moves through the fluid.** The expression is Stokes' law itself: for a sphere of radius r moving at speed v through a fluid of viscosity η, the drag force is 6πrηv. It grows with the sphere's size, with the oil's stickiness and with the speed — faster motion stirs the fluid layers harder and so meets more resistance. In the experiment this is the upward-acting resistive force that, together with the upthrust, balances the sphere's weight once terminal velocity is reached.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:15-b-iv": {
+   "solutionMd": "**Answer: the most likely reason is that the oil was warmer than the printed 24 °C when the student took the readings.** The viscosity of a liquid falls as its temperature increases, because warmer oil flows more freely and exerts less drag on the sphere; if the oil in the cylinder had warmed above 24 °C, the measured terminal velocity would have been faster than the accepted-value experiment, driving the calculated viscosity below the accepted 41 mPa s. Alternative measurement-side explanations exist: the measured diameter of the sphere could have been less than its true value, the measured time could have been shorter than the true time, or the distance between the bands could have been measured as greater than the true distance — each of these shifts the calculated viscosity downward in the same way.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:16-a-i": {
+   "solutionMd": "**Answer: point K is the limit of proportionality.** Up to K the graph is a straight line through the origin: the force is proportional to the extension, and Hooke's law is obeyed. At K the graph first bends away from that straight line, so beyond K the force is no longer proportional to the extension — equal steps of force no longer produce equal steps of extension. K therefore marks exactly where the linear, Hooke's-law region ends; it is not the point where the spring loses its elasticity altogether, which is the later point L.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:16-a-ii": {
+   "solutionMd": "**Answer: point L is the elastic limit.** Beyond L the spring behaves plastically: it no longer returns to its original length when the deforming force is removed, and the permanent stretch stays in the spring — it has been permanently deformed. Below L, by contrast, the spring is still elastic: once the load is taken off, all the extension disappears and the spring recovers its original length. That is the significance of L: it is the boundary between reversible, elastic behaviour and irreversible, plastic behaviour, and loading a spring past L damages its calibration for future use.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:16-a-iii": {
+   "solutionMd": "**Answer: because the spring's stiffness has changed — its spring constant is smaller on unloading than it was on loading.** The gradient of a force-extension graph is the spring constant, so a different gradient means the spring constant itself is different on the way down. The earlier loading pushed the spring past its elastic limit, so it was plastically deformed: the coil spacing and the material's internal structure were altered, leaving the spring permanently easier to stretch per unit force. It is not the Young modulus being read here — for a whole spring the relevant stiffness measure is the spring constant — and the smaller unloading gradient records the spring's altered, damaged state.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:16-b": {
+   "solutionMd": "**Answer: the graph keeps exactly the same shape but is shifted to the right, starting from a positive extension at zero force.** Forgetting to subtract the original length adds that constant original length to every recorded extension, so each plotted extension is the true extension plus the same fixed offset. The physics is untouched — equal force steps still give equal extension steps — so the line has the same gradient and the same straight-line character as the correct graph. What changes is the starting point: at zero force the plotted extension is not zero but the original length of the spring, so the whole line sits displaced along the extension axis with the same slope as before.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:16-c": {
+   "solutionMd": "**Answer: because the same load stretches two identical springs in a row, so the total extension doubles and the combination is half as stiff.** The same force acts through both springs — the tension is the same at every point of the chain — and since the springs are identical, each one extends by the same amount it would individually under that force. The combined extension is therefore twice the single-spring extension. With F = kΔx for a spring, the stiffness is inversely proportional to the extension produced by a given force: doubling the extension for the same force halves the effective spring constant of the arrangement. Equivalently, only half the force would be needed to give the pair the same total extension that one spring alone would take.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:17-a-i": {
+   "solutionMd": "**Answer: the path leaves the launch position at an initial angle of about 30° above the horizontal and curves with a parabolic shape, rising to a single maximum and descending to the sea.** A projectile launched at an angle follows this shape: horizontally it moves at a constant velocity, while vertically gravity first slows the upward motion to a stop at the top of the flight and then speeds up the downward motion. The combination of steady horizontal motion and uniformly changing vertical motion is precisely a parabola. The curve should leave the launch position × climbing at roughly 30°, as the answer to the next part confirms for the launch speed, and should fall toward the sea with the same steepening shape, symmetric about the highest point.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:17-a-ii": {
+   "solutionMd": "**Answer: at the top of the flight the vertical velocity is momentarily zero, so taking upward as positive: 0 = (u sin 30°)² − 2 × 9.81 × 42. Rearranged, the launch's vertical component obeys (u sin 30°)² = 2 × 9.81 × 42 = 824.04, so u sin 30° = 28.7 m s⁻¹ — the vertical part of the launch velocity that delivers the 42 m maximum height against gravity. Dividing by sin 30° recovers the full launch speed: u = 57.4 m s⁻¹, which rounds to the guide value of about 60 m s⁻¹. The key step is seeing that only the vertical component, u sin 30°, is governed by the vertical equation of motion; the horizontal component plays no part in reaching the maximum height.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:17-a-iii": {
+   "solutionMd": "**Answer: yes — the flare stays within sight of the rescue boat.** The horizontal component of the launch velocity is constant: 57.4 × cos 30° = 49.7 m s⁻¹. The time of flight comes from the vertical motion, 0 = 28.7 × t − 0.5 × 9.81 × t², which gives t = 5.85 s from launch to splash-down. The horizontal distance the flare covers is then 49.7 × 5.85 = 291 m, so it flies about 291 m toward the rescue boat before hitting the sea. The boat was 8.2 km away, so at splash-down the flare is still 7.9 km from the rescue boat — the 291 m flight has eaten only a sliver of the 8.2 km gap — which is less than the 8.0 km maximum distance at which the flare is visible. The flare therefore travels far enough to be seen from the rescue boat.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:17-b": {
+   "solutionMd": "**Answer: that air resistance on the flare is negligible.** The whole calculation treats the flare as a projectile under gravity alone: the vertical motion uses the constant downward acceleration g, and the horizontal motion keeps its constant velocity precisely because no horizontal force acts. Real drag would rob the flare of horizontal speed and shorten both its range and its flight time, so the conclusion in (a)(iii) rests on the assumption that the drag is small enough to ignore over the 291 m flight. Stating that assumption — air resistance ignored, or negligible — is what makes the projectile model a fair description of this flare.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:18-a": {
+   "solutionMd": "**Answer: momentum is conserved in the impact with the disc: the total momentum before equals the total momentum after.** Before the hit, only the mallet moves: 0.17 × 1.6 = 0.272 kg m s⁻¹ of momentum, all of it forward. After the hit the mallet keeps 0.17 × 0.3 = 0.051 kg m s⁻¹, so the disc must carry the rest: 0.272 − 0.051 = 0.221 kg m s⁻¹. The disc's mass is 0.035 kg, so its speed is 0.221 ÷ 0.035 = 6.3 m s⁻¹, in the forward direction. The mallet slows from 1.6 to 0.3 m s⁻¹ because it has delivered momentum to the disc; the disc, being much lighter, takes that momentum at a much higher speed. Frictional forces are negligible over the brief contact, so the total momentum before and after the collision is the same.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:18-b": {
+   "solutionMd": "**Answer: the frictional force is about 6.6 N.** At the bottom of the ramp the disc's kinetic energy is ½ × 0.035 × 5.0 × 5.0, which works out at 0.44 J. Climbing 6.5 cm up the 30° ramp raises it through a vertical height of 0.065 ÷ 2 = 0.0325 m, since sin 30° = ½, so the gain in gravitational potential energy is 0.035 × 9.81 × 0.0325 = 0.0112 J. The rest of the kinetic energy is spent working against friction over the 6.5 cm path: 0.44 − 0.0112 = 0.43 J of work done against the frictional force. Since work done is force times distance, the frictional force is 0.43 ÷ 0.065 = 6.6 N. Energy conservation does the whole job: what the motion starts with either becomes height or is dissipated by friction, and the friction share, divided by the distance travelled up the ramp, is the frictional force.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:19-a-i": {
+   "solutionMd": "**Answer: a greater distance between the pylons — a longer unsupported span of cable.** With the towers placed further apart, the same weight of cable hangs between fewer supports, and the cable must dip further below the line of support before the tension in it can hold that longer span up. The same effect follows from any change that loads the cable more heavily between the same pylons: a greater weight, mass or density of the cable per metre means more downward pull for the two support tensions to balance, and the sag grows to give those tensions a larger vertical component. Either a longer span or a heavier cable increases the sag.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:19-a-ii": {
+   "solutionMd": "**Answer: the weight is held up by the vertical components of the tension at the two supports: Mg = 2T sin θ, where θ is the angle the cable makes with the horizontal at the pylons.** As the sag increases, the cable hangs more steeply at its ends, so θ — and with it sin θ — increases. The weight of the cable is fixed, so the product T sin θ must stay equal to the same Mg; with sin θ grown, T itself must shrink for the product to hold constant. A slack, strongly sagging cable therefore leans on direction rather than size — a larger vertical component per newton of tension — while a taut cable, with a small θ, needs a much larger tension to supply the same vertical support. That is why the tension decreases as the sag increases.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:19-b-i": {
+   "solutionMd": "**Answer: the Young modulus is the gradient of the straight, proportional region of the stress-strain graph — the region from 0 up to 300 MPa.** Reading the stress and strain over that linear region and dividing stress by strain gives E steel = 1.5 × 10¹¹ Pa to 1.8 × 10¹¹ Pa, depending on exactly where on the line the readings are taken; a tangent from the origin gives the same result. The printed guide value of about 2 × 10¹¹ Pa is the same quantity to one significant figure: steel's stiffness is of that order, and the graph's gradient confirms it.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:19-b-ii": {
+   "solutionMd": "**Answer: the tension in a span is the tension per metre times the span: 0.62 × 270 = 167.4 N.** Dividing that force by the cross-sectional area of one steel strand, 2.3 × 10⁻⁶ m², gives the stress it carries: 167.4 ÷ 2.3 = 72.8 in units of MPa once the micro-metre-squared area is accounted for — about 70 MPa, the guide value. The working stress comes out as 72.8 MPa, comfortably consistent with about 70 MPa, and small enough that the strand stays far inside the proportional region of the steel graph.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:19-b-iii": {
+   "solutionMd": "**Answer: steel and aluminium divide the roles — the steel core provides the stiffness that keeps the cable's stretch and sag small, while the aluminium strands carry the conductivity that is the point of the cable.** Under the same working stress of 70 MPa, the strain of steel read from the graph is only 0.0005, so over the 270 m span a steel member would stretch just 0.14 m; the aluminium strand, stretched by 0.95 m under the same conditions, extends nearly seven times further. A cable built only from aluminium would therefore sag much more between pylons, while a core of steel takes much of the load with far less extension, stiffening the whole cable and reducing the total extension and sag. Surrounding that core with aluminium keeps the excellent conduction and lightness that steel alone cannot offer: the combination is strong, stiff enough, and still a good conductor.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:2": {
+   "solutionMd": "**Answer: B.** Newton's third law pairs are the two halves of one interaction: the box pushes on the ramp exactly as hard, and in the opposite direction, as the ramp pushes on the box. The frictional force F is the ramp gripping the box, so its corresponding force is the box dragging back on the ramp — F belongs with the ramp. The normal contact force R is the ramp's push holding the box off the surface, so its corresponding force is the box pressing down on the ramp — R belongs with the ramp too, which is option B. A is wrong because the air resistance D is an interaction with the air: its third-law partner acts on the air, not the ramp. C is wrong because the weight W is the Earth's gravitational pull on the box, whose partner acts on the Earth, and D's partner acts on the air. D is wrong for the same reason about W.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:3": {
+   "solutionMd": "**Answer: D.** Between P and Q the car loses height, so gravitational potential energy converts into kinetic energy. The drop is the difference in heights, 75 − 30 = 45 m, and the energy equation for a fall from rest gives speed squared as twice g times the drop: 2 × 45 = 90, so v² = 90 g and the speed at Q is √90 g, option D. A is wrong because it subtracts two separate free-fall speeds, each carrying its own factor of √2, as if the car fell from P and Q independently to the ground. B is wrong because it doubles both heights before subtracting — that still describes two separate falls, not the single 45 m drop the car actually makes. C is wrong because it uses the correct 45 m drop but omits the factor of 2 that links v² to the fall height: √45 g would follow from v² = gh, which is not the energy equation.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:4": {
+   "solutionMd": "**Answer: B.** A change of velocity is always final minus initial, with the signs kept: the car slows from +50 to +20 while still travelling north, so the change is 20 − 50 = −30 m s⁻¹. The minus sign records that the velocity has shrunk in the + direction — the acceleration points south even though the car never turns around. Working it the other way, 50 − 20 = 30 gives the size of the change but loses the direction information. A is wrong because +30 m s⁻¹ would mean the car sped up to 80 m s⁻¹ northwards. C is wrong because +70 m s⁻¹ corresponds to adding the speeds, which would give a final velocity of 120 m s⁻¹. D is wrong because −70 m s⁻¹ is what you would record if the car ended up moving at 20 m s⁻¹ southwards, a full reversal it never made.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:5": {
+   "solutionMd": "**Answer: D.** To add two vectors by diagram, draw them tip-to-tail at their true scale: Q starts where P ends, and the resultant R is the arrow that closes the triangle, running from the tail of P to the tip of Q. Only drawing D does that: R joins the start of P to the end of Q, with the correct length and the correct direction. A is wrong because its R points the wrong way — it does not run from the start of the chain to its end. B is wrong for the same reason: the arrow drawn as R cannot be the sum of P and Q because its direction is reversed. C is wrong because R is drawn along the wrong diagonal of the completed parallelogram — it closes the shape from the wrong corner, which gives the difference of the two forces, not their resultant.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:6": {
+   "solutionMd": "**Answer: D.** Efficiency is the useful output divided by the total input, so the input must be the output divided by the efficiency fraction: E = 120 ÷ 0.68 = 176.5 J, roughly one and three-quarters times the useful energy — the lamp wastes the rest. Because the efficiency is less than one, the supplied energy must come out larger than the 120 J that was usefully transferred. A is wrong because multiplying by 100 inserts a spurious percentage factor on top of an already-fractional efficiency, and it multiplies instead of divides. B is wrong because 0.68 × 120 gives less energy than the lamp actually delivered — an input smaller than its own output is impossible. C is wrong because dividing 120 by 0.68 is right but the extra factor of 100 is spurious: the efficiency is given as the fraction 0.68, not as a percentage needing conversion.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:7": {
+   "solutionMd": "**Answer: B.** For a sphere released from rest, the drop distance depends only on the fall time and on g itself, through the constant-acceleration relation for a fall from rest — so measuring just the displacement s and the fall time t is enough to solve for g. Displacement is one reading with a rule and time is one reading with a timer, so option B needs the fewest measurements. A is wrong because an initial velocity cannot be read directly: deducing any velocity from the motion needs at least a second measurement, so this pair costs more readings than it saves. C is wrong because the final velocity again requires extra measurements to obtain before it can be combined with the displacement. D is wrong for the same reason — the final velocity is not itself directly measurable, and pairing it with time still leaves an extra quantity to determine.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:8": {
+   "solutionMd": "**Answer: C.** The work done in stretching the wire is the average force times the extension. The final force is the stress times the area, σA, and for an elastic stretch the force grows linearly from nothing, so the average force is half of it: W = ½ σ A Δx, which is option C. A is wrong because σ divided by A does not give a force at all — dividing stress by area yields meaningless units here, since stress is already force per unit area. B is wrong for the same reason and further squares the extension, Δx², which has no basis: the work is linear in the distance stretched. D is wrong because it squares Δx — only the force averages to half, the extension stays as the single measured distance, so the extra square overcounts the work.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
+  },
+  "2020-06-01:9": {
+   "solutionMd": "**Answer: B.** The graph starts from zero velocity, so the ball was released from rest — it was dropped, not thrown: that alone excludes C and D, which both begin with an upward throw. While falling the speed grows steadily, giving one straight segment; at the bounce the velocity reverses abruptly and then shrinks back to zero as the ball rises. Comparing the two areas under the graph settles the rest: the area below the time axis (the upward rebound) is visibly smaller than the area above it (the downward fall), so the ball leaves the floor slower than it arrived and rebounds to a lower position — option B. A is wrong because equal areas above and below the axis would mean the ball returned to its original height, which the unequal areas contradict.",
+   "review": "authored-r0",
+   "source": "authored from the printed QP + MS of record (topic.json official_mark_scheme.text_md + mark_points), T-OEQ-IAL-PHYSICS-1 Wave K (2020-06)"
   }
  }
 }
