@@ -1,6 +1,6 @@
 # 4PH1/2PR — 2023-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-01:4PH1/2PR` · qp sha256 `a0480a8a2b6771b6…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-01:4PH1/2PR` · qp sha256 `a0480a8a2b6771b6…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -16,7 +16,10 @@ The y‑axis label is missing. Which of these is the correct label for the y‑a
 - **(D)** vector magnitude
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (absolute magnitude);
 > B is incorrect because apparent magnitude is how bright the star appears on
@@ -33,7 +36,10 @@ The box contains words to identify the shaded areas P, Q and R on the Hertzsprun
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_1_b_diagram_stem](assets/asset_1_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > P: white dwarfs; reject if more than one
 > given
@@ -51,7 +57,10 @@ Explain which side of the diagram contains stars with the highest surface temper
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_1_b_diagram_stem](assets/asset_1_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of the left-hand side; allow ‘blue’
 > allow use of letter P to
@@ -73,7 +82,10 @@ This is a question about electromagnetic waves.
 State which colour in the visible spectrum has the shortest wavelength.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > violet; reject purple, ultraviolet, UV
 
@@ -84,7 +96,10 @@ State which colour in the visible spectrum has the shortest wavelength.
 Explain a hazard of ultraviolet radiation to the human body.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that UV causes mutations/damage (in allow kills cells/tissue, sunburn,
 > cells); burns skin
@@ -97,7 +112,10 @@ Explain a hazard of ultraviolet radiation to the human body.
 State the formula linking speed, wavelength and frequency of a wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > speed = frequency × wavelength; allow standard symbols and
 > rearrangements e.g. f = v/λ
@@ -110,7 +128,10 @@ State the formula linking speed, wavelength and frequency of a wave.
 Calculate the frequency of radio waves with a wavelength of 15 m. [speed of light = 300 000 000 m/s] frequency = Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement;
 > evaluation; -1 for POT error
@@ -131,7 +152,10 @@ A tumble dryer is a household device that dries clothes. The clothes rotate in a
 Name a device the student could use to measure a force.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > newtonmeter; allow spring balance,
 > spring scale,
@@ -145,7 +169,10 @@ Name a device the student could use to measure a force.
 State the independent and dependent variables in this investigation. independent dependent
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > independent: material (of the squares); allow cloth
 > ignore ‘squares’ on its
@@ -159,7 +186,10 @@ State the independent and dependent variables in this investigation. independent
 State a control variable in this investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > • speed (of rotation);
@@ -176,7 +206,10 @@ State a control variable in this investigation.
 Explain how the squares of material stick together. Use ideas about electrostatic charge in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. idea of friction (between pieces of allow rubbing for friction
@@ -199,7 +232,10 @@ The table shows some of the student’s results. Mean force to separate squares 
 ![table — official paper figure (qp.pdf p.9)](assets/asset_3_c_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > bar chart; allow bar graph
 > ignore histogram
@@ -213,7 +249,10 @@ The table shows some of the student’s results. Mean force to separate squares 
 State the formula linking charge, current and time.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > charge = current × time (taken); allow standard symbols
 > and rearrangements e.g.
@@ -228,7 +267,10 @@ State the formula linking charge, current and time.
 When the squares of material are pulled apart there is a small spark. There is a current of 4.3 × 10⁻⁶ A in the air for a time of 2.3 × 10⁻³ s. Calculate the charge that is transferred. charge = C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation; -1 for POT error
@@ -250,7 +292,10 @@ Diagram 1 shows a circuit built by a student. 83 mA 17 Ω 6.2 Ω 228 mA Diagram 
 State the formula linking voltage, current and resistance.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltage = current × resistance; allow standard symbols and
 > rearrangements
@@ -264,7 +309,10 @@ State the formula linking voltage, current and resistance.
 Calculate the voltage across the 17 Ω resistor. voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of mA to A;
 > substitution;
@@ -283,7 +331,10 @@ Calculate the voltage across the 17 Ω resistor. voltage = V
 State the voltage across the 6.2 Ω resistor. voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.4 (V) allow ecf from (ii)
 > allow 1.41, 1.414 1.4136 (V)
@@ -298,7 +349,10 @@ State the voltage across the 6.2 Ω resistor. voltage = V
 Calculate the current in the battery. current = mA
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of addition of the two currents;
 > 311 mA; accept 0.311 A
@@ -312,7 +366,10 @@ Diagram 2 shows a second circuit built by the student using the same battery and
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_4_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. current decreases;
@@ -335,7 +392,10 @@ A transformer is used to charge a mobile phone. The diagram shows a label on the
 Explain how the information in the label shows that the transformer is a step‑down transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > output voltage is less than input voltage; allow voltage decreases
 > output current is greater than input current; allow current increases
@@ -347,7 +407,10 @@ Explain how the information in the label shows that the transformer is a step‑
 Show that the transformer is approximately 100% efficient.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any attempt to calculate a power; allow either product of
 > voltage and current
@@ -370,7 +433,10 @@ Show that the transformer is approximately 100% efficient.
 State the formula linking input voltage, output voltage and turns ratio for a transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Np/Ns = Vp/Vs; allow any correct
 > rearrangement
@@ -390,7 +456,10 @@ State the formula linking input voltage, output voltage and turns ratio for a tr
 The primary coil has 1500 turns. Calculate the number of turns on the secondary coil. turns on secondary coil =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -416,7 +485,10 @@ This question is about the use of water in central heating systems.
 A student does an investigation to find the specific heat capacity of water. This is the list of equipment they use. • heater with a power output of 50 W • power supply • beaker • water • thermometer • stopwatch • connecting leads • balance Describe an investigation the student could use to find the specific heat capacity of water. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from:
 > MP1. measure temperature increase; accept measure
@@ -441,7 +513,10 @@ A student does an investigation to find the specific heat capacity of water. Thi
 Calculate the energy transferred from the boiler to 75 kg of water to raise the temperature of the water from 16 °C to 65 °C. [for water, specific heat capacity = 4200 J/kg °C] energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > temperature difference calculated; allow 49, 65-16
 > seen
@@ -466,7 +541,10 @@ Calculate the energy transferred from the boiler to 75 kg of water to raise the 
 The radiators transfer energy from the water to the air in the house. The temperature of the water in the heating system decreases by 4 °C due to heat transferred to the air. This causes the air in the house to increase in temperature by 15 °C. The mass of air in the house and the mass of water in the heating system are approximately the same. Explain why there is a larger temperature change in the air.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. idea that energy/heat lost by water is allow (∆)Q is the
@@ -493,7 +571,10 @@ A crumple zone is a safety feature in a car. It is a part of the car that is des
 The mass of each car is 0.074 kg. Calculate the time taken for the velocity of car 1 to decrease from 3.0 m/s to 0.0 m/s. time taken = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into F = (mv − mu) / t;
 > rearrangement;
@@ -516,7 +597,10 @@ The mass of each car is 0.074 kg. Calculate the time taken for the velocity of c
 State the magnitude and direction of the force on the metal block, when car 2 collides with the block. magnitude = N direction =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > magnitude = 4.9 (N);
 > direction = right/opposite to car; ignore East
@@ -528,7 +612,10 @@ State the magnitude and direction of the force on the metal block, when car 2 co
 Explain why the mean force from the block on car 1 is smaller than the mean force on car 2.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. (crumple zone) increases the time (taken to
@@ -554,7 +641,10 @@ Between 1929 and 1931, physicists Hubble and Humason investigated the red‑shif
 Describe what is meant by the term red‑shift.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > increase in wavelength (of wave); allow decrease in
 > frequency exp
@@ -571,7 +661,10 @@ Describe what is meant by the term red‑shift.
 Draw a circle to show the anomalous data point.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > point at (0.5,0.03) identified; reject if more than
 > one point circled
@@ -585,7 +678,10 @@ Draw the line of best fit on the graph.
 ![graph — official paper figure (qp.pdf p.22) — shared with asset_8_b_graph_stem](assets/asset_8_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight line drawn within 1 small square of each data allow ecf from (i)
 > point;
@@ -599,7 +695,10 @@ The reference wavelength of the light used in this investigation is 660 nm. Use 
 ![graph — official paper figure (qp.pdf p.22) — shared with asset_8_b_graph_stem](assets/asset_8_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > change in wavelength = 0.03 (nm); allow ecf from (ii)
 > correct within ½ small
@@ -624,7 +723,10 @@ Explain why the graph from Hubble’s investigation provides evidence for the ex
 ![graph — official paper figure (qp.pdf p.22) — shared with asset_8_b_graph_stem](assets/asset_8_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. change in wavelength increases with distance allow red-shift for

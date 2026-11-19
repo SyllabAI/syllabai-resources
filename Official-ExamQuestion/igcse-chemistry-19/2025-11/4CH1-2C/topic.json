@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-27T20:27:24Z",
- "generator": "official_examq_extract.py v0.29.0 (ADR-039) series=2025-11 paper=2C",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2025-11 paper=2C + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2025-11:4CH1/2C",
  "source": {
   "qp_sha256": "1963af3aa5a42b5ab0ed8da4231dd615d9efd47098f22a057dcfcaaf6632a95b",
@@ -34,7 +34,7 @@
      "problem_md": "Complete the table by placing ticks (✓) in each column to show if a piece of apparatus can be used for a process. One tick has been done for you. Each piece of apparatus can be used for one process, more than one process, or not at all. Process Letter measures different evaporates solvent to titration volumes produce crystals P Q ü R S T U",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "5\nextra ticks in any row lose 1\nLetter titration measures evaporates mark\ndifferent solvent to\nvolumes produce any ticks in row U lose 1\ncrystals mark\nP ✓\nQ ✓ ✓\nR ✓\nS ✓\nT ✓\nU",
+     "solution_md": "**Answer: P and R tick titration, Q ticks titration and measures different volumes, S and T tick evaporates solvent to produce crystals, and U gets no tick at all.**\n\nThe burette Q already carries the given tick for titration, and it earns a second tick for measuring different volumes, because its graduated scale lets you deliver any chosen volume. P (the conical flask) and R (the pipette) are also titration apparatus — the pipette may only measure its one fixed 25 cm³ volume, so it does not tick the different-volumes column. S and T (the evaporating basin and the watch-glass dish) both serve to evaporate solvent to produce crystals, since heating the solution drives off water until the solid crystallises out. U (the dropping pipette) can do none of the three processes: it dispenses drops without measuring a volume, it takes no part in a titration, and it cannot be heated to evaporate solvent. Keep exactly one tick in each of these rows — an extra tick in any row loses the mark for that row, and any tick put in row U loses a mark too.",
      "mark_points": [
       {
        "id": "2025-11-1-a-MP1",
@@ -80,6 +80,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "5\nextra ticks in any row lose 1\nLetter titration measures evaporates mark\ndifferent solvent to\nvolumes produce any ticks in row U lose 1\ncrystals mark\nP ✓\nQ ✓ ✓\nR ✓\nS ✓\nT ✓\nU",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:1-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -89,7 +111,7 @@
      "problem_md": "Give the letter for the piece of apparatus that is a burette.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Q",
+     "solution_md": "**Answer: Q.**\n\nQ is the tall, narrow tube graduated in cm³ from 0 to 50 with a tap at the bottom, which is exactly what a burette looks like: the scale lets you measure precisely how much liquid has run out during a titration.",
      "mark_points": [
       {
        "id": "2025-11-1-b-MP1",
@@ -108,6 +130,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Q",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -117,7 +161,7 @@
      "problem_md": "Name the piece of apparatus labelled R.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(volumetric) pipette REJECT dropping pipette",
+     "solution_md": "**Answer: volumetric pipette.**\n\nThe apparatus labelled R is a volumetric pipette, which is designed to measure a precise, fixed volume of liquid. This is different from a dropping pipette, which is used to add small amounts of liquid drop by drop and is not suitable for accurate volume measurements.",
      "mark_points": [
       {
        "id": "2025-11-1-c-MP1",
@@ -136,6 +180,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(volumetric) pipette REJECT dropping pipette",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:1-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -155,7 +221,7 @@
      "problem_md": "The table lists some halogens and their properties. Complete the table by giving the missing information. Halogen State at 25°C Colour fluorine pale yellow chlorine gas bromine brown iodine solid dark grey",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3\nHalogen State at Colour\n25 oC\nfluorine gas pale yellow\nchlorine gas (pale) green ALLOW light green\nbromine liquid brown\niodine solid dark grey",
+     "solution_md": "**Answer:\nfluorine gas pale yellow\nchlorine gas (pale) green\nbromine liquid brown\niodine solid dark grey**\n\nThe table requires completing with the state and color of each halogen at 25°C. Fluorine is a pale yellow gas. Chlorine is a green gas (pale green or light green are also acceptable). Bromine is a brown liquid. Iodine is a dark grey solid.",
      "mark_points": [
       {
        "id": "2025-11-2-a-MP1",
@@ -186,6 +252,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "3\nHalogen State at Colour\n25 oC\nfluorine gas pale yellow\nchlorine gas (pale) green ALLOW light green\nbromine liquid brown\niodine solid dark grey",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -195,7 +283,7 @@
      "problem_md": "Suggest the state of astatine at 25 °C.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "solid",
+     "solution_md": "**Answer: solid.**\n\nAstatine is below iodine in Group 7 (the halogens). As we go down the group, the halogens change from gases (fluorine, chlorine) to a liquid (bromine) and then to a solid (iodine). Since astatine is below iodine in the group, it is expected to be a solid at 25 °C.",
      "mark_points": [
       {
        "id": "2025-11-2-b-MP1",
@@ -214,6 +302,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "solid",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -223,7 +333,7 @@
      "problem_md": "A sample of bromine atoms contains 42.0% bromine‑79 and 58.0% bromine‑81. Calculate the relative atomic mass of this sample of bromine atoms. Give your answer to three significant figures. relative atomic mass =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "correct answer without\nM1 42 x 79 + 58 x 81 OR 8016 working scores 3\nM2 8016 ÷ 100 OR 80.16 ALLOW M2 ECF M1\nM3 80.2 ALLOW M3 ECF M2\nECF for M3 if all values in\nthe question are used and\nthe answer given to 3\nsig.figs.",
+     "solution_md": "**Answer: 80.2.**\n\n*Step 1:* Calculate the contribution of each isotope to the relative atomic mass by multiplying the percentage abundance by the mass number for each isotope:\nContribution of bromine-79 = 42.0 × 79 = 3318\nContribution of bromine-81 = 58.0 × 81 = 4698\n\n*Step 2:* Add these contributions together:\nTotal mass contribution = 3318 + 4698 = 8016\n\n*Step 3:* Divide by 100 to find the weighted average (relative atomic mass):\nRelative atomic mass = 8016 ÷ 100 = 80.16\n\n*Step 4:* Round to three significant figures as required:\nRelative atomic mass = 80.2",
      "mark_points": [
       {
        "id": "2025-11-2-c-MP1",
@@ -252,6 +362,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "correct answer without\nM1 42 x 79 + 58 x 81 OR 8016 working scores 3\nM2 8016 ÷ 100 OR 80.16 ALLOW M2 ECF M1\nM3 80.2 ALLOW M3 ECF M2\nECF for M3 if all values in\nthe question are used and\nthe answer given to 3\nsig.figs.",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:2-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -261,7 +393,7 @@
      "problem_md": "Calculate the probability of having a molecule with an Mr of 70 probability =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(0.75 x 0.75 =) 0.5625 ALLOW 0.56 /0.563",
+     "solution_md": "**Answer: 0.5625**\n\nThe probability of having a molecule with an Mr of 70 (which is Cl₃₅Cl₃₅) is calculated by multiplying the probability of picking a ³⁵Cl atom by itself. Since there are 0.75 mol of ³⁵Cl atoms out of the total, the probability is 0.75 × 0.75 = 0.5625.",
      "mark_points": [
       {
        "id": "2025-11-2-d-i-MP1",
@@ -280,6 +412,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(0.75 x 0.75 =) 0.5625 ALLOW 0.56 /0.563",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:2-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -289,7 +443,7 @@
      "problem_md": "Explain why the probability of a molecule having an Mr of 72 is not 0.1875",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nALLOW ECF from (i)\nM1 (0.1875 x 2=) 0.375\nM2 but need to x 2 to take into account that either ALLOW idea that shows\nCl atom could be the 35 or 37 isotope OWTTE two combinations of 35Cl\nand 37Cl isotopes to form a\nchlorine molecule with Mr\nOR of 72\nM1 Total probability is 1\nM2 so remaining probability is 0.375 ALLOW 0.38",
+     "solution_md": "**Answer: 0.1875 is the probability for only one combination (35Cl37Cl), but there are two possible combinations that result in an Mr of 72: 35Cl37Cl and 37Cl35Cl. The correct probability is 0.1875 × 2 = 0.375.**\n\nThe probability of a molecule having an Mr of 72 is not 0.1875 because this value only accounts for one specific combination of isotopes. Since chlorine molecules are diatomic, there are two distinct ways to form a molecule with an Mr of 72: either the first chlorine atom is 35Cl and the second is 37Cl, or the first is 37Cl and the second is 35Cl. These are two separate molecular combinations, so their probabilities must be added together. The probability of each combination is 0.75 × 0.25 = 0.1875, so the total probability for an Mr of 72 is 0.1875 × 2 = 0.375.",
      "mark_points": [
       {
        "id": "2025-11-2-d-ii-MP1",
@@ -308,6 +462,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nALLOW ECF from (i)\nM1 (0.1875 x 2=) 0.375\nM2 but need to x 2 to take into account that either ALLOW idea that shows\nCl atom could be the 35 or 37 isotope OWTTE two combinations of 35Cl\nand 37Cl isotopes to form a\nchlorine molecule with Mr\nOR of 72\nM1 Total probability is 1\nM2 so remaining probability is 0.375 ALLOW 0.38",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:2-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -317,7 +493,7 @@
      "problem_md": "Explain how displacement reactions involving halogens and halides provide evidence for the trend in reactivity in Group 7 of the Periodic Table. Include examples of reactions in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following 5 points\nM1 reactivity decreases down the group (from F/Cl ALLOW fluorine is the\nto I) most reactive element in\nGroup 7 ORA\nM2 displacement reactions happen when more ALLOW specific halogen\nreactive halogen displaces a less reactive halogen displaces a less reactive\nhalogen\ne.g. Chlorine/Cl is more\nreactive so it will displace\nbromine/Br (and iodine/I)\nM3 from a solution/compound containing its halide ALLOW specific halide\n(ions) (ions)\nALLOW ORA for M2 and\nOR M3\nALLOW correct word or balanced chemical equation\nfor M2 and M3\nM4 example of colour change in a displacement\nreaction\nM5 example of reaction where displacement does\nnot occur",
+     "solution_md": "**Answer: Reactivity decreases down Group 7 (from fluorine to iodine), with fluorine being the most reactive. Displacement reactions occur when a more reactive halogen displaces a less reactive halide from a solution containing its ions. For example, chlorine displaces bromine from sodium bromide solution (Cl₂ + 2NaBr → 2NaCl + Br₂), showing a color change from colorless to brown. Conversely, bromine does not displace iodine from sodium iodide solution (Br₂ + 2NaI → no reaction), demonstrating that less reactive halogens cannot displace more reactive ones.**\n\nThe reactivity trend in Group 7 is demonstrated by displacement reactions, where a more reactive halogen can displace a less reactive halide from a solution containing its ions. This happens because the more reactive halogen has a greater tendency to gain an electron to form a halide ion. For instance, when chlorine gas is added to sodium bromide solution, chlorine displaces bromine, producing sodium chloride and bromine, with the solution turning from colorless to brown (Cl₂ + 2NaBr → 2NaCl + Br₂). This color change provides clear evidence that the reaction has occurred. Conversely, when bromine is added to sodium iodide solution, no displacement reaction takes place (Br₂ + 2NaI → no reaction) because bromine is less reactive than iodine and cannot displace it. This lack of reaction further confirms the reactivity trend down the group.",
      "mark_points": [
       {
        "id": "2025-11-2-e-MP1",
@@ -356,6 +532,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following 5 points\nM1 reactivity decreases down the group (from F/Cl ALLOW fluorine is the\nto I) most reactive element in\nGroup 7 ORA\nM2 displacement reactions happen when more ALLOW specific halogen\nreactive halogen displaces a less reactive halogen displaces a less reactive\nhalogen\ne.g. Chlorine/Cl is more\nreactive so it will displace\nbromine/Br (and iodine/I)\nM3 from a solution/compound containing its halide ALLOW specific halide\n(ions) (ions)\nALLOW ORA for M2 and\nOR M3\nALLOW correct word or balanced chemical equation\nfor M2 and M3\nM4 example of colour change in a displacement\nreaction\nM5 example of reaction where displacement does\nnot occur",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:2-e"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -379,7 +577,7 @@
      "problem_md": "Give the chemical name for rust.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(hydrated) iron(III) oxide/ferric oxide ACCEPT Fe₂O₃\nREJECT iron oxide/FeO with\nincorrect oxidation state",
+     "solution_md": "**Answer: (hydrated) iron(III) oxide/ferric oxide.**\n\nRust is the common name for the compound that forms when iron corrodes. Its chemical name is (hydrated) iron(III) oxide, which can also be called ferric oxide. The formula Fe₂O₃ is also acceptable as it specifies the correct iron(III) oxidation state. Simply saying \"iron oxide\" or \"FeO\" is incorrect as it doesn't specify the oxidation state correctly (FeO would be iron(II) oxide).",
      "mark_points": [
       {
        "id": "2025-11-3-a-i-MP1",
@@ -398,6 +596,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(hydrated) iron(III) oxide/ferric oxide ACCEPT Fe₂O₃\nREJECT iron oxide/FeO with\nincorrect oxidation state",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -407,7 +627,7 @@
      "problem_md": "Explain how painting prevents iron from rusting.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points:\nM1 paint acts as a barrier/(protective) layer REJECT galvanising\nOWTTE /coating/covering/sacrificial\nprotection\nM2 which prevents water/oxygen/air getting to the\niron/reacting with iron",
+     "solution_md": "**Answer: Paint acts as a barrier layer that prevents water and oxygen from reaching the iron, stopping the rusting reaction.**\n\nPaint forms a protective coating over the iron surface. This barrier prevents water and oxygen from the air from coming into contact with the iron. Since rusting is a chemical reaction that requires both water and oxygen to react with iron, painting effectively stops this reaction from occurring and protects the iron from rusting.",
      "mark_points": [
       {
        "id": "2025-11-3-a-ii-MP1",
@@ -431,6 +651,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points:\nM1 paint acts as a barrier/(protective) layer REJECT galvanising\nOWTTE /coating/covering/sacrificial\nprotection\nM2 which prevents water/oxygen/air getting to the\niron/reacting with iron",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -440,7 +682,7 @@
      "problem_md": "Steel is made from iron and carbon. Explain how the difference in malleability of pure iron and high-carbon steel affects the uses of these materials.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following:\nM1 (high-carbon) steel is an alloy\nM2 idea of a comparison of malleability between ALLOW pure iron is more\npure iron and (high-carbon) steel malleable than high-carbon\nsteel ORA\nM3 (pure) iron can be used in ALLOW car (bodies)/ship\ngates/railings/nails/wires/chains/cookware building/decorative metal\nworks\nM4 (high-carbon) steel can be used in cutting IGNORE cutlery/kitchen\ntools/knives/blades/springs/bearings/hammers/rail utensils\ntracks/car chassis ALLOW ideas of load-\nbearing\napplications/building\nreinforcement\nM5 (high carbon) steel has different-sized atoms ALLOW steel has (both iron\n/particles (which disrupt the structure/regular and carbon) atoms/particles\narrangement) ORA which are of different sizes\n(and randomly arranged)\nM6 which means layers (of atoms/metal ALLOW rows or sheets\nions/particles) cannot slide over each other ORA\nany mention of\nintermolecular forces/ionic\nbonds/covalent bonds/bond\nbreaking max 5 marks",
+     "solution_md": "**Answer: pure iron is more malleable than high-carbon steel, so pure iron is used where a material must be bent or beaten into shape, while high-carbon steel is used where hardness matters.**\n\nHigh-carbon steel is an alloy. Its carbon atoms are different-sized atoms sitting among the iron atoms, and this disrupts the regular arrangement of the structure, so the layers of atoms (metal ions) can no longer slide over each other easily. That makes high-carbon steel much harder but far less malleable. In pure iron every particle is the same size, so the neat rows of atoms stay in regular layers that can slide over one another — this is why pure iron is the more malleable of the two.\n\nThis comparison of malleability between pure iron and high-carbon steel decides their uses. Malleable pure iron can be hammered into shape or drawn out, so it is used for gates, railings, nails, wires, chains and car bodies. Very hard high-carbon steel keeps a sharp edge and withstands heavy loads without denting, so it is used for cutting tools, knives, blades, springs, hammers and rail tracks.\n\nKeep the whole explanation in terms of atoms and sliding layers: bringing ionic bonds, covalent bonds or intermolecular forces into a metallic structure would break the model the explanation needs.",
      "mark_points": [
       {
        "id": "2025-11-3-b-MP1",
@@ -484,6 +726,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following:\nM1 (high-carbon) steel is an alloy\nM2 idea of a comparison of malleability between ALLOW pure iron is more\npure iron and (high-carbon) steel malleable than high-carbon\nsteel ORA\nM3 (pure) iron can be used in ALLOW car (bodies)/ship\ngates/railings/nails/wires/chains/cookware building/decorative metal\nworks\nM4 (high-carbon) steel can be used in cutting IGNORE cutlery/kitchen\ntools/knives/blades/springs/bearings/hammers/rail utensils\ntracks/car chassis ALLOW ideas of load-\nbearing\napplications/building\nreinforcement\nM5 (high carbon) steel has different-sized atoms ALLOW steel has (both iron\n/particles (which disrupt the structure/regular and carbon) atoms/particles\narrangement) ORA which are of different sizes\n(and randomly arranged)\nM6 which means layers (of atoms/metal ALLOW rows or sheets\nions/particles) cannot slide over each other ORA\nany mention of\nintermolecular forces/ionic\nbonds/covalent bonds/bond\nbreaking max 5 marks",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:3-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -493,7 +757,7 @@
      "problem_md": "Zinc reacts with dilute sulfuric acid to produce zinc sulfate and hydrogen. This is the equation for the reaction. Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g) A mass of 16 g of zinc reacts with an excess of sulfuric acid. Calculate the maximum volume, at rtp, of hydrogen produced. [for hydrogen at rtp, molar volume = 24 dm³] volume of hydrogen = dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "correct answer without\nM1 (amount of zinc =) 16 ÷ 65 OR 0.246 (mol) working scores 2\nM2 (volume of hydrogen = 0.246 x 24 =) 5.9 (dm³) ALLOW ECF for incorrect Ar\nALLOW answer correctly\nrounded to 1 sig.fig.",
+     "solution_md": "**Answer: 5.9 dm³.**\n\n*Step 1:* calculate the amount of zinc using its molar mass (Ar = 65):\namount of zinc = mass ÷ molar mass = 16 ÷ 65 = 0.246 mol\n\n*Step 2:* use the molar volume at rtp (24 dm³/mol) to calculate the volume of hydrogen produced:\nvolume of hydrogen = amount of zinc × molar volume = 0.246 × 24 = 5.9 dm³\n\nThe reaction equation shows a 1:1 ratio between zinc and hydrogen, so 0.246 mol of zinc produces 0.246 mol of hydrogen gas. The answer is correctly rounded to 2 significant figures as required.",
      "mark_points": [
       {
        "id": "2025-11-3-c-MP1",
@@ -517,6 +781,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "correct answer without\nM1 (amount of zinc =) 16 ÷ 65 OR 0.246 (mol) working scores 2\nM2 (volume of hydrogen = 0.246 x 24 =) 5.9 (dm³) ALLOW ECF for incorrect Ar\nALLOW answer correctly\nrounded to 1 sig.fig.",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:3-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -526,7 +812,7 @@
      "problem_md": "The ionic half-equation at the negative electrode is Zn²⁺ + 2e– → Zn Give a reason why this half-equation shows reduction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Zn²⁺ /Zinc ions gain electrons ALLOW Zn cations\nREJECT Zn/Zinc gains\nelectrons",
+     "solution_md": "**Answer: because the Zn²⁺ ions gain electrons.**\n\nReduction is gain of electrons. In Zn²⁺ + 2e⁻ → Zn each of the zinc ions (the Zn²⁺ cations) takes up two electrons and becomes a neutral zinc atom — an ion turning into an atom by electron gain is reduction. Take care to say the ions gain the electrons: neutral zinc atoms cannot gain electrons and turn into zinc.",
      "mark_points": [
       {
        "id": "2025-11-3-d-i-MP1",
@@ -545,6 +831,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Zn²⁺ /Zinc ions gain electrons ALLOW Zn cations\nREJECT Zn/Zinc gains\nelectrons",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:3-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -554,7 +862,7 @@
      "problem_md": "Complete the ionic half-equation for the reaction that could occur at the positive electrode. ……… …… OH– → … … … … … O₂ + … … … … … H₂O + … … … … … e–",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "4OH⁻ → (1)O₂ + 2H₂O + 4e− ALLOW multiples or\nfractions\nIGNORE state symbols even\nif incorrect",
+     "solution_md": "**Answer: 4OH⁻ → O₂ + 2H₂O + 4e⁻.**\n\nBalance it step by step. The four hydroxide ions supply oxygen atoms in pairs, so they produce one molecule of O₂. Their four hydrogen atoms end up in 2H₂O. Finally balance the charge: the left-hand side carries a total charge of 4−, so four electrons must be released on the right as 4e⁻. Now everything checks: 4 oxygen atoms and 4 hydrogen atoms on each side, and a charge of 4− on both sides.",
      "mark_points": [
       {
        "id": "2025-11-3-d-ii-MP1",
@@ -573,6 +881,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "4OH⁻ → (1)O₂ + 2H₂O + 4e− ALLOW multiples or\nfractions\nIGNORE state symbols even\nif incorrect",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:3-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -582,7 +912,7 @@
      "problem_md": "A sample of the solution surrounding the positive electrode is tested with universal indicator. Explain the final colour of the universal indicator.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points:\nM1 concentration of hydroxide ions/OH- decreases ALLOW H+/hydrogen ions\nare formed\nIGNORE solution is\nacidic/H₂SO₄/acid is\nformed\nM2 so universal indicator turns red\nALLOW orange\nIGNORE yellow\nREJECT pink",
+     "solution_md": "**Answer: the universal indicator turns red.**\n\nDuring electrolysis, hydroxide ions (OH⁻) are discharged at the positive electrode, reducing their concentration in the solution. This means hydrogen ions (H⁺) become relatively more concentrated. Universal indicator turns red in acidic solutions, which have a high concentration of hydrogen ions.",
      "mark_points": [
       {
        "id": "2025-11-3-d-iii-MP1",
@@ -606,6 +936,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points:\nM1 concentration of hydroxide ions/OH- decreases ALLOW H+/hydrogen ions\nare formed\nIGNORE solution is\nacidic/H₂SO₄/acid is\nformed\nM2 so universal indicator turns red\nALLOW orange\nIGNORE yellow\nREJECT pink",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:3-d-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -632,7 +984,7 @@
      "problem_md": "Give the other reactant needed for this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ethene",
+     "solution_md": "**Answer: ethene.**\n\nEthanol is manufactured by reacting steam with ethene, the hydration reaction: C₂H₄ + H₂O → C₂H₅OH. The ethene supplies the two-carbon skeleton and the steam provides the −OH group and the extra hydrogen that turn it into ethanol.",
      "mark_points": [
       {
        "id": "2025-11-4-a-i-MP1",
@@ -651,6 +1003,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ethene",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:4-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -660,7 +1034,7 @@
      "problem_md": "State the pressure and catalyst used for this reaction to manufacture ethanol. pressure catalyst",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 Pressure: 60 – 70 atm/atmosphere(s) (inclusive) ACCEPT any pressure\nbetween 60 and 70\ninclusive\nACCEPT any correct\nalternative unit and\nquantity\nM2 Catalyst: Phosphoric acid ALLOW sulfuric acid\n/H₂SO₄",
+     "solution_md": "**Answer: pressure: 60–70 atm/atmosphere(s), catalyst: phosphoric acid (or sulfuric acid).**\n\nThe pressure for this ethanol manufacturing reaction is 60–70 atm/atmospheres. This high pressure helps to increase the yield of ethanol by forcing more reactant molecules together. The catalyst used is phosphoric acid (H₃PO₄), which speeds up the reaction without being consumed. Sulforic acid (H₂SO₄) is also accepted as an alternative catalyst for this process.",
      "mark_points": [
       {
        "id": "2025-11-4-a-ii-MP1",
@@ -684,6 +1058,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 Pressure: 60 – 70 atm/atmosphere(s) (inclusive) ACCEPT any pressure\nbetween 60 and 70\ninclusive\nACCEPT any correct\nalternative unit and\nquantity\nM2 Catalyst: Phosphoric acid ALLOW sulfuric acid\n/H₂SO₄",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:4-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -693,7 +1089,7 @@
      "problem_md": "State the condition needed to prevent the formation of ethanoic acid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "anaerobic/no O₂ /absence of air IGNORE respiration",
+     "solution_md": "**Answer: anaerobic conditions / absence of oxygen / no air.**\n\nTo prevent the formation of ethanoic acid during fermentation, the process must occur in the absence of oxygen (anaerobic conditions). When oxygen is present, yeast cells will respire aerobically, producing ethanoic acid instead of ethanol. By excluding oxygen, the fermentation pathway is forced to proceed anaerobically, yielding ethanol as the main product.",
      "mark_points": [
       {
        "id": "2025-11-4-b-i-MP1",
@@ -713,6 +1109,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "anaerobic/no O₂ /absence of air IGNORE respiration",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -722,7 +1140,7 @@
      "problem_md": "Explain why fermentation needs to happen in the range of 30 °C to 40 °C.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nM1 enzymes become inactive below 30°C ACCEPT ideas of rate\nof\nreaction/fermentation\nbeing too slow below\n30°C\nM2 yeast cells/enzymes denature above 40oC\nIf M1 and M2 not\nscored, (yeast contains)\nenzymes need an\noptimum temperature\nscores 1 mark",
+     "solution_md": "**Answer: Enzymes become inactive below 30°C and yeast cells/enzymes denature above 40°C.**\n\nFermentation is a biological process that relies on enzymes produced by yeast cells. Below 30°C, these enzymes become inactive or the reaction rate becomes too slow to produce ethanol efficiently. Above 40°C, the high temperature causes the enzymes to denature, changing their shape and rendering them unable to catalyze the fermentation reaction. The temperature range of 30°C to 40°C provides the optimal conditions where enzymes work most effectively to convert glucose into ethanol.",
      "mark_points": [
       {
        "id": "2025-11-4-b-ii-MP1",
@@ -746,6 +1164,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nM1 enzymes become inactive below 30°C ACCEPT ideas of rate\nof\nreaction/fermentation\nbeing too slow below\n30°C\nM2 yeast cells/enzymes denature above 40oC\nIf M1 and M2 not\nscored, (yeast contains)\nenzymes need an\noptimum temperature\nscores 1 mark",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -755,7 +1195,7 @@
      "problem_md": "Draw the displayed formula of this ester.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nM1 for ester link\nM2 for the rest of the molecule with all bonds M2 dep on M1\nshown",
+     "solution_md": "**Answer: CH₃COOCH₂CH₂CH₂CH₃ with all bonds shown.**\n\n*Step 1:* Draw the ester functional group (COO) with correct bonds. The carbonyl carbon (C=O) should be double-bonded to oxygen and single-bonded to another oxygen, which is then single-bonded to the rest of the molecule.\n\n*Step 2:* Complete the structure by adding all atoms and bonds: the CH₃ group attached to the carbonyl carbon, and the CH₂CH₂CH₂CH₃ group attached to the other oxygen of the ester linkage. All single bonds should be shown as single lines, and the double bond between C and O should be shown as a double line.",
      "mark_points": [
       {
        "id": "2025-11-4-c-i-MP1",
@@ -779,6 +1219,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nM1 for ester link\nM2 for the rest of the molecule with all bonds M2 dep on M1\nshown",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:4-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -788,7 +1250,7 @@
      "problem_md": "Deduce the name of the carboxylic acid and the name of the alcohol that react to form this ester. carboxylic acid alcohol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 carboxylic acid ethanoic acid ACCEPT acetic acid\nM2 alcohol butanol ACCEPT butan-1-ol/\n1-butanol",
+     "solution_md": "**Answer: carboxylic acid: ethanoic acid; alcohol: butanol.**\n\nThe ester shown has the structural formula CH₃COOCH₂CH₂CH₂CH₃. This is formed when a carboxylic acid reacts with an alcohol in a condensation reaction. The part of the molecule before the -COO- group comes from the carboxylic acid, which is CH₃COOH (ethanoic acid). The part after the -COO- group comes from the alcohol, which is CH₃CH₂CH₂CH₂OH (butanol).",
      "mark_points": [
       {
        "id": "2025-11-4-c-ii-MP1",
@@ -812,6 +1274,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 carboxylic acid ethanoic acid ACCEPT acetic acid\nM2 alcohol butanol ACCEPT butan-1-ol/\n1-butanol",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:4-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -821,7 +1305,7 @@
      "problem_md": "Give the name of this type of polymerisation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "condensation (polymerisation)",
+     "solution_md": "**Answer: condensation (polymerisation)**\n\nCondensation polymerisation is the process where two monomers join together, with a small molecule (usually water) being eliminated as a by-product. In this case, the two monomers shown react to form a polyester, which is a classic example of condensation polymerisation. The reaction occurs between the hydroxyl groups of one monomer and the carboxyl groups of the other, releasing water molecules in the process.",
      "mark_points": [
       {
        "id": "2025-11-4-d-i-MP1",
@@ -840,6 +1324,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "condensation (polymerisation)",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:4-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -849,7 +1355,7 @@
      "problem_md": "Draw the structure of the repeat unit of the polyester formed from the two monomers.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ACCEPT\nM1 ester link ALLOW −COO−\nM2 rest of the molecule correct with or without M2 dep M1\nextension bonds ALLOW C₂H₄ / C₃H₆\nIGNORE brackets and n",
+     "solution_md": "**Answer: O O\n\n−O−C CH₂CH₂ C−O−CH₂CH₂CH₂−\n\nor\n\nO O\n\n−C CH₂CH₂ C−O−CH₂CH₂CH₂−\n\nThe repeat unit contains the ester link (−COO−) between the two monomers. The first monomer contributes the −C CH₂CH₂ C− part, and the second monomer contributes the −CH₂CH₂CH₂− part. The ester link forms between the carboxylic acid group (−OH) of one monomer and the alcohol group (−OH) of the other monomer, with the elimination of a water molecule. The structure can be drawn with the ester link in either orientation, and extension bonds (C₂H₄ or C₃H₆) are acceptable representations of the alkyl chains.",
      "mark_points": [
       {
        "id": "2025-11-4-d-ii-MP1",
@@ -873,6 +1379,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ACCEPT\nM1 ester link ALLOW −COO−\nM2 rest of the molecule correct with or without M2 dep M1\nextension bonds ALLOW C₂H₄ / C₃H₆\nIGNORE brackets and n",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:4-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -882,7 +1410,7 @@
      "problem_md": "Identify the small molecule formed when these two monomers react together.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "water/H₂O",
+     "solution_md": "**Answer: water/H₂O.**\n\nWhen two monomers react to form a polyester, they undergo a condensation reaction. In this process, a small molecule is eliminated as a byproduct. The two monomers shown are a diacid (HOOC-CH₂CH₂-COOH) and a diol (HO-CH₂CH₂CH₂-OH). When they react, the carboxylic acid group (-COOH) from one monomer combines with the hydroxyl group (-OH) from the other monomer, forming an ester linkage and releasing a molecule of water (H₂O) in the process.",
      "mark_points": [
       {
        "id": "2025-11-4-d-iii-MP1",
@@ -901,6 +1429,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "water/H₂O",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:4-d-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -933,7 +1483,7 @@
      "problem_md": "Give a chemical test for the presence of water.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 anhydrous/white copper(II) sulfate/copper ALLOW anhydrous/blue\nsulfate/CuSO₄ cobalt(II)\nchloride/cobalt chloride\nOR cobalt(II) chloride\npaper\nM2 turns (from white to) blue ALLOW turns (from blue\nto) pink\nM2 dep M1\nIGNORE water boils at\n100oC",
+     "solution_md": "**Answer: add anhydrous copper(II) sulfate — it turns from white to blue if water is present.**\n\nWhite anhydrous copper(II) sulfate (CuSO₄) absorbs water and becomes blue hydrated copper(II) sulfate, so a white-to-blue colour change is the positive test for water. The same job can be done with cobalt(II) chloride paper, which changes from blue to pink when it meets water. Make sure the starting copper sulfate is described as anhydrous (or white) — already-blue copper sulfate tells you nothing.",
      "mark_points": [
       {
        "id": "2025-11-5-a-MP1",
@@ -957,6 +1507,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 anhydrous/white copper(II) sulfate/copper ALLOW anhydrous/blue\nsulfate/CuSO₄ cobalt(II)\nchloride/cobalt chloride\nOR cobalt(II) chloride\npaper\nM2 turns (from white to) blue ALLOW turns (from blue\nto) pink\nM2 dep M1\nIGNORE water boils at\n100oC",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:5-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -966,7 +1538,7 @@
      "problem_md": "On the grid, draw the curve you would expect the student to obtain from the second experiment.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 starts at the origin and is steeper than the original\ncurve\nM2 levels off at 50 cm³",
+     "solution_md": "**Answer: A curve starting at the origin, steeper than the original curve, and leveling off at 50 cm³.**\n\nThe curve must start at the origin because no oxygen is produced at time zero. With a higher concentration of hydrogen peroxide (0.025 mol/dm³ instead of 0.020 mol/dm³), the reaction rate increases, making the curve steeper. However, since the total volume of oxygen produced depends on the amount of hydrogen peroxide available and all other conditions remain the same, the final volume of oxygen collected will still be 50 cm³, so the curve must level off at this same value.",
      "mark_points": [
       {
        "id": "2025-11-5-b-i-MP1",
@@ -1004,6 +1576,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 starts at the origin and is steeper than the original\ncurve\nM2 levels off at 50 cm³",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:5-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1013,7 +1607,7 @@
      "problem_md": "On the grid, draw the curve you would expect the student to obtain for the second experiment carried out at a lower temperature.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 starts at the origin and is shallower than the\noriginal curve\nM2 levels off at 50 cm³ ECF for M2 from 5(b)(i)",
+     "solution_md": "**Answer: A curve starting at the origin, shallower than the original curve, and leveling off at 50 cm³.\n\nThe curve must start at the origin (0,0) because no oxygen is produced at time zero. It should be shallower than the original curve because a lower temperature slows down the reaction rate, meaning oxygen is produced more slowly. The curve should level off at 50 cm³ because the volume of oxygen produced depends on the amount of hydrogen peroxide, not the temperature or concentration, and this was established in the previous part of the question.",
      "mark_points": [
       {
        "id": "2025-11-5-b-ii-MP1",
@@ -1052,6 +1646,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 starts at the origin and is shallower than the\noriginal curve\nM2 levels off at 50 cm³ ECF for M2 from 5(b)(i)",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:5-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1061,7 +1677,7 @@
      "problem_md": "Potassium iodide has been suggested as an alternative catalyst to manganese(IV) oxide. Describe a method to show which catalyst is more effective for the decomposition of hydrogen peroxide.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that refers to five of the following seven\npoints:\nM1 add the same mass of the potassium iodide to the ALLOW same surface\nconical flask area of catalyst\nM2 add the same volume of hydrogen peroxide\nM3 keep the temperature constant\nM4 start/set the timer\nM5 record the volume of gas produced in a given time\nOR record the time for certain volume of gas to be\nevolved\nM6 plot the results of the graph and calculate OR\ncompare gradient (steepness) for each catalyst\nM7 the more effective catalyst gives the fastest rate\nof reaction OWTTE",
+     "solution_md": "**Answer:** To determine which catalyst is more effective, add the same mass of potassium iodide to a conical flask containing the same volume of hydrogen peroxide solution as used with manganese(IV) oxide. Keep the temperature constant for both experiments. Start the timer when the catalyst is added and record the volume of oxygen gas produced at regular time intervals. Plot volume of gas against time for both catalysts and calculate the gradient of each graph. The catalyst with the steeper gradient is more effective as it produces oxygen faster, indicating a higher rate of reaction. The more effective catalyst gives the fastest rate of reaction.**",
      "mark_points": [
       {
        "id": "2025-11-5-c-MP1",
@@ -1080,6 +1696,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that refers to five of the following seven\npoints:\nM1 add the same mass of the potassium iodide to the ALLOW same surface\nconical flask area of catalyst\nM2 add the same volume of hydrogen peroxide\nM3 keep the temperature constant\nM4 start/set the timer\nM5 record the volume of gas produced in a given time\nOR record the time for certain volume of gas to be\nevolved\nM6 plot the results of the graph and calculate OR\ncompare gradient (steepness) for each catalyst\nM7 the more effective catalyst gives the fastest rate\nof reaction OWTTE",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:5-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1103,7 +1741,7 @@
      "problem_md": "Complete the reaction profile diagram to show the levels of the reactants, the products and the activation energy, Ea . energy",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 two horizontal lines in correct positions ALLOW product line\ndirectly below reactants\nline\nM2 horizontal lines labelled correctly with formulae IGNORE incorrect letter\nof reactants and products cases and\nsubscripts/superscripts\nM3 vertical line in correct position and labelled Ea ALLOW ECF from M1\nREJECT downwards\npointing arrow/double-\nheaded arrow\n/no arrowhead",
+     "solution_md": "**Answer: draw one horizontal line for the reactants CH₃Cl + 3Cl₂, a second horizontal line below it for the products CCl₄ + 3HCl, and a single upward vertical arrow labelled Ea from the reactants' level to the top of the curve.**\n\nBecause ΔH = −339 kJ/mol is negative, the reaction is exothermic: energy is released, so the products must sit at a lower energy level than the reactants (the product line directly below the reactant line). Label each line with the correct formulae — reactants CH₃Cl + 3Cl₂, products CCl₄ + 3HCl. The activation energy Ea is the minimum energy the particles need before they can react, so show it with a vertical arrow starting on the reactants' line and pointing up to the peak of the profile; it needs exactly one arrowhead pointing upwards.",
      "mark_points": [
       {
        "id": "2025-11-6-a-MP1",
@@ -1145,6 +1783,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 two horizontal lines in correct positions ALLOW product line\ndirectly below reactants\nline\nM2 horizontal lines labelled correctly with formulae IGNORE incorrect letter\nof reactants and products cases and\nsubscripts/superscripts\nM3 vertical line in correct position and labelled Ea ALLOW ECF from M1\nREJECT downwards\npointing arrow/double-\nheaded arrow\n/no arrowhead",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:6-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1154,7 +1814,7 @@
      "problem_md": "The table gives some bond energies. Bond C H Cl Cl H Cl Bond energy in kJ / mol 414 242 431 Using information from the equation and the table, calculate the bond energy of the C Cl bond. C Cl bond energy = kJ / mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "correct answer without\nworking scores 5\nM1 ∑ bond energies on LHS = (3 x 414) + (1 x C-Cl) +\n(3 x 242) OR (1 x C-Cl) + 1968 (kJ/mol)\nM2 ∑ bond energies on RHS = (4 x C−Cl) + (3 x 431)\nOR (4 x C−Cl) + 1293 (kJ/mol)\nM3 (1 x C-Cl + 1968) − (4 x C−Cl + 1293) = −339 ALLOW ECF calculation\nof Bonds broken – Bonds\nMade = -339\nM4 (3 x C−Cl = 339 + 675) OR 1014\nM5 (C−Cl = 1014 ÷ 3 =) 338 (kJ/mol)\nALLOW ECF throughout",
+     "solution_md": "**Answer: 338 kJ / mol.**\n\n*Step 1:* Calculate the total bond energy on the left-hand side (reactants) of the equation:\n- 3 × C-H bonds: 3 × 414 = 1242 kJ/mol\n- 1 × C-Cl bond: 1 × C-Cl bond energy (this is what we need to find)\n- 3 × Cl-Cl bonds: 3 × 242 = 726 kJ/mol\nTotal LHS bond energy = 1242 + C-Cl + 726 = 1968 + C-Cl kJ/mol\n\n*Step 2:* Calculate the total bond energy on the right-hand side (products) of the equation:\n- 4 × C-Cl bonds: 4 × C-Cl bond energy\n- 3 × H-Cl bonds: 3 × 431 = 1293 kJ/mol\nTotal RHS bond energy = 4 × C-Cl + 1293 kJ/mol\n\n*Step 3:* Use the enthalpy change (ΔH) to set up an equation. The enthalpy change equals the energy of bonds broken minus the energy of bonds formed:\n(LHS bond energy) - (RHS bond energy) = ΔH\n(1968 + C-Cl) - (4 × C-Cl + 1293) = -339 kJ/mol\n\n*Step 4:* Solve the equation for the C-Cl bond energy:\n1968 + C-Cl - 4 × C-Cl - 1293 = -339\n675 - 3 × C-Cl = -339\n3 × C-Cl = 675 + 339\n3 × C-Cl = 1014\n\n*Step 5:* Calculate the final value for the C-Cl bond energy:\nC-Cl bond energy = 1014 ÷ 3 = 338 kJ/mol",
      "mark_points": [
       {
        "id": "2025-11-6-b-MP1",
@@ -1206,6 +1866,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "correct answer without\nworking scores 5\nM1 ∑ bond energies on LHS = (3 x 414) + (1 x C-Cl) +\n(3 x 242) OR (1 x C-Cl) + 1968 (kJ/mol)\nM2 ∑ bond energies on RHS = (4 x C−Cl) + (3 x 431)\nOR (4 x C−Cl) + 1293 (kJ/mol)\nM3 (1 x C-Cl + 1968) − (4 x C−Cl + 1293) = −339 ALLOW ECF calculation\nof Bonds broken – Bonds\nMade = -339\nM4 (3 x C−Cl = 339 + 675) OR 1014\nM5 (C−Cl = 1014 ÷ 3 =) 338 (kJ/mol)\nALLOW ECF throughout",
+      "source_reference": "MS of record for 2025-11/2C (sha256 54f77a4de78c9f67… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-11/2C QP (extracted part of record)",
+       "2025-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-11-2C:6-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

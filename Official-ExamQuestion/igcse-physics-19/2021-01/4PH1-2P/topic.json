@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-26T21:36:15Z",
- "generator": "official_examq_extract.py v0.24.0 (ADR-039) series=2021-01 paper=2P",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2021-01 paper=2P + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:physics:4ph1:2021-01:4PH1/2P",
  "source": {
   "qp_sha256": "d73e09fcc0916fac832918f4b84232bebe2aff01658d8e1fa57e48eeb17e1ff2",
@@ -34,7 +34,7 @@
      "problem_md": "State two differences between light waves and sound waves. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any two from: ignore references to\nfrequency and\nwavelength\nMP1. light waves are transverse and sound waves\nare longitudinal;\nMP2. light travels faster than sound; condone ‘different\nspeeds’\nMP3. light can travel through vacuum but sound\nwaves can’t;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-1-a-MP1",
@@ -54,7 +54,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any two from: ignore references to\nfrequency and\nwavelength\nMP1. light waves are transverse and sound waves\nare longitudinal;\nMP2. light travels faster than sound; condone ‘different\nspeeds’\nMP3. light can travel through vacuum but sound\nwaves can’t;",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)(i)",
@@ -84,7 +93,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B (microwaves);\nA is incorrect because gamma rays have a shorter wavelength than infrared\nC is incorrect because ultraviolet rays have a shorter wavelength than infrared\nD is incorrect because visible light waves have a shorter wavelength than\ninfrared",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-1-b-i-MP1",
@@ -103,7 +112,16 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "B (microwaves);\nA is incorrect because gamma rays have a shorter wavelength than infrared\nC is incorrect because ultraviolet rays have a shorter wavelength than infrared\nD is incorrect because visible light waves have a shorter wavelength than\ninfrared",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)(ii)",
@@ -133,7 +151,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B (heating lamps);\nA is incorrect because ultraviolet rays are used in fluorescent lamps\nC is incorrect because there is too much interference from the Earth for\ninfrared to be used for satellite transmissions\nD is incorrect because gamma rays are used to sterilise medical equipment",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-1-b-ii-MP1",
@@ -152,7 +170,16 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "B (heating lamps);\nA is incorrect because ultraviolet rays are used in fluorescent lamps\nC is incorrect because there is too much interference from the Earth for\ninfrared to be used for satellite transmissions\nD is incorrect because gamma rays are used to sterilise medical equipment",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)(iii)",
@@ -182,7 +209,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "D (skin burns);\nA is incorrect because infrared is not absorbed by the retina\nB is incorrect because infrared is non-ionising\nC is incorrect because infrared cannot penetrate into the body to cause\ninternal heating",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-1-b-iii-MP1",
@@ -201,7 +228,16 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "D (skin burns);\nA is incorrect because infrared is not absorbed by the retina\nB is incorrect because infrared is non-ionising\nC is incorrect because infrared cannot penetrate into the body to cause\ninternal heating",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(c)",
@@ -210,7 +246,7 @@
      "problem_md": "The grid shows the oscilloscope trace for a quiet, low‑pitch sound wave. The security camera has an alarm that produces a loud, high‑pitch sound. On the grid, draw a trace to represent the sound wave produced by the alarm.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "trace drawn with higher amplitude throughout; allow variable\namplitude\ntrace drawn with higher frequency throughout; allow variable\namplitude\ne.g.\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-1-c-MP1",
@@ -242,7 +278,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "trace drawn with higher amplitude throughout; allow variable\namplitude\ntrace drawn with higher frequency throughout; allow variable\namplitude\ne.g.\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -265,7 +310,7 @@
      "problem_md": "Determine how many neutrons are released in this fission process. number of neutrons =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-2-a-MP1",
@@ -284,7 +329,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "2;",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)",
@@ -293,7 +347,7 @@
      "problem_md": "The table gives some of the constituents of this nuclear fission. Complete the table by putting one tick (ü) in each row to show whether the constituent is a parent nucleus or a daughter nucleus. Constituent Parent nucleus Daughter nucleus strontium‑94 uranium‑236 xenon‑140",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "all rows correct;;\nany 2 rows correct;\ne.g.\n✓\n✓\n✓",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-2-b-MP1",
@@ -324,7 +378,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "all rows correct;;\nany 2 rows correct;\ne.g.\n✓\n✓\n✓",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(c)",
@@ -333,7 +396,7 @@
      "problem_md": "Describe how the neutrons released in this fission process can cause a chain reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any two from: do not penalize use of\natom for nucleus for\nmore than one mark\nMP1. neutrons absorbed by another nucleus;\nMP2. uranium-235 named;\nMP3. nucleus splits, releasing more neutrons (and\nprocess repeats);\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-2-c-MP1",
@@ -352,7 +415,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any two from: do not penalize use of\natom for nucleus for\nmore than one mark\nMP1. neutrons absorbed by another nucleus;\nMP2. uranium-235 named;\nMP3. nucleus splits, releasing more neutrons (and\nprocess repeats);\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -371,7 +443,7 @@
      "problem_md": "Name an instrument that the student should use to accurately measure the distances on the clamp stand.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(metre) rule(r)/(metal) tape measure; allow\n(Vernier) caliper(s)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-3-a-MP1",
@@ -390,7 +462,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(metre) rule(r)/(metal) tape measure; allow\n(Vernier) caliper(s)",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)(i)",
@@ -399,7 +480,7 @@
      "problem_md": "The photograph shows the reading on the newton meter when the distance is 45.0 cm. Use the photograph to determine the force required to tilt the stand when the distance is 45.0 cm. force = N",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3.6; allow 3.7",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-3-b-i-MP1",
@@ -418,7 +499,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "3.6; allow 3.7",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)(ii)",
@@ -427,7 +517,7 @@
      "problem_md": "Give a reason why this newton meter is unsuitable for measuring the force for distances less than 15.0 cm.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that the reading would be larger than the\nrange of the instrument;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-3-b-ii-MP1",
@@ -444,7 +534,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that the reading would be larger than the\nrange of the instrument;",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(c)(i)",
@@ -453,7 +552,7 @@
      "problem_md": "Plot a graph of the student’s results on the grid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "suitable linear scale chosen (>50% of grid used);\naxes labelled with quantities and units;\nplotting correct to nearest half square; ignore plotting of 45cm\npoint",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-3-c-i-MP1",
@@ -495,7 +594,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "suitable linear scale chosen (>50% of grid used);\naxes labelled with quantities and units;\nplotting correct to nearest half square; ignore plotting of 45cm\npoint",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(c)(ii)",
@@ -504,7 +612,7 @@
      "problem_md": "Draw the curve of best fit.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "line (curve) of best fit acceptable; allow ECF from plotting\ni.e. smooth curve with\npoints evenly\ndistributed about it",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-3-c-ii-MP1",
@@ -523,7 +631,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "line (curve) of best fit acceptable; allow ECF from plotting\ni.e. smooth curve with\npoints evenly\ndistributed about it",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(d)",
@@ -532,7 +649,7 @@
      "problem_md": "The student concludes that the moment required to tilt the clamp stand does not change when the distance is varied. Use data from the table or the graph to evaluate the student’s conclusion.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any four from: no mark for simply\n‘student is right/wrong’\nMP1. as distance increases, force decreases;\nMP2. (because) moment = force x distance;\nMP3. any one calculated moment value from\nresults table or graph;\nMP4. a second calculated moment value from\nresults table or graph;\nMP5. evidence shows moments are not all the allow evidence shows\nsame; moments are similar\nMP6. (but) no pattern in the data (so could be allow consistent\nattributed to experimental errors); conclusion i.e. variation\nisn’t large enough\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-3-d-MP1",
@@ -574,7 +691,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any four from: no mark for simply\n‘student is right/wrong’\nMP1. as distance increases, force decreases;\nMP2. (because) moment = force x distance;\nMP3. any one calculated moment value from\nresults table or graph;\nMP4. a second calculated moment value from\nresults table or graph;\nMP5. evidence shows moments are not all the allow evidence shows\nsame; moments are similar\nMP6. (but) no pattern in the data (so could be allow consistent\nattributed to experimental errors); conclusion i.e. variation\nisn’t large enough\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -597,7 +723,7 @@
      "problem_md": "State what is meant by the term non‑renewable.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that it will run out / cannot be replaced; ignore renewed/re-used",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-4-a-i-MP1",
@@ -616,7 +742,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that it will run out / cannot be replaced; ignore renewed/re-used",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(a)(ii)",
@@ -625,7 +760,7 @@
      "problem_md": "Determine the percentage of electrical power generated using the non‑renewable energy resources shown on the bar chart. percentage = %",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any two correct readings taken from graph;\nevaluation of total;\ne.g.\n(proportion =) 27.5 + 35 + 19.5\n(proportion =) 82 (%) allow 81-83 (%)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-4-a-ii-MP1",
@@ -644,7 +779,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any two correct readings taken from graph;\nevaluation of total;\ne.g.\n(proportion =) 27.5 + 35 + 19.5\n(proportion =) 82 (%) allow 81-83 (%)",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)",
@@ -653,7 +797,7 @@
      "problem_md": "In 2018, the USA generated more than half of its electrical power by burning fossil fuels. Explain one way that burning fossil fuels can be harmful to the environment.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "a named effect e.g. global warming, acid rain;\na named pollutant e.g. carbon dioxide, sulphur -1 for incorrectly linked\ndioxide, nitrogen (di)oxide; effect and pollutant",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-4-b-MP1",
@@ -672,7 +816,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "a named effect e.g. global warming, acid rain;\na named pollutant e.g. carbon dioxide, sulphur -1 for incorrectly linked\ndioxide, nitrogen (di)oxide; effect and pollutant",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(c)(i)",
@@ -681,7 +834,7 @@
      "problem_md": "Calculate the mean electrical power output from solar energy resources. mean electrical power output = W",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "correct reading of solar from graph; seen anywhere in\nworking\nevaluation;\ne.g.\nsolar = 1.5%\n(solar output = 0.015 × 4.76 × 10¹¹ =) 7.1(4) × 10⁹ (W)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-4-c-i-MP1",
@@ -700,7 +853,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "correct reading of solar from graph; seen anywhere in\nworking\nevaluation;\ne.g.\nsolar = 1.5%\n(solar output = 0.015 × 4.76 × 10¹¹ =) 7.1(4) × 10⁹ (W)",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(c)(ii)",
@@ -709,7 +871,7 @@
      "problem_md": "The mean total electrical power output of the USA in 2018 was 4.76 × 10¹¹ W. A typical solar farm generates 250 W of electrical power for every 1.0 m² of land area used. Calculate the amount of land area needed if the USA were to generate all of its electrical power using solar energy resources. land area = m²",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "correct use of ratio;\nevaluation;\ne.g.\nland area = 4.76 × 10¹¹ / 250\n(land area =) 1.90 × 10⁹ (m²) allow 1.904… × 10⁹ (m²)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-4-c-ii-MP1",
@@ -728,7 +890,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "correct use of ratio;\nevaluation;\ne.g.\nland area = 4.76 × 10¹¹ / 250\n(land area =) 1.90 × 10⁹ (m²) allow 1.904… × 10⁹ (m²)",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(c)(iii)",
@@ -737,7 +908,7 @@
      "problem_md": "The total land area of the USA is 9.83 × 10¹² m2. Discuss whether the USA could generate all of its electrical power using solar energy resources.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any three from: no mark for simple\nyes/no for suitability\nMP1. land area needed is much less than total land allow ecf from (ii)\narea of USA / there is enough space;\nMP2. land area needed is (much) less than 1% of also scores MP1\ntotal land area;\nMP3. idea that Sun doesn’t shine all the time;\nMP4. idea that some areas of land may not be allow idea of competing\nsuitable for solar power; land uses e.g.\nhousing/agriculture\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-4-c-iii-MP1",
@@ -756,7 +927,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any three from: no mark for simple\nyes/no for suitability\nMP1. land area needed is much less than total land allow ecf from (ii)\narea of USA / there is enough space;\nMP2. land area needed is (much) less than 1% of also scores MP1\ntotal land area;\nMP3. idea that Sun doesn’t shine all the time;\nMP4. idea that some areas of land may not be allow idea of competing\nsuitable for solar power; land uses e.g.\nhousing/agriculture\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -782,7 +962,7 @@
      "problem_md": "Give the name of a suitable metal that could be used in the core of the transformer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(soft) iron; accept other suitable\nferromagnetic materials",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-5-a-i-MP1",
@@ -801,7 +981,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(soft) iron; accept other suitable\nferromagnetic materials",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(a)(ii)",
@@ -810,7 +999,7 @@
      "problem_md": "State the formula linking input power and output power for a transformer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "input power = output power; allow\n• formula in words or symbols\nOR • standard abbreviations: i.e.\ns, p, in, out, 1, 2\nprimary voltage × primary current =\nsecondary voltage × secondary current;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-5-a-ii-MP1",
@@ -829,7 +1018,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "input power = output power; allow\n• formula in words or symbols\nOR • standard abbreviations: i.e.\ns, p, in, out, 1, 2\nprimary voltage × primary current =\nsecondary voltage × secondary current;",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(a)(iii)",
@@ -838,7 +1036,7 @@
      "problem_md": "The step‑down transformer has an input voltage of 275 kV and an output voltage of 230 V. The transformer has an output current of 95 A. Calculate the input current to the transformer. Assume the transformer is 100% efficient. input current = A",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution;\nrearrangement;\nevaluation; -1 for POT error\n79.45…(A) scores 2 marks\ne.g.\n275 000 × Ip = 230 × 95\n(Ip =) 230 × 95 / 275 000\n(Ip =) 0.079 (A) allow 0.07945…",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-5-a-iii-MP1",
@@ -857,7 +1055,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution;\nrearrangement;\nevaluation; -1 for POT error\n79.45…(A) scores 2 marks\ne.g.\n275 000 × Ip = 230 × 95\n(Ip =) 230 × 95 / 275 000\n(Ip =) 0.079 (A) allow 0.07945…",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(b)",
@@ -866,7 +1073,7 @@
      "problem_md": "Explain how transformers are useful in the large‑scale transmission of electricity. You may draw a diagram to support your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any five from: allow any mark if clear from\ndiagram\nMP1. step-up transformer used before\ntransmission;\nMP2. voltage is increased before transmission;\nMP3. current is reduced before transmission;\nMP4. less heating in transmission cables;\nMP5. less energy wasted in transmission cables;\nMP6. step-down transformer used after\ntransmission;\nMP7. voltage is decreased after transmission for\nsafety;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-5-b-MP1",
@@ -885,7 +1092,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any five from: allow any mark if clear from\ndiagram\nMP1. step-up transformer used before\ntransmission;\nMP2. voltage is increased before transmission;\nMP3. current is reduced before transmission;\nMP4. less heating in transmission cables;\nMP5. less energy wasted in transmission cables;\nMP6. step-down transformer used after\ntransmission;\nMP7. voltage is decreased after transmission for\nsafety;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -908,7 +1124,7 @@
      "problem_md": "Star W is a white dwarf. Add a W to the Hertzsprung‑Russell diagram to show the position of star W.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "W marked between +10 and +15 absolute magnitude\nand between blue and white/yellow colour marks;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-6-a-MP1",
@@ -941,7 +1157,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "W marked between +10 and +15 absolute magnitude\nand between blue and white/yellow colour marks;",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)",
@@ -950,7 +1175,7 @@
      "problem_md": "Star X is a red giant. Add an X to the Hertzsprung‑Russell diagram to show the position of star X.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "X marked between 0 and -5 absolute magnitude and\nbetween yellow/red and end of colour scale;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-6-b-MP1",
@@ -983,7 +1208,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "X marked between 0 and -5 absolute magnitude and\nbetween yellow/red and end of colour scale;",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(c)",
@@ -992,7 +1226,7 @@
      "problem_md": "Star Y is a main sequence star that is much larger than the Sun. Add a Y to the Hertzsprung‑Russell diagram to show the position of star Y.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Y marked above and to the left of the Sun; judge by eye",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-6-c-MP1",
@@ -1025,7 +1259,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Y marked above and to the left of the Sun; judge by eye",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(d)",
@@ -1034,7 +1277,7 @@
      "problem_md": "Star Z has the same surface temperature as the Sun, but would be dimmer than the Sun if it were the same distance away from Earth as the Sun. Add a Z to the Hertzsprung‑Russell diagram to show the position of star Z.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Z marked vertically in line with and below the Sun; judge by eye",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-6-d-MP1",
@@ -1067,7 +1310,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Z marked vertically in line with and below the Sun; judge by eye",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(e)",
@@ -1076,7 +1328,7 @@
      "problem_md": "The Moon is the brightest object in the night sky. Suggest why the Moon cannot be shown on the Hertzsprung‑Russell diagram.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any one from:\nMP1. idea that the Moon does not emit its own\nlight;\nMP2. Idea that the Moon is not a star\nMP3. idea that the (surface) temperature of the\nMoon is too low / does not fit on the scale;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-6-e-MP1",
@@ -1109,7 +1361,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Any one from:\nMP1. idea that the Moon does not emit its own\nlight;\nMP2. Idea that the Moon is not a star\nMP3. idea that the (surface) temperature of the\nMoon is too low / does not fit on the scale;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1128,7 +1389,7 @@
      "problem_md": "Ball A moves towards the magnet with an initial velocity of 0.15 m/s. Calculate the initial momentum of ball A. initial momentum = kg m/s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into momentum = mass × velocity; allow use of standard\nsymbols e.g. p = m × v\nevaluation; -1 for POT error\ne.g.\n$p = 0.0041 \\times 0.15$\n(p =) 0.00062 (kgm/s) allow decimal or\nstandard form\nallow 0.000615",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-7-a-MP1",
@@ -1147,7 +1408,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into momentum = mass × velocity; allow use of standard\nsymbols e.g. p = m × v\nevaluation; -1 for POT error\ne.g.\n$p = 0.0041 \\times 0.15$\n(p =) 0.00062 (kgm/s) allow decimal or\nstandard form\nallow 0.000615",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(b)",
@@ -1156,7 +1426,7 @@
      "problem_md": "Ball A is attracted to the magnet. Explain how this attraction affects the momentum of ball A as it approaches the magnet.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "velocity of ball increases; allow ball speeds up\nmomentum increases;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-7-b-MP1",
@@ -1175,7 +1445,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "velocity of ball increases; allow ball speeds up\nmomentum increases;",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(c)",
@@ -1184,7 +1463,7 @@
      "problem_md": "When ball A collides with the magnet, a force of 1.3 N is exerted on ball C for a time of 0.0025 s. This causes ball C to move away from the magnet. Calculate the change in velocity of ball C due to this force. change in velocity = m/s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into F = (mv – mu) / t;\nrearrangement;\nevaluation; -1 for POT error\ne.g.\n1.3 = 0.0041 × v (– 0) / 0.0025\n(v =) 1.3 × 0.0025 / 0.0041\n(v =) 0.79 (m/s) allow 0.79268…\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-7-c-MP1",
@@ -1203,7 +1482,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into F = (mv – mu) / t;\nrearrangement;\nevaluation; -1 for POT error\ne.g.\n1.3 = 0.0041 × v (– 0) / 0.0025\n(v =) 1.3 × 0.0025 / 0.0041\n(v =) 0.79 (m/s) allow 0.79268…\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1222,7 +1510,7 @@
      "problem_md": "The ink drop experiences a horizontal electrostatic force as it falls. Explain the direction of the electrostatic force exerted on the ink drop by the charged plates.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(force to the) right; allow ‘towards the\npositive plate” or “away\nfrom the negative plate”\n(because) opposite charges attract / like charges\nrepel;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-8-a-MP1",
@@ -1241,7 +1529,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(force to the) right; allow ‘towards the\npositive plate” or “away\nfrom the negative plate”\n(because) opposite charges attract / like charges\nrepel;",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(b)",
@@ -1250,7 +1547,7 @@
      "problem_md": "On the diagram, draw the path of the ink drop as it falls between the charged plates until it hits the paper.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "line drawn showing the ink drop deflecting to the allow ECF from (a) if\nright of the centre and hitting paper below; direction of force to the\nleft\nline drawn starts vertical and becomes increasingly DOP\nmore curved as the ink drop moves towards paper;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-8-b-MP1",
@@ -1283,7 +1580,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "line drawn showing the ink drop deflecting to the allow ECF from (a) if\nright of the centre and hitting paper below; direction of force to the\nleft\nline drawn starts vertical and becomes increasingly DOP\nmore curved as the ink drop moves towards paper;",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(c)(i)",
@@ -1292,7 +1598,7 @@
      "problem_md": "The ink drop experiences a horizontal force of 8.5 × 10⁻⁷ N when it is between the charged plates. The mass of the ink drop is 1.1 × 10⁻¹⁰ kg. Calculate the horizontal acceleration of the ink drop when it is between the charged plates. acceleration = m/s²",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into force = mass × acceleration;\nrearrangement;\nevaluation; -1 for POT error\ne.g.\n8.5 × 10⁻⁷ = 1.1 × 10⁻¹⁰ × a\n(a =) 8.5 × 10⁻⁷ / 1.1 × 10⁻¹⁰\n(a =) 7700 (m/s²) allow 7727.27…",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-8-c-i-MP1",
@@ -1311,7 +1617,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into force = mass × acceleration;\nrearrangement;\nevaluation; -1 for POT error\ne.g.\n8.5 × 10⁻⁷ = 1.1 × 10⁻¹⁰ × a\n(a =) 8.5 × 10⁻⁷ / 1.1 × 10⁻¹⁰\n(a =) 7700 (m/s²) allow 7727.27…",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(c)(ii)",
@@ -1320,7 +1635,7 @@
      "problem_md": "The ink drop has no initial horizontal velocity before it passes between the charged plates. After passing between the charged plates, the horizontal velocity of the ink drop is 3.9 m/s. Calculate the horizontal distance travelled by the ink drop as it passes between the charged plates. Give your answer in mm. distance = mm",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "use of v² = u² + (2 × a × s); can be implied from\nsubstitution\nsubstitution OR rearrangement; allow ECF from (i)\nevaluation in metres;\nconversion to mm; independent mark\naward if correct\nconversion attempted on\nincorrect answer\ne.g.\n$v^{2} = u^{2} + (2 \\times a \\times s)$\n3.92 = 0 + (2 × 7700 × s) OR s = (v² – u²) / 2a\n(s =) 9.9 × 10⁻⁴ (m) allow 9.8 × 10⁻⁴ – 9.9 × 10⁻⁴\n(s =) 0.99 (mm) allow 0.98 - 0.99",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-8-c-ii-MP1",
@@ -1339,7 +1654,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "use of v² = u² + (2 × a × s); can be implied from\nsubstitution\nsubstitution OR rearrangement; allow ECF from (i)\nevaluation in metres;\nconversion to mm; independent mark\naward if correct\nconversion attempted on\nincorrect answer\ne.g.\n$v^{2} = u^{2} + (2 \\times a \\times s)$\n3.92 = 0 + (2 × 7700 × s) OR s = (v² – u²) / 2a\n(s =) 9.9 × 10⁻⁴ (m) allow 9.8 × 10⁻⁴ – 9.9 × 10⁻⁴\n(s =) 0.99 (mm) allow 0.98 - 0.99",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(d)",
@@ -1348,7 +1672,7 @@
      "problem_md": "Explain how another ink drop could be deflected in the opposite direction by a greater distance using the charged plates in the inkjet printer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea of swapping polarities of plates; allow positively charging\nink drop\nidea of increasing the amount of charge on plates; allow increasing amount\nof charge on ink drop\nallow decreasing {mass or\nvolume} of the ink drop\nPearson Education Limited. Registered company number 872828\nwith its registered office at 80 Strand, London, WC2R 0RL, United Kingdom",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-01-8-d-MP1",
@@ -1367,7 +1691,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea of swapping polarities of plates; allow positively charging\nink drop\nidea of increasing the amount of charge on plates; allow increasing amount\nof charge on ink drop\nallow decreasing {mass or\nvolume} of the ink drop\nPearson Education Limited. Registered company number 872828\nwith its registered office at 80 Strand, London, WC2R 0RL, United Kingdom",
+      "source_reference": "MS of record for 2021-01/2P (sha256 7eb7a94e849d0187… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}

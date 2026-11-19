@@ -1,6 +1,6 @@
 # 4MB1/02 — 2020-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-01:4MB1/02` · qp sha256 `b00961390e8b93d5…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-01:4MB1/02` · qp sha256 `b00961390e8b93d5…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -11,7 +11,10 @@ A = 23 × 32 × 5 × 7 B = 2 × 34 × 52 × 11
 Find the highest common factor (HCF) of A and B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 90 1 B1oe Allow 2 × 32 × 5 ISW
 
@@ -22,7 +25,10 @@ Find the highest common factor (HCF) of A and B.
 Find the lowest common multiple (LCM) of A and B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 247 400 1 B1oe Allow 23 × 34 × 52 × 7 ×11 ISW
 > SC If both answers correct but the wrong way round award (a) B1
@@ -35,7 +41,10 @@ Find the lowest common multiple (LCM) of A and B.
 Find the least number that A must be multiplied by to give a square number. C = 3 × 10205 × 5 × 10205
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 70 1 B1 oe 2 × 5 × 7 ISW
 > 410
@@ -47,7 +56,10 @@ Find the least number that A must be multiplied by to give a square number. C = 
 Work out the value of C, giving your answer as a number in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 × 10 or 1.5 × 10 where n is
 > n
@@ -73,7 +85,10 @@ On the grid, draw and label parallelogram A. ⎛ 2⎞ Parallelogram A is transfo
 ![grid — official paper figure (qp.pdf p.5)](assets/asset_2_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Parallelogram 1 B1
 > drawn at (2,1),
@@ -89,13 +104,16 @@ On the grid, draw and label parallelogram B. Parallelogram B is transformed to p
 ![grid — official paper figure (qp.pdf p.5) — shared with asset_2_a_grid](assets/asset_2_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > for an attempt to translate their 2 M1 Allow 3 points of their shape moved +2 horizontally or 3
 > parallelogram A points of their shape moved -5 vertically
 > Translation A1ft their shape A
 > ⎛2⎞ or Vertices at (5, −2), (8, −2) (4, −4), (7, −4)
->  −5 
+>  −5
 
 - **(2)** for an attempt to translate their 2 M1 Allow 3 points of their shape moved +2 horizontally or 3
 
@@ -106,7 +124,10 @@ On the grid, draw and label parallelogram C. Parallelogram C is transformed to p
 ![grid — official paper figure (qp.pdf p.5) — shared with asset_2_a_grid](assets/asset_2_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > for line x = 2 drawn and one correct 2 M1
 > point ft their shape B
@@ -128,7 +149,10 @@ On the grid, draw and label parallelogram D.
 ![grid — official paper figure (qp.pdf p.5) — shared with asset_2_a_grid](assets/asset_2_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > They do not need to label their shapes to gain the marks.
 > their shape C
@@ -149,7 +173,10 @@ Diagram NOT accurately drawn O B 25° C A 15 cm Figure 1 In Figure 1, A and B ar
 Calculate the area, in cm² to 3 significant figures, of the circle. The region inside triangle OAC but outside the circle is shown shaded in Figure 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [OA =]15tan 25 oe 3 M1 A correct method for finding OA eg
 > 15 15 − 15
@@ -167,7 +194,10 @@ Calculate the area, in cm² to 3 significant figures, of the circle. The region 
 Calculate the area, in cm² to 3 significant figures, of this shaded region.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [Area of triangle = ] 4 M1 Correct method for finding the area of the triangle. ft their OA
 > 1 from part(a) if working shown eg
@@ -203,7 +233,10 @@ In a race, Akaash ran a distance of (8x2 – 105) metres in (6x + 1) seconds. Hi
 Show that x satisfies the equation 2x2 – x – 105 = 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 x 2 − 105 2 M1 for a correct equation. May be see in part (b)
 > x=
@@ -219,7 +252,10 @@ Show that x satisfies the equation 2x2 – x – 105 = 0
 Hence calculate the distance, in metres, that Akaash ran in the race. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 2 x − 15)( x + 7 ) = 0 4 M1 May be seen in part(a) For solving the given 3TQ - 2 terms
 > correct when multiplied out.
@@ -249,7 +285,10 @@ Complete the probability tree diagram. Scarf Coat No scarf Scarf No coat No scar
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_5_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 3 3 B1 for each correct pair of values in the correct place
 > ,
@@ -268,7 +307,10 @@ Complete the probability tree diagram. Scarf Coat No scarf Scarf No coat No scar
 he is not wearing a coat and is not wearing a scarf …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 5 2 M1 ft their probabilities if 0 < p < 1
 > ' '× ' ' oe
@@ -282,7 +324,10 @@ he is not wearing a coat and is not wearing a scarf …………… , ………�
 he is wearing a coat or he is wearing a scarf but he is not wearing both a coat and a scarf. On a day Joe goes to school in winter, if he is wearing a coat and a scarf then the probability that he is also wearing a hat is
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 5 3 ⎞ ⎛ 3 1 ⎞ 2 M1 ft their probabilities if 0 < p < 1
 > ⎜ ' '× ' ' ⎟ + ⎜ ' '× ' ' ⎟ oe ⎛ 5 1 ⎞ ⎛ 3 5 ⎞
@@ -296,7 +341,10 @@ he is wearing a coat or he is wearing a scarf but he is not wearing both a coat 
 Calculate the probability, that on a day Joe goes to school in winter, he is not wearing all three of a coat, a scarf and a hat.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 1 3 5 1 2 3 M1 ft their probabilities if 0 < p < 1
 > ' '× ' '× or ' '× ' '× Allow even if embedded in an incorrect calculation
@@ -326,7 +374,10 @@ f and g are two functions such that f : x ↦ x² + x – 6 where x ≥ − 2 x 
 State the value of x that must be excluded from any domain of g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ x = ]1.5 1 B1 oe eg allow [ x ≠ ]1.5 or 1.5 on its own
 
@@ -337,9 +388,11 @@ State the value of x that must be excluded from any domain of g
 Find the value of a and the value of b such that f (x) = (x + a)² + b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
 
-> 
+
+**Official mark scheme (evidence of record)**
+
 > 1 25 2 1
 > B1 for a = oe B1 for b = − oe
 > ⎜x+ ⎟ − 2
@@ -352,7 +405,10 @@ Find the value of a and the value of b such that f (x) = (x + a)² + b
 Hence write down the range of f
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 25 1 B1 ft correct answer or follow through their value of b.
 > f ( x) ≥ − Allow f or y instead of f(x) but do not allow x
@@ -364,7 +420,10 @@ Hence write down the range of f
 Find the value of c for which g–1(0) = c Given that f (x) = g (x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2c − 24 2 3 x + 24
 > =0 M1 Set g(x) equal to zero or for ⎡⎣ g −1 ( x ) = ⎤⎦ oe
@@ -378,7 +437,10 @@ Find the value of c for which g–1(0) = c Given that f (x) = g (x)
 show that 2x3 – x² – 13x – 6 = 0 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( x + x − 6 ) ( 3 − 2 x ) = 2 x − 24
 > 2 3 M1 Equate and multiply both sides by 3 – 2x. Implied
@@ -397,7 +459,10 @@ show that 2x3 – x² – 13x – 6 = 0 Show clear algebraic working.
 Use the factor theorem to show that (2x + 1) is a factor of 2x3 – x² – 13x – 6 The curve with equation y = f (x) intersects the curve with equation y = g (x) at the point A with coordinates ( p, q), where p > −
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Substitute – 0.5 into the cubic 2 M1 Allow 1 slip
 > ⎛ 1⎞ ⎛ 1⎞
@@ -412,7 +477,10 @@ Use the factor theorem to show that (2x + 1) is a factor of 2x3 – x² – 13x 
 Find the coordinates of A.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x + ax − 6 or 2 x + ax − 12
 > 2
@@ -441,7 +509,10 @@ Diagram NOT accurately drawn 2h cm 4 cm Figure 2 Figure 2 shows a right circular
 Show that V = 32πh – 2π$h^3$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg ⎡⎣ r = ⎤⎦ 16 − h or [ r =] 16 − h
 > 2 2 2 3 82 − (2h) 2
@@ -462,7 +533,10 @@ Using calculus, find the stationary value, to 3 significant figures, of V. Show 
 ![grid — official paper figure (qp.pdf p.17)](assets/asset_7_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡ dV ⎤ 4 M1 Differentiate – at least one term correct
 > ⎢⎣ dh = ⎥⎦ 32π − 6π h
@@ -484,7 +558,10 @@ Find an estimate, to one decimal place, of each of the two values of h for which
 …………… cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.0 to 1.1 inclusive 2 B1
 > 3.3 to 3.4 inclusive B1
@@ -505,7 +582,10 @@ Find and simplify an equation in terms of x and y for this information. The area
 …………… m²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [Perimeter = ] 2 M1 Correct perimeter eg 4y + 4x Implied by a correct
 > x + 2 x + 2 y + y + ( 2 y − x ) + ( 2 x − y ) (oe) simplified equation
@@ -518,7 +598,10 @@ Find and simplify an equation in terms of x and y for this information. The area
 Show that 2y 2 + 2x2 – xy = 248
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [Area =] ( 2 y )( 2 x ) − ( 2 y − x )( 2 x − y ) 3 M1 Valid method for finding the area
 > Allow 2 x × x + 2 y × y − xy but must not be 2x2 etc and
@@ -544,7 +627,10 @@ Show that 2y 2 + 2x2 – xy = 248
 Find the possible lengths of AB. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 (17 − x ) + 2 x 2 − x (17 − x ) = 248 (oe) 5 M1 Substitute to eliminate either x or y using their
 > answer to (a) and the equation given in (b)
@@ -571,7 +657,10 @@ A=⎜ B=⎜ ⎝ −1 2⎟⎠ ⎝ 2 −2⎟⎠ The transformation with matrix A i
 A=⎜ B= −1 2 2 −2 The transformation with matrix A is equivalent to the transformation with matrix B followed by the transformation with matrix C, where C is a 2 × 2 matrix. Find matrix C. ⎡ ⎛ a b⎞ 1 ⎛ d − b⎞ ⎤ ⎢The inverse of matrix ⎜ is ⎥ ⎣ ⎝ c d ad − bc −c a 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 3 4⎞ ⎛ 3 −1 ⎞ 5 M1 setting up the correct equation
 > A = CB or = C oe Allow if written or used C = AB-1
@@ -624,7 +713,10 @@ Calculate the area, in cm² to 3 significant figures, of triangle ABC. C Diagram
 ![diagram — official paper figure (qp.pdf p.28)](assets/asset_10_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg $6^2$ = $10^2$ + $7^2$ − 2 ×10 × 7 × cos(θ ) (oe) 5 M1 Use of cosine rule in any form to find any angle (ignore
 > incorrect labels). May be seen in part (b)
@@ -655,7 +747,10 @@ Calculate the area, in cm² to 3 significant figures, of triangle ABC. C Diagram
 Calculate the radius, in cm to 2 significant figures, of the circle. ⎡Cosine rule: $a^2$ = $b^2$ + $c^2$ − 2bc cos A⎤ ⎢ ⎥ ⎢ 1 ⎥ Area of triangle = ab sin C ⎢⎣ 2 ⎦⎥
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Splitting up triangle into 3 each with 3 M1
 > height r
@@ -688,7 +783,10 @@ Find the range of values of x for which both 2x + 3(4 – 3x) < 8x and 6x – 5 
 Find the range of values of x for which both 2x + 3(4 – 3x) < 8x and 6x – 5 ≤ (2x – 3)² Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 x + 3 ( 4 − 3x ) < 8 x ⇒ 15 x > 12 7 M1 Reduce linear inequality to ax > b with either a or b
 > correct or allow 15x < 12 oe
@@ -722,7 +820,10 @@ A company produces bird food made with sunflower seeds, corn and millet. The wei
 Calculate the weight, in kg, of corn in each bag of the bird food. Tom buys bags of the bird food from the company and sells them in his shop. He sells each bag for \$15.04 He makes a profit of 17.5% on each bag he sells.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 2 M1
 > × 30
@@ -736,7 +837,10 @@ Calculate the weight, in kg, of corn in each bag of the bird food. Tom buys bags
 Calculate, in \$, how much Tom pays the company for each bag of the bird food he buys. The bags are filled with the bird food at a rate of 530 grams per second.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15.04 2 M1
 > 1.175
@@ -749,7 +853,10 @@ Calculate, in \$, how much Tom pays the company for each bag of the bird food he
 Calculate the number of bags of the bird food that are filled completely in 6 hours. Sunflower seeds cost £150.75 for 30 kg from farmer A. Sunflower seeds cost \$162.35 for 25 kg from farmer B. Using an exchange rate of £1 = \$1.315
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 × 60 × 60 [=21600] 4 M1 Correctly converting 6 hours into seconds
 > “21600” × 530 [=11448000] M1dep for no of grams in 6 hours
@@ -772,7 +879,10 @@ Calculate the number of bags of the bird food that are filled completely in 6 ho
 find which of the two farmers, A or B, sells sunflower seeds at the cheaper cost per kilogram. You must give a reason for your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > There are many ways of comparing the costs. Some are below but this is not an exhaustive list.
 > 150.75 3 M1 Calculate the cost per kg for either farmer

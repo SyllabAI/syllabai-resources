@@ -195,7 +195,7 @@ or discloses.
 | G4 figures | every table/diagram mention → asset; crops rendered | mentions without page-anchored asset records |
 | G5 answers | positional linkage into the MS        | unmatched parts below threshold                      |
 | G6 registry| spec codes exist or are documented    | unknown code without a documented gap                |
-| G7 solutions| verbatim MS block + awardable points | linked part without solution_md; point marks ≠ part marks |
+| G7 solutions| the solution contract (`SOLUTION-CONTRACT.md`): explicit `solution_status` per linked part; `authored_verified` = SyllabAI-authored `solution_md` + complete `solution_provenance`; no masquerade (5-gram ≥0.95 vs `official_mark_scheme.text_md` refused); MS evidence preserved; mark_points sum law unchanged | linked part without a declared status; authored claim without provenance; verbatim/near-verbatim MS block in solution_md; point marks ≠ part marks |
 | G8 post-completion audit | the PRODUCT is good, not just the process | any confirmed defect class without a fix-or-disclose entry (see G8 section) |
 | G9 learner-surface | the question WORKS in the real syllabai-v2 renderer | any rendered/interaction/solution check FAIL; NOT_RUN never counts as a pass (see G9 section) |
 
@@ -358,8 +358,15 @@ discloses"). This section makes it operational for every agent wave:
   The hub player consumes it first (lib/part-label data-first branch) with the slug parse as
   fail-closed fallback; it renders INLINE with the part text at a smaller label size
   (T-OEQ-PARTLABEL-2/3). Never derive a printed label from a list index — see LEDGER F119.
-- `solution_md` — the verbatim mark-scheme answer block for the part (whitespace-
-  normalized; marks-column digits stripped). Render behind a reveal control.
+- `solution_md` — **the SyllabAI-authored teaching explanation** for the part
+  (contract `SOLUTION-CONTRACT.md`, schema 0.3): teaches how to understand,
+  approach and solve the part; NEVER the verbatim MS block (that text lives in
+  `official_mark_scheme.text_md` as the grading evidence of record, never
+  deleted) and never presented without explicit authorship/review provenance
+  (`solution_provenance`, S-L2). Serving-allowed only at
+  `solution_status: authored_verified`; missing solutions stay honestly
+  `missing`/`blocked`/`pending_review` and are disclosed per part (G8), never
+  padded. Render behind a reveal control.
 - `mark_points[]` — awardable points `{id, marks, text_md}`; ids are stable
   (`<series>-<part>-MP<n>`); marks ALWAYS sum to the part's marks (G7). Splits exist
   only where the MS prints explicit M1..Mn rows; everything else is one whole-block

@@ -128,6 +128,13 @@ F125 additions (v6, part-level soup tranche — T-OEQ-PARTSOUP-1):
 import json, glob, os, re, subprocess, sys, hashlib
 from pathlib import Path
 
+# T-OEQ-SOLUTION-CONTRACT-1: the S-L1 masquerade law shares ONE implementation
+# with the converter/G7 (official_examq_solution_contract.py) — the exporter's
+# refusal is the mirror of the corpus gate, not a divergent re-derivation.
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from official_examq_solution_contract import containment as _sc_containment
+
 # repo-relative (F15 portability): works from any checkout of syllabai-resources
 REPO_ROOT = str(Path(__file__).resolve().parents[1])
 CORPUS = str(Path(__file__).resolve().parents[1] / "Official-ExamQuestion" / "igcse-chemistry-19")
@@ -895,19 +902,53 @@ def export_series(series, paper, topic=None, stem_ledger=None, enrich=None):
                 problem_md = "\n\n".join(head + [problem_md])
             if figures_md:
                 problem_md += "\n\n" + "\n\n".join(figures_md)
+            # T-OEQ-SOLUTION-CONTRACT-1 (SOLUTION-CONTRACT.md §3): the serving
+            # precedence law. Schema-0.3 corpora (solution_status of record):
+            # the learner-facing solutionMd is the corpus's authored teaching
+            # solution when authored_verified, else null with solutionStatus
+            # "missing" — the MS-derived fallback is REMOVED for 0.3 corpora
+            # (marking material never poses as teaching; the masquerade law
+            # is enforced below fail-closed). Schema-0.2 corpora keep the
+            # legacy F-W20-3 bridge (reviewed authored-r0 enrichment entry
+            # overrides the MS-derived solution_md) so old bundles reproduce
+            # byte-identically until their lane's corpus migration lands.
+            _sc_status = p.get("solution_status")
             sol = p.get("solution_md") or None
             if sol:
                 # F-W15-2: trailing MS-grid furniture lines off (visible junk).
-                # F-W15-3 retired: no reflow — single newlines render as soft
-                # breaks, and the verbatim cell structure is wave-14-pinned.
                 sol = strip_furniture(sol) or None
-            # F-W20-3: authored worked answers replace the terse MS cell as the
-            # learner-facing solutionMd; the MS text itself stays verbatim in
-            # mark_points (marking is never authored). Ledger-only: a part
-            # without a reviewed entry keeps its MS-derived solution.
-            e_entry = (enrich or {}).get(f"{series}-{paper}:{part_slug(p['part_number'])}")
-            if e_entry and e_entry.get("review") == "authored-r0" and e_entry.get("solutionMd"):
-                sol = e_entry["solutionMd"]
+            if _sc_status is not None:
+                # contract corpus (schema >= 0.3)
+                if _sc_status == "authored_verified":
+                    if not sol:
+                        raise ExportGateError(
+                            f"solution contract: part {p.get('part_number')} claims "
+                            f"authored_verified but carries no solution_md "
+                            f"({series}/{paper} — G7 provenance law)")
+                    # S-L1 mirror (contract §3, fail-closed): the EMITTED string
+                    # (post strip_furniture) must not be a near-verbatim copy of
+                    # the part's official MS evidence — marking material never
+                    # serves as the teaching solution, whatever the corpus field
+                    # claims (S11 exporter precedence guarantee).
+                    _ev = ((p.get("official_mark_scheme") or {}).get("text_md") or "").strip()
+                    _refusal = export_masquerade_refusal(sol, _ev)
+                    if _refusal:
+                        raise ExportGateError(
+                            f"solution contract: part {p.get('part_number')} "
+                            f"({series}/{paper}) {export_masquerade_refusal.__name__}: "
+                            + _refusal + " — refusing export; fix the corpus, not the gate")
+                    sol = sol
+                else:
+                    # missing / blocked / pending_review: honest absence —
+                    # never the MS-derived text, never fabricated content.
+                    # (pending_review text is disclosed-unreviewed and must
+                    # not serve as a verified teaching solution either.)
+                    sol = None
+            else:
+                # legacy 0.2 corpus: the F-W20-3 authored ledger bridge
+                e_entry = (enrich or {}).get(f"{series}-{paper}:{part_slug(p['part_number'])}")
+                if e_entry and e_entry.get("review") == "authored-r0" and e_entry.get("solutionMd"):
+                    sol = e_entry["solutionMd"]
             # F113: the printed MS answer figure rides AFTER the authored text
             # (the image is the printed answer of record; the text is the
             # authored walkthrough — both learner-facing, image last).
@@ -937,6 +978,10 @@ def export_series(series, paper, topic=None, stem_ledger=None, enrich=None):
                 "specPointCodes": list(p.get("spec_point_codes") or []),
                 "problemMd": _strip_continues(problem_md),
                 "solutionMd": sol,
+                # T-OEQ-SOLUTION-CONTRACT-1: the serving state of record rides
+                # with the bundle (additive; G9 checks it; null-safe on old
+                # hub builds that ignore unknown keys).
+                "solutionStatus": p.get("solution_status") or None,
                 "markPoints": mp,
                 "assets": assets_out,
                 "answerStatus": p.get("answer_status"),
@@ -1075,6 +1120,22 @@ PAPERS = tuple(PAPER_SERIES)   # both F-178 R-variant tranches now convert
 
 class ExportGateError(Exception):
     pass
+
+
+def export_masquerade_refusal(sol, evidence):
+    """T-OEQ-SOLUTION-CONTRACT-1 (S-L1 mirror, contract §3): the EMITTED
+    solutionMd string (post strip_furniture) must not be a near-verbatim copy
+    of the part's official_mark_scheme.text_md — marking material never serves
+    as the teaching solution, whatever the corpus field claims (S11 exporter
+    precedence guarantee). Returns the refusal reason string, or None when the
+    string is lawful. One implementation shared with the converter/G7 via
+    official_examq_solution_contract.containment (imported as _sc_containment)."""
+    if not (sol or "").strip() or not (evidence or "").strip():
+        return None
+    if _sc_containment(sol, evidence) >= 0.95:
+        return ("would emit solutionMd with 5-gram containment >= 0.95 of its own "
+                "official_mark_scheme.text_md (S-L1 masquerade law)")
+    return None
 
 
 def census(s):

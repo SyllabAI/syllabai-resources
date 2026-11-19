@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:36:17Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2025-06 paper=2CR",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2025-06 paper=2CR + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2025-06:4CH1/2CR",
  "source": {
   "qp_sha256": "f0094e30d88274dc3e9aaa86dff212323a427adf22fbc15acfc17874a5477a77",
@@ -34,7 +34,7 @@
      "problem_md": "Identify two gases in Group 0 of the Periodic Table.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "helium and neon both are required for\nthe mark",
+     "solution_md": "**Answer: helium and neon.**\nThese two are the Group 0 gases in the box — the noble gases, whose atoms have full outer shells and exist as single, unreactive atoms. Both names are needed together for the answer to count; the other four gases in the box are compounds or Group 5 elements, not Group 0.",
      "mark_points": [
       {
        "id": "2025-06-1-a-i-MP1",
@@ -53,6 +53,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "helium and neon both are required for\nthe mark",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:1-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -62,7 +84,7 @@
      "problem_md": "Identify the gas that makes up about 21% of the atmosphere.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "oxygen ACCEPT O₂",
+     "solution_md": "**Answer: oxygen (O₂).**\nAbout 21% of the atmosphere is oxygen. Nitrogen is actually the most abundant gas in the air, but it supplies the larger share, not the 21% — so the gas matching this figure is oxygen.",
      "mark_points": [
       {
        "id": "2025-06-1-a-ii-MP1",
@@ -81,6 +103,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "oxygen ACCEPT O₂",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:1-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -90,7 +134,7 @@
      "problem_md": "Identify a greenhouse gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "carbon dioxide ACCEPT CO₂",
+     "solution_md": "**Answer: carbon dioxide (CO₂).**\nCO₂ is the greenhouse gas in the box: its molecules absorb infrared radiation given out by the Earth and re-emit energy back towards the surface, warming the lower atmosphere. Helium, neon, nitrogen, oxygen and carbon monoxide are not greenhouse gases.",
      "mark_points": [
       {
        "id": "2025-06-1-a-iii-MP1",
@@ -109,6 +153,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "carbon dioxide ACCEPT CO₂",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:1-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -118,7 +184,7 @@
      "problem_md": "Identify the toxic gas formed by incomplete combustion of a hydrocarbon.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "carbon monoxide ACCEPT CO",
+     "solution_md": "**Answer: carbon monoxide (CO).**\nWhen a hydrocarbon burns in a limited supply of oxygen, incomplete combustion produces the toxic gas CO instead of (or alongside) CO₂. Carbon monoxide is poisonous because it binds to the haemoglobin in red blood cells, stopping the blood from carrying oxygen around the body.",
      "mark_points": [
       {
        "id": "2025-06-1-a-iv-MP1",
@@ -137,6 +203,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "carbon monoxide ACCEPT CO",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:1-a-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -146,7 +234,7 @@
      "problem_md": "Describe a test to show that a gas is carbon dioxide.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (bubble the gas through) limewater M2 dependent on M1\nM2 which turns (from colourless to) cloudy/milky ALLOW white\nprecipitate",
+     "solution_md": "**Answer: bubble the gas through limewater — it turns cloudy/milky.**\nBubble the gas through limewater (calcium hydroxide solution). If the gas is carbon dioxide, the colourless limewater turns cloudy or milky, because the CO₂ reacts with the dissolved calcium hydroxide to make insoluble calcium carbonate — a white precipitate that scatters light.",
      "mark_points": [
       {
        "id": "2025-06-1-b-MP1",
@@ -170,6 +258,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (bubble the gas through) limewater M2 dependent on M1\nM2 which turns (from colourless to) cloudy/milky ALLOW white\nprecipitate",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -193,7 +303,7 @@
      "problem_md": "Name the process used to separate crude oil into fractions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(fractional) distillation",
+     "solution_md": "**Answer: fractional distillation.**\nThe crude oil is heated so that most of it evaporates, and the vapours rise up a fractionating column. Each fraction condenses at a different height, where the column temperature matches its boiling range, so the mixture separates into fractions.",
      "mark_points": [
       {
        "id": "2025-06-2-a-MP1",
@@ -212,6 +322,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(fractional) distillation",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -221,7 +353,7 @@
      "problem_md": "Give one use for the bitumen fraction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(surfacing) roads / road tar / tarmac/ roofs ALLOW ‘making roads’",
+     "solution_md": "**Answer: surfacing roads.**\nThe thick, sticky bitumen fraction — the residue left near the bottom of the column — is used for surfacing roads (as road tar or tarmac) and for waterproofing flat roofs.",
      "mark_points": [
       {
        "id": "2025-06-2-b-MP1",
@@ -240,6 +372,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(surfacing) roads / road tar / tarmac/ roofs ALLOW ‘making roads’",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -249,7 +403,7 @@
      "problem_md": "Determine the molecular formula of this alkane.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C₄H₁₀",
+     "solution_md": "**Answer: C₄H₁₀.**\nCount the atoms in the displayed formula: there are 4 carbon atoms in the chain and 10 hydrogen atoms bonded to them, so the molecular formula is C₄H₁₀.",
      "mark_points": [
       {
        "id": "2025-06-2-c-i-MP1",
@@ -268,6 +422,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C₄H₁₀",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:2-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -277,7 +453,7 @@
      "problem_md": "Name this alkane.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "butane",
+     "solution_md": "**Answer: butane.**\nFour carbons give the stem but-, and every bond in the displayed formula is a single covalent bond, so the compound is an alkane: butane, the fourth member of the homologous series.",
      "mark_points": [
       {
        "id": "2025-06-2-c-ii-MP1",
@@ -296,6 +472,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "butane",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:2-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -305,7 +503,7 @@
      "problem_md": "Give the general formula of the homologous series of alkanes.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "CnH2n+2",
+     "solution_md": "**Answer: CnH2n+2.**\nAlkanes always carry twice as many hydrogens as carbons, plus two spare hydrogens. Check it against butane: 2 × 4 + 2 = 10 hydrogens, which matches its molecular formula C₄H₁₀ from the displayed structure.",
      "mark_points": [
       {
        "id": "2025-06-2-c-iii-MP1",
@@ -324,6 +522,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "CnH2n+2",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:2-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -347,7 +567,7 @@
      "problem_md": "Give the meaning of the term saturated solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(a solution that) has as much ALLOW No more solute\nsolute/solid/substance as possible dissolved (at a will dissolve\nparticular temperature) OWTTE",
+     "solution_md": "**Answer: a solution that has dissolved as much solute as possible at that temperature.**\nThe potassium permanganate solution is saturated when no more solid will dissolve in it: as much solute as the water can hold at that particular temperature has already dissolved, so each extra spatula-full just sits on the bottom, undissolved.",
      "mark_points": [
       {
        "id": "2025-06-3-a-i-MP1",
@@ -366,6 +586,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(a solution that) has as much ALLOW No more solute\nsolute/solid/substance as possible dissolved (at a will dissolve\nparticular temperature) OWTTE",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -375,7 +617,7 @@
      "problem_md": "Give a reason why crystals form when the saturated solution cools from 50 °C to room temperature.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "the solubility decreases (as the temperature\ndecreases)",
+     "solution_md": "**Answer: the solubility of potassium permanganate decreases as the temperature falls.**\nCooling from 50 °C to room temperature lowers the solubility of the solid, so the solution is holding more dissolved solid than it can keep dissolved at the lower temperature — the surplus comes out of solution and builds up as crystals.",
      "mark_points": [
       {
        "id": "2025-06-3-a-ii-MP1",
@@ -394,6 +636,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "the solubility decreases (as the temperature\ndecreases)",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -403,7 +667,7 @@
      "problem_md": "The teacher pours 25 cm³ of a saturated solution of potassium permanganate at room temperature into an evaporating dish. The teacher leaves the solution until all the water has evaporated. The teacher records the mass of the evaporating dish and the mass of the evaporating dish with the dry crystals. mass of evaporating dish = 64.10 g mass of evaporating dish with dry crystals = 65.35 g Calculate the solubility of potassium permanganate in grams per 100 g of water. [1.00 cm³ of water has a mass of 1.00 g] solubility = g per 100 g of water",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (mass of potassium permanganate) 1.25 (g)\nM2 (solubility of potassium manganate) 5 (g/100g) ALLOW M1×4\n5 (g/100g) no working\nscores 2 marks",
+     "solution_md": "**Answer: 5 g per 100 g of water.**\n*Step 1 — mass of crystals:* the potassium permanganate left behind weighs 65.35 − 64.10 = 1.25 g.\n*Step 2 — mass of water:* the dish held 25 cm³ of water, and 1.00 cm³ of water has a mass of 1.00 g, so the water present has a mass of 25 g.\n*Step 3 — scale up to 100 g of water:* 1.25 ÷ 25 = 0.05 g of potassium permanganate per gram of water and then 0.05 × 100 = 5, so the solubility of potassium permanganate (potassium manganate(VII)) is 5 g per 100 g of water.",
      "mark_points": [
       {
        "id": "2025-06-3-b-MP1",
@@ -427,6 +691,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (mass of potassium permanganate) 1.25 (g)\nM2 (solubility of potassium manganate) 5 (g/100g) ALLOW M1×4\n5 (g/100g) no working\nscores 2 marks",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:3-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -436,7 +722,7 @@
      "problem_md": "Describe a test to show that oxygen gas is produced.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "glowing splint/spill relights REJECT burning/lit\nsplint",
+     "solution_md": "**Answer: a glowing splint relights.**\nCollect a tube of the gas and lower into it a splint that is glowing (glowing, not still burning): oxygen relights a glowing splint. O₂ is the gas released by the decomposition, so a relight confirms the gas is oxygen.",
      "mark_points": [
       {
        "id": "2025-06-3-c-i-MP1",
@@ -455,6 +741,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "glowing splint/spill relights REJECT burning/lit\nsplint",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:3-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -464,7 +772,7 @@
      "problem_md": "Calculate the Mr of K₂MnO₄ Mr =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "197 IGNORE any units given",
+     "solution_md": "**Answer: 197.**\nAdd up the relative atomic masses in the formula K₂MnO₄: 2 × Ar of potassium, plus 1 × Ar of manganese, plus 4 × Ar of oxygen give Mr = 197. Mr is a ratio of masses, so it carries no units.",
      "mark_points": [
       {
        "id": "2025-06-3-c-ii-MP1",
@@ -482,6 +790,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "197 IGNORE any units given",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:3-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -491,7 +821,7 @@
      "problem_md": "Potassium permanganate is an oxidising agent. Give a reason why potassium permanganate is an oxidising agent.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any one from: IGNORE ‘oxidises\nanother substance\nelectron acceptor/gains electrons whilst being reduced\nitself’\noxygen donor/loses oxygen",
+     "solution_md": "**Answer: it is an oxygen donor — it loses oxygen, and is reduced itself.**\nAn oxidising agent oxidises another substance by taking electrons from it. Potassium permanganate does exactly this: it is an oxygen donor, and as it gives oxygen away (which is why O₂ is one of the decomposition products) it gains electrons and is reduced itself.",
      "mark_points": [
       {
        "id": "2025-06-3-d-MP1",
@@ -510,6 +840,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "any one from: IGNORE ‘oxidises\nanother substance\nelectron acceptor/gains electrons whilst being reduced\nitself’\noxygen donor/loses oxygen",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:3-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -536,7 +888,7 @@
      "problem_md": "Complete the equation for the reaction between lithium and water by adding the state symbols. 2Li( ) + 2H₂O( ) → 2LiOH( ) + H₂( )",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "All four correct scores 2\n2Li(s) + 2H₂O(l) → 2LiOH(aq) + H₂(g) 2 or 3 correct scores 1",
+     "solution_md": "**Answer: 2Li(s) + 2H₂O(l) → 2LiOH(aq) + H₂(g).**\nLithium is a solid metal, water is a liquid, the lithium hydroxide formed dissolves in the excess water (so it is aqueous), and the hydrogen produced escapes as a gas — s, l, aq and g in that order.",
      "mark_points": [
       {
        "id": "2025-06-4-a-i-MP1",
@@ -555,6 +907,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "All four correct scores 2\n2Li(s) + 2H₂O(l) → 2LiOH(aq) + H₂(g) 2 or 3 correct scores 1",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:4-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -564,7 +938,7 @@
      "problem_md": "Give two observations made when the lithium is added to the water. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any two from:\nM1 effervescence ALLOW fizzing /\nbubbling\nIGNORE hydrogen/gas\nproduced\nM2 gets smaller ALLOW disappears /\ndissolves\nM3 floats moves on the surface\nscores M3 and M4\nM4 moves\nREJECT melts/molten\nsphere\nREJECT flame/burning",
+     "solution_md": "**Answer: effervescence (fizzing/bubbling), and the lithium gets smaller until it disappears.**\nThe reacting lithium gives off hydrogen gas, seen as fizzing/bubbling (effervescence), and the piece of metal gets smaller until it disappears. It also floats and moves about on the surface — quote any two of these observations. Do not write melting into a ball or a flame: with lithium neither happens.",
      "mark_points": [
       {
        "id": "2025-06-4-a-ii-MP1",
@@ -583,6 +957,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "any two from:\nM1 effervescence ALLOW fizzing /\nbubbling\nIGNORE hydrogen/gas\nproduced\nM2 gets smaller ALLOW disappears /\ndissolves\nM3 floats moves on the surface\nscores M3 and M4\nM4 moves\nREJECT melts/molten\nsphere\nREJECT flame/burning",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:4-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -592,7 +988,7 @@
      "problem_md": "The reaction produces 375 cm³ of hydrogen gas at room temperature and pressure (rtp). Show, by calculation, that the mass of lithium added is between 0.20 g and 0.30 g. [1 mol of gas has a volume of 24 000 cm³ at rtp] [for lithium, Ar = 7]",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (amount of hydrogen) = 375÷24000 OR 0.015625\n(mol)\nM2 (amount of lithium) = 0.03125 (mol)) ALLOW M1 × 2\nM3 (mass of lithium) 0.21875 (g) ALLOW M2 × 7\nALLOW any number of\nsignificant figures apart\nfrom 1\nREJECT incorrect\nrounding\nALLOW any answer that\nrounds to 0.22g\nAnswer with no working\nscores M3 only",
+     "solution_md": "**Answer: 0.21875 g — about 0.22 g, which is between 0.20 g and 0.30 g.**\n*Step 1 — moles of hydrogen:* n(H₂) = 375 ÷ 24000 = 0.015625 mol, using 1 mol of gas = 24 000 cm³ at rtp.\n*Step 2 — moles of lithium:* from 2Li + 2H₂O → 2LiOH + H₂, twice as many moles of lithium react as molecules of hydrogen: 0.015625 × 2 = 0.03125 mol.\n*Step 3 — mass of lithium:* mass = moles × Ar = 0.03125 × 7 = 0.21875 g, which rounds to 0.22 g — inside the 0.20 g to 0.30 g window the question points at.",
      "mark_points": [
       {
        "id": "2025-06-4-a-iii-MP1",
@@ -621,6 +1017,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (amount of hydrogen) = 375÷24000 OR 0.015625\n(mol)\nM2 (amount of lithium) = 0.03125 (mol)) ALLOW M1 × 2\nM3 (mass of lithium) 0.21875 (g) ALLOW M2 × 7\nALLOW any number of\nsignificant figures apart\nfrom 1\nREJECT incorrect\nrounding\nALLOW any answer that\nrounds to 0.22g\nAnswer with no working\nscores M3 only",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:4-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -630,7 +1048,7 @@
      "problem_md": "Give one observation that is different when a small piece of potassium, instead of lithium, is added to water.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any one from:\npotassium melts / turns into a ball / potassium ALLOW\nmoves faster / faster effervescence/ disappears/dissolves\n(lilac/purple/pink) flame faster",
+     "solution_md": "**Answer: the potassium melts — it turns into a small ball.**\nPotassium reacts so vigorously that the heat released melts the metal: the piece turns into a shining ball that darts around the surface. Faster movement and faster effervescence are also seen, and a lilac flame often appears — none of these happen with lithium.",
      "mark_points": [
       {
        "id": "2025-06-4-b-i-MP1",
@@ -649,6 +1067,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "any one from:\npotassium melts / turns into a ball / potassium ALLOW\nmoves faster / faster effervescence/ disappears/dissolves\n(lilac/purple/pink) flame faster",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -658,7 +1098,7 @@
      "problem_md": "Explain why potassium is more reactive than lithium. Refer to the electronic structure of lithium and of potassium in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 potassium has a bigger atom / potassium has REJECT more\nmore shells / outer electron is further from the outer shells for M1\nnucleus\nM2 the outer (shell) electron is less attracted to the\nnucleus OR the outer (shell) electron is more\nshielded (from the nuclear attraction)\nM3 (so outer) electron (in potassium) more easily Should be comparative\nlost for M3\nIGNORE electrons\n(plural) in M1 and M2\nbut do not allow\nelectrons in M3\nALLOW reverse\nargument throughout\nfor lithium",
+     "solution_md": "**Answer: potassium's outer electron is further from the nucleus and more shielded, so it is lost more easily.**\nPotassium has a bigger atom than lithium — four shells of electrons instead of two — so potassium's outer-shell electron sits further from the nucleus. That electron is more shielded from the nuclear attraction by the extra inner shells, so it feels less pull towards the nucleus. Because the outer electron in potassium is less strongly attracted to the nucleus, it is more easily lost — and losing the outer electron is what reacting means — so potassium is the more reactive metal.",
      "mark_points": [
       {
        "id": "2025-06-4-b-ii-MP1",
@@ -687,6 +1127,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 potassium has a bigger atom / potassium has REJECT more\nmore shells / outer electron is further from the outer shells for M1\nnucleus\nM2 the outer (shell) electron is less attracted to the\nnucleus OR the outer (shell) electron is more\nshielded (from the nuclear attraction)\nM3 (so outer) electron (in potassium) more easily Should be comparative\nlost for M3\nIGNORE electrons\n(plural) in M1 and M2\nbut do not allow\nelectrons in M3\nALLOW reverse\nargument throughout\nfor lithium",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -713,7 +1175,7 @@
      "problem_md": "The method used to extract a metal depends on the reactivity of the metal. Explain which method is used to extract sodium metal from sodium chloride.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 electrolysis REJECT electrolysis of an\naqueous solution\nM2 as sodium is more reactive than carbon ALLOW it is above\ncarbon in the reactivity\nseries\nALLOW carbon cannot\ndisplace sodium\nM2 dependent on M1",
+     "solution_md": "**Answer: electrolysis — of molten sodium chloride.**\nSodium is more reactive than carbon: it sits above carbon in the reactivity series, so carbon cannot displace sodium from its compound and heating with carbon would produce no sodium. The sodium ions must instead be forced to change at the cathode using electricity — electrolysis of the molten chloride (passing electricity through the aqueous solution would give hydrogen at the cathode instead, so the melt is used).",
      "mark_points": [
       {
        "id": "2025-06-5-a-MP1",
@@ -737,6 +1199,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 electrolysis REJECT electrolysis of an\naqueous solution\nM2 as sodium is more reactive than carbon ALLOW it is above\ncarbon in the reactivity\nseries\nALLOW carbon cannot\ndisplace sodium\nM2 dependent on M1",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:5-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -746,7 +1230,7 @@
      "problem_md": "The diagram shows the arrangement of particles in a pure metal. Explain why pure metals are soft.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 layers / rows (of atoms, ions or particles) REJECT if mention of\nmolecules or\nintermolecular forces for\nM1\nM2 can slide over one another\nREJECT electrons sliding\nfor M2",
+     "solution_md": "**Answer: the layers of atoms in a pure metal can slide over one another.**\nThe atoms in a pure metal (positive ions in a sea of delocalised electrons) sit in neat layers/rows. When a force is applied, whole layers can slide over one another without breaking the metallic structure, so the metal bends and reshapes instead of shattering — that is why pure metals are soft.",
      "mark_points": [
       {
        "id": "2025-06-5-b-MP1",
@@ -782,6 +1266,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 layers / rows (of atoms, ions or particles) REJECT if mention of\nmolecules or\nintermolecular forces for\nM1\nM2 can slide over one another\nREJECT electrons sliding\nfor M2",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:5-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -791,7 +1297,7 @@
      "problem_md": "The diagram shows the electronic structure of an atom of sodium and an atom of oxygen. Sodium Oxygen Describe, in terms of electrons, what happens when sodium reacts with oxygen.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 sodium loses electrons and oxygen gains ACCEPT correctly\nelectrons labelled diagrams\nM2 two atoms of sodium lose one electron and Mention of sharing\noxygen gains 2 electrons electrons scores 0",
+     "solution_md": "**Answer: sodium atoms lose electrons and the oxygen atom gains them.**\nEach sodium atom gives away its single outer electron and becomes a Na⁺ ion. Two sodium atoms lose one electron each, and one oxygen atom gains those two electrons to complete its outer shell, becoming an O²⁻ ion. The oppositely charged ions then attract each other, and the ionic compound sodium oxide, Na₂O, is formed.",
      "mark_points": [
       {
        "id": "2025-06-5-c-MP1",
@@ -827,6 +1333,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 sodium loses electrons and oxygen gains ACCEPT correctly\nelectrons labelled diagrams\nM2 two atoms of sodium lose one electron and Mention of sharing\noxygen gains 2 electrons electrons scores 0",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:5-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -836,7 +1364,7 @@
      "problem_md": "The table shows the melting points of sodium and sodium oxide. Melting point in °C Sodium 98 Sodium oxide 1132 Explain why sodium and sodium oxide have different melting points. In your answer you should refer to: • the structures of sodium and sodium oxide • the forces between the particles",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Sodium:\nM1 (giant) metallic structure/lattice REJECT Intermolecular\nforces for M1 and M2\nM2 (electrostatic) attraction between positive ions\nand delocalised electrons\nSodium oxide:\nREJECT Intermolecular\nM3 giant ionic structure OR (giant) ionic lattice forces/covalent/metallic\nfor M3 and M4\nM4 (electrostatic) attraction between oppositely\ncharged ions\nComparison:\nM5 more energy is required to overcome the bonds M5 is comparative mark\nin sodium oxide than sodium ORA that is independent of\nM1-M4",
+     "solution_md": "**Answer: sodium is a giant metallic structure but sodium oxide is a giant ionic lattice, and the ionic bonds take far more energy to overcome.**\nSodium is a giant metallic structure/lattice: positive ions sit in a sea of delocalised electrons, held by electrostatic attraction between the positive ions and the delocalised electrons. Sodium oxide is a giant ionic structure — an ionic lattice of Na⁺ and O²⁻ ions with strong electrostatic forces of attraction between oppositely charged ions acting in all directions through the crystal. Because those ionic bonds are much stronger than the metallic bonding, more energy is required to overcome the bonds in sodium oxide than in sodium, so sodium oxide melts at 1132 °C while sodium melts at only 98 °C.",
      "mark_points": [
       {
        "id": "2025-06-5-d-MP1",
@@ -887,6 +1415,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Sodium:\nM1 (giant) metallic structure/lattice REJECT Intermolecular\nforces for M1 and M2\nM2 (electrostatic) attraction between positive ions\nand delocalised electrons\nSodium oxide:\nREJECT Intermolecular\nM3 giant ionic structure OR (giant) ionic lattice forces/covalent/metallic\nfor M3 and M4\nM4 (electrostatic) attraction between oppositely\ncharged ions\nComparison:\nM5 more energy is required to overcome the bonds M5 is comparative mark\nin sodium oxide than sodium ORA that is independent of\nM1-M4",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:5-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -906,7 +1456,7 @@
      "problem_md": "Explain two improvements to the student’s method that would give more accurate results. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any two of the following pairs of points: IGNORE choice of indicator\nM2 is dependent on M1\nM1 use a pipette (instead of a measuring\ncylinder)\nM2 so the volume of alkali added is more precise ALLOW accurate\nOR\nM1 add the acid dropwise towards the endpoint\nM2 so the exact endpoint is seen\nOR\nM1 swirl the flask ALLOW stir\nM2 so the acid and alkali are fully\nmixed/reacted\nOR\nM1 repeat the titration\nM2 so concordant results are obtained OR so\nanomalous results can be ignored\nOR\nM1 do the titration on a white tile\nM2 so the colour change can easily be seen\nOR\nM1 rinse the burette with acid\nM2 so that the concentration of acid in the\nburette is not affected",
+     "solution_md": "**Answer: two improvements, each given as a pair of points — the change you make and the reason it gives more accurate results.**\n1 Use a pipette instead of a measuring cylinder to transfer the 25 cm³ of alkali: a pipette delivers a much more precise volume of alkali, so the titration starts from an accurately known amount.\n2 Add the acid dropwise as the endpoint approaches, swirling the flask between drops: one drop at a time means the exact endpoint is seen instead of being overshot, and swirling keeps the acid and alkali fully mixed so the colour change happens evenly through the whole mixture.\nAlso worth knowing: repeat the titration and average concordant results (that flags anomalous runs); stand the flask on a white tile so the indicator colour change is easy to see; and rinse the burette with the acid before filling, so water left inside does not dilute the acid and change its concentration.",
      "mark_points": [
       {
        "id": "2025-06-6-a-MP1",
@@ -925,6 +1475,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "any two of the following pairs of points: IGNORE choice of indicator\nM2 is dependent on M1\nM1 use a pipette (instead of a measuring\ncylinder)\nM2 so the volume of alkali added is more precise ALLOW accurate\nOR\nM1 add the acid dropwise towards the endpoint\nM2 so the exact endpoint is seen\nOR\nM1 swirl the flask ALLOW stir\nM2 so the acid and alkali are fully\nmixed/reacted\nOR\nM1 repeat the titration\nM2 so concordant results are obtained OR so\nanomalous results can be ignored\nOR\nM1 do the titration on a white tile\nM2 so the colour change can easily be seen\nOR\nM1 rinse the burette with acid\nM2 so that the concentration of acid in the\nburette is not affected",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:6-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -934,7 +1506,7 @@
      "problem_md": "The student repeats the titration correctly. The potassium hydroxide solution has a concentration of 0.150 mol / dm³ . The phosphoric acid solution has a concentration of 0.0400 mol / dm³ . Calculate the volume, in cm³ , of phosphoric acid solution needed to neutralise 25.0 cm³ of 0.150 mol / dm³ potassium hydroxide solution. Give your answer to three significant figures. volume of phosphoric acid solution = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (amount of potassium hydroxide)\n(25 × 0.150) ÷ 1000 OR 0.00375 (mol)\nM2 0.00375 ÷ 3 OR 0.00125 (mol) ALLOW M1÷3\nM3 (0.00125 ÷ 0.04) × 1000 ALLOW ecf from M2\nM4 31.3(cm³) M3 to 3 sig figs\n31.3 (cm³) scores 4\n31.25 (cm³) scores 3\n93.8 (cm³) scores 3\n93.75 (cm³) scores 2",
+     "solution_md": "**Answer: 31.3 cm³ of phosphoric acid solution.**\n*Step 1 — moles of potassium hydroxide:* n(KOH) = 25.0 × 0.150 ÷ 1000 = 0.00375 mol.\n*Step 2 — moles of acid:* the equation H₃PO₄ + 3KOH → K₃PO₄ + 3H₂O shows that 3 mol of KOH react with 1 mol of H₃PO₄, so n(H₃PO₄) = 0.00375 ÷ 3 = 0.00125 mol.\n*Step 3 — volume of acid:* V = n ÷ c = 0.00125 ÷ 0.0400 = 0.03125 dm³ and then 0.03125 × 1000 = 31.25 cm³, which is 31.3 cm³ to three significant figures.",
      "mark_points": [
       {
        "id": "2025-06-6-b-MP1",
@@ -969,6 +1541,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (amount of potassium hydroxide)\n(25 × 0.150) ÷ 1000 OR 0.00375 (mol)\nM2 0.00375 ÷ 3 OR 0.00125 (mol) ALLOW M1÷3\nM3 (0.00125 ÷ 0.04) × 1000 ALLOW ecf from M2\nM4 31.3(cm³) M3 to 3 sig figs\n31.3 (cm³) scores 4\n31.25 (cm³) scores 3\n93.8 (cm³) scores 3\n93.75 (cm³) scores 2",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:6-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -978,7 +1572,7 @@
      "problem_md": "Complete the equation for the reaction. 2K₃PO₄(aq) + CaCl₂(aq) → Ca₃(PO₄)₂(s) + KCl(aq)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2K₃PO₄ + 3CaCl₂→ Ca₃(PO₄)₂ + 6KCl",
+     "solution_md": "**Answer: 2K₃PO₄(aq) + 3CaCl₂(aq) → Ca₃(PO₄)₂(s) + 6KCl(aq).**\nBalance element by element: the Ca₃ needs 3CaCl₂; that brings 6 chlorine atoms, so put 6KCl on the right; those 6 potassium atoms come from 2K₃PO₄ (2 × 3 = 6), and the 2 phosphate groups then match the (PO₄)₂.",
      "mark_points": [
       {
        "id": "2025-06-6-c-i-MP1",
@@ -997,6 +1591,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2K₃PO₄ + 3CaCl₂→ Ca₃(PO₄)₂ + 6KCl",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:6-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1006,7 +1622,7 @@
      "problem_md": "The student reacts a solution containing 0.0400 mol of potassium phosphate with an excess of calcium chloride solution. The student obtains 5.70 g of calcium phosphate. Show that the percentage yield for the reaction is about 90% [for Ca₃(PO₄)₂ Mr = 310]",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (amount of calcium phosphate) 0.0200 (mol)\nM2 (mass of calcium phosphate) 6.2 (g) ALLOW M1 × 310\nM3 (5.7 ÷ 6.2 × 100) = 91.9 % ALLOW any number of\nsignificant figures from 2\nOR\nM1 (amount of calcium phosphate) = 5.7/310 OR\n0.0184 (mol)\nM2 0.0184 × 2 OR 0.0368 (mol) ALLOW M1 × 2\nM3 (0.0368/0.04 × 100) = 91.9 % ALLOW any number of\nsignificant figures from 2",
+     "solution_md": "**Answer: 91.9 % — about 90 %.**\n*Step 1 — theoretical amount:* from 2K₃PO₄ + 3CaCl₂ → Ca₃(PO₄)₂ + 6KCl, every 2 mol of potassium phosphate make 1 mol of calcium phosphate, so 0.0400 mol of K₃PO₄ gives 0.0400 ÷ 2 = 0.0200 mol of Ca₃(PO₄)₂.\n*Step 2 — theoretical mass:* 0.0200 × 310 = 6.2 g.\n*Step 3 — percentage yield:* 5.70 ÷ 6.2 × 100 = 91.9 %, which is indeed about 90 % as the question asks you to show.",
      "mark_points": [
       {
        "id": "2025-06-6-c-ii-MP1",
@@ -1025,6 +1641,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (amount of calcium phosphate) 0.0200 (mol)\nM2 (mass of calcium phosphate) 6.2 (g) ALLOW M1 × 310\nM3 (5.7 ÷ 6.2 × 100) = 91.9 % ALLOW any number of\nsignificant figures from 2\nOR\nM1 (amount of calcium phosphate) = 5.7/310 OR\n0.0184 (mol)\nM2 0.0184 × 2 OR 0.0368 (mol) ALLOW M1 × 2\nM3 (0.0368/0.04 × 100) = 91.9 % ALLOW any number of\nsignificant figures from 2",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:6-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1034,7 +1672,7 @@
      "problem_md": "Describe how the student can obtain a pure, dry sample of calcium phosphate from the mixture at the end of the reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 filter (the calcium phosphate) If evaporation to form\ncrystals/a soluble salt\nmethod then M3 only for a\nsuitable drying method.\nM2 wash the residue (with distilled water)\nM3 leave to dry (on a windowsill) /dry between REJECT hot oven or direct\nfilter papers /dry in a desiccator / dry in a warm heating with Bunsen Burner\noven for M3\nREJECT if solid is washed\nagain after drying for M3",
+     "solution_md": "**Answer: filter the solid off, wash it, then leave it to dry.**\nCalcium phosphate is the insoluble solid, so first filter the mixture: the residue left on the filter paper is the calcium phosphate (evaporation to dryness would only suit a soluble salt, which this is not). Next wash the residue with distilled water to rinse off the soluble potassium chloride that would otherwise dry onto the crystals. Finally leave the solid to dry — pressed between filter papers, in a warm oven (not a hot one) or in a desiccator.",
      "mark_points": [
       {
        "id": "2025-06-6-c-iii-MP1",
@@ -1063,6 +1701,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 filter (the calcium phosphate) If evaporation to form\ncrystals/a soluble salt\nmethod then M3 only for a\nsuitable drying method.\nM2 wash the residue (with distilled water)\nM3 leave to dry (on a windowsill) /dry between REJECT hot oven or direct\nfilter papers /dry in a desiccator / dry in a warm heating with Bunsen Burner\noven for M3\nREJECT if solid is washed\nagain after drying for M3",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:6-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1086,7 +1746,7 @@
      "problem_md": "Name the substance that is added that causes the fermentation of glucose solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "yeast ALLOW\nzymase/enzymes from\nyeast",
+     "solution_md": "**Answer: yeast.**\nYeast is the added substance: the enzymes inside the yeast cells (zymase) catalyse the fermentation of glucose into ethanol and carbon dioxide.",
      "mark_points": [
       {
        "id": "2025-06-7-a-i-MP1",
@@ -1105,6 +1765,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "yeast ALLOW\nzymase/enzymes from\nyeast",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:7-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1135,7 +1817,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "C 30°C\nA is not the correct answer because 0°C is too low\nfor fermentation\nB is not the correct answer because 10°C is too low\nfor fermentation\nD is not the correct answer because 100°C is too\nhigh for fermentation",
+     "solution_md": "**Answer: C — 30 °C.**\nFermentation needs the yeast's enzymes working fast but undamaged, and about 30 °C is ideal. A (0 °C) is far too cold: the enzymes are almost inactive, so fermentation barely proceeds. B (10 °C) is still too low for a practical reaction rate. D (100 °C) is far too hot: the heat denatures the enzymes and the yeast dies, stopping fermentation completely.",
      "mark_points": [
       {
        "id": "2025-06-7-a-ii-MP1",
@@ -1154,6 +1836,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C 30°C\nA is not the correct answer because 0°C is too low\nfor fermentation\nB is not the correct answer because 10°C is too low\nfor fermentation\nD is not the correct answer because 100°C is too\nhigh for fermentation",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:7-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1163,7 +1867,7 @@
      "problem_md": "Explain why fermentation is done in the absence of air.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation using either of the following linked\npairs:\nM1 oxygen (in the air) would react with ethanol/ ALLOW ethanol would\nalcohol be oxidised\nM2 to form ethanoic acid ALLOW to form\ncarboxylic acid\nALLOW to form\nvinegar/acetic acid\nOR\nM1 (in the presence of air) the glucose would react ALLOW correct\nwith the oxygen reference to aerobic\nrespiration\nM2 so ethanol does not form ALLOW forms CO₂ and\nH₂O",
+     "solution_md": "**Answer: because oxygen in the air would oxidise the ethanol to ethanoic acid.**\nIf air is present, the oxygen reacts with the ethanol (the alcohol) that fermentation makes — the ethanol is oxidised to ethanoic acid, the acid in vinegar, so the product is spoiled. With air available the yeast can also respire the glucose aerobically instead of fermenting it, and then no ethanol forms at all. Keeping air out protects the ethanol.",
      "mark_points": [
       {
        "id": "2025-06-7-a-iii-MP1",
@@ -1182,6 +1886,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation using either of the following linked\npairs:\nM1 oxygen (in the air) would react with ethanol/ ALLOW ethanol would\nalcohol be oxidised\nM2 to form ethanoic acid ALLOW to form\ncarboxylic acid\nALLOW to form\nvinegar/acetic acid\nOR\nM1 (in the presence of air) the glucose would react ALLOW correct\nwith the oxygen reference to aerobic\nrespiration\nM2 so ethanol does not form ALLOW forms CO₂ and\nH₂O",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:7-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1191,7 +1917,7 @@
      "problem_md": "Use the bond energies to show that the molar enthalpy change, ΔH , is about −1300 kJ / mol.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 346 + (5 × 414) + 358 + 463 + (3 × 498) OR 4731\nM2 (4 × 804) + (6 × 463) OR 5994\nM3 −1263 (kJ/mol)\nOR\nM1 346 + (5 × 414) + 358 + (3 × 498) OR 4268\nM2 (4 × 804) + (5 × 463) OR 5531\nM3 −1263 (kJ/mol) −1263 kJ/mol scores 3\nALLOW ecf for M3",
+     "solution_md": "**Answer: ΔH = −1263 kJ/mol, i.e. about −1300 kJ/mol.**\n*Step 1 — bonds broken (energy taken in):* C₂H₅OH holds 5 C–H, 1 C–C, 1 C–O and 1 O–H, and the 3O₂ adds 3 O=O, so from the table 346 + 5 × 414 + 358 + 463 + 3 × 498 = 4731 kJ/mol.\n*Step 2 — bonds made (energy given out):* the products hold 4 C=O bonds in the 2CO₂ and 6 O–H bonds in the 3H₂O: 4 × 804 + 6 × 463 = 5994 kJ/mol.\n*Step 3 — the enthalpy change:* 5994 − 4731 = 1263 kJ/mol more energy is given out than taken in.\nΔH is therefore negative: ΔH = −1263 kJ/mol — about −1300 kJ/mol, exactly the value the question asks you to show.",
      "mark_points": [
       {
        "id": "2025-06-7-b-i-MP1",
@@ -1210,6 +1936,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 346 + (5 × 414) + 358 + 463 + (3 × 498) OR 4731\nM2 (4 × 804) + (6 × 463) OR 5994\nM3 −1263 (kJ/mol)\nOR\nM1 346 + (5 × 414) + 358 + (3 × 498) OR 4268\nM2 (4 × 804) + (5 × 463) OR 5531\nM3 −1263 (kJ/mol) −1263 kJ/mol scores 3\nALLOW ecf for M3",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:7-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1219,7 +1967,7 @@
      "problem_md": "Complete the energy level diagram for the reaction between C₂H₅OH and O₂ energy",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "IGNORE any activation\nenergy hump\nIGNORE enthalpy\nchange arrow\nM1 right-hand line below left-hand line\nM2 correct names/balanced formulae of both\nreactants If only use words\nreactants (on left) and\nM3 correct names/balanced formulae of both products (on right)\nproducts award\n1 mark from M2 and M3\nIf no/incorrect\ncoefficients then\n1 mark from M2 and M3",
+     "solution_md": "**Answer: the products sit on a lower line than the reactants.**\nDraw two horizontal energy lines. Label the left-hand line with the reactants, writing both balanced formulae: C₂H₅OH + 3O₂ (ethanol and oxygen). Label the right-hand line with the products: 2CO₂ + 3H₂O (carbon dioxide and water). The right-hand line must be drawn below the left-hand line, because the combustion is exothermic — ΔH = −1263 kJ/mol from (b)(i) means the products end up with less energy than the reactants started with.",
      "mark_points": [
       {
        "id": "2025-06-7-b-ii-MP1",
@@ -1261,6 +2009,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "IGNORE any activation\nenergy hump\nIGNORE enthalpy\nchange arrow\nM1 right-hand line below left-hand line\nM2 correct names/balanced formulae of both\nreactants If only use words\nreactants (on left) and\nM3 correct names/balanced formulae of both products (on right)\nproducts award\n1 mark from M2 and M3\nIf no/incorrect\ncoefficients then\n1 mark from M2 and M3",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:7-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1270,7 +2040,7 @@
      "problem_md": "Explain, in terms of bonds broken and bonds made, why this reaction is exothermic.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following two\npoints:\nM1 more energy is given out when the bonds are If state/imply that\nmade energy\nrequired to make bonds\nM2 than is taken in when the bonds are broken OR\nACCEPT correct reverse argument If state/imply that\nenergy\nreleased when bonds\nare broken scores 0/2\nOR\nM1 breaking bonds is endothermic/takes in energy M2 dep on M1\nAND making bonds is exothermic/releases energy\nM2 the energy released is more than the energy\ntaken in",
+     "solution_md": "**Answer: more energy is given out when the new bonds are made than is taken in when the original bonds are broken.**\nBreaking bonds is endothermic — it takes in energy: 4731 kJ/mol to break the C–H, C–C, C–O, O–H and O=O bonds in the reactants. Making bonds is exothermic — it releases energy: 5994 kJ/mol as the new C=O and O–H bonds form in the CO₂ and H₂O. Since the energy released (5994 kJ/mol) is bigger than the energy taken in (4731 kJ/mol), there is a net output of 1263 kJ/mol of energy to the surroundings — the reaction is exothermic.",
      "mark_points": [
       {
        "id": "2025-06-7-b-iii-MP1",
@@ -1289,6 +2059,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following two\npoints:\nM1 more energy is given out when the bonds are If state/imply that\nmade energy\nrequired to make bonds\nM2 than is taken in when the bonds are broken OR\nACCEPT correct reverse argument If state/imply that\nenergy\nreleased when bonds\nare broken scores 0/2\nOR\nM1 breaking bonds is endothermic/takes in energy M2 dep on M1\nAND making bonds is exothermic/releases energy\nM2 the energy released is more than the energy\ntaken in",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:7-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1298,7 +2090,7 @@
      "problem_md": "Draw the displayed formula for compound A and for compound C. compound A compound C",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 displayed formula for ethanoic acid\nM2 displayed formula for water/H₂O ACCEPT any shape\nethyl ethanoate IGNORE hyphens",
+     "solution_md": "**Answer: compound A is ethanoic acid and compound C is water.**\nAn ester forms when an alcohol reacts with a carboxylic acid, so compound A is ethanoic acid, CH₃COOH, and compound C is water, H₂O. Draw every bond in the displayed formulae: in ethanoic acid the first carbon carries three H atoms on C–H bonds, and the second carbon is double-bonded to one O and single-bonded to an O–H. In water the O sits in the middle with two single O–H bonds (H–O–H). The ethanol's C₂H₅ group plus the acid's COOH group make up the ester link in B.",
      "mark_points": [
       {
        "id": "2025-06-7-c-i-MP1",
@@ -1322,6 +2114,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 displayed formula for ethanoic acid\nM2 displayed formula for water/H₂O ACCEPT any shape\nethyl ethanoate IGNORE hyphens",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:7-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1332,7 +2146,7 @@
      "choices": [],
      "answer_key_source": "ms-link-overrides-ledger",
      "answer_status": "linked",
-     "solution_md": "ethyl ethanoate\nIGNORE hyphens",
+     "solution_md": "**Answer: ethyl ethanoate.**\nRead ester B's chain as C–C–O–C–C with a C=O on the carbon beside the single-bonded O: the C₂H₅ (ethyl) group came from the ethanol and the CH₃COO (ethanoate) part came from the ethanoic acid — so the ester is ethyl ethanoate.",
      "mark_points": [
       {
        "id": "2025-06-7-c-ii-MP1",
@@ -1351,6 +2165,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ethyl ethanoate\nIGNORE hyphens",
+      "source_reference": "MS of record for 2025-06/2CR (sha256 f0b3d9b1c446b203… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2025-06/2CR QP (extracted part of record)",
+       "2025-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2025-06-2CR:7-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

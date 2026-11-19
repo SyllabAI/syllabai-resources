@@ -753,6 +753,7 @@ scripts/exporter-disclosures/.
 | F128 | 2026-10-31 (the F127 r2-consumed closure — the shared chemistry gate's stale-disclosure retirement, the F115/F124 convention) | the F127 disclosure (967-pid notation census) went stale the moment its v2 companion consumed it — v2 2f94a744b213ba4aafb86f69accd0bbc6196b06c (official-papers.json + the manifest re-stamped to main@aa61bdec, note chaining F127 -> F125) | the F115 convention: the r2-consumed twin filed for the wave (scripts/exporter-disclosures/2026-10-31-f127-notation-4ch1.r2-consumed.json — empty census, byte-identical to the F119 twin form); the original UNTOUCHED (it stays the wave's history of record); the lane-aware LATEST pick now lands on the twin and the exporter runs in reproducibility no-op mode; zero corpus bytes, zero exporter/converter changes, zero canary bumps; consumed census re-verified: the served bundle at the v2 commit byte-equals the wave's of-record output (sha 135ca487ac9b71dd) | the notation lane CLOSES to zero at both layers; the twin is a cross-lane closure disclosed here (the v2 companion commit is untouched) |
 
 | F130 | 2026-11-02 (the corpus rider discharge of the table->GFM + figure-wiring era — the next converter run itself, T-OEQ-MATHSB-SERVE-1 run-039 per the F126 law; operator go on the lane) | the runs 035/036/037/038 serving waves (GFM tables x134 problemMd, asset drops/attachments x102, RN-DEBRIS-7 joined-run splits x2) lived only on the plane — 236 field writes / 136 pids / 64 sets of corpus lag vs plane 817674ccd6d33f37; accrual estimates (95+29+33 pids, 58+4 PNG events) superseded by the plane-history census (attribution exact, 4 PNG rows are F114-frozen TEXT references that must not delete, 2 pre-debris added) | corpus := plane on all 236; ledger/pins 2,684 -> 2,790 (28 re-points + 106 joins, B2 equality); questions.md x64 regen (byte-proof 64/64); 54 PNGs deleted (52 drops + 2 debris); battery B1-B7 2,790/2,790; exporter x3 at the cut: census 0 delta, G-E1 no-op, G-E7 2,790/2,790, staged == served plane BYTE-EXACT; determinism x2 | discharged — rider class EMPTY of record; C-nothing (CANARIES overlap 0) |
+| F-SC1 | 2026-11-13/14 (the canonical solution contract — T-OEQ-SOLUTION-CONTRACT-1 run-001; operator contract "solution_md MUST be SyllabAI-authored", S1–S16) | the ADR-037-era verbatim doctrine served the extracted MS block AS the teaching solution: solution_md conflated authoritative grading evidence with pedagogy on all 7,304 parts of the three lanes (S1/S2 violated by construction) | schema `syllabai.official-paper-questions/0.3` (additive): the verbatim MS block relocates to `official_mark_scheme.text_md` (S-L4, never deleted), solution_md holds only SyllabAI-authored teaching text; `solution_status` state machine (authored_verified/missing/blocked/pending_review — S-L3/S-L5/S-L6) + `solution_provenance` (S-L2, authorship never inferred) per SOLUTION-CONTRACT.md; migration `official_examq_solution_migrate.py` (175 files, receipts of record agg relocated 4,689 + authored 2,607 + preserved_pending 2 + already_absent 6 = 7,304; dry-run idempotency 175/175 already-0.3); chemistry authored 2,607/2,607 (the reviewed SOLUTION-ENRICH layer, enrich-verify V1–V7) — physics 2,252 + maths-B 2,443 honest `missing` (+2 backsync `pending_review` preserved, never fabricated); G7 rewritten as the solution-contract gate; G8 authored-coverage audit (`official_examq_g8_solution_audit.py` → G8-SOLUTION-AUDIT.{json,md}: chemistry SERVING-READY, physics/maths-B honestly NOT); exporter precedence law (authored_verified → solutionMd, else null + `solutionStatus`; 0.2 corpora keep the F-W20-3 bridge) with the S-L1 masquerade refusal FAIL-CLOSED at export — run-001 addendum: the refusal existed as a comment but was never wired; now enforced via `export_masquerade_refusal` sharing ONE containment implementation with G7; battery L1–L7 (21 checks: module laws, corpus shape 7,304/0 bad, corpus-wide masquerade scan 0, sum law 0 violations, coverage anchors, receipt reconciliation, exporter mirror N1–N3/P1–P2) ALL PASS; CI scripts-tests.yml wires the battery (+ `Official-ExamQuestion/census` in sparse-checkout) | contract IMPLEMENTED and locally VERIFIED; corpus: chemistry serving-ready at cutover, physics/maths-B NOT learner-ready (authored waves are the disclosed follow-up); G9 static-bundles leg PASS on the contract export locally (committed at benchmark/receipts/2026-11-14-run0/g9-static-bundles.receipt.json); the G9 RENDERED leg post-contract is NOT_RUN (needs the deployed renderer) until the next benchmark wave — never counted as PASS per F105 |
 
 
 
@@ -1104,3 +1105,210 @@ Receipts of record: `benchmark/receipts/2026-11-01-run0/` (discovery),
 `2026-11-01-run1/` (+classification), `2026-11-01-run2/` (leg of record:
 rendered + static-bundles + determinism + identity + 175 DOM audits + 175
 post-interaction screenshots + the vercel spot).
+
+## The canonical solution contract (T-OEQ-SOLUTION-CONTRACT-1, F-SC1)
+
+The operator contract (upload/message.txt, S1–S16) is unambiguous: the
+learner-facing `solution_md` must always be the genuine SyllabAI-authored
+teaching explanation; the official mark scheme remains the authoritative
+GRADING evidence and is preserved independently and traceably; the two are
+never confused, never replaced by each other. `SOLUTION-CONTRACT.md` is the
+ratified law of record (S-L1..S-L6); where older prose conflicts, that file
+wins for solution fields.
+
+Implementation of record (this branch, `t-oeq-solution-contract-1/run-001`):
+
+- **Schema 0.3 (additive, backward-compatible)** — `solution_md` (teaching
+  only), `solution_status` (`authored_verified | missing | blocked |
+  pending_review`), `solution_provenance` (authorship/creation_method/
+  source_references/review record/validation_version),
+  `official_mark_scheme.text_md` (the relocated verbatim block + source
+  reference + extraction method + transcription status + correction history).
+- **Migration** (`scripts/official_examq_solution_migrate.py`, receipt
+  `Official-ExamQuestion/census/SOLUTION-MIGRATION-RECEIPT.json`) — 175
+  topic.json files, every pre-migration solution_md byte preserved (S-L4):
+  receipts of record reconcile at relocated 4,689 + authored 2,607 +
+  preserved_pending 2 + already_absent 6 = 7,304 parts; re-run is a no-op
+  (verified: dry-run over the whole corpus reports 175/175 already-0.3,
+  0 would-migrate, 0 unexpected schemas).
+- **Authorship census** (`scripts/official_examq_solution_census.py`) —
+  syllabai_authored_verified 2,607 (all chemistry linked parts, the reviewed
+  SOLUTION-ENRICH layer verified fail-closed by enrich-verify V1–V7);
+  official_ms_verbatim 0 (relocated); official_ms_adapted 0;
+  generated_unreviewed 2 (the disclosed backsync preservations, honestly
+  `pending_review`, never promoted); missing 4,695 (physics 2,252 of 2,254
+  linked + maths-B 2,443 incl. 57 unlinked); ambiguous 0; other 0. Coverage
+  is NOT invented — physics and maths-B authored waves are the disclosed
+  follow-up, and the migration law (S-L5) forbids padding the gap.
+- **Gates** — G7 rebuilt as the solution-contract gate (converter v0.34.0);
+  G8 is now the authored-coverage & readiness audit
+  (`G8-SOLUTION-AUDIT.{json,md}`: chemistry SERVING-READY, physics/maths-B
+  NOT — the verdict is honest, not a gate-wash); G9 extended (served
+  solutionMd == authored source of record, `solutionStatus` present, missing
+  → null never MS text).
+- **Exporter** (`official_examq_export_hub.py`) — precedence law enforced
+  (authored_verified → authored solutionMd; everything else → null +
+  `solutionStatus`; 0.2 corpora keep the F-W20-3 bridge) and the S-L1
+  masquerade refusal FAIL-CLOSED at the emitted string
+  (`export_masquerade_refusal`, containment ≥0.95 vs the part's own
+  `official_mark_scheme.text_md` refused) — the run-001 addendum: the
+  refusal was present as a comment but not wired; it is now enforced and
+  battery-tested (L7).
+- **Verification evidence (2026-11-14, this checkout)** — solution-contract
+  battery 21/21 PASS (module laws incl. verbatim/adapted masquerade +
+  factual-overlap positive + provenance/status/sum/identity negatives;
+  corpus shape 7,304 parts / 7,298 evidence blocks / 0 bad; corpus-wide
+  masquerade scan 0; mark_points sum law 0 violations; chemistry 2,607/2,607
+  authored anchors; receipt reconciliation; exporter mirror); G8 audit
+  re-run byte-stable (modulo generated_utc); census re-run reproduces the
+  class counts exactly; exporter of record re-run against the REAL v2 main
+  bundles of record with the disclosure of record: G-E1 2,607 deltas match
+  the disclosed wave census exactly, G-E2..G-E7 green, G-SC serving law ok
+  on 2,607 parts, self-test 4/4 seeds refused; G9 static-bundles leg PASS
+  locally on the contract export (benchmark v4 contract,
+  (committed at
+  `benchmark/receipts/2026-11-14-run0/g9-static-bundles.receipt.json`).
+- **Honest NOT_RUN / remaining** — the G9 RENDERED leg post-contract (needs
+  the deployed syllabai-v2 renderer) is NOT_RUN and is never counted as a
+  pass (F105 law); the physics (2,252) and maths-B (2,443, incl. 57 unlinked)
+  authored waves are the disclosed follow-up work — until they land, those
+  lanes serve honest `missing` states, not fabricated explanations; the
+  hub-bundle re-export for physics/maths-B planes rides their next waves.
+
+## 2026-11-15 — F-IAL-3 (Wave F, RUN-006): the 2019-10 remedy — the blank-page misclassification corrected, the part-marker padding law; 27/27 GREEN
+
+**F-IAL-3 (misdiagnosis of record, corrected in Wave F)**: the Wave-D/E G1
+label "2019-10 F41 image-only pages 8+27" was wrong twice over. The Wave-F
+investigation (150/300dpi F48 renders of record + tesseract OCR cross-check +
+mark-scheme corroboration, `ial-physics-19/evidence/wave-f/`) established:
+(1) pages 8/17/27 are the paper's own PRINTED BLANK PAGES — they print
+"BLANK PAGE" + page furniture; no content was ever rasterized there, so the
+prescribed OCR source-layer remedy had no target; and (2) the real defect was
+2019-10 13(b): the rulegen's positional reconstruction emits the QoWC marker
+as `*(  b )` (the staged layout spaces sit inside the reconstructed parens;
+the star is the PDF-side recovery), the L1_RE part-marker law refused the
+inner padding, and the 6-mark QoWC part was swallowed into part (a)'s
+problem_md — the census read 5/11. Converter v0.37.0 laws of record: the
+part-marker inner-padding law (L1_RE tolerates `'(  b )'` — the same
+stray-padding class the MS side acknowledged via pdftotext `'(a )'` shapes)
+and the printed blank-page census law (G1 `blank_pages` disclosure, excluded
+from image-only/defect attribution; 24 of 27 slices carry printed blanks).
+Result of record: the full 27-slice tranche re-ran GREEN (G0–G7, NC 9/9,
+G3 keyed); Q13 = (a) 5 + (b) 6 = 11 with the MS-parity numbers (33 m s⁻¹,
+28°, 92 m, 4.5 m) corroborated against the mark scheme's example calculation;
+13(b) honestly unmatched + review-queued (the 2019-06 16(c) QoWC precedent);
+the 26 previously-green slices moved by disclosed deltas only (zero content
+drift); the repair table's rules content byte-identical. Carried correction:
+the Wave-E receipt's `parts_served: 908` was the ALL-27 total (including the
+RED slice's 31 parts), not the 26-green figure it claimed (877); the Wave-F
+census of record is 909 parts across 27 green slices.
+
+## 2026-11-14 — F-IAL-1: the IAL Physics lane (T-OEQ-IAL-PHYSICS-1) — Wave D executed; the Wave-B/C rebuild disclosed
+
+Lane of record: `Official-ExamQuestion/ial-physics-19/` (Edexcel IAL Physics 2018
+spec, WPH11 Unit 1), landed on the solution-contract base (schema 0.3, honest
+`missing`). DISCLOSURE OF RECORD: the RUN-001 lane landing and the approved
+Wave-B (broken-symbol evidence pack) / Wave-C (MCQ classifier calibration)
+outputs were lost in the 2026-11-14 sandbox recycle before any commit — the
+staging layers and the governance survived, the lane content did not. Wave D
+re-derived the whole chain from the byte-identical staging (G0 sha256 vs the
+archive manifests) and re-executed it with the full gate battery; the rebuild
+is disclosed here and in the run receipts (RUN-002/003/004).
+
+- **RUN-002 (Wave B rebuild)**: `scripts/official_examq_wph11_rulegen.py` —
+  the F48 evidence chain (pilot renders pp2-4/pp16/pp25 + 2019/2020 tranche
+  renders + physics-formula apposition: Stokes 6πηrv, ΣF=ma, ΔW=FΔs,
+  F=0.45ρAv², strain ε=Δx/x, the printed suvat law s=(u+v)t/2, the 2020-06
+  radical-option render '√75g − √30g') → the F52 sha1-guarded repair table
+  (keys = exact staged filenames under the staging_prefixed law; 341 rules
+  across 17 QP layers + the radical-row restorations). Pilot G1 80/80
+  parts-sum GREEN; G2-D 30/30 parts ≥0.95 5-gram `extracted`.
+- **RUN-003 (Wave C rebuild, F-IAL-4)**: the Section A MCQ laws (article-A
+  stems, bare labels, strict label strips, fraction stacks, inverted
+  positives, the QoWC-asterisk markers) → the pilot G3 10/10 DETECTED AND
+  KEYED; negative controls N1-N9 9/9 DETECTED (the N4/N5 target-selection fix:
+  the paraphrase law needs ≥104-word blocks; honest inapplicable otherwise).
+- **RUN-004 (Wave D)**: the 27-slice tranche — **14 GREEN** (G0-G7 all PASS,
+  NC 9/9, G3 10/10 keyed on every green slice), **1 RED** (2019-10: F41
+  image-only pages 8+27 — Q13 Σ 5/11; OCR-layer remedy queued), **12
+  fail-closed** to the render-adjudication queue (the polysemous cid-0x1F
+  class beyond the evidenced contexts, deep-column table fragments, the 01A
+  doubled-page census, the manifest-defective None slice). Fail-closed = the
+  converter refuses to serve an unadjudicated layer; nothing silent.
+- Artifacts of record: `Official-ExamQuestion/ial-physics-19/LANE-STATUS.md`
+  (the disclosure + open-work list), the per-slice validation-reports under
+  `ial-physics-19/<series>/WPH11-01/`, the repair table
+  `scripts/official_examq_text_repairs.json` (WPH11 file keys), the generator
+  `scripts/official_examq_wph11_rulegen.py` + the batch driver
+  `scripts/official_examq_wph11_wave_d_batch.py` (the P1 law: committed,
+  re-runnable, receipted), converter v0.35.0 (CHANGELOG above).
+- Author does not self-merge: the lane sits on task branch
+  `t-oeq-ial-physics-1/wave-d` for operator review; PR materials in the wave
+  dossier (`download/ial-physics-lane/`).
+
+## 2026-11-15 — F-IAL-2: the N-control selector free-variable defect (Wave E corrected) + F-IAL-1 Wave E (RUN-005): the render-adjudication queue cleared
+
+**F-IAL-2 (defect of record, corrected in Wave E)**: the N-family control
+target selectors were written `next(p for q in nc["questions"] for pp in
+q["parts"] if <predicate on pp>)` — the yield expression `p` is a FREE
+VARIABLE (the enclosing main() scope's last loop binding — concretely, the
+final part of the G7 census), not the predicate-matched part. Consequences of
+record: (a) the N4/N6/N7/N9 controls validated the WRONG part (their verdicts
+were coincidentally DETECTED because the laws fail for any part, but the
+control targets of record were mislabeled); (b) the N8 control mutated the
+SERVED topic (its selector returned the original topic's part object while the
+control intended the deep copy) — `_t8["mark_points"][0]["marks"] += 1`
+poisoned `topic.json`/`questions.md` AFTER the gates evaluated, so every
+Wave-D-committed slice shipped with exactly one corrupted mark_point (the last
+part: +1 mark, e.g. 2023-01 18(b) 4 vs part marks 3 — 15 slices × 1 part,
+censused exactly in the Wave-E review). Wave E corrections of record: all five
+selectors (N4/N6/N7/N8/N9) yield the matched part; a **post-control corpus
+integrity re-check** re-evaluates the sum law after the controls and aborts
+before the dump (fail-closed against any future control side-effect); the
+landed layer was re-derived from the unchanged staging and the 15 corrupted
+mark_points are corrected to the true values. The corruption never reached a
+learner surface (no export consumed the Wave-D lane corpus).
+
+**Wave E (RUN-005)**: the 12-slice render-adjudication queue cleared GREEN —
+26/27 slices GREEN end-to-end (G0–G7 all PASS, NC 9/9 DETECTED, G3 keyed),
+1 honest RED (2019-10, OCR remedy queued). Evidence and laws of record:
+
+- **Per-line render adjudication** (`RENDER_ADJUDICATED` in the rulegen;
+  explicit / byte-map / suppress forms, sha1-guarded per the F52 rules diff):
+  the 2024+ SymbolMT subsets are re-encoded per document — the same cid
+  carries different truths per slice (0x1F = '−' 2025-10, '°' 2024-10,
+  '×' 2026-06 p5, '=' 2026-06 p8, 'Δ' 01A formula sheet) and within one slice
+  per line (2024-06 Q6: '−' B / '+' C / '−' D — the render is the only
+  separator). 18 renders of record committed under
+  `ial-physics-19/evidence/wave-e/`; the 2026-01:01A density fractions carry
+  VECTOR-DRAWN digits (invisible to pdftotext AND pdfplumber) transcribed
+  eyes-on from the 300dpi render, disclosed per rule.
+- **The 01A Answer-Book apparatus law**: every question's footer prints twice
+  (question page + the answer-recording apparatus — the Section A checkbox
+  grid and the Section B write-in blocks); the first occurrence is the
+  question of record, the apparatus blocks blank out of the assembly layer;
+  render of record `2025-10-01A_p19_answer-grid.png`. Before the law the 01A
+  census doubled (38 questions, Σ 160/80).
+- **The 01A part-marker law**: the question pages repeat the question number
+  in every part marker ('13 (a) (i)' for '(a)(i)'; the QoWC shape '*16 (b)')
+  — normalized for the part parser (22-23 lines per slice).
+- **The WPH11 MCQ law**: an MCQ part prints exactly A–D; partial label runs
+  are the table-rows class (2026-06 16(b): the three-row beam table) and
+  demote to structured with an edits[] disclosure.
+- **The manifest fallback law**: schema-v1 manifests without
+  series.normalized fall back to series.type (the specimen slice), disclosed
+  in G0; the output dir resolves via `dir_series_override` (`specimen/`); the
+  slice's missing MS text staging was prepared (pdftotext -layout from its
+  pinned ms.pdf — the law of the other 26 slices).
+- Repair table of record: 765 rules (413 WPH11 across 27 staged files + 352
+  maths-B legacy, byte-unchanged), sha256 `55c4a852…`. Converter v0.36.0.
+- Reproducibility: the 15 Wave-D-landed slices re-run byte-stable under
+  v0.36.0 (238 files identical + 30 timestamp-only + 0 drift) modulo the
+  F-IAL-2 corrections; the 12 queue slices re-run GREEN with NC 9/9.
+- Artifacts: `LANE-STATUS.md` (Wave E verdict + open work), the Wave-E batch
+  driver `scripts/official_examq_wph11_wave_e_batch.py`, the evidence dir,
+  per-slice validation reports (queue slices), converter CHANGELOG v0.36.0.
+- Author does not self-merge: the lane sits on task branch
+  `t-oeq-ial-physics-1/wave-e` for operator review; PR materials in the wave
+  dossier (`download/ial-physics-lane/wave-e/`).
+

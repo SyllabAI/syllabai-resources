@@ -1,6 +1,6 @@
 # 4MB1/02 — 2019-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-06:4MB1/02` · qp sha256 `e34f60817da8d4c1…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-06:4MB1/02` · qp sha256 `e34f60817da8d4c1…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -23,7 +23,10 @@ Malcolm is investigating the ages of the 200 members of a theatre company. The t
 Calculate the size, in degrees, of the angle of the sector in the pie chart for those members of the company whose age group is $40 < t \le 50$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 Allow 23+47+56+48+26 for denominator.
 > (48/200) × 360
@@ -37,7 +40,10 @@ Calculate the size, in degrees, of the angle of the sector in the pie chart for 
 Calculate an estimate for the mean age, to the nearest year, of the members of the theatre company.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 23 × 15 + 47 × 25 + 56 × 35 + 4 M2 For M2 require exactly 5 products with at least 4
 > 48 × 45 + 26 × 55 (=7070) correct. There must be a clear intention to add seen.
@@ -68,7 +74,10 @@ In 2017, country A had a population of 2.35 × 107 people. Of these people, 48% 
 Calculate the number of males in country A in 2017 Country A is divided into three regions. These three regions are called East Region, Central Region and West Region. In 2017, the ratio of the number of males in the East Region to the number of males in the Central Region to the number of males in the West Region was 5 : 3 : 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.35 × 107 × 0.48 2 M1 NB 2.35 × 107 × 48% is not sufficient for this mark
 > unless it leads to the correct answer.
@@ -82,7 +91,10 @@ Calculate the number of males in country A in 2017 Country A is divided into thr
 Calculate the number of males in the Central Region in 2017 Give your answer in standard form. In 2017, the number of females in the Central Region was 12.5% greater than the number of males in the Central Region.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1
 > ("11 280 000"/10) × 3
@@ -98,7 +110,10 @@ Calculate the number of males in the Central Region in 2017 Give your answer in 
 Calculate the number of females in the Central Region in 2017 In 2010, country B had a population of 2.5 × 107 people. From 2010 to 2014, the population of country B increased by 2.4% From 2014 to 2018, the population of country B decreased by 2.4%
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "3 384 000" × 1.125 2 M1 NB “3 384 000” × 112.5% is not sufficient for this
 > mark unless their answer is equal to their value × 1.125
@@ -112,7 +127,10 @@ Calculate the number of females in the Central Region in 2017 In 2010, country B
 Calculate the population of country B in 2018
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.5 × 107 × 1.024 × 0.976 2 M1
 > 2.49856 × 10 or A1 Allow answers between 24 986 000 and 24 990 000
@@ -130,7 +148,10 @@ Diagram NOT accurately drawn C 8 cm D T O B 10 cm A Figure 1 Figure 1 shows the 
 Calculate the radius, in cm, of the circle.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 × (8 + 𝐶𝐶𝐶𝐶) = 102 3 M1 Allow use of x, d, 2r etc.. for CD
 > Method to find DT does not gain this mark until either an
@@ -149,7 +170,10 @@ Calculate the radius, in cm, of the circle.
 Calculate the length, in cm to 3 significant figures, of the arc ABC.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > tan∠𝐴𝐴𝐴𝐴𝐴𝐴 = "2.25" or 3 M1 Any correct expression for sin, cos or tan of ∠AOC or
 > ∠AOC
@@ -182,7 +206,10 @@ On the grid, draw and label triangle B.
 ![grid — official paper figure (qp.pdf p.9)](assets/asset_4_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Triangle B drawn 1 B1 Do not penalise missing label across (a), (c) and (d).
 
@@ -193,7 +220,10 @@ On the grid, draw and label triangle B.
 Describe fully the single transformation that maps triangle A onto triangle B. Triangle C is the image of triangle B under an enlargement with scale factor 2 and centre of enlargement the origin.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Translation 2 B1 B1 These 2 marks are independent. Do not award
 > ⎛ 2⎞ either if more than one transformations given (including
@@ -211,7 +241,10 @@ On the grid, draw and label triangle C. Triangle D is the image of triangle C un
 ![grid — official paper figure (qp.pdf p.9) — shared with asset_4_a_grid](assets/asset_4_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Triangle C drawn 3 B3 (2,4), (6, −4), (2,8) plotted and triangle drawn
 > -1 for each error or omission
@@ -229,7 +262,10 @@ On the grid, draw and label triangle D. Triangle C is the image of triangle D un
 ![grid — official paper figure (qp.pdf p.9) — shared with asset_4_a_grid](assets/asset_4_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\begin{pmatrix} -0.5 & 0 \\ 0.5 & -1 \end{pmatrix}$ $\begin{pmatrix} 2 & 6 & 2 \\ 4 & -4 & 8 \end{pmatrix}$ = $\begin{pmatrix} -1 & -3 & -1 \\ -3 & 7 & -7 \end{pmatrix}$ M2 for a matrix solution or list of coordinates containing at least 4 correct values seen or for 2 correct coordinates plotted
 > Otherwise M1 for a correctly stated matrix product to calculate the coordinates of triangle D
@@ -248,7 +284,10 @@ Triangle C is the image of triangle D under the transformation with matrix N. Fi
 ![grid — official paper figure (qp.pdf p.9) — shared with asset_4_a_grid](assets/asset_4_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Recognising that N = M⁻¹
 > M1 Either state N = M⁻¹ or NM=I or 1/(−1×−0.5−0×0.5) seen or $\begin{pmatrix} -1 & 0 \\ -0.5 & -0.5 \end{pmatrix}$ seen.
@@ -271,7 +310,10 @@ cm E D Figure 2 Figure 2 shows the triangles ABE and ACD where B lies on AC and 
 Calculate the length, in cm to 3 significant figures, of BE.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 Correct expression for 𝐵𝐵𝐵𝐵 2
 > (𝐵𝐵𝐵𝐵 2 =)52 + 82 − 2(5)(8)cos(30)
@@ -290,7 +332,10 @@ Calculate the size, in degrees to 3 significant figures, of ·ABE. The area of q
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sin(∠𝐴𝐴𝐴𝐴𝐴𝐴) sin30
 > 3 M1 Correct equation involving ∠ABE could be labelled x,
@@ -308,7 +353,10 @@ Calculate the size, in degrees to 3 significant figures, of ·ABE. The area of q
 Calculate the length, in cm to 3 significant figures, of CD. ⎡ ⎤ ⎢Cosine rule : a = b + c − 2bc cos A⎥ 2 2 2 ⎢ a b c ⎥ ⎢ Sine rule : = = ⎥ ⎢ sin A sin B sin C ⎥ ⎢ 1 ⎥ ⎢ Area of triangle = ab sin C ⎥ ⎢⎣ 2 ⎥⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 4 M1
 > Area of 𝛥𝛥𝛥𝛥𝛥𝛥𝛥𝛥 = 2 (8)(5)sin30
@@ -336,7 +384,10 @@ A = {a, b, c, d} Write down all the subsets of A that contain the element b.
 A = {a, b, c, d} Write down all the subsets of A that contain the element b.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > {𝑏𝑏}, {𝑎𝑎, 𝑏𝑏, 𝑐𝑐, 𝑑𝑑}, {𝑎𝑎, 𝑏𝑏} B4 B4 all correct exactly 8 sets listed.
 > {𝑏𝑏, 𝑐𝑐}, {𝑏𝑏, 𝑑𝑑}, {𝑎𝑎, 𝑏𝑏, 𝑐𝑐}, B3 – 6 or 7 correct
@@ -366,7 +417,10 @@ To pass a course, Preety has to pass two tests, test A and test B. Each test onl
 Calculate the probability she passes test A. Preety has two attempts to pass test B. The probability that she passes test B on her first attempt is The probability that she passes test B is
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > 3/5 + (2/5 × 2/5) + (2/5 × 3/5 × 3/8) M2, M1 for either 5 × 5 or 5 × 5 × 8
@@ -384,7 +438,10 @@ Calculate the probability she passes test A. Preety has two attempts to pass tes
 Calculate the probability that Preety passes test B on her second attempt, given that she fails test B on her first attempt. Preety decides to take the two tests only if the probability that she passes the course is greater than 0.5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > 3/5 + 2/5 𝑝𝑝 = 3/4 or (3/4 − 3/5) ÷ 2/5 M2 or M1 for 2/5 𝑝𝑝 (oe) or (3/4 − 3/5) seen
@@ -404,7 +461,10 @@ Calculate the probability that Preety passes test B on her second attempt, given
 State whether or not Preety should take the two tests. Give a reason for your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 17 2 M1 ft their answer from part (a) only if it is between 0
 > ×" " and 1 inclusive.
@@ -432,7 +492,10 @@ Find and simplify an expression for P in terms of x. The area of the lawn is A
 …………… m²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (𝑃𝑃 =)4𝑥𝑥 + (5𝑥𝑥 + 3) + (2𝑥𝑥 + 3) + 5𝑥𝑥 2 M1 Sum of four terms in x
 > (𝑃𝑃 =)16𝑥𝑥 + 6 oe A1
@@ -446,7 +509,10 @@ Show that A = 14x2 + 12x The owner of the lawn wants the perimeter of the lawn t
 …………… m²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 𝐴𝐴 = ½((2𝑥𝑥 + 3) + (5𝑥𝑥 + 3))(4𝑥𝑥) oe 2 M1 Allow 𝐴𝐴 = (2𝑥𝑥 + 3) × 4𝑥𝑥 + 2 × 3𝑥𝑥 × 4𝑥𝑥 or
 > ½(7𝑥𝑥 + 6) × 4𝑥𝑥
@@ -460,7 +526,10 @@ Show that A = 14x2 + 12x The owner of the lawn wants the perimeter of the lawn t
 Find the range of possible values of x. Show clear algebraic working. ⎡ 1 ⎤ ⎢⎣ Area of trapezium = 2 (a + b)h ⎥⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "16𝑥𝑥 + 6" > 52 6 M1 Their perimeter > 52, condone ≥. or =
 > 𝑥𝑥 > 2.875 A1 ft their answer to part (a) as long as it it a linear
@@ -498,7 +567,10 @@ Find the range of possible values of x. Show clear algebraic working. ⎡ 1 ⎤ 
 Show that x² − 3x − 9 = 0 Given that x > 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > √((2𝑥𝑥 − 1)² + 𝑦𝑦 2) = √98 5 M1 Correct use of modulus to form any correct equation
 > (2𝑥𝑥 − 1) + (𝑦𝑦 + 3) = 7 M1 oe e.g. 2𝑥𝑥 + 𝑦𝑦 = 5
@@ -522,7 +594,10 @@ Show that x² − 3x − 9 = 0 Given that x > 0
 find the exact value of x …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 Solving quadratic using formula or completing square
 > − ( −3) ± ( −3) − 4(1)(−9)
@@ -542,7 +617,10 @@ find the exact value of x …………… , ……………
 show that y = 2 − 3√5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 + 3√5 2 M1 Substitute their x which must be an expression
 > 𝑦𝑦 = 5 − 2 ((3 + 3√5)/2) involving surds into linear equation to find y
@@ -561,7 +639,10 @@ show that y = 2 − 3√5
 Find the exact value of |q|2 Show your working clearly. ⎡ 2 −b ± b 2 − 4ac ⎤ ⎢ Solutions of ax + bx + c = 0 are x = ⎥ ⎢⎣ 2a ⎥⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (|𝐪𝐪|2 =) 3 M1 Attempt q= q12 + q2 2 - allow in terms of y or x
 > 2
@@ -584,7 +665,10 @@ The curve C has equation y = 2x3 + ax2 + bx + 10 where a and b are constants. Th
 Write down an equation in a and b. The tangent to C at the point A has gradient −8
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 × 13 + 𝑎𝑎 × 12 + 1 B1 oe
 > 𝑏𝑏 × 1 + 10 = 3
@@ -596,7 +680,10 @@ Write down an equation in a and b. The tangent to C at the point A has gradient 
 Show that 2a + b = −14
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 at least two of these terms shown
 > (𝑓𝑓′(𝑥𝑥) =)6𝑥𝑥 2 + 2𝑎𝑎𝑎𝑎 + 𝑏𝑏
@@ -612,7 +699,10 @@ Show that 2a + b = −14
 Hence find the value of a and the value of b. Show clear algebraic working. Using the value of a and the value of b found in part (c) …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct method for solving 2 linear 3 M1ft Correct method to form an equation in a single
 > simultaneous equations variable. Allow a maximum of 1 sign or numerical error.
@@ -628,7 +718,10 @@ Hence find the value of a and the value of b. Show clear algebraic working. Usin
 find the x coordinate of each of the points on C where the tangent to C is parallel to the line with equation y = 7 − 4x. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6𝑥𝑥 2 − 10𝑥𝑥 − 4 = −4 3 M1 Substitutes their a and their b into their f/ (𝑥𝑥) and
 > equate to −4
@@ -656,7 +749,10 @@ find the upper bound for the value of r. Give a reason for your answer. The volu
 …………… cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 − 6𝑟𝑟 > 0 2 M1 Consideration that h > 0
 > Alternatively award for 2.5 oe. seen in working.
@@ -669,7 +765,10 @@ find the upper bound for the value of r. Give a reason for your answer. The volu
 Show that V = (1/3)πr2(15 − 4r) ⎡ 1 2 ⎤ ⎢ Volume of cone = 3 πr h ⎥ ⎢ ⎥ ⎢ Volume of sphere = 4 πr 3 ⎥ ⎢⎣ 3 ⎥⎦ 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1
 > 1
@@ -699,7 +798,10 @@ Complete the following table of values for $V = \frac{1}{3}\pi r^2 (15 - 4r)$ Gi
 | $V$ | $0$ |  | $7.9$ |  |  | $29.3$ | $32.6$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.2, 15.4, 23.1 3 B3 Penalise rounding to 1dp. once only. Treat 15.3 and
 > 23.0 as rounding errors.
@@ -719,7 +821,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![grid — official paper figure (qp.pdf p.35)](assets/asset_11_d_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > At least 5 points plotted correctly 2 M1 ft. points from (c) as long as at least B1 gained in (c).
 > Points clearly plotted correct to ½ a small square or if not
@@ -736,7 +841,10 @@ On the grid opposite, plot the points from your completed table and join them to
 Use your curve to find, to one decimal place, the value of r. The manufacturer of the toy decides that the value of V should be twice the value of h.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Value must be read 1 B1 ft. their graph.
 > from their graph Answer given to accuracies beyond 2 dp. should not gain
@@ -754,7 +862,10 @@ By drawing a suitable straight line on the grid, find an estimate, to the neares
 ![grid — official paper figure (qp.pdf p.35) — shared with asset_11_d_grid](assets/asset_11_d_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (𝑉𝑉 =)30 − 12𝑟𝑟 3 M1
 > Line with negative gradient, y- M1 indep

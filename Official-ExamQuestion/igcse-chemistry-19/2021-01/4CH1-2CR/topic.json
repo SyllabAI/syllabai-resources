@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:35:06Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2021-01 paper=2CR",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2021-01 paper=2CR + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2021-01:4CH1/2CR",
  "source": {
   "qp_sha256": "330fd797fc8cb97d726f4fdcba7ad880508c80e64613ebda510c563ece7053a9",
@@ -34,7 +34,7 @@
      "problem_md": "Give the change of state that occurs when a substance melts.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(from) solid to liquid",
+     "solution_md": "**Answer: solid to liquid.**\n\nWhen a substance melts, it changes from a solid state to a liquid state. This happens when the substance absorbs enough energy to overcome the forces holding its particles in a fixed structure, allowing them to move more freely while still being close together.",
      "mark_points": [
       {
        "id": "2021-01-1-a-i-MP1",
@@ -53,6 +53,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(from) solid to liquid",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:1-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -62,7 +84,7 @@
      "problem_md": "Complete the word equation for the sublimation of iodine. iodine (s) → iodine ( )",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "iodine (s) → iodine (g)",
+     "solution_md": "**Answer: iodine (s) → iodine (g).**\n\nSublimation is the process where a substance changes directly from a solid to a gas without passing through the liquid state. For iodine, this means solid iodine particles gain enough energy to escape directly into the gas phase, forming iodine gas particles.",
      "mark_points": [
       {
        "id": "2021-01-1-a-ii-MP1",
@@ -81,6 +103,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "iodine (s) → iodine (g)",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:1-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -90,7 +134,7 @@
      "problem_md": "The circle in the diagram represents a particle. Complete the diagram to show the arrangement of particles in a gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(diagram showing) particles well spread out with\nnone touching",
+     "solution_md": "**Answer: Particles well spread out with none touching.**\n\nIn a gas, particles are far apart from each other with large empty spaces between them. The particles move rapidly in random directions and have negligible attractive forces between them, which is why they don't touch or stay in a fixed arrangement. The diagram should show several particles scattered around the given circle with significant space between each particle.",
      "mark_points": [
       {
        "id": "2021-01-1-b-MP1",
@@ -121,6 +165,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(diagram showing) particles well spread out with\nnone touching",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -130,7 +196,7 @@
      "problem_md": "The table lists some statements about particles. Place ticks (✓ ) in boxes to show which two statements are correct for water particles. Statement Tick the particles only vibrate the particles do not move the particles have no gaps between them the particles move randomly the particles have more energy than in ice the particles have a regular arrangement",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nStatement Tick\nthe particles only vibrate\nthe particles do not move\nthe particles have no gaps between\nthem\nthe particles move randomly ✓\nthe particles have more energy than ✓\nin ice\nthe particles have a regular\narrangement\ntick in 4th box (1)\ntick in 5th box (1)\nif more than two ticks deduct 1 mark for each\nincorrect tick",
+     "solution_md": "**Answer: ✓ (the particles move randomly) and ✓ (the particles have more energy than in ice).**\n\nIn liquid water, particles can move past each other, which is why they flow and take the shape of their container. This random movement distinguishes liquids from solids where particles only vibrate. Additionally, water particles in the liquid state have more kinetic energy than in ice (solid state) because energy has been absorbed during the melting process, allowing the particles to break free from their fixed positions.",
      "mark_points": [
       {
        "id": "2021-01-1-c-MP1",
@@ -174,6 +240,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nStatement Tick\nthe particles only vibrate\nthe particles do not move\nthe particles have no gaps between\nthem\nthe particles move randomly ✓\nthe particles have more energy than ✓\nin ice\nthe particles have a regular\narrangement\ntick in 4th box (1)\ntick in 5th box (1)\nif more than two ticks deduct 1 mark for each\nincorrect tick",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:1-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -193,7 +281,7 @@
      "problem_md": "Predict the colour of fluorine at room temperature.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(pale/light) yellow",
+     "solution_md": "**Answer: (pale/light) yellow.**\n\nThe table shows the colours of the Group 7 elements at room temperature. Chlorine is pale green, bromine is red-brown, and iodine is grey. Based on the trend in colour as we go down the group, fluorine would be a pale or light yellow colour.",
      "mark_points": [
       {
        "id": "2021-01-2-a-i-MP1",
@@ -212,6 +300,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(pale/light) yellow",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:2-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -242,7 +352,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "The correct answer is B 1 as bromine is the\nonly liquid at room temperature (20 °C)\nA 0 is incorrect because bromine is a liquid at\nroom temperature (20 °C)\nC 2 is incorrect because bromine is the only liquid\nat room temperature (20 °C)\nD 3 is incorrect because bromine is the only liquid\nat room temperature (20 °C)",
+     "solution_md": "**Answer: B — 1, because bromine is the only element in the table that is a liquid at 20 °C.**\n\nAn element is a liquid at 20 °C when 20 °C lies between its melting point and its boiling point. Bromine melts at −7 °C and boils at 59 °C, so at 20 °C it is a red-brown liquid. Fluorine (boiling point −188 °C) and chlorine (boiling point −35 °C) are both far above their boiling points at 20 °C, so they are gases, and iodine (melting point 114 °C) has not even melted yet, so it is a grey solid. That is why A (0) is wrong — bromine is a liquid at room temperature — why C (2) is wrong, because fluorine and chlorine are gases and not liquids, and why D (3) is wrong, because iodine is a solid at this temperature.",
      "mark_points": [
       {
        "id": "2021-01-2-a-ii-MP1",
@@ -275,6 +385,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The correct answer is B 1 as bromine is the\nonly liquid at room temperature (20 °C)\nA 0 is incorrect because bromine is a liquid at\nroom temperature (20 °C)\nC 2 is incorrect because bromine is the only liquid\nat room temperature (20 °C)\nD 3 is incorrect because bromine is the only liquid\nat room temperature (20 °C)",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:2-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -284,7 +416,7 @@
      "problem_md": "The element astatine is below iodine in Group 7. Predict the formula of a molecule of astatine.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "At₂",
+     "solution_md": "**Answer: At₂.**\n\nAll elements in Group 7 exist as diatomic molecules, meaning they form molecules consisting of two atoms bonded together. This pattern is shown by fluorine (F₂), chlorine (Cl₂), bromine (Br₂), and iodine (I₂). Since astatine is also in Group 7, it will follow the same pattern and exist as At₂ molecules.",
      "mark_points": [
       {
        "id": "2021-01-2-a-iii-MP1",
@@ -303,6 +435,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "At₂",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:2-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -312,7 +466,7 @@
      "problem_md": "Explain which species acts as an oxidising agent in this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation including\nM1 oxidising agent is chlorine/Cl₂\nM2 because chlorine/Cl₂ gains electron(s)/is ACCEPT because\nreduced bromide ions/Br– lose\nelectrons/are oxidised\nREJECT bromine ions\nM2 DEP M1 correct or\nmissing",
+     "solution_md": "**Answer: Chlorine (Cl₂) acts as an oxidising agent.**\n\nAn oxidising agent is a species that gains electrons in a reaction. In this reaction, chlorine (Cl₂) gains electrons and is reduced to chloride ions (Cl⁻). At the same time, bromide ions (Br⁻) lose electrons and are oxidized to bromine (Br₂). Since chlorine is the species that accepts electrons, it acts as the oxidising agent.",
      "mark_points": [
       {
        "id": "2021-01-2-b-i-MP1",
@@ -336,6 +490,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation including\nM1 oxidising agent is chlorine/Cl₂\nM2 because chlorine/Cl₂ gains electron(s)/is ACCEPT because\nreduced bromide ions/Br– lose\nelectrons/are oxidised\nREJECT bromine ions\nM2 DEP M1 correct or\nmissing",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:2-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -345,7 +521,7 @@
      "problem_md": "The reaction occurs because chlorine is more reactive than bromine. Bromine is below chlorine in Group 7. Explain the decrease in reactivity from chlorine to bromine.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation containing three of following points\nM1 bromine and chlorine react by gaining\nelectron/forming 1- or negative ion\nM2 bromine atom larger (than chlorine atom) ALLOW bromine has\nlarger atomic radius\nALLOW bromine outer\n(electron) shell further\nfrom nucleus\nALLOW bromine atom\nhas more (electron)\nshells (than chlorine)\nM3 bromine (atom) has smaller/weaker attraction\n(from nucleus) for (outer shell) electrons (than\nchlorine) OWTTE\nM4 so (bromine has) less tendency to gain\nelectron/form negative ion (so less reactive than\nchlorine) OWTTE ALLOW reverse\nargument for chlorine\nin M2 M3 M4",
+     "solution_md": "**Answer: The reactivity decreases from chlorine to bromine because bromine atoms are larger than chlorine atoms.**\n\n*Step 1:* Both bromine and chlorine react by gaining an electron to form a negative ion (halide ion).\n\n*Step 2:* Bromine atoms are larger than chlorine atoms because they have more electron shells.\n\n*Step 3:* The larger atomic size of bromine means its outer electrons are further from the nucleus and experience a weaker attraction to it compared to chlorine.\n\n*Step 4:* Because the attraction for electrons is weaker, bromine has less tendency to gain an electron and form a negative ion, making it less reactive than chlorine.",
      "mark_points": [
       {
        "id": "2021-01-2-b-ii-MP1",
@@ -364,6 +540,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation containing three of following points\nM1 bromine and chlorine react by gaining\nelectron/forming 1- or negative ion\nM2 bromine atom larger (than chlorine atom) ALLOW bromine has\nlarger atomic radius\nALLOW bromine outer\n(electron) shell further\nfrom nucleus\nALLOW bromine atom\nhas more (electron)\nshells (than chlorine)\nM3 bromine (atom) has smaller/weaker attraction\n(from nucleus) for (outer shell) electrons (than\nchlorine) OWTTE\nM4 so (bromine has) less tendency to gain\nelectron/form negative ion (so less reactive than\nchlorine) OWTTE ALLOW reverse\nargument for chlorine\nin M2 M3 M4",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:2-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -394,7 +592,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "The correct answer is D K+ and Cl– because both\nhave electronic configuration of 2.8.8\nA is not correct because Li+ does not have\nelectronic configuration of 2.8.8\nB is not correct because F– does not have\nelectronic configuration of 2.8.8\nC is not correct because neither Li+ nor F– have\nelectronic configuration of 2.8.8",
+     "solution_md": "**Answer: D — K⁺ and Cl⁻.**\n\nBoth ions in the pair need three full shells of electrons — the 2.8.8 arrangement. Potassium (Group 1) holds one electron in its fourth shell; when the atom loses that electron the ion left behind has exactly 2.8.8. Chlorine (Group 7) has seven electrons in its third shell; gaining one more fills that shell, so Cl⁻ is 2.8.8 as well. Now the wrong pairs: in A, Li⁺ spoils it, because a lithium ion has only two shells of electrons (2.8) and can never reach 2.8.8, even though its Cl⁻ fits. In B, K⁺ is fine but F⁻ is not: a fluoride ion fills only its second shell (2.8). In C, Li⁺ and F⁻ both fail for those same two reasons. Only K⁺ and Cl⁻ share the 2.8.8 configuration.",
      "mark_points": [
       {
        "id": "2021-01-2-c-MP1",
@@ -413,6 +611,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The correct answer is D K+ and Cl– because both\nhave electronic configuration of 2.8.8\nA is not correct because Li+ does not have\nelectronic configuration of 2.8.8\nB is not correct because F– does not have\nelectronic configuration of 2.8.8\nC is not correct because neither Li+ nor F– have\nelectronic configuration of 2.8.8",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:2-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -436,7 +656,7 @@
      "problem_md": "Explain why metals conduct electricity but covalent compounds do not conduct electricity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Explanation including the following points:\n(metals)\nM1 contain delocalised electrons IGNORE free\nelectrons/sea of\nelectrons\nM2 (which) move/flow/are mobile/are free to\nmove (through the metal structure) M2 dependent on\nmention of electrons\nIf any mention of\nions/atoms moving\nand two from\ncannot score M1 M2\n(covalent compounds)\nM3 contain neutral molecules / molecules with no ALLOW do not contain\noverall charge ions\nM4 electrons held (tightly) in covalent bonds (so)\nALLOW there are no\ndelocalised electrons\nM5 no electrons free to move (so do not conduct)\nIf state ions present\ncannot score M3 M4\nM5",
+     "solution_md": "**Answer:** Metals contain delocalised electrons which are free to move through the metal structure, allowing them to conduct electricity. Covalent compounds contain neutral molecules with no overall charge, and the electrons are held tightly in covalent bonds, so there are no free electrons to move and therefore they do not conduct electricity.",
      "mark_points": [
       {
        "id": "2021-01-3-a-MP1",
@@ -456,6 +676,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Explanation including the following points:\n(metals)\nM1 contain delocalised electrons IGNORE free\nelectrons/sea of\nelectrons\nM2 (which) move/flow/are mobile/are free to\nmove (through the metal structure) M2 dependent on\nmention of electrons\nIf any mention of\nions/atoms moving\nand two from\ncannot score M1 M2\n(covalent compounds)\nM3 contain neutral molecules / molecules with no ALLOW do not contain\noverall charge ions\nM4 electrons held (tightly) in covalent bonds (so)\nALLOW there are no\ndelocalised electrons\nM5 no electrons free to move (so do not conduct)\nIf state ions present\ncannot score M3 M4\nM5",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:3-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -465,7 +707,7 @@
      "problem_md": "Hydrogen chloride, HCl, is a covalent substance. When hydrogen chloride is added to water, a solution of dilute hydrochloric acid is formed. This solution does conduct electricity. Name the type of particle in the solution of the dilute hydrochloric acid that allows it to conduct electricity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ion(s) ALLOW hydrogen ion/H+\nALLOW chloride ion/Cl_",
+     "solution_md": "**Answer:** Ions.\n\nWhen hydrogen chloride is added to water, it dissociates into hydrogen ions (H⁺) and chloride ions (Cl⁻). These ions are charged particles that are free to move in the solution, allowing it to conduct electricity.",
      "mark_points": [
       {
        "id": "2021-01-3-b-MP1",
@@ -484,6 +726,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ion(s) ALLOW hydrogen ion/H+\nALLOW chloride ion/Cl_",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:3-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -493,7 +757,7 @@
      "problem_md": "Plot the results for syringe Y.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "all points plotted correctly (within half a small\nsquare)",
+     "solution_md": "**Answer:** All points plotted correctly on a graph with current (A) on the x-axis and volume of gas (cm³) on the y-axis, with a straight line of best fit passing through the origin.\n\n*Step 1:* Plot the points (0.1, 8), (0.2, 15), (0.3, 22), (0.4, 25), (0.5, 37), (0.6, 44), (0.7, 52), and (0.8, 60) on the graph.\n\n*Step 2:* Ensure all points are plotted correctly within half a small square of the correct position.",
      "mark_points": [
       {
        "id": "2021-01-3-c-i-MP1",
@@ -512,6 +776,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "all points plotted correctly (within half a small\nsquare)",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:3-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -521,7 +807,7 @@
      "problem_md": "Draw a circle around the anomalous result.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "point at (0.4, 25) circled",
+     "solution_md": "**Answer:** The point at (0.4, 25) should be circled.\n\nThe anomalous result is the point where the current is 0.4 A and the volume of gas is 25 cm³. This point does not fit the general trend of the data and should be circled as requested.",
      "mark_points": [
       {
        "id": "2021-01-3-c-ii-MP1",
@@ -538,6 +824,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "point at (0.4, 25) circled",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:3-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -547,7 +855,7 @@
      "problem_md": "Draw a line of best fit. Volume of gas in syringe Y in cm³ 0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 Current in amp",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "straight line of best fit through origin drawn with\nruler",
+     "solution_md": "**Answer:** A straight line of best fit through the origin is drawn.\n\nUsing a ruler, draw a straight line that passes through the origin and as many of the plotted points as possible, with approximately an equal number of points on either side of the line.",
      "mark_points": [
       {
        "id": "2021-01-3-c-iii-MP1",
@@ -563,6 +871,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "straight line of best fit through origin drawn with\nruler",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:3-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -572,7 +902,7 @@
      "problem_md": "Explain a possible cause of the anomalous result, other than misreading the apparatus.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation linking\nM1 the volume/reading is less than expected\nM2 because the current was less than 0.4A / some ALLOW reading taken\ngas escaped/ there was a leak before 5 minutes",
+     "solution_md": "**Answer:** The volume of gas collected was less than expected because some gas may have escaped from the apparatus before the reading was taken after 5 minutes.\n\nAlternatively, the current might have been less than 0.4 A during the experiment, resulting in less gas being produced than expected for that current setting.",
      "mark_points": [
       {
        "id": "2021-01-3-c-iv-MP1",
@@ -608,6 +938,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation linking\nM1 the volume/reading is less than expected\nM2 because the current was less than 0.4A / some ALLOW reading taken\ngas escaped/ there was a leak before 5 minutes",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:3-c-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -617,7 +969,7 @@
      "problem_md": "Deduce the relationship between current and volume of gas collected in syringe Y.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "the greater the current the greater the volume (of ACCEPT directly\ngas) proportional\nACCEPT positive\ncorrelation",
+     "solution_md": "**Answer:** The greater the current, the greater the volume of gas collected (directly proportional).\n\nThe line of best fit shows a positive correlation between current and volume of gas, indicating that as the current increases, the volume of gas produced also increases proportionally.",
      "mark_points": [
       {
        "id": "2021-01-3-c-v-MP1",
@@ -636,6 +988,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "the greater the current the greater the volume (of ACCEPT directly\ngas) proportional\nACCEPT positive\ncorrelation",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:3-c-v"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -645,7 +1019,7 @@
      "problem_md": "Suggest how these ionic half‑equations show that the volume of chlorine collected in syringe X should be the same as the volume of hydrogen collected in syringe Y.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(transfer of two/same number of electrons produces)\none mole of chlorine/Cl₂ and one mole of hydrogen/H₂ ALLOW same number\nof moles of chlorine/Cl₂\nand hydrogen/H₂\nALLOW molecules for\nmoles",
+     "solution_md": "**Answer:** The transfer of two electrons produces one mole of chlorine (Cl₂) and one mole of hydrogen (H₂).\n\nAccording to the half-equations, 2Cl⁻ → Cl₂ + 2e⁻ and 2H⁺ + 2e⁻ → H₂, the same number of electrons (two) are involved in both reactions, producing equal moles of chlorine and hydrogen gas.",
      "mark_points": [
       {
        "id": "2021-01-3-d-i-MP1",
@@ -664,6 +1038,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(transfer of two/same number of electrons produces)\none mole of chlorine/Cl₂ and one mole of hydrogen/H₂ ALLOW same number\nof moles of chlorine/Cl₂\nand hydrogen/H₂\nALLOW molecules for\nmoles",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:3-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -673,7 +1069,7 @@
      "problem_md": "Suggest why the volume of chlorine collected in syringe X is always less than the volume of hydrogen collected in syringe Y.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "chlorine dissolves/soluble in acid/solution ALLOW\ndissolves/soluble in\nwater",
+     "solution_md": "**Answer:** Chlorine dissolves in the acidic solution.\n\nChlorine gas is soluble in water and the acidic solution, so some of the chlorine produced dissolves in the solution rather than being collected in the syringe, resulting in a smaller volume compared to hydrogen gas.",
      "mark_points": [
       {
        "id": "2021-01-3-d-ii-MP1",
@@ -692,6 +1088,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "chlorine dissolves/soluble in acid/solution ALLOW\ndissolves/soluble in\nwater",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:3-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -718,7 +1136,7 @@
      "problem_md": "The table gives information about some alcohols. Alcohol Structural formula Relative formula mass methanol CH₃OH 32 ethanol C₂H₅OH C₄H₉OH 74 Complete the table by giving the missing information.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nName Structural Relative\nformula formula\nmass\nmethanol CH₃OH\nethanol C₂H₅OH 46 (1)\nbutanol (1) C₄H₉OH\nALLOW correct names\nof isomers",
+     "solution_md": "**Answer: ethanol C₂H₅OH 46, butanol C₄H₉OH 74.**\n\nThe table needs to be completed with the name 'ethanol' for the second alcohol and its relative formula mass of 46, and the name 'butanol' for the third alcohol with its relative formula mass of 74. The relative formula mass is calculated by adding the atomic masses of all atoms in the molecule: for ethanol (C₂H₅OH) this is (2×12) + (6×1) + 16 = 46, and for butanol (C₄H₉OH) this is (4×12) + (10×1) + 16 = 74.",
      "mark_points": [
       {
        "id": "2021-01-4-a-MP1",
@@ -749,6 +1167,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nName Structural Relative\nformula formula\nmass\nmethanol CH₃OH\nethanol C₂H₅OH 46 (1)\nbutanol (1) C₄H₉OH\nALLOW correct names\nof isomers",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -758,7 +1198,7 @@
      "problem_md": "Name the other reagent.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "sulfuric acid If oxidation number\ngiven must be correct\nALLOW H₂SO₄\nIGNORE reference to\nconcentration",
+     "solution_md": "**Answer: sulfuric acid (H₂SO₄).**\n\nEthanol is heated under reflux with potassium dichromate(VI) that has been acidified with dilute sulfuric acid: the dichromate(VI) is the oxidising agent that converts ethanol into ethanoic acid, and the sulfuric acid supplies the acidic conditions the oxidising agent needs to work. If you state an oxidation number alongside the reagent, it must be the correct one for the dichromate ion — the sulfuric acid itself takes no part in the redox change.",
      "mark_points": [
       {
        "id": "2021-01-4-b-i-MP1",
@@ -777,6 +1217,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "sulfuric acid If oxidation number\ngiven must be correct\nALLOW H₂SO₄\nIGNORE reference to\nconcentration",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -786,7 +1248,7 @@
      "problem_md": "State the colour change that occurs during this reaction. from to",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "from orange to green",
+     "solution_md": "**Answer: from orange to green.**\n\nDuring the oxidation of ethanol to ethanoic acid using potassium dichromate(VI), the potassium dichromate(VI) solution changes color from orange to green. This color change indicates that the dichromate(VI) ions (Cr₂O₇²⁻) have been reduced to chromium(III) ions (Cr³⁺).",
      "mark_points": [
       {
        "id": "2021-01-4-b-ii-MP1",
@@ -805,6 +1267,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "from orange to green",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -814,7 +1298,7 @@
      "problem_md": "Name the ester that forms when ethanol reacts with ethanoic acid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ethyl ethanoate ALLOW as one word",
+     "solution_md": "**Answer: ethyl ethanoate.**\n\nYou name esters back-to-front from the two chemicals that made them: the alcohol gives the first word and the carboxylic acid gives the second. Here ethanol contributes the ethyl group and ethanoic acid contributes the ethanoate part, so the ester is ethyl ethanoate (writing it as the single word ethylethanoate is fine too). The equation ethanol + ethanoic acid → ethyl ethanoate + water shows the same split: alcohol part first, acid part second.",
      "mark_points": [
       {
        "id": "2021-01-4-c-i-MP1",
@@ -833,6 +1317,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ethyl ethanoate ALLOW as one word",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:4-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -842,7 +1348,7 @@
      "problem_md": "Complete the equation for the reaction between methanol and ethanoic acid. CH₃OH + → + H₂O",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "CH₃OH + CH₃COOH → CH₃COOCH₃ + H₂O ALLOW displayed\nformula\nM1 CH₃COOH\nM2 CH₃COOCH₃",
+     "solution_md": "**Answer: CH₃OH + CH₃COOH → CH₃COOCH₃ + H₂O.**\n\n*Step 1:* Identify the reactants. The equation shows methanol (CH₃OH) reacting with ethanoic acid (CH₃COOH).\n\n*Step 2:* Identify the products. The reaction forms an ester and water. The ester is methyl ethanoate (CH₃COOCH₃), where 'methyl' comes from the methanol part and 'ethanoate' comes from the ethanoic acid part.\n\n*Step 3:* Complete the equation by adding the missing reactant (CH₃COOH) and the missing product (CH₃COOCH₃).",
      "mark_points": [
       {
        "id": "2021-01-4-c-ii-MP1",
@@ -866,6 +1372,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "CH₃OH + CH₃COOH → CH₃COOCH₃ + H₂O ALLOW displayed\nformula\nM1 CH₃COOH\nM2 CH₃COOCH₃",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:4-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -892,7 +1420,7 @@
      "problem_md": "A catalyst increases the rate of this reaction. State one other property of a catalyst.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "a catalyst is chemically unchanged at the end of ALLOW (provides\nthe reaction alternative route for\nreaction of) lower\nactivation energy\nALLOW not used up in\nreaction",
+     "solution_md": "**Answer: A catalyst is chemically unchanged at the end of the reaction.**\n\nA catalyst provides an alternative reaction route with a lower activation energy. It is not used up in the reaction.",
      "mark_points": [
       {
        "id": "2021-01-5-a-MP1",
@@ -911,6 +1439,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "a catalyst is chemically unchanged at the end of ALLOW (provides\nthe reaction alternative route for\nreaction of) lower\nactivation energy\nALLOW not used up in\nreaction",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:5-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -920,7 +1470,7 @@
      "problem_md": "A student has samples of three solids, X, Y and Z. The student uses this apparatus to find out which solids act as catalysts in the decomposition of hydrogen peroxide solution. hydrogen peroxide solution 0 20 40 60 80 100 oxygen Describe the method that the student should use to find out which solids act as catalysts.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "description including six of the following points:\nM1 do experiment using hydrogen peroxide\nsolution only/without X/Y/Z\nM2 use known volume of hydrogen peroxide\nsolution OWTTE\nM3 (and) measure time for certain volume of ALLOW measure time\noxygen gas to be collected OR measure volume of until no more oxygen\ngas collected in a certain time period OWTTE produced\nM4 repeat using same volume of hydrogen ALLOW amount\nperoxide solution\nM5 with known mass/amount of solid X (then Y,\nthen Z)\nM6 measure time for same volume of oxygen gas\nto be collected OR measure volume of gas\ncollected in same time period (with solid/X/Y/Z\npresent)\nM7 after reaction (remove solid/X/Y/Z by filtration\nand dry) find mass of solid/X/Y/Z /check if mass\nunchanged\nALLOW reference to\nM8 reference to reduced time (for certain volume increased rate\nof oxygen gas to be collected) OR increased\nvolume of gas (collected in a certain time period)\nmeans X/Y/Z (possible) catalyst (1)",
+     "solution_md": "**Answer:** The student should use the following method:\n\nFirst, measure the time taken for a known volume of oxygen gas to be collected when only hydrogen peroxide solution is used (without any of the solids X, Y, or Z). This serves as a control experiment. Next, repeat the experiment using the same volume of hydrogen peroxide solution but with a known mass of solid X added. Measure the time taken for the same volume of oxygen gas to be collected. Repeat this process with solids Y and Z separately. After each reaction, the solid can be removed by filtration, dried, and its mass checked to ensure it remains unchanged (confirming it wasn't consumed). If the time taken to collect the same volume of oxygen is reduced when a solid is present, or if more oxygen is collected in the same time period, that solid is acting as a catalyst by increasing the reaction rate.",
      "mark_points": [
       {
        "id": "2021-01-5-b-MP1",
@@ -951,6 +1501,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "description including six of the following points:\nM1 do experiment using hydrogen peroxide\nsolution only/without X/Y/Z\nM2 use known volume of hydrogen peroxide\nsolution OWTTE\nM3 (and) measure time for certain volume of ALLOW measure time\noxygen gas to be collected OR measure volume of until no more oxygen\ngas collected in a certain time period OWTTE produced\nM4 repeat using same volume of hydrogen ALLOW amount\nperoxide solution\nM5 with known mass/amount of solid X (then Y,\nthen Z)\nM6 measure time for same volume of oxygen gas\nto be collected OR measure volume of gas\ncollected in same time period (with solid/X/Y/Z\npresent)\nM7 after reaction (remove solid/X/Y/Z by filtration\nand dry) find mass of solid/X/Y/Z /check if mass\nunchanged\nALLOW reference to\nM8 reference to reduced time (for certain volume increased rate\nof oxygen gas to be collected) OR increased\nvolume of gas (collected in a certain time period)\nmeans X/Y/Z (possible) catalyst (1)",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:5-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -960,7 +1532,7 @@
      "problem_md": "The decomposition of hydrogen peroxide solution is exothermic. On the diagram, draw and label the reaction profiles for the reaction • without a catalyst • with a catalyst 2H₂O₂ Energy 2H₂O + O₂ Progress of the reaction",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 labelled profile curve drawn for reaction without catalyst must start from\nreactants energy level\nand end at products\nM2 labelled profile curve drawn with lower activation energy energy level\nfor reaction with catalyst",
+     "solution_md": "**Answer:** The reaction profile without a catalyst should show a curve starting from the reactants' energy level, rising to a higher activation energy peak, and then falling to the products' energy level. The reaction profile with a catalyst should start and end at the same energy levels as the uncatalyzed reaction but with a lower activation energy peak, indicating the alternative reaction pathway provided by the catalyst.",
      "mark_points": [
       {
        "id": "2021-01-5-c-MP1",
@@ -999,6 +1571,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 labelled profile curve drawn for reaction without catalyst must start from\nreactants energy level\nand end at products\nM2 labelled profile curve drawn with lower activation energy energy level\nfor reaction with catalyst",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:5-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1008,7 +1602,7 @@
      "problem_md": "Use this information to calculate the total amount of energy needed to break all the bonds in two moles of H₂O₂ energy needed = kJ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "energy needed= [(4 x 463) + 2(146)] = 2144 Ignore sign\nM2 correct calculation\nExample:\nM1 [1852+ (O=O)] - 2144 = 204\nOR (O=O) = 2144 – 1852 + 204 Mark CSQ on (i) and (ii)\nM2 (O=O) = 496 -496 scores 1 mark",
+     "solution_md": "**Answer: 2144 kJ.**\n\n*Step 1 — count the bonds.* The displayed formula H–O–O–H shows that each H₂O₂ molecule holds two H–O bonds and one O–O bond, so two moles of H₂O₂ contain 4 moles of H–O bonds and 2 moles of O–O bonds.\n\n*Step 2 — total each bond type using the printed bond energies.* H–O: 4 × 463 = 1852 kJ. O–O: 2 × 146 = 292 kJ.\n\n*Step 3 — add them.* 1852 + 292 = 2144 kJ.\n\nBreaking bonds always takes energy in, so the figure is quoted as the positive amount of energy needed.",
      "mark_points": [
       {
        "id": "2021-01-5-d-i-MP1",
@@ -1027,6 +1621,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "energy needed= [(4 x 463) + 2(146)] = 2144 Ignore sign\nM2 correct calculation\nExample:\nM1 [1852+ (O=O)] - 2144 = 204\nOR (O=O) = 2144 – 1852 + 204 Mark CSQ on (i) and (ii)\nM2 (O=O) = 496 -496 scores 1 mark",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:5-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1036,7 +1652,7 @@
      "problem_md": "Use this information to calculate the total amount of energy released when all the bonds in two moles of H₂O are formed. energy released = kJ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "energy released = [(4 x 463)] = 1852 ignore sign",
+     "solution_md": "**Answer: energy released = 1852 kJ**\n\n*Step 1:* Identify the bonds that are formed in two moles of H₂O. From the formula, each H₂O molecule contains 2 H-O bonds. For two moles, we form 4 H-O bonds.\n\n*Step 2:* Calculate the total energy released when these bonds are formed using the given bond energy for H-O (463 kJ/mol):\nEnergy released = 4 × 463 kJ/mol\nEnergy released = 1852 kJ",
      "mark_points": [
       {
        "id": "2021-01-5-d-ii-MP1",
@@ -1055,6 +1671,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "energy released = [(4 x 463)] = 1852 ignore sign",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:5-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1064,7 +1702,7 @@
      "problem_md": "Use the value of ΔH and your answers for (i) and (ii) to calculate the bond energy, in kJ/mol, for the O O bond. bond energy = kJ/mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 for showing equation linking between",
+     "solution_md": "**Answer: 496 kJ/mol.**\n\nThe linking equation between the bond energies and the enthalpy change is: total energy to break bonds − total energy released forming bonds = ΔH.\n\n*Step 1:* from (d)(i), breaking all the bonds in 2H₂O₂ takes in 2144 kJ.\n\n*Step 2:* from (d)(ii), forming the four H–O bonds in 2H₂O releases 1852 kJ; call the unknown bond energy of the O=O bond in the oxygen molecule E.\n\n*Step 3:* 2144 − (1852 + E) = −204, so E = 2144 − 1852 + 204 = 496 kJ/mol. Follow the numbers: 2144 − 1852 = 292, and 292 + 204 = 496.\n\nAs a check on the chemistry, the O=O double bond in O₂ (496 kJ/mol) is much stronger than the O–O single bond inside hydrogen peroxide (146 kJ/mol), exactly what you expect for a double bond.",
      "mark_points": [
       {
        "id": "2021-01-5-d-iii-MP1",
@@ -1083,6 +1721,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 for showing equation linking between",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:5-d-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1106,7 +1766,7 @@
      "problem_md": "Name the piece of apparatus the student should use to add the potassium hydroxide solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "pipette ALLOW graduated\npipette",
+     "solution_md": "**Answer: pipette.**\n\nTo accurately measure 25.0 cm³ of the potassium hydroxide solution, the student should use a pipette. A graduated pipette is also acceptable as it provides the precise measurement needed for titration.",
      "mark_points": [
       {
        "id": "2021-01-6-a-i-MP1",
@@ -1125,6 +1785,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "pipette ALLOW graduated\npipette",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:6-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1155,7 +1837,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "The correct answer is D yellow because\nmethyl orange is yellow in alkaline solution\nA is incorrect because methyl orange is not blue in\nalkaline solution\nB is incorrect because methyl orange is not\norange in alkaline solution\nC is incorrect because methyl orange is not red in\nalkaline solution",
+     "solution_md": "**Answer: D.**\n\nMethyl orange is yellow in alkaline solutions. Option A is incorrect because methyl orange is not blue in alkaline solution. Option B is incorrect because methyl orange is not orange in alkaline solution. Option C is incorrect because methyl orange is not red in alkaline solution.",
      "mark_points": [
       {
        "id": "2021-01-6-a-ii-MP1",
@@ -1174,6 +1856,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The correct answer is D yellow because\nmethyl orange is yellow in alkaline solution\nA is incorrect because methyl orange is not blue in\nalkaline solution\nB is incorrect because methyl orange is not\norange in alkaline solution\nC is incorrect because methyl orange is not red in\nalkaline solution",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:6-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1183,7 +1887,7 @@
      "problem_md": "Place ticks (✓ ) in the table to show which results are concordant.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ticks under titration numbers 1, 2 and 4\n1 2 3\n20.65 20.60 20.90 20.55\n✓ ✓ ✓",
+     "solution_md": "**Answer:**\n\nThe concordant results are those within 0.20 cm³ of each other. The volumes 20.65 cm³, 20.60 cm³, and 20.55 cm³ are all within 0.20 cm³ of each other, while 20.90 cm³ is not.\n\ntitration 1 2 3 4\nvolume of acid added in cm³ 20.65 20.60 20.90 20.55\n✓ ✓ ✓",
      "mark_points": [
       {
        "id": "2021-01-6-b-i-MP1",
@@ -1215,6 +1919,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ticks under titration numbers 1, 2 and 4\n1 2 3\n20.65 20.60 20.90 20.55\n✓ ✓ ✓",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:6-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1224,7 +1950,7 @@
      "problem_md": "Use the concordant results to calculate the mean (average) volume of acid added. mean volume = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (20 .65 + 20.60 + 20.55) = M1 CSQ on results\n3 ticked\nM2 20.60 M2 CSQ on correct\ncalculation from M1\nAnswer to M2 must be\ncorrect to 2dp\n20.60 without working\nscores 2\n20.6 with or without\nworking scores 1\nIf no ticks then\nonly use of 2 or 3\nconcordant titres can\nscore M1 and M2 in (ii)\nIf only one tick\nthen M2 can be scored\nfor averaging two or\nmore titre values\ncorrectly",
+     "solution_md": "**Answer: 20.60 cm³.**\n\n*Step 1:* Add the volumes of the concordant results (20.65, 20.60, and 20.55):\n20.65 + 20.60 + 20.55 = 61.80\n\n*Step 2:* Divide by the number of concordant results (3) to find the mean:\n61.80 ÷ 3 = 20.60 cm³",
      "mark_points": [
       {
        "id": "2021-01-6-b-ii-MP1",
@@ -1248,6 +1974,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (20 .65 + 20.60 + 20.55) = M1 CSQ on results\n3 ticked\nM2 20.60 M2 CSQ on correct\ncalculation from M1\nAnswer to M2 must be\ncorrect to 2dp\n20.60 without working\nscores 2\n20.6 with or without\nworking scores 1\nIf no ticks then\nonly use of 2 or 3\nconcordant titres can\nscore M1 and M2 in (ii)\nIf only one tick\nthen M2 can be scored\nfor averaging two or\nmore titre values\ncorrectly",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:6-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1257,7 +2005,7 @@
      "problem_md": "Calculate the amount, in moles, of KOH in 25.0 cm³ of the potassium hydroxide solution. amount of KOH = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 mol (KOH) = 0.0370 x 25\n1000\nM2 = 9.25 x 10 -4 / 0.000925 ALLOW any number of\nsig fig except one\nIf no division by 1000\ngiving answer of\n0.925 award 1 mark\ncorrect answer with no\nworking scores 2",
+     "solution_md": "**Answer: 0.000925 mol (9.25 × 10⁻⁴ mol).**\n\n*Step 1 — convert the volume to dm³.* 25.0 ÷ 1000 = 0.0250 dm³.\n\n*Step 2 — moles = concentration × volume.* n(KOH) = 0.0370 × 0.0250 = 0.000925 mol.\n\nEquivalently, multiply first and convert at the end: 0.0370 × 25.0 = 0.925, then 0.925 ÷ 1000 = 0.000925. The division by 1000 is the cm³ → dm³ conversion; missing it out would give 0.925 mol, a thousand times too big.",
      "mark_points": [
       {
        "id": "2021-01-6-c-i-MP1",
@@ -1282,6 +2030,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 mol (KOH) = 0.0370 x 25\n1000\nM2 = 9.25 x 10 -4 / 0.000925 ALLOW any number of\nsig fig except one\nIf no division by 1000\ngiving answer of\n0.925 award 1 mark\ncorrect answer with no\nworking scores 2",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:6-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1291,7 +2061,7 @@
      "problem_md": "Calculate the amount, in moles, of H₂SO₄ in 21.20 cm³ of sulfuric acid. amount of H₂SO₄ = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M2 from (i) divided by 2\nexpected answer 4.625 x 10 -4\n/ 0.0004625 ALLOW any number of\nsig fig except one",
+     "solution_md": "**Answer: 4.625 × 10⁻⁴ mol.**\n\nFrom the balanced equation (2KOH + H₂SO₄ → K₂SO₄ + 2H₂O), the mole ratio of KOH to H₂SO₄ is 2:1. Therefore, the amount of H₂SO₄ is half the amount of KOH.\n\namount of H₂SO₄ = (9.25 × 10⁻⁴ mol) ÷ 2 = 4.625 × 10⁻⁴ mol",
      "mark_points": [
       {
        "id": "2021-01-6-c-ii-MP1",
@@ -1311,6 +2081,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M2 from (i) divided by 2\nexpected answer 4.625 x 10 -4\n/ 0.0004625 ALLOW any number of\nsig fig except one",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:6-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1320,7 +2112,7 @@
      "problem_md": "Calculate the concentration, in mol/dm³, of the sulfuric acid. concentration of sulfuric acid = mol/dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 answer to (ii) x 1000\n21.20\nM2 correctly evaluated\nexpected answer if (i) and (ii) correct 0.0218 ACCEPT any number of\nsig fig except one\n(unless ECF answer is\nexactly 1 sig fig)\ncorrect answer with no\nworking scores 2",
+     "solution_md": "**Answer: 0.0218 mol/dm³.**\n\n*Step 1 — convert the titre to dm³:* 21.20 ÷ 1000 = 0.0212 dm³.\n\n*Step 2 — concentration:* concentration = amount ÷ volume, so the sulfuric acid concentration is the amount from (c)(ii) divided by 0.0212 dm³ — dividing the amount by the volume gives ≈ 0.0218 mol/dm³, which is the expected answer to three significant figures.",
      "mark_points": [
       {
        "id": "2021-01-6-c-iii-MP1",
@@ -1345,6 +2137,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 answer to (ii) x 1000\n21.20\nM2 correctly evaluated\nexpected answer if (i) and (ii) correct 0.0218 ACCEPT any number of\nsig fig except one\n(unless ECF answer is\nexactly 1 sig fig)\ncorrect answer with no\nworking scores 2",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:6-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1371,7 +2185,7 @@
      "problem_md": "Calculate the amount, in moles, of hydrocarbon X in the sample. [molar volume of a gas = 24 000 cm³ at rtp] amount of hydrocarbon X = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 use of amount in moles = volume of gas\nmolar volume\nM2 correct evaluation\nExample calculation\nM1 amount in moles = 600\n24000\nM2 = 0.025 (mol) 0.025 with no working\nscores 2\nREJECT 0.03 for M2",
+     "solution_md": "**Answer: 0.025 mol.**\n\n*Step 1:* use the formula for amount in moles of a gas: amount = volume of gas / molar volume.\n\n*Step 2:* substitute the given values: volume = 600 cm³ and molar volume = 24 000 cm³ at rtp.\namount = 600 / 24000 = 0.025 mol",
      "mark_points": [
       {
        "id": "2021-01-7-a-MP1",
@@ -1390,6 +2204,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 use of amount in moles = volume of gas\nmolar volume\nM2 correct evaluation\nExample calculation\nM1 amount in moles = 600\n24000\nM2 = 0.025 (mol) 0.025 with no working\nscores 2\nREJECT 0.03 for M2",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:7-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1399,7 +2235,7 @@
      "problem_md": "The mass of the sample of hydrocarbon X is 1.45 g. Show that the relative molecular mass (Mr) of X is 58 Mr =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 statement/use of amount in moles = mass\nMr\nM2 substitution and correct evaluation:\nMr = 1.45 = 58\n0.025",
+     "solution_md": "**Answer: Mr = 1.45 / 0.025 = 58.**\n\n*Step 1:* use the formula for relative molecular mass: Mr = mass / amount in moles.\n\n*Step 2:* substitute the given values: mass = 1.45 g and amount in moles = 0.025 mol (from part a).\nMr = 1.45 / 0.025 = 58",
      "mark_points": [
       {
        "id": "2021-01-7-b-MP1",
@@ -1423,6 +2259,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 statement/use of amount in moles = mass\nMr\nM2 substitution and correct evaluation:\nMr = 1.45 = 58\n0.025",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:7-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1432,7 +2290,7 @@
      "problem_md": "Hydrocarbon X is an alkane. Show that the molecular formula of X is C₄H₁₀",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "molecular formula = C₄H₁₀ = (4 x 12) + (10 x 1) = 58\nOR\nalkane general formula = CnH2n+2\nso\nM1 (nx12) + (2n+2)x1 = 58 so 14n = 56\nM2 n =4 so C₄H₁₀",
+     "solution_md": "**Answer: C₄H₁₀ = (4 × 12) + (10 × 1) = 58.**\n\n*Step 1:* use the general formula for alkanes: CnH2n+2.\n\n*Step 2:* set up the equation using the Mr value from part b: (n × 12) + ((2n + 2) × 1) = 58.\n\n*Step 3:* solve for n: 12n + 2n + 2 = 58, 14n = 56, n = 4.\n\n*Step 4:* write the molecular formula: C₄H₁₀",
      "mark_points": [
       {
        "id": "2021-01-7-c-MP1",
@@ -1451,6 +2309,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "molecular formula = C₄H₁₀ = (4 x 12) + (10 x 1) = 58\nOR\nalkane general formula = CnH2n+2\nso\nM1 (nx12) + (2n+2)x1 = 58 so 14n = 56\nM2 n =4 so C₄H₁₀",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:7-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1461,7 +2341,7 @@
      "choices": [],
      "answer_key_source": "ms-link-overrides-ledger",
      "answer_status": "linked",
-     "solution_md": "H H H\n| | |\nH - C - C - C - H\n| | |\nH | H\nH - C - H\n|\nH",
+     "solution_md": "**Answer: the displayed formula of methylpropane, (CH₃)₃CH — the branched-chain isomer of X.**\n\nEarlier parts of the question establish that X is C₄H₁₀ (butane), the straight-chain alkane. Its branched isomer keeps the same molecular formula but joins the four carbons differently: draw a central carbon atom with single bonds to one hydrogen atom and to three CH₃ groups, then complete each methyl carbon with three C–H bonds. A displayed formula shows every bond, so the sketch is a central C carrying three identical branches (each ending in a carbon bonded to three H atoms) plus one bond to a single H. Same formula, different arrangement of atoms — that is what makes it an isomer.",
      "mark_points": [
       {
        "id": "2021-01-7-d-MP1",
@@ -1480,6 +2360,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "H H H\n| | |\nH - C - C - C - H\n| | |\nH | H\nH - C - H\n|\nH",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:7-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1499,7 +2401,7 @@
      "problem_md": "Give a chemical equation for this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "NH₄Cl + NaOH → NaCl + NH₃ + H₂O",
+     "solution_md": "**Answer: NH₄Cl + NaOH → NaCl + NH₃ + H₂O.**\n\nThe chemical equation for the reaction between ammonium chloride and sodium hydroxide, producing sodium chloride, ammonia gas, and water, is NH₄Cl + NaOH → NaCl + NH₃ + H₂O. This equation shows all the reactants and products in their correct states.",
      "mark_points": [
       {
        "id": "2021-01-8-a-i-MP1",
@@ -1518,6 +2420,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "NH₄Cl + NaOH → NaCl + NH₃ + H₂O",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:8-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1527,7 +2451,7 @@
      "problem_md": "Give a test for ammonia gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 moist/damp red litmus paper ALLOW moist/damp\nuniversal indicator\npaper\nM2 turns blue",
+     "solution_md": "**Answer: Moist red litmus paper turns blue.**\n\n*Step 1:* Use moist red litmus paper to test for ammonia gas. The paper must be damp for the test to work properly.\n\n*Step 2:* When exposed to ammonia gas, the moist red litmus paper turns blue. This color change occurs because ammonia is a basic gas and turns red litmus paper blue, which is a characteristic test for alkaline substances.",
      "mark_points": [
       {
        "id": "2021-01-8-a-ii-MP1",
@@ -1551,6 +2475,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 moist/damp red litmus paper ALLOW moist/damp\nuniversal indicator\npaper\nM2 turns blue",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:8-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1560,7 +2506,7 @@
      "problem_md": "In industry, ammonia is produced from nitrogen and hydrogen. The equation for this reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g) In a sealed container, the reaction can reach a position of dynamic equilibrium. Explain the meaning of the term dynamic equilibrium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "an explanation linking following two points:\nM1 forward and backward/reverse reactions are ACCEPT reaction is\ntaking place at same rate taking place in both\ndirections at same rate\nM2 the concentrations of reactants and products REJECT concentrations\nremain constant of the reactants and\nproducts are\nequal/the same",
+     "solution_md": "**Answer: Dynamic equilibrium occurs when forward and reverse reactions take place at the same rate, and the concentrations of reactants and products remain constant.**\n\nIn a dynamic equilibrium, the forward reaction (N₂ + 3H₂ → 2NH₃) and the reverse reaction (2NH₃ → N₂ + 3H₂) continue to occur, but at exactly the same rate. This means that while reactions are still happening, there is no overall change in the amounts of nitrogen, hydrogen, and ammonia present. The concentrations of all reactants and products remain constant over time, even though the reactions are still ongoing.",
      "mark_points": [
       {
        "id": "2021-01-8-b-MP1",
@@ -1584,6 +2530,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "an explanation linking following two points:\nM1 forward and backward/reverse reactions are ACCEPT reaction is\ntaking place at same rate taking place in both\ndirections at same rate\nM2 the concentrations of reactants and products REJECT concentrations\nremain constant of the reactants and\nproducts are\nequal/the same",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:8-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1593,7 +2561,7 @@
      "problem_md": "The graph shows the percentage yield of ammonia at equilibrium for different temperatures and pressures. 80 350 °C 450 °C Percentage yield of ammonia at 40 equilibrium 550 °C 0 100 200 300 400 Pressure in atmospheres Using the graph, explain if the forward reaction is exothermic or endothermic.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "an explanation linking following two points:\nM1 as temperature decreases yield of ammonia ALLOW as\n(formed in forward reaction) increases temperature decreases\nequilibrium position\nshifts in forward\ndirection/(from left) to\nright (producing more\nammonia)\nIGNORE references to\npressure\nALLOW reverse\narguments\nIGNORE references to\nM2 so forward reaction is exothermic Le\nChatelier’s Principle\nM2 DEP M1",
+     "solution_md": "**Answer: the forward reaction is exothermic.**\n\nRead the graph at one fixed pressure, say 200 atmospheres: the 350 °C curve sits above the 450 °C curve, which sits above the 550 °C curve. So as temperature decreases, the percentage yield of ammonia at equilibrium increases. Cooling removes heat, and the equilibrium position shifts in the forward (left-to-right) direction to oppose the change, forming more ammonia — and shifting that way must release heat. Because favouring the forward reaction warms the mixture, the forward reaction is exothermic. In other words, the number of ammonia molecules at equilibrium is limited by temperature: the lower the temperature, the higher the yield.",
      "mark_points": [
       {
        "id": "2021-01-8-c-MP1",
@@ -1629,6 +2597,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "an explanation linking following two points:\nM1 as temperature decreases yield of ammonia ALLOW as\n(formed in forward reaction) increases temperature decreases\nequilibrium position\nshifts in forward\ndirection/(from left) to\nright (producing more\nammonia)\nIGNORE references to\npressure\nALLOW reverse\narguments\nIGNORE references to\nM2 so forward reaction is exothermic Le\nChatelier’s Principle\nM2 DEP M1",
+      "source_reference": "MS of record for 2021-01/2CR (sha256 a3a74608219dfac9… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2CR QP (extracted part of record)",
+       "2021-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2CR:8-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

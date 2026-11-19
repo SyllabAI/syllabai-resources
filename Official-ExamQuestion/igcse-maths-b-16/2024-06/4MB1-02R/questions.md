@@ -1,6 +1,6 @@
 # 4MB1/02R — 2024-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2024-06:4MB1/02R` · qp sha256 `c3e33b746d5df74a…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2024-06:4MB1/02R` · qp sha256 `c3e33b746d5df74a…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (9 marks)
 
@@ -17,7 +17,10 @@ Calculate the number of tables Gary has in the shop on Monday. Gary buys a table
 ![figure — official paper figure (qp.pdf p.3)](assets/asset_1_1-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 42/7 × 2 oe or 42/7 × 9 [−12] M1 for a correct method to find number of tables or
 > or eg 2/7 = t/42 total number of tables and chairs
@@ -36,7 +39,10 @@ Calculate the percentage profit from the sale of the table. Gary buys some chair
 ![figure — official paper figure (qp.pdf p.3)](assets/asset_1_1-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (276 − 240)/240 [= 0.15] or (276 − 240)/240 × 100 or M1 for a correct method to find the % profit
 > 276/240 [= 1.15] or 276/240 × 100 [= 115] May use multiple number of tables
@@ -53,7 +59,10 @@ Calculate the price at which Gary bought the chairs. The cost of a table that Ga
 ![figure — official paper figure (qp.pdf p.3)](assets/asset_1_1-c.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 513/1.35 oe M1 for a correct method to find the price they were bought at
 > Allow x + 0.35x = 513 oe eg (513 − x)/x × 100 = 35
@@ -66,7 +75,10 @@ Calculate the price at which Gary bought the chairs. The cost of a table that Ga
 find the difference in the costs of the tables. State whether your answer is in euros or \$.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 732 × 0.95 [= 695.4(0)] or 684/0.95 [= 720] oe M1 for a correct conversion
 > "695.40" − 684 [= 11.4(0)] or 732 − "720" [= 12] oe M1 for a correct subtraction
@@ -85,7 +97,10 @@ C B D 125° 125° 125° 125° E Diagram NOT A F accurately drawn L y° G K H J I
 Calculate the value of y A different regular polygon has T sides and is such that an interior angle (10 x 25)° an exterior angle (7 x 83)°
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (4 × 180 − 4 × 125)/2 [= 110] oe eg ((2 × 6 − 4) × 90 − 4 × 125)/2 [= 110] M2 for correct method to find one of the unknown interior angles of the hexagon
 > or 360 − 2 × 125 [= 110] oe eg 2 × (180 − 125) [= 110] could use sum of interior angles
@@ -113,7 +128,10 @@ Calculate the value of y A different regular polygon has T sides and is such tha
 Calculate the value of T [Sum of interior angles of polygon = (2n − 4) right angles]
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10x + 25 + 7x − 83 = 180 oe eg 17x − 58 = 180 M1 for a correct equation in x
 > [x =] (180 + 58)/17 [= 14] M1 (dep on first method mark) for a correct expression for x
@@ -143,7 +161,10 @@ Triangle A and triangle B are drawn on the grid opposite.
 Describe fully the single transformation that maps triangle A onto triangle B Triangle A is transformed to triangle C by a reflection in the line with equation y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > In this question ignore any (incorrect) labelling of triangles
 > 3 B1 allow rotate, rotated, rotation do not accept turn
@@ -169,7 +190,10 @@ On the grid, draw and label triangle C Triangle A is transformed to triangle D b
 ![grid — official paper figure (qp.pdf p.7)](assets/asset_3_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 Fully correct triangle.
 > Award 2 marks for a correct triangle drawn, irrespective of working in the
@@ -192,7 +216,10 @@ On the grid, draw and label triangle D Triangle A is transformed to triangle E u
 ![grid — official paper figure (qp.pdf p.7) — shared with asset_3_b_grid](assets/asset_3_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct triangle D 2 B2 Fully correct triangle.
 > at (2, ‒1), (4, ‒1), Award 2 marks for a correct triangle drawn, irrespective of working in the
@@ -211,7 +238,10 @@ On the grid, draw and label triangle E
 ![grid — official paper figure (qp.pdf p.7) — shared with asset_3_b_grid](assets/asset_3_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Points can be in any order 3 M1 for intention to multiply the correct way, can be implied by writing the
 > ⎛ −2 1 ⎞⎛1 2 3 ⎞ matrices in the correct order or correctly stating or plotting one point.
@@ -232,7 +262,10 @@ On the grid, draw and label triangle E
 Solve the inequality 4 x + 3 ≤ 31
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for isolating the x term or reducing for x
 > 3 31 May be the wrong inequality sign or an = sign
@@ -248,7 +281,10 @@ Solve the inequality 4 x + 3 ≤ 31
 Solve the inequality 1 2 x 3 21
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 or other correct notation eg (‒1, 9) or −1 < x , x < 9 or
 > −1 < x < 9
@@ -262,7 +298,10 @@ Solve the inequality 1 2 x 3 21
 Hence represent on the number line opposite, the set of values of x for which 4 x + 3 ≤ 31 and 1 2 x 3 21 −2 −1 0 1 2 3 4 5 6 7 8 9 10 x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 Do not allow lines with arrows at end points or
 > A single line joining x = –1 and x = 7
@@ -284,7 +323,10 @@ Complete the table of values for y 2 x³ 5x x −2 −1.5 −1 −0.5 0 0.5 1 1.
 ![figure — official paper figure (qp.pdf p.3)](assets/asset_5_5-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 all values correct (B1 for 2 values correct)
 > ‒3, 0, 9
@@ -302,7 +344,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![grid — official paper figure (qp.pdf p.13)](assets/asset_5_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for at least 5 points plotted correctly ±1 small square
 > or for at least 4 points plotted correctly ±1 small square and a
@@ -323,7 +368,10 @@ By drawing a suitable straight line on your grid, find estimates to one decimal 
 ![grid — official paper figure (qp.pdf p.13) — shared with asset_5_b_grid](assets/asset_5_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for the line y = 2 drawn on the grid that goes from at least
 > x = –1.5 to x = 1.3 and intersects the curve at all points at
@@ -353,7 +401,10 @@ Using this information, complete the Venn diagram below to show the number of ga
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_6_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correctly 3 B3 All 8 regions completed correctly
 > completed (B2 for 5, 6 or 7 regions completed correctly
@@ -367,7 +418,10 @@ Using this information, complete the Venn diagram below to show the number of ga
 Find n(C ∩ Lʹ ) One of the gardeners is chosen at random. Given that this gardener grows carrots …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 25 1 B1 ft from a diagram where values other than 0 are present in the
 > required regions
@@ -379,7 +433,10 @@ Find n(C ∩ Lʹ ) One of the gardeners is chosen at random. Given that this gar
 find the probability that this gardener also grows lettuce.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 oe eg 0.47(91…) rounded or truncated to 2sf
 > (B1 ft from a diagram where values other than 0 are present in
@@ -409,7 +466,10 @@ A B C 8 5
 Find 4 A + 2B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for at least 2 correct values in the correct places
 > A1 cao
@@ -423,7 +483,10 @@ Find 4 A + 2B
 Find AC 1 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M2 for a matrix of the correct order and at least 4 correct
 > values in the correct places
@@ -440,7 +503,10 @@ Find AC 1 0
 Find the matrix D such that A 1 D 2I where I = 0 1 a b 1 d b The inverse of matrix is c d ad bc c a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 × 5 − (−6 × −8)[= 2] 4 M1 a correct method to find the determinant of A
 > can be implied by multiplying matrix A by ½
@@ -464,7 +530,10 @@ Aalia delivers letters and parcels.
 Last week Aalia worked for 5 days and wrote down 5 integers that represent the distance, in miles, she drove each day. For these integers the mode is 15 the median is 16 the largest − the smallest = 7 Find 5 integers that Aalia could have written down.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 for a list of 5 numbers where the mode is 15 or the
 > median is 16 or the range is 7
@@ -484,7 +553,10 @@ Aalia has 8 letters to deliver to Tom. The mean weight of the 8 letters is 104 g
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_8_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 for the total weight of the 8 letters or the total
 > weight of the 5 letters
@@ -497,7 +569,10 @@ Aalia has 8 letters to deliver to Tom. The mean weight of the 8 letters is 104 g
 Find an estimate for the probability that both parcels weigh more than 4 kg.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > cm square (5ss by 5ss) 5 M1 for showing frequency is related to area by a correct
 > 1× 3 + 3 × 4 cm squares = 75 or 15 cm squares = 75 or calculation or a correct value for area and frequency or a
@@ -550,7 +625,10 @@ Q Diagram NOT accurately drawn P 160° R 37° O T Figure 2 Figure 2 shows the po
 Work out the size, in degrees, of ∠PTR
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 80 1 B1 cao
 
@@ -561,7 +639,10 @@ Work out the size, in degrees, of ∠PTR
 Give a reason for your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 dep on B1 in (i)
 > correct for Angle at the centre is 2 × (double) angle at
@@ -577,7 +658,10 @@ Work out the size, in degrees, of ∠TPO The sector, OPQR, is cut out from the c
 ![diagram — official paper figure (qp.pdf p.22)](assets/asset_9_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg “80” ‒ 37 or 360 –“80” ‒ 37 – (360 – 160) or 2 M1 ft their answer to part (a)(i)
 > 180 –“80” ‒ 37 – (180 – 160) oe A correct method to find angle TPO
@@ -590,7 +674,10 @@ Work out the size, in degrees, of ∠TPO The sector, OPQR, is cut out from the c
 Calculate the volume, in cm³ to 3 significant figures, of the cone. 1 2 Volume of cone 3 r h Curved surface area of cone rl
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 22
 > Throughout part (c) allow 3.1, 3.14, etc or for π and allow any letter or symbol for r
@@ -639,7 +726,10 @@ f and g are two functions such that f : x ↦ x² + 2x where x > −1 g:x ↦ x+
 State the value of x that must be excluded from any domain of g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ‒2 1 B1 allow x = –2 or x ≠ –2
 > DO NOT allow x < –2 or x > –2 or y = –2 or y ≠ –2
@@ -651,7 +741,10 @@ State the value of x that must be excluded from any domain of g
 Find f(3)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 1 B1 cao
 
@@ -662,7 +755,10 @@ Find f(3)
 Find the value of x for which g(x) = 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 13 2 M1 Setting g(x) = 5
 > = 5 oe
@@ -676,7 +772,10 @@ Find the value of x for which g(x) = 5
 Find fg(24)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 2 M1
 > 13 ⎞ ⎛ 13 ⎞
@@ -694,7 +793,10 @@ Find fg(24)
 Find the value of x for which gf(x) = 4 Show your working clearly. The function h is such that h : x ↦ 5 x 2 − 10 x − 4 where x ≥ 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 13 4 M1 for a correct (un simplified) expression for gf(x)
 > 2 [ = 4] or for finding the inverse of g
@@ -726,7 +828,10 @@ Find the value of x for which gf(x) = 4 Show your working clearly. The function 
 Find the inverse of h(x) in the form h −1 : x ↦ ... b b 2 4ac The solutions of ax 2 bx c 0 where a 0 are given by x 2a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ y =] 5( x 2 − 2 x) − 4 4 M1 for a correct start to write the quadratic in completed square form
 > Allow x and y to be interchanged
@@ -779,7 +884,10 @@ Solve the simultaneous equations x y 2 x y 2 xy 2 2 Show clear algebraic working
 Solve the simultaneous equations x y 2 x y 2 xy 2 2 Show clear algebraic working. b b 2 4ac The solutions of ax 2 bx c 0 where a 0 are given by x 2a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 ( 5 + y ) + y 2 + 2 y ( 5 + y ) = 85 or
 > 6 M1 for substituting a linear equation into the quadratic
@@ -833,7 +941,10 @@ for Question 12 6 ( 2 a 3) 12 35 25 5w 7 252 a 1 Find an expression for w in ter
 for Question 12 6 ( 2 a 3) 12 35 25 5w 7 252 a 1 Find an expression for w in terms of a Give your answer in the form na + m where n and m are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 M1 for knowing that the cube root of a number is the same as raising
 > 1 1 to the power

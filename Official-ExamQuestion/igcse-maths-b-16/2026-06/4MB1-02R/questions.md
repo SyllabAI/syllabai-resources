@@ -1,6 +1,6 @@
 # 4MB1/02R — 2026-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2026-06:4MB1/02R` · qp sha256 `c3fec1bcb7a06c93…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2026-06:4MB1/02R` · qp sha256 `c3fec1bcb7a06c93…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (15 marks)
 
@@ -11,7 +11,10 @@ Anne owns 2400 grams of an alloy made of gold, silver and copper such that weigh
 Calculate the weight of gold in 2400 grams of the alloy. Anne sells 2400 grams of the alloy to Geoff at a rate of £29.51 per gram. Of the money Anne receives, she is charged 10% commission.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2400 2 M1 For a correct method to divide into the given ratio
 > ×15
@@ -25,7 +28,10 @@ Calculate the weight of gold in 2400 grams of the alloy. Anne sells 2400 grams o
 Show that Anne receives £63 700 to 3 significant figures, after she pays commission. Anne originally paid £56 000 for the alloy.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2400 × 29.51[ = 70824] 3 M1 For a correct method to find the total received for 2400g May
 > be implied by 70824 (Award for 2400 × "26.559"[ = 63741.6] )
@@ -44,7 +50,10 @@ Show that Anne receives £63 700 to 3 significant figures, after she pays commis
 Calculate the percentage profit, to 3 significant figures, that Anne makes. Geoff uses 3600 grams of a different alloy to make n pieces of jewellery. of the pieces he makes are rings each weighing 6 grams. of the pieces he makes are bracelets each weighing 24 grams. The remainder of the 3600 grams of alloy is used to make necklaces each weighing 78 grams.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 63700 − 56 000 2 M1 For a correct method for finding percentage profit (allow more
 > [×100] or accurate value for 63 700)
@@ -64,7 +73,10 @@ Find the value of n Diagram NOT accurately drawn h mm a mm a mm Figure 1 Figure 
 ![diagram — official paper figure (qp.pdf p.2)](assets/asset_1_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 1⎡ 1 ⎤ 4 M1 For a correct method to find the proportion of pieces which are
 > 4 6 ⎣ 12 ⎦
@@ -83,7 +95,10 @@ Find the value of n Diagram NOT accurately drawn h mm a mm a mm Figure 1 Figure 
 calculate the upper bound, to 3 significant figures, of h Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 51 855 or 51 865 or 4 M1 For any correct bound seen.
 > 895 or 905
@@ -117,7 +132,10 @@ Akine notices that the rate at which water leaves the hot tap of his bath is dif
 Calculate the time taken to fill Akine’s bath with water using both the hot tap and the cold tap at the same time. Give your answer in minutes and seconds. Water leaves the bath at a constant rate of 100 litres per minute.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > k k 4 M1 For finding the number of litres per minute for either tap.
 > 20 or 16 or or Allow for k being algebraic or numerical including 1
@@ -153,7 +171,10 @@ Calculate the time taken to fill Akine’s bath with water using both the hot ta
 Calculate the time taken for the 240 litres of water to leave the bath. Give your answer in minutes and seconds.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 240 2 M1 a correct expression to find time in mins or seconds
 > [ = 2.4] or 240 ÷ 100 [= 144] oe May be seen in parts
@@ -176,7 +197,10 @@ Diagram NOT E F accurately drawn D C G H 5 cm A 6 cm B Figure 2 Figure 2 shows a
 show that the length of BC is 8 cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 6 + 5 + 6 + 5) BC + 2 × 6 × 5[ = 236] oe 2 M1 For a correct expression for the total surface area in terms of BC
 > Allow 2 × 8 × 5 + 2 × 8 × 6 + 2 × 6 × 5
@@ -192,7 +216,10 @@ show that the length of BC is 8 cm
 Calculate, in cm to one decimal place, the length of AF
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ AG =] 52 + 62 ⎡⎣= 61 = 7.81⎤⎦ or 3 M1 For a correct method to find the length of AG or AC or AE
 > [ AC =] 62 + 82 [ = 10] or
@@ -215,7 +242,10 @@ A particle P is moving along a straight line. At time t seconds the displacement
 A particle P is moving along a straight line. At time t seconds the displacement, s metres, of P from a fixed point O on the line is given by s 5t 3 t 4 t ≥ 0 At time t seconds the acceleration of P is a m/s2 Find the value of a at the instant when P changes direction and starts moving towards the point O Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [v =]15t 2 − t 3 5 M1 for an attempt to differentiate i.e. x n → x n −1 for at least one
 > term
@@ -242,7 +272,10 @@ Figure 3 shows two shapes, A and B 2x cm Diagram NOT accurately drawn 10 cm A 13
 ![diagram — official paper figure (qp.pdf p.12) — shared with asset_5_q_diagram_stem](assets/asset_5_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 M1 A correct method to find GI or ∠GHI or ∠GIH
 > [GI =] 132 − 122 [ = 5]
@@ -290,7 +323,10 @@ Diagram NOT accurately drawn D E 45° C 85° A B F Figure 4 In Figure 4 ABCD is 
 Find the size, to the nearest degree, of the obtuse angle BCD
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sin ( BCD ) sin(45) 3 M1 Use of the sine rule to find an equation involving BCD
 > = May be implied by 2nd M mark
@@ -307,7 +343,10 @@ Find the size, to the nearest degree, of the obtuse angle BCD
 Find the size, to the nearest degree, of ∠BAD
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 66 1 B1 awrt 66 ft their BCD e.g. 180 − "114"
 
@@ -318,7 +357,10 @@ Find the size, to the nearest degree, of ∠BAD
 Find the size, to the nearest degree, of ∠BAF Give a reason for each stage of your working. a b c Sine rule : sin A sin B sin C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠BDA = 50 or ∠ABD = 64 3 M1 may be seen on diagram. May be implied by ∠BAF = 50
 > If they have ∠BCD = 66 allow ∠ABD = 16
@@ -339,7 +381,10 @@ Given that 33a =
 show that 3a 4b Given that 4 a 2 b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9 ⇒ 3 and 27 ⇒ 3 or
 > 2b 4b 3 2 M1 For expressing everything as powers of 3 or a power of 9 or a
@@ -371,7 +416,10 @@ show that 3a 4b Given that 4 a 2 b
 show that 2a 3b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3( 2 −b ) 2 M1 for expressing everything as powers of 2
 > 4 ⇒2
@@ -408,7 +456,10 @@ show that 2a 3b
 Solve the simultaneous equations 3x 4 y 2x 3y Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6x = 9y – 18 or 9x = 12y – 9 4 M1 For a correct method to eliminate x or y: coefficients of x or y
 > 6x = 8y – 6 (-) 8x = 12y – 24 (-) the same and correct operation to eliminate selected variable
@@ -434,7 +485,10 @@ Solve the simultaneous equations 3x 4 y 2x 3y Show clear algebraic working.
 Hence write down the value of a and the value of b that satisfy 3a 9 2b 1 3 = and 4 a 2 b 27 8
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a = 15 and b = 12 1 B1 ft their part c
 
@@ -450,7 +504,10 @@ A bag contains only red counters, blue counters and green counters. The bag cont
 Show that the probability of this counter being green is 15 A second counter is taken at random from the same bag without replacing the first counter.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 − 5 − 3[ = 7] or 2 M1 For a correct method to find number of
 > green counters or the probability the counter
@@ -474,7 +531,10 @@ Complete the tree diagram on the opposite page.
 ![figure — official paper figure (qp.pdf p.2)](assets/asset_8_8-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 B1 7 placed correctly allow 0.467 or better.
 > R
@@ -503,7 +563,10 @@ Complete the tree diagram on the opposite page.
 Calculate the probability that at least one of the two counters taken is green. first counter second counter Red Blue Red 5 Green Red Blue Blue Green Red Green Blue Green
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 4 5 3 5 7 3 5 3 M1 ft their tree diagram, any product of
 > × " " or × " " or × " " or × " " or probabilities do not ft probabilities above 1
@@ -539,7 +602,10 @@ Diagram NOT C accurately drawn M B N A E D Figure 5 Figure 5 shows a quadrilater
 MC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2a + b 1 B1
 > →→ →
@@ -551,7 +617,10 @@ MC
 CD
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > CD = CB + BA + AD ⎡⎣ = − ( 4a + 2b ) − 5b + 7a ⎤⎦ 2 M1 For a correct vector expression for CD in
 > → → →
@@ -566,7 +635,10 @@ CD
 MN The point E is such that MNE and ADE are straight lines.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > →→
 > 1 ⎡ 1 ⎤ 2 M1 For a correct vector expression for MN in
@@ -585,7 +657,10 @@ MN The point E is such that MNE and ADE are straight lines.
 Using a vector method, find BE as a simplified expression in terms of a and b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > →
 > ⎡ BE = ⎤ 2a + b + λ " a − b " or
@@ -638,7 +713,10 @@ On the grid, draw and label triangle C Triangle A is transformed to triangle D u
 ![grid — official paper figure (qp.pdf p.23)](assets/asset_10_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correctly plotted triangle 1 B1 cao (1, –1), (2, –1) and (2, –3)
 
@@ -651,7 +729,10 @@ On the grid, draw and label triangle D Triangle B is transformed to triangle E b
 ![grid — official paper figure (qp.pdf p.23) — shared with asset_10_a_grid](assets/asset_10_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correctly plotted triangle 2 B2 fully correct triangle plotted
 > (–3, 1), (1, 1) and (1, 3) ⎛ 2⎞ ⎛ n ⎞
@@ -667,7 +748,10 @@ On the grid, draw and label triangle E
 ![grid — official paper figure (qp.pdf p.23) — shared with asset_10_a_grid](assets/asset_10_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correctly plotted triangle 2 B2 fully correct triangle plotted
 > (2, 2), (2, 4) and (6, 2) (B1 2 points plotted correctly or triangle rotated by 90°
@@ -680,7 +764,10 @@ On the grid, draw and label triangle E
 Describe fully the single transformation that maps triangle A onto triangle B Triangle C is transformed to triangle F by an enlargement with scale factor −2 and centre of enlargement 0, 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Reflection in line y = x 2 B1 For reflection/reflect. Do not allow mirrored. (B0 if multiple
 > transformations stated. Multiple transformations are when more
@@ -700,7 +787,10 @@ On the grid, draw and label triangle F
 ![grid — official paper figure (qp.pdf p.23) — shared with asset_10_a_grid](assets/asset_10_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correctly plotted triangle 2 B2 fully correct triangle plotted
 > (–4, 0), (B1 2 points plotted correctly or triangle enlarged by scale
@@ -734,7 +824,10 @@ The functions f and h are defined as f : x ↦ 4 x 2 4 x 15 x x 2 h:xα x x 1
 Find f 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9 1 B1 cao
 
@@ -745,7 +838,10 @@ Find f 2
 Solve the equation f x ax + b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (2 x + 5)(2 x − 3) 2 M1 for a correct method to solve the quadratic equation. If factorising,
 > ⎡ 5 3⎤ allow brackets which when expanded give 2 out of 3 terms correct
@@ -774,7 +870,10 @@ Solve the equation f x ax + b
 Express hh x in the form where a, b, c and d are integers. cx + d
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x+2 3 M1 for substituting h into h
 > +2
@@ -797,7 +896,10 @@ Express hh x in the form where a, b, c and d are integers. cx + d
 Find the inverse of the function f Give your answer in the form f −1 : x ↦ …
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4( x + ...)² or (2 x + ...)² or 4 M1 start to complete the square, correctly dealing with 4x 2
 > 15 y NB may be in terms of y rather than x
@@ -843,7 +945,10 @@ Find the inverse of the function f Give your answer in the form f −1 : x ↦ �
 Find the domain of f −1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x > 1 ⇒ f( x) > 4 ×12 + 4 ×1 − 15 2 M1 calculating range of f(x) may be as an equation for this mark.
 > Cas x > −7 A1 cao
@@ -861,7 +966,10 @@ Complete the following table of values for $y = 5x^2 - 10 + \frac{1}{2x^2}$ Give
 | $y$ | $2.70$ | $-6.08$ | $-6.81$ |  | $-4.50$ |  | $0.06$ | $3.00$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –6.02, –2.45 2 B2 Both values correct
 > (B1 One value which rounds to –6.0 or –2.5)
@@ -881,7 +989,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![grid — official paper figure (qp.pdf p.31)](assets/asset_12_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Fully correct 3 B3 Fully correct graph
 > graph (B2 for 6 or 7 points correct and joined with a smooth curve)
@@ -898,7 +1009,10 @@ By drawing a straight line on the grid, find estimates, to one decimal place, of
 ![grid — official paper figure (qp.pdf p.31) — shared with asset_12_b_grid](assets/asset_12_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 4
 > 5 x 2 − 10 + = 3 − 9x M1 Rearrange to isolate 5 x 2 − 10 + 2 allow if y = 3 − 9 x seen or

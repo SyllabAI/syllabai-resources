@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-26T21:37:11Z",
- "generator": "official_examq_extract.py v0.24.0 (ADR-039) series=2026-06 paper=1P",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2026-06 paper=1P + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:physics:4ph1:2026-06:4PH1/1P",
  "source": {
   "qp_sha256": "fece9f0d68d50d96254dcefaba38e9d4c9d33bbb8d12d3e52dedbef001cd8b8a",
@@ -34,7 +34,7 @@
      "problem_md": "The box lists the stages in the life cycle of stars. white dwarf main sequence red giant supernova nebula red supergiant The table gives stages in the life cycle of Epsilon Eridani. Complete the table by giving the correct word or phrase from the box for each stage. First stage Second stage Third stage Fourth stage",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "first stage = nebula;\nmain sequence before red giant/white dwarf; can be given as any\nstages as long as main\nsequence is before red\ngiant/white dwarf\nred giant before white dwarf; can be given as any\nstages as long as red\ngiant is before white\ndwarf\nfourth stage = white dwarf;\ne.g.\nnebula main sequence red giant white dwarf",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-1-a-MP1",
@@ -65,7 +65,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "first stage = nebula;\nmain sequence before red giant/white dwarf; can be given as any\nstages as long as main\nsequence is before red\ngiant/white dwarf\nred giant before white dwarf; can be given as any\nstages as long as red\ngiant is before white\ndwarf\nfourth stage = white dwarf;\ne.g.\nnebula main sequence red giant white dwarf",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)(i)",
@@ -74,7 +83,7 @@
      "problem_md": "Nuclear fusion is the process that provides energy for stars. Describe the process of nuclear fusion.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "reference to combining nuclei however expressed; allow hydrogen (ions) /\nprotons for nuclei\nallow two nuclei fuse\ntogether (to form larger\nnucleus)\nreference to loss in mass; ignore releases energy",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-1-b-i-MP1",
@@ -93,7 +102,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "reference to combining nuclei however expressed; allow hydrogen (ions) /\nprotons for nuclei\nallow two nuclei fuse\ntogether (to form larger\nnucleus)\nreference to loss in mass; ignore releases energy",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)(ii)",
@@ -102,7 +120,7 @@
      "problem_md": "Explain why nuclear fusion in stars does not happen at low temperatures and pressures.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any two from: allow protons,\nparticles, atoms, ions\nfor nuclei\nMP1. nuclei are (all) positive AND repel each other; allow nuclei have same\ncharge so repel\nMP2. low temperature means low speed/KE; allow RA\nMP3. low pressure means that nuclei aren’t close allow RA\nenough together (to fuse); allow idea that low\npressure decreases\nnumber of collisions\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-1-b-ii-MP1",
@@ -121,7 +139,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any two from: allow protons,\nparticles, atoms, ions\nfor nuclei\nMP1. nuclei are (all) positive AND repel each other; allow nuclei have same\ncharge so repel\nMP2. low temperature means low speed/KE; allow RA\nMP3. low pressure means that nuclei aren’t close allow RA\nenough together (to fuse); allow idea that low\npressure decreases\nnumber of collisions\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -140,7 +167,7 @@
      "problem_md": "The density of the atmosphere on the surface of Venus is 65 kg/m³. Estimate the depth of the atmosphere on Venus. Use the formula pressure difference = depth × density × gravitational field strength [for Venus, gravitational field strength = 8.9 N/kg] depth = m",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution OR rearrangement into given formula;\ncorrect evaluation;\ncondone 14 307.69… (m) for\n1 mark for using g=10 N/kg\ne.g.\n$9 300 000 = h \\times 65 \\times 8.9$\nOR\n$h = P/\\rho \\times g$\n(h = 9 300 000 / 65 × 8.9 =) 16 000 (m) allow 16 100, 16 076… (m)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-2-a-i-MP1",
@@ -159,7 +186,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution OR rearrangement into given formula;\ncorrect evaluation;\ncondone 14 307.69… (m) for\n1 mark for using g=10 N/kg\ne.g.\n$9 300 000 = h \\times 65 \\times 8.9$\nOR\n$h = P/\\rho \\times g$\n(h = 9 300 000 / 65 × 8.9 =) 16 000 (m) allow 16 100, 16 076… (m)",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(a)(ii)",
@@ -168,7 +204,7 @@
      "problem_md": "State an assumption you have made to complete the calculation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any one from: ignore pressure is constant\n• density is constant;\n• g is constant; condone gravity is constant\n• temperature is constant;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-2-a-ii-MP1",
@@ -187,7 +223,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any one from: ignore pressure is constant\n• density is constant;\n• g is constant; condone gravity is constant\n• temperature is constant;",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)(i)",
@@ -196,7 +241,7 @@
      "problem_md": "The temperature on the surface of Venus can change. Calculate the atmospheric pressure on the surface of Venus when the temperature is 482 °C. pressure = million Pa",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "conversion of either temperature into kelvin; mark independently\ni.e. 726 or 755 seen\nsubstitution into given formula; allow ECF from incorrect or\nno unit conversion\nrearrangement of given formula;\nevaluation;\n9.9, 9.90, 9.89… (million Pa)\nscores 3 marks\ne.g.\n453 oC is 726 K and 482 oC is 755 K\n9.3 ÷ 726 = P₂ ÷ 755\nP₂ = 755 × 9.3 ÷ 726\nP₂ = 9.7 (million Pa) allow 9.67… (million Pa)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-2-b-i-MP1",
@@ -215,7 +260,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "conversion of either temperature into kelvin; mark independently\ni.e. 726 or 755 seen\nsubstitution into given formula; allow ECF from incorrect or\nno unit conversion\nrearrangement of given formula;\nevaluation;\n9.9, 9.90, 9.89… (million Pa)\nscores 3 marks\ne.g.\n453 oC is 726 K and 482 oC is 755 K\n9.3 ÷ 726 = P₂ ÷ 755\nP₂ = 755 × 9.3 ÷ 726\nP₂ = 9.7 (million Pa) allow 9.67… (million Pa)",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)(ii)",
@@ -224,7 +278,7 @@
      "problem_md": "State the assumptions you have made to complete this calculation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any two from:\nnumber of particles is constant (in a given volume); allow constant mass (of gas)\nreference to constant volume;\ndensity is constant;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-2-b-ii-MP1",
@@ -243,7 +297,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any two from:\nnumber of particles is constant (in a given volume); allow constant mass (of gas)\nreference to constant volume;\ndensity is constant;",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(c)",
@@ -252,7 +315,7 @@
      "problem_md": "On the surface of Venus, a gas molecule has a mean kinetic energy of 6.1 × 10⁻²¹ J. Calculate the mean speed of the gas molecule. [mass of molecule = 7.3 × 10⁻²⁶ kg] speed = m/s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "statement of correct formula; correct formula can be\nassumed by evidence of\ncorrect substitution\nrearrangement to give v2 or v as the subject;\nevaluation;\nanswer of 167 123 scores 2\nmarks (not taking square\nroot)\ne.g.\nKE = ½ × m × v²\nv² = (2 × 6.1 × 10⁻²¹) ÷ 7.3 × 10⁻²⁶\nv (= √167 123) = 410 (m/s) allow 409, 408.8… (m/s)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-2-c-MP1",
@@ -271,7 +334,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "statement of correct formula; correct formula can be\nassumed by evidence of\ncorrect substitution\nrearrangement to give v2 or v as the subject;\nevaluation;\nanswer of 167 123 scores 2\nmarks (not taking square\nroot)\ne.g.\nKE = ½ × m × v²\nv² = (2 × 6.1 × 10⁻²¹) ÷ 7.3 × 10⁻²⁶\nv (= √167 123) = 410 (m/s) allow 409, 408.8… (m/s)",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -318,7 +390,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "A (comet);\nB is incorrect because galaxies do not orbit the Sun\nC is incorrect because the Sun has no binary\npartner star\nD is incorrect because the universe does not orbit\nthe Sun",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-3-a-i-MP1",
@@ -337,7 +409,16 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "A (comet);\nB is incorrect because galaxies do not orbit the Sun\nC is incorrect because the Sun has no binary\npartner star\nD is incorrect because the universe does not orbit\nthe Sun",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(a)(ii)",
@@ -346,7 +427,7 @@
      "problem_md": "On the diagram, draw an arrow from object X to show the direction of the force responsible for keeping object X in orbit.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "straight arrow drawn pointing towards S such that judge straight by eye\nits line of action passes through both X and S; arrow does not need to\nstart at X or finish at\nthe Sun",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-3-a-ii-MP1",
@@ -379,7 +460,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "straight arrow drawn pointing towards S such that judge straight by eye\nits line of action passes through both X and S; arrow does not need to\nstart at X or finish at\nthe Sun",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)",
@@ -388,7 +478,7 @@
      "problem_md": "The Moon orbits the Earth in 28 days. The radius of the Moon’s orbit is 390 000 km. Calculate the orbital speed of the Moon. Give your answer in km/s. orbital speed = km/s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "conversion of time into seconds; mark independently\ni.e. 28 × 24 × 60 × 60 or\n2 419 200 seen\nsubstitution into given formula; allow ECF from\nincorrect / no unit\nconversion\nevaluation;\n87 515… (km/s) scores 2\ne.g.\ntime = 28 × 24 × 60 × 60 = 2 419 200 (s)\norbital speed = 2 × π × 390 000 ÷ 2 419 200\n(orbital speed =) 1.0 (km/s) allow 1, 1.01… (km/s)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-3-b-MP1",
@@ -407,7 +497,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "conversion of time into seconds; mark independently\ni.e. 28 × 24 × 60 × 60 or\n2 419 200 seen\nsubstitution into given formula; allow ECF from\nincorrect / no unit\nconversion\nevaluation;\n87 515… (km/s) scores 2\ne.g.\ntime = 28 × 24 × 60 × 60 = 2 419 200 (s)\norbital speed = 2 × π × 390 000 ÷ 2 419 200\n(orbital speed =) 1.0 (km/s) allow 1, 1.01… (km/s)",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(c)",
@@ -416,7 +515,7 @@
      "problem_md": "Suggest why the gravitational field strength on the Moon is different from the gravitational field strength on the Earth.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "different mass/density/diameter/radius; condone size for radius\ncondone ‘moon is\nsmaller’ / RA\nignore if incorrect\ncomparison given e.g.\n‘Earth has less mass\nthan the Moon’\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-3-c-MP1",
@@ -435,7 +534,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "different mass/density/diameter/radius; condone size for radius\ncondone ‘moon is\nsmaller’ / RA\nignore if incorrect\ncomparison given e.g.\n‘Earth has less mass\nthan the Moon’\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -458,7 +566,7 @@
      "problem_md": "Describe a method that a student could use for their investigation. Refer to safety in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ignore\n• repeats\n• calculation of mean\n• control variables\n• Hooke’s law\nMP1. measure the extension / length (of the wire); allow ‘calculate how\nmuch it has increased\n(in length) for every\nadded load’\n‘how much the marker\nmoves for each load\nadded’\nMP2. detail for how extension is determined; e.g. calculate\ndifference between\noriginal length and new\nlength\nMP3. increase applied force / load / mass added;\nMP4. description of how to protect eyes/feet/skin; ignore ‘be careful’,\n‘protective clothing’,\nprotection aimed to\nprevent damage to floor\nor load\nPLUS\nany one from:\nMP5. description of method to reduce parallax error; allow view ruler\nperpendicularly / bird’s\neye view etc.\nignore eye level\nMP6. idea of placing masses on gently instead of\ndropping;\nMP7. measurement of mass with a balance OR ignore ‘weigh each\nmeasurement of force with newton-meter; load’\nMP8. description of a (potentially) more accurate way\nof measuring extension i.e. (vernier) calipers;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-4-a-MP1",
@@ -477,7 +585,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "ignore\n• repeats\n• calculation of mean\n• control variables\n• Hooke’s law\nMP1. measure the extension / length (of the wire); allow ‘calculate how\nmuch it has increased\n(in length) for every\nadded load’\n‘how much the marker\nmoves for each load\nadded’\nMP2. detail for how extension is determined; e.g. calculate\ndifference between\noriginal length and new\nlength\nMP3. increase applied force / load / mass added;\nMP4. description of how to protect eyes/feet/skin; ignore ‘be careful’,\n‘protective clothing’,\nprotection aimed to\nprevent damage to floor\nor load\nPLUS\nany one from:\nMP5. description of method to reduce parallax error; allow view ruler\nperpendicularly / bird’s\neye view etc.\nignore eye level\nMP6. idea of placing masses on gently instead of\ndropping;\nMP7. measurement of mass with a balance OR ignore ‘weigh each\nmeasurement of force with newton-meter; load’\nMP8. description of a (potentially) more accurate way\nof measuring extension i.e. (vernier) calipers;",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)",
@@ -486,7 +603,7 @@
      "problem_md": "Add one tick (ü) to each row of the table to show the independent, dependent and control variables in this investigation. Name of variable Independent Dependent Control extension material of wire temperature applied force",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "‘independent’ column has a tick in last row only; reject if ticks given in\nany other rows\n‘dependent’ column has a tick in first row only; reject if ticks given in\nany other rows\n‘control’ column has ticks in the middle two rows reject if ticks given in\nonly; any other rows\ne.g.\n✓\n✓\n✓\n✓",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-4-b-MP1",
@@ -519,7 +636,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "‘independent’ column has a tick in last row only; reject if ticks given in\nany other rows\n‘dependent’ column has a tick in first row only; reject if ticks given in\nany other rows\n‘control’ column has ticks in the middle two rows reject if ticks given in\nonly; any other rows\ne.g.\n✓\n✓\n✓\n✓",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(c)(i)",
@@ -528,7 +654,7 @@
      "problem_md": "Describe the relationship shown by the graph.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "allow ‘elastic limit’,\n‘limit of\nproportionality’ for X\nas force increases extension increases; allow linear\n(relationship) before X\n(directly) proportional / obeys Hooke’s law before X; also scores MP1\n(non-linear with) increasing gradient after X / eq; allow ‘gets steeper’ for\nincreasing gradient",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-4-c-i-MP1",
@@ -561,7 +687,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "allow ‘elastic limit’,\n‘limit of\nproportionality’ for X\nas force increases extension increases; allow linear\n(relationship) before X\n(directly) proportional / obeys Hooke’s law before X; also scores MP1\n(non-linear with) increasing gradient after X / eq; allow ‘gets steeper’ for\nincreasing gradient",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(c)(ii)",
@@ -570,7 +705,7 @@
      "problem_md": "Point X on the graph is called the elastic limit. Explain what will happen to the wire if the applied force is removed before the extension of the wire reaches point X.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that elastic limit not reached; allow idea that wire\nstill behaves elastically\n(so) wire will return to its original length; ignore size/shape/form\nfor length\nQuestion number Answer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-4-c-ii-MP1",
@@ -603,7 +738,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that elastic limit not reached; allow idea that wire\nstill behaves elastically\n(so) wire will return to its original length; ignore size/shape/form\nfor length\nQuestion number Answer Notes Marks",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -626,7 +770,7 @@
      "problem_md": "Suggest why the street lamps are connected in parallel.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that street lamps work independently of allow lamps still work if\neach other however expressed; one lamp breaks etc.\nallow idea that all\nlamps get the same\n(high) voltage",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-5-a-MP1",
@@ -645,7 +789,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that street lamps work independently of allow lamps still work if\neach other however expressed; one lamp breaks etc.\nallow idea that all\nlamps get the same\n(high) voltage",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(b)",
@@ -654,7 +807,7 @@
      "problem_md": "Diagram 1 shows one street lamp, a person and a puddle of water. The puddle of water reflects light from the street lamp into the person’s eyes. puddle of water Diagram 1 On diagram 1, draw a ray of light from the street lamp that is reflected by the puddle to the person’s eyes.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "straight ray lines drawn between any point on allow dashed line\nthe street lamp to any point on the person’s judge straight by eye\nhead via the puddle;\nany indication that the direction of the ray is\nfrom the lamp to the eye e.g. arrow;\nangle of incidence = angle of reflection; judge by eye\nallow if angles marked\nas equal on diagram",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-5-b-MP1",
@@ -685,7 +838,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "straight ray lines drawn between any point on allow dashed line\nthe street lamp to any point on the person’s judge straight by eye\nhead via the puddle;\nany indication that the direction of the ray is\nfrom the lamp to the eye e.g. arrow;\nangle of incidence = angle of reflection; judge by eye\nallow if angles marked\nas equal on diagram",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(c)(i)",
@@ -694,7 +856,7 @@
      "problem_md": "Using diagram 2, determine the angle of refraction, r. r = degrees",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any angle in the range 22-24 (degrees);",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-5-c-i-MP1",
@@ -725,7 +887,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any angle in the range 22-24 (degrees);",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(c)(ii)",
@@ -734,7 +905,7 @@
      "problem_md": "At the point where the ray of light enters the glass in the window, the angle of incidence is 54.0°. Calculate the refractive index of the glass in the window. Give your answer to three significant figures. refractive index =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "statement of correct formula; accept correct\nsubstitution into given\nformula\nsubstitution; allow ECF from (i)\nevaluation;\nfinal answer rounded to 3s.f.; mark independently\ne.g.\nn = sin(i) ÷ sin(r)\nn = sin(54.0) ÷ sin(23.0)\nn = 2.0705… allow 1.9890 - 2.1596\nn = 2.07 allow 1.99 – 2.16",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-5-c-ii-MP1",
@@ -753,7 +924,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "statement of correct formula; accept correct\nsubstitution into given\nformula\nsubstitution; allow ECF from (i)\nevaluation;\nfinal answer rounded to 3s.f.; mark independently\ne.g.\nn = sin(i) ÷ sin(r)\nn = sin(54.0) ÷ sin(23.0)\nn = 2.0705… allow 1.9890 - 2.1596\nn = 2.07 allow 1.99 – 2.16",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(c)(iii)",
@@ -762,7 +942,7 @@
      "problem_md": "On diagram 2, draw a straight line to show the path of the ray of light after it leaves the glass.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "light leaves block; ignore reflected ray\nlight bends correctly away from the normal (by ray does not need to be\neye); parallel to original ray",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-5-c-iii-MP1",
@@ -795,7 +975,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "light leaves block; ignore reflected ray\nlight bends correctly away from the normal (by ray does not need to be\neye); parallel to original ray",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(d)",
@@ -804,7 +993,7 @@
      "problem_md": "Another ray of light enters the glass in the window as shown in diagram 3. P Diagram 3 Explain what happens to this ray of light at point P.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any two from:\nlight has undergone total internal\nreflection/TIR;\nangle of incidence is greater than critical angle;\nglass is more (optically) dense than air / glass\nhas a refractive index greater than {air / 1} /\nspeed of light in glass lower than in air;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-5-d-MP1",
@@ -835,7 +1024,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any two from:\nlight has undergone total internal\nreflection/TIR;\nangle of incidence is greater than critical angle;\nglass is more (optically) dense than air / glass\nhas a refractive index greater than {air / 1} /\nspeed of light in glass lower than in air;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -879,7 +1077,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B (infrared);\nA is incorrect because gamma rays would penetrate\nall the way through the food\nC is incorrect because UV does not cook food\nD is incorrect because radio waves do not cook food",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-6-a-MP1",
@@ -898,7 +1096,16 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "B (infrared);\nA is incorrect because gamma rays would penetrate\nall the way through the food\nC is incorrect because UV does not cook food\nD is incorrect because radio waves do not cook food",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)(i)",
@@ -907,7 +1114,7 @@
      "problem_md": "Give a property that all electromagnetic waves have in common.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any one from:\n• same speed (in a vacuum) / travel at the speed\nof light;\n• can travel through a vacuum;\n• (all) transverse waves;\n• (all) undergo reflection/refraction/transfer\nenergy;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-6-b-i-MP1",
@@ -926,7 +1133,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any one from:\n• same speed (in a vacuum) / travel at the speed\nof light;\n• can travel through a vacuum;\n• (all) transverse waves;\n• (all) undergo reflection/refraction/transfer\nenergy;",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)(ii)",
@@ -935,7 +1151,7 @@
      "problem_md": "The microwave oven uses microwave radiation with a wavelength of 12 cm. Calculate the frequency of this microwave radiation. [speed of microwaves = 3.0 × 10⁸ m/s] frequency = Hz",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "conversion of wavelength to 0.12 m;\nsubstitution OR rearrangement; allow ECF from\nincorrect / no unit\nconversion\nevaluation;\n2.5 × 10⁷ (Hz)\nscores 2 marks\ne.g.\n12 cm = 0.12 m\n3.0 × 10⁸ = frequency × 0.12 OR f = v ÷ λ\nfrequency (= 3.0 × 10⁸ ÷ 0.12) = 2.5 × 10⁹ (Hz)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-6-b-ii-MP1",
@@ -954,7 +1170,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "conversion of wavelength to 0.12 m;\nsubstitution OR rearrangement; allow ECF from\nincorrect / no unit\nconversion\nevaluation;\n2.5 × 10⁷ (Hz)\nscores 2 marks\ne.g.\n12 cm = 0.12 m\n3.0 × 10⁸ = frequency × 0.12 OR f = v ÷ λ\nfrequency (= 3.0 × 10⁸ ÷ 0.12) = 2.5 × 10⁹ (Hz)",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(c)",
@@ -963,7 +1188,7 @@
      "problem_md": "The electromagnetic radiation in the hot electric oven heats the surface of the food. Explain how the inside of the food increases in temperature. Refer to a method of heat transfer in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "reference to conduction; allow description of\nconduction e.g.\nparticles passing on\nvibrations\nidea that inside (of food) gains energy; allow energy is\ntransferred through\nfood\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-6-c-MP1",
@@ -982,7 +1207,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "reference to conduction; allow description of\nconduction e.g.\nparticles passing on\nvibrations\nidea that inside (of food) gains energy; allow energy is\ntransferred through\nfood\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1001,7 +1235,7 @@
      "problem_md": "This nuclear equation shows how the isotope thorium‑232 is transformed into thorium‑233. X Y n + 232 Th → 233 Th This nuclear equation shows how thorium‑233 decays into uranium‑233. 233 Th → 2Z0 β + 233 U Determine the values of X, Y and Z. X = Y = Z =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "$X = 1$;\n$Y = 0$;\nZ = −1;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-7-a-MP1",
@@ -1020,7 +1254,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "$X = 1$;\n$Y = 0$;\nZ = −1;",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(b)",
@@ -1029,7 +1272,7 @@
      "problem_md": "A uranium‑233 nucleus can absorb a neutron and become part of a chain reaction. Describe how a chain reaction occurs.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "uranium splits / uranium undergoes fission; allow nucleus for\nuranium\ncondone uranium breaks\nup\nignore atoms\nneutron(s) released;\n(these) neutron(s) go on to cause further fissions /\neq;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-7-b-MP1",
@@ -1048,7 +1291,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "uranium splits / uranium undergoes fission; allow nucleus for\nuranium\ncondone uranium breaks\nup\nignore atoms\nneutron(s) released;\n(these) neutron(s) go on to cause further fissions /\neq;",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(c)(i)",
@@ -1057,7 +1309,7 @@
      "problem_md": "Describe what is meant by the term half‑life.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(average) time; condone “how long it\ntakes”\nreject “half the time”\nfor {(radio)activity / count rate / number of nuclei allow half the\n/ number of atoms / mass of isotope} to halve; nuclei/atoms to decay\nignore unqualified\nreference to mass halving\nignore substance halving",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-7-c-i-MP1",
@@ -1076,7 +1328,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(average) time; condone “how long it\ntakes”\nreject “half the time”\nfor {(radio)activity / count rate / number of nuclei allow half the\n/ number of atoms / mass of isotope} to halve; nuclei/atoms to decay\nignore unqualified\nreference to mass halving\nignore substance halving",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(c)(ii)",
@@ -1085,7 +1346,7 @@
      "problem_md": "A sample of iodine‑129 has an activity of 72 MBq. Calculate the time it will take for the activity of this sample to decay to 6.25% of its original activity. time = million years",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "calculation of 6.25% of 72 = 4.5 (MBq);\nevidence of a total of 4 half-lives; also scores MP1\ncandidate’s number of half-lives multiplied by allow ECF from incorrect\nhalf-life; number of half-lives used\nfor this mark only\ncorrect final answer; no ECF for this mark\ne.g.\n6.25% of 72 is 4.5 (MBq)\n72 → 36 → 18 → 9 → 4.5 (gives 4 half-lives)\ntime = 4 × 15.7\n(time =) 63 (million years) allow 62.8 (million years)\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-7-c-ii-MP1",
@@ -1104,7 +1365,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "calculation of 6.25% of 72 = 4.5 (MBq);\nevidence of a total of 4 half-lives; also scores MP1\ncandidate’s number of half-lives multiplied by allow ECF from incorrect\nhalf-life; number of half-lives used\nfor this mark only\ncorrect final answer; no ECF for this mark\ne.g.\n6.25% of 72 is 4.5 (MBq)\n72 → 36 → 18 → 9 → 4.5 (gives 4 half-lives)\ntime = 4 × 15.7\n(time =) 63 (million years) allow 62.8 (million years)\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -1127,7 +1397,7 @@
      "problem_md": "State how direct current (d.c.) differs from alternating current (a.c.).",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that d.c. is in one direction AND a.c. changes allow both/different\ndirection (continuously) however expressed; directions for a.c.\ncondone d.c. goes one way\nand a.c. goes both ways",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-8-a-i-MP1",
@@ -1146,7 +1416,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that d.c. is in one direction AND a.c. changes allow both/different\ndirection (continuously) however expressed; directions for a.c.\ncondone d.c. goes one way\nand a.c. goes both ways",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(a)(ii)",
@@ -1155,7 +1434,7 @@
      "problem_md": "Explain how the loudspeaker produces sound using the a.c. power supply.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any three from:\nidea that current/coil/wire has a magnetic field; allow current/coil/wire\nbecomes an electromagnet\nidea that interaction between magnetic fields allow overlaps for\nproduces a force (on the coil); interaction\nignore cutting for\ninteraction\nallow interaction between\ncurrent and magnetic field\nproduces a force\ndirection of the force changes (due to a.c.);\n(so the) cone/air vibrates; allow coil/tube vibrates",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-8-a-ii-MP1",
@@ -1174,7 +1453,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any three from:\nidea that current/coil/wire has a magnetic field; allow current/coil/wire\nbecomes an electromagnet\nidea that interaction between magnetic fields allow overlaps for\nproduces a force (on the coil); interaction\nignore cutting for\ninteraction\nallow interaction between\ncurrent and magnetic field\nproduces a force\ndirection of the force changes (due to a.c.);\n(so the) cone/air vibrates; allow coil/tube vibrates",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(b)",
@@ -1183,7 +1471,7 @@
      "problem_md": "The loudspeaker is disconnected from the power supply. The wires from the loudspeaker are then connected to a very sensitive ammeter. When a sound is directed towards the paper cone, the loudspeaker behaves as a microphone. Explain why there is a reading on the ammeter when a sound is directed towards the paper cone.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "cone {vibrates / oscillates}; allow coil/tube for cone\ncoil/wire cuts (magnetic) field (lines); ignore interacts with field\ninducing a voltage; allow alternatives to\ninducing e.g. causing,\nproducing etc.\n(which in turn) induces an (alternating) current; allow alternatives to\ninducing e.g. causing,\nproducing etc.\nignore causes a reading on\nammeter\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-8-b-MP1",
@@ -1202,7 +1490,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "cone {vibrates / oscillates}; allow coil/tube for cone\ncoil/wire cuts (magnetic) field (lines); ignore interacts with field\ninducing a voltage; allow alternatives to\ninducing e.g. causing,\nproducing etc.\n(which in turn) induces an (alternating) current; allow alternatives to\ninducing e.g. causing,\nproducing etc.\nignore causes a reading on\nammeter\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1221,7 +1518,7 @@
      "problem_md": "Using the data from table 1, show that the final speed of the ball is about 2 m/s.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into given formula; condone reverse calculation for full\nmarks e.g. using v = 2 (m/s) to\ncalculate distance or time to more\nthan 2s.f.\ncorrect evaluation to more than 1s.f.;\ne.g.\nfinal speed = 0.048 ÷ 0.028\nfinal speed = 1.714… (m/s)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-9-a-i-MP1",
@@ -1254,7 +1551,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into given formula; condone reverse calculation for full\nmarks e.g. using v = 2 (m/s) to\ncalculate distance or time to more\nthan 2s.f.\ncorrect evaluation to more than 1s.f.;\ne.g.\nfinal speed = 0.048 ÷ 0.028\nfinal speed = 1.714… (m/s)",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(a)(ii)",
@@ -1263,7 +1569,7 @@
      "problem_md": "The ball rolls along the ramp for a distance of 0.63 m. Calculate the acceleration of the ball. acceleration = m/s²",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into given formula; ECF for use of v from (i)\nrearrangement;\nevaluation; ignore any minus sign included in\nuse of 2 (m/s) for v\ngives a = 3.2 (m/s²) for full marks\ne.g.\n$1.714^{2} = 0^{2} + 2 \\times a \\times 0.63$\n$a = 2.94 \\div 1.26$\n(a =) 2.3 (m/s²) allow 2.33… (m/s²)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-9-a-ii-MP1",
@@ -1282,7 +1588,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into given formula; ECF for use of v from (i)\nrearrangement;\nevaluation; ignore any minus sign included in\nuse of 2 (m/s) for v\ngives a = 3.2 (m/s²) for full marks\ne.g.\n$1.714^{2} = 0^{2} + 2 \\times a \\times 0.63$\n$a = 2.94 \\div 1.26$\n(a =) 2.3 (m/s²) allow 2.33… (m/s²)",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(b)(i)",
@@ -1291,7 +1606,7 @@
      "problem_md": "Plot the data on the grid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "suitable linear scales constructed such that data accept distance on x-axis or y-axis\ntakes up over half of the grid in both directions;\naxes labelled and unit included in distance axis; ignore unit on speed-squared axis\nall points plotted correctly to within ½ small must include point at origin\nsquare;\ne.g.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-9-b-i-MP1",
@@ -1323,7 +1638,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "suitable linear scales constructed such that data accept distance on x-axis or y-axis\ntakes up over half of the grid in both directions;\naxes labelled and unit included in distance axis; ignore unit on speed-squared axis\nall points plotted correctly to within ½ small must include point at origin\nsquare;\ne.g.",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(b)(ii)",
@@ -1332,7 +1656,7 @@
      "problem_md": "Draw a line of best fit.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "best fit straight line added; ECF plotting\npoints should be evenly\ndistributed about the line",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-9-b-ii-MP1",
@@ -1351,7 +1675,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "best fit straight line added; ECF plotting\npoints should be evenly\ndistributed about the line",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(b)(iii)",
@@ -1360,7 +1693,7 @@
      "problem_md": "Determine the gradient of the line of best fit. gradient =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "gradient of best fit line from (ii) evaluated as a allow ECF from line drawn in (ii)\ndecimal; allow 4.3 – 4.5 for graph with\ndistance on x-axis\nallow 0.22 – 0.23 for graph with\nfinal speed² on x-axis",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-9-b-iii-MP1",
@@ -1379,7 +1712,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "gradient of best fit line from (ii) evaluated as a allow ECF from line drawn in (ii)\ndecimal; allow 4.3 – 4.5 for graph with\ndistance on x-axis\nallow 0.22 – 0.23 for graph with\nfinal speed² on x-axis",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "9(b)(iv)",
@@ -1388,7 +1730,7 @@
      "problem_md": "The student uses the gradient of this graph to find the acceleration due to gravity and obtains a value of 7.6 m/s². The accepted value of the acceleration due to gravity is 9.8 m/s². Explain one change the student could make to improve the accuracy of their investigation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "EITHER: ignore reference to repeating\nand/or averaging\nmethod of reducing friction/air resistance; allow use a smoother ramp/ball\nstatement that friction/air resistance should be\nreduced;\nOR\nmethod of releasing ball from rest; allow idea that ball is not pushed\nstatement that ball should be released from rest;\nOR\nmethod to ensure ball rolls in a straight line; allow idea of using guide rails along\nsides of ramp\nstatement that ball should roll in a straight line;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-9-b-iv-MP1",
@@ -1421,7 +1763,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "EITHER: ignore reference to repeating\nand/or averaging\nmethod of reducing friction/air resistance; allow use a smoother ramp/ball\nstatement that friction/air resistance should be\nreduced;\nOR\nmethod of releasing ball from rest; allow idea that ball is not pushed\nstatement that ball should be released from rest;\nOR\nmethod to ensure ball rolls in a straight line; allow idea of using guide rails along\nsides of ramp\nstatement that ball should roll in a straight line;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -1447,7 +1798,7 @@
      "problem_md": "Component X changes the current in the circuit if there is a change in the brightness of light. Give the name of component X.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "light dependent resistor; allow LDR\nignore light dependent resistance",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-10-a-i-MP1",
@@ -1466,7 +1817,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "light dependent resistor; allow LDR\nignore light dependent resistance",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(a)(ii)",
@@ -1475,7 +1835,7 @@
      "problem_md": "On the diagram, draw a voltmeter to measure the voltage of the fixed resistor.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "correct symbol for voltmeter;\ndrawn in parallel with fixed resistor;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-10-a-ii-MP1",
@@ -1508,7 +1868,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "correct symbol for voltmeter;\ndrawn in parallel with fixed resistor;",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(b)(i)",
@@ -1517,7 +1886,7 @@
      "problem_md": "The resistance of component X is 220 ohms. The battery has a voltage of 6.2 V. The ammeter reading is 15 mA. Calculate the resistance of the fixed resistor. resistance = ohms",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "conversion of current from mA to A;\ncalculation of circuit resistance (413 ohms); allow ECF for this mark from\nincorrect / no conversion of mA to A\nidea that resistors in series add up; allow ECF for this mark from\nincorrect / no conversion of mA to A\ncorrect evaluation of resistance (by\nsubtracting resistance of X);\nanswer of 413.3… (Ω) scores 2 marks\nanswer of 4.13… (Ω) to any other\nPOT scores 1 mark\ne.g.\n15 mA = 0.015 A\ncircuit resistance (= 6.2 ÷ 0.015) = 413 (Ω)\n$413 = R + 220$\nR (413 – 220) = 190 (Ω) allow 193, 193.3…(Ω)\nOR\nconversion of current from mA to A;\ncalculation of voltage across X(by use of allow ECF for this mark from\nV=IR); incorrect / no conversion of mA to A\nsubtraction of voltage across X from supply allow ECF for this mark from\n(to give voltage across resistor); incorrect / no conversion of mA to A\ncorrect evaluation of resistance (by division\nof voltage across resistor by current);\ne.g.\n15 mA = 0.015 A\nvoltage across LDR (= 0.015 × 220) = 3.3 (V)\nvoltage across R (= 6.2 − 3.3) = 2.9 (V)\nresistance of R (= 2.9 ÷ 0.015) = 190 (Ω) allow 193, 193.3…(Ω)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-10-b-i-MP1",
@@ -1536,7 +1905,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "conversion of current from mA to A;\ncalculation of circuit resistance (413 ohms); allow ECF for this mark from\nincorrect / no conversion of mA to A\nidea that resistors in series add up; allow ECF for this mark from\nincorrect / no conversion of mA to A\ncorrect evaluation of resistance (by\nsubtracting resistance of X);\nanswer of 413.3… (Ω) scores 2 marks\nanswer of 4.13… (Ω) to any other\nPOT scores 1 mark\ne.g.\n15 mA = 0.015 A\ncircuit resistance (= 6.2 ÷ 0.015) = 413 (Ω)\n$413 = R + 220$\nR (413 – 220) = 190 (Ω) allow 193, 193.3…(Ω)\nOR\nconversion of current from mA to A;\ncalculation of voltage across X(by use of allow ECF for this mark from\nV=IR); incorrect / no conversion of mA to A\nsubtraction of voltage across X from supply allow ECF for this mark from\n(to give voltage across resistor); incorrect / no conversion of mA to A\ncorrect evaluation of resistance (by division\nof voltage across resistor by current);\ne.g.\n15 mA = 0.015 A\nvoltage across LDR (= 0.015 × 220) = 3.3 (V)\nvoltage across R (= 6.2 − 3.3) = 2.9 (V)\nresistance of R (= 2.9 ÷ 0.015) = 190 (Ω) allow 193, 193.3…(Ω)",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(b)(ii)",
@@ -1545,7 +1923,7 @@
      "problem_md": "Explain how an extra resistor could be used to double the current measured by the ammeter. You should draw a circuit diagram to support your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "a resistor/path in parallel (will increase allow if seen in circuit diagram or\ncurrent); described\nignore if drawn in parallel with\nammeter\nextra resistor placed in parallel with both X allow if seen in circuit diagram or\nand fixed resistor; described\nextra resistor/path has the same resistance as\nthe original circuit resistance;\nresistance of circuit is given by 6.2 ÷ 15 (mA);\nvalue of extra resistance is 413 (Ω); also scores MP3 and MP4\nallow ECF from incorrect total\nresistance if seen in (i)\nallow for full marks a\n14 Ω resistor drawn/described in\nparallel with component X only\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-10-b-ii-MP1",
@@ -1578,7 +1956,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "a resistor/path in parallel (will increase allow if seen in circuit diagram or\ncurrent); described\nignore if drawn in parallel with\nammeter\nextra resistor placed in parallel with both X allow if seen in circuit diagram or\nand fixed resistor; described\nextra resistor/path has the same resistance as\nthe original circuit resistance;\nresistance of circuit is given by 6.2 ÷ 15 (mA);\nvalue of extra resistance is 413 (Ω); also scores MP3 and MP4\nallow ECF from incorrect total\nresistance if seen in (i)\nallow for full marks a\n14 Ω resistor drawn/described in\nparallel with component X only\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1618,7 +2005,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "C (52 000 J);\nA is incorrect as it is not equal to the KE of the\nvehicle\nB is incorrect as it is not equal to the KE of the\nvehicle\nD is incorrect as it is not equal to the KE of the\nvehicle",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-11-a-i-MP1",
@@ -1637,7 +2024,16 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "C (52 000 J);\nA is incorrect as it is not equal to the KE of the\nvehicle\nB is incorrect as it is not equal to the KE of the\nvehicle\nD is incorrect as it is not equal to the KE of the\nvehicle",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(a)(ii)",
@@ -1646,7 +2042,7 @@
      "problem_md": "After the brakes are applied, the braking distance is 36 m. Calculate the braking force applied to the vehicle. braking force = N",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution OR rearrangement; allow ECF from (i)\nevaluation;\ne.g.\n52 000 = force × 36 OR\nforce = work done ÷ distance\n(force = 52 000 ÷ 36 =) 1400 (N) allow 1440, 1444,\n1444.4… (N)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-11-a-ii-MP1",
@@ -1665,7 +2061,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution OR rearrangement; allow ECF from (i)\nevaluation;\ne.g.\n52 000 = force × 36 OR\nforce = work done ÷ distance\n(force = 52 000 ÷ 36 =) 1400 (N) allow 1440, 1444,\n1444.4… (N)",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(b)",
@@ -1674,7 +2079,7 @@
      "problem_md": "The graph shows how the speed of the vehicle changes with time when the braking distance is 36 m. 20.0 16.0 12.0 Speed in m/s 8.0 4.0 0.0 0 4 8 12 16 20 Time in seconds On another journey, the vehicle is travelling at twice the initial speed and decelerates with the same braking force. Using information from the graph, explain how the new braking distance compares to the original braking distance.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "MP1. braking distance will increase; condone incorrect\nquoted value as long as\nit is greater than 36 m\nMP2. braking distance will increase by a also scores MP1\nfactor of 4 / will be 144 m;\nmethods using KE and\nwork done can still\nscore MP1 and MP2\nwith any two from:\nMP3. braking distance is area of graph;\nMP4. double speed means triangle is twice as allow if seen on graph\nhigh;\nMP5. gradient of line or deceleration is the same; allow if seen on graph\nMP6. time (taken to stop) will be twice as long / allow if seen on graph\n16 seconds;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2026-06-11-b-MP1",
@@ -1705,7 +2110,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "MP1. braking distance will increase; condone incorrect\nquoted value as long as\nit is greater than 36 m\nMP2. braking distance will increase by a also scores MP1\nfactor of 4 / will be 144 m;\nmethods using KE and\nwork done can still\nscore MP1 and MP2\nwith any two from:\nMP3. braking distance is area of graph;\nMP4. double speed means triangle is twice as allow if seen on graph\nhigh;\nMP5. gradient of line or deceleration is the same; allow if seen on graph\nMP6. time (taken to stop) will be twice as long / allow if seen on graph\n16 seconds;",
+      "source_reference": "MS of record for 2026-06/1P (sha256 98f597c0ff2794d4… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {

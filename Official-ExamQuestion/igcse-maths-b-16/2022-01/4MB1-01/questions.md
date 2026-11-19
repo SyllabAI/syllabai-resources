@@ -1,6 +1,6 @@
 # 4MB1/01 — 2022-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-01:4MB1/01` · qp sha256 `a071699b3f49ed30…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-01:4MB1/01` · qp sha256 `a071699b3f49ed30…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Find the Lowest Common Multiple (LCM) of 180 and 198 Show your working clearly.
 Find the Lowest Common Multiple (LCM) of 180 and 198 Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 180 = 2 × 2 × 3 × 3 × 5 2 M1 A correct method to enable the LCM to be found.
 > 198 = 2 × 3 × 3 ×11 Correct factorisation of 180 and 198 allow on factor
@@ -29,7 +32,10 @@ Factorise fully 6 p 3 q 5 r − 15 pq 3
 Factorise fully 6 p 3 q 5 r − 15 pq 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 180 198 For the table they must divide both numbers by
 
@@ -45,7 +51,10 @@ Find the value of when a = − 2 and b = −3 b
 Find the value of when a = − 2 and b = −3 b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 90 99 those shaded (or other combination with a product
 > 2 10 11 optional but must be correct if seen (2 and 5 could
@@ -81,7 +90,10 @@ The diagram shows the right-angled triangle in which AB = 15 cm BC = 8 cm ∠ AC
 ![diagram — official paper figure (qp.pdf p.2)](assets/asset_4_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 2 M1 Correct expression for trigonometric ratio of ∠ABC
 > cos ∠ABC =
@@ -103,14 +115,17 @@ B = Calculate 4A − 3B ⎛ ⎞ ⎜ ⎟ ⎜ ⎟ ⎜ ⎟ ⎜⎝ ⎟⎠
 B = Calculate 4A − 3B 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 20 −16 ⎞ ⎛ 9 −6 ⎞ 2 M1 Multiplying by scalar. Allow 1 numerical or sign
 >  [ −] error. There is no need to show an intention to
 > ⎝ 8 −8 ⎠ ⎝ − 6 15 ⎠
 > subtract.
 > ⎛ 11 −10 ⎞ A1 cao
->  14 − 23 
+>  14 − 23
 
 - **(2)** ⎛ 20 −16 ⎞ ⎛ 9 −6 ⎞ 2 M1 Multiplying by scalar. Allow 1 numerical or sign
 
@@ -124,7 +139,10 @@ The nth term of a sequence is given by 3n − 5
 Write down the first two terms of this sequence , The mth term of this sequence is 103
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > − 2, 1 1 B1 cao
 
@@ -135,7 +153,10 @@ Write down the first two terms of this sequence , The mth term of this sequence 
 Find the value of m m =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3m − 5 = 103 oe M1 Forms an equation or a method to find m eg.
 > (103 − ( −2) ) + 1 allow use of alternative
@@ -155,7 +176,10 @@ A straight line L passes through the points with coordinates (4, 8) and (0, −6
 A straight line L passes through the points with coordinates (4, 8) and (0, −6) Find an equation of L Give your answer in the form y = mx + c
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 − ( −6 ) 3 M1 An expression to find m or equation involving m
 > Gradient = [ = 3.5] oe only eg. 8 = 4m – 6
@@ -188,7 +212,10 @@ OAB is a sector of a circle, centre O and radius 6.5 cm ∠ AOB = 55° Calculate
 ![diagram — official paper figure (qp.pdf p.4)](assets/asset_8_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 55 ⎡ 143π ⎤ 3 M1 Correct method to find the length of arc AB
 > × 2 × π × 6.5 ⎢ = = 6.239...⎥
@@ -209,7 +236,10 @@ Simplify (25 x 4 y 2 ) 2 25 x 3
 Simplify (25 x 4 y 2 ) 2 25 x 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 125x6 y³ 3 M1 Two terms correct as part of a product. Expect to
 > see as the numerator of a fraction but allow
@@ -239,7 +269,10 @@ In the diagram, triangles ABC and ABD are such that AD = BC and ∠ BAD = ∠ AB
 ![diagram — official paper figure (qp.pdf p.5)](assets/asset_10_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AD = BC and ∠BAD = ∠ABC are given 3 B1 Accept AD = BC and ∠ BAD = ∠ ABC stated just
 > marking on the diagram is not sufficient
@@ -268,7 +301,10 @@ solid is made by joining a hemisphere, of diameter 18 cm, to a right circular co
 ![diagram — official paper figure (qp.pdf p.6)](assets/asset_11_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 3 M1 Volume of cone or hemisphere accept value correct
 > π × 92 × 24 [ = 648π = 2036] or
@@ -293,7 +329,10 @@ Given that y = where x ≠ 0 x dy find dx dy = ……………dx
 Given that y = where x ≠ 0 x dy find dx dy = dx
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y = x + 1 + x−1 3 M1 Rewriting as a 3 term expression in a form that can
 > be differentiated. At least 2 terms correct.
@@ -329,7 +368,10 @@ Without using a calculator and showing your working clearly, express 432 − 147
 Without using a calculator and showing your working clearly, express 432 − 147 in the form n where n is an integer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 144 × 3 – 49 × 3 3 M1 Must see 432 and 147 decomposed into at least
 > 144 × 3 and 49 × 3
@@ -351,7 +393,10 @@ A and B are two similar solids. The volume of A is 500 cm³ The volume of B is 3
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 32 ⎡ 8 ⎤ ⎡ 2⎤ 3 M1 An expression to find a linear scale factor or a
 > 3 = = 0.064 ⎥⎦ ⎢⎣ = 5 ⎥⎦ or correct equation in x 3 .
@@ -397,7 +442,10 @@ The table gives information about the weights, in grams, of 40 adult mice.
 Calculate an estimate for the mean weight, in grams to 3 significant figures, of these adult mice grams One of these adult mice is selected at random.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 18 × 8 + 20 × 3 + 21.5 ×15 + 22.5 × 8 + 24 × 6 3 M1 for fx calculated for at least 4 class intervals where x
 > [ = 144 + 60 + 322.5 + 180 + 144 = 850.5] is a number in the range including the upper bound
@@ -413,7 +461,10 @@ Calculate an estimate for the mean weight, in grams to 3 significant figures, of
 Find the probability that this mouse weighs less than 22 grams.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 26 1 B1 ⎛ 13 ⎞
 > oe ⎜ and 0.65 often seen ⎟ ft their 40 if it comes
@@ -434,7 +485,10 @@ Andrew borrowed some money from Sarah. He borrowed \$21 250 on 1st January 2018 
 Show that before Andrew had repaid \$4000 to Sarah on 1st January 2019, he owed Sarah \$22 100 After Andrew had repaid \$4000 to Sarah on 1st January 2020 …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 21 250 ×1.04 oe 22 100 shown 1 B1 increasing 21 250 by 4%.
 
@@ -445,7 +499,10 @@ Show that before Andrew had repaid \$4000 to Sarah on 1st January 2019, he owed 
 calculate how much money Andrew now owed Sarah. \$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Accept 22 100 − 8000 [ = 14 100] for this mark only.
 > 22 100 − 4000 [ = 18100] 3 M1 Need to see subtraction of 4000 before an attempt at
@@ -471,7 +528,10 @@ fountain D C Scale: 1 cm represents 1 m The diagram shows a scale drawing of a g
 ![diagram — official paper figure (qp.pdf p.11)](assets/asset_17_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4
 > A line parallel to AB drawn 2cm from AB M1
@@ -501,7 +561,10 @@ The diagram shows a trapezium ABCD. ∠ ABC = ∠ BCD = 90° AB = 5 cm DC = 9 cm
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_18_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 for correct formula for area of the trapezium. Allow
 > [29.4 = ] ( 9 + 5) × BC oe 4 M1 for a correct equation in BC. Allow h or x for BC.
@@ -525,7 +588,10 @@ The sum of the interior angles of a regular polygon is 8280° Calculate the size
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 180 ( n − 2 ) = 8280 oe 4 M1 Forming a correct equation.
 > 8280 M1 dep Rearranging correctly to find n (number of
@@ -550,7 +616,10 @@ The numbers p and q are positive such that p is inversely proportional to q p = 
 The numbers p and q are positive such that p is inversely proportional to q p = 420 when q = 9 Calculate the value of q when p = 28 q =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > k 4 M1 For using inversely M2 correct equation in
 > p= k
@@ -580,7 +649,10 @@ a cm A cm² C° b cm The diagram shows a triangle of area A cm² in which a = 5.
 ![diagram — official paper figure (qp.pdf p.15)](assets/asset_21_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12.5 ≤ Area < 13.5 4 M1 One bound from each line seen e.g. 12.5 , 5.15 and
 > 8.45 seen
@@ -614,7 +686,10 @@ Express ÷⎜ − ⎟ as a single fraction in its simplest form. 6 x + 7 x − 1
 Express ÷⎜ − ⎟ as a single fraction in its simplest form. 6 x + 7 x − 10 ⎝ 5 x − 1 x + 2 ⎠ Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 − 7x 4 M1 denominator factorised, must expand to give at least
 > ( 6 x − 5)( x + 2 ) 2 term correct
@@ -647,7 +722,10 @@ Complete the probability tree diagram. First ball Second ball
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_23_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 B1 8/20 oe
 > B1 11/19 and 8/19
@@ -660,7 +738,10 @@ Complete the probability tree diagram. First ball Second ball
 Calculate the probability that the sum of the numbers on the two balls is greater than 10 Give your answer as a fraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12 8 8 12 8 7 3 M1 ft their (a) (Do not ft values M2 for
 > × " " or × " " or × " " oe
@@ -689,7 +770,10 @@ The two digit number M has tens digit p and units digit q The two digit number N
 The two digit number M has tens digit p and units digit q The two digit number N has tens digit q and units digit p Given that N − M = 9 and that p + q = 13 find the value of M Show clear algebraic working. M =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ M =]10 p + q or [ N =]10q + p stated or 5 M1 Allow M and N interchanged as long as one is
 > used 10p + q and one is 10q + p or
@@ -719,7 +803,10 @@ By writing 8x 2 − 56x + 17 in the form p (x + q) 2 + r find the exact solution
 By writing 8x 2 − 56x + 17 in the form p (x + q) 2 + r find the exact solutions of the equation 8x 2 − 56x + 17 = 0 a±b 2 Give your answer in the form where a, b and c are integers. c Show your working clearly. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8( x 2 − 7 x) + 17 [ = 0] or
 > Factorising out 8 allow one numeric or sign error.
@@ -797,7 +884,10 @@ The diagram shows a solid pyramid with a triangular base ABC, which is an equila
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_26_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > 4 3
@@ -859,7 +949,10 @@ Egan cycled 168 km at an average speed of x km/h, Rohan cycled the 168 km at an 
 Egan cycled 168 km at an average speed of x km/h, Rohan cycled the 168 km at an average speed that was 2 km/h less than Egan’s average speed. Given that it took Rohan 12 minutes longer than Egan to cycle the 168 km, calculate the value of x x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 168 7 168
 > [t =] M1 Allow [ x =]

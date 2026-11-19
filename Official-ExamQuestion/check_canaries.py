@@ -21,13 +21,29 @@ PAPER_PREFIX = "4CH1"
 _solution_stats = {"linked": 0, "mp": 0, "badsum": 0}
 
 
+def _oms(part):
+    """T-OEQ-SOLUTION-CONTRACT-1 re-anchor: the official MS content of record
+    for a part. Under the 0.3 solution contract the verbatim MS block lives in
+    official_mark_scheme.text_md (relocated byte-preserving from the 0.2
+    solution_md); solution_md itself is the SyllabAI-authored teaching
+    explanation (or absent). Canaries that pin/inspect official MS content
+    read THIS field (SOLUTION-CONTRACT.md S-L1/S-L4; LEDGER F-SC1)."""
+    return ((part.get("official_mark_scheme") or {}).get("text_md") or "")
+
+
 def _solution_check(series_name, paper_name, p):
-    """C13 per-part check (linked parts carry solution_md; mark_points sum to marks)."""
+    """C13 per-part check (re-anchored, T-OEQ-SOLUTION-CONTRACT-1: linked parts
+    carry an explicit solution_status and their official MS evidence of record;
+    mark_points sum to marks). The 0.2 presence law (non-empty solution_md)
+    retired with the verbatim doctrine — authored content is
+    authored_verified, honest absence is solution_status missing."""
     if p.get("answer_status") != "linked":
         return
     _solution_stats["linked"] += 1
-    if not p.get("solution_md"):
-        raise AssertionError(f"{series_name}/{paper_name} {p['part_number']}: linked but no solution_md")
+    if not p.get("solution_status"):
+        raise AssertionError(f"{series_name}/{paper_name} {p['part_number']}: linked but no explicit solution_status")
+    if not _oms(p).strip():
+        raise AssertionError(f"{series_name}/{paper_name} {p['part_number']}: linked but no official_mark_scheme evidence of record")
     mp = p.get("mark_points")
     if mp:
         _solution_stats["mp"] += 1
@@ -123,7 +139,7 @@ for c in cans:
             n_parts = sum(len(q["parts"]) for q in t["questions"])
             ok = ok and n_parts == c["expected_parts"]
             ok = ok and all(
-                p.get("solution_md") for q in t["questions"] for p in q["parts"])
+                p.get("solution_status") for q in t["questions"] for p in q["parts"])
         elif chk == "maths_drain_state":
             # C88 (F75-F81): the tranche-2 drain state of record - 66 slices
             # exist, expected_pass all-gates-PASS, expected_failing honestly
@@ -400,9 +416,9 @@ for c in cans:
                 if not in_report:
                     ok = False
                     print(f"  ! ledger {s} {part}: applied but missing from validation report")
-                if not (p.get("solution_md") or "").startswith(e["ms_lines"][0].split()[0]):
+                if not _oms(p).startswith(e["ms_lines"][0].split()[0]):
                     ok = False
-                    print(f"  ! ledger {s} {part}: solution_md not rebuilt from adjudicated block")
+                    print(f"  ! ledger {s} {part}: official_mark_scheme.text_md not rebuilt from adjudicated block (T-OEQ-SOLUTION-CONTRACT-1 re-anchor)")
             for (s, part) in corpus:
                 if not any(_ledger_keys(e) == (s, part) for e in ledger):
                     ok = False
@@ -474,9 +490,10 @@ for c in cans:
             got = [p for q in t["questions"] for p in q["parts"]
                    if p["part_number"] == c["part"]]
             ok = bool(got) and got[0].get("answer_status") == "linked" \
-                and bool((got[0].get("solution_md") or "").strip())
+                and bool(got[0].get("solution_status")) \
+                and _oms(got[0]).strip()
             if not ok:
-                print(f"  ! {series} {c.get('paper')} {c['part']}: expected linked with solution_md")
+                print(f"  ! {series} {c.get('paper')} {c['part']}: expected linked with explicit solution_status + official_mark_scheme evidence (T-OEQ-SOLUTION-CONTRACT-1 re-anchor)")
         elif chk == "parts_all_linked":
             # C53 (v0.10/F42): the 2019-06 early-MS bare-marker linkage wave —
             # every named part must exist, be linked, and carry a solution block.
@@ -486,9 +503,10 @@ for c in cans:
             for pn in c["parts"]:
                 got = [p for q in t["questions"] for p in q["parts"] if p["part_number"] == pn]
                 if not got or got[0].get("answer_status") != "linked" \
-                        or not (got[0].get("solution_md") or "").strip():
+                        or not got[0].get("solution_status") \
+                        or not _oms(got[0]).strip():
                     ok = False
-                    print(f"  ! {series} {pn}: expected linked with solution_md")
+                    print(f"  ! {series} {pn}: expected linked with explicit solution_status + official_mark_scheme evidence (T-OEQ-SOLUTION-CONTRACT-1 re-anchor)")
         elif chk == "part_answer_status":
             # C52 (v0.10/F42): honest-state pins — e.g. 3(d)(ii) stays unmatched
             # because its MS answer cell is a printed image, not text.
@@ -691,11 +709,11 @@ for c in cans:
             # two-column tables (verbatim tokens, rows reassembled).
             t = json.loads((BASE / series / f"{PAPER_PREFIX}-{c.get('paper', '1C')}" / "topic.json").read_text())
             got = [p for q in t["questions"] for p in q["parts"] if p["part_number"] == c["part"]]
-            text = (got[0].get("solution_md") or "") if got else ""
+            text = _oms(got[0]) if got else ""  # T-OEQ-SOLUTION-CONTRACT-1 re-anchor
             needles = c.get("contains_all") or ([c["substring"]] if c.get("substring") else [])
             ok = bool(text) and all(nd in text for nd in needles)
             if not ok:
-                print(f"  ! {series} {c['part']}: solution_md missing one of {needles!r} (got {text[:80]!r})")
+                print(f"  ! {series} {c['part']}: official_mark_scheme.text_md missing one of {needles!r} (got {text[:80]!r})")
         elif chk == "no_flat_exponent_forms":
             # C95 (v0.21.1/F89): no served string carries a flattened standard-form
             # exponent ("× 1023" for 10²³) — the restore pass normalizes at source.
@@ -713,6 +731,20 @@ for c in cans:
                     continue
                 for pd in paper_dirs(d):
                     t = json.loads((pd / "topic.json").read_text())
+                    # T-OEQ-SOLUTION-CONTRACT-1 layering: authored teaching text
+                    # (solution_status authored_verified) is verified at build
+                    # time by the enrich-verify arithmetic laws (V4/V5), which
+                    # already whitelist real multipliers ("mol × 106" reads as
+                    # multiply-by-106, not the flat 10⁶ the F89 extraction law
+                    # hunts); the authored layer joins THIS scan only after its
+                    # own desk review wave files one. Extraction-plane strings
+                    # (problem_md, mark_points, choices, official_mark_scheme)
+                    # stay fully in scope.
+                    _auth_parts = {id(p) for q in t["questions"] for p in q["parts"]
+                                   if p.get("solution_status") == "authored_verified"}
+
+                    def _skip(v):
+                        return isinstance(v, dict) and id(v) in _auth_parts
                     stack = [t]
                     while stack:
                         o = stack.pop()
@@ -722,6 +754,11 @@ for c in cans:
                                 if _valid(m2):
                                     ok = False
                                     print(f"  ! {d.name}/{pd.name}: flat exponent {m2.group(0)!r}")
+                        elif isinstance(o, dict):
+                            if not _skip(o):
+                                stack.extend(o.values())
+                        elif isinstance(o, list):
+                            stack.extend(o)
                         elif isinstance(o, dict):
                             stack.extend(o.values())
                         elif isinstance(o, list):
@@ -833,13 +870,25 @@ for c in cans:
                 if e.get("review") != "authored-r0" or not e.get("solutionMd", "").strip():
                     ok = False
                     print(f"  ! enrichment {key}: bad review state or empty solutionMd")
-                ms_sol = (part.get("solution_md") or "").strip()
+                # T-OEQ-SOLUTION-CONTRACT-1: the corpus now carries the AUTHORED
+                # text in solution_md (authored_verified, provenance-backed) and
+                # the MS cell of record in official_mark_scheme.text_md — the
+                # 0.2 export-only law inverted by the contract (S-L1), with the
+                # distinctness law kept on the new pair.
+                ms_sol = _oms(part)
+                auth_sol = (part.get("solution_md") or "").strip()
                 if not ms_sol:
                     ok = False
-                    print(f"  ! enrichment {key}: corpus part has no MS solution to enrich")
-                if e.get("solutionMd", "").strip() == ms_sol:
+                    print(f"  ! enrichment {key}: corpus part has no official_mark_scheme evidence of record")
+                if part.get("solution_status") != "authored_verified":
                     ok = False
-                    print(f"  ! enrichment {key}: authored text identical to MS cell (not enriching)")
+                    print(f"  ! enrichment {key}: corpus part is not authored_verified (contract overlay missing)")
+                elif auth_sol != e.get("solutionMd", "").strip():
+                    ok = False
+                    print(f"  ! enrichment {key}: corpus solution_md != the reviewed ledger entry of record")
+                if auth_sol and auth_sol == ms_sol:
+                    ok = False
+                    print(f"  ! enrichment {key}: authored text identical to MS evidence (masquerade)")
             floor = c.get("min_entries")
             if floor and n < floor:
                 ok = False
@@ -897,9 +946,9 @@ for c in cans:
                 if not in_report:
                     ok = False
                     print(f"  ! ledger {s}:{paper} {part}: applied but missing from validation report")
-                if not (p.get("solution_md") or "").startswith(e["ms_lines"][0].split()[0]):
+                if not _oms(p).startswith(e["ms_lines"][0].split()[0]):
                     ok = False
-                    print(f"  ! ledger {s}:{paper} {part}: solution_md not rebuilt from adjudicated block")
+                    print(f"  ! ledger {s}:{paper} {part}: official_mark_scheme.text_md not rebuilt from adjudicated block (T-OEQ-SOLUTION-CONTRACT-1 re-anchor)")
             for (s, paper, part) in corpus:
                 if not any(e["series"] == s and e["paper"] == paper and e["part"] == part
                            for e in ledger):
@@ -1099,7 +1148,14 @@ for c in cans:
                 ok = False
                 print(f"  ! {series} {c['part']}: part missing for field pin")
             else:
-                v = got[0].get(c["field"])
+                # T-OEQ-SOLUTION-CONTRACT-1 re-anchor: a field=="solution_md" pin
+                # addresses the OFFICIAL MS CONTENT of record, which relocated
+                # byte-preserving to official_mark_scheme.text_md — the pinned
+                # sha256 values are unchanged; only the read location moved.
+                if c["field"] == "solution_md":
+                    v = _oms(got[0])
+                else:
+                    v = got[0].get(c["field"])
                 raw = (json.dumps(v, ensure_ascii=False, separators=(",", ":")) if c["field"] == "mark_points"
                        else (v or "")).encode("utf-8")
                 h = _hl.sha256(raw).hexdigest()

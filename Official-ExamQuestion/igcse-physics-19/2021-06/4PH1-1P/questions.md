@@ -1,6 +1,6 @@
 # 4PH1/1P — 2021-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-06:4PH1/1P` · qp sha256 `56b53d506ed8b0d0…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-06:4PH1/1P` · qp sha256 `56b53d506ed8b0d0…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 ### 1(a)(i) [1]
@@ -13,7 +13,10 @@ Which of these coloured stars has the highest surface temperature?
 - **(D)** yellow
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (white);
 > A is incorrect because its temperature is the second
@@ -34,7 +37,10 @@ Which of these is a stage in the life cycle of the Sun?
 - **(D)** white dwarf  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (white dwarf);
 > A is incorrect because the Sun is not massive
@@ -56,7 +62,10 @@ Which of these is the stage nearest the end of the life cycle of a star with a m
 - **(D)** white dwarf
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (supernova);
 > A is incorrect because this is during the middle of
@@ -75,7 +84,10 @@ The diagram shows the orbit of a comet around a star. Draw a labelled arrow to s
 ![diagram — official paper figure (qp.pdf p.5)](assets/asset_1_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > arrow pointing from the comet to the star; accept any arrow
 > pointing from comet to
@@ -100,7 +112,10 @@ Name the apparatus that the student could use to find the direction of the field
 > 🖼 crop required: apparatus (qp.pdf p.6)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (plotting) compass(es); allow suspended
 > magnet, magnetometer
@@ -117,7 +132,10 @@ The student draws a diagram of the magnetic field pattern of the magnet. The stu
 ![diagram — official paper figure (qp.pdf p.6)](assets/asset_2_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct indication;;; 2 marks max. if more
 > than three indications
@@ -130,7 +148,10 @@ The student draws a diagram of the magnetic field pattern of the magnet. The stu
 The magnet is made of a magnetically hard material. Describe what is meant by the term magnetically hard.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > difficult to magnetise; allow idea of taking a
@@ -155,7 +176,10 @@ The diagram shows a model of a chain reaction in a nuclear fission reactor. A ba
 Name the particle represented by the balls.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > neutron;
 
@@ -166,7 +190,10 @@ Name the particle represented by the balls.
 Describe what is meant by the term nuclear fission.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > nucleus/nuclei splitting; condone nucleus/nuclei
 > breaking apart
@@ -182,7 +209,10 @@ Describe what is meant by the term nuclear fission.
 Describe what is meant by the term chain reaction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > neutrons released (by fission) are absorbed by condone atoms for
 > other (uranium) nuclei; nuclei
@@ -196,7 +226,10 @@ Describe what is meant by the term chain reaction.
 The walls of a real nuclear reactor are not made of plastic. Give a suitable material for the walls of a real nuclear reactor.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > concrete / lead / (thick) steel;
 
@@ -207,7 +240,10 @@ The walls of a real nuclear reactor are not made of plastic. Give a suitable mat
 Use words from the box to complete the sentences about the moderator and control rods in a nuclear reactor. absorb ionise neutralise reflect slow boron granite graphite paper uranium The moderator in a nuclear reactor can be made of The moderator is designed to neutrons. The control rods in a nuclear reactor can be made of The control rods are designed to neutrons.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > graphite;
 > slow;
@@ -227,7 +263,10 @@ The diagram shows a velocity-time graph for a car from the time the driver sees 
 Calculate the acceleration of the car between 1.8 and 8.0 seconds. acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of acceleration = change in velocity / time; seen anywhere in
 > working
@@ -249,7 +288,10 @@ Calculate the acceleration of the car between 1.8 and 8.0 seconds. acceleration 
 Calculate the braking distance of the car. braking distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > clear indication that distance is area under line;
 > understanding braking distance is area of triangle
@@ -274,7 +316,10 @@ Calculate the braking distance of the car. braking distance = m
 Explain the effect, if any, of increased driver tiredness on the thinking distance and on the braking distance of the car. thinking distance braking distance
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > thinking distance:
 > increase in thinking distance;
@@ -295,7 +340,10 @@ Which of these represents the distance-time graph for the car? Distance Distance
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_4_b_graph_stem](assets/asset_4_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A;
 > B is incorrect because it does not show deceleration
@@ -321,7 +369,10 @@ Draw meters on the diagram to measure the voltage of the LED and the current in 
 ![diagram — official paper figure (qp.pdf p.13) — shared with asset_5_a_diagram_stem](assets/asset_5_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > both ammeter and voltmeter symbols correct;
 > ammeter drawn in series with LED;
@@ -336,7 +387,10 @@ Plot the results on the grid.
 ![grid — official paper figure (qp.pdf p.14)](assets/asset_5_b_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > axes scales cover 50% of the grid in both directions reject if either scale uses multiples
 > and have a sensible, continuous scale; of 3, 7 or 9 or if discontinuous
@@ -356,7 +410,10 @@ One of the results is anomalous. On the graph, draw a circle around the anomalou
 ![graph — official paper figure (qp.pdf p.14) — shared with 5(b)(i)](assets/asset_5_b_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (0.35,2.5) circled;
 
@@ -367,7 +424,10 @@ One of the results is anomalous. On the graph, draw a circle around the anomalou
 Draw a curve of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > smooth curve drawn with approximately even allow ecf from (i) so judge curve
 > distribution of points either side ignoring anomaly; for the student’s plotting
@@ -381,7 +441,10 @@ Give a reason why a line graph is the best way of showing these results.
 ![graph — official paper figure (qp.pdf p.14) — shared with 5(b)(i)](assets/asset_5_b_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (data are) continuous/not discrete;
 
@@ -392,7 +455,10 @@ Give a reason why a line graph is the best way of showing these results.
 State the formula linking voltage, current and resistance.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltage = current × resistance; allow standard symbols and
 > rearrangements
@@ -405,7 +471,10 @@ State the formula linking voltage, current and resistance.
 Any current larger than 15 mA will permanently damage the LED. The resistor in the circuit has a resistance of 270 Ω. Use the results from the investigation to determine the maximum voltage of the power supply without damaging the LED. maximum voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1. voltage across resistor = 0.015 × 270; allow 15 × 270 for this mark
 > MP2. voltage across resistor is 4.05 (V); allow 4.0, 4.1 (V) scores MP1 and
@@ -436,7 +505,10 @@ Explain how a convection current is formed in the container. You may add to the 
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_6_a_diagram_stem](assets/asset_6_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: allow clear annotations
 > on diagram
@@ -458,7 +530,10 @@ Explain how a convection current is formed in the container. You may add to the 
 Describe the relationship between temperature and time when the container is full of water.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > temperature increases with time;
 > idea that rate of temperature increase reduces;
@@ -476,7 +551,10 @@ Explain the differences between the two curves on the graph.
 ![graph — official paper figure (qp.pdf p.17) — shared with asset_6_b_graph_stem](assets/asset_6_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > temperature rise is quicker when container is allow empty container
 > empty; reaches higher
@@ -506,7 +584,10 @@ The diagram shows tracks produced by radiation in a device called a cloud chambe
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_7_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. alphas do not penetrate as far; allow RA
@@ -521,7 +602,10 @@ The diagram shows tracks produced by radiation in a device called a cloud chambe
 Describe what is meant by the term isotope.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (nuclei with) same numbers of protons; allow (nuclei with)
 > same atomic
@@ -535,7 +619,10 @@ Describe what is meant by the term isotope.
 Complete the equation for the decay of uranium-235 235 U → 231 Th + 2 α
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct number;;
 
@@ -546,7 +633,10 @@ Complete the equation for the decay of uranium-235 235 U → 231 Th + 2 α
 Uranium-235 decays to thorium-231 with a half-life of 700 million years. When a rock was formed, it contained 6400 million uranium-235 nuclei and no thorium-231 nuclei. Show that after 2100 million years there are seven times more thorium nuclei than uranium nuclei in the rock.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any indication that 2100 million years is 3 half-lives;
 > evaluation of number of uranium nuclei after 1 half-life; 3200 (million)
@@ -571,7 +661,10 @@ Uranium-235 decays to thorium-231 with a half-life of 700 million years. When a 
 Describe how two magnets can be arranged to produce a uniform magnetic field. You may draw a diagram to support your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > two magnets with opposite poles facing; accept annotated
 > diagram for either mark
@@ -589,7 +682,10 @@ Describe how two magnets can be arranged to produce a uniform magnetic field. Yo
 The wire is moved up and down repeatedly in the magnetic field. Explain the effect that this movement has on the ammeter reading.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. ammeter displays a current/reading (in one
@@ -608,7 +704,10 @@ The wire is moved up and down repeatedly in the magnetic field. Explain the effe
 Explain the effects on the ammeter reading of moving the wire with the same amplitude but at a higher frequency.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. ammeter reading / current is greater (than
@@ -636,7 +735,10 @@ The photograph shows a whale jumping out of the surface of the sea. (Source: © 
 At the top of the jump, the whale’s velocity is 0 m/s. The whale falls 2.2 m from the top of the jump to the surface of the sea. Calculate the velocity of the whale when it hits the surface of the sea. velocity = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of v² = u² + 2as; seen anywhere in
 > working
@@ -662,7 +764,10 @@ At the top of the jump, the whale’s velocity is 0 m/s. The whale falls 2.2 m f
 Draw an arrow to show this resultant force. (Source: © Eugenia Petrovskaya/Shutterstock)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > vertical arrow drawn upwards; ignore labels
 > reject if more than one
@@ -677,7 +782,10 @@ Draw an arrow to show this resultant force. (Source: © Eugenia Petrovskaya/Shut
 The resultant force acting on the whale is 18 000 N. The mass of the whale is 4100 kg. Calculate the acceleration of the whale. acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into F = ma;
 > rearrangement;
@@ -701,7 +809,10 @@ The diagram shows a device called a hydraulic lift. The hydraulic lift consists 
 Calculate the pressure difference between the bottom of piston X and the bottom of the oil. [density of oil = 820 kg/m³] pressure difference = Pa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of p = h × density × g; allow mark if formula on its
 > own is seen in working
@@ -723,7 +834,10 @@ Calculate the pressure difference between the bottom of piston X and the bottom 
 Calculate the weight of the 24 kg mass. Give the unit. weight = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into W = m × g; no mark for formula on its own
 > allow use of g = 9.8, 9.81
@@ -742,7 +856,10 @@ Calculate the weight of the 24 kg mass. Give the unit. weight = unit
 Calculate the extra pressure on the oil due to the mass. extra pressure = Pa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into p = F/A; no mark for formula on its own
 > allow ecf from (i)
@@ -758,7 +875,10 @@ Calculate the extra pressure on the oil due to the mass. extra pressure = Pa
 The oil transfers the same extra pressure to piston Y. Calculate the force acting upwards on piston Y due to the extra pressure. force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into p = F/A; no mark for formula on its own
 > allow ecf from (ii)
@@ -776,7 +896,10 @@ The oil transfers the same extra pressure to piston Y. Calculate the force actin
 Piston Y starts at rest, rises slowly and then comes to rest. State how the following energy stores have changed from before the motion to after the motion is complete. Energy store Change gravitational potential energy of piston X gravitational potential energy of piston Y chemical energy of piston Y kinetic energy of piston Y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow marks if the meaning is
 > clear e.g. allow +, ↑ for
@@ -803,7 +926,10 @@ On diagram 2, draw the reflected ray from point X. incident ray 64° X refracted
 ![diagram — official paper figure (qp.pdf p.26)](assets/asset_11_a_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line drawn in top-right quadrant; accept if drawn on
 > diagram 1 instead of
@@ -819,7 +945,10 @@ Measure the angle of refraction at point X on diagram 2. angle = degrees
 ![diagram — official paper figure (qp.pdf p.26)](assets/asset_11_a_ii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 32 (degrees); allow in range
 > 31-33 (degrees)
@@ -831,7 +960,10 @@ Measure the angle of refraction at point X on diagram 2. angle = degrees
 State the formula linking refractive index, angle of incidence and angle of refraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > refractive index = allow standard symbols
 > sin(angle of incidence) / sin(angle of refraction); and rearrangements
@@ -849,7 +981,10 @@ State the formula linking refractive index, angle of incidence and angle of refr
 Show that the refractive index of the transparent material is about 1.7
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ecf from (ii)
 > evaluation to at least 3s.f.;
@@ -864,7 +999,10 @@ Show that the refractive index of the transparent material is about 1.7
 State the formula linking refractive index and critical angle.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sin(c) = 1 / n; allow standard symbols
 > and rearrangements
@@ -876,7 +1014,10 @@ State the formula linking refractive index and critical angle.
 Calculate the critical angle for the transparent material. critical angle = degrees
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement; allow ecf from (iv)
 > evaluation;
@@ -891,7 +1032,10 @@ Calculate the critical angle for the transparent material. critical angle = degr
 Explain the behaviour of the light at points Y and Z. ray of light X not to scale Y Z
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > light undergoes total internal reflection; allow TIR for ‘total
 > internal reflection’

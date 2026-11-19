@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:35:28Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2022-06 paper=2C",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2022-06 paper=2C + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2022-06:4CH1/2C",
  "source": {
   "qp_sha256": "9e64b423851b6edb303e02d52b9004bb7843dfb8f26cf491b223d1ba788823e5",
@@ -34,7 +34,7 @@
      "problem_md": "Identify the least reactive gas in the atmosphere.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "argon ALLOW Ar",
+     "solution_md": "**Answer: argon.**\n\nArgon is the least reactive gas in the atmosphere because it is a noble gas (Group 0 element) with a full outer electron shell, making it chemically inert and unlikely to react with other substances.",
      "mark_points": [
       {
        "id": "2022-06-1-a-i-MP1",
@@ -53,6 +53,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "argon ALLOW Ar",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:1-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -62,7 +84,7 @@
      "problem_md": "Identify the most abundant gas in the atmosphere.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "nitrogen ALLOW N₂/N",
+     "solution_md": "**Answer: nitrogen.**\n\nNitrogen is the most abundant gas in the atmosphere, making up approximately 78% of the air we breathe. This is significantly more than any other gas listed in the box.",
      "mark_points": [
       {
        "id": "2022-06-1-a-ii-MP1",
@@ -81,6 +103,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "nitrogen ALLOW N₂/N",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:1-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -90,7 +134,7 @@
      "problem_md": "Identify the gas that is not normally found in the atmosphere.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "hydrogen ALLOW H₂/H",
+     "solution_md": "**Answer: hydrogen.**\n\nHydrogen is not normally found in significant quantities in the atmosphere. While it's present in trace amounts, it's not considered a major atmospheric gas like nitrogen, oxygen, or argon.",
      "mark_points": [
       {
        "id": "2022-06-1-a-iii-MP1",
@@ -109,6 +153,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "hydrogen ALLOW H₂/H",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:1-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -118,7 +184,7 @@
      "problem_md": "State an environmental problem caused by increasing amounts of carbon dioxide in the atmosphere.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "climate change/global warming /oceans becoming ALLOW greenhouse\nmore acidic effect\nALLOW effects of\nglobal warming e.g.\nmelting of polar ice\ncaps/flooding/wild fires\nIGNORE acid rain\nREJECT references to\nozone layer",
+     "solution_md": "**Answer: climate change/global warming.**\n\nIncreasing amounts of carbon dioxide in the atmosphere contribute to the greenhouse effect, trapping heat and causing global temperatures to rise. This leads to climate change, which can cause melting polar ice caps, rising sea levels, and more extreme weather events like flooding and wildfires.",
      "mark_points": [
       {
        "id": "2022-06-1-b-MP1",
@@ -137,6 +203,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "climate change/global warming /oceans becoming ALLOW greenhouse\nmore acidic effect\nALLOW effects of\nglobal warming e.g.\nmelting of polar ice\ncaps/flooding/wild fires\nIGNORE acid rain\nREJECT references to\nozone layer",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -146,7 +234,7 @@
      "problem_md": "Describe a test for carbon dioxide.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 bubble/pass/add the gas/carbon dioxide into\nlimewater\nM2 (limewater) turns cloudy/milky ALLOW white\nprecipitate\nM2 dep on mention of\nlimewater\nREJECT addition of\nextra reagents for both",
+     "solution_md": "**Answer: Bubble the gas through limewater, which turns cloudy/milky.**\n\n*Step 1:* Bubble the gas or add carbon dioxide into limewater (calcium hydroxide solution).\n\n*Step 2:* Observe that the limewater turns cloudy or milky. This occurs because carbon dioxide reacts with calcium hydroxide to form calcium carbonate, which is insoluble and appears as a white precipitate.",
      "mark_points": [
       {
        "id": "2022-06-1-c-MP1",
@@ -170,6 +258,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 bubble/pass/add the gas/carbon dioxide into\nlimewater\nM2 (limewater) turns cloudy/milky ALLOW white\nprecipitate\nM2 dep on mention of\nlimewater\nREJECT addition of\nextra reagents for both",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:1-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -193,7 +303,7 @@
      "problem_md": "Give the name of each piece of apparatus. X Y",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (X) measuring cylinder\nM2 (Y) pipette ALLOW graduated\npipette",
+     "solution_md": "**Answer: X: measuring cylinder, Y: pipette.**\n\nFrom the diagram, X is a measuring cylinder, which is a cylindrical piece of apparatus with markings for measuring volumes. Y is a pipette, which is a long, narrow glass tube used to measure and transfer exact volumes of liquid.",
      "mark_points": [
       {
        "id": "2022-06-2-a-i-MP1",
@@ -232,6 +342,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (X) measuring cylinder\nM2 (Y) pipette ALLOW graduated\npipette",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:2-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -241,7 +373,7 @@
      "problem_md": "In a titration, a student adds 25.0 cm³ of barium hydroxide solution to a conical flask. Give a reason why it is better to use Y rather than X.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(volume measurement with Y is) more precise ORA ALLOW (volume\nmeasurement with Y\nis) more accurate\nORA\nALLOW (Y gives) a\n(more) exact volume\n/exactly 25 cm³",
+     "solution_md": "**Answer: The pipette (Y) provides a more precise measurement of volume.**\n\nIn a titration, it's important to use the exact volume of 25.0 cm³ of barium hydroxide solution. A pipette (Y) is more precise than a measuring cylinder (X) because it's designed to deliver a very specific, exact volume, whereas a measuring cylinder has a larger margin of error.",
      "mark_points": [
       {
        "id": "2022-06-2-a-ii-MP1",
@@ -260,6 +392,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(volume measurement with Y is) more precise ORA ALLOW (volume\nmeasurement with Y\nis) more accurate\nORA\nALLOW (Y gives) a\n(more) exact volume\n/exactly 25 cm³",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:2-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -269,7 +423,7 @@
      "problem_md": "State the colour of methyl orange in barium hydroxide solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "yellow",
+     "solution_md": "**Answer: yellow.**\n\nMethyl orange indicator is yellow in alkaline solutions. Since barium hydroxide solution is alkaline, the methyl orange indicator will be yellow in it.",
      "mark_points": [
       {
        "id": "2022-06-2-b-i-MP1",
@@ -288,6 +442,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "yellow",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:2-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -297,7 +473,7 @@
      "problem_md": "Give a reason why universal indicator is not suitable for use in a titration.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "there is no clear end point/ colour change is gradual (at ALLOW it has a\nthe end point)/no sharp colour change OWTTE range of colours",
+     "solution_md": "**Answer: Universal indicator is not suitable because it has a gradual colour change.**\n\nUniversal indicator is not suitable for titrations because it changes colour over a wide pH range, resulting in a gradual colour change rather than a sharp, clear end point. This makes it difficult to determine the exact point at which the reaction is complete.",
      "mark_points": [
       {
        "id": "2022-06-2-b-ii-MP1",
@@ -316,6 +492,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "there is no clear end point/ colour change is gradual (at ALLOW it has a\nthe end point)/no sharp colour change OWTTE range of colours",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:2-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -325,7 +523,7 @@
      "problem_md": "The student adds some dilute nitric acid to a burette and does the titration. The equation for the reaction is Ba(OH)₂ + 2HNO₃ → Ba(NO₃)₂ + 2H₂O The student finds that 21.50 cm³ of nitric acid of concentration 0.600 mol/dm³ neutralises 25.0 cm³ of barium hydroxide solution. Calculate the concentration, in mol/dm³, of the barium hydroxide solution. concentration = mol/dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "correct answer with\nor without working\nscores 3\nM1 moles of HNO₃ = 21.5 × 0.6(00) OR 0.0129\n1000\nM2 moles of Ba(OH)₂ = 0.0129 ÷ 2 OR 0.00645 ALLOW ecf on M2\nM3 conc. of Ba(OH)₂ = 0.00645 × 1000 = 0.258 (mol/dm³)\n25 ACCEPT alternative\nmethods\n0.516 scores 2\n1.032 scores 2\nALLOW 2 sig figs\ncorrectly rounded\nthroughout\nPenalise rounding to\n1 sig fig once only",
+     "solution_md": "**Answer: 0.258 mol/dm³.**\n\n*Step 1:* Calculate the moles of nitric acid used:\nmoles of HNO₃ = (21.50 cm³ × 0.600 mol/dm³) ÷ 1000 = 0.0129 mol\n\n*Step 2:* Use the stoichiometry of the reaction to find moles of barium hydroxide:\nFrom the equation Ba(OH)₂ + 2HNO₃ → Ba(NO₃)₂ + 2H₂O, the ratio is 1:2.\nmoles of Ba(OH)₂ = 0.0129 mol ÷ 2 = 0.00645 mol\n\n*Step 3:* Calculate the concentration of barium hydroxide solution:\nconcentration = (0.00645 mol × 1000) ÷ 25.0 cm³ = 0.258 mol/dm³",
      "mark_points": [
       {
        "id": "2022-06-2-c-MP1",
@@ -354,6 +552,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "correct answer with\nor without working\nscores 3\nM1 moles of HNO₃ = 21.5 × 0.6(00) OR 0.0129\n1000\nM2 moles of Ba(OH)₂ = 0.0129 ÷ 2 OR 0.00645 ALLOW ecf on M2\nM3 conc. of Ba(OH)₂ = 0.00645 × 1000 = 0.258 (mol/dm³)\n25 ACCEPT alternative\nmethods\n0.516 scores 2\n1.032 scores 2\nALLOW 2 sig figs\ncorrectly rounded\nthroughout\nPenalise rounding to\n1 sig fig once only",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:2-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -363,7 +583,7 @@
      "problem_md": "State why sulfuric acid would not be a suitable acid to use in this titration.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "barium sulfate is insoluble /does not dissolve /forms a\nprecipitate",
+     "solution_md": "**Answer: Barium sulfate is insoluble.**\n\nSulfuric acid would not be suitable because it reacts with barium hydroxide to form barium sulfate (BaSO₄), which is insoluble and forms a precipitate. This would make it difficult to see the colour change of the indicator and would interfere with the titration process.",
      "mark_points": [
       {
        "id": "2022-06-2-d-MP1",
@@ -382,6 +602,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "barium sulfate is insoluble /does not dissolve /forms a\nprecipitate",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:2-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -429,7 +671,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "C fluorine\nA is incorrect as astatine is black\nB is incorrect as bromine is brown\nD is incorrect as iodine is dark grey",
+     "solution_md": "**Answer: C — fluorine.**\n\nHalogens grow darker in colour as you descend Group 7, so the palest one sits at the top: fluorine is a very pale, almost colourless gas. The alternatives are all far darker: A, astatine, is black; B, bromine, is brown; D, iodine is dark grey. Since none of those could be called the palest, fluorine is the only halogen that fits.",
      "mark_points": [
       {
        "id": "2022-06-3-a-MP1",
@@ -448,6 +690,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C fluorine\nA is incorrect as astatine is black\nB is incorrect as bromine is brown\nD is incorrect as iodine is dark grey",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:3-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -478,7 +742,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "A astatine\nB is incorrect as bromine is a liquid\nC is incorrect as chlorine is a gas\nD is incorrect as fluorine is a gas",
+     "solution_md": "**Answer: A — astatine.**\n\nMelting and boiling points climb as you go down Group 7, so at room temperature the states run gas for the smallest molecules at the top, liquid in the middle, solid at the bottom. Astatine sits at the bottom of the group, making it the only halogen that is a solid at room temperature. Check the others: B, bromine, is a liquid at room temperature; C, chlorine, is a gas; D, fluorine, is also a gas. Only astatine is solid.",
      "mark_points": [
       {
        "id": "2022-06-3-b-MP1",
@@ -497,6 +761,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A astatine\nB is incorrect as bromine is a liquid\nC is incorrect as chlorine is a gas\nD is incorrect as fluorine is a gas",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:3-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -506,7 +792,7 @@
      "problem_md": "The table shows the electronic configurations of a fluorine atom and a chlorine atom. Electronic configuration fluorine 2.7 chlorine 2.8.7 Explain the relative reactivities of fluorine and chlorine using the information in the table.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following four points\nM1 fluorine is more reactive than chlorine ORA ALLOW reactivity\ndecreases down the\ngroup ORA\nM2 the outer shell is closer to the nucleus in ALLOW a fluorine atom is\nfluorine / fluorine has fewer shells / fluorine has a smaller than a chlorine\nsmaller atomic radius ORA atom ORA\nM3 there is a stronger attraction to the nucleus for ALLOW there is less\nan electron in fluorine ORA shielding in fluorine ORA\nM4 so fluorine accepts an electron more readily ORA",
+     "solution_md": "**Answer: Fluorine is more reactive than chlorine because its outer shell sits closer to the nucleus, so the pull on an incoming electron is stronger and the electron is accepted more readily.**\n\nThe table gives fluorine the configuration 2.7 and chlorine 2.8.7 — a fluorine atom has two shells while a chlorine atom has three.\n\nBecause the outer shell of fluorine is closer to the nucleus (a fluorine atom is smaller, with fewer shells of inner electrons between the nucleus and the outside), there is less shielding and a stronger attraction between the fluorine nucleus and any electron approaching it.\n\nBoth halogens react by gaining one electron to complete their outer shells, so the stronger nuclear attraction means fluorine accepts an electron more readily than chlorine does. Descending the group pushes the outer shell further out, weakens the attraction, and the reactivity falls — which is exactly why the smaller atom, fluorine, is the more reactive of the pair.",
      "mark_points": [
       {
        "id": "2022-06-3-c-MP1",
@@ -553,6 +839,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following four points\nM1 fluorine is more reactive than chlorine ORA ALLOW reactivity\ndecreases down the\ngroup ORA\nM2 the outer shell is closer to the nucleus in ALLOW a fluorine atom is\nfluorine / fluorine has fewer shells / fluorine has a smaller than a chlorine\nsmaller atomic radius ORA atom ORA\nM3 there is a stronger attraction to the nucleus for ALLOW there is less\nan electron in fluorine ORA shielding in fluorine ORA\nM4 so fluorine accepts an electron more readily ORA",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:3-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -562,7 +870,7 @@
      "problem_md": "Write a chemical equation for the reaction of lithium with chlorine.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2Li + Cl₂ → 2LiCl ALLOW multiples or\nfractions\nIGNORE state symbols\neven if incorrect\nACCEPT 2Li+Cl-\nREJECT any charges on Li\nor Cl₂",
+     "solution_md": "**Answer: 2Li + Cl₂ → 2LiCl.**\n\nThe chemical equation for the reaction of lithium with chlorine is 2Li + Cl₂ → 2LiCl. This shows two lithium atoms reacting with one chlorine molecule (which consists of two chlorine atoms) to form two formula units of lithium chloride.",
      "mark_points": [
       {
        "id": "2022-06-3-d-i-MP1",
@@ -581,6 +889,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2Li + Cl₂ → 2LiCl ALLOW multiples or\nfractions\nIGNORE state symbols\neven if incorrect\nACCEPT 2Li+Cl-\nREJECT any charges on Li\nor Cl₂",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:3-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -590,7 +920,7 @@
      "problem_md": "Describe tests to show that the product of the reaction is lithium chloride.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that refers to the following five points\nTest for lithium ions\nACCEPT description of\nM1 flame test flame test\nM2 red (flame) ALLOW crimson/scarlet\nREJECT brick red/orange\nred\nM2 dep on M1\nTest for chloride ions\nM3 add nitric acid REJECT incorrect acid\ne.g. HCl or H₂SO₄ for M3\nonly\nM4 add silver nitrate (solution) ALLOW acidified silver\nnitrate for M3 and M4\nM5 white precipitate\nM5 dep on addition of\nsilver nitrate",
+     "solution_md": "**Answer: To test for lithium ions, perform a flame test which should show a red (crimson or scarlet) flame. To test for chloride ions, add nitric acid followed by silver nitrate solution, which will produce a white precipitate.**\n\nTo confirm the product is lithium chloride, we need to test for both the lithium ion and the chloride ion. For lithium ions, perform a flame test. The lithium compound will produce a characteristic red flame (crimson or scarlet). For chloride ions, first add nitric acid to the solution, then add silver nitrate solution. The formation of a white precipitate confirms the presence of chloride ions. These tests together confirm the product is lithium chloride.",
      "mark_points": [
       {
        "id": "2022-06-3-d-ii-MP1",
@@ -630,6 +960,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that refers to the following five points\nTest for lithium ions\nACCEPT description of\nM1 flame test flame test\nM2 red (flame) ALLOW crimson/scarlet\nREJECT brick red/orange\nred\nM2 dep on M1\nTest for chloride ions\nM3 add nitric acid REJECT incorrect acid\ne.g. HCl or H₂SO₄ for M3\nonly\nM4 add silver nitrate (solution) ALLOW acidified silver\nnitrate for M3 and M4\nM5 white precipitate\nM5 dep on addition of\nsilver nitrate",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:3-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -653,7 +1005,7 @@
      "problem_md": "Magnesium burns in oxygen to form magnesium oxide. State two observations that would be seen during the reaction. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 bright/white light OR bright/white flame\nM2 white powder/solid/ash ALLOW white smoke\nALLOW grey powder\n/solid/ash\nREJECT white precipitate",
+     "solution_md": "**Answer: a bright white light (a dazzling white flame) and a white powder forming.**\n\nMagnesium burns with an intense white light — the flame is so bright you should not look straight at it. The other observation comes from the product: magnesium oxide is a white solid, so a fine white powder (white ash, sometimes drifting like white smoke) is seen as the ribbon burns away. Both are observations — things you actually see — rather than measurements, and the white solid only appears once the metal has reacted with the oxygen.",
      "mark_points": [
       {
        "id": "2022-06-4-a-MP1",
@@ -677,6 +1029,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 bright/white light OR bright/white flame\nM2 white powder/solid/ash ALLOW white smoke\nALLOW grey powder\n/solid/ash\nREJECT white precipitate",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -686,7 +1060,7 @@
      "problem_md": "The diagram shows the electron configurations of a magnesium atom and an oxygen atom. magnesium atom oxygen atom Describe the changes in the electronic configurations when magnesium reacts with oxygen to form the ionic compound magnesium oxide, MgO",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description that refers to the following two points\nM1 magnesium/Mg loses two electrons/becomes 2.8\nM2 oxygen/O gains two electrons/becomes 2.8 ACCEPT magnesium gives\ntwo electrons to oxygen\nfor M1 and M2\nBoth marks can be scored\nfrom diagrams showing\ncorrect electronic\nconfigurations of the ions.",
+     "solution_md": "**Answer: Magnesium loses two electrons to become Mg²⁺ (configuration 2.8) and oxygen gains two electrons to become O²⁻ (configuration 2.8).**\n\nIn the reaction between magnesium and oxygen to form magnesium oxide, magnesium atoms lose two electrons. This loss of two electrons changes magnesium's electron configuration from 2.8.2 to 2.8, forming a magnesium ion (Mg²⁺). Simultaneously, oxygen atoms gain these two electrons, changing its electron configuration from 2.6 to 2.8, forming an oxide ion (O²⁻). The transfer of electrons creates the ionic bonds in magnesium oxide.",
      "mark_points": [
       {
        "id": "2022-06-4-b-MP1",
@@ -722,6 +1096,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description that refers to the following two points\nM1 magnesium/Mg loses two electrons/becomes 2.8\nM2 oxygen/O gains two electrons/becomes 2.8 ACCEPT magnesium gives\ntwo electrons to oxygen\nfor M1 and M2\nBoth marks can be scored\nfrom diagrams showing\ncorrect electronic\nconfigurations of the ions.",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:4-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -731,7 +1127,7 @@
      "problem_md": "State why magnesium cannot be produced by heating magnesium oxide with carbon.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "magnesium is more reactive/higher in the reactivity\nseries (than carbon)/magnesium is a better reducing ALLOW carbon cannot\nagent (than carbon) ORA displace magnesium",
+     "solution_md": "**Answer: Magnesium is more reactive than carbon/higher in the reactivity series than carbon.**\n\nMagnesium cannot be produced by heating magnesium oxide with carbon because magnesium is more reactive than carbon. In the reactivity series, a more reactive metal cannot be displaced from its compound by a less reactive metal. Since magnesium is higher in the reactivity series than carbon, carbon cannot reduce magnesium oxide to magnesium metal.",
      "mark_points": [
       {
        "id": "2022-06-4-c-i-MP1",
@@ -750,6 +1146,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "magnesium is more reactive/higher in the reactivity\nseries (than carbon)/magnesium is a better reducing ALLOW carbon cannot\nagent (than carbon) ORA displace magnesium",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:4-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -759,7 +1177,7 @@
      "problem_md": "Explain the different ways that magnesium and magnesium chloride conduct electricity. magnesium magnesium chloride",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following four points\nM1 (magnesium) has delocalised electrons\nM2 electrons can move REJECT reference to ions\nor atoms moving for M2\nM3 (magnesium chloride) can only conduct when\nmolten/in solution OR (magnesium chloride) cannot ions are free to move\nconduct when solid when (magnesium\nchloride) is molten/in\nM4 ions are free to move solution scores M3 and M4\nREJECT reference to\nelectrons moving for M4",
+     "solution_md": "**Answer: Magnesium conducts electricity due to its delocalized electrons that can move freely, while magnesium chloride only conducts electricity when molten or in solution because its ions are free to move.**\n\nMagnesium conducts electricity because it has a metallic structure with delocalized electrons. These electrons are not attached to any particular atom and can move freely throughout the metal, allowing them to carry an electric current. In contrast, magnesium chloride is an ionic compound. When solid, its ions are fixed in position and cannot move, so it cannot conduct electricity. However, when molten or dissolved in water, the ions become free to move and can carry an electric current.",
      "mark_points": [
       {
        "id": "2022-06-4-c-ii-MP1",
@@ -794,6 +1212,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following four points\nM1 (magnesium) has delocalised electrons\nM2 electrons can move REJECT reference to ions\nor atoms moving for M2\nM3 (magnesium chloride) can only conduct when\nmolten/in solution OR (magnesium chloride) cannot ions are free to move\nconduct when solid when (magnesium\nchloride) is molten/in\nM4 ions are free to move solution scores M3 and M4\nREJECT reference to\nelectrons moving for M4",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:4-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -803,7 +1243,7 @@
      "problem_md": "State why this is a reduction reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "magnesium ions/ Mg²⁺ gains electrons ALLOW electrons are\ngained\nREJECT magnesium /Mg\ngains electrons\nREJECT reference to loss\nor gain of oxygen",
+     "solution_md": "**Answer: Magnesium ions (Mg²⁺) gain electrons.**\n\nThis reaction is a reduction because magnesium ions (Mg²⁺) gain electrons. In the ionic half-equation Mg²⁺ + 2e⁻ → Mg, we can see that each magnesium ion gains two electrons to form a magnesium atom. The gain of electrons is the defining characteristic of a reduction reaction in electrochemistry.",
      "mark_points": [
       {
        "id": "2022-06-4-d-i-MP1",
@@ -822,6 +1262,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "magnesium ions/ Mg²⁺ gains electrons ALLOW electrons are\ngained\nREJECT magnesium /Mg\ngains electrons\nREJECT reference to loss\nor gain of oxygen",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:4-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -831,7 +1293,7 @@
      "problem_md": "Write an ionic half‑equation for the formation of chlorine at the positive electrode.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2Cl⁻ → Cl₂ + 2e(−) ALLOW 2Cl⁻ − 2e(−)→ Cl₂\nALLOW multiples or\nfractions\nIGNORE state symbols\neven if incorrect",
+     "solution_md": "**Answer: 2Cl⁻ → Cl₂ + 2e−.**\n\nAt the positive electrode the chloride ions are oxidised: each Cl− ion loses its extra electron, and two chloride ions must be discharged to release one neutral chlorine molecule, Cl₂. The two electrons they shed appear on the right-hand side of the half-equation. It is the mirror image of the negative electrode, where Mg²⁺ ions gain those electrons (Mg²⁺ + 2e− → Mg) — there the ions are reduced. The half-equation balances because there are two Cl atoms on each side and the charges even out at 2− on the left and 2− on the right.",
      "mark_points": [
       {
        "id": "2022-06-4-d-ii-MP1",
@@ -850,6 +1312,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2Cl⁻ → Cl₂ + 2e(−) ALLOW 2Cl⁻ − 2e(−)→ Cl₂\nALLOW multiples or\nfractions\nIGNORE state symbols\neven if incorrect",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:4-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -876,7 +1360,7 @@
      "problem_md": "Show that the empirical formula of the compound is CH₂O",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 40.0 6.7 53.3 0 marks for division by\n12 1 16 atomic numbers or\nupside-down calculation\nM2 3.33 6.7 3.33 ALLOW any number of sig\nfigs except 1\nAND\n1 2\nACCEPT alternative\nmethods",
+     "solution_md": "**Answer: CH₂O.**\n\n*Step 1 — masses from the percentages:* treat the printed percentages as masses in grams, so a sample of the compound contains 40 g of C, 6.7 g of H and 53.3 g of O.\n\n*Step 2 — moles:* divide each mass by its relative atomic mass — never by the atomic numbers. Moles of C = 40 ÷ 12 = 3.33; moles of H = 6.7 ÷ 1 = 6.7; moles of O = 53.3 ÷ 16 = 3.33.\n\n*Step 3 — simplest ratio:* the mole ratio is 3.33 : 6.7 : 3.33; dividing every term by the smallest gives 3.33 ÷ 3.33 = 1 and 6.7 ÷ 3.33 ≈ 2, so the whole-number ratio is 1 : 2 : 1.\n\nThat division delivers the ratio of atoms in the compound, and the ratio 1 : 2 : 1 is the empirical formula CH₂O.",
      "mark_points": [
       {
        "id": "2022-06-5-a-i-MP1",
@@ -900,6 +1384,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 40.0 6.7 53.3 0 marks for division by\n12 1 16 atomic numbers or\nupside-down calculation\nM2 3.33 6.7 3.33 ALLOW any number of sig\nfigs except 1\nAND\n1 2\nACCEPT alternative\nmethods",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:5-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -909,7 +1415,7 @@
      "problem_md": "Draw the structural formula of a compound with the molecular formula C₂H₄O₂",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "CH₃COOH ACCEPT HCOOCH₃\nOR OR",
+     "solution_md": "**Answer: CH₃COOH.**\n\nThe structural formula of a compound with the molecular formula C₂H₄O₂ is CH₃COOH (ethanoic acid). This shows a carboxyl group (-COOH) attached to a methyl group (-CH₃). HCOOCH₃ (methyl methanoate) is also acceptable.",
      "mark_points": [
       {
        "id": "2022-06-5-a-ii-MP1",
@@ -928,6 +1434,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "CH₃COOH ACCEPT HCOOCH₃\nOR OR",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:5-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -937,7 +1465,7 @@
      "problem_md": "Complete the equation for this reaction. 2HCOOH + Na₂CO₃ → + +",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2HCOOH + Na₂CO₃ → 2HCOONa + CO₂ + H₂O\nM1 CO₂ + H₂O IGNORE numbers in front\nof CO₂ and/or H₂O if only\nM1 scored\nM2 HCOONa and equation correctly balanced REJECT NaCOOH\nALLOW NaHCOO",
+     "solution_md": "**Answer: 2HCOOH + Na₂CO₃ → 2HCOONa + CO₂ + H₂O.**\n\nWhen methanoic acid reacts with sodium carbonate, it produces sodium methanoate, carbon dioxide gas, and water. The equation must be balanced, with 2 sodium methanoate molecules formed to balance the sodium atoms.",
      "mark_points": [
       {
        "id": "2022-06-5-b-i-MP1",
@@ -961,6 +1489,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2HCOOH + Na₂CO₃ → 2HCOONa + CO₂ + H₂O\nM1 CO₂ + H₂O IGNORE numbers in front\nof CO₂ and/or H₂O if only\nM1 scored\nM2 HCOONa and equation correctly balanced REJECT NaCOOH\nALLOW NaHCOO",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:5-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -970,7 +1520,7 @@
      "problem_md": "State what you would observe in this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "bubbles/ fizzing/ effervescence IGNORE gas given off\nALLOW sodium carbonate\ndisappears/dissolves",
+     "solution_md": "**Answer: Bubbles/fizzing/effervescence.**\n\nYou would observe bubbles, fizzing, or effervescence as carbon dioxide gas is produced and escapes from the solution. The sodium carbonate would also disappear as it dissolves and reacts.",
      "mark_points": [
       {
        "id": "2022-06-5-b-ii-MP1",
@@ -989,6 +1539,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "bubbles/ fizzing/ effervescence IGNORE gas given off\nALLOW sodium carbonate\ndisappears/dissolves",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:5-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -998,7 +1570,7 @@
      "problem_md": "Give the name of the ester that forms.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "propyl methanoate spelling must be correct\nALLOW propyl formate",
+     "solution_md": "**Answer: Propyl methanoate.**\n\nThe ester that forms from methanoic acid and propanol is called propyl methanoate. This follows the naming convention for esters, where the alcohol part (propanol) gives the first part of the name and the acid part (methanoic acid) gives the second part.",
      "mark_points": [
       {
        "id": "2022-06-5-c-i-MP1",
@@ -1017,6 +1589,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "propyl methanoate spelling must be correct\nALLOW propyl formate",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1026,7 +1620,7 @@
      "problem_md": "State what is meant by the ⇌ symbol.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "reversible reaction ALLOW reaction which\ngoes both ways\nIGNORE equilibrium",
+     "solution_md": "**Answer: Reversible reaction.**\n\nThe ⇌ symbol indicates that the reaction is reversible, meaning the reaction can proceed in both the forward direction (reactants to products) and the backward direction (products to reactants).",
      "mark_points": [
       {
        "id": "2022-06-5-c-ii-MP1",
@@ -1045,6 +1639,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "reversible reaction ALLOW reaction which\ngoes both ways\nIGNORE equilibrium",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1054,7 +1670,7 @@
      "problem_md": "When this reaction occurs in a sealed container, the reaction can reach dynamic equilibrium. Give one characteristic of a reaction at dynamic equilibrium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "forward and backward reactions occur at the same\nrate OWTTE\nOR\nconcentrations of reactants and products remain ALLOW\nconstant/stay the same/do not change amounts/moles/ratios of\nreactants and products\nremain constant\nREJECT concentrations of\nreactants and products\nare equal/the same",
+     "solution_md": "**Answer: Forward and backward reactions occur at the same rate.**\n\nAt dynamic equilibrium, the forward reaction and the backward reaction occur at the same rate. This means that while reactions are still happening, there is no overall change in the concentrations of reactants and products.",
      "mark_points": [
       {
        "id": "2022-06-5-c-iii-MP1",
@@ -1073,6 +1689,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "forward and backward reactions occur at the same\nrate OWTTE\nOR\nconcentrations of reactants and products remain ALLOW\nconstant/stay the same/do not change amounts/moles/ratios of\nreactants and products\nremain constant\nREJECT concentrations of\nreactants and products\nare equal/the same",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:5-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1082,7 +1720,7 @@
      "problem_md": "Give the name of this type of polymerisation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "condensation (polymerisation)",
+     "solution_md": "**Answer: Condensation (polymerisation).**\n\nThis type of polymerisation is called condensation polymerisation because it involves the formation of a small molecule (usually water) as a byproduct when the monomers join together.",
      "mark_points": [
       {
        "id": "2022-06-5-d-i-MP1",
@@ -1101,6 +1739,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "condensation (polymerisation)",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:5-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1110,7 +1770,7 @@
      "problem_md": "Draw the structural formulae of the two monomers used to make this polyester.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nM1 M2 ALLOW\nHOOCCH₂CH₂COOH for M1\nALLOW HOCH₂CH₂OH for\nM2\nREJECT OH—C once only",
+     "solution_md": "**Answer:**\n\nThe two monomers used to make this polyester are:\n- HOOCCH₂CH₂COOH (butanedioic acid)\n- HOCH₂CH₂OH (ethanediol)\n\nThese monomers react with each other, forming ester linkages and releasing water molecules to create the polyester chain.",
      "mark_points": [
       {
        "id": "2022-06-5-d-ii-MP1",
@@ -1129,6 +1789,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nM1 M2 ALLOW\nHOOCCH₂CH₂COOH for M1\nALLOW HOCH₂CH₂OH for\nM2\nREJECT OH—C once only",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:5-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1161,7 +1843,7 @@
      "problem_md": "This is the equation for the reaction in stage 1. TiO₂ + 2Cl₂ + C → TiCl₄ + CO₂ Calculate the volume, in dm³, of chlorine gas at rtp needed to react completely with 20 tonnes of titanium dioxide. Give your answer in standard form. [1 tonne = 106 g Mr of TiO₂ = 80] [molar volume of chlorine gas at rtp = 24 dm³] volume of chlorine gas = dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "correct answer with or\nwithout working scores 4\nM1 (moles of TiO₂ =) 20 × 10⁶ OR 2.5 × 10⁵ (mol) ACCEPT 250 000 (mol)\n80\nM2 (moles of Cl₂ =) 2.5 × 10⁵ x 2 OR 5.0 × 10⁵ (mol) ACCEPT 500 000 (mol)\nM3 (vol of Cl₂ =) 5.0 × 10⁵ × 24 OR 12 000 000 (dm³)\nM4 1.2 × 10⁷ (dm³) ALLOW ecf on M2 and\nM3\n6 x 106 scores 3\n3 x 106 scores 3\n6 000 000 scores 2\n3 000 000 scores 2\n2.083 x 104 scores 3",
+     "solution_md": "**Answer: 1.2 × 10⁷ dm³.**\n\n*Step 1:* Calculate the moles of titanium dioxide (TiO₂):\nmass of TiO₂ = 20 tonnes = 20 × 10⁶ g\nMr of TiO₂ = 80\nmoles of TiO₂ = (20 × 10⁶) ÷ 80 = 2.5 × 10⁵ mol\n\n*Step 2:* From the equation TiO₂ + 2Cl₂ + C → TiCl₄ + CO₂, the mole ratio of TiO₂ to Cl₂ is 1:2\nmoles of Cl₂ = 2.5 × 10⁵ × 2 = 5.0 × 10⁵ mol\n\n*Step 3:* Calculate the volume of chlorine gas at rtp:\nmolar volume of chlorine gas at rtp = 24 dm³\nvolume of Cl₂ = 5.0 × 10⁵ × 24 = 12,000,000 dm³\n\n*Step 4:* Express the answer in standard form:\n12,000,000 dm³ = 1.2 × 10⁷ dm³",
      "mark_points": [
       {
        "id": "2022-06-6-a-MP1",
@@ -1195,6 +1877,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "correct answer with or\nwithout working scores 4\nM1 (moles of TiO₂ =) 20 × 10⁶ OR 2.5 × 10⁵ (mol) ACCEPT 250 000 (mol)\n80\nM2 (moles of Cl₂ =) 2.5 × 10⁵ x 2 OR 5.0 × 10⁵ (mol) ACCEPT 500 000 (mol)\nM3 (vol of Cl₂ =) 5.0 × 10⁵ × 24 OR 12 000 000 (dm³)\nM4 1.2 × 10⁷ (dm³) ALLOW ecf on M2 and\nM3\n6 x 106 scores 3\n3 x 106 scores 3\n6 000 000 scores 2\n3 000 000 scores 2\n2.083 x 104 scores 3",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:6-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1204,7 +1908,7 @@
      "problem_md": "In stage 2, titanium(IV) chloride vapour is passed through molten magnesium in a container filled with argon. This is the equation for the reaction in stage 2. TiCl 4 + 2Mg → Ti + 2MgCl₂ Explain why the container is filled with argon rather than air.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following two points\nM1 argon is unreactive/inert\nM2 (so argon) will not react with/oxidise the ALLOW argon will not\nmagnesium react with/oxidise\ntitanium\nOR OR\noxygen (in air) will react with/oxidise the oxygen (in air) will react\nmagnesium with/oxidise the titanium",
+     "solution_md": "**Answer:** Argon is unreactive/inert, so it will not react with or oxidize the magnesium or titanium. Oxygen in air would react with and oxidize the magnesium or titanium, which would interfere with the reaction.",
      "mark_points": [
       {
        "id": "2022-06-6-b-MP1",
@@ -1228,6 +1932,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following two points\nM1 argon is unreactive/inert\nM2 (so argon) will not react with/oxidise the ALLOW argon will not\nmagnesium react with/oxidise\ntitanium\nOR OR\noxygen (in air) will react with/oxidise the oxygen (in air) will react\nmagnesium with/oxidise the titanium",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:6-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1237,7 +1963,7 @@
      "problem_md": "Aeroplanes are made of an alloy containing aluminium and titanium. Explain why the alloy is stronger than pure titanium metal. You may include diagrams in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following three all marks can be awarded\npoints from labelled diagrams\nM1 in pure titanium all atoms are the same size ALLOW cations/ions\nOR layers/atoms can slide over each other (making /particles in place of\nit soft /malleable) atoms throughout\nM2 the alloy has atoms of different sizes REJECT mention of\nmolecules once only\nM3 (which disrupts the structure so that)\natoms/layers do not/harder to slide over each\nother (making it stronger) OWTTE",
+     "solution_md": "**Answer:** In pure titanium, all atoms are the same size, allowing layers/atoms to slide over each other, making it soft/malleable. The alloy contains atoms of different sizes (from the aluminum), which disrupts the regular structure. This disruption makes it harder for atoms/layers to slide over each other, making the alloy stronger than pure titanium.",
      "mark_points": [
       {
        "id": "2022-06-6-c-MP1",
@@ -1266,6 +1992,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following three all marks can be awarded\npoints from labelled diagrams\nM1 in pure titanium all atoms are the same size ALLOW cations/ions\nOR layers/atoms can slide over each other (making /particles in place of\nit soft /malleable) atoms throughout\nM2 the alloy has atoms of different sizes REJECT mention of\nmolecules once only\nM3 (which disrupts the structure so that)\natoms/layers do not/harder to slide over each\nother (making it stronger) OWTTE",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:6-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1285,7 +2033,7 @@
      "problem_md": "The student notices that the bottom of the container turns black. Give the name of the black substance that forms on the bottom of the container.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "carbon ALLOW soot\nALLOW copper(II) oxide\n/copper oxide/CuO\nREJECT copper(I) oxide",
+     "solution_md": "**Answer: carbon (or soot or copper(II) oxide or CuO).**\n\nThe black substance that forms on the bottom of the container is carbon, which is also known as soot. This forms when there is incomplete combustion of the fuel. Copper(II) oxide (CuO) is also acceptable as it can form when copper reacts with oxygen in the presence of heat. Copper(I) oxide is not acceptable as it is not the black substance formed in this context.",
      "mark_points": [
       {
        "id": "2022-06-7-a-MP1",
@@ -1304,6 +2052,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "carbon ALLOW soot\nALLOW copper(II) oxide\n/copper oxide/CuO\nREJECT copper(I) oxide",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:7-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1313,7 +2083,7 @@
      "problem_md": "In one experiment, the student burns 0.92 g of ethanol. The student calculates that the heat energy absorbed by the water is 18.2 kJ. Show that the results of this experiment give an approximate value for the enthalpy of combustion of ethanol of ΔH = –900 kJ/mol. [Mr of ethanol = 46]",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (amount of ethanol) = 0.92 ÷ 46 OR 0.02(0) (mol)\nM2 (−)18.2 ÷ 0.02(0) = (−)910 (kJ/mol)\nALLOW alternative\nmethods",
+     "solution_md": "**Answer: ΔH = –910 kJ/mol ≈ –900 kJ/mol.**\n\n*Step 1:* Calculate the amount of ethanol burned in moles:\nAmount of ethanol = mass ÷ Mr = 0.92 g ÷ 46 = 0.020 mol\n\n*Step 2:* Calculate the enthalpy of combustion per mole:\nΔH = heat energy ÷ amount = –18.2 kJ ÷ 0.020 mol = –910 kJ/mol\n\nThis value is approximately –900 kJ/mol as required.",
      "mark_points": [
       {
        "id": "2022-06-7-b-MP1",
@@ -1337,6 +2107,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (amount of ethanol) = 0.92 ÷ 46 OR 0.02(0) (mol)\nM2 (−)18.2 ÷ 0.02(0) = (−)910 (kJ/mol)\nALLOW alternative\nmethods",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:7-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1346,7 +2138,7 @@
      "problem_md": "The data book value of ΔH for the combustion of ethanol is –1367 kJ/mol. Give two reasons why the student’s value is much lower than the data book value. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any 2 from\nM1 heat (energy)/ thermal energy was lost (to the\nsurroundings/apparatus)\nM2 incomplete combustion (of ethanol)\nM3 the ethanol was impure/ethanol evaporates",
+     "solution_md": "**Answer:**\n\n1. Heat energy was lost to the surroundings and apparatus, meaning not all the heat from combustion was absorbed by the water.\n\n2. Incomplete combustion of ethanol occurred, producing carbon monoxide or carbon instead of carbon dioxide, which releases less energy.",
      "mark_points": [
       {
        "id": "2022-06-7-c-MP1",
@@ -1365,6 +2157,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any 2 from\nM1 heat (energy)/ thermal energy was lost (to the\nsurroundings/apparatus)\nM2 incomplete combustion (of ethanol)\nM3 the ethanol was impure/ethanol evaporates",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:7-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1374,7 +2188,7 @@
      "problem_md": "Calculate the bond energy of the C H bond, using information from the equation and the table. C H bond energy = kJ/mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "correct answer with or\nwithout working scores 4\nM1 Σ bonds broken = 4 x C−H + 2 x 498 ALLOW 2 x 498 OR 996\nseen\nM2 Σ bonds formed = 2 x 805 + 4 x 463 OR 3462\nM3 4 x C−H + 996 − 3462 = − 890\nM4 C−H = 1576 ÷ 4 = 394 (kJ/mol) ALLOW ecf throughout\n839 without working\nscores 3\n616.5/617 without\nworking scores 3",
+     "solution_md": "**Answer: 394 kJ/mol for one C−H bond.**\n*Step 1 — bonds broken:* methane, CH₄, has four C−H bonds, and 2O₂ contains two O=O bonds at 498 kJ/mol each: 2 × 498 = 996 kJ.\n*Step 2 — bonds formed:* the products CO₂ + 2H₂O contain two C=O bonds (805 kJ/mol) and four O−H bonds (463 kJ/mol): 2 × 805 + 4 × 463 = 3462 kJ.\n*Step 3 —* the energy released forming bonds beats the O=O breaking energy by 3462 − 996 = 2466 kJ. For the overall ΔH to be −890 kJ/mol, the four C−H bonds must supply 2466 − 890 = 1576 kJ of breaking energy.\n*Step 4 —* so each C−H bond = 1576 ÷ 4 = 394 kJ/mol.",
      "mark_points": [
       {
        "id": "2022-06-7-d-i-MP1",
@@ -1422,6 +2236,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "correct answer with or\nwithout working scores 4\nM1 Σ bonds broken = 4 x C−H + 2 x 498 ALLOW 2 x 498 OR 996\nseen\nM2 Σ bonds formed = 2 x 805 + 4 x 463 OR 3462\nM3 4 x C−H + 996 − 3462 = − 890\nM4 C−H = 1576 ÷ 4 = 394 (kJ/mol) ALLOW ecf throughout\n839 without working\nscores 3\n616.5/617 without\nworking scores 3",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:7-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1431,7 +2267,7 @@
      "problem_md": "Complete the energy level diagram to show the products and ΔH. Energy CH₄ + 2O₂",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\n↑\nEnergy CH₄ + 2O₂\n¯¯¯¯¯¯¯¯¯¯¯\nΔH\nCO₂ + 2H₂O\n¯¯¯¯¯¯¯¯¯¯¯\nM1 horizontal line to show products in correct\nposition and correctly labelled\nM2 vertical line in correct position and labelled ACCEPT double headed\nΔH/− 890 (kJ/mol) arrow or arrow pointing\nfrom reactants level to\nproducts level\nREJECT arrow pointing\nfrom products level to\nreactants level\nIGNORE any attempts at\nincluding activation\nenergy\nIf endothermic reaction\nshown M2 can be\nawarded for correct\narrow/line labelled\nΔH/+890 (kJ/mol)",
+     "solution_md": "**Answer:**\n\nThe energy level diagram should show:\n- Reactants (CH₄ + 2O₂) at a higher energy level on the left\n- Products (CO₂ + 2H₂O) at a lower energy level on the right\n- A horizontal line at the products' energy level, correctly labeled\n- A vertical arrow pointing downward from the reactants to the products, labeled ΔH or –890 kJ/mol\n\nThis represents the exothermic nature of the combustion reaction, where energy is released (shown by the negative ΔH value).",
      "mark_points": [
       {
        "id": "2022-06-7-d-ii-MP1",
@@ -1467,6 +2303,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\n↑\nEnergy CH₄ + 2O₂\n¯¯¯¯¯¯¯¯¯¯¯\nΔH\nCO₂ + 2H₂O\n¯¯¯¯¯¯¯¯¯¯¯\nM1 horizontal line to show products in correct\nposition and correctly labelled\nM2 vertical line in correct position and labelled ACCEPT double headed\nΔH/− 890 (kJ/mol) arrow or arrow pointing\nfrom reactants level to\nproducts level\nREJECT arrow pointing\nfrom products level to\nreactants level\nIGNORE any attempts at\nincluding activation\nenergy\nIf endothermic reaction\nshown M2 can be\nawarded for correct\narrow/line labelled\nΔH/+890 (kJ/mol)",
+      "source_reference": "MS of record for 2022-06/2C (sha256 4778dbbbc90d0352… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2022-06/2C QP (extracted part of record)",
+       "2022-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2022-06-2C:7-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

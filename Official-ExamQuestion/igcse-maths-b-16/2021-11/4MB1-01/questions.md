@@ -1,6 +1,6 @@
 # 4MB1/01 — 2021-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-11:4MB1/01` · qp sha256 `64f6f85f23ffd9eb…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-11:4MB1/01` · qp sha256 `64f6f85f23ffd9eb…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -13,7 +13,10 @@ Write down all the letters of the above word that have
 exactly one line of symmetry …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A, E 1 B1 for both of these and no extras
 
@@ -24,7 +27,10 @@ exactly one line of symmetry …………… , ……………
 rotational symmetry of order 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > N, S 1 B1 for both of these and no extras
 
@@ -40,7 +46,10 @@ Show that 1 2 1 1 2 3 5 5 Show your working clearly.
 Show that 1 2 1 1 2 3 5 5 Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 12 2 1 1 2 2 M1 must see correct fractions for multiplying or
 > × or [1×] 2 + [ −1] + × 2 + ×
@@ -57,7 +66,10 @@ The nth term of a sequence is 3n2 + 2 Calculate the sum of the 4th term and the 
 The nth term of a sequence is 3n2 + 2 Calculate the sum of the 4th term and the 5th term of the sequence.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 5 3 3 5 four terms added including at least two products
 > NB for this questions we will not accept any
@@ -83,7 +95,10 @@ Using ruler and compasses only and showing all your construction lines, construc
 Using ruler and compasses only and showing all your construction lines, construct the bisector of angle PQR. P Q R
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 correct arcs on QP and QR and arcs from
 > these points to join to form bisector
@@ -104,7 +119,10 @@ Find the Highest Common Factor (HCF) of 216 and 540 You must show all your worki
 Find the Highest Common Factor (HCF) of 216 and 540 You must show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 216 = 2 × 2 × 2 ×3 × 3 × 3 M1 for correct prime factors of 216 and 540
 > 540 = 2 × 2 × 3 × 3 × 3 × 5 (may be on a factor tree)
@@ -138,7 +156,10 @@ Given that y = 3x6 − x³ dy find dx dy = ……………dx
 Given that y = 3x6 − x³ dy find dx dy = dx
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 18 x⁵ + 12 x −4 2 B2 oe fully correct (B1 for one correct term)
 
@@ -159,7 +180,10 @@ The diagram shows △ABC. DBCE and ACF are straight lines such that ∠ABD = 107
 ![diagram — official paper figure (qp.pdf p.4)](assets/asset_7_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [BAC = ]107 – 58 or 2 M1 complete method to find BAC or 49 marked
 > 180 – 107 = 73 and 180 – (“73” + 58) on the diagram
@@ -179,7 +203,10 @@ p, q, 17 and r are four integers such that p < q < 17 < r and r = p + 18 The med
 p, q, 17 and r are four integers such that p < q < 17 < r and r = p + 18 The median of p, q, 17 and r is 13 The mean of p, q, 17 and r is 15 Find the value of p, the value of q and the value of r. p = q = r =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > q + 17 3 M1 Use either median = 13 or mean = 15 to form
 > = 13 oe (q = 9) or
@@ -206,7 +233,10 @@ The straight line L is drawn on the grid. y L −3 −2 −1 O 1 2 3 x −1 −2
 ![grid — official paper figure (qp.pdf p.7) — shared with asset_9_q_grid_stem](assets/asset_9_q_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Gradient = −3 ÷ 1 oe 3 M1 for a correct method to work out the gradient,
 > accept −3 ÷ 1, −6 ÷ 2 oe or “m” = −3
@@ -226,7 +256,10 @@ The straight line L is drawn on the grid. y L −3 −2 −1 O 1 2 3 x −1 −2
 Write 1.2 × 10−4 as an ordinary number. 6 10144 5 10142
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.00012 1 B1
 > 142 144
@@ -238,7 +271,10 @@ Write 1.2 × 10−4 as an ordinary number. 6 10144 5 10142
 Calculate 5 105 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 605 × 10 or 6.05 × 10 or 2 M1
 > 1.2 × 10139 + [1 ×] 10137 or
@@ -259,7 +295,10 @@ A triangle has sides of length 8 cm, 10 cm and 15 cm. Calculate the size, in deg
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8² = 10² + 15² − 2 × 10 × 15 × cos A or 3 M1 for a correct start to a method to find any
 > 10² = 8² + 15² − 2 × 8 × 15 × cos A or angle in the triangle or 112.4° or 38.047...° (ie
@@ -293,7 +332,10 @@ x cm A 7.5 cm C E 8 cm 6 cm D A, B, C and D are points on a circle. EAB and EDC 
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_12_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7.5(7.5 + x) or 6 × 14 3 M1 for a start to using intersecting secant theorem
 > eg 7.5(7.5 + x) = 6 × 14 oe M1 for a correct equation in x
@@ -311,7 +353,10 @@ Without using a calculator, and showing all your working, express 75 + 243 in th
 Without using a calculator, and showing all your working, express 75 + 243 in the form a where a is a positive integer. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 75 = 5 3 or 3 M1 working must be shown
 > 243 = 9 3 or
@@ -329,7 +374,10 @@ For all values of x, 15 − 28x − 7x 2 = a + b(x + c)2 where a, b and c are in
 For all values of x, 15 − 28x − 7x 2 = a + b(x + c)² where a, b and c are integers. Find the value of a, the value of b and the value of c. a = b = c =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 2 × 7 × 3
 > = =2 7× 3
@@ -364,7 +412,10 @@ Solve the inequality 6x2 + 5x – 25 > 0 Show clear algebraic working.
 Solve the inequality 6x2 + 5x – 25 > 0 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (3x – 5)(2x + 5) 3 M1 expands to give 2 terms correctly or correct
 > substitution into correct formula (no errors) or
@@ -393,7 +444,10 @@ Solve the inequality 6x2 + 5x – 25 > 0 Show clear algebraic working.
 Simplify fully 6x4 y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2x8 y 2 2 B2 fully correct (B1 for 2 correct terms in a
 > product) allow 2 ( x 4 y )
@@ -407,7 +461,10 @@ Simplify fully 6x4 y
 Simplify fully (2a⁵b³)⁴
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 16a 20b12 2 B2 fully correct
 > (B1 for 2 correct terms in a product)
@@ -425,7 +482,10 @@ C Diagram NOT B accurately drawn 8.5 cm 12.6 cm A 8.0 cm E 3.2 cm D In the diagr
 Calculate the length of EB cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > BE 8 ⎡ 8 ⎤ 2 M1 a correct statement involving BE or correct
 > eg = = oe
@@ -442,7 +502,10 @@ Calculate the length of EB cm
 Calculate the length of AC cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AC 8 + 3.2 12.6 AC 2 M1 Allow ft if M1 gained in part (a). For a
 > eg = or = oe or
@@ -464,7 +527,10 @@ A B p 2 2q 3 17 4 Given that 3A 2B 7 0 find the value of p and the value of q. p
 A B p 2 2q 3 17 4 Given that 3A 2B 7 0 find the value of p and the value of q. p = q =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12 + 4p = 4 4 M1 An equation in p
 > Must be seen as an equation outside of a matrix
@@ -489,7 +555,10 @@ Solve the simultaneous equations 3x + 2y = −1 4x − 3y = −5.3 Show clear al
 Solve the simultaneous equations 3x + 2y = −1 4x − 3y = −5.3 Show clear algebraic working. x = y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9x + 6y = −3 12x + 8y = −4 4 M1 for coefficient of x or y the same in both
 > 8x – 6y = −10.6 12x – 9y = −15.9 equations and correct operation to eliminate
@@ -539,7 +608,10 @@ The diagram shows the right angled triangle ABC where ∠ABC is 90° and AC = 9 
 ![diagram — official paper figure (qp.pdf p.16)](assets/asset_20_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 BC 4 M1 Form an equation that allows BC to be found.
 > tan 23 = or = tan 67 oe
@@ -575,7 +647,10 @@ Given that a = −5 2 2a
 find the value of 2a 2 c
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 − 2 × −5 2 M1 Give benefit of the doubt if –52 used.
 > + 2 × (−5)² oe
@@ -590,7 +665,10 @@ find the value of 2a 2 c
 Write 2 in the form c x where x is a rational number. c
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1
 > 2 M1
@@ -626,7 +704,10 @@ Solid $A$ and solid $B$ are similar. The table gives information about the surfa
 Calculate the value of $x$.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > 312.5 ⎡ 5 ⎤
@@ -661,7 +742,10 @@ Ameer drove from his home to a business meeting. The distance that Ameer drove w
 Ameer drove from his home to a business meeting. The distance that Ameer drove was 210 km, to the nearest 10 km. The time that he took was 3 hours 25 minutes, to the nearest 5 minutes. Calculate the upper bound, in km / h to one decimal place, of Ameer’s average speed as he drove from his home to the business meeting km / h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 hours 22.5 mins, 3.375 hours, 202.5 mins, 4 3 27 11
 > M1 allow 3 , ,3 or
@@ -693,7 +777,10 @@ Express 2 as a single fraction in its simplest form. 2 x 4 x 2 6 x 4 x 16 Show c
 Express 2 as a single fraction in its simplest form. 2 x 4 x 2 6 x 4 x 16 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3( x + 2) − 4(2 x − 4) 4 M1 Express difference as single
 > oe fraction allow maximum of one sign
@@ -734,7 +821,10 @@ Garcia makes bags from fabric. Garcia buys a length of fabric that is 40 metres 
 …………… %
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 40 ÷ 0.8 or 4000 ÷ 80 [=50] 5 M1 Number of bags made. For this mark accept
 > × 40 ÷ 0.8 [=30] (number of bags at full price)
@@ -776,7 +866,10 @@ Complete the probability tree diagram. chess snooker win win 0.35 not win win no
 ![diagram — official paper figure (qp.pdf p.23)](assets/asset_26_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 (B1 for at least 3 probabilities correct,
 > correctly placed)
@@ -794,7 +887,10 @@ Complete the probability tree diagram. chess snooker win win 0.35 not win win no
 Find the probability that Neeta will win only one of the games.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.35 × 0.52 [= 0.182] or 3 M1 ft
 > 0.65 × 0.48 [= 0.312] or If tree is incorrect allow correct values or ft their
@@ -824,7 +920,10 @@ The diagram shows a shaded region, S, formed by removing a regular hexagon from 
 ![diagram — official paper figure (qp.pdf p.23)](assets/asset_27_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.5 × 8 × 8 × sin60° [= 16 3 ] or 5 M1 correct method to find area of one triangle,
 > trapezium, parallelogram or rectangle within
@@ -865,7 +964,10 @@ A bag contains n beads. There are 4 orange beads in the bag. The rest of the bea
 A bag contains n beads. There are 4 orange beads in the bag. The rest of the beads are purple. Donald is going to take at random 2 beads from the bag. The probability that both beads will be the same colour is Find the value of n. Show clear algebraic working. n =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 3 n−4 n−5 6 M1 one correct product for 2 beads the same colour or
 > × or × or
@@ -912,7 +1014,10 @@ A curve has equation y = x3 − 4x2 + 5x + 3 P and Q are two points on the curve
 A curve has equation y = x³ − 4x2 + 5x + 3 P and Q are two points on the curve. P is the point with coordinates (2, 5) The gradient of the tangent to the curve at P is equal to the gradient of the tangent to the curve at Q. Find the exact coordinates of Q. ( …………… , …………… )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡ dy ⎤ 2 5 M1 1 non-zero term correct
 > ⎢⎣ dx = ⎥⎦ 3 x − 8 x + 5

@@ -1,6 +1,6 @@
 # 4PH1/1PR — 2021-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-01:4PH1/1PR` · qp sha256 `29edd018de47b021…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-01:4PH1/1PR` · qp sha256 `29edd018de47b021…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 **(b)** Energy is transferred when a filament lamp is connected to a battery.
@@ -12,7 +12,10 @@ The boxes give some situations and some energy stores. Draw one straight line fr
 ![boxes — official paper figure (qp.pdf p.4)](assets/asset_1_a_boxes.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > -1 for each additional line
 
@@ -28,7 +31,10 @@ Which method of energy transfer takes place between the battery and the lamp?
 - **(D)** radiation
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A - electrical;
 
@@ -44,7 +50,10 @@ Which method of energy transfer takes place between the lamp and the surrounding
 - **(D)** sound radiation
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B - light radiation;
 > (Total for Question 1 = 6 marks)
@@ -64,7 +73,10 @@ Complete the table to show the missing parts of the electromagnetic spectrum. Th
 ![table — official paper figure (qp.pdf p.6)](assets/asset_2_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > thermometer part of spectrum
@@ -82,7 +94,10 @@ Complete the table to show the missing parts of the electromagnetic spectrum. Th
 Suggest why the lower part of each thermometer should be painted black.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any reference to absorption; allow reference to
 > reflection
@@ -96,7 +111,10 @@ Suggest why the lower part of each thermometer should be painted black.
 The equipment is left for a short period of time. The thermometers now show higher temperatures than before. State the part of the electromagnetic spectrum in this demonstration that would give the largest temperature increase.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > infrared/IR;
 > (Total for Question 2 = 6 marks)
@@ -114,7 +132,10 @@ The diagram shows two objects orbiting a star. not to scale Y X star
 Object X has a circular orbit around the star. State the type of object that has a circular orbit around a star.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > planet;
 
@@ -125,7 +146,10 @@ Object X has a circular orbit around the star. State the type of object that has
 Object Y has an elliptical orbit around the star. State the type of object that has an elliptical orbit around a star.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > comet; accept planet
 
@@ -136,7 +160,10 @@ Object Y has an elliptical orbit around the star. State the type of object that 
 Object X completes an orbit of the star in 35 days. The radius of its orbit is 1.5 × 10¹¹ m. Calculate the orbital speed of object X. orbital speed = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula;
 > conversion of 35 days into seconds;
@@ -169,7 +196,10 @@ The diagram shows apparatus used to investigate how the pressure of a gas varies
 The volume of the gas is kept constant by the flask. The volume of the gas is a control variable. State why it is important to keep a control variable constant throughout the investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that not doing so means impossible to tell what allow idea of a ‘fair
 > change caused the change in the dependent; test’
@@ -183,7 +213,10 @@ The volume of the gas is kept constant by the flask. The volume of the gas is a 
 Explain how these results show that there is a linear, but not proportional, relationship between the pressure of the gas and its temperature in °C.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight line; condone linear
 > (line) does not go through origin;
@@ -197,7 +230,10 @@ Use the graph to determine the value for absolute zero. temperature = °C
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_4_b_graph_stem](assets/asset_4_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > given line extrapolated to x-axis; accept in range –320 to
 > -280 degrees C
@@ -210,7 +246,10 @@ Use the graph to determine the value for absolute zero. temperature = °C
 Explain how the pressure of the gas changes as its temperature increases. Include ideas about particles in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from:
 > MP1 (increase in temperature) increases
@@ -231,7 +270,10 @@ Explain how the pressure of the gas changes as its temperature increases. Includ
 Calculate the pressure of the gas when its temperature is 340 °C. Assume the gas has a constant volume. pressure = kPa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of both temperatures to kelvin scale;
 > substitution;
@@ -253,7 +295,10 @@ Calculate the pressure of the gas when its temperature is 340 °C. Assume the ga
 The volume of the gas is constant in the investigation. Give the name of the other quantity that must be constant for the calculation to be correct.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > number of {particles/moles/mass/molecules} of gas accept type of gas
 > (Total for Question 4 = 13 marks)
@@ -271,7 +316,10 @@ A student does an investigation to show how the velocity of a toy car changes wh
 Calculate the distance travelled by the car during the first 0.4 seconds. distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any attempt at finding the area/ “area = distance”
 > stated;
@@ -291,7 +339,10 @@ Calculate the distance travelled by the car during the first 0.4 seconds. distan
 Calculate the acceleration of the car between 0.40 s and 0.45 s. acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that acceleration = gradient;
 > gradient = (-)4.3 / 0.05;
@@ -304,7 +355,10 @@ Calculate the acceleration of the car between 0.40 s and 0.45 s. acceleration = 
 State the formula linking resultant force, mass and acceleration.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (resultant) force = mass x acceleration / F = ma
 
@@ -315,7 +369,10 @@ State the formula linking resultant force, mass and acceleration.
 The car has a mass of 0.13 kg. Calculate the resultant force on the car as it slows down. resultant force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation; allow ECF from (i)
@@ -332,7 +389,10 @@ A piece of soft material is fixed to the front of the toy car. Explain how this 
 ![graph — official paper figure (qp.pdf p.12) — shared with asset_5_c_graph_stem](assets/asset_5_c_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > increases time of collision;
 > any reference to shallower gradient on graph;
@@ -352,7 +412,10 @@ The diagram shows a ray of light travelling from air into glass. 29 ° air glass
 Use a protractor to determine the angle of refraction. angle of refraction = degrees
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 17 (degrees); Allow in range 15-19
 > degrees
@@ -364,7 +427,10 @@ Use a protractor to determine the angle of refraction. angle of refraction = deg
 State the formula linking refractive index, angle of incidence and angle of refraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > refractive index = sin(i) / sin (r); accept n or η for
 > refractive index
@@ -378,7 +444,10 @@ State the formula linking refractive index, angle of incidence and angle of refr
 Calculate the refractive index of this glass. refractive index =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ecf from (a)
 > evaluation of either sine correctly;
@@ -406,7 +475,10 @@ Describe the relationship shown by the graph.
 ![graph — official paper figure (qp.pdf p.16) — shared with asset_7_a_graph_stem](assets/asset_7_a_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > as pressure increases, volume decreases; ORA
 > pattern statement relating to gradient;
@@ -422,7 +494,10 @@ Describe the relationship shown by the graph.
 State the formula linking pressure difference, height, gravitational field strength and density.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure = depth × gravitational field strength × density; allow recognised
 > symbols
@@ -440,7 +515,10 @@ State the formula linking pressure difference, height, gravitational field stren
 The depth of the fizzy water in the glass is 22 cm. The density of the fizzy water is 1080 kg/m³. Calculate the pressure difference at the bottom of the glass due to the fizzy water. pressure difference = Pa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -458,7 +536,10 @@ The depth of the fizzy water in the glass is 22 cm. The density of the fizzy wat
 Calculate the pressure of the gas in the bubble when the bubble is at the bottom of the glass. [atmospheric pressure = 101 000 Pa] pressure = Pa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 103 000 (Pa) accept 103 400 (Pa)
 > allow ECF
@@ -470,7 +551,10 @@ Calculate the pressure of the gas in the bubble when the bubble is at the bottom
 When a bubble is at the top of the glass, the pressure of the gas in the bubble is equal to 101 000 Pa and the bubble has a volume of 0.084 cm³. Calculate the volume of the gas in the bubble when the bubble is at the bottom of the glass. Assume the temperature of the gas remains constant. volume = cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; allow ECF from (iv)
 > rearrangement; e.g. 98624 gives
@@ -490,7 +574,10 @@ A force called upthrust acts vertically upwards on the bubble. When the bubble i
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_7_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > vertical arrow upwards labelled upthrust;
 > vertical arrow downwards labelled weight; ignore drag
@@ -511,7 +598,10 @@ The diagram shows a bar magnet. Draw four magnetic field lines around the bar ma
 ![diagram — official paper figure (qp.pdf p.20)](assets/asset_8_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > at least four lines leaving/entering poles; accept part loops
 > ignore field lines that
@@ -529,7 +619,10 @@ The diagram shows a loop of wire connected to the terminals of a voltmeter. magn
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_8_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of wire cutting field lines; allow higher order ideas
 > involving flux linkage
@@ -551,7 +644,10 @@ The diagram shows two students holding a piece of string with a box attached. Th
 ![diagram — official paper figure (qp.pdf p.23)](assets/asset_9_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any FIVE from:
 > MP1 reference to Doppler effect;
@@ -580,7 +676,10 @@ The diagram shows two students holding a piece of string with a box attached. Th
 Uranium-235 captures a neutron and undergoes nuclear fission in a chain reaction. The equation shows a possible nuclear fission reaction. 235 92 U + 10 n → 97 40 Zr + 135 1 52 Te + x 0 n Calculate x, the number of neutrons released by this fission reaction. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 236 – (97 + 135); answer of 4 scores 2
 > $x = 4$;
@@ -592,7 +691,10 @@ Uranium-235 captures a neutron and undergoes nuclear fission in a chain reaction
 Describe what is meant by a chain reaction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (fission) releases neutrons;
 > neutrons can be captured by other uranium nuclei;
@@ -605,7 +707,10 @@ Describe what is meant by a chain reaction.
 Iodine-129 is an isotope found in radioactive waste from nuclear power stations. Iodine-129 has a half-life of approximately 15 million years. A sample of iodine-129 has an activity of 72 kBq. Show that the time required for the sample to have an activity less than 5 kBq is approximately 60 million years.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of halving of 72 (kBq);
 > evidence of four half-lives required;
@@ -620,7 +725,10 @@ Iodine-129 is an isotope found in radioactive waste from nuclear power stations.
 Some radioactive waste from nuclear power stations has a very long half-life. Discuss precautions that must be taken when disposing of this radioactive waste.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any FIVE from:
 > MP1 Idea of strong containers;
@@ -648,7 +756,10 @@ A student uses this apparatus to investigate the force needed to pull a block al
 State the formula linking work done, force and distance moved in the direction of the force.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > work done = force × distance (travelled); allow accepted symbols
 
@@ -659,7 +770,10 @@ State the formula linking work done, force and distance moved in the direction o
 The student pulls the block 0.89 m along the ramp with a force of 26 N. Show that the work done on the block by the 26 N force is about 23 J.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -674,7 +788,10 @@ The student pulls the block 0.89 m along the ramp with a force of 26 N. Show tha
 The block has a mass of 1.3 kg and moves vertically upwards 0.11 m. Calculate the increase in the gravitational potential energy (GPE) store of the block between the bottom and the top of the ramp. increase in GPE = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of recall of formula GPE = mgh;
 > substitution; allow g = 9.8(1) (N/kg)
@@ -693,7 +810,10 @@ The block has a mass of 1.3 kg and moves vertically upwards 0.11 m. Calculate th
 Explain why the work done to move the block along the ramp is greater than the increase in the GPE store of the block.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from:
 > any reference to friction/air resistance;
@@ -709,7 +829,10 @@ Explain why the work done to move the block along the ramp is greater than the i
 The student suggests it is better to use a less steep ramp to raise the block through the same vertical height. Discuss an advantage and a disadvantage of using a less steep ramp.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from:
 > lower force required;
@@ -743,7 +866,10 @@ Draw the circuit diagram for this electrical circuit. The variable resistor has 
 ![diagram — official paper figure (qp.pdf p.29)](assets/asset_12_a_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct symbol for resistor;
 > correct symbol for cell;
@@ -761,7 +887,10 @@ Draw a voltmeter on the diagram to measure the voltage of the variable resistor.
 ![diagram — official paper figure (qp.pdf p.29) — shared with 12(a)(i)](assets/asset_12_a_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltmeter symbol is correct and in parallel with
 > any component;
@@ -774,7 +903,10 @@ Draw a voltmeter on the diagram to measure the voltage of the variable resistor.
 Explain how the voltage across the variable resistor changes if more mass is added to the end of the elastic string.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FOUR from:
 > stretchy resistor increases in resistance (when
@@ -796,7 +928,10 @@ Explain how the voltage across the variable resistor changes if more mass is add
 State the independent variable in the student’s investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltage; allow ‘V’
 
@@ -809,7 +944,10 @@ Plot the student’s results on the grid.
 ![grid — official paper figure (qp.pdf p.31)](assets/asset_12_c_ii_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scale chosen (>50% of grid used); ignore orientation
 > axes labelled with quantities and unit;
@@ -822,7 +960,10 @@ Plot the student’s results on the grid.
 Draw a line of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct best fit line judged by eye;
 > (Total for Question 12 = 15 marks)

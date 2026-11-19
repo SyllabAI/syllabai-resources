@@ -1,6 +1,6 @@
 # 4MB1/02 — 2021-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-01:4MB1/02` · qp sha256 `23913a24ad102904…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-01:4MB1/02` · qp sha256 `23913a24ad102904…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -13,7 +13,10 @@ The following formula can be used to change a temperature f degrees Fahrenheit t
 Make f the subject of c = Sean and Kate measure the temperature of a heated iron bar. Sean measures the temperature of the iron bar as x degrees Fahrenheit. Kate measures the temperature of the iron bar as y degrees Celsius. Given that x = 2y …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9 c f 32 3
 > c = f − 32 or 9c = 5 f − 160 or = − oe M1 Multiplying by or × by 9 and multiplying out
@@ -45,7 +48,10 @@ Make f the subject of c = Sean and Kate measure the temperature of a heated iron
 find the temperature, in degrees Fahrenheit, of the iron bar.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 ( x − 32 ) 5 ( 2 y − 32 ) 2 M1 Form a correct equation in terms of x(allow f) or
 > x = 2× or y = or y (allow c) but not both.
@@ -68,7 +74,10 @@ The Earth is assumed to move around the Sun in a circular orbit of radius 1.5 ×
 The Earth is assumed to move around the Sun in a circular orbit of radius 1.5 × 108 km. Assuming that the Earth takes 365 days to complete one orbit of the Sun, calculate the average speed, in m/s to 3 significant figures, of the Earth as it orbits the Sun.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 365 × 24 × 60 × 60 [=31536000] or 4 M1 Convert days to seconds or km to m, may be
 > 1.5 ×108 ×1000 ⎡⎣ = 1.5 ×1011 ⎤⎦ seen within a calculation eg [ 2 × π ×]1.5 ×108 ×1000
@@ -96,7 +105,10 @@ Figure 1 Figure 1 shows circle QRST with centre O. SQ is a diameter of the circl
 ![diagram — official paper figure (qp.pdf p.5)](assets/asset_3_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > States or uses ∠SRQ or ∠STQ = 90º 5 B1 may be implied by a correct use of Pythagoras.
 > May be marked on diagram
@@ -123,7 +135,10 @@ Complete the probability tree diagram below. Day Alan’s result Alan wins Sunda
 ![diagram — official paper figure (qp.pdf p.8) — shared with asset_4_a_diagram_stem](assets/asset_4_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 1
 > Win B1 and correctly placed
@@ -145,7 +160,10 @@ Complete the probability tree diagram below. Day Alan’s result Alan wins Sunda
 Find the expected number of games Alan will win in a week of seven days.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 2 M1 correct method to find the expected score. Allow
 > ×1 + × 6 or ft from their tree diagram if they are probabilities
@@ -170,7 +188,10 @@ Show all this information on the Venn diagram, giving the number of elements in 
 ![diagram — official paper figure (qp.pdf p.10)](assets/asset_5_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 B1 x and y correctly placed
 > A B B1 24 – x, 25 – x and 27 – x correctly placed oe
@@ -190,7 +211,10 @@ Show all this information on the Venn diagram, giving the number of elements in 
 find an expression for y in terms of x. Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > " x − 4"+ "24 − x "+ " x − 3"+ "25 − x "+ " x " 2 M1ft their diagram. For the sum of all regions = 100
 > + "27 − x "+ " x + 3"+ " y " = 100 as long as no regions are blank and the Venn diagram
@@ -206,7 +230,10 @@ Using your Venn diagram and your answer to part (b), find the greatest possible 
 ![diagram — official paper figure (qp.pdf p.10) — shared with 5(a)](assets/asset_5_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Considering one of 3 M1 (allow > 0 or = 0 for this mark only) or M1 for
 > "28 – x", "27 – x", "25– x" or "24 – x" ≥ 0 24 stated with no reasons. Ft Venn diagram for any
@@ -225,7 +252,10 @@ Using your Venn diagram and your answer to part (b), find the greatest possible 
 Find the probability that this element is in the set ( B ∩ C ʹ ) ∪ ( B ʹ ∩ C ).
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 48 − 27 55 − 27 2 "24 − x "+ " x − 3"+ "25 − x "+ " x + 3"
 > + M1 Allow Allow
@@ -247,7 +277,10 @@ Find the probability that this element is in the set ( B ∩ C ʹ ) ∪ ( B ʹ �
 Solve the inequality 3x + 5 > 7x − 9
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3x − 7 x > −9 − 5 oe 2 M1 For collecting like terms together on opposite sides
 > Allow one sign error and Allow = > <
@@ -261,7 +294,10 @@ Solve the inequality 3x + 5 > 7x − 9
 Represent your solution on the number line on the next page.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 B1 ft but only if (i) is an inequality. Line should go to
 > Open circle at 3 and –7 or if it is shorter have an arrow on the end. Allow if
@@ -275,7 +311,10 @@ Represent your solution on the number line on the next page.
 Solve the inequality x² + 5x − 6 ≥ 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( x + 6)( x −1) [≥ 0] 3 M1 for a method to solve the correct quadratic
 > equation.
@@ -293,7 +332,10 @@ Solve the inequality x² + 5x − 6 ≥ 0
 Represent your solution on the number line on the next page.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Closed circle at 1 B1 If incorrect we can ft an inequality of the form
 > –6 and 1 and lines to x a, x b where −7 a < b 7
@@ -307,7 +349,10 @@ Represent your solution on the number line on the next page.
 Write down the set of values for which both 3x + 5 > 7x − 9 and x² + 5x − 6 ≥ 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x − 6 and 2 B2ft For both parts with correct inequality signs.
 > 1
@@ -338,7 +383,10 @@ Given that $a$ is inversely proportional to $\sqrt{b}$ and $b$ is inversely prop
 |  | 135 |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ p 1 ⎞ 6 p22
 > ⎜a = or ap = ⎟ or M1 Allow equivalent statements eg a =
@@ -389,7 +437,10 @@ cm accurately drawn 6 cm A C E D Figure 2 Figure 2 shows a kite ABCD in which AB
 Calculate the length, in cm, of AC.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (x² =) 82 + 62 2 M1 Correct use of Pythagoras’ theorem within ABC
 > 10 A1
@@ -401,7 +452,10 @@ Calculate the length, in cm, of AC.
 Calculate the area, in cm², of ABCD.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 2 M1for a fully correct formula for the area.
 > 2× × 6×8
@@ -414,7 +468,10 @@ Calculate the area, in cm², of ABCD.
 Show that BE = 4.8 cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 2 M1 A correct method to find BE. If a different
 > × BE × "10" = 24 oe correct method is used and they give an awrt 4.8 due
@@ -432,7 +489,10 @@ Show that BE = 4.8 cm
 Prove that triangle ABE is similar to triangle BCE.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Method 1 - Show 2 of
 > ∠ACB = ∠ABE oe or M2 Show either by argument or calculation that 2
@@ -483,7 +543,10 @@ On the grid, draw and label triangle A. Triangle B is the image of triangle A un
 ![grid — official paper figure (qp.pdf p.19)](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Points plotted joined 1 B1 throughout only penalise lack of labelling if there is any ambiguity
 > and labelled then penalise with first B mark gained and then interpret as generously
@@ -500,7 +563,10 @@ On the grid, draw and label triangle B. Triangle C is the image of triangle A un
 ![grid — official paper figure (qp.pdf p.19) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (–2, –1), (–5, –1) and 2 B2ft fully correct ft their triangle A
 > (–2, –3) drawn, B1ft for 2 correct points or a reflection in either axis or the line y = x
@@ -513,7 +579,10 @@ On the grid, draw and label triangle B. Triangle C is the image of triangle A un
 Find the matrix product M 2 5 2 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −2 −5 −2 ⎞ 2 M1 Correct dimensions and at least 2 correct elements
 >  A1 Correct matrix
@@ -528,7 +597,10 @@ Hence, on the grid, draw and label triangle C.
 ![grid — official paper figure (qp.pdf p.19) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (–2,1), (–5,1) and 1 B1 ft their answer to (c) if not plotted correctly
 > (–2,3) drawn, joined
@@ -541,7 +613,10 @@ Hence, on the grid, draw and label triangle C.
 Describe fully the single transformation that maps triangle B onto triangle C. The single transformation that maps triangle B onto triangle C is represented by the matrix N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Reflection in x-axis 2 Mark this part independently of their graph
 > M1 The word Reflection and a line of reflection given (line may be
@@ -560,7 +635,10 @@ State, giving a reason, the matrix N².
 ![grid — official paper figure (qp.pdf p.19) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛1 0⎞ 2 B1 Matrix
 >  1 0 ⎞ ⎛ 1 0 ⎞⎛ 1 0 ⎞
@@ -584,7 +662,10 @@ B Diagram NOT accurately drawn N P O A M Figure 3 → → Figure 3 shows the tri
 BM (ii) OP
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6a – 6b 3 B1
 
@@ -595,7 +676,10 @@ BM (ii) OP
 Hence show that O, P and N are collinear. Given that | a | = | b | = 1 cm and that ∠AOB = 70°
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 4 M1 Correct method to find ON or PN
 > ON = 12a+ ( 6b − 12a ) [ = 6a + 3b] oe or
@@ -622,7 +706,10 @@ Hence show that O, P and N are collinear. Given that | a | = | b | = 1 cm and th
 find the length, in cm to 3 significant figures, of OP. [ Cosine rule: $a^2$ = $b^2$ + $c^2$ − 2bc cos A ]
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 2
 > OP = 2 + 4 − 2 × 2 × 4 × cos110 or 3 M1 follow through their vector OP or a correct
@@ -655,7 +742,10 @@ Complete the table of values for $y = f(x)$
 | $y$ | $-28$ | $-5.9$ |  | $17.4$ | $20$ |  | $11$ | $0.9$ | $-12$ |  | $-43$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9, 17.6, –26.9 3 B3 Penalise values incorrectly rounded or truncated only
 > once. (unrounded correct values are 9, 17.625, –26.875)
@@ -675,7 +765,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![grid — official paper figure (qp.pdf p.27)](assets/asset_11_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct curve 3 M1 Attempts to plot the 11 points with at least 6 correct ±1
 > small square. (Allow if curve goes through the points)
@@ -695,7 +788,10 @@ Using your graph, find the x coordinates of these two turning points on the curv
 ![graph — official paper figure (qp.pdf p.27) — shared with asset_11_b_grid](assets/asset_11_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > f(x) = 0 seen or used 3 M1
 > –1.3, 1.5 A2ft Allow value either side of where their graph crosses
@@ -715,7 +811,10 @@ Referring to your graph, determine which of these two turning points is a maximu
 ![grid — official paper figure (qp.pdf p.27) — shared with asset_11_b_grid](assets/asset_11_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > At x = –1.3 f(x) is 4 M1 Reference to gradient of f(x) change of sign of f(x) or 2nd
 > increasing so derivative of g(x).
@@ -741,7 +840,10 @@ Indre buys 1000 Hungarian dolls in Budapest to sell in Austria. She pays in Hung
 Calculate the total cost, in forints, of the 1000 dolls that Indre buys. Indre has to pay 100 euros to transport the dolls from Hungary so that she can sell them in Austria. Initially the price of each small doll that Indre sells is 8 euros and the price of each large doll that Indre sells is 40 euros. She sells 80% of the small dolls and of the large dolls at these prices. Indre then reduces the price of each of her remaining dolls by 40% She sells all of the remaining dolls. When Indre bought the dolls, the exchange rate was 1 euro = 327.6 forints.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 1 3 M1 Method to find the correct number of either size of doll.
 > ×1000 ( = 800 ) or ×1000 ( = 200 ) oe
@@ -756,7 +858,10 @@ Calculate the total cost, in forints, of the 1000 dolls that Indre buys. Indre h
 Calculate the total profit, in euros to 2 decimal places, that Indre made by selling all 1000 dolls.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Working must be seen in part (b) May work in forints
 > We will follow through their number of dolls in part(a)
@@ -797,7 +902,10 @@ Calculate the total profit, in euros to 2 decimal places, that Indre made by sel
 Calculate the percentage profit, to 3 significant figures, that Indre made.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "2 460.04" "13488" 2 M1 Ft values from part (b) Allow "their
 > ×100 or ×100
@@ -812,7 +920,10 @@ Calculate the percentage profit, to 3 significant figures, that Indre made.
 State how the percentage profit in part (c) (i) would be affected if the total profit calculated in part (b) had been in forints.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > The percentage profit would 1 B1 indep
 > have been the same.

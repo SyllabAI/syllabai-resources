@@ -1,6 +1,6 @@
 # 4MB1/02 — 2026-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2026-06:4MB1/02` · qp sha256 `2e25b25b027253aa…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2026-06:4MB1/02` · qp sha256 `2e25b25b027253aa…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -13,7 +13,10 @@ A shop sells 1 kg of apples for \$a and 1 kg of potatoes for \$p Meg buys 8 kg o
 Write down a formula for T in terms of a and p Given that 4a 5 p 2a 15 p
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > T = 8a + 5 p 2 B2 fully correct
 > (B1 for 8a + 5 p or T = 8a ± ... p or T = ...a + 5 p )
@@ -25,7 +28,10 @@ Write down a formula for T in terms of a and p Given that 4a 5 p 2a 15 p
 find the total cost of 8 kg of apples and 5 kg of potatoes by first solving these simultaneous equations. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4a + 5 p = 35 12a + 15 p = 105 4 M1 for coefficient of a or p the same in both
 > 4a + 30 p = 140 or 2a + 15 p = 70 or equations and correct operation to eliminate selected
@@ -59,7 +65,10 @@ E is the universal set and A, B and C are three sets such that E 1, 2, 3, 4, 5, 
 List the members of the set A ∩ B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7, 9, 11 1 B1 cao allow brackets. Do not isw
 
@@ -70,7 +79,10 @@ List the members of the set A ∩ B
 Find n A B The set D is such that D ⊂ B and D ⊂ C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > × 3.5 + 15 × p = 70 ⇒ p = ... 2
 > Working must be shown if a or p is incorrect
@@ -86,7 +98,10 @@ Find n A B The set D is such that D ⊂ B and D ⊂ C
 Find the maximum value of n D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B ∩ C or 1, 2, 3, 5, 6, 10, 15 or 2 M1 for realising they need to find B ∩ C if writing the list allow one
 > 1, 3, 5, 15 omission
@@ -104,7 +119,10 @@ A B C 1 4 2 6 2 x
 Find 5A − 3B The determinant of BC is 588 Given that x > 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 5 24 ⎞ 2 B2 fully correct matrix
 >  (B1 for a 2 × 2 matrix with 2 or 3 terms correct.
@@ -117,7 +135,10 @@ Find 5A − 3B The determinant of BC is 588 Given that x > 0
 find the value of x a b Determinant of matrix ad bc c d
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > BC = −20 − 6 x −5 x + 9 4 M1 For a 2 × 2 matrix with 2 or 3 terms correct.
 >  8 + 12 x 2 x − 18 
@@ -155,7 +176,10 @@ Cone L 30 cm 50 cm Cone J K x cm Figure 1 A right circular cone J has height 50 
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_4_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > r 30
 > or r = 3 x 5 M1 for a correct method to find the base radius of the small cone
@@ -198,7 +222,10 @@ E Diagram NOT D F accurately drawn C 5 cm G H Figure 3 Figure 3 shows part of a 
 Show that EFG 156° Given that DG = 5cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 2 M1 Finding the sum of the interior angles or the exterior angle of
 > [ = 24] or (15 − 2) ×180[= 2340]
@@ -220,7 +247,10 @@ Show that EFG 156° Given that DG = 5cm
 find the perimeter, in cm to one decimal place, of the 15-sided polygon. Show all your working. Sum of interior angles of polygon 2n 4 right angles Sine rule a b c sin A sin B sin C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠EGD or ∠FEG =
 > 180 − 156
@@ -274,7 +304,10 @@ A particle P is moving along a straight line. At time t seconds, the displacemen
 A particle P is moving along a straight line. At time t seconds, the displacement, x metres, of P from a fixed point O on the line is given by x t 3 10t 2 0 ≤ t ≤ 10 At time t seconds the velocity of P is v m/s Find the range of values for the acceleration of P, in m/s 2 , when v > 9.25 Show all your working. The solutions of ax 2 bx c 0 where a 0 are given by: b b 2 4ac x 2a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7 M1 Attempt to differentiate t → t
 > n n −1
@@ -316,7 +349,10 @@ On the grid, draw and label triangle C Triangle B is transformed to triangle D u
 ![grid — official paper figure (qp.pdf p.17)](assets/asset_7_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct triangle drawn 2 B2 correct triangle drawn
 > (–2, 0) (–4, –6) (0, –4) (B1 for 2 correct points or for a reflection in the x-axis)
@@ -330,7 +366,10 @@ On the grid, draw and label triangle D
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_7_a_grid](assets/asset_7_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct triangle drawn 3 B3 correct triangle drawn
 > (–2, 3) (–1, 6) (–3, 5) B2 for 2 correct points
@@ -347,7 +386,10 @@ Describe fully the single transformation that maps triangle A onto triangle B Sh
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_7_a_grid](assets/asset_7_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Rotation 4 B1 for rotation and no other transformations given
 > 1 2 M1 allow awrt 3sf or 2 sf if working shown
@@ -393,7 +435,10 @@ The table below shows information about the time, in minutes, it takes each of 5
 Calculate an estimate, in minutes, for the mean time it takes for these 50 teachers to travel to work. Below is some information about how these 50 teachers travel to work. n teachers walk and travel by bus 21 teachers walk 34 teachers travel by bus 6 teachers do not walk and do not travel by bus Rosa selects at random 2 teachers from those who walk.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 21× 4 + 23.5 × 6 + 27.5 × 23 + 32.5 ×12 + 47.5 × 5 [ = 1485] 4 M2 for at least 3 correct products using midpoints with
 > intention to add. Allow
@@ -413,7 +458,10 @@ Calculate an estimate, in minutes, for the mean time it takes for these 50 teach
 Find the probability that exactly one of these 2 teachers also travels by bus.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 M1 Venn diagram (no need for labels) or for setting up
 > (W) (B) equation in terms of n
@@ -447,7 +495,10 @@ Each year Umera goes on a skiing holiday in France. In 2023, the cost of her fli
 Calculate the percentage increase in the cost of her flights from 2023 to 2024 The plane takes 2 hours 54 minutes to fly to France at an average speed of 640 km/h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 315 315 − 250 2 M1 for a correct method
 > - 100 oe or oe
@@ -461,7 +512,10 @@ Calculate the percentage increase in the cost of her flights from 2023 to 2024 T
 Calculate the total distance, in kilometres, the plane travels to France. The cost to hire skis is 680 euros. The cost to buy a lift pass is 200 euros. The exchange rate is \$1 = x euros Umera pays \$612 to hire the skis.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 54 3 M1 changing time to a single unit
 > 2+ [ = 2.9] or 120 + 54 [ = 174]
@@ -476,7 +530,10 @@ Calculate the total distance, in kilometres, the plane travels to France. The co
 Using the same exchange rate, calculate in \$, the cost to buy a lift pass. Umera stays in a hotel while on holiday. She makes 3 separate payments to cover the total cost of staying in the hotel. The 1st payment is 560 euros. The 2nd payment is of the total cost. The 3rd payment is 28% of the total cost.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 612 3 M1 correct method to find the exchange rate
 > [ = 0.9] or 680 ⎡⎢ = 10 = 1.111...⎤⎥
@@ -494,7 +551,10 @@ Using the same exchange rate, calculate in \$, the cost to buy a lift pass. Umer
 Calculate, in euros, 28% of the total cost.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 28 4 M1 to work out what fraction of the total the 2nd and 3rd payment are or
 > 560 + c+ c = c oe or making a correct equation for the total cost
@@ -529,7 +589,10 @@ By drawing a suitable straight line on the grid, find estimates, to one decimal 
 ![grid — official paper figure (qp.pdf p.28) — shared with asset_10_a_grid_stem](assets/asset_10_a_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y = 3 − 0.5x or Straight line passing 3 M1 equation of correct line seen. Implied by correct line drawn
 > through at least 2 of (–2, 4) (0, 3)
@@ -549,7 +612,10 @@ Complete the table of values for x x 6 y 2 2 Give your values of y to one decima
 ![figure — official paper figure (qp.pdf p.28)](assets/asset_10_10-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6, 11.2, 2, 3 B3 4 correct allow 11.2 or better (11.1935) and allow 0.8 or
 > 0.8 better(0.8065)
@@ -571,7 +637,10 @@ On the grid, plot the points from your completed table and join them to form a s
 ![figure — official paper figure (qp.pdf p.28)](assets/asset_10_10-c.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 3 B3 fully correct graph
 > curve drawn B2 At least 5 points plotted correctly and joined by a smooth curve,
@@ -587,7 +656,10 @@ On the grid, plot the points from your completed table and join them to form a s
 Write down the coordinates of these 2 points of intersection.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (–1, 10) and 1 B1 both correct (condone missing brackets) Allow values between
 > (3, 6) -1 and -1.1 for x co-ordinate and 10 and 10.1 for y co-ordinate
@@ -606,7 +678,10 @@ Work out the equation of the line that passes through these 2 points of intersec
 ![grid — official paper figure (qp.pdf p.28) — shared with asset_10_a_grid_stem](assets/asset_10_a_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 ft their coordinates in (i) For a correct method to find the
 > gradient. If co-ordinates incorrect, working must be shown.
@@ -627,7 +702,10 @@ The three functions f, g and h are defined as 5x + 2 f : x ↦ 2x + 3 g : x ↦ 
 State the value of x that must be excluded from any domain of f
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 allow –1.5 or x = −1.5 or x ≠ −1.5
 > −
@@ -639,7 +717,10 @@ State the value of x that must be excluded from any domain of f
 Write down the range of g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 allow use of y and g for g(x) but do not allow x
 
@@ -650,7 +731,10 @@ Write down the range of g
 Find g(−3)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7 1 B1 cao (accept ‘undefined’ as x > 0 in question)
 
@@ -661,7 +745,10 @@ Find g(−3)
 Find hf(4)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > f(4) = 2 or 2 M1 for finding f(4)=2 or substituting f(x) into h(x)
 > 3
@@ -677,7 +764,10 @@ Find hf(4)
 Use the factor theorem to show that 5 x 2 is a factor of h(x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 2⎞
 > ⎛ 2⎞ ⎛ 2⎞
@@ -698,7 +788,10 @@ Use the factor theorem to show that 5 x 2 is a factor of h(x)
 Hence solve the equation h(x) = 0 Show clear algebraic working. The solutions of ax 2 bx c 0 where a 0 are given by: b b 2 4ac x 2a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 2 x ........)
 > 4 M1 for a start to find the quadratic factor - may be seen in
@@ -728,7 +821,10 @@ A Diagram NOT accurately drawn M O N P B Figure 4 Figure 4 shows triangle OAB Gi
 find an expression for in terms of a and b The point M lies on OA such that OM : MA = 2 : 1 The point N lies on OB such that ON OB The point P is such that ONPB is a straight line and AP is parallel to MN The point Q is such that OQ 12a 9b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −3a + 3b 1 B1 oe
 
@@ -739,7 +835,10 @@ find an expression for in terms of a and b The point M lies on OA such that OM :
 Show that A, P and Q are collinear. The point R is such that NMR and BAR are straight lines.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > → 6 → 4 → → → →
 > MN = −2a + b or OP = 9 b oe M1 for finding MN or NM or OP or PO May be seen as part of
@@ -765,7 +864,10 @@ Show that A, P and Q are collinear. The point R is such that NMR and BAR are str
 Find an expression for in terms of a and b Give your answer in its simplest form. Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > → 5 →
 > OR = 3b + ψ ("3a − 3b") M1 For a correct method to find a vector using AB from a point to R

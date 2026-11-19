@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-27T20:27:30Z",
- "generator": "official_examq_extract.py v0.29.0 (ADR-039) series=2019-06 paper=2CR",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2019-06 paper=2CR + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2019-06:4CH1/2CR",
  "source": {
   "qp_sha256": "4e0bd25cb81f959be8794017f6b7a28df788ff6c818ef9cc44edb28130cc3ab1",
@@ -34,7 +34,7 @@
      "problem_md": "Identify the two noble gases.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "argon and helium ALLOW Ar and He",
+     "solution_md": "**Answer: argon and helium.** These are the two noble gases in the box: both are Group 8 elements made of single, unreactive atoms with complete outer electron shells. The other three do not qualify — nitrogen and oxygen are diatomic molecules, and carbon dioxide is a compound, not an element at all.",
      "mark_points": [
       {
        "id": "2019-06-1-a-i-MP1",
@@ -53,6 +53,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "argon and helium ALLOW Ar and He",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:1-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -62,7 +84,7 @@
      "problem_md": "Identify the gas that is a compound.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "carbon dioxide ALLOW CO₂\nIf both name and\nformula given both\nmust be correct",
+     "solution_md": "**Answer: carbon dioxide.**\n\nA compound is a substance formed when two or more different elements chemically combine. From the given list, carbon dioxide (CO₂) is the only gas that fits this description, as it is composed of carbon and oxygen atoms chemically bonded together. If both the name and formula are given, they must both be correct to earn the mark.",
      "mark_points": [
       {
        "id": "2019-06-1-a-ii-MP1",
@@ -81,6 +103,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "carbon dioxide ALLOW CO₂\nIf both name and\nformula given both\nmust be correct",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:1-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -90,7 +134,7 @@
      "problem_md": "Identify the most abundant gas in the atmosphere.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "nitrogen ALLOW N₂\nIGNORE N",
+     "solution_md": "**Answer: nitrogen (N₂).** Nitrogen is the most abundant gas in the atmosphere — roughly four fifths of the air — well ahead of oxygen, argon and the trace gases such as carbon dioxide. Every other gas in the box is present in a much smaller proportion than nitrogen.",
      "mark_points": [
       {
        "id": "2019-06-1-a-iii-MP1",
@@ -109,6 +153,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "nitrogen ALLOW N₂\nIGNORE N",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:1-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -118,7 +184,7 @@
      "problem_md": "Identify the greenhouse gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "carbon dioxide ALLOW CO₂\nIf both name and\nformula given both\nmust be correct",
+     "solution_md": "**Answer: carbon dioxide.**\n\nGreenhouse gases are those that contribute to the greenhouse effect by trapping heat in the atmosphere. From the given list, carbon dioxide (CO₂) is a well-known greenhouse gas. If both the name and formula are given, they must both be correct to earn the mark.",
      "mark_points": [
       {
        "id": "2019-06-1-a-iv-MP1",
@@ -137,6 +203,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "carbon dioxide ALLOW CO₂\nIf both name and\nformula given both\nmust be correct",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:1-a-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -146,7 +234,7 @@
      "problem_md": "Describe the test for oxygen.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "relights a glowing spill/splint",
+     "solution_md": "**Answer: relights a glowing spill/splint.**\n\nTo test for oxygen, a glowing wooden spill or splint is introduced into the gas sample. If the gas is oxygen, it will cause the glowing spill to relight and burst into flame. This is because oxygen supports combustion, and the presence of oxygen allows the burning process to restart.",
      "mark_points": [
       {
        "id": "2019-06-1-b-MP1",
@@ -165,6 +253,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "relights a glowing spill/splint",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -188,7 +298,7 @@
      "problem_md": "Use information from the diagram to complete the table. The first row has been done for you. atomic number 5 mass number number of neutrons group in the Periodic Table that contains boron period in the Periodic Table that contains boron electronic configuration of an atom of boron",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "atomic number\nmass number\nnumber of neutrons\ngroup in the Periodic table that contains boron\nperiod in the Periodic table that contains boron\nelectronic configuration of an atom of boron 2, ACCEPT\n1s2 2s2\n2p1",
+     "solution_md": "**Answer: atomic number 5, mass number 11, number of neutrons 6, group in the Periodic Table that contains boron 13, period in the Periodic Table that contains boron 2, electronic configuration of an atom of boron 1s² 2s² 2p¹.**\n\nThe atomic number is the number of protons in the nucleus, which is given as 5 in the diagram. The mass number is the sum of protons and neutrons. Counting the neutrons in the diagram, there are 6 neutrons, so the mass number is 5 + 6 = 11. The number of neutrons is simply the count shown in the nucleus, which is 6. Boron is in group 13 of the Periodic Table. It is in period 2 because it has electrons in the first and second energy levels only. The electronic configuration shows 2 electrons in the first shell (1s²), 2 in the second shell's s subshell (2s²), and 1 in the second shell's p subshell (2p¹).",
      "mark_points": [
       {
        "id": "2019-06-2-a-MP1",
@@ -235,6 +345,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "atomic number\nmass number\nnumber of neutrons\ngroup in the Periodic table that contains boron\nperiod in the Periodic table that contains boron\nelectronic configuration of an atom of boron 2, ACCEPT\n1s2 2s2\n2p1",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -244,7 +376,7 @@
      "problem_md": "Boron has two isotopes, boron‑10 and boron‑11. A sample of boron contains 18.7% of boron‑10 and 81.3% of boron‑11. Calculate the relative atomic mass of this sample of boron. relative atomic mass =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• Sum of masses multiplied by percentages\n• Division by 100 to give final answer\nM1 (18.7 x 10) + (81.3 x 11) OR 1081.3 ACCEPT 1080 and\n1081\nM2 10.8 OR answer from M1 divided by 100\nACCEPT 10.81 and\n10.813\nCorrect answer\nwithout working\nscores 2\n11 without working\nscores 0\n11 with correct\nworking scores 1",
+     "solution_md": "**Answer: 10.8.**\n*Step 1 — weighted total:* multiply each mass number by its percentage abundance: 18.7 × 10 = 187 for boron-10 and 81.3 × 11 = 894.3 for boron-11, then add them: 187 + 894.3 = 1081.3.\n*Step 2 — average:* the sum is then divided by 100, the total percentage, to give the relative atomic mass: 1081.3 ÷ 100 = 10.813, which is 10.8 to three significant figures.\nThe value lands close to 11 rather than 10 because boron-11 is the more abundant isotope — 81.3% of the sample against 18.7% — so the average is pulled towards the heavier isotope.",
      "mark_points": [
       {
        "id": "2019-06-2-b-MP1",
@@ -268,6 +400,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Sum of masses multiplied by percentages\n• Division by 100 to give final answer\nM1 (18.7 x 10) + (81.3 x 11) OR 1081.3 ACCEPT 1080 and\n1081\nM2 10.8 OR answer from M1 divided by 100\nACCEPT 10.81 and\n10.813\nCorrect answer\nwithout working\nscores 2\n11 without working\nscores 0\n11 with correct\nworking scores 1",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -287,7 +441,7 @@
      "problem_md": "Name the process used to separate crude oil into different fractions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "fractional distillation ALLOW fractionating\n/fractionation",
+     "solution_md": "**Answer: fractional distillation.**\n\nFractional distillation is the process used to separate crude oil into different fractions. This process works by heating the crude oil, which causes the different hydrocarbon compounds to vaporize at different temperatures. The vapors rise up a fractionating column, which is cooler at the top, and as they cool, they condense at different heights to form separate fractions.",
      "mark_points": [
       {
        "id": "2019-06-3-a-i-MP1",
@@ -321,6 +475,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "fractional distillation ALLOW fractionating\n/fractionation",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -330,7 +506,7 @@
      "problem_md": "State what happens to the crude oil at X.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "crude oil/it is heated/vapourised ALLOW boiled\nIGNORE evaporates",
+     "solution_md": "**Answer: The crude oil is heated/vapourised.**\n\nAt point X, the crude oil is heated or vaporized. This is necessary because the separation process relies on the different components of crude oil having different boiling points. By heating the crude oil, it turns into a mixture of vapors that can then be separated as they rise and cool at different temperatures in the fractionating column.",
      "mark_points": [
       {
        "id": "2019-06-3-a-ii-MP1",
@@ -349,6 +525,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "crude oil/it is heated/vapourised ALLOW boiled\nIGNORE evaporates",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -358,7 +556,7 @@
      "problem_md": "Describe the differences between fraction B and fraction E. In your answer, refer to ● size of the molecules ● boiling point ● colour ● viscosity",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A description which refers to the following ACCEPT reverse\nfour points arguments for E\nM1 B contains larger/longer molecules\nM2 B has a higher boiling point ALLOW E is more volatile\nIGNORE melting point\nM3 B has a darker colour ALLOW arison giving\nspecific colours e.g B is\norange and E is pale\nyellow\nM4 B is more viscous/ has greater ALLOW E is more runny\nviscosity\nMAX 2 marks if no\nreference to fractions E or\nB in the answer?",
+     "solution_md": "**Answer:**\n\nFraction B contains larger/longer molecules than fraction E. Fraction B has a higher boiling point than fraction E. Fraction B has a darker colour than fraction E. Fraction B is more viscous than fraction E.",
      "mark_points": [
       {
        "id": "2019-06-3-a-iii-MP1",
@@ -392,6 +590,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A description which refers to the following ACCEPT reverse\nfour points arguments for E\nM1 B contains larger/longer molecules\nM2 B has a higher boiling point ALLOW E is more volatile\nIGNORE melting point\nM3 B has a darker colour ALLOW arison giving\nspecific colours e.g B is\norange and E is pale\nyellow\nM4 B is more viscous/ has greater ALLOW E is more runny\nviscosity\nMAX 2 marks if no\nreference to fractions E or\nB in the answer?",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:3-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -401,7 +621,7 @@
      "problem_md": "Crude oil often contains sulfur as an impurity. Explain why this is a problem when using crude oil fractions as fuels.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An planation which links the following two\npoints\nALLOW sulfur trioxide/SO₃\nM1 (when sulfur burns) sulfur dioxide /SO₂\nis formed IGNORE sulfur oxides\nALLOW a specified\nharmful effect of acid rain\nM2 causes acid rain\nACCEPT references to\ncausing/ acerbating\nrespiratory problems\nALLOW greenhouse gas/\ncauses global warming/\nimate change",
+     "solution_md": "**Answer:**\n\nWhen sulfur impurities in crude oil burn, they form sulfur dioxide (SO₂). This sulfur dioxide can then react with oxygen and water in the atmosphere to form sulfuric acid, which causes acid rain.",
      "mark_points": [
       {
        "id": "2019-06-3-b-MP1",
@@ -425,6 +645,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An planation which links the following two\npoints\nALLOW sulfur trioxide/SO₃\nM1 (when sulfur burns) sulfur dioxide /SO₂\nis formed IGNORE sulfur oxides\nALLOW a specified\nharmful effect of acid rain\nM2 causes acid rain\nACCEPT references to\ncausing/ acerbating\nrespiratory problems\nALLOW greenhouse gas/\ncauses global warming/\nimate change",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:3-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -448,7 +690,7 @@
      "problem_md": "The table gives the colour and physical state at room temperature of the halogens. Complete the table by predicting the colour of astatine and the physical state of fluorine at room temperature. Halogen Colour Physical state at room temperature fluorine pale yellow chlorine pale green gas bromine red‑brown liquid iodine dark grey solid astatine solid",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 fluorine - gas\nM2 astatine - black ACCEPT very dark grey",
+     "solution_md": "**Answer: fluorine - gas; astatine - black.**\n\nFluorine is a gas at room temperature because it is the smallest halogen and has weak intermolecular forces, which means it doesn't condense into a liquid or solid at room temperature. Astatine is predicted to be black because as we go down the halogen group, the elements become darker in color, with fluorine being pale yellow, chlorine pale green, bromine red-brown, and iodine dark grey, so astatine would be even darker, likely black.",
      "mark_points": [
       {
        "id": "2019-06-4-a-MP1",
@@ -484,6 +726,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 fluorine - gas\nM2 astatine - black ACCEPT very dark grey",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -493,7 +757,7 @@
      "problem_md": "Chlorine gas is bubbled into a colourless solution of potassium bromide. Explain why the solution turns orange.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An planation linking the following two points\nM1 bromine / Br₂ is formed / displaced / REJECT bromide for\nproduced bromine\nACCEPT bromine/Br₂\nshown as the product\nin an equation\nIGNORE state of\nbromine\nM2 as chlorine is more reactive (than bromine) REJECT\nbromide/chloride",
+     "solution_md": "**Answer: Bromine is formed and the solution turns orange because chlorine is more reactive than bromine.**\n\nWhen chlorine gas is bubbled into a colorless solution of potassium bromide, chlorine displaces bromine from the solution. This happens because chlorine is more reactive than bromine, as reactivity decreases down the halogen group. The displaced bromine (Br₂) is formed as a product, and bromine has a characteristic orange color, which is why the solution turns orange.",
      "mark_points": [
       {
        "id": "2019-06-4-b-MP1",
@@ -517,6 +781,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An planation linking the following two points\nM1 bromine / Br₂ is formed / displaced / REJECT bromide for\nproduced bromine\nACCEPT bromine/Br₂\nshown as the product\nin an equation\nIGNORE state of\nbromine\nM2 as chlorine is more reactive (than bromine) REJECT\nbromide/chloride",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:4-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -526,7 +812,7 @@
      "problem_md": "Potassium bromide is an ionic compound. Draw diagrams to show the outer electrons in a potassium ion and in a bromide ion. Include the charges on the ions. potassium ion bromide ion",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 correct structure of potassium ion ACCEPT any\ncombination of dots\nand crosses.\nIGNORE inner shells\neven if incorrect\nM2 correct structure of bromide ion\nM3 charges on both ions correct (with or\nwithout square brackets).",
+     "solution_md": "**Answer: the potassium ion K⁺ has a full outer shell of eight electrons and a 1+ charge; the bromide ion Br⁻ has a full outer shell of eight electrons and a 1− charge.**\nPotassium sits in Group 1, so its atom has a single electron in the outer shell; losing that one electron leaves the K⁺ ion with an electronic structure whose outermost shell holds eight electrons. Bromine sits in Group 7 with seven outer electrons; gaining one electron completes the Br⁻ outer shell with eight electrons too. In the drawing, put each ion symbol in square brackets, draw only the outer shell carrying its eight electrons (any mix of dots and crosses), and write the charge 1+ or 1− outside the bracket. Both ions carry single charges, which is why the formula of potassium bromide is KBr.",
      "mark_points": [
       {
        "id": "2019-06-4-c-MP1",
@@ -555,6 +841,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 correct structure of potassium ion ACCEPT any\ncombination of dots\nand crosses.\nIGNORE inner shells\neven if incorrect\nM2 correct structure of bromide ion\nM3 charges on both ions correct (with or\nwithout square brackets).",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:4-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -564,7 +872,7 @@
      "problem_md": "A student sets up a circuit to test the electrical conductivity of water, solid sodium chloride and aqueous sodium chloride. The table shows the student’s results. Substance Conducts electricity? water no solid sodium chloride no aqueous sodium chloride yes Explain these results, with reference to the structure and bonding of the substances.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An planation linking the following five\npoints\nALLOW water is a\nM1 water is covalently bonded / has a covalent ound\nsimple molecular structure\nACCEPT water does not\nM2 water does not contain any free contain any free\n(moving) charged parti es (so does not ions/electrons or\nconduct electricity) delocalised electrons\nALLOW sodium chloride is\nan ionic ound/ contains\nM3 sodium chloride has a giant ionic ions\nstructure / has an ionic lattice structure /is\nionically bonded REJECT mention of atoms/\nmolecules/intermolecular\nforces in Na for M3 only\nM4 subsumes M3\nREJECT electrons being\nM4 the ions are in fixed positions / cannot unable to move for M4\nmove (so does not conduct electricity)\nREJECT reference to\nelectrons conducting\nelectricity in aqueous\nM5 in solution/ aqueous sodium chloride sodium chloride for M5\nthe ions are free to flow / move (so the\nsolution does conduct electricity) IGNORE reference to ions\ncarrying charge/current",
+     "solution_md": "**Answer: Water doesn't conduct electricity because it's covalently bonded with no free charged particles. Solid sodium chloride doesn't conduct electricity because its ions are fixed in a giant ionic lattice. Aqueous sodium chloride conducts electricity because its ions are free to move.**\n\nWater is covalently bonded and has a simple molecular structure, meaning it doesn't contain any free moving charged particles (ions or electrons), so it doesn't conduct electricity. Solid sodium chloride has a giant ionic lattice structure where the positive (Na⁺) and negative (Cl⁻) ions are held in fixed positions and cannot move, so it doesn't conduct electricity. In aqueous sodium chloride, the ions are free to move when dissolved in water, allowing them to carry electric current, which is why the solution conducts electricity.",
      "mark_points": [
       {
        "id": "2019-06-4-d-MP1",
@@ -615,6 +923,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An planation linking the following five\npoints\nALLOW water is a\nM1 water is covalently bonded / has a covalent ound\nsimple molecular structure\nACCEPT water does not\nM2 water does not contain any free contain any free\n(moving) charged parti es (so does not ions/electrons or\nconduct electricity) delocalised electrons\nALLOW sodium chloride is\nan ionic ound/ contains\nM3 sodium chloride has a giant ionic ions\nstructure / has an ionic lattice structure /is\nionically bonded REJECT mention of atoms/\nmolecules/intermolecular\nforces in Na for M3 only\nM4 subsumes M3\nREJECT electrons being\nM4 the ions are in fixed positions / cannot unable to move for M4\nmove (so does not conduct electricity)\nREJECT reference to\nelectrons conducting\nelectricity in aqueous\nM5 in solution/ aqueous sodium chloride sodium chloride for M5\nthe ions are free to flow / move (so the\nsolution does conduct electricity) IGNORE reference to ions\ncarrying charge/current",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:4-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -624,7 +954,7 @@
      "problem_md": "Give an ionic half‑equation for the formation of chlorine at the positive electrode.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2- → 2 + 2e(-) ALLOW 2 - - 2e → 2",
+     "solution_md": "**Answer: 2Cl⁻ → Cl₂ + 2e⁻**\n\nThe ionic half-equation for the formation of chlorine at the positive electrode (anode) shows chloride ions (Cl⁻) losing electrons to form chlorine molecules (Cl₂). The equation is 2Cl⁻ → Cl₂ + 2e⁻, indicating that two chloride ions lose two electrons to form one chlorine molecule.",
      "mark_points": [
       {
        "id": "2019-06-4-e-i-MP1",
@@ -643,6 +973,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2- → 2 + 2e(-) ALLOW 2 - - 2e → 2",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:4-e-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -652,7 +1004,7 @@
      "problem_md": "State why this ionic half‑equation represents an oxidation reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "electrons are lost (by chloride ions/ - ) ACCEPT oxidation number\nof chlorine increases (by\n1)\n/ changes from -1 to 0\nREJECT chlorine loses\nelectrons\nIGNORE references to\ngain of oxygen",
+     "solution_md": "**Answer: Electrons are lost by the chloride ions.**\n\nThis ionic half-equation represents an oxidation reaction because oxidation is defined as the loss of electrons. In this reaction, chloride ions (Cl⁻) lose electrons to form chlorine molecules (Cl₂), which means the oxidation state of chlorine increases from -1 to 0.",
      "mark_points": [
       {
        "id": "2019-06-4-e-ii-MP1",
@@ -671,6 +1023,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "electrons are lost (by chloride ions/ - ) ACCEPT oxidation number\nof chlorine increases (by\n1)\n/ changes from -1 to 0\nREJECT chlorine loses\nelectrons\nIGNORE references to\ngain of oxygen",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:4-e-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -701,7 +1075,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "A hydrogen\nB is incorrect as oxygen is not formed at the\ncathode\nC is incorrect as sodium is not formed when\ngraphite electrodes are used Total 15\nD is incorrect as water is not formed at the\ncathode",
+     "solution_md": "**Answer: A. hydrogen**\n\nHydrogen is formed at the negative electrode (cathode) during the electrolysis of concentrated aqueous sodium chloride. This is because water is reduced at the cathode: 2H₂O + 2e⁻ → H₂ + 2OH⁻. Option B is incorrect because oxygen is not formed at the cathode; option C is incorrect because sodium metal is not formed when graphite electrodes are used; option D is incorrect because water is not the substance formed at the cathode.",
      "mark_points": [
       {
        "id": "2019-06-4-e-iii-MP1",
@@ -720,6 +1094,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A hydrogen\nB is incorrect as oxygen is not formed at the\ncathode\nC is incorrect as sodium is not formed when\ngraphite electrodes are used Total 15\nD is incorrect as water is not formed at the\ncathode",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:4-e-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -743,7 +1139,7 @@
      "problem_md": "Complete the chemical equation for the reaction of ethanoic acid, CH₃COOH, with potassium carbonate solution. 2CH₃COOH + K₂CO₃ → + +",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2CH₃COOH + K₂CO₃ → 2CH₃COOK + CO₂ ALLOW multiples\n+ H₂O\nM1 2CH₃COOK ACCEPT 2CH₃ COO-K+\nALLOW 2KCH₃COO\nM2 CO₂ + H₂O If M1 not awarded any\nnumbers before CO₂ +\nH₂O can be ignored and\nM2 can be awarded.\nFor both marks to be\nawarded the equation\nmust be correctly\nbalanced",
+     "solution_md": "**Answer: 2CH₃COOK + CO₂ + H₂O**\n\n*Step 1:* The reaction between ethanoic acid (CH₃COOH) and potassium carbonate (K₂CO₃) produces potassium ethanoate, carbon dioxide, and water.\n\n*Step 2:* The equation must be balanced. Two molecules of ethanoic acid react with one molecule of potassium carbonate to produce two molecules of potassium ethanoate, one molecule of carbon dioxide, and one molecule of water. The formula for potassium ethanoate can also be written as 2KCH₃COO or 2CH₃COO⁻K⁺.",
      "mark_points": [
       {
        "id": "2019-06-5-a-i-MP1",
@@ -767,6 +1163,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2CH₃COOH + K₂CO₃ → 2CH₃COOK + CO₂ ALLOW multiples\n+ H₂O\nM1 2CH₃COOK ACCEPT 2CH₃ COO-K+\nALLOW 2KCH₃COO\nM2 CO₂ + H₂O If M1 not awarded any\nnumbers before CO₂ +\nH₂O can be ignored and\nM2 can be awarded.\nFor both marks to be\nawarded the equation\nmust be correctly\nbalanced",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:5-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -776,7 +1194,7 @@
      "problem_md": "State what you would see in this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "effervescence / fizzing / bubbles IGNORE carbon\ndioxide/gas given\noff/evolved/ formed\n/produced\nIGNORE mention of\nincorrect gas",
+     "solution_md": "**Answer: effervescence/fizzing/bubbles**\n\nWhen ethanoic acid reacts with potassium carbonate solution, you would observe effervescence, fizzing, or bubbles being produced. This is due to the formation of carbon dioxide gas during the reaction.",
      "mark_points": [
       {
        "id": "2019-06-5-a-ii-MP1",
@@ -795,6 +1213,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "effervescence / fizzing / bubbles IGNORE carbon\ndioxide/gas given\noff/evolved/ formed\n/produced\nIGNORE mention of\nincorrect gas",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:5-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -804,7 +1244,7 @@
      "problem_md": "State the role of concentrated sulfuric acid in this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(acts as a) catalyst ACCEPT increases the rate\nof the reaction/speeds up\nthe reaction",
+     "solution_md": "**Answer: catalyst**\n\nThe concentrated sulfuric acid acts as a catalyst in this reaction. It increases the rate of the reaction or speeds up the reaction without being consumed in the process.",
      "mark_points": [
       {
        "id": "2019-06-5-b-i-MP1",
@@ -823,6 +1263,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(acts as a) catalyst ACCEPT increases the rate\nof the reaction/speeds up\nthe reaction",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:5-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -832,7 +1294,7 @@
      "problem_md": "Suggest why the mixture is heated in a water bath rather than directly with a Bunsen burner flame.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ethanol is flammable / might catch fire / ACCEPT ethyl ethanoate\nmight ignite /the mixture /it is\nflammable /might catch\nfire /might ignite",
+     "solution_md": "**Answer: ethanol is flammable/might catch fire**\n\nThe mixture is heated in a water bath rather than directly with a Bunsen burner flame because ethanol is flammable and might catch fire if heated too strongly. Ethyl ethanoate (the product) might also be flammable, making the water bath a safer heating method.",
      "mark_points": [
       {
        "id": "2019-06-5-b-ii-MP1",
@@ -849,6 +1311,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ethanol is flammable / might catch fire / ACCEPT ethyl ethanoate\nmight ignite /the mixture /it is\nflammable /might catch\nfire /might ignite",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:5-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -858,7 +1342,7 @@
      "problem_md": "State how you would know that ethyl ethanoate has formed.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(ester has) sweet / fruity / distinctive smell ALLOW liquid (ester)\nfloats on top of mixture\nOWTTE",
+     "solution_md": "**Answer: sweet/fruity/distinctive smell**\n\nYou would know that ethyl ethanoate has formed by its sweet, fruity, or distinctive smell. Alternatively, you might observe that the liquid ester floats on top of the mixture.",
      "mark_points": [
       {
        "id": "2019-06-5-b-iii-MP1",
@@ -877,6 +1361,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(ester has) sweet / fruity / distinctive smell ALLOW liquid (ester)\nfloats on top of mixture\nOWTTE",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:5-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -886,7 +1392,7 @@
      "problem_md": "Draw the displayed formulae of methanol, propanoic acid and the ester, methyl propanoate. methanol propanoic acid methyl propanoate",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Penalise missing bond\nbetween O and H once\nonly\nIf incorrect number of\ncarbon atoms in\nalcohol and or acid\nallow ECF for structure\nof ester formed from\ntheir alcohol and acid",
+     "solution_md": "**Answer:**\n\n*Step 1:* Methanol (CH₃OH) has one carbon atom bonded to three hydrogen atoms and one hydroxyl group (-OH).\n\n*Step 2:* Propanoic acid (CH₃CH₂COOH) has three carbon atoms with the carboxyl group (-COOH) at the end.\n\n*Step 3:* Methyl propanoate is formed by the reaction between methanol and propanoic acid, resulting in an ester with the structure CH₃CH₂COOCH₃. The hydrogen from the hydroxyl group of methanol and the hydroxyl group from propanoic acid are removed to form water.",
      "mark_points": [
       {
        "id": "2019-06-5-c-i-MP1",
@@ -905,6 +1411,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Penalise missing bond\nbetween O and H once\nonly\nIf incorrect number of\ncarbon atoms in\nalcohol and or acid\nallow ECF for structure\nof ester formed from\ntheir alcohol and acid",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -914,7 +1442,7 @@
      "problem_md": "Give the name of the other product of this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "water ACCEPT H₂O",
+     "solution_md": "**Answer: water**\n\nThe other product of this reaction is water, which is formed when the hydroxyl group from methanol combines with a hydrogen from the carboxyl group of propanoic acid.",
      "mark_points": [
       {
        "id": "2019-06-5-c-ii-MP1",
@@ -933,6 +1461,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "water ACCEPT H₂O",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -942,7 +1492,7 @@
      "problem_md": "Give one use of esters.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "food flavourings / perfumes ACCEPT any correct\nuse\ne.g. in cosmetics /\nmaking soaps / making\ndetergents /solvents\n(for paints / varnishes)",
+     "solution_md": "**Answer: esters are used as food flavourings and in perfumes.** Their sweet, fruity smells make them ideal for adding scent and taste to products. Other permitted uses include cosmetics, soaps, detergents and solvents for paints and varnishes — anything where a pleasant, distinctive odour is wanted.",
      "mark_points": [
       {
        "id": "2019-06-5-d-MP1",
@@ -961,6 +1511,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "food flavourings / perfumes ACCEPT any correct\nuse\ne.g. in cosmetics /\nmaking soaps / making\ndetergents /solvents\n(for paints / varnishes)",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:5-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -990,7 +1562,7 @@
      "problem_md": "Name the piece of apparatus that would be most suitable for measuring the 25.0 cm³ of sodium hydroxide solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "pipette",
+     "solution_md": "**Answer: pipette**\n\nA pipette is the most suitable piece of apparatus for measuring a precise volume of liquid, such as 25.0 cm³ of sodium hydroxide solution. Pipettes are designed to deliver an accurate, fixed volume of solution, which is essential for titrations where precise measurements are needed for reliable results.",
      "mark_points": [
       {
        "id": "2019-06-6-a-i-MP1",
@@ -1009,6 +1581,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "pipette",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:6-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1018,7 +1612,7 @@
      "problem_md": "Suggest why red wine would not be suitable to use for this investigation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "red wine would mask the colour of the ACCEPT indicator and\nindicator / difficult to see colour change (at red wine are a similar\nend point) colour OWTTE",
+     "solution_md": "**Answer: red wine would mask the colour of the indicator and make it difficult to see the colour change at the end point**\n\nRed wine contains its own natural pigments that would interfere with the phenolphthalein indicator. The indicator changes color from pink to colorless at the endpoint, but the red color of the wine would mask this color change, making it impossible to accurately determine when the reaction is complete.",
      "mark_points": [
       {
        "id": "2019-06-6-a-ii-MP1",
@@ -1037,6 +1631,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "red wine would mask the colour of the ACCEPT indicator and\nindicator / difficult to see colour change (at red wine are a similar\nend point) colour OWTTE",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:6-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1046,7 +1662,7 @@
      "problem_md": "State why she swirls the flask continuously.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "to mix the contents (of the flask so that they ACCEPT to ensure the\ncan react) OWTTE colour change is\npermanent OWTTE\nALLOW to speed up\nthe reaction/ to ensure\nlete reaction",
+     "solution_md": "**Answer: to mix the contents of the flask so that they can react**\n\nSwirling the flask continuously ensures that the sodium hydroxide solution and the wine are thoroughly mixed. This allows for complete reaction between the sodium hydroxide and the ethanoic acid, ensuring that the color change at the endpoint is permanent and accurate. It also helps to speed up the reaction by increasing the contact between the reactants.",
      "mark_points": [
       {
        "id": "2019-06-6-a-iii-MP1",
@@ -1065,6 +1681,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "to mix the contents (of the flask so that they ACCEPT to ensure the\ncan react) OWTTE colour change is\npermanent OWTTE\nALLOW to speed up\nthe reaction/ to ensure\nlete reaction",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:6-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1074,7 +1712,7 @@
      "problem_md": "State why she adds the wine drop by drop near the end point.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "so as not to add more wine than is needed ACCEPT to find the\n(for lete reaction )/ so as not to overshoot the act/precise point of\nend point OWTTE neutralisation\nIGNORE to obtain an\naccurate reading",
+     "solution_md": "**Answer: so as not to add more wine than is needed (for complete reaction)**\n\nNear the end point, only a small amount of wine is needed to complete the neutralization reaction. Adding the wine drop by drop allows for precise control, ensuring that the exact point of neutralization is found without overshooting the endpoint. This prevents adding excess wine, which would lead to an inaccurate volume reading.",
      "mark_points": [
       {
        "id": "2019-06-6-a-iv-MP1",
@@ -1093,6 +1731,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "so as not to add more wine than is needed ACCEPT to find the\n(for lete reaction )/ so as not to overshoot the act/precise point of\nend point OWTTE neutralisation\nIGNORE to obtain an\naccurate reading",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:6-a-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1102,7 +1762,7 @@
      "problem_md": "The diagram shows the burette readings at the start and end of one of the titrations. 1 22 2 23 3 24 start end Use the readings to complete the table. Give your values to the nearest 0.05 cm³. burette reading at end burette reading at start volume of wine added in cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "MAX 2 if final and\ninitial burette readings\nM1 final burette 22.70 are reversed.\nreading in cm³\nM2 initial burette 2.15 MAX 2 if readings not\nreading in cm³ given to 2 decimal\nplaces.\nM3 volume of wine 20.55\nadded in cm³\nALLOW ECF for M3 on\ncorrect subtraction of\nM1 – M2",
+     "solution_md": "**Answer: burette reading at end = 22.70 cm³, burette reading at start = 2.15 cm³, volume of wine added = 20.55 cm³**\n\n*Step 1:* Record the burette reading at the end of the titration: 22.70 cm³\n\n*Step 2:* Record the burette reading at the start of the titration: 2.15 cm³\n\n*Step 3:* Calculate the volume of wine added by subtracting the initial reading from the final reading: 22.70 cm³ - 2.15 cm³ = 20.55 cm³",
      "mark_points": [
       {
        "id": "2019-06-6-b-MP1",
@@ -1156,6 +1816,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "MAX 2 if final and\ninitial burette readings\nM1 final burette 22.70 are reversed.\nreading in cm³\nM2 initial burette 2.15 MAX 2 if readings not\nreading in cm³ given to 2 decimal\nplaces.\nM3 volume of wine 20.55\nadded in cm³\nALLOW ECF for M3 on\ncorrect subtraction of\nM1 – M2",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:6-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1165,7 +1847,7 @@
      "problem_md": "Add ticks (✓) to the table to show the concordant results.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ip Ticks in boxes 1, 3 and 4",
+     "solution_md": "**Answer: the ticks go in the boxes for titrations 1, 3 and 4.** Concordant titres must be within 0.20 cm³ of one another: 20.40 cm³, 20.35 cm³ and 20.45 cm³ all sit inside that spread, so those three boxes are ticked. Titration 2, at 20.10 cm³, misses the spread — it lies 0.30 cm³ below titration 1 (20.40 − 20.10 = 0.30) — so it is an outlier, most likely from an overshot end point, and it is left out when averaging.",
      "mark_points": [
       {
        "id": "2019-06-6-c-i-MP1",
@@ -1198,6 +1880,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ip Ticks in boxes 1, 3 and 4",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:6-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1207,7 +1911,7 @@
      "problem_md": "Use your ticked results to calculate the mean (average) volume of wine added. mean volume of wine added = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ip • setting out of calculation\n• answer\nM1 20.40 + 20.35 + 20.45\n3\nM2 20.40 20.40 without working\nscores 2\n20.4 with or without\nworking scores 1\nIf no results ticked then\nonly use of 2 or 3\nconcordant titres can\nscore both marks in (ii)\nIf only one result ticked\nthen M2 can be scored\nfor averaging two or\nmore titre values\ncorrectly\nM1 CQ on results\nticked\nM2 CQ on correct\ncalculation from M1\nAnswer to M2 must be\ncorrect to 2dp",
+     "solution_md": "**Answer: 20.40 cm³**\n\n*Step 1:* Add the volumes of the three concordant titrations: 20.40 + 20.35 + 20.45 = 61.20 cm³\n\n*Step 2:* Calculate the mean by dividing the total by the number of titrations: 61.20 ÷ 3 = 20.40 cm³",
      "mark_points": [
       {
        "id": "2019-06-6-c-ii-MP1",
@@ -1231,6 +1935,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ip • setting out of calculation\n• answer\nM1 20.40 + 20.35 + 20.45\n3\nM2 20.40 20.40 without working\nscores 2\n20.4 with or without\nworking scores 1\nIf no results ticked then\nonly use of 2 or 3\nconcordant titres can\nscore both marks in (ii)\nIf only one result ticked\nthen M2 can be scored\nfor averaging two or\nmore titre values\ncorrectly\nM1 CQ on results\nticked\nM2 CQ on correct\ncalculation from M1\nAnswer to M2 must be\ncorrect to 2dp",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:6-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1240,7 +1966,7 @@
      "problem_md": "The concentration of the sodium hydroxide solution is 0.0500 mol/dm³ . Calculate the amount, in moles, of NaOH in 25.0 cm³ of sodium hydroxide solution. amount of NaOH = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• setting out of calculation\n• final answer\nM1 25.0 x 0.05(00)\n1000\nM2 0.00125 If no division by 1000\ngiving an answer of\n1.25 award 1 mark\nCorrect answer without\nworking scores 2",
+     "solution_md": "**Answer: 0.00125 mol**\n\n*Step 1:* Convert the volume from cm³ to dm³: 25.0 cm³ = 25.0 ÷ 1000 = 0.025 dm³\n\n*Step 2:* Use the formula amount = concentration × volume: amount of NaOH = 0.0500 mol/dm³ × 0.025 dm³ = 0.00125 mol",
      "mark_points": [
       {
        "id": "2019-06-6-d-i-MP1",
@@ -1265,6 +1991,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• setting out of calculation\n• final answer\nM1 25.0 x 0.05(00)\n1000\nM2 0.00125 If no division by 1000\ngiving an answer of\n1.25 award 1 mark\nCorrect answer without\nworking scores 2",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:6-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1274,7 +2022,7 @@
      "problem_md": "Deduce the amount, in moles, of CH₃COOH in 19.50 cm³ of the wine. amount of CH₃COOH = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "0.00125 OR answer to (i)",
+     "solution_md": "**Answer: 0.00125 mol**\n\nThe reaction equation shows that CH₃COOH and NaOH react in a 1:1 molar ratio. This means that one mole of NaOH reacts with exactly one mole of CH₃COOH. From part (d)(i), we know that 0.00125 moles of NaOH were used in the titration. Therefore, the amount of CH₃COOH in the 19.50 cm³ of wine that was titrated must also be 0.00125 mol.",
      "mark_points": [
       {
        "id": "2019-06-6-d-ii-MP1",
@@ -1294,6 +2042,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "0.00125 OR answer to (i)",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:6-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1303,7 +2073,7 @@
      "problem_md": "Calculate the concentration, in mol/dm³, of CH₃COOH in the wine. concentration of CH₃COOH = mol/dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• setting out of calculation\n• final answer\nM1 0.00125 x 1000 OR answer to (ii) x 1000\n19.50 19.5\nM2 0.0641 OR answer to M1 ACCEPT any number of\nsig fig cept 1\nCorrect answer without\nworking scores 2\nanswer to (ii)\n19.5\ncorrectly evaluated to 2\nor more sig figs. scores\n1\nDo not penalise not\nmultiplying by 1000 in\n(iii) if they have not\ndivided by 1000 in (i)",
+     "solution_md": "**Answer: 0.0641 mol/dm³.**\n*Step 1 — moles of NaOH:* n = concentration × volume ÷ 1000 = 25.0 × 0.0500 ÷ 1000 = 0.00125 mol (the value carried over from the previous part).\n*Step 2 — moles of CH₃COOH:* the equation CH₃COOH + NaOH → CH₃COONa + H₂O shows a one-to-one ratio, so the 19.50 cm³ of wine that was added contains 0.00125 mol of ethanoic acid.\n*Step 3 — concentration of the acid:* c = n × 1000 ÷ volume = 0.00125 × 1000 ÷ 19.50 = 0.0641 mol/dm³, to three significant figures.",
      "mark_points": [
       {
        "id": "2019-06-6-d-iii-MP1",
@@ -1328,6 +2098,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• setting out of calculation\n• final answer\nM1 0.00125 x 1000 OR answer to (ii) x 1000\n19.50 19.5\nM2 0.0641 OR answer to M1 ACCEPT any number of\nsig fig cept 1\nCorrect answer without\nworking scores 2\nanswer to (ii)\n19.5\ncorrectly evaluated to 2\nor more sig figs. scores\n1\nDo not penalise not\nmultiplying by 1000 in\n(iii) if they have not\ndivided by 1000 in (i)",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:6-d-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1357,7 +2149,7 @@
      "problem_md": "What does the symbol ⇌ represent?",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "reversible reaction IGNORE references to\nequilibrium\nALLOW the reaction\ngoes both ways\nALLOW the reaction\ncan go forwards and\nbackwards",
+     "solution_md": "**Answer:** reversible reaction (the reaction can go forwards and backwards).\n\nThe symbol ⇌ represents a reversible reaction. This means that the reaction can proceed in both directions - the reactants can form products, and the products can also react to form the reactants again.",
      "mark_points": [
       {
        "id": "2019-06-7-a-MP1",
@@ -1376,6 +2168,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "reversible reaction IGNORE references to\nequilibrium\nALLOW the reaction\ngoes both ways\nALLOW the reaction\ncan go forwards and\nbackwards",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:7-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1385,7 +2199,7 @@
      "problem_md": "The mixture of methane and steam is heated to a temperature greater than 700 °C but the pressure is kept at 5 atmospheres. Predict the effect of this change on the yield of hydrogen at equilibrium, giving a reason for your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 yield increases ACCEPT more\nhydrogen produced\nM2 (equilibrium shifts to the right as the IGNORE references to\nforward) reaction is endothermic Le Chatelier e.g. an\nincrease in\ntemperature favours\nthe forward reaction\nM2 dep on M1 correct\nor missing",
+     "solution_md": "**Answer:** The yield of hydrogen increases.\n\nIncreasing the temperature favors the endothermic forward reaction (which absorbs heat). Since this reaction has a positive ΔH value (+206 kJ/mol), it is endothermic, so according to Le Chatelier's principle, increasing the temperature will shift the equilibrium to the right, producing more hydrogen.",
      "mark_points": [
       {
        "id": "2019-06-7-b-i-MP1",
@@ -1409,6 +2223,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 yield increases ACCEPT more\nhydrogen produced\nM2 (equilibrium shifts to the right as the IGNORE references to\nforward) reaction is endothermic Le Chatelier e.g. an\nincrease in\ntemperature favours\nthe forward reaction\nM2 dep on M1 correct\nor missing",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:7-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1418,7 +2254,7 @@
      "problem_md": "The mixture of methane and steam is kept at the same temperature of 700 °C but the pressure is increased to more than 5 atmospheres. Predict the effect of this change on the yield of hydrogen at equilibrium, giving a reason for your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 yield decreases ACCEPT less hydrogen\nproduced\nM2 (equilibrium shifts to the left as) fewer ALLOW parti es\nmoles/molecules (of gas) on lhs / more\nmoles/molecules (of gas) on rhs OWTTE REJECT atoms\nIGNORE references to\nLe Chatelier e.g. an\nincrease in pressure\nfavours the side with\nfewer moles\nM2 dep on M1 correct\nor missing",
+     "solution_md": "**Answer:** The yield of hydrogen decreases.\n\nThe left side of the equation (CH₄ + H₂O) has 2 moles of gas molecules, while the right side (CO + 3H₂) has 4 moles of gas molecules. According to Le Chatelier's principle, increasing pressure favors the side with fewer moles of gas. Therefore, the equilibrium shifts to the left, reducing the yield of hydrogen.",
      "mark_points": [
       {
        "id": "2019-06-7-b-ii-MP1",
@@ -1442,6 +2278,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 yield decreases ACCEPT less hydrogen\nproduced\nM2 (equilibrium shifts to the left as) fewer ALLOW parti es\nmoles/molecules (of gas) on lhs / more\nmoles/molecules (of gas) on rhs OWTTE REJECT atoms\nIGNORE references to\nLe Chatelier e.g. an\nincrease in pressure\nfavours the side with\nfewer moles\nM2 dep on M1 correct\nor missing",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:7-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1451,7 +2309,7 @@
      "problem_md": "Calculate the volume, in dm³, of hydrogen gas at rtp that is produced when 10 tonnes of methane gas completely react with steam. [molar volume of hydrogen at rtp is 24 dm³] Give your answer in standard form. volume of hydrogen = dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• calculate the amount, in moles, of\nmethane\n• use the equation to calculate the amount\nof hydrogen\n• multiply amount by 24 to find the volume\nof hydrogen\n• final answer in standard form\nMark consequentially for\nM1 10,000,000 OR 625,000 M2, M3 and M4.\nM2 625,000 x 3 OR 1,875,000\nM3 1,875,000 x 24 OR 45,000,000 (dm³)\n45,000,000 without\nM4 4.5 x 10 (dm )\n7\nworking scores 3\nCorrect answer in\nstandard form without\nworking scores 4\nCommon answers\n4.5 x 104 (3) 45,000 (2)\n4.5 x 101 (3) 45 (2)\n1.5 x 107 (3) 15,000,000\n(2)\nNOTE even if working is\nincorrect e.g. division by\n24 instead of\nmultiplication M4 can\nstill be awarded for\ncorrect conversion to\nstandard form",
+     "solution_md": "**Answer: 4.5 × 10^7 dm³ of hydrogen.**\n*Step 1 — moles of methane:* 10 tonnes of CH₄ = 10,000,000 g. The Mr of methane is 16, as the data confirms (10,000,000 g ÷ 625,000 mol = 16), so n(CH₄) = 10,000,000 ÷ 16 = 625,000 mol.\n*Step 2 — moles of hydrogen:* the equation CH₄(g) + H₂O(g) ⇌ CO(g) + 3H₂(g) makes three moles of H₂ from each mole of CH₄, so n(H₂) = 625,000 × 3 = 1,875,000 mol.\n*Step 3 — volume at rtp:* volume = moles × 24 = 1,875,000 × 24 = 45,000,000 dm³, which in standard form is 4.5 × 10^7 dm³.",
      "mark_points": [
       {
        "id": "2019-06-7-c-MP1",
@@ -1485,6 +2343,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• calculate the amount, in moles, of\nmethane\n• use the equation to calculate the amount\nof hydrogen\n• multiply amount by 24 to find the volume\nof hydrogen\n• final answer in standard form\nMark consequentially for\nM1 10,000,000 OR 625,000 M2, M3 and M4.\nM2 625,000 x 3 OR 1,875,000\nM3 1,875,000 x 24 OR 45,000,000 (dm³)\n45,000,000 without\nM4 4.5 x 10 (dm )\n7\nworking scores 3\nCorrect answer in\nstandard form without\nworking scores 4\nCommon answers\n4.5 x 104 (3) 45,000 (2)\n4.5 x 101 (3) 45 (2)\n1.5 x 107 (3) 15,000,000\n(2)\nNOTE even if working is\nincorrect e.g. division by\n24 instead of\nmultiplication M4 can\nstill be awarded for\ncorrect conversion to\nstandard form",
+      "source_reference": "MS of record for 2019-06/2CR (sha256 b9bf54a2d92717ff… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2CR QP (extracted part of record)",
+       "2019-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2CR:7-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

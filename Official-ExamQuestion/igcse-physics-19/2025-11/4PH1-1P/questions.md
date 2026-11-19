@@ -1,6 +1,6 @@
 # 4PH1/1P — 2025-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2025-11:4PH1/1P` · qp sha256 `3fd20dc307f4ce5d…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2025-11:4PH1/1P` · qp sha256 `3fd20dc307f4ce5d…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -18,7 +18,10 @@ Which of these stars has the lowest surface temperature?
 - **(D)** The Sun
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (Betelgeuse);
 > B is incorrect because Sirius A is the hottest
@@ -39,7 +42,10 @@ Which of these stars will become a supernova in the future?
 - **(D)** The Sun
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (Betelgeuse);
 > B is incorrect because its mass is about the same as
@@ -56,7 +62,10 @@ Which of these stars will become a supernova in the future?
 Sirius B and the Sun have approximately the same mass but are different colours and in different evolutionary stages. Describe two other differences between Sirius B and the Sun. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: allow RA throughout
 > ignore comments about
@@ -80,7 +89,10 @@ Sirius B and the Sun have approximately the same mass but are different colours 
 Sirius B orbits with Sirius A as part of a binary star system. The mean orbital radius of Sirius B is 29.7 × 10⁹ km. The time for Sirius B to complete one orbit is 50 years. Calculate the mean orbital speed of Sirius B. Give your answer in km / s. mean orbital speed = km / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of time into seconds;
 > substitution; allow ecf from incorrect or
@@ -108,7 +120,10 @@ A car travels at a constant speed of 14 m / s along a road.
 Calculate the distance travelled by the car in a time of 30 seconds. Use the formula distance travelled = average speed × time taken distance travelled = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -123,7 +138,10 @@ Calculate the distance travelled by the car in a time of 30 seconds. Use the for
 Which of these is a description of the thinking distance of the car? A distance travelled between applying the brakes and the car coming to a stop B distance travelled between seeing the obstacle and applying the brakes C distance travelled between seeing the obstacle and the car coming to a stop D distance travelled as the car slows down
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (distance travelled between seeing the obstacle
 > and applying the brakes);
@@ -144,7 +162,10 @@ Which of these factors would increase the braking distance of the car?
 - **(D)** a dry road instead of a wet road
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (worn tyres on the car);
 > A is incorrect because this would decrease the
@@ -161,7 +182,10 @@ Which of these factors would increase the braking distance of the car?
 State the only factor that affects both the thinking distance and the braking distance of the car.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > speed (of the car); allow velocity
 > Answer Notes Marks
@@ -178,7 +202,10 @@ This is a simplified diagram of the electrical wiring in a house. 230 V a.c. cir
 A current larger than 32 A flows in the sockets. Describe how having the circuit breaker in series with the sockets protects the house.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore comments relating to
 > electric shock etc.
@@ -194,7 +221,10 @@ A current larger than 32 A flows in the sockets. Describe how having the circuit
 A student suggests that fuses could be used instead of the circuit breakers. Give two disadvantages of using fuses instead of circuit breakers. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that fuse can’t be reset; allow fuse has to be replaced
 > ignore fuse melts/blows
@@ -207,7 +237,10 @@ A student suggests that fuses could be used instead of the circuit breakers. Giv
 Explain why the wiring in the house includes an earth wire.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > in the event of a fault; allow description of a fault e.g. live
@@ -235,7 +268,10 @@ The diagram shows a force pulling a block up a ramp. distance pulled along ramp 
 Show that the work done by the force is about 440 J. Use the formula work done = force × distance moved
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation to 3 s.f.;
@@ -250,7 +286,10 @@ Show that the work done by the force is about 440 J. Use the formula work done =
 The block gains 12 J of energy in its gravitational store when it is lifted through a height of 0.82 m. Calculate the mass of the block. mass = kg
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement; allow use of g = 9.8, 9.81
 > condone symbol for g being
@@ -268,7 +307,10 @@ The block gains 12 J of energy in its gravitational store when it is lifted thro
 A student states that most of the input energy is destroyed when the block is pulled up the ramp. Comment on the student’s statement.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1. energy can’t be destroyed; allow statement that energy is
 > conserved
@@ -294,7 +336,10 @@ This question is about radioactivity.
 Uranium‑238 decays by emitting an alpha particle to become an isotope of thorium. Complete the equation for the alpha decay of uranium‑238. 238 U → 90 Th + α
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct mass number and atomic number for α; expect 42α
 > mass number for thorium = 234; allow ecf from α if
@@ -309,7 +354,10 @@ Uranium‑238 decays by emitting an alpha particle to become an isotope of thori
 The isotope of thorium produced in the decay of uranium‑238 is also radioactive. Thorium decays by emitting a beta particle. Describe how the structure of a thorium nucleus changes when a beta particle is emitted.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow neutron becomes
 > a proton (and an
@@ -326,7 +374,10 @@ The isotope of thorium produced in the decay of uranium‑238 is also radioactiv
 Suggest a safety precaution that would reduce the risk of contamination by the radioactive rock.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > wearing gloves (whilst handling rock); allow other methods of
@@ -342,7 +393,10 @@ Suggest a safety precaution that would reduce the risk of contamination by the r
 Suggest a safety precaution that would reduce the risk of irradiation by the radioactive rock.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: ignore use of protective
 > clothing e.g. mask,
@@ -361,7 +415,10 @@ The teacher measures the amount of radiation emitted by the radioactive rock in 
 ![table — official paper figure (qp.pdf p.13)](assets/asset_5_c_iii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignoring anomaly;
 > mean correctly calculated; allow ecf if anomaly
@@ -394,7 +451,10 @@ One of the magnetic field lines has already been drawn. Complete diagram 1 by dr
 ![diagram — official paper figure (qp.pdf p.15) — shared with asset_6_a_diagram_stem](assets/asset_6_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > magnet poles labelled correctly; N on left and S on right
 > at least three more straight lines drawn such that ignore lines drawn
@@ -413,7 +473,10 @@ One of the magnetic field lines has already been drawn. Complete diagram 1 by dr
 Describe a method a student could use to show the shape and direction of the magnetic field between the bar magnets. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > EITHER: all marking points can
 > be awarded from
@@ -434,7 +497,10 @@ Describe a method a student could use to show the shape and direction of the mag
 Name a magnetically soft material.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > iron; condone nickel, cobalt
 
@@ -447,7 +513,10 @@ Table 1 lists the variables in the student’s investigation. Add one tick (ü) 
 ![table — official paper figure (qp.pdf p.17)](assets/asset_6_b_i_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 rows correct = 3 marks; reject row if more than
 > one tick
@@ -469,7 +538,10 @@ Table 2 shows the student’s results. Length of wire in field Force in mm in N 
 ![table — official paper figure (qp.pdf p.18)](assets/asset_6_b_ii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitably labelled axes with quantity and unit; ignore orientation of
 > axes
@@ -487,7 +559,10 @@ Table 2 shows the student’s results. Length of wire in field Force in mm in N 
 Draw a line of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > adequate straight line of best fit; reject dot-to-dot lines
 
@@ -500,7 +575,10 @@ The student repeats the experiment but with a smaller current in the wire. Draw 
 ![grid — official paper figure (qp.pdf p.19)](assets/asset_6_b_iv_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight line drawn; ECF if line same shape
 > as drawn in (iii)
@@ -522,7 +600,10 @@ Add a voltmeter to the diagram to measure the voltage of resistor R.
 ![diagram — official paper figure (qp.pdf p.20) — shared with asset_7_a_diagram_stem](assets/asset_7_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct symbol; must be a V inside a circle e.g.
 > symbol in parallel with resistor R; allow an incorrect symbol for
@@ -537,7 +618,10 @@ Add a voltmeter to the diagram to measure the voltage of resistor R.
 State the formula linking voltage, current and resistance.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltage = current × resistance; allow standard symbols and
 > rearrangements e.g.
@@ -552,7 +636,10 @@ State the formula linking voltage, current and resistance.
 The voltage across resistor R is 1.9 V. The resistance of resistor R is 800 Ω. Calculate the current in the circuit. Give your answer in milliamps, mA. current = mA
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -573,7 +660,10 @@ The voltage across resistor R is 1.9 V. The resistance of resistor R is 800 Ω. 
 Explain why the voltage across the light dependent resistor (LDR) decreases if the brightness of the light in the room increases.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1. resistance (of LDR / circuit) decreases (with
 > increased brightness);
@@ -601,7 +691,10 @@ Another resistor is connected in parallel with resistor R. The new resistor has 
 ![diagram — official paper figure (qp.pdf p.20) — shared with asset_7_a_diagram_stem](assets/asset_7_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. current increases;
@@ -621,7 +714,10 @@ The diagram shows a pot made of clay. (Source: © Victoria Sergeeva / Shuttersto
 Describe a method that could be used to accurately determine the volume of clay used in the pot.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reference to using a displacement method; ignore filling pot with
 > water
@@ -649,7 +745,10 @@ Describe a method that could be used to accurately determine the volume of clay 
 Give the name of a piece of apparatus that could be used to measure the mass of the clay pot.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (top pan) balance; allow mass balance,
 > electronic balance,
@@ -668,7 +767,10 @@ The clay pot can be used to hold liquids. A student needs to determine the volum
 ![table — official paper figure (qp.pdf p.23)](assets/asset_8_c_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of mass of liquid;
 > substitution into formula; allow ecf from incorrect
@@ -701,7 +803,10 @@ What feature of the graph gives the magnitude of the acceleration of the car?
 ![graph — official paper figure (qp.pdf p.24)](assets/asset_9_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (gradient of the line);
 > A is incorrect because this gives the distance
@@ -724,7 +829,10 @@ At which point on the graph does the driver of the car first apply the brakes?
 ![graph — official paper figure (qp.pdf p.24) — shared with 9(a)](assets/asset_9_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (Q);
 > A (P) is incorrect as the car is still increasing in
@@ -742,7 +850,10 @@ Explain why the graph is a curve for the first 11.0 seconds.
 ![graph — official paper figure (qp.pdf p.24) — shared with 9(a)](assets/asset_9_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. air resistance increases (with increasing allow drag/friction for
@@ -762,7 +873,10 @@ Explain why the graph is a curve for the first 11.0 seconds.
 Calculate the distance travelled by the car from 11.0 seconds to 15.0 seconds. distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that distance = area (under line); allow statement that
 > distance = average
@@ -795,7 +909,10 @@ This question is about light.
 Light is an example of a wave. State what is meant by the term wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > idea that waves transfer energy; allow waves transfer
@@ -812,7 +929,10 @@ Diagram 1 shows a ray of light incident on a mirror. ray of light mirror Diagram
 ![diagram — official paper figure (qp.pdf p.27)](assets/asset_10_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ray of light drawn reflecting from mirror at the ray does not need an
 > point of the incident ray; arrow
@@ -833,7 +953,10 @@ Using diagram 2, determine the critical angle for red light at the glass–air b
 ![diagram — official paper figure (qp.pdf p.28)](assets/asset_10_c_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > critical angle = 49(°); allow 48-50(°)
 
@@ -844,7 +967,10 @@ Using diagram 2, determine the critical angle for red light at the glass–air b
 Calculate the refractive index of the glass. refractive index =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ecf from (i)
 > rearrangement;
@@ -862,7 +988,10 @@ Calculate the refractive index of the glass. refractive index =
 The refractive index of blue light in glass is higher than the refractive index of red light in glass. A ray of blue light has an angle of incidence equal to the critical angle of the red light. Explain what would happen to the ray of blue light at the glass–air boundary.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > higher refractive index means lower critical angle; allow blue light has
 > lower critical angle
@@ -890,7 +1019,10 @@ The diagram shows apparatus that can be used to demonstrate convection currents.
 ![diagram — official paper figure (qp.pdf p.30) — shared with asset_11_q_apparatus_stem](assets/asset_11_q_apparatus_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from: allow any marking point
 > if seen on labelled
@@ -925,7 +1057,10 @@ This question is about gas pressure.
 The gas particles move in random motion. State what is meant by the term random motion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that (particles) move in allow particles move in
 > different/unpredictable directions; all/any directions
@@ -942,7 +1077,10 @@ The gas particles move in random motion. State what is meant by the term random 
 The gas exerts a pressure due to the gas particles colliding with the walls of the box. Explain how these collisions produce a pressure.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that a force is produced (on the walls); ignore pushing on walls
 > pressure is force on an area; allow p = F/A
@@ -954,7 +1092,10 @@ The gas exerts a pressure due to the gas particles colliding with the walls of t
 The volume of the box is increased but the temperature of the gas remains constant. Explain how increasing the volume of the box affects the pressure of the gas in the box. Assume the amount of gas remains constant.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1. pressure decreases;
 > with any two from:
@@ -974,7 +1115,10 @@ The volume of the box is increased but the temperature of the gas remains consta
 The liquid in the manometer is oil, which has a density of 820 kg/m³. The pressure difference between the atmosphere and the gas supply is 1850 Pa. Calculate the height difference between the liquid levels in the manometer. Use the formula pressure difference = height × density × gravitational field strength height difference = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow use of g = 9.8, 9.81
 > condone symbol for g being
@@ -997,7 +1141,10 @@ The liquid in the manometer is oil, which has a density of 820 kg/m³. The press
 Different liquids can be used in the manometer. Liquid mercury has a density of 14 000 kg / m³. Suggest why liquid mercury would be more appropriate to use in the manometer when measuring very large pressure differences.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > mercury is denser (than oil);
@@ -1013,7 +1160,10 @@ Different liquids can be used in the manometer. Liquid mercury has a density of 
 The pressure of a sample of gas is 232 kPa at a temperature of 16 °C. Calculate the temperature when the pressure of the sample of gas increases to 249 kPa. Give your answer in degrees Celsius (°C) Assume that the volume and the mass of the gas sample remain constant. temperature = ° C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of initial temperature into kelvin;
 > substitution; allow ECF from incorrectly

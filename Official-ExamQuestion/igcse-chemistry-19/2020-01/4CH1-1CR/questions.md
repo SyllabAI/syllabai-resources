@@ -1,6 +1,6 @@
 # 4CH1/1CR — 2020-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2020-01:4CH1/1CR` · qp sha256 `ffa46da2cff84c1c…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2020-01:4CH1/1CR` · qp sha256 `ffa46da2cff84c1c…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -18,7 +18,14 @@ Particle Y is a proton. What is particle Z?
 ![atom diagram with particle key — official paper figure (qp.pdf p.4)](assets/asset_1_stem_atom.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.**
+
+Particle Z is a neutron because the nucleus contains protons and neutrons. From the diagram, particle Y is identified as a proton (white dots), and particle Z must therefore be a neutron as it's also located in the nucleus. Option A is incorrect because electrons are found in shells outside the nucleus, not inside it. Option B is incorrect because a molecule is not a particle found within the atom. Option D is incorrect because the nucleus itself contains protons and neutrons, not a single particle called a nucleus.
+
+
+**Official mark scheme (evidence of record)**
 
 > C Neutron
 > The only correct answer is C because the nucleus
@@ -43,7 +50,14 @@ Which of these has the smallest mass?
 - **(D)** a proton
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: A.**
+
+An electron has the smallest mass among the options given. Electrons have a relative mass of 1/1836 compared to protons or neutrons, which have a relative mass of 1. Option B is incorrect because a neutron has a relative mass of 1. Option C is incorrect because the nucleus contains multiple particles (protons and neutrons) with a combined mass greater than that of a single electron. Option D is incorrect because a proton has a relative mass of 1, which is much larger than an electron's mass.
+
+
+**Official mark scheme (evidence of record)**
 
 > A Electron
 > The only correct answer is A because electrons have
@@ -68,7 +82,14 @@ What is the mass number of this atom?
 - **(D)** 13
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.**
+
+The mass number of an atom is the sum of the number of protons and neutrons. From the diagram, we can count that there are 4 protons and 5 neutrons, so the mass number is 4 + 5 = 9. Option A is incorrect because 4 is the atomic number (number of protons). Option B is incorrect because 5 is just the number of neutrons. Option D is incorrect because 13 would be the total count of all particles (protons, neutrons, and electrons), which is not the definition of mass number.
+
+
+**Official mark scheme (evidence of record)**
 
 > C9
 > The only correct answer is C because the mass
@@ -91,7 +112,14 @@ What is the atomic number of this atom?
 - **(D)** 13
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: A.**
+
+The atomic number of an atom is equal to the number of protons it contains. From the diagram, we can count that there are 4 protons, so the atomic number is 4. Option B is incorrect because 5 is the number of neutrons. Option C is incorrect because 9 is the mass number (sum of protons and neutrons). Option D is incorrect because 13 would be the total count of all particles (protons, neutrons, and electrons), which is not the definition of atomic number.
+
+
+**Official mark scheme (evidence of record)**
 
 > A4
 > The only correct answer is A because the atomic
@@ -110,7 +138,14 @@ What is the atomic number of this atom?
 Identify the element that contains this atom.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: beryllium/Be.**
+
+The element can be identified by its atomic number, which is 4 (as determined from part (d)). The element with atomic number 4 is beryllium, which has the chemical symbol Be.
+
+
+**Official mark scheme (evidence of record)**
 
 > beryllium/Be
 
@@ -121,7 +156,14 @@ Identify the element that contains this atom.
 State what is formed when this atom loses its outer shell electrons.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: positive ion.**
+
+When an atom loses its outer shell electrons, it forms a positive ion. This is because the atom now has more protons than electrons, giving it a net positive charge. In the case of beryllium (from part (e)(i)), it would form a beryllium ion (Be²⁺) when it loses its two outer shell electrons.
+
+
+**Official mark scheme (evidence of record)**
 
 > (positive) ion ALLOW ecf from the
 > element given in (e)(i)
@@ -147,7 +189,12 @@ Complete the diagram to show how particles are arranged in the liquid state.
 ![diagram — official paper figure (qp.pdf p.6) — shared with asset_2_a_diagram_stem](assets/asset_2_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: draw the particles close together and touching, filling the box from the bottom upwards, in a random arrangement.** Liquid particles stay as tightly packed as in a solid — most of them touch a neighbour — but their positions are irregular, not the neat regular pattern of the solid. Unlike a gas, they do not spread out to fill the whole box.
+
+
+**Official mark scheme (evidence of record)**
 
 > Particles should be close together and should fill ALLOW particles filling
 > from the bottom of the box, some particles should the whole box
@@ -163,7 +210,12 @@ Complete the diagram to show how particles are arranged in the liquid state.
 Identify the state of matter in which the particles have the most energy.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Gas.** Particles in the gaseous state have the most energy of the three states of matter. Gas particles move fastest and are free to fly apart from one another; liquid particles have less energy and slide past each other, while solid particles only vibrate about fixed positions. Take care not to confuse the state name Gas with an element symbol such as Ga (gallium) — the question asks for the state of matter, not an element.
+
+
+**Official mark scheme (evidence of record)**
 
 > Gas ALLOW gaseous
 
@@ -176,7 +228,24 @@ The state symbols (s), (l), (g) and (aq) are often used in chemistry. The table 
 ![table — official paper figure (qp.pdf p.6)](assets/asset_2_b_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+
+*Water evaporates:* l to g
+*Crystals of iodine sublime:* s to g
+*Ice melts:* s to l
+
+For each physical change, we need to identify the state symbols before and after the change:
+
+*Water evaporates:* Before evaporation, water is in its liquid state (l). After evaporation, it becomes water vapor in the gas state (g).
+
+*Crystals of iodine sublime:* Sublimation is when a solid turns directly into a gas without becoming a liquid first. So iodine crystals start as a solid (s) and become iodine gas (g).
+
+*Ice melts:* Ice is solid water (s). When it melts, it becomes liquid water (l).
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (water evaporates) l to g ALLOW words for M1,
 > M2 and M3
@@ -192,7 +261,16 @@ The state symbols (s), (l), (g) and (aq) are often used in chemistry. The table 
 Explain why hot water evaporates more quickly than cold water.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+
+*Step 1:* In hot water, the particles have more energy and move faster than in cold water.
+
+*Step 2:* This extra energy allows the particles to overcome the forces of attraction between them more easily, enabling them to escape from the liquid surface and become gas particles, which is evaporation. Since more particles have sufficient energy to escape in hot water, it evaporates more quickly than cold water.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (particles / molecules have) more energy ALLOW water has more
 > energy
@@ -217,40 +295,59 @@ Explain why hot water evaporates more quickly than cold water.
 
 ## Question 3 (9 marks)
 
-The Group 7 elements are called halogens. Halogens form compounds called halides. Three of the halogens are represented by the formulae X2 , Y2 and Z2 Solutions of these halogens are added separately to solutions of sodium halides, NaX, NaY and NaZ. The table shows whether or not a reaction occurs. X2 Y2 Z2 NaX no yes yes NaY no no yes NaZ no no no
+The Group 7 elements are called halogens. Halogens form compounds called halides. Three of the halogens are represented by the formulae X₂ , Y₂ and Z₂ Solutions of these halogens are added separately to solutions of sodium halides, NaX, NaY and NaZ. The table shows whether or not a reaction occurs. X₂ Y₂ Z₂ NaX no yes yes NaY no no yes NaZ no no no
 
 **(d)** A teacher uses this apparatus to demonstrate the reaction between chlorine gas and iron wool. The teacher does the reaction in a fume cupboard. iron wool unreacted chlorine chlorine heat
 
 ### 3(a) [1]
 
-Use the information in the table to deduce the order of reactivity of the halogens X2 , Y2 and Z2 most reactive least reactive
+Use the information in the table to deduce the order of reactivity of the halogens X₂ , Y₂ and Z₂ most reactive least reactive
 
 ![table — official paper figure (qp.pdf p.8) — shared with asset_3_a_table_stem](assets/asset_3_a_table_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> Most Z2 ALLOW Z
-> Y2 Y
-> Least X2 X
+**Answer: Z₂, Y₂, X₂**
+
+The table shows the reactivity of halogens through their displacement reactions. A more reactive halogen will displace a less reactive halogen from its salt solution. From the table:
+- Z₂ reacts with NaX, NaY, and NaZ, making it the most reactive
+- Y₂ reacts with NaX and NaZ but not with NaY, making it less reactive than Z₂ but more reactive than X₂
+- X₂ does not react with any of the sodium halides, making it the least reactive
+
+Therefore, the order of reactivity from most to least reactive is Z₂, Y₂, X₂.
+
+
+**Official mark scheme (evidence of record)**
+
+> Most Z₂ ALLOW Z
+> Y₂ Y
+> Least X₂ X
 > ALLOW lower case
 > letters
 > IGNORE size of number
 > IGNORE any names
 > given
 
-- **(1)** Most Z2 ALLOW Z
+- **(1)** Most Z₂ ALLOW Z
 
 ### 3(b) [1]
 
-An aqueous solution of halogen Y2 is orange. This solution is decolourised when it reacts with an alkene. Deduce the identity of halogen Y2
+An aqueous solution of halogen Y₂ is orange. This solution is decolourised when it reacts with an alkene. Deduce the identity of halogen Y₂
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: bromine**
+
+An aqueous solution of bromine is orange, which matches the description of Y₂ solution. Additionally, bromine is known to decolorize when it reacts with alkenes, forming a colorless addition product. This distinctive reaction is characteristic of bromine and helps identify it among the halogens.
+
+
+**Official mark scheme (evidence of record)**
 
 > bromine ALLOW bromine water
 > OR bromine solution /
-> Br / Br2
+> Br / Br₂
 > REJECT bromide
 
 - **(1)** bromine ALLOW bromine water
@@ -262,7 +359,13 @@ The table shows some physical properties of the halogens. Complete the table by 
 ![table — official paper figure (qp.pdf p.9)](assets/asset_3_c_i_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: chlorine boils anywhere in the range −150 °C to 10 °C; fluorine is a gas at room temperature; astatine is dark grey (black).**
+Boiling points climb down Group 7: fluorine boils at −188 °C and bromine at +59 °C, so chlorine, sitting between them in the group, must boil between −188 °C and +59 °C — any value from −150 °C to 10 °C fits that trend. Since chlorine is a gas at room temperature, fluorine, with the even lower boiling point, is certainly a gas too. Colour also deepens down the group — yellow, green, red-brown, grey — so astatine, below iodine, is dark grey or black, and its high boiling point of 337 °C confirms it is a solid at room temperature.
+
+
+**Official mark scheme (evidence of record)**
 
 > (Fluorine) gas / vapour
 > (chlorine) range between -150°C to 10°C inclusive
@@ -280,7 +383,20 @@ Why do the halogens have similar chemical properties?
 - **(D)** they are in the same period of the Periodic Table
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C**
+
+The halogens have similar chemical properties because they have the same number of outer shell electrons. All halogens are in Group 7 of the periodic table, meaning they all have 7 electrons in their outer shell. This electron configuration determines how elements react, so having the same number of outer shell electrons leads to similar chemical behavior.
+
+Option A is incorrect because while halogens are non-metals, this doesn't explain their similar chemical properties - many other non-metals have different chemical behaviors.
+
+Option B is incorrect because the fact that halogens exist as molecules doesn't determine their chemical reactivity - many other elements also exist as molecules but have different chemical properties.
+
+Option D is incorrect because elements in the same period have different numbers of outer shell electrons and therefore different chemical properties.
+
+
+**Official mark scheme (evidence of record)**
 
 > 1
 > C – the halogens have the same number
@@ -305,7 +421,14 @@ Why do the halogens have similar chemical properties?
 Suggest why the teacher does the reaction in a fume cupboard.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Chlorine is toxic**
+
+The teacher performs the reaction between chlorine and iron in a fume cupboard because chlorine gas is toxic and poisonous. Fume cupboards are designed to safely handle hazardous chemicals by containing and venting toxic gases away from the laboratory environment, protecting the teacher and students from exposure.
+
+
+**Official mark scheme (evidence of record)**
 
 > Chlorine is toxic / poisonous IGNORE harmful /
 > dangerous / irritant
@@ -316,14 +439,23 @@ Suggest why the teacher does the reaction in a fume cupboard.
 
 ### 3(d)(ii) [2]
 
-The product of the reaction between iron and chlorine is iron(III) chloride. The ions in iron(III) chloride are Fe3+ and Cl− Use this information to give the chemical equation for this reaction.
+The product of the reaction between iron and chlorine is iron(III) chloride. The ions in iron(III) chloride are Fe³⁺ and Cl− Use this information to give the chemical equation for this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 FeCl3 ALLOW correct charges
+**Answer: 2Fe + 3Cl₂ → 2FeCl₃**
+
+*Step 1:* Write the reactants. Iron is Fe and chlorine is Cl₂ (as chlorine exists as diatomic molecules).
+*Step 2:* The product is iron(III) chloride, which is FeCl₃ (as given in the question).
+*Step 3:* Balance the equation. There are 2 chlorine atoms on the left but 3 on the right, so we need 3Cl₂. This gives 6 chlorine atoms on the right, so we need 2FeCl₃. Now there are 2 iron atoms on the right, so we need 2Fe on the left. The balanced equation is: 2Fe + 3Cl₂ → 2FeCl₃.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 FeCl₃ ALLOW correct charges
 > on the ions
-> M2 2Fe + 3Cl2 →2FeCl3 REJECT incorrect
+> M2 2Fe + 3Cl₂ →2FeCl₃ REJECT incorrect
 > capitals
 > REJECT large or super-
 > script 3
@@ -331,7 +463,7 @@ The product of the reaction between iron and chlorine is iron(III) chloride. The
 > fractions for M2
 > M2 dep on M1
 
-- **(2)** M1 FeCl3 ALLOW correct charges
+- **(2)** M1 FeCl₃ ALLOW correct charges
 
 
 ## Question 4 (9 marks)
@@ -345,18 +477,38 @@ This question is about ammonium chloride.
 Give the formula of the ammonium ion.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> NH4+ ALLOW NH4+1 and NH41+
+**Answer: NH₄⁺**
 
-- **(1)** NH4+ ALLOW NH4+1 and NH41+
+The ammonium ion is a positively charged polyatomic ion composed of one nitrogen atom bonded to four hydrogen atoms. It has a charge of +1, which can be represented as NH₄⁺, NH₄⁺¹, or NH₄¹⁺.
+
+
+**Official mark scheme (evidence of record)**
+
+> NH₄⁺ ALLOW NH₄⁺1 and NH41+
+
+- **(1)** NH₄⁺ ALLOW NH₄⁺1 and NH41+
 
 ### 4(b) [3]
 
 Describe a test to show that ammonium chloride contains ammonium ions.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Add sodium hydroxide solution to ammonium chloride and warm the mixture. Test the gas produced with damp red litmus paper, which turns blue.**
+
+*Step 1:* Add sodium hydroxide solution to the ammonium chloride and gently warm the mixture. This causes the ammonium ions to react with hydroxide ions to produce ammonia gas.
+
+*Step 2:* Test the gas produced using damp red litmus paper. Alternatively, you could use damp universal indicator paper.
+
+*Step 3:* The litmus paper turns blue, indicating the presence of ammonia gas. If using universal indicator paper, it would turn blue or purple. This confirms the presence of ammonium ions in the original compound.
+
+Alternatively, you could expose the gas to concentrated hydrochloric acid, which would produce white smoke (ammonium chloride particles) due to the reaction between ammonia and hydrogen chloride.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 add sodium hydroxide solution (and warm)
 > M2 (test the gas with damp) red litmus ALLOW (test the gas
@@ -380,10 +532,17 @@ Describe a test to show that ammonium chloride contains ammonium ions.
 
 ### 4(c) [1]
 
-The equation shows the thermal decomposition of ammonium chloride. NH4Cl(s) U NH3(g) + HCl(g) State what the U symbol indicates about this reaction.
+The equation shows the thermal decomposition of ammonium chloride. NH₄Cl(s) U NH₃(g) + HCl(g) State what the U symbol indicates about this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: The reaction is reversible.**
+
+The U symbol indicates that this reaction is reversible, meaning it can proceed in both directions. The ammonium chloride can decompose into ammonia and hydrogen chloride gas, and ammonia and hydrogen chloride gas can also recombine to form ammonium chloride.
+
+
+**Official mark scheme (evidence of record)**
 
 > (the reaction is) reversible ACCEPT reaction that
 > goes both ways / both
@@ -399,7 +558,14 @@ The equation shows the thermal decomposition of ammonium chloride. NH4Cl(s) U NH
 Explain how the mean speed of ammonia molecules compares with the mean speed of hydrogen chloride molecules.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Ammonia molecules move faster than hydrogen chloride molecules.**
+
+Ammonia molecules diffuse faster than hydrogen chloride molecules because the ammonium chloride forms closer to the concentrated ammonia solution rather than the concentrated hydrochloric acid. This indicates that ammonia molecules have traveled further in the same time period. Alternatively, this could be explained by the difference in masses or sizes of the particles, with ammonia molecules being lighter and therefore moving faster at the same temperature.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (molecules / particles of) ammonia move /
 > diffuse faster
@@ -415,7 +581,18 @@ Explain how the mean speed of ammonia molecules compares with the mean speed of 
 Gas particles travel very quickly. Give two reasons why it takes several minutes for the ammonium chloride to form. 1 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 1. Gas particles move in random directions and don't travel in straight lines. 2. Gas particles collide with air molecules or other particles, which slows them down.**
+
+1. Gas particles move in random directions and don't travel in straight lines from their source to the point of reaction.
+
+2. Gas particles collide with air molecules or other particles in the tube, which slows them down and prevents them from reaching the other gas source immediately.
+
+3. Gas particles collide with the walls or sides of the tube, which changes their direction and slows their progress toward the other gas.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any two from:
 > M1 (gas particles) move in random directions /
@@ -434,7 +611,7 @@ Gas particles travel very quickly. Give two reasons why it takes several minutes
 
 ## Question 5 (5 marks)
 
-A teacher uses the reaction between phosphorus and oxygen to calculate the percentage of oxygen in air. She uses this apparatus and excess phosphorus. piece of phosphorus on a wire scale in 0.5 cm3 divisions glass tube full of air water The volume of gas in the tube decreases as the phosphorus reacts with oxygen. The teacher measures the volume of gas in the tube at one-minute intervals. The table shows the teacher’s results. Volume of gas in tube Time in minutes in cm3 0 48.5 1 41.0 2 38.0 4 37.5 5 37.0 6 37.0 7 37.0
+A teacher uses the reaction between phosphorus and oxygen to calculate the percentage of oxygen in air. She uses this apparatus and excess phosphorus. piece of phosphorus on a wire scale in 0.5 cm³ divisions glass tube full of air water The volume of gas in the tube decreases as the phosphorus reacts with oxygen. The teacher measures the volume of gas in the tube at one-minute intervals. The table shows the teacher’s results. Volume of gas in tube Time in minutes in cm³ 0 48.5 1 41.0 2 38.0 4 37.5 5 37.0 6 37.0 7 37.0
 
 ### 5(a) [1]
 
@@ -443,7 +620,14 @@ State how the results show that all the oxygen has reacted.
 ![glass tube full of air with phosphorus on a wire, scale in 0.5 cm3 divisions, standing in water — official paper figure (qp.pdf p.14)](assets/asset_5_stem_phosphorus-apparatus.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: The volume of gas stops decreasing.**
+
+The results show that all the oxygen has reacted because the volume of gas in the tube becomes constant at 37.0 cm³ after 5 minutes. This indicates that no more oxygen is available to react with the phosphorus, as the volume of gas is no longer decreasing.
+
+
+**Official mark scheme (evidence of record)**
 
 > Results are the same at the end ALLOW there is a
 > constant volume in the
@@ -464,7 +648,12 @@ State how the results show that all the oxygen has reacted.
 Give one change to this experiment that would make the results more accurate.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: use a scale with smaller divisions — a glass tube marked in 0.1 cm³ steps instead of 0.5 cm³ divisions.** Finer graduations mean less estimation between marks, so each volume reading is more precise, and the percentage of oxygen calculated from those readings is more accurate as a result.
+
+
+**Official mark scheme (evidence of record)**
 
 > (use a glass tube / scale with) smaller divisions. ALLOW use a glass tube
 > / scale with 0.1cm3
@@ -484,22 +673,34 @@ Give one change to this experiment that would make the results more accurate.
 Use the results to calculate the percentage of oxygen in air. Give your answer to one decimal place. percentage = %
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 Volume of oxygen = 11.5(cm3) Correct answer to 1 dp
+**Answer: 23.7%**
+
+*Step 1:* Calculate the volume of oxygen that reacted by finding the difference between the initial volume of gas and the final volume of gas:
+Volume of oxygen = initial volume - final volume = 48.5 cm³ - 37.0 cm³ = 11.5 cm³
+
+*Step 2:* Calculate the percentage of oxygen in air using the formula:
+Percentage of oxygen = (volume of oxygen ÷ initial volume of air) × 100
+Percentage of oxygen = (11.5 ÷ 48.5) × 100 = 23.7% (to one decimal place)
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 Volume of oxygen = 11.5(cm³) Correct answer to 1 dp
 > with or without working
 > scores 3
 > M2 (11.5 ÷ 48.5) x 100 ALLOW ecf from M1
 > M3 23.7% M3 must be to 1dp
 
-- **(1)** Volume of oxygen = 11.5(cm3) Correct answer to 1 dp
+- **(1)** Volume of oxygen = 11.5(cm³) Correct answer to 1 dp
 - **(1)** (11.5 ÷ 48.5) x 100 ALLOW ecf from M1
 - **(1)** 23.7% M3 must be to 1dp
 
 
 ## Question 6 (12 marks)
 
-The reaction between magnesium and copper(II) sulfate solution is exothermic. This apparatus is used to measure the temperature increase when excess magnesium is added to 100 cm3 of copper(II) sulfate solution. magnesium powder thermometer 100 cm3 copper(II) sulfate solution
+The reaction between magnesium and copper(II) sulfate solution is exothermic. This apparatus is used to measure the temperature increase when excess magnesium is added to 100 cm³ of copper(II) sulfate solution. magnesium powder thermometer 100 cm³ copper(II) sulfate solution
 
 **(b)** The temperature at the start of the reaction is 20.2 °C. The maximum temperature recorded is 56.3 °C.
 
@@ -512,7 +713,14 @@ State why a reaction occurs when magnesium is added to copper(II) sulfate soluti
 ![calorimetry apparatus — official paper figure (qp.pdf p.16)](assets/asset_6_stem_calorimetry.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Magnesium is more reactive than copper (and can displace copper from the solution).
+
+The reaction occurs because magnesium is more reactive than copper. In the reactivity series, magnesium is positioned higher than copper, which means magnesium can displace copper from copper(II) sulfate solution in a single displacement reaction.
+
+
+**Official mark scheme (evidence of record)**
 
 > magnesium is more reactive than copper ALLOW magnesium can
 > displace copper
@@ -521,7 +729,7 @@ State why a reaction occurs when magnesium is added to copper(II) sulfate soluti
 > the reactivity series
 > REJECT magnesium is
 > more reactive than
-> copper(II) or Cu2+ or
+> copper(II) or Cu²⁺ or
 > copper sulfate
 
 - **(1)** magnesium is more reactive than copper ALLOW magnesium can
@@ -531,7 +739,14 @@ State why a reaction occurs when magnesium is added to copper(II) sulfate soluti
 Complete the word equation for this reaction. magnesium + copper(II) sulfate o +
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** magnesium sulfate + copper
+
+The word equation for this reaction is magnesium + copper(II) sulfate → magnesium sulfate + copper. The products are magnesium sulfate and copper metal, as magnesium displaces copper from the copper(II) sulfate solution.
+
+
+**Official mark scheme (evidence of record)**
 
 > magnesium sulfate + copper Both are required for
 > the mark. Either order.
@@ -543,10 +758,19 @@ Complete the word equation for this reaction. magnesium + copper(II) sulfate o +
 
 ### 6(b)(i) [2]
 
-Calculate the heat energy change, in joules, for the reaction. [mass of 1.00 cm3 of solution = 1.00 g] [c for the solution = 4.2 J/g/ °C] heat energy change = J
+Calculate the heat energy change, in joules, for the reaction. [mass of 1.00 cm³ of solution = 1.00 g] [c for the solution = 4.2 J/g/ °C] heat energy change = J
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** 15 162 J
+
+*Step 1:* Calculate the temperature rise: ΔT = 56.3 °C - 20.2 °C = 36.1 °C
+*Step 2:* Calculate the mass of the solution: mass = 100 cm³ × 1.00 g/cm³ = 100 g
+*Step 3:* Calculate the heat energy change using Q = mcΔT: Q = 100 g × 4.2 J/g/°C × 36.1 °C = 15 162 J
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Temperature rise = 36.1(°C) Correct answer with or
 > without working scores
@@ -564,7 +788,12 @@ Calculate the heat energy change, in joules, for the reaction. [mass of 1.00 cm3
 Explain why it is better to use a polystyrene cup rather than a glass beaker in this experiment.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: an explanation that links two ideas: polystyrene is an insulator, so less heat escapes from the reaction mixture.** Polystyrene is a poor conductor of heat, whereas glass conducts heat out to the surroundings much more readily. With the polystyrene cup the heat loss is reduced, so more of the energy released by the exothermic reaction stays in the solution and the maximum temperature reached is higher. That makes the measured temperature rise closer to its true value, improving the accuracy of the experiment.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links any two of the following
 > points
@@ -588,7 +817,16 @@ Explain why it is better to use a polystyrene cup rather than a glass beaker in 
 A mass of 0.500 g of zinc is reacted with an excess of copper(II) sulfate solution. The heat energy change is 1.67 kJ. Calculate the molar enthalpy change, ΔH, in kJ/mol. Include a sign in your answer. Give your answer to three significant figures. ΔH = kJ/mol
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** -217 kJ/mol
+
+*Step 1:* Calculate the amount of zinc in moles: moles = mass ÷ molar mass = 0.500 g ÷ 65 g/mol = 0.00769 mol
+*Step 2:* Calculate the molar enthalpy change: ΔH = -Q ÷ moles = -1.67 kJ ÷ 0.00769 mol = -217 kJ/mol
+*Step 3:* The answer is given to three significant figures with a negative sign as the reaction is exothermic.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 calculate the amount, in moles, of zinc
 > M2 divide Q by the amount in moles M2 subsumes M1
@@ -608,12 +846,19 @@ A mass of 0.500 g of zinc is reacted with an excess of copper(II) sulfate soluti
 
 ### 6(c)(ii) [3]
 
-The ionic equation for the reaction between zinc and copper(II) sulfate is Zn(s) + Cu2+(aq) o Zn2+(aq) + Cu(s) Explain why this is a redox reaction.
+The ionic equation for the reaction between zinc and copper(II) sulfate is Zn(s) + Cu²⁺(aq) o Zn²⁺(aq) + Cu(s) Explain why this is a redox reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 zinc is oxidised and Cu2+ is reduced ALLOW zinc is oxidised
+**Answer:** This is a redox reaction because zinc is oxidized (loses electrons) and copper ions (Cu²⁺) are reduced (gain electrons).
+
+This is a redox reaction because oxidation and reduction occur simultaneously. Zinc is oxidized as it loses electrons to form Zn²⁺ ions, while Cu²⁺ ions are reduced as they gain electrons to form copper metal. The transfer of electrons between zinc and copper ions confirms this is a redox reaction.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 zinc is oxidised and Cu²⁺ is reduced ALLOW zinc is oxidised
 > and copper(sulfate) is
 > reduced in M1
 > ALLOW oxidation and
@@ -621,26 +866,33 @@ The ionic equation for the reaction between zinc and copper(II) sulfate is Zn(s)
 > M2 Zinc loses electrons ALLOW references to
 > changes in oxidation
 > number for M2 and M3
-> M3 Cu2+ gains electrons Must mention copper
+> M3 Cu²⁺ gains electrons Must mention copper
 > ions for M3
 
-- **(1)** zinc is oxidised and Cu2+ is reduced ALLOW zinc is oxidised
+- **(1)** zinc is oxidised and Cu²⁺ is reduced ALLOW zinc is oxidised
 - **(1)** Zinc loses electrons ALLOW references to
-- **(1)** Cu2+ gains electrons Must mention copper
+- **(1)** Cu²⁺ gains electrons Must mention copper
 
 
 ## Question 7 (9 marks)
 
-A student investigates the reaction between sodium hydroxide solution and hydrochloric acid. He uses this method. Step 1 add 50 cm3 of dilute hydrochloric acid to a conical flask Step 2 add a 5 cm3 portion of sodium hydroxide solution to the conical flask Step 3 test the pH of the mixture using both universal indicator paper and a pH meter The student repeats step 2 and step 3 until a total of 50 cm3 of sodium hydroxide solution has been added.
+A student investigates the reaction between sodium hydroxide solution and hydrochloric acid. He uses this method. Step 1 add 50 cm³ of dilute hydrochloric acid to a conical flask Step 2 add a 5 cm³ portion of sodium hydroxide solution to the conical flask Step 3 test the pH of the mixture using both universal indicator paper and a pH meter The student repeats step 2 and step 3 until a total of 50 cm³ of sodium hydroxide solution has been added.
 
-**(b)** Graph 1 shows how the pH of the mixture changes as the sodium hydroxide solution is added. pH 0 10 20 30 40 50 Volume of sodium hydroxide solution in cm3 Graph 1
+**(b)** Graph 1 shows how the pH of the mixture changes as the sodium hydroxide solution is added. pH 0 10 20 30 40 50 Volume of sodium hydroxide solution in cm³ Graph 1
 
 ### 7(a)(i) [1]
 
-State the piece of apparatus that should be used to measure 50 cm3 of hydrochloric acid.
+State the piece of apparatus that should be used to measure 50 cm³ of hydrochloric acid.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Measuring cylinder / burette / (volumetric) pipette.**
+
+To measure 50 cm³ of hydrochloric acid, you would use a measuring cylinder, burette, or volumetric pipette. These pieces of apparatus are specifically designed to measure volumes of liquids accurately.
+
+
+**Official mark scheme (evidence of record)**
 
 > Measuring cylinder / burette / (volumetric)
 > pipette
@@ -652,7 +904,14 @@ State the piece of apparatus that should be used to measure 50 cm3 of hydrochlor
 Name the type of reaction that occurs between hydrochloric acid and sodium hydroxide.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Neutralisation.**
+
+The reaction between hydrochloric acid and sodium hydroxide is a neutralisation reaction. This is when an acid and a base react to form a salt and water. The reaction is also exothermic, meaning it releases heat energy.
+
+
+**Official mark scheme (evidence of record)**
 
 > Neutralisation ACCEPT exothermic
 > IGNORE base or alkali
@@ -661,10 +920,17 @@ Name the type of reaction that occurs between hydrochloric acid and sodium hydro
 
 ### 7(b)(i) [1]
 
-Determine the pH after 40 cm3 of sodium hydroxide solution has been added.
+Determine the pH after 40 cm³ of sodium hydroxide solution has been added.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 12.4.**
+
+Looking at Graph 1, we can see that after 40 cm³ of sodium hydroxide solution has been added, the pH of the mixture is 12.4.
+
+
+**Official mark scheme (evidence of record)**
 
 > 12.4
 
@@ -672,10 +938,17 @@ Determine the pH after 40 cm3 of sodium hydroxide solution has been added.
 
 ### 7(b)(ii) [2]
 
-Suggest the colour of the universal indicator paper when these volumes of sodium hydroxide solution have been added. 15 cm3 30 cm3
+Suggest the colour of the universal indicator paper when these volumes of sodium hydroxide solution have been added. 15 cm³ 30 cm³
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 15 cm³ - red/orange, 30 cm³ - blue/purple.**
+
+After 15 cm³ of sodium hydroxide solution has been added, the pH is still acidic (as shown in Graph 1), so the universal indicator paper would be red or orange. After 30 cm³ of sodium hydroxide solution has been added, the pH is around 10-11 (as shown in Graph 1), which is alkaline, so the universal indicator paper would be blue or purple.
+
+
+**Official mark scheme (evidence of record)**
 
 > 15cm3 - red/orange
 > 30cm3 - blue/purple
@@ -687,7 +960,14 @@ Suggest the colour of the universal indicator paper when these volumes of sodium
 Give the formula of the ion that causes sodium hydroxide to be alkaline.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: OH⁻ / hydroxide (ion).**
+
+The ion that causes sodium hydroxide to be alkaline is the hydroxide ion, with the formula OH⁻. It is the presence of these hydroxide ions that makes a solution alkaline.
+
+
+**Official mark scheme (evidence of record)**
 
 > OH- / hydroxide (ion) REJECT OH
 
@@ -695,12 +975,23 @@ Give the formula of the ion that causes sodium hydroxide to be alkaline.
 
 ### 7(c) [3]
 
-Another student investigates how the temperature changes when the sodium hydroxide solution is added to the hydrochloric acid. The hydrochloric acid and the sodium hydroxide solution are at the same temperature at the start of the investigation. The student records the temperature of the mixture after adding each 5 cm3 portion of sodium hydroxide solution. Graph 2 shows her results. Temperature in °C 0 5 10 15 20 25 30 35 40 45 50 Volume of sodium hydroxide solution in cm3 Graph 2 Explain the shape of graph 2.
+Another student investigates how the temperature changes when the sodium hydroxide solution is added to the hydrochloric acid. The hydrochloric acid and the sodium hydroxide solution are at the same temperature at the start of the investigation. The student records the temperature of the mixture after adding each 5 cm³ portion of sodium hydroxide solution. Graph 2 shows her results. Temperature in °C 0 5 10 15 20 25 30 35 40 45 50 Volume of sodium hydroxide solution in cm³ Graph 2 Explain the shape of graph 2.
 
 ![graph — official paper figure (qp.pdf p.22)](assets/asset_7_c_graph.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: The reaction is exothermic, so the temperature rises until the reaction is complete at 25 cm³. After this point, adding more sodium hydroxide solution cools the mixture down.**
+
+*Step 1:* The reaction between hydrochloric acid and sodium hydroxide is exothermic, meaning it releases heat energy. This causes the temperature of the mixture to rise as the reaction proceeds.
+
+*Step 2:* After 25 cm³ of sodium hydroxide solution has been added, the neutralisation reaction is complete. All the acid has been neutralized by the base.
+
+*Step 3:* Once the reaction is complete, adding more sodium hydroxide solution simply adds cooler liquid to the mixture, causing the overall temperature to decrease.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 the reaction is exothermic (therefore the ALLOW the reaction
 > temperature rises) gives out heat (energy)
@@ -721,16 +1012,23 @@ Another student investigates how the temperature changes when the sodium hydroxi
 
 
 ## Question 8 (14 marks)
-**(c)** Solid calcium chloride does not conduct electricity. Aqueous solutions of calcium chloride do conduct electricity. A student uses this method to investigate how the conductivity of a solution changes when calcium chloride is dissolved in pure water. Step 1 add 100 cm3 of pure water to a beaker Step 2 add one spatula of solid calcium chloride to the beaker Step 3 stir the solution Step 4 measure the conductivity of the solution Step 5 repeat until nine spatulas of solid calcium chloride have been added The table shows the student’s results. Number of spatulas Conductivity of solution of calcium chloride in arbitrary units 0 0 1 6 2 12 3 12 4 24 5 30 6 36 7 36 8 36 9 36
+**(c)** Solid calcium chloride does not conduct electricity. Aqueous solutions of calcium chloride do conduct electricity. A student uses this method to investigate how the conductivity of a solution changes when calcium chloride is dissolved in pure water. Step 1 add 100 cm³ of pure water to a beaker Step 2 add one spatula of solid calcium chloride to the beaker Step 3 stir the solution Step 4 measure the conductivity of the solution Step 5 repeat until nine spatulas of solid calcium chloride have been added The table shows the student’s results. Number of spatulas Conductivity of solution of calcium chloride in arbitrary units 0 0 1 6 2 12 3 12 4 24 5 30 6 36 7 36 8 36 9 36
 
 ### 8(a) [3]
 
-The diagram shows the arrangement of electrons in an atom of calcium and in an atom of chlorine. Ca Cl Describe, in terms of electrons, what happens when calcium reacts with chlorine to form the ionic compound calcium chloride, CaCl2
+The diagram shows the arrangement of electrons in an atom of calcium and in an atom of chlorine. Ca Cl Describe, in terms of electrons, what happens when calcium reacts with chlorine to form the ionic compound calcium chloride, CaCl₂
 
 ![diagram — official paper figure (qp.pdf p.23)](assets/asset_8_a_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Calcium loses 2 electrons to form a Ca²⁺ ion. Two chlorine atoms each gain 1 electron to form two Cl⁻ ions.
+
+When calcium reacts with chlorine to form calcium chloride, an ionic bond is formed through electron transfer. The calcium atom, which has two electrons in its outer shell, loses these two electrons to achieve a stable electron configuration. This creates a calcium ion with a 2+ charge (Ca²⁺). Two chlorine atoms, each needing one electron to complete their outer shell, each gain one electron from the calcium atom. This creates two chloride ions with a 1- charge (Cl⁻). The electrostatic attraction between these oppositely charged ions forms the ionic compound calcium chloride (CaCl₂).
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 calcium loses electrons IGNORE references to
 > redox
@@ -755,9 +1053,16 @@ The diagram shows the arrangement of electrons in an atom of calcium and in an a
 Describe tests to show that an aqueous solution of calcium chloride contains calcium ions and chloride ions. calcium ions chloride ions
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> (test for Ca2+ ions)
+**Answer:** Calcium ions: Perform a flame test on the solution. A calcium ion produces an orange-red (or brick-red) flame. Chloride ions: Add silver nitrate solution to the solution. A white precipitate of silver chloride forms.
+
+To test for calcium ions (Ca²⁺), perform a flame test on the solution. When a clean wire loop is dipped into the solution and placed in a Bunsen burner flame, the calcium ions will produce a characteristic orange-red or brick-red color. To test for chloride ions (Cl⁻), add silver nitrate solution to the solution. The chloride ions will react with silver ions to form a white precipitate of silver chloride (AgCl).
+
+
+**Official mark scheme (evidence of record)**
+
+> (test for Ca²⁺ ions)
 > M1 flame test (allow description of a flame test)
 > M2 orange-red flame colour ALLOW brick-red
 > IGNORE orange / red
@@ -790,7 +1095,14 @@ Plot the results on the grid and draw two straight lines of best fit. Ignore the
 ![grid — official paper figure (qp.pdf p.25)](assets/asset_8_c_i_grid.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The graph should show two straight lines of best fit, with the first line passing through the points for 0-6 spatulas (with a slope of approximately 6 units per spatula) and the second line being horizontal at 36 units for 7-9 spatulas.
+
+To plot the results correctly, place the number of spatulas on the x-axis (0-9) and the conductivity in arbitrary units on the y-axis (0-40). Plot all points accurately, with the exception of the anomalous point at 6 spatulas which should be ignored. Draw the first line of best fit through the points for 0-5 spatulas, showing a direct relationship where conductivity increases by approximately 6 units for each additional spatula. Then draw a second horizontal line at 36 units to represent the plateau from 7-9 spatulas, where conductivity no longer increases with additional calcium chloride.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 and M2 all points correct ± half a square One plotting error
 > scores M1
@@ -806,7 +1118,14 @@ State the trend shown on the graph for the first six spatulas of calcium chlorid
 ![graph — official paper figure (qp.pdf p.25) — shared with 8(c)(i)](assets/asset_8_c_i_grid.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The conductivity increases proportionally with the number of spatulas of calcium chloride added.
+
+For the first six spatulas of calcium chloride, the graph shows a clear linear relationship where the conductivity increases directly in proportion to the amount of calcium chloride added. This means that for each additional spatula, the conductivity increases by a constant amount (approximately 6 units).
+
+
+**Official mark scheme (evidence of record)**
 
 > the conductivity is (directly) proportional (to the
 > number of spatulas of calcium chloride added)
@@ -821,7 +1140,14 @@ State the trend shown on the graph for the first six spatulas of calcium chlorid
 Suggest an error the student could have made to cause the anomalous result.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The student may have forgotten to stir the mixture properly after adding the calcium chloride.
+
+The anomalous result could have been caused by the student not stirring the mixture properly after adding the sixth spatula of calcium chloride. If the calcium chloride wasn't fully dissolved or distributed evenly in the solution, the conductivity meter might not have measured the true conductivity of the solution, leading to an unexpectedly low reading.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any one from:
 > M1 The student took the reading before adding the
@@ -838,7 +1164,14 @@ Suggest an error the student could have made to cause the anomalous result.
 Describe another way to make solid calcium chloride conduct electricity.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Heat the solid calcium chloride until it melts.
+
+Solid calcium chloride does not conduct electricity because its ions are fixed in place in the crystal lattice. By heating the solid until it becomes molten (liquid), the ions gain enough energy to move freely. These mobile ions can then carry electric charge, allowing the molten calcium chloride to conduct electricity.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Heat (the calcium chloride)
 > M2 until molten / melts IGNORE references to
@@ -856,21 +1189,30 @@ This question is about alkenes and polymers.
 
 ### 9(a)(i) [2]
 
-Ethene (C2H4) can be represented by different types of formula. Complete the table by giving the missing information. Molecular formula C 2 H4 Empirical formula General formula
+Ethene (C₂H₄) can be represented by different types of formula. Complete the table by giving the missing information. Molecular formula C 2 H4 Empirical formula General formula
 
 ![table — official paper figure (qp.pdf p.26)](assets/asset_9_a_i_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 (Empirical formula) CH2 ALLOW sub and super
+**Answer: CH₂, CnH2n.**
+
+For the empirical formula, we need to express the molecular formula C₂H₄ in its simplest whole number ratio. The ratio of carbon to hydrogen is 2:4, which simplifies to 1:2. Therefore, the empirical formula is CH₂.
+
+For the general formula, we need to express the pattern for all alkenes. Alkenes have a double bond between two carbon atoms, with the general formula CnH2n, where 'n' represents the number of carbon atoms in the chain.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 (Empirical formula) CH₂ ALLOW sub and super
 > script numbers for M1
 > and M2
 > M2 (General formula) CnH2n ALLOW letters other
 > than n
 > ALLOW capital letters
 
-- **(1)** (Empirical formula) CH2 ALLOW sub and super
+- **(1)** (Empirical formula) CH₂ ALLOW sub and super
 - **(1)** (General formula) CnH2n ALLOW letters other
 
 ### 9(a)(ii) [2]
@@ -878,10 +1220,19 @@ Ethene (C2H4) can be represented by different types of formula. Complete the tab
 Ethene is a member of the homologous series of alkenes. All members of the same homologous series have the same general formula. Give two other characteristics of a homologous series. 1 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 1. Each member differs from the next by a CH₂ group. 2. Each member has the same functional group.**
+
+One characteristic of a homologous series is that each member differs from the next by a CH₂ group. For example, ethene (C₂H₄) is followed by propene (C₃H₆), which differs by exactly one CH₂ group.
+
+Another characteristic is that all members of the same homologous series have the same functional group. For alkenes, this is the carbon-carbon double bond (C=C), which gives all alkenes similar chemical properties.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any two from:
-> M1 each member differs from the next by a CH2
+> M1 each member differs from the next by a CH₂
 > group OWTTE
 > M2 (each member has) same functional group
 > M3 (each member has) similar/same chemical ACCEPT react in
@@ -899,7 +1250,14 @@ Ethene is a member of the homologous series of alkenes. All members of the same 
 State the type of polymerisation used to form poly(ethene).
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: addition.**
+
+Poly(ethene) is formed through addition polymerisation. In this process, the double bond between the carbon atoms in ethene molecules breaks, allowing the carbon atoms to form single bonds with other ethene molecules, creating a long polymer chain without the loss of any small molecules.
+
+
+**Official mark scheme (evidence of record)**
 
 > addition ALLOW additional
 > REJECT condensation
@@ -913,7 +1271,16 @@ Complete the equation for the polymerisation of ethene.
 ![equation to complete: n ethene -> polymer repeat-unit bracket — official paper figure (qp.pdf p.26)](assets/asset_9_b_ii_equation.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: H H
+n C C
+H H**
+
+The polymerisation of ethene involves breaking the double bond and forming single bonds between carbon atoms. The completed equation shows the repeat unit of poly(ethene) with a single bond between the two carbon atoms and four hydrogen atoms attached to these carbons. The 'n' outside the brackets represents the large number of these repeating units in the polymer chain.
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > M1 Single bond between the two carbons, 4
@@ -934,7 +1301,16 @@ Poly(ethene) is used to make plastic bags. Corn starch from plants can also be u
 ![table — official paper figure (qp.pdf p.27)](assets/asset_9_b_iii_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+
+Poly(ethene) has several advantages as a material for plastic bags. Firstly, it is much cheaper than polymers made from corn starch (£1500 per tonne compared to £3700 per tonne), making it more cost-effective for manufacturers. Secondly, poly(ethene) is stronger than corn starch-based polymers (relative strength of 100 compared to 50), so the bags are more durable and less likely to break.
+
+However, there are significant disadvantages to using poly(ethene). It is non-renewable as it comes from crude oil, a finite resource. Poly(ethene) is non-biodegradable and takes an estimated 450 years to decompose, leading to long-term environmental pollution. The disposal of poly(ethene) is a major problem, with many bags ending up in landfill sites or as litter in the environment. Burning poly(ethene) can also create toxic fumes and contribute to greenhouse gas emissions.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any 5 points from: If only advantages or
 > disadvantages given,
@@ -967,7 +1343,16 @@ The diagram shows the repeat unit of another polymer. H H C H H C C H H Draw the
 ![diagram — official paper figure (qp.pdf p.28)](assets/asset_9_c_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: H H
+C=C
+H H**
+
+The repeat unit shown in the diagram is a polymer chain with a double bond between two carbon atoms. To find the monomer, we need to identify the smallest unit that could form this polymer. The monomer must have the same structure as the repeat unit, which is an alkene with the formula C₂H₄. The displayed formula shows a double bond between two carbon atoms, with each carbon bonded to two hydrogen atoms.
+
+
+**Official mark scheme (evidence of record)**
 
 > Must show every bond.
 > IGNORE bond angles
@@ -982,14 +1367,24 @@ The diagram shows the repeat unit of another polymer. H H C H H C C H H Draw the
 
 This question is about carbon and its compounds.
 
-**(b)** The diagram shows three different structures of carbon. diamond graphite C60 fullerene
+**(b)** The diagram shows three different structures of carbon. diamond graphite C₆₀ fullerene
 
 ### 10(a)(i) [2]
 
-Draw a dot-and-cross diagram to show the outer shell electrons in a molecule of carbon dioxide, CO2
+Draw a dot-and-cross diagram to show the outer shell electrons in a molecule of carbon dioxide, CO₂
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Carbon in the center with double bonds to two oxygen atoms, showing four electrons (two pairs) between each carbon and oxygen atom.
+
+*Step 1:* Draw the central carbon atom with four valence electrons.
+*Step 2:* Place two oxygen atoms on either side of the carbon atom, each with six valence electrons.
+*Step 3:* Form two double bonds between the carbon and each oxygen atom, with four electrons (two pairs) in each bond.
+*Step 4:* Complete the octets for each oxygen atom by adding lone pairs as needed.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 four electrons between the carbon and each
 > oxygen
@@ -1003,7 +1398,14 @@ Draw a dot-and-cross diagram to show the outer shell electrons in a molecule of 
 The atoms in carbon dioxide are held together by covalent bonds. Describe the forces of attraction in a covalent bond.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** A covalent bond involves shared pair(s) of electrons that are attracted to the two nuclei.
+
+In a covalent bond, atoms share electrons to achieve a stable electron configuration. The shared pair of electrons is simultaneously attracted to the positively charged nuclei of both atoms, which holds them together. This attraction between the shared electrons and the two nuclei forms the covalent bond.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 shared pair(s) of electrons
 > M2 attracted to (two) nuclei REJECT nucleus. Must
@@ -1019,7 +1421,14 @@ The atoms in carbon dioxide are held together by covalent bonds. Describe the fo
 Explain why graphite conducts electricity.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Graphite conducts electricity because it has delocalised electrons that can move throughout the structure.
+
+Graphite has a layered structure with each carbon atom bonded to three others in a plane. This leaves one electron per carbon atom delocalized. These delocalized electrons are free to move throughout the layers, allowing graphite to conduct electricity.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Graphite has delocalised electrons IGNORE sea of electrons
 > IGNORE free electrons
@@ -1040,10 +1449,17 @@ Explain why graphite conducts electricity.
 
 ### 10(b)(ii) [5]
 
-Explain why diamond has a much higher melting point than C60 fullerene. Refer to structure and bonding in your answer.
+Explain why diamond has a much higher melting point than C₆₀ fullerene. Refer to structure and bonding in your answer.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Diamond has a much higher melting point than C₆₀ fullerene because diamond has a giant covalent structure requiring covalent bonds to be broken, while C₆₀ has a simple molecular structure where only intermolecular forces need to be overcome.
+
+Diamond has a giant covalent structure where each carbon atom is bonded to four others in a three-dimensional network. To melt diamond, strong covalent bonds must be broken, which requires a large amount of energy. In contrast, C₆₀ fullerene has a simple molecular structure made up of discrete molecules held together by weak intermolecular forces. When C₆₀ melts, only these weak intermolecular forces need to be overcome, requiring much less energy than breaking the covalent bonds in diamond.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (diamond) giant covalent ALLOW macromolecular
 > ALLOW giant structure
@@ -1054,22 +1470,22 @@ Explain why diamond has a much higher melting point than C60 fullerene. Refer to
 > diamond
 > M2 (in melting diamond) covalent bonds are broken ALLOW description of
 > covalent bonds
-> M3 (C60) (simple) molecular structure ALLOW molecules of C60
-> M4 (in melting C60) intermolecular forces (of
+> M3 (C₆₀) (simple) molecular structure ALLOW molecules of C₆₀
+> M4 (in melting C₆₀) intermolecular forces (of
 > attraction) are overcome
 > M5 more energy is needed to break covalent bonds ALLOW strong covalent
-> (in diamond) than intermolecular forces (in C60) bonds and weak
+> (in diamond) than intermolecular forces (in C₆₀) bonds and weak
 > intermolecular forces
 > (or attraction)
 > ACCEPT breaking bonds
-> in C60 if intermolecular
+> in C₆₀ if intermolecular
 > forces clearly
 > mentioned
 > Mention of
 > intermolecular forces in
 > diamond no M2 or M5
 > Mention of breaking
-> covalent bonds in C60 no
+> covalent bonds in C₆₀ no
 > M4 or M5
 
 - **(5)** M1 (diamond) giant covalent ALLOW macromolecular
@@ -1081,16 +1497,23 @@ This question is about the reduction of metal oxides.
 
 **(b)** A teacher uses this apparatus to demonstrate the reaction between a different oxide of copper and methane. excess methane burning methane gas oxide of copper heat in weighing boat
 
-**(c)** Iron forms when iron(III) oxide is heated with carbon. The equation for the reaction is Fe2O3 + 3C o 2Fe + 3CO
+**(c)** Iron forms when iron(III) oxide is heated with carbon. The equation for the reaction is Fe₂O₃ + 3C o 2Fe + 3CO
 
 ### 11(a) [2]
 
-Solid oxides of copper can be reduced by reacting them with methane gas. Complete the equation for the reaction between copper(II) oxide and methane. Include state symbols CuO( ) + CH4( ) o Cu( ) + CO2( ) + H2O( )
+Solid oxides of copper can be reduced by reacting them with methane gas. Complete the equation for the reaction between copper(II) oxide and methane. Include state symbols CuO( ) + CH₄( ) o Cu( ) + CO₂( ) + H₂O( )
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> 4 CuO (s)+ CH4 (g)→ 4 Cu (s)+ CO2 (g) + 2 H2O (l/g) ALLOW multiples and
+**Answer: 4CuO(s) + CH₄(g) → 4Cu(s) + CO₂(g) + 2H₂O(l).**
+Balancing comes first: the methane removes the oxygen from copper(II) oxide, forming CO₂ and H₂O. One CH₄ makes one CO₂ and two H₂O, which needs four oxygen atoms, so four CuO must supply them, producing four Cu. Count each element to check: Cu 4 and 4; C 1 and 1; H 4 and 4; O 4 and 4 — the balancing is correct.
+Then the state symbols: CuO and Cu are solids, so (s); methane and carbon dioxide are gases, so (g); the water is a liquid, so (l) — H₂O(g) for steam is also fine.
+
+
+**Official mark scheme (evidence of record)**
+
+> 4 CuO (s)+ CH₄ (g)→ 4 Cu (s)+ CO₂ (g) + 2 H₂O (l/g) ALLOW multiples and
 > fractions
 > M1 correct balancing
 > M2 correct state symbols
@@ -1100,12 +1523,25 @@ Solid oxides of copper can be reduced by reacting them with methane gas. Complet
 
 ### 11(b)(i) [4]
 
-The teacher heats the oxide of copper until the reaction is complete. The table shows the teacher’s results. Mass in g empty weighing boat 15.05 weighing boat + oxide of copper 18.63 weighing boat + copper 18.23 Use the teacher’s results to show that the empirical formula of this oxide of copper is Cu2O
+The teacher heats the oxide of copper until the reaction is complete. The table shows the teacher’s results. Mass in g empty weighing boat 15.05 weighing boat + oxide of copper 18.63 weighing boat + copper 18.23 Use the teacher’s results to show that the empirical formula of this oxide of copper is Cu₂O
 
 ![table — official paper figure (qp.pdf p.33)](assets/asset_11_b_i_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The empirical formula of the oxide is Cu₂O.
+
+*Step 1:* Calculate the mass of copper and oxygen. Mass of copper = mass of boat + copper - mass of empty boat = 18.23 g - 15.05 g = 3.18 g. Mass of oxygen = mass of boat + oxide - mass of boat + copper = 18.63 g - 18.23 g = 0.40 g.
+
+*Step 2:* Calculate the moles of copper. Moles of Cu = mass / atomic mass = 3.18 g / 63.5 g/mol = 0.0500 mol.
+
+*Step 3:* Calculate the moles of oxygen. Moles of O = mass / atomic mass = 0.40 g / 16 g/mol = 0.025 mol.
+
+*Step 4:* Determine the ratio of moles of Cu to O. The ratio is 0.0500 : 0.025, which simplifies to 2:1. Therefore, the empirical formula is Cu₂O.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Mass copper 3.18g and mass oxygen 0.40g
 > M2 Moles copper = 3.18/63.5 OR 0.0500 moles
@@ -1123,7 +1559,14 @@ The teacher heats the oxide of copper until the reaction is complete. The table 
 The teacher wears safety glasses and a lab coat during the demonstration. Give one other safety precaution that she should take.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Use a safety screen.
+
+The teacher should use a safety screen to protect herself and students from any potential splashes or explosions during the demonstration. Other valid safety precautions include positioning the class at a safe distance from the apparatus, conducting the experiment in a fume cupboard to remove any harmful gases, or tying back long hair to prevent it from catching fire.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any one from:
 > M1 Use a safety screen ALLOW tie hair back
@@ -1140,7 +1583,14 @@ The teacher wears safety glasses and a lab coat during the demonstration. Give o
 State how the equation shows that iron(III) oxide is reduced.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Iron(III) oxide loses oxygen.
+
+In the equation Fe₂O₃ + 3C → 2Fe + 3CO, the iron(III) oxide (Fe₂O₃) is on the reactant side and iron (Fe) is on the product side. This means that the iron(III) oxide has lost oxygen atoms, which is the definition of reduction in this context (loss of oxygen).
+
+
+**Official mark scheme (evidence of record)**
 
 > (Iron (III) oxide) loses oxygen ALLOW iron loses
 > oxygen
@@ -1154,7 +1604,14 @@ State how the equation shows that iron(III) oxide is reduced.
 State why carbon monoxide should not be released into the atmosphere.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Carbon monoxide is poisonous/toxic.
+
+Carbon monoxide should not be released into the atmosphere because it is a poisonous gas. When inhaled, it binds to hemoglobin in the blood, reducing the blood's ability to carry oxygen, which can lead to oxygen deprivation and potentially death.
+
+
+**Official mark scheme (evidence of record)**
 
 > Carbon monoxide is poisonous / toxic OR carbon ALLOW carbon
 > monoxide reduces the ability of the blood to carry monoxide binds to
@@ -1168,16 +1625,29 @@ State why carbon monoxide should not be released into the atmosphere.
 Calculate the maximum mass, in tonnes, of iron that can be produced when 30.0 tonnes of iron(III) oxide are reacted with an excess of carbon. [1 tonne = 1.0 × 10⁶ g] mass = tonnes
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> • calculate Mr of Fe2O3 Correct answer of 21
-> • calculate the amount, in moles, of Fe2O3 tonnes scores 4 marks
+**Answer:** mass = 21 tonnes
+
+*Step 1:* Calculate the molar mass of Fe₂O₃. Mr(Fe₂O₃) = (2 × 56) + (3 × 16) = 112 + 48 = 160 g/mol.
+
+*Step 2:* Calculate the moles of Fe₂O₃. n(Fe₂O₃) = mass / molar mass = 30.0 × 10⁶ g / 160 g/mol = 187,500 mol.
+
+*Step 3:* Calculate the moles of Fe produced. From the equation, 1 mole of Fe₂O₃ produces 2 moles of Fe. So, n(Fe) = 187,500 × 2 = 375,000 mol.
+
+*Step 4:* Calculate the mass of Fe in tonnes. Mass = moles × atomic mass = 375,000 × 56 g = 21,000,000 g = 21 tonnes (since 1 tonne = 1.0 × 10⁶ g).
+
+
+**Official mark scheme (evidence of record)**
+
+> • calculate Mr of Fe₂O₃ Correct answer of 21
+> • calculate the amount, in moles, of Fe₂O₃ tonnes scores 4 marks
 > • calculate the amount, in moles, of Fe with or without working
 > • calculate the mass in tonnes of Fe
 > Example calculation ALLOW ecf from M1
 > (incorrect Mr)
-> M1 Mr of Fe2O3 = 160
-> M2 n(Fe2O3) = 30.0 x 106 ÷ 160 OR 187,500 moles ALLOW working in
+> M1 Mr of Fe₂O₃ = 160
+> M2 n(Fe₂O₃) = 30.0 x 106 ÷ 160 OR 187,500 moles ALLOW working in
 > megamoles
 > ALLOW ecf from M1
 > M3 n(Fe) = 187,500 x 2 OR 375,000 moles ALLOW working in
@@ -1185,20 +1655,31 @@ Calculate the maximum mass, in tonnes, of iron that can be produced when 30.0 to
 > ALLOW ECF from M2
 > M4 375,000 x 56 = 21 tonnes ALLOW ecf from M3
 
-- **(1)** Mr of Fe2O3 = 160
-- **(1)** n(Fe2O3) = 30.0 x 106 ÷ 160 OR 187,500 moles ALLOW working in
+- **(1)** Mr of Fe₂O₃ = 160
+- **(1)** n(Fe₂O₃) = 30.0 x 106 ÷ 160 OR 187,500 moles ALLOW working in
 - **(1)** n(Fe) = 187,500 x 2 OR 375,000 moles ALLOW working in
 - **(1)** 375,000 x 56 = 21 tonnes ALLOW ecf from M3
 
 ### 11(c)(iv) [2]
 
-A mixture of 25 000 mol of iron(III) oxide and 840 000 g of carbon is heated. Use this equation to show that the iron(III) oxide is in excess. Fe2O3 + 3C o 2Fe + 3CO
+A mixture of 25 000 mol of iron(III) oxide and 840 000 g of carbon is heated. Use this equation to show that the iron(III) oxide is in excess. Fe₂O₃ + 3C o 2Fe + 3CO
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Iron(III) oxide is in excess.
+
+*Step 1:* Calculate the moles of carbon. Mass of carbon = 840,000 g. Moles of C = 840,000 g / 12 g/mol = 70,000 mol.
+
+*Step 2:* Determine how much carbon is needed to react with the given Fe₂O₃. From the equation, 1 mole of Fe₂O₃ requires 3 moles of carbon. For 25,000 moles of Fe₂O₃, we need 25,000 × 3 = 75,000 moles of carbon.
+
+*Step 3:* Compare the available carbon with the required carbon. We have 70,000 moles of carbon but need 75,000 moles. Since we have less carbon than required, carbon is the limiting reactant and Fe₂O₃ is in excess.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 840,000g is 70,000 moles of carbon
-> M2 therefore need 23,333 moles Fe2O3 (but we have
+> M2 therefore need 23,333 moles Fe₂O₃ (but we have
 > 25,000 which is an excess)
 > OR
 > M1 Need 75,000 moles carbon

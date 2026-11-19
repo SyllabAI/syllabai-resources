@@ -1,0 +1,1632 @@
+{
+ "schema": "syllabai.official-paper-questions/0.3",
+ "generated_utc": "2026-11-15T20:38:04Z",
+ "generator": "official_examq_extract.py v0.37.0 (ADR-039) series=2025-01 paper=01",
+ "paper_id": "pearson-edexcel:international-a-level:physics:wph11:2025-01:WPH11/01",
+ "source": {
+  "qp_sha256": "dc2aacfb50b5cb1dc50b9cec49c9e170f10189c11f0eab9e60488d9d6c92afcc",
+  "ms_sha256": "30cc128fe98bcc0d29787674981f7a402f3966ed3d9fdd22d4f0abc736aada91",
+  "series": "2025-01",
+  "printed": "January 2025; January 2025",
+  "archive": [
+   "PhysicsAndMathsTutor.com",
+   "PhysicsAndMathsTutor.com",
+   "Pearson Qualifications (qualifications.pearson.com CDN)"
+  ]
+ },
+ "paper_info": {
+  "code": "WPH11/01",
+  "session": "2025-01",
+  "total_marks": 80,
+  "course_id": "ial-physics-19"
+ },
+ "questions": [
+  {
+   "id": "WPH11-01-01",
+   "question_number": 1,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "Stress is applied to a sample of a material. The stress is increased until the sample breaks. The graph shows the relationship between stress and strain for the sample. Stress Strain Which of the following gives the Young modulus of the material? A The area between the line and the strain axis. B The gradient of the graph. C The maximum stress multiplied by the maximum strain. D The maximum strain divided by the maximum stress.",
+   "parts": [
+    {
+     "part_number": "1",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "Stress is applied to a sample of a material. The stress is increased until the sample breaks. The graph shows the relationship between stress and strain for the sample. Stress Strain Which of the following gives the Young modulus of the material?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "The area between the line and the strain axis.",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "The gradient of the graph.",
+       "is_correct": true
+      },
+      {
+       "label": "C",
+       "text_md": "The maximum stress multiplied by the maximum strain.",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "The maximum strain divided by the maximum stress.",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-1-MP1",
+       "marks": 1,
+       "text_md": "Answer B: The gradient of the graph."
+      }
+     ],
+     "source_page": 2,
+     "assets": [
+      {
+       "id": "asset_1_graph",
+       "kind": "crop",
+       "mention": "graph",
+       "source": "qp.pdf",
+       "page": 2,
+       "review": false,
+       "path": "assets/asset_1_graph.png",
+       "render": "vector",
+       "text_coverage": 0.038
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is B (the gradient of the graph)\nA is not correct because the Young modulus is not the area under the graph\nC is not correct because stress × strain is not equivalent to the Young modulus\nD is not correct because the Young modulus should be stress / strain",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-02",
+   "question_number": 2,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A coin and a feather are dropped from the same height, through air. Which row of the table is correct as the coin and feather fall to the ground? Initial acceleration Time taken to reach the ground A Greater for coin Less for coin B Greater for coin Same for coin and feather C Same for coin and feather Less for coin D Same for coin and feather Same for coin and feather",
+   "parts": [
+    {
+     "part_number": "2",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A coin and a feather are dropped from the same height, through air. Which row of the table is correct as the coin and feather fall to the ground? Initial acceleration Time taken to reach the ground",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "Greater for coin                       Less for coin",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "Greater for coin                 Same for coin and feather",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "Same for coin and feather                   Less for coin",
+       "is_correct": true
+      },
+      {
+       "label": "D",
+       "text_md": "Same for coin and feather             Same for coin and feather",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-2-MP1",
+       "marks": 1,
+       "text_md": "Answer C: Same for coin and feather                   Less for coin"
+      }
+     ],
+     "source_page": 3,
+     "assets": [
+      {
+       "id": "asset_2_table",
+       "kind": "crop",
+       "mention": "table",
+       "source": "qp.pdf",
+       "page": 3,
+       "review": false,
+       "path": "assets/asset_2_q_table_stem.png",
+       "render": "vector",
+       "text_coverage": 0.429,
+       "shared": true,
+       "ref_part": "asset_2_q_table_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is C (initial acceleration is same for coin and\nfeather, and time taken to reach the ground is less for coin)\nA is not correct because both objects have the same initial acceleration\nB is not correct because both objects have the same initial acceleration and object\nA has a greater terminal velocity\nD is not correct because object A has a greater terminal velocity",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-03",
+   "question_number": 3,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A physical quantity can be either a scalar or a vector. Which row of the table is correct for acceleration and work done? Acceleration Work done A scalar scalar B scalar vector C vector scalar D vector vector",
+   "parts": [
+    {
+     "part_number": "3",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A physical quantity can be either a scalar or a vector. Which row of the table is correct for acceleration and work done? Acceleration Work done",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "scalar                  scalar",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "scalar                  vector",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "vector                  scalar",
+       "is_correct": true
+      },
+      {
+       "label": "D",
+       "text_md": "vector                  vector",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-3-MP1",
+       "marks": 1,
+       "text_md": "Answer C: vector                  scalar"
+      }
+     ],
+     "source_page": 3,
+     "assets": [
+      {
+       "id": "asset_3_table",
+       "kind": "crop",
+       "mention": "table",
+       "source": "qp.pdf",
+       "page": 3,
+       "review": false,
+       "path": "assets/asset_3_q_table_stem.png",
+       "render": "vector",
+       "text_coverage": 0.349,
+       "shared": true,
+       "ref_part": "asset_3_q_table_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is C (acceleration is a vector and work done is a\nscalar)\nA is not correct because acceleration is a vector\nB is not correct because acceleration is a vector and work done is a scalar\nD is not correct because work done is a scalar",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-04",
+   "question_number": 4,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A spring is stretched beyond its elastic limit. The applied force is then removed. Which of the following describes the behaviour of the spring? A The extension of the spring is always proportional to the force applied. B Plastic deformation occurs until the spring reaches its elastic limit. C The spring only shows elastic deformation. D The spring does not return to its original length.",
+   "parts": [
+    {
+     "part_number": "4",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A spring is stretched beyond its elastic limit. The applied force is then removed. Which of the following describes the behaviour of the spring?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "The extension of the spring is always proportional to the force applied.",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "Plastic deformation occurs until the spring reaches its elastic limit.",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "The spring only shows elastic deformation.",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "The spring does not return to its original length.",
+       "is_correct": true
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-4-MP1",
+       "marks": 1,
+       "text_md": "Answer D: The spring does not return to its original length."
+      }
+     ],
+     "source_page": 4,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is D (the spring does not return to its original\nlength)\nA is not correct because beyond the elastic limit force is not proportional to\nextension\nB is not correct because plastic deformation starts occurring after the spring\nreaches the elastic limit\nC is not correct because plastic deformation occurs beyond the elastic limit",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-05",
+   "question_number": 5,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "An aeroplane lands on a runway at time 0 and then decelerates. The graph shows how the deceleration of the aeroplane varies with time. Deceleration 0 t Time Which of the following does the shaded area on the graph represent? A The displacement of the aeroplane at time t. B The change in displacement of the aeroplane during time t. C The velocity of the aeroplane at time t. D The change in velocity of the aeroplane during time t.",
+   "parts": [
+    {
+     "part_number": "5",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "An aeroplane lands on a runway at time 0 and then decelerates. The graph shows how the deceleration of the aeroplane varies with time. Deceleration 0 t Time Which of the following does the shaded area on the graph represent?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "The displacement of the aeroplane at time t.",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "The change in displacement of the aeroplane during time t.",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "The velocity of the aeroplane at time t.",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "The change in velocity of the aeroplane during time t.",
+       "is_correct": true
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-5-MP1",
+       "marks": 1,
+       "text_md": "Answer D: The change in velocity of the aeroplane during time t."
+      }
+     ],
+     "source_page": 4,
+     "assets": [
+      {
+       "id": "asset_5_graph",
+       "kind": "crop",
+       "mention": "graph",
+       "source": "qp.pdf",
+       "page": 4,
+       "review": false,
+       "path": "assets/asset_5_graph.png",
+       "render": "vector",
+       "text_coverage": 0.083
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is D (the change in velocity of the aeroplane during\ntime t)\nA is not correct because displacement is the area under a velocity-time graph\nB is not correct because displacement is the area under a velocity-time graph\nC is not correct because the shaded area is the change in velocity during time t",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-06",
+   "question_number": 6,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "When a force F is applied to a spring of stiffness k, the extension of the spring is Δx. A force 2F is applied to a second spring of stiffness 3k. Which of the following expressions gives the extension of the second spring? A Δx B Δx C Δx D 6Δx",
+   "parts": [
+    {
+     "part_number": "6",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "When a force F is applied to a spring of stiffness k, the extension of the spring is Δx. A force 2F is applied to a second spring of stiffness 3k. Which of the following expressions gives the extension of the second spring?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "Δx",
+       "is_correct": true
+      },
+      {
+       "label": "B",
+       "text_md": "Δx",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "Δx",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "6Δx",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-6-MP1",
+       "marks": 1,
+       "text_md": "Answer A: Δx"
+      }
+     ],
+     "source_page": 5,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "𝟐𝟐\nThe only correct answer is A � ∆𝒙𝒙�\nB is not correct because doubling the force does not give half the extension and\nthree times the stiffness does not give three times the extension\nC is not correct because doubling the force does not give half the extension\nD is not correct because three times the stiffness does not give three times the\nextension",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-07",
+   "question_number": 7,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A student drops a ball and measures the time taken for the ball to reach the ground. He repeats this for different heights. He uses a graphical method to determine a value for g, the acceleration of free fall. He plots height on the y-axis of his graph. Which row of the table is correct for the student’s graph? Quantity plotted on x-axis Gradient of graph A time g B time g g C (time)2 D (time)2 2g",
+   "parts": [
+    {
+     "part_number": "7",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A student drops a ball and measures the time taken for the ball to reach the ground. He repeats this for different heights. He uses a graphical method to determine a value for g, the acceleration of free fall. He plots height on the y-axis of his graph. Which row of the table is correct for the student’s graph? Quantity plotted on x-axis Gradient of graph g g",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "time",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "time                                 g",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "(time)2",
+       "is_correct": true
+      },
+      {
+       "label": "D",
+       "text_md": "(time)2                               2g",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-7-MP1",
+       "marks": 1,
+       "text_md": "Answer C: (time)2"
+      }
+     ],
+     "source_page": 5,
+     "assets": [
+      {
+       "id": "asset_7_graph",
+       "kind": "crop",
+       "mention": "graph",
+       "source": "qp.pdf",
+       "page": 5,
+       "review": false,
+       "path": "assets/asset_7_q_graph_stem.png",
+       "render": "vector",
+       "text_coverage": 0.27,
+       "shared": true,
+       "ref_part": "asset_7_q_graph_stem"
+      },
+      {
+       "id": "asset_7_table",
+       "kind": "crop",
+       "mention": "table",
+       "source": "qp.pdf",
+       "page": 5,
+       "review": false,
+       "path": "assets/asset_7_q_graph_stem.png",
+       "render": "vector",
+       "text_coverage": 0.27,
+       "shared": true,
+       "ref_part": "asset_7_q_graph_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is C (Quantity plotted on x-axis is (time)2, and\n𝒈𝒈\ngradient of graph is )\nA is not correct because time on the x-axis will not give a straight line\nB is not correct because time on the x-axis will not give a straight line\nD is not correct because the gradient of this graph is g / 2",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-08",
+   "question_number": 8,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "The velocity-time graph for a train journey is shown. 2v Velocity v t 2t Time Which of the following expressions gives the distance travelled by the train in time 2t ? A 4vt B 5vt 3vt C 5vt D",
+   "parts": [
+    {
+     "part_number": "8",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "The velocity-time graph for a train journey is shown. 2v Velocity v t 2t Time Which of the following expressions gives the distance travelled by the train in time 2t ? 3vt 5vt",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "4vt",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "5vt",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "",
+       "is_correct": true
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-8-MP1",
+       "marks": 1,
+       "text_md": "Answer D:"
+      }
+     ],
+     "source_page": 6,
+     "assets": [
+      {
+       "id": "asset_8_graph",
+       "kind": "crop",
+       "mention": "graph",
+       "source": "qp.pdf",
+       "page": 6,
+       "review": false,
+       "path": "assets/asset_8_q_graph_stem.png",
+       "render": "vector",
+       "text_coverage": 0.072,
+       "shared": true,
+       "ref_part": "asset_8_q_graph_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is D � 𝟐𝟐 �\n𝟓𝟓𝟓𝟓𝟓𝟓\nA is not correct because this gives the distance travelled at a constant velocity 2v\nfor time 2t\nB is not correct because this gives twice the distance travelled\n3𝑣𝑣𝑣𝑣\nC is not correct because is not the area under the graph",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-09",
+   "question_number": 9,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A free-body force diagram for an object moving through a fluid is shown. upthrust = 90 N Not to scale drag weight = 49 N The mass of the object is 5 kg. The object is accelerating upwards at 4 m s−2. Which of the following gives the magnitude of the drag force in newtons? A 5×4 B 90 − 49 C 90 − 49 − (5 × 4) D 90 − 49 + (5 × 4)",
+   "parts": [
+    {
+     "part_number": "9",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A free-body force diagram for an object moving through a fluid is shown. upthrust = 90 N Not to scale drag weight = 49 N The mass of the object is 5 kg. The object is accelerating upwards at 4 m s−2. Which of the following gives the magnitude of the drag force in newtons?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "5×4",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "90 − 49",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "90 − 49 − (5 × 4)",
+       "is_correct": true
+      },
+      {
+       "label": "D",
+       "text_md": "90 − 49 + (5 × 4)",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-9-MP1",
+       "marks": 1,
+       "text_md": "Answer C: 90 − 49 − (5 × 4)"
+      }
+     ],
+     "source_page": 7,
+     "assets": [
+      {
+       "id": "asset_9_diagram",
+       "kind": "crop",
+       "mention": "diagram",
+       "source": "qp.pdf",
+       "page": 7,
+       "review": false,
+       "path": "assets/asset_9_q_diagram_stem.png",
+       "render": "vector",
+       "text_coverage": 0.065,
+       "shared": true,
+       "ref_part": "asset_9_q_diagram_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is C (𝟗𝟗𝟗𝟗 − 𝟒𝟒𝟒𝟒 − (𝟓𝟓 × 𝟒𝟒))\nA is not correct because this gives the resultant force\nB is not correct because the resultant force is not zero\nD is not correct because this assumes that the object is accelerating downwards",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-10",
+   "question_number": 10,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "Traffic lights of weight W are suspended from a wire. The wire is held at an angle θ to the horizontal by two supports, as shown. support support θ θ traffic lights wire Which of the following expressions gives the tension in the wire? A 2W sin θ W B 2sin θ C 2W cos θ W D 2 cos θ",
+   "parts": [
+    {
+     "part_number": "10",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "Traffic lights of weight W are suspended from a wire. The wire is held at an angle θ to the horizontal by two supports, as shown. support support θ θ traffic lights wire Which of the following expressions gives the tension in the wire? W 2sin θ W 2 cos θ",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "2W sin θ",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "",
+       "is_correct": true
+      },
+      {
+       "label": "C",
+       "text_md": "2W cos θ",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-10-MP1",
+       "marks": 1,
+       "text_md": "Answer B:"
+      }
+     ],
+     "source_page": 8,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "𝑾𝑾\nThe only correct answer is B �𝟐𝟐𝐬𝐬𝐬𝐬𝐬𝐬 𝜽𝜽�\nA is not correct because 𝑊𝑊 = 2 sin 𝜃𝜃 × tension\nC is not correct because T cos θ is the horizontal component of tension T\nD is not correct because T cos θ is the horizontal component of tension T\nAnswer Mark",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-11",
+   "question_number": 11,
+   "total_marks": 3,
+   "total_marks_source": "printed-footer",
+   "stem_md": "The mass of a car is 1850 kg. Some people sit in the car. The car then accelerates at 0.230 m s−2 when the resultant force on the car is 460 N. Calculate the total mass of the people in the car. Total mass of people = . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "parts": [
+    {
+     "part_number": "11",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "The mass of a car is 1850 kg. Some people sit in the car. The car then accelerates at 0.230 m s−2 when the resultant force on the car is 460 N. Calculate the total mass of the people in the car. Total mass of people =",
+     "choices": [],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-11-MP1",
+       "marks": 3,
+       "text_md": "Use of 𝐹𝐹 = 𝑚𝑚𝑚𝑚 (1)\nDifference in mass calculated (1)\nMass of people = 150 kg (1)\nExample calculation\n460 N = 𝑚𝑚total × 0.23 m s−2\n𝑚𝑚total = 1850 kg + 𝑚𝑚people (= 2000 kg)\n𝑚𝑚people = 2000 kg − 1850 kg = 150 kg\nTotal for question 11\nAnswer Mark"
+      }
+     ],
+     "source_page": 10,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of 𝐹𝐹 = 𝑚𝑚𝑚𝑚 (1)\nDifference in mass calculated (1)\nMass of people = 150 kg (1)\nExample calculation\n460 N = 𝑚𝑚total × 0.23 m s−2\n𝑚𝑚total = 1850 kg + 𝑚𝑚people (= 2000 kg)\n𝑚𝑚people = 2000 kg − 1850 kg = 150 kg\nTotal for question 11\nAnswer Mark",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-12",
+   "question_number": 12,
+   "total_marks": 3,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A person on skis slides down a slope. The slope is at an angle of 14° to the horizontal. The initial speed of the person is 7.1 m s−1, as shown. –1 7.1 m s 14° The resistive forces acting on the person are negligible. Calculate the speed of the person after moving 15 m down the slope. Speed = . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "parts": [
+    {
+     "part_number": "12",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "A person on skis slides down a slope. The slope is at an angle of 14° to the horizontal. The initial speed of the person is 7.1 m s−1, as shown. –1 7.1 m s 14° The resistive forces acting on the person are negligible. Calculate the speed of the person after moving 15 m down the slope. Speed =",
+     "choices": [],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-12-MP1",
+       "marks": 3,
+       "text_md": "Use of appropriate trigonometry to determine component of g acting down\nthe slope (1)\nUse of 𝑣𝑣 2 = 𝑢𝑢2 + 2𝑎𝑎𝑎𝑎 with u = 7.1 m s-1\nor\nUse of other valid suvat method to determine v with u = 7.1 m s-1 (1)\nSpeed = 11 m s−1 (1)\nOR\nUse of appropriate trigonometry to determine vertical displacement (1)\nUse of ∆𝐸𝐸grav = ∆𝑚𝑚𝑚𝑚ℎ\nOr\nUse of 𝐸𝐸k = 𝑚𝑚𝑣𝑣 2 (1)\nSpeed = 11 m s−1 (1)\nExample calculation\n𝑎𝑎 = 9.81 m s −2 × sin(14°) = 2.37 m s−2\n𝑣𝑣 2 = (7.1 m s−1 )2 + 2 × 2.37 m s −2 × 15 m = 122 m2 s −2\n𝑣𝑣 = 11.0 m s −1\nTotal for question 12\nAnswer Mark"
+      }
+     ],
+     "source_page": 11,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of appropriate trigonometry to determine component of g acting down\nthe slope (1)\nUse of 𝑣𝑣 2 = 𝑢𝑢2 + 2𝑎𝑎𝑎𝑎 with u = 7.1 m s-1\nor\nUse of other valid suvat method to determine v with u = 7.1 m s-1 (1)\nSpeed = 11 m s−1 (1)\nOR\nUse of appropriate trigonometry to determine vertical displacement (1)\nUse of ∆𝐸𝐸grav = ∆𝑚𝑚𝑚𝑚ℎ\nOr\nUse of 𝐸𝐸k = 𝑚𝑚𝑣𝑣 2 (1)\nSpeed = 11 m s−1 (1)\nExample calculation\n𝑎𝑎 = 9.81 m s −2 × sin(14°) = 2.37 m s−2\n𝑣𝑣 2 = (7.1 m s−1 )2 + 2 × 2.37 m s −2 × 15 m = 122 m2 s −2\n𝑣𝑣 = 11.0 m s −1\nTotal for question 12\nAnswer Mark",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-13",
+   "question_number": 13,
+   "total_marks": 4,
+   "total_marks_source": "printed-footer",
+   "stem_md": "An ‘escape lane’ can stop cars or trucks safely if the brakes stop working when moving downhill. The photograph shows an escape lane. (Source: adapted from © Presse03) The escape lane is made of sand and is horizontal, as shown below. The resistive force of the sand on a vehicle reduces the kinetic energy of the vehicle. vehicle sand steep road escape lane",
+   "parts": [
+    {
+     "part_number": "13(a)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "As a truck enters the escape lane, the kinetic energy of the truck is 8.0 × 106 J. The sand exerts an average resistive force of 3.5 × 105 N on the truck as the truck comes to rest. Calculate the distance moved by the truck on the escape lane. Distance =",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-13-a-MP1",
+       "marks": 2,
+       "text_md": "Use of ∆𝑊𝑊 = 𝐹𝐹∆𝑠𝑠 (1)\nDistance = 23 m (1)\nExample calculation\n8.0 × 106 J = 3.5 × 105 N × ∆𝑠𝑠\n8.0 × 106 J\n∆𝑠𝑠 = = 22.9 m\n3.5 × 105 N\n𝑚𝑚𝑚𝑚"
+      }
+     ],
+     "source_page": 12,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of ∆𝑊𝑊 = 𝐹𝐹∆𝑠𝑠 (1)\nDistance = 23 m (1)\nExample calculation\n8.0 × 106 J = 3.5 × 105 N × ∆𝑠𝑠\n8.0 × 106 J\n∆𝑠𝑠 = = 22.9 m\n3.5 × 105 N\n𝑚𝑚𝑚𝑚",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    },
+    {
+     "part_number": "13(b)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "The resistive force exerted by the sand on a vehicle is proportional to the weight of the vehicle. The weight of a car is less than the weight of a truck. Explain how the deceleration of a car on the escape lane would compare with the deceleration of a truck.",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-13-b-MP1",
+       "marks": 2,
+       "text_md": "(uses F = ma to show) 𝑎𝑎 ∝ 𝑚𝑚\nOr\n𝑊𝑊 = 𝑚𝑚𝑚𝑚 and 𝐹𝐹 = 𝑚𝑚𝑚𝑚, so 𝑚𝑚𝑚𝑚 ∝ 𝑚𝑚𝑚𝑚 (and 𝑔𝑔 is constant)\nOr\nresistive force is proportional to mass (of vehicle) and 𝐹𝐹 = 𝑚𝑚𝑚𝑚 (so km=ma\nwhere k is a constant) (1)\n(1)\n(So) the deceleration of the car is the same (as that of the truck)\nTotal for question 13\nAnswer Mark"
+      }
+     ],
+     "source_page": 13,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(uses F = ma to show) 𝑎𝑎 ∝ 𝑚𝑚\nOr\n𝑊𝑊 = 𝑚𝑚𝑚𝑚 and 𝐹𝐹 = 𝑚𝑚𝑚𝑚, so 𝑚𝑚𝑚𝑚 ∝ 𝑚𝑚𝑚𝑚 (and 𝑔𝑔 is constant)\nOr\nresistive force is proportional to mass (of vehicle) and 𝐹𝐹 = 𝑚𝑚𝑚𝑚 (so km=ma\nwhere k is a constant) (1)\n(1)\n(So) the deceleration of the car is the same (as that of the truck)\nTotal for question 13\nAnswer Mark",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-14",
+   "question_number": 14,
+   "total_marks": 4,
+   "total_marks_source": "printed-footer",
+   "stem_md": "An air track is a straight tube with holes along its length. Air forced through the holes lifts the gliders, preventing friction between the gliders and the air track. A teacher uses an air track and two gliders, A and B, to demonstrate the principle of conservation of linear momentum. Gliders A and B move towards each other and then collide.",
+   "parts": [
+    {
+     "part_number": "14(a)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "State how Newton’s third law applies to the gliders during the collision.",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-14-a-MP1",
+       "marks": 1,
+       "text_md": "A exerts a force on B\nand\nB exerts an equal (magnitude) and opposite (direction) force on A (1)\nOR\nThe gliders exert equal (magnitude) and opposite (direction) forces on each (1)\nother"
+      }
+     ],
+     "source_page": 14,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A exerts a force on B\nand\nB exerts an equal (magnitude) and opposite (direction) force on A (1)\nOR\nThe gliders exert equal (magnitude) and opposite (direction) forces on each (1)\nother",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    },
+    {
+     "part_number": "14(b)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "Gliders A and B have different masses and move at different velocities before the collision, as shown. –1 –1 0.32 m s 0.11 m s 0.15 kg 0.20 kg glider A glider B air track The gliders stick together in the collision. A student predicts that the gliders will move to the left after the collision. Deduce whether the prediction is correct.",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-14-b-MP1",
+       "marks": 3,
+       "text_md": "Use of p = mv (1)\nTotal momentum = 0.026 kg m s-1 (to the right)\nOr\nFinal velocity = 0.074 m s-1 (to the right)\nOr\nInitial momentum of A = 0.048 kg m s-1 (to the right)\nand initial momentum of B = 0.022 kg m s-1 (to the left) (1)\nSo after the collision the gliders will move to the right and the prediction is\nnot correct (dependent on a valid calculation for MP2) (1)\nExample calculation\nIf a momentum to the right is positive, then\nTotal momentum = 0.15 kg × 0.32 m s−1 − 0.20 kg × 0.11 m s−1\n= 0.048 kg m s-1 – 0.022 kg m s-1\n= 0.026 kg m s-1\nSo total momentum is to the right so the prediction is not correct\nTotal for question 14\nAnswer Mark\nNumber\n𝑚𝑚"
+      }
+     ],
+     "source_page": 14,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of p = mv (1)\nTotal momentum = 0.026 kg m s-1 (to the right)\nOr\nFinal velocity = 0.074 m s-1 (to the right)\nOr\nInitial momentum of A = 0.048 kg m s-1 (to the right)\nand initial momentum of B = 0.022 kg m s-1 (to the left) (1)\nSo after the collision the gliders will move to the right and the prediction is\nnot correct (dependent on a valid calculation for MP2) (1)\nExample calculation\nIf a momentum to the right is positive, then\nTotal momentum = 0.15 kg × 0.32 m s−1 − 0.20 kg × 0.11 m s−1\n= 0.048 kg m s-1 – 0.022 kg m s-1\n= 0.026 kg m s-1\nSo total momentum is to the right so the prediction is not correct\nTotal for question 14\nAnswer Mark\nNumber\n𝑚𝑚",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-15",
+   "question_number": 15,
+   "total_marks": 7,
+   "total_marks_source": "printed-footer",
+   "stem_md": "The Cruachan hydroelectric power station in Scotland is built inside a mountain. Water from a lake near the top of the mountain flows through straight pipes to a generator. The pipes have a length of 350 m and are inclined at an angle of 55° to the horizontal, as shown. lake 350 m generator pipes 55° The gravitational potential energy of the water in the lake is used to generate electrical power.",
+   "parts": [
+    {
+     "part_number": "15(a)",
+     "marks": 5,
+     "question_type": "structured",
+     "problem_md": "In one minute, each pipe transfers 1700 m3 of water to the generator. The density of the water in the lake is 1100 kg m−3. Show that the power transferred by the water in each pipe is about 88 MW.",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-15-a-MP1",
+       "marks": 5,
+       "text_md": "Use of 𝜌𝜌 = 𝑉𝑉 (1)\nUse of trigonometry to calculate Δh (1)\nUse of ∆𝐸𝐸grav = 𝑚𝑚𝑚𝑚∆ℎ (1)\n𝐸𝐸\nUse of 𝑃𝑃 = (1)\n𝑡𝑡\n𝑃𝑃 = 87.7 (MW) (1)\nOR\n𝑚𝑚\nUse of 𝜌𝜌 = (1)\n𝑉𝑉\nUse of trigonometry to calculate component of g along pipe (1)\nUse of appropriate suvat equation(s) to determine velocity of water at\nbottom of pipe\nand\n1 (1)\nUse of 𝐸𝐸k = 𝑚𝑚𝑣𝑣 2\n𝐸𝐸\nUse of 𝑃𝑃 = (1)\n𝑡𝑡\n𝑃𝑃 = 87.7 (MW) (1)\nExample calculation\n𝑚𝑚\n1100 kg m−3 =\n1700 m3\n𝑚𝑚 = 1700 m3 × 1100 kg m−3 = 1.87 × 106 kg\n∆ℎ = 350 m × sin(55°) = 287 m\n∆𝐸𝐸grav = 1.87 × 106 kg × 9.81 N kg −1 × 287 m = 5.26 × 109 J\n5.26 × 109 J\n𝑃𝑃 = = 87.7 × 106 W\n60 s"
+      }
+     ],
+     "source_page": 16,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of 𝜌𝜌 = 𝑉𝑉 (1)\nUse of trigonometry to calculate Δh (1)\nUse of ∆𝐸𝐸grav = 𝑚𝑚𝑚𝑚∆ℎ (1)\n𝐸𝐸\nUse of 𝑃𝑃 = (1)\n𝑡𝑡\n𝑃𝑃 = 87.7 (MW) (1)\nOR\n𝑚𝑚\nUse of 𝜌𝜌 = (1)\n𝑉𝑉\nUse of trigonometry to calculate component of g along pipe (1)\nUse of appropriate suvat equation(s) to determine velocity of water at\nbottom of pipe\nand\n1 (1)\nUse of 𝐸𝐸k = 𝑚𝑚𝑣𝑣 2\n𝐸𝐸\nUse of 𝑃𝑃 = (1)\n𝑡𝑡\n𝑃𝑃 = 87.7 (MW) (1)\nExample calculation\n𝑚𝑚\n1100 kg m−3 =\n1700 m3\n𝑚𝑚 = 1700 m3 × 1100 kg m−3 = 1.87 × 106 kg\n∆ℎ = 350 m × sin(55°) = 287 m\n∆𝐸𝐸grav = 1.87 × 106 kg × 9.81 N kg −1 × 287 m = 5.26 × 109 J\n5.26 × 109 J\n𝑃𝑃 = = 87.7 × 106 W\n60 s",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    },
+    {
+     "part_number": "15(b)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Water travels from the lake to the generator through 4 identical pipes. As water moves through the 4 pipes to the generator, the total power wasted is 256 MW. Calculate the efficiency of the power station. Efficiency =",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-15-b-MP1",
+       "marks": 2,
+       "text_md": "Use of efficiency =\nuseful power output (1)\ntotal power input\nEfficiency = 0.27\nOr Efficiency = 27% [ecf from (a)] (1)\nExample calculation\nUseful power output = 4 × 87.7 MW – 256 MW\n= 350.8 MW – 256 MW\n= 94.8 MW\n94.8\nEfficiency = = 0.27\n350.8\nTotal for question 15\nAnswer Mark"
+      }
+     ],
+     "source_page": 17,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of efficiency =\nuseful power output (1)\ntotal power input\nEfficiency = 0.27\nOr Efficiency = 27% [ecf from (a)] (1)\nExample calculation\nUseful power output = 4 × 87.7 MW – 256 MW\n= 350.8 MW – 256 MW\n= 94.8 MW\n94.8\nEfficiency = = 0.27\n350.8\nTotal for question 15\nAnswer Mark",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-16",
+   "question_number": 16,
+   "total_marks": 8,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A balance is formed by a beam suspended from a string. A dish is hung from the beam and the balance is used to measure a fixed portion of rice. When the dish contains one portion of rice, the balance is in equilibrium, as shown. string 25.0 cm centre of gravity of beam 8.0 cm dish one portion of rice",
+   "parts": [
+    {
+     "part_number": "16(a)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "State the conditions needed for an object to be in equilibrium.",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-16-a-MP1",
+       "marks": 2,
+       "text_md": "Resultant force is zero (1)\nResultant moment (about any point) is zero (1)"
+      }
+     ],
+     "source_page": 18,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Resultant force is zero (1)\nResultant moment (about any point) is zero (1)",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    },
+    {
+     "part_number": "16(b)",
+     "marks": 6,
+     "question_type": "structured",
+     "problem_md": "The dish is moved along the beam so that the horizontal distance from the string to the dish is 7.0 cm. Rice is added to the dish until the balance is in equilibrium. Deduce whether the dish now contains 3 portions of rice. You should include a calculation of the weight of 1 portion of rice. weight of beam = 3.1 N weight of empty dish = 0.64 N",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-16-b-MP1",
+       "marks": 6,
+       "text_md": "Use of Moment of force = 𝐹𝐹𝐹𝐹 (1)\nUse of principle of moments with dish in original position (1)\nUses total weight = weight of rice + weight of dish to determine weight of\none portion of rice (1)\nUse of principle of moments with dish in new position\nOr\nCalculates clockwise moment with 3 portions of rice in new position and\ncalculates anticlockwise moment of weight of beam (1)\nDish contains 8.2 portions of rice (1)\nComparison with 3 portions and consistent conclusion (1)\nExample calculation\nMoment of weight of beam = 3.1 N × 0.08 m = 0.248 N m\n0.248 N m = (weight of dish and rice) × 0.25 m\n0.248 N m\nWeight of dish and rice = = 0.992 N\n0.25 m\nWeight of one portion of rice = 0.992 N – 0.64 N = 0.352 N\n0.248 N m = (portions × 0.352 N + 0.64 N) × 0.07 m\n0.248 N m\n−0.64 N\nNumber of portions = 0.07\n0.352 N\n= 8.247\nThe dish contains 8.2 portions, not 3 portions of rice\nTotal for question 16\nAnswer Mark"
+      }
+     ],
+     "source_page": 19,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of Moment of force = 𝐹𝐹𝐹𝐹 (1)\nUse of principle of moments with dish in original position (1)\nUses total weight = weight of rice + weight of dish to determine weight of\none portion of rice (1)\nUse of principle of moments with dish in new position\nOr\nCalculates clockwise moment with 3 portions of rice in new position and\ncalculates anticlockwise moment of weight of beam (1)\nDish contains 8.2 portions of rice (1)\nComparison with 3 portions and consistent conclusion (1)\nExample calculation\nMoment of weight of beam = 3.1 N × 0.08 m = 0.248 N m\n0.248 N m = (weight of dish and rice) × 0.25 m\n0.248 N m\nWeight of dish and rice = = 0.992 N\n0.25 m\nWeight of one portion of rice = 0.992 N – 0.64 N = 0.352 N\n0.248 N m = (portions × 0.352 N + 0.64 N) × 0.07 m\n0.248 N m\n−0.64 N\nNumber of portions = 0.07\n0.352 N\n= 8.247\nThe dish contains 8.2 portions, not 3 portions of rice\nTotal for question 16\nAnswer Mark",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-17",
+   "question_number": 17,
+   "total_marks": 9,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A tugboat is a small boat that can be used to pull large ships. A tugboat is attached to a ship using a thick rope. A sample of the rope is tested to make sure that the rope will not break when a ship is pulled.",
+   "parts": [
+    {
+     "part_number": "17(a)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "The original length of the sample was 36.8 m. Calculate the strain in the sample when the length of the sample increased to 38.1 m. Strain =",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-17-a-MP1",
+       "marks": 2,
+       "text_md": "Use of 𝜀𝜀 = 𝑥𝑥\n∆𝑥𝑥 (1)\n(1)\nε = 0.035 (given to at least 2 significant figures)\nExample calculation\n38.1 m − 36.8 m\n𝜀𝜀 = = 0.03533\n36.8 m"
+      }
+     ],
+     "source_page": 20,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of 𝜀𝜀 = 𝑥𝑥\n∆𝑥𝑥 (1)\n(1)\nε = 0.035 (given to at least 2 significant figures)\nExample calculation\n38.1 m − 36.8 m\n𝜀𝜀 = = 0.03533\n36.8 m",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    },
+    {
+     "part_number": "17(b)(i)",
+     "marks": 4,
+     "question_type": "structured",
+     "problem_md": "The diameter of the sample is 220 mm. Determine the force applied to the sample when the strain was 0.025 Force =",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-17-b-i-MP1",
+       "marks": 4,
+       "text_md": "Stress = 110 (MPa) (allow answers in the range 108 to 112 (MPa)) (1)\nCalculates cross-sectional area of rope (1)\nUse of 𝜎𝜎 =\n𝐹𝐹 (1)\n𝐴𝐴\n(1)\n𝐹𝐹 = 4.2 × 106 N (allow answers in the range 4.1× 106 N to 4.3 × 106 N)\nExample calculation\nπ × �220 × 10−3 m�\n𝐴𝐴 =\n= 0.0380 m2\n𝐹𝐹\n110 × 106 Pa =\n0.0380 m2\n𝐹𝐹 = 110 × 106 Pa × 0.0380 m2 = 4.18 × 106 N"
+      }
+     ],
+     "source_page": 21,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Stress = 110 (MPa) (allow answers in the range 108 to 112 (MPa)) (1)\nCalculates cross-sectional area of rope (1)\nUse of 𝜎𝜎 =\n𝐹𝐹 (1)\n𝐴𝐴\n(1)\n𝐹𝐹 = 4.2 × 106 N (allow answers in the range 4.1× 106 N to 4.3 × 106 N)\nExample calculation\nπ × �220 × 10−3 m�\n𝐴𝐴 =\n= 0.0380 m2\n𝐹𝐹\n110 × 106 Pa =\n0.0380 m2\n𝐹𝐹 = 110 × 106 Pa × 0.0380 m2 = 4.18 × 106 N",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    },
+    {
+     "part_number": "17(b)(ii)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "Explain how the area under the stress-strain graph and the volume of the sample can be used to determine the energy stored.",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-17-b-ii-MP1",
+       "marks": 3,
+       "text_md": "Energy stored = area under graph × volume (of rope)\nOr\nArea under graph = energy stored per unit volume of rope\nOr\nArea under stress-strain graph multiplied by volume is equivalent to the area\nunder a force extension graph (which gives elastic potential energy) (1)\n𝐹𝐹 ∆𝑥𝑥\nArea under graph ∝ ×\n𝐴𝐴 𝑥𝑥\nOr\n𝐹𝐹 ∆𝑥𝑥\nStress × strain = × (1)\n𝐴𝐴 𝑥𝑥\n𝐹𝐹 ∆𝑥𝑥 𝐹𝐹×∆𝑥𝑥\n(And) × =\n𝐴𝐴 𝑥𝑥 𝑉𝑉\nOr\n(1)\n(And) 𝐴𝐴 × 𝑥𝑥 = Volume of rope\nTotal for question 17\nAnswer Mark"
+      }
+     ],
+     "source_page": 21,
+     "assets": [
+      {
+       "id": "asset_17_b_ii_graph",
+       "kind": "crop",
+       "mention": "graph",
+       "source": "qp.pdf",
+       "page": 20,
+       "review": false,
+       "path": "assets/asset_17_b_graph_stem.png",
+       "render": "vector",
+       "text_coverage": 0.123,
+       "shared": true,
+       "ref_part": "asset_17_b_graph_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Energy stored = area under graph × volume (of rope)\nOr\nArea under graph = energy stored per unit volume of rope\nOr\nArea under stress-strain graph multiplied by volume is equivalent to the area\nunder a force extension graph (which gives elastic potential energy) (1)\n𝐹𝐹 ∆𝑥𝑥\nArea under graph ∝ ×\n𝐴𝐴 𝑥𝑥\nOr\n𝐹𝐹 ∆𝑥𝑥\nStress × strain = × (1)\n𝐴𝐴 𝑥𝑥\n𝐹𝐹 ∆𝑥𝑥 𝐹𝐹×∆𝑥𝑥\n(And) × =\n𝐴𝐴 𝑥𝑥 𝑉𝑉\nOr\n(1)\n(And) 𝐴𝐴 × 𝑥𝑥 = Volume of rope\nTotal for question 17\nAnswer Mark",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {
+    "b": {
+     "group_stem_md": "The stress-strain graph for the sample is shown. 200 150 Stress / MPa 100 0 0.01 0.02 0.03 0.04 0.05 Strain"
+    }
+   }
+  },
+  {
+   "id": "WPH11-01-18",
+   "question_number": 18,
+   "total_marks": 11,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A small, remotely controlled submarine is used to explore the sea.",
+   "parts": [
+    {
+     "part_number": "18(a)",
+     "marks": 5,
+     "question_type": "structured",
+     "problem_md": "The engine of the submarine produced a horizontal force of 70 N. The drag force on the submarine was 43 N at an angle of 25° to the horizontal, as shown. 70 N Not to scale 25° 43 N Determine the resultant of these two forces on the submarine by drawing a scaled vector diagram in the space below. Magnitude of resultant force = Angle of resultant force to horizontal =",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-18-a-MP1",
+       "marks": 5,
+       "text_md": "Straight arrow at least 3.5 cm long representing horizontal force, with label\nF, horizontal force or 70 N (1)\nVector triangle drawn with at least two sides in the triangle labelled, and\nhorizontal force on the longest side. (1)\nAll three arrows in correct relative directions (dependent on MP2) (1)\nMagnitude = 36 N (allow an answer in the range 34 N to 38 N) (1)\nAngle to horizontal = 30° Or 150° (allow a tolerance of ± 2°) (1)\nExample diagram\nHorizontal force, F = 70 N\nDrag, D = 43 N Resultant force\nAnswer Mark\nNumber\n*18(b) This question assesses a student’s ability to show a coherent and logically\nstructured answer with linkages and fully-sustained reasoning. Marks are\nawarded for indicative content and for how the answer is structured and shows\nlines of reasoning. The following table shows how the marks should be awarded\nfor indicative content.\nIC points IC mark Max linkage mark Max final mark\nThe\n6 4 2\n5 3 2\n4 3 1\n3 2 1\n2 2 0\n1 1 0\n0 0 0\nfollowing table shows how the marks should be awarded for structure and lines\nof reasoning.\nNumber of marks awarded for\nstructure of answer and\nsustained line of reasoning\nAnswer shows a coherent and logical\nstructure with linkages and fully sustained\nlines of reasoning demonstrated throughout\nAnswer is partially structured with some\nlinkages and lines of reasoning\nAnswer has no linkages between points and\nis unstructured\nIndicative content\nIC1 the resultant force on the submarine is zero\nIC2 So tension = weight – upthrust\nIC3 As the submarine leaves the water, the volume / mass / weight of water\ndisplaced decreases\nIC4 So the upthrust on the submarine decreases\nIC5 and the tension in the cable increases\nIC6 When the submarine is out of the water the tension in the cable is equal\n(in magnitude) to the weight of the submarine\nTotal for question 18\nAnswer Mark"
+      }
+     ],
+     "source_page": 22,
+     "assets": [
+      {
+       "id": "asset_18_a_diagram",
+       "kind": "crop-required",
+       "mention": "diagram",
+       "source": "qp.pdf",
+       "page": 22,
+       "review": true
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Straight arrow at least 3.5 cm long representing horizontal force, with label\nF, horizontal force or 70 N (1)\nVector triangle drawn with at least two sides in the triangle labelled, and\nhorizontal force on the longest side. (1)\nAll three arrows in correct relative directions (dependent on MP2) (1)\nMagnitude = 36 N (allow an answer in the range 34 N to 38 N) (1)\nAngle to horizontal = 30° Or 150° (allow a tolerance of ± 2°) (1)\nExample diagram\nHorizontal force, F = 70 N\nDrag, D = 43 N Resultant force\nAnswer Mark\nNumber\n*18(b) This question assesses a student’s ability to show a coherent and logically\nstructured answer with linkages and fully-sustained reasoning. Marks are\nawarded for indicative content and for how the answer is structured and shows\nlines of reasoning. The following table shows how the marks should be awarded\nfor indicative content.\nIC points IC mark Max linkage mark Max final mark\nThe\n6 4 2\n5 3 2\n4 3 1\n3 2 1\n2 2 0\n1 1 0\n0 0 0\nfollowing table shows how the marks should be awarded for structure and lines\nof reasoning.\nNumber of marks awarded for\nstructure of answer and\nsustained line of reasoning\nAnswer shows a coherent and logical\nstructure with linkages and fully sustained\nlines of reasoning demonstrated throughout\nAnswer is partially structured with some\nlinkages and lines of reasoning\nAnswer has no linkages between points and\nis unstructured\nIndicative content\nIC1 the resultant force on the submarine is zero\nIC2 So tension = weight – upthrust\nIC3 As the submarine leaves the water, the volume / mass / weight of water\ndisplaced decreases\nIC4 So the upthrust on the submarine decreases\nIC5 and the tension in the cable increases\nIC6 When the submarine is out of the water the tension in the cable is equal\n(in magnitude) to the weight of the submarine\nTotal for question 18\nAnswer Mark",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    },
+    {
+     "part_number": "18(b)",
+     "marks": 6,
+     "question_type": "structured",
+     "problem_md": "A crane on a ship can lift the submarine out of the sea, as shown. cable crane submarine (Source: adapted from © PJF Military Collection/Alamy Stock Photo) The submarine is initially completely underwater and at rest just below the surface. A cable from the crane is attached to the submarine, so that the cable is vertical. The crane pulls on the cable. The submarine moves vertically upwards at a constant speed until the whole submarine is out of the water. Explain how the tension in the cable changes as the submarine moves from below the surface of the water to being completely out of the water. You should assume the drag force on the submarine is negligible.",
+     "choices": [],
+     "answer_status": "unmatched",
+     "source_page": 23,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": null,
+      "source_reference": null,
+      "source_page": null,
+      "extraction_method": null,
+      "transcription_status": null,
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-19",
+   "question_number": 19,
+   "total_marks": 11,
+   "total_marks_source": "printed-footer",
+   "stem_md": "Scientists launched a projectile from a mountain. The launch site was 2.0 km above sea level. The projectile initially moved with a speed of 500 m s−1 at an angle of 22° to the horizontal. A ship was a horizontal distance of 15 km from the launch site, as shown. The projectile passed over the ship. launch site 500 m s–1 Not to scale 22° 2.0 km ship sea 15 km",
+   "parts": [
+    {
+     "part_number": "19(a)(i)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "Show that the projectile was vertically above the ship about 30 s after launch. You should ignore the effects of air resistance.",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-19-a-i-MP1",
+       "marks": 3,
+       "text_md": "Use of trigonometry to determine uh (1)\nUse of s = ut + ½ at2 with a = 0 (1)\nTime = 32 (s) (1)\nExample calculation\nuh = 500 m s−1 × cos (22°) = 4.64 × 102 m s−1\n15 × 103 m\n𝑡𝑡 = = 32.4 s\n4.64 × 102 m s −1"
+      }
+     ],
+     "source_page": 24,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of trigonometry to determine uh (1)\nUse of s = ut + ½ at2 with a = 0 (1)\nTime = 32 (s) (1)\nExample calculation\nuh = 500 m s−1 × cos (22°) = 4.64 × 102 m s−1\n15 × 103 m\n𝑡𝑡 = = 32.4 s\n4.64 × 102 m s −1",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    },
+    {
+     "part_number": "19(a)(ii)",
+     "marks": 4,
+     "question_type": "structured",
+     "problem_md": "Determine the height above sea level of the projectile as it passed over the ship. You should ignore the effects of air resistance. Height above sea level =",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-19-a-ii-MP1",
+       "marks": 4,
+       "text_md": "Use of trigonometry to determine uv (1)\nUse of 𝑠𝑠 = 𝑢𝑢𝑢𝑢 + 𝑎𝑎𝑡𝑡 2 with a = − g (1)\n(Allow use of any valid suvat method to determine s)\n(1)\nAdds launch height\nHeight above ship = 3.0 × 103 m [ecf from (a)(i)]\n(1)\n(“show that” value gives 3.2 × 103 m)\nExample calculation\nuv = 500 m s−1 × sin 22° = 1.87 × 102 m s−1\ns = 1.87 × 102 m s−1 × 32 s – 0.5 × 9.81 m s−2 × (32 s)2 = 9.61 × 102 m\nHeight = 9.61 × 102 m + 2 × 103 m = 2.96 × 103 m"
+      }
+     ],
+     "source_page": 25,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of trigonometry to determine uv (1)\nUse of 𝑠𝑠 = 𝑢𝑢𝑢𝑢 + 𝑎𝑎𝑡𝑡 2 with a = − g (1)\n(Allow use of any valid suvat method to determine s)\n(1)\nAdds launch height\nHeight above ship = 3.0 × 103 m [ecf from (a)(i)]\n(1)\n(“show that” value gives 3.2 × 103 m)\nExample calculation\nuv = 500 m s−1 × sin 22° = 1.87 × 102 m s−1\ns = 1.87 × 102 m s−1 × 32 s – 0.5 × 9.81 m s−2 × (32 s)2 = 9.61 × 102 m\nHeight = 9.61 × 102 m + 2 × 103 m = 2.96 × 103 m",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    },
+    {
+     "part_number": "19(b)",
+     "marks": 4,
+     "question_type": "structured",
+     "problem_md": "The scientists launched several more projectiles. Each projectile was launched at the same speed but at a different angle to the horizontal. As the launch angle was increased, the horizontal distance travelled before landing in the sea increased to a maximum value and then decreased. Explain why the horizontal distance travelled reached a maximum value. You should consider the components of the initial velocity.",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-19-b-MP1",
+       "marks": 4,
+       "text_md": "(As the launch angle increased) the horizontal (component of) velocity /\nspeed decreased (1)\n(and) the vertical (component of) velocity / speed increased (1)\nSo the time (in air) increases (1)\nHorizontal distance travelled = time (in air) × horizontal velocity (which will\nreach a maximum value) (1)\nTotal for question 19\nAnswer Mark"
+      }
+     ],
+     "source_page": 25,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(As the launch angle increased) the horizontal (component of) velocity /\nspeed decreased (1)\n(and) the vertical (component of) velocity / speed increased (1)\nSo the time (in air) increases (1)\nHorizontal distance travelled = time (in air) × horizontal velocity (which will\nreach a maximum value) (1)\nTotal for question 19\nAnswer Mark",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-20",
+   "question_number": 20,
+   "total_marks": 10,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A student determined the terminal velocity of a metal sphere falling through a container of oil.",
+   "parts": [
+    {
+     "part_number": "20(a)",
+     "marks": 4,
+     "question_type": "structured",
+     "problem_md": "The student released the sphere from rest in the oil. Explain why the sphere reached terminal velocity.",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-20-a-MP1",
+       "marks": 4,
+       "text_md": "(Initially) weight is greater than upthrust (+ drag)\nOr\n(Initially) there is a resultant force downwards (1)\n(so) the sphere accelerates\nOr\n(so) the speed / velocity of the sphere increases (1)\ndrag increases (and upthrust remains constant) (dependent on MP2) (1)\n(until) the resultant force becomes 0 (and the sphere moves at constant /\nterminal velocity) (1)"
+      }
+     ],
+     "source_page": 26,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(Initially) weight is greater than upthrust (+ drag)\nOr\n(Initially) there is a resultant force downwards (1)\n(so) the sphere accelerates\nOr\n(so) the speed / velocity of the sphere increases (1)\ndrag increases (and upthrust remains constant) (dependent on MP2) (1)\n(until) the resultant force becomes 0 (and the sphere moves at constant /\nterminal velocity) (1)",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    },
+    {
+     "part_number": "20(b)(i)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "Calculate the viscous drag force on the sphere. Assume the conditions for Stokes’ law applied. time taken = 7.3 s radius of sphere = 0.90 × 10−3 m viscosity of oil = 2.1 × 10−1 Pa s Viscous drag force =",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-20-b-i-MP1",
+       "marks": 3,
+       "text_md": "1\nUse of 𝑠𝑠 = 𝑢𝑢𝑢𝑢 + 2 𝑎𝑎𝑡𝑡 2 with a = 0 (1)\n(1)\nUse of F = 6πηrv\n(1)\n𝐹𝐹 = 2.2 × 10−4 N\nExample calculation\n0.45 m\n𝑢𝑢 = = 0.0616 m s −1\n7.3 s\n𝐹𝐹 = 6π × 2.1 × 10−1 Pa s × 0.90 × 10−3 m × 0.0616 m s −1\n= 2.19 × 10−4 N"
+      }
+     ],
+     "source_page": 26,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "1\nUse of 𝑠𝑠 = 𝑢𝑢𝑢𝑢 + 2 𝑎𝑎𝑡𝑡 2 with a = 0 (1)\n(1)\nUse of F = 6πηrv\n(1)\n𝐹𝐹 = 2.2 × 10−4 N\nExample calculation\n0.45 m\n𝑢𝑢 = = 0.0616 m s −1\n7.3 s\n𝐹𝐹 = 6π × 2.1 × 10−1 Pa s × 0.90 × 10−3 m × 0.0616 m s −1\n= 2.19 × 10−4 N",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    },
+    {
+     "part_number": "20(b)(ii)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "The student repeated the experiment using a second sphere with a greater diameter. The density of the second sphere was the same as the density of the original sphere. The temperature of the oil was the same and the conditions for Stokes’ law applied. Explain how the time taken for the second sphere to fall through 0.45 m at terminal velocity compares with the time taken for the original sphere.",
+     "choices": [],
+     "answer_status": "linked",
+     "mark_points": [
+      {
+       "id": "2025-01-20-b-ii-MP1",
+       "marks": 3,
+       "text_md": "(For the larger sphere at the same speed) drag is greater (because drag is\nproportional to radius)\nOr\ndrag is proportional to diameter / radius (1)\nBut upthrust and weight increase by a greater factor than drag\nOr\nWeight and upthrust are both proportional to diameter / radius cubed, (1)\n(So) the new sphere had a greater (terminal) velocity, and therefore time\ntaken (for the new sphere) was less (1)"
+      }
+     ],
+     "source_page": 27,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(For the larger sphere at the same speed) drag is greater (because drag is\nproportional to radius)\nOr\ndrag is proportional to diameter / radius (1)\nBut upthrust and weight increase by a greater factor than drag\nOr\nWeight and upthrust are both proportional to diameter / radius cubed, (1)\n(So) the new sphere had a greater (terminal) velocity, and therefore time\ntaken (for the new sphere) was less (1)",
+      "source_reference": "MS of record for 2025-01/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
+    }
+   ],
+   "groups": {
+    "b": {
+     "group_stem_md": "The student measured the time taken for the sphere to fall through 0.45 m of the oil at terminal velocity."
+    }
+   }
+  }
+ ]
+}

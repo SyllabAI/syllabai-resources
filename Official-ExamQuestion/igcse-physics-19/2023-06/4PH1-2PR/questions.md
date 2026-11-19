@@ -1,6 +1,6 @@
 # 4PH1/2PR — 2023-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-06:4PH1/2PR` · qp sha256 `8a5adf5370c0b002…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-06:4PH1/2PR` · qp sha256 `8a5adf5370c0b002…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 **(b)** Some physical quantities are scalars and other physical quantities are vectors.
@@ -12,7 +12,10 @@ The boxes show some physical quantities and their units. Draw a straight line fr
 ![boxes — official paper figure (qp.pdf p.3)](assets/asset_1_a_boxes.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore line drawn from
 > force as already given
@@ -31,7 +34,10 @@ The boxes show some physical quantities and their units. Draw a straight line fr
 State the difference between a scalar quantity and a vector quantity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that vectors have a direction but scalars do allow idea that only
 > not; vectors have a direction
@@ -43,7 +49,10 @@ State the difference between a scalar quantity and a vector quantity.
 Give an example of a scalar quantity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any correct scalar; e.g. speed, distance,
 > length, mass, time,
@@ -63,7 +72,10 @@ This question is about different methods of generating electricity.
 Natural gas can be burned to generate electricity. Name the energy store that decreases when natural gas is burned.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > chemical (energy store);
 
@@ -74,7 +86,10 @@ Natural gas can be burned to generate electricity. Name the energy store that de
 Burning natural gas and the movement of water waves can both be used to generate electricity. Discuss the advantages and disadvantages of these two methods of generating electricity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to cost
 > any one advantage of natural gas from:
@@ -114,7 +129,10 @@ A cleaning product is applied to a car using a sponge pad. The sponge pad is rub
 Some parts of the car are made of metal and other parts are made of plastic. The metal parts of the car are earthed. Explain why the pad becomes charged when rubbing the plastic parts, but not when rubbing the metal parts.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. idea that plastic is an insulator OR that metal allow plastic has no free
@@ -135,7 +153,10 @@ Some parts of the car are made of metal and other parts are made of plastic. The
 The sponge pad stores 5.0 mJ of energy in its electrostatic store. The voltage between the sponge pad and the metal post is 6000 V. Calculate the charge transferred by the spark. charge transferred = C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore unit conversions
 > until evaluation
@@ -155,7 +176,10 @@ The sponge pad stores 5.0 mJ of energy in its electrostatic store. The voltage b
 The small spark between the sponge pad and the metal post demonstrates that the sponge pad is charged. Describe a different experiment that could demonstrate that the sponge pad is charged. You may draw a diagram to support your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of bringing pad near another uncharged allow water from tap,
 > insulator; (small) pieces of paper,
@@ -181,7 +205,10 @@ The photograph shows a dummy during a test of the safety features of a car in a 
 State the formula linking momentum, mass and velocity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > momentum = mass × velocity; all standard symbols
 > and rearrangements
@@ -196,7 +223,10 @@ State the formula linking momentum, mass and velocity.
 Show that the mass of the dummy is approximately 80 kg.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -216,7 +246,10 @@ Show that the mass of the dummy is approximately 80 kg.
 The dummy is brought to rest during the collision by a mean force of 15 kN. Calculate the time taken for the dummy to be brought to rest in the collision. time taken = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into F = ∆p / t; ignore not converting
 > kN to N
@@ -236,7 +269,10 @@ The dummy is brought to rest during the collision by a mean force of 15 kN. Calc
 The car being tested is fitted with airbags. Using ideas about momentum, explain how an airbag reduces the force experienced by the dummy in the collision.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that airbag increases the (collision) time;
 > reduces the rate of change of momentum; condone slows down
@@ -264,7 +300,10 @@ This question is about specific heat capacity.
 State what is meant by the term specific heat capacity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore equations
 > energy required; ignore heat for energy
@@ -282,7 +321,10 @@ State what is meant by the term specific heat capacity.
 Using this data, show that the specific heat capacity of the solid stearic acid is approximately 4 J / g °C.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into ∆Q = mc∆T;
 > rearrangement;
@@ -302,7 +344,10 @@ Using this data, show that the specific heat capacity of the solid stearic acid 
 The true value for the specific heat capacity of solid stearic acid is 2.3 J / g °C. Give a reason for the difference between the value in (i) and the true value.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: ignore suggestions of
 > human error
@@ -329,7 +374,10 @@ Diagram 1 shows the magnetic field around a straight section of copper wire. cop
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_6_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that there must be a current in the wire; allow charge/electrons
 > moving in the wire
@@ -345,7 +393,10 @@ Diagram 1 shows the magnetic field around a straight section of copper wire. cop
 Suggest a suitable safety precaution for the student’s investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one of: ignore electric shocks,
 > safety glasses, gloves
@@ -363,7 +414,10 @@ The table shows the student’s results. Current at which the load falls in A Ma
 ![table — official paper figure (qp.pdf p.14)](assets/asset_6_b_ii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct calculation of mean;
 > answer given to 3 significant figures; independent mark
@@ -382,7 +436,10 @@ On the grid, plot a graph of the mean current against the mass of the load. The 
 > 🖼 crop required: grid (qp.pdf p.15)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y-axis scale with a sensible, continuous scale such that reject if scale uses
 > plotted data covers 50% of the grid; multiples of 0.3, 0.7 or
@@ -402,7 +459,10 @@ On the grid, plot a graph of the mean current against the mass of the load. The 
 Draw the line of best fit. 0 100 200 300 400 500 600 Mass in g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight line drawn with approximately equal allow ecf from incorrect
 > distribution of points either side; plotting/scale
@@ -416,7 +476,10 @@ Draw the line of best fit. 0 100 200 300 400 500 600 Mass in g
 The student predicts that a load of 1.0 kg will fall when the current in the electromagnet is 3.0 A. Comment on the student’s prediction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. indication that 1.0 kg is 1000 g; can be inferred from
@@ -451,7 +514,10 @@ The table gives the frequencies of some different sound waves. Place ticks (✓)
 ![table — official paper figure (qp.pdf p.16)](assets/asset_7_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C and D ticked with A and F unticked = 1 mark;
 > all of B, C, D and E ticked with A and F unticked = 2
@@ -468,7 +534,10 @@ The diagram shows the screen of an oscilloscope when a sound wave is detected. A
 ![diagram — official paper figure (qp.pdf p.16)](assets/asset_7_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > wave drawn with lower amplitude throughout; ignore vertical position of
 > wave in the grid
@@ -485,7 +554,10 @@ The diagram shows the screen of an oscilloscope when a sound wave is detected. A
 Calculate the speed of sound when the air temperature is 46 °C. speed of sound = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of temperature into kelvin; allow 319 seen anywhere
 > in working
@@ -504,7 +576,10 @@ Calculate the speed of sound when the air temperature is 46 °C. speed of sound 
 Calculate the wavelength of a sound wave with a frequency of 15 000 Hz when the air temperature is 46 °C. wavelength = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into speed = frequency × wavelength; allow ecf from (i)
 > rearrangement;
@@ -536,7 +611,10 @@ This question is about stars.
 Star C is much more powerful than star A. Stars A and C appear to have the same brightness when viewed from Earth. Suggest how this is possible.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that star A is closer (to Earth than star C); allow RA
 
@@ -549,7 +627,10 @@ Using information from the table, explain which star is in the supernova stage o
 ![table — official paper figure (qp.pdf p.18) — shared with asset_8_a_table_stem](assets/asset_8_a_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > star D;
 > (because) it (is the only star that) has a mass dependent on 1st mark
@@ -570,7 +651,10 @@ Using information from the table, explain which star is in the supernova stage o
 Explain how a main sequence star evolves into a supernova.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. (hydrogen) fusion stops (in core); allow runs out of
@@ -590,7 +674,10 @@ Explain how a main sequence star evolves into a supernova.
 Light emitted from a supernova at a wavelength of 7.774 × 10⁻⁷ m was detected at Earth with a wavelength of 7.780 × 10⁻⁷ m. Calculate the speed at which the galaxy containing this supernova was moving away from the Earth. [speed of light = 3.0 × 10⁸ m / s] speed = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of change of wavelength;
 > substitution into ∆λ/λ = v/c; −1 if 7.780 × 10⁻⁷ used as
@@ -612,7 +699,10 @@ Light emitted from a supernova at a wavelength of 7.774 × 10⁻⁷ m was detect
 The astronomers investigated supernovas that showed a red-shift in the wavelengths detected in different galaxies. The astronomers discovered that the red-shifted light detected from supernovas in nearby galaxies had shorter wavelengths than the red-shifted light detected from supernovas in galaxies further away. Explain how this discovery supports the Big Bang theory.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1. nearby galaxies show smaller {red-shift / allow RA
 > change in wavelength};

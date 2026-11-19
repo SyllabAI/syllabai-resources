@@ -103,6 +103,22 @@ class TopicSource:
         return p.get("solutionMd") if "solutionMd" in p else p.get("solution_md")
 
     @staticmethod
+    def psolution_status(p):
+        return (p.get("solutionStatus") if "solutionStatus" in p
+                else p.get("solution_status"))
+
+    @staticmethod
+    def pms_evidence(p):
+        """The official marking text served alongside the part: the corpus's
+        official_mark_scheme.text_md (schema 0.3) or, at bundle level, the
+        served markPoints text (marking is learner-visible by design)."""
+        oms = p.get("official_mark_scheme") or {}
+        if (oms.get("text_md") or "").strip():
+            return oms["text_md"]
+        return "\n".join((m.get("textMd", m.get("text_md", "")) or "")
+                         for m in (p.get("markPoints") or []))
+
+    @staticmethod
     def pchoices(p):
         ch = p.get("choices")
         if not ch:
@@ -380,6 +396,42 @@ def main():
             # marks-sum law per question
             bad = [q.get("id") for q in qs if sum((p.get("marks") or 0) for p in (q.get("parts") or [])) != q.get("totalMarks", q.get("total_marks"))]
             checks.append(check("marks-sum-per-question", not bad, f"violations: {bad[:3]}"))
+            # T-OEQ-SOLUTION-CONTRACT-1: the solution-contract serving law
+            # (SOLUTION-CONTRACT.md §4/G9). Applies when the slice carries the
+            # contract's solutionStatus; a slice below schema 0.3 (no status
+            # anywhere) records the contract as not applicable to it.
+            _st_statuses = [topic.psolution_status(p) for p in parts]
+            if any(s is not None for s in _st_statuses):
+                _VOCAB = {"authored_verified", "missing", "blocked", "pending_review"}
+                _bad_status = [(topic.pid(p), s) for p, s in zip(parts, _st_statuses)
+                               if s is not None and s not in _VOCAB]
+                checks.append(check("solution-contract-status-vocabulary",
+                                    not _bad_status,
+                                    f"unlawful: {_bad_status[:3]}"))
+                _bad_auth = [topic.pid(p) for p, s in zip(parts, _st_statuses)
+                             if s == "authored_verified" and not (topic.psolution(p) or "").strip()]
+                checks.append(check("solution-contract-authored-nonempty",
+                                    not _bad_auth, f"empty authored: {_bad_auth[:3]}"))
+                def _grams5t(text):
+                    toks = re.sub(r"[^a-z0-9\s]", " ", (text or "").lower()).split()
+                    return set(tuple(toks[i:i + 5]) for i in range(len(toks) - 4))
+                _masq = []
+                for p, s in zip(parts, _st_statuses):
+                    if s != "authored_verified":
+                        continue
+                    sol, ev = topic.psolution(p) or "", topic.pms_evidence(p) or ""
+                    g, ge = _grams5t(sol), _grams5t(ev)
+                    if g and ge and sum(1 for x in g if x in ge) / len(g) >= 0.95:
+                        _masq.append(topic.pid(p))
+                checks.append(check("solution-contract-no-ms-masquerade",
+                                    not _masq,
+                                    f"MS-verbatim served as authored teaching: {_masq[:3]}"))
+            else:
+                checks.append(delegated(
+                    "solution-contract-0.3",
+                    "slice carries no solutionStatus (schema below 0.3): the solution "
+                    "contract is not applicable to this slice; its corpus law is G7's",
+                    "G7 (corpus)"))
             # expected semantic facts — part lookup works in both shapes: bundle
             # parts carry offp_* ids; corpus parts carry part_number ("1(b)(i)").
             # The exporter id embeds the part path after the question number.

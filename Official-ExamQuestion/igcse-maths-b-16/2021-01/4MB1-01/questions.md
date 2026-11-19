@@ -1,6 +1,6 @@
 # 4MB1/01 — 2021-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-01:4MB1/01` · qp sha256 `2b3549c597d03af9…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-01:4MB1/01` · qp sha256 `2b3549c597d03af9…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Without using a calculator and showing all your working, work out 5 3 5 −3 8 4
 Without using a calculator and showing all your working, work out 5 3 5 −3 8 4 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 45 30 2 M1 – both terms with the same common
 > − 45 15 15
@@ -38,7 +41,10 @@ Some students at a school are asked the following question “Did you walk to sc
 …………… %
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 100 – 52 – 20 (= 28) or 2 M1 allow (52 + 20 + 42) – 100
 > 100 – 42 – 20 (= 38) oe correct method to either get the % of year
@@ -61,7 +67,10 @@ Each interior angle of a regular polygon is 176º Calculate the number of sides 
 Each interior angle of a regular polygon is 176º Calculate the number of sides of the polygon.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 2 M1
 > or 180 ( n − 2 ) = 176n
@@ -81,7 +90,10 @@ Q = 10 − At Work out the value of Q when A = −2 and t = 3 Q = ..............
 Q = 10 − At Work out the value of Q when A = −2 and t = 3 Q =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 – (–2 × 3) 2 M1
 > 16 A1
@@ -99,7 +111,10 @@ Given that ⎛ −4 x⎞ ⎛ 3 1⎞ ⎛ x 4⎞ ⎜⎝ y 1⎟⎠ + x ⎜⎝ 0 −
 Given that ⎛ −4 x⎞ ⎛ 3 1⎞ ⎛ x 4 y 1 + x 0 −1 = y −1 find the value of x. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 − x = −1 or −4 + 3x = x or x + x = 4 2 M1 – setting up at least one linear equation
 > in x with corresponding entries of the two
@@ -123,7 +138,10 @@ Here are four numbers written in order of size. 1.5 2 p 19.5 The mean of the fou
 Here are four numbers written in order of size. 1.5 2 p 19.5 The mean of the four numbers is three times the median of the four numbers. Find the value of p. p =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2+p 1.5 + 2 + p + 19.5 3 M1 either mean or median stated correctly
 > or
@@ -151,7 +169,10 @@ Here is hexagon ABCDEF. A 8 cm B Diagram NOT accurately drawn 9 cm 14 cm C 12 cm
 ![diagram — official paper figure (qp.pdf p.4)](assets/asset_7_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 14 × 20 or 12 × 5 or 20 × 5 3 M1 (possibly seen in working)
 > 14 × 20 − 9 ×12 or 12 × 5 + 14 × 8 or M1dep – correct method for finding the
@@ -171,7 +192,10 @@ Paul is carrying out an investigation into people’s wages in the United Kingdo
 Explain why Paul might not be correct. Paul has also read an article about the National Minimum Wage in the United Kingdom. The article says that, from April 2017 to April 2018, the national minimum hourly wage increased by 4.4% to £7.83
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > If Abdul earned more 1 B1 Any correct explanation, for example,
 > than Sue it is possible ‘Abdul has a bigger salary.’
@@ -188,7 +212,10 @@ Explain why Paul might not be correct. Paul has also read an article about the N
 Find the value of the National Minimum Wage before this increase. £
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > £7.83 ÷ 1.044 2 M1
 > £7.50 A1
@@ -238,7 +265,10 @@ The diagram shows triangle ABC. The point D lies on AB such that ∠ADC = 90° A
 ![diagram — official paper figure (qp.pdf p.6)](assets/asset_9_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > DC = √(4² − 3²) = √7  (right angle at D)
 > 
@@ -260,7 +290,10 @@ The nth term of a sequence is an where an = 2n + 2 By simplifying the expression
 The nth term of a sequence is an where an = 2n + 2 By simplifying the expression for an or otherwise, explain why no term in the sequence is an integer. Show algebraic working and clearly explain your reasoning.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -272,7 +305,10 @@ The nth term of a sequence is an where an = 2n + 2 By simplifying the expression
 Factorise x² − 1 p and q are integers greater than 260 000 and p < q
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( x + 1)( x −1) 1 B1
 
@@ -283,7 +319,10 @@ Factorise x² − 1 p and q are integers greater than 260 000 and p < q
 Find the value of p and the value of q such that pq = 236 − 1 p = q =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 2 + 1)( 2 − 1) p = 218 – 1 or q = 218 + 1
 > 18 18 2 M1 ft (a) substituting 218 as x in either
@@ -305,7 +344,10 @@ The density, d grams/cm3, of an object of mass m grams and volume V cm3 is given
 The density, d grams/cm³, of an object of mass m grams and volume V cm³ is given by the formula m d = V m = 2800 to the nearest 10 V = 1600 to 3 significant figures. Calculate the lower bound, to 3 significant figures, of d. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2795, 2805, 1595 or 1605 3 M1 at least 1 of the listed values seen
 > 2795 M1 must be 2795 ≤ LB < 2800 and
@@ -327,7 +369,10 @@ Without using your calculator and showing all your working, express 13 + 11 13 �
 Without using your calculator and showing all your working, express 13 + 11 13 − 11 in the form a + b where a and b are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 13 + 11 13 + 11 3 M1 multiplying numerator and
 > × denominator by 13 + 11
@@ -351,7 +396,10 @@ Jill travels to work either by car or by train. Each day that Jill travels to wo
 Jill travels to work either by car or by train. Each day that Jill travels to work, the probability that she travels to work by train is 0.1 On a day that Jill travels to work by train, the probability that she will be late for work is 0.05 On a day that Jill travels to work by car, the probability that she will be late for work is 0.01 On a randomly chosen day that Jill travels to work, she is late for work. Find the probability that Jill travelled to work by train on that day.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.1× 0.05(= 0.005) 3 M1
 > "0.005"+ 0.9 × 0.01(= 0.014) M1
@@ -368,7 +416,10 @@ Jill travels to work either by car or by train. Each day that Jill travels to wo
 Simplify 4x − 3y + x + 5y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5x + 2 y 2 B1, B1
 
@@ -379,7 +430,10 @@ Simplify 4x − 3y + x + 5y
 Simplify 2a3 × 4a3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8a 6 2 B2 or B1 8an or ka6
 > Total 4 marks
@@ -393,7 +447,10 @@ Simplify 2a3 × 4a3
 Factorise fully 10ab − 24a2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2a ( xb ± ya ) or 2a ( 5b − *) or 2a (* − 12a ) 2 M1 where x and y are integers and * is any
 > single term.
@@ -407,7 +464,10 @@ Factorise fully 10ab − 24a2
 Factorise p2 + 10p − 24
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( p + 12)( p − 2) 2 M1 Expands to give 2 correct terms
 > A1
@@ -427,7 +487,10 @@ Given that a = 2.1 × 1056 and b = 8 × 1054
 calculate ab Give your answer in standard form. n Given that a + b = k × 10 where k and n are integers …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.68×10111 2 q
 > M1 for p ×10 or 1.68 ×10 or
@@ -442,7 +505,10 @@ calculate ab Give your answer in standard form. n Given that a + b = k × 10 whe
 find the smallest value of k and the corresponding value of n k = n =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.18 ×1056 or 210 ×1054 2 M1
 > k = 218 A1 Allow 218 ×1054 if given as a final
@@ -463,7 +529,10 @@ Solve the simultaneous equations 5x + 3y = 2 3x − 8y = 4 Show clear algebraic 
 Solve the simultaneous equations 5x + 3y = 2 3x − 8y = 4 Show clear algebraic working. x = y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 40𝑥 + 24𝑦 = 16 OR 15x + 9 y = 6 4 M1 – allow one arithmetic or sign slip only
 > 9 x − 24 y = 12 15x − 40 y = 20
@@ -513,7 +582,10 @@ f (x) = x³ + ax − 3 where a is an integer. (x − 3) is a factor of f (x)
 Use the factor theorem to show that a = −8 Given that f (x) = (x − 3)Q(x) where Q(x) is a quadratic expression in x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 33 + 3a – 3 = 0 2 M1 for 33 + 3a – 3 (oe) must be equal to
 > zero (or implied by later working)
@@ -530,7 +602,10 @@ Use the factor theorem to show that a = −8 Given that f (x) = (x − 3)Q(x) wh
 find Q(x) Q(x) =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x² + 3x + 1 2 M1 Correct method used to find 2 correct
 > coefficients or
@@ -551,7 +626,10 @@ A C B The diagram shows triangle ABC. Showing all your construction lines, const
 the perpendicular bisector of AB …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for bisector of AB within lines of
 > overlay
@@ -564,7 +642,10 @@ the perpendicular bisector of AB …………… , ……………
 the bisector of ∠ACB. The region R consists of all the points inside the triangle that are closer to A than to B and closer to BC than to AC.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for bisector of angle ACB within lines of
 > overlay
@@ -577,7 +658,10 @@ the bisector of ∠ACB. The region R consists of all the points inside the trian
 Show, by shading, the region R. Label the region R.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct region 1 B1 dep on both M1 scored in (a) and (b)
 > labelled R (either labelled or R or correctly shaded)
@@ -599,7 +683,10 @@ The diagram shows the circle ABCDE with centre O. AC is the diameter of the circ
 ![diagram — official paper figure (qp.pdf p.16)](assets/asset_21_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠ABC = 90 5 B1 ∠ABC = 90 may be seen on diagram
 > ∠BAE + ∠AED = 180 M1 stating that ∠BAE + ∠AED = 180 or
@@ -644,7 +731,10 @@ Calculate the volume, in cm³ to 3 significant figures, of S cm³ Diagram NOT ac
 ![diagram — official paper figure (qp.pdf p.19) — shared with asset_22_a_diagram_stem](assets/asset_22_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 2 M1
 > (V = ) × π ×102 × 20
@@ -662,7 +752,10 @@ Calculate the volume, in cm³ to 3 significant figures, of B
 …………… cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > ⎛1⎞ ⎛ 1⎞ 1 3
@@ -702,7 +795,10 @@ Complete the histogram and the table.
 ![table — official paper figure (qp.pdf p.20)](assets/asset_23_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Bar from 10 to 15 height 6.4 cm drawn Bar from 10 to 15 5 B1
 > height 6.4 cm drawn
@@ -729,7 +825,10 @@ The functions f and g are defined as f:xα x−3 g : x ↦ x² − 2
 Find fg(6) The function h is defined as h(x) = gf (x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 62 − 2 ) − 3 2 M1
 > 31 A1
@@ -741,7 +840,10 @@ Find fg(6) The function h is defined as h(x) = gf (x)
 Show that h(x) = x² − 6x + 7 The domain of h is {x : x ≥ n} The inverse of h is h−1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > h ( x ) = ( x − 3) − 2
 > 2 M1
@@ -757,7 +859,10 @@ Show that h(x) = x² − 6x + 7 The domain of h is {x : x ≥ n} The inverse of 
 State the least value of n for which h−1 is a function. n =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 1 B1
 
@@ -768,7 +873,10 @@ State the least value of n for which h−1 is a function. n =
 For this value of n, find h−1(x) h−1(x) =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y = ( x − 3) − 2 leading to ( x − 3) = y + 2
 > 2 2 3 M1 using y = ( x − 3) − 2 (oe notation e.g.
@@ -796,7 +904,10 @@ E Diagram NOT accurately drawn 32.3 m M D C N 34 m A B The diagram shows a solid
 calculate the value, to 2 significant figures, of x. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 17 342 +32.32 –32.32 6 M1 where θ is one of the base angles of the isosceles
 > cos θ = or cos θ = triangles.
@@ -831,7 +942,10 @@ Calculate the size, to the nearest degree, of angle BAN.
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sin ( ∠BAN ) sin"58.2..." 2 M1 correct complete method to find angle BAN
 > =
@@ -860,7 +974,10 @@ A particle P is moving along a straight line. At time t seconds, the displacemen
 Find the exact value of T. T =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ds
 > ( =) 10t − 3t 2 4 M1 one term correctly differentiated.
@@ -880,7 +997,10 @@ Find the exact value of T. T =
 Find the total distance travelled by the particle between t = 0 and t = 5 m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > s ( 0 ) = 0 and s ( 5) = 0 3 B1 seen or implied from working
 > ⎛ ⎛ 10 ⎞ ⎞ 10 2 10 3 ⎛ 500 ⎞ M1

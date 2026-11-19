@@ -1,6 +1,6 @@
 # 4MB1/02R — 2020-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-01:4MB1/02R` · qp sha256 `e80c973d7937fbf0…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-01:4MB1/02R` · qp sha256 `e80c973d7937fbf0…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -11,7 +11,10 @@ James bought a car on 1st March 2016 On 1st March 2017, the value of the car was
 Calculate the amount, in £, that James paid for the car on 1st March 2016 On 1st March 2019, the value of the car was £19 323
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.8 × 0.9 ( = 0.72 ) M1 or for
 > 20340
@@ -29,7 +32,10 @@ Calculate the amount, in £, that James paid for the car on 1st March 2016 On 1s
 Calculate the percentage decrease in the value of the car from 1st March 2018 to 1st March 2019
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 20340 − 19323 19323 − 20340
 > × 100 M1 or for × 100
@@ -49,7 +55,10 @@ A mixture for concrete is made up of 105 kg of cement, 252 kg of sand and 273 kg
 write down two different equations in x and y. Simplify your equations.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Two of 2 B1 (one mark for each)
 > 2x + y = 2.4 (oe) B1 (oe)
@@ -71,7 +80,10 @@ write down two different equations in x and y. Simplify your equations.
 Hence solve these two equations for the value of x and for the value of y. Give each value as a simplified fraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Isolating x or y or rearranging such that M1 – follow through on their linear
 > coefficients of x or y are the same in both simultaneous equations
@@ -103,7 +115,10 @@ Hence solve these two equations for the value of x and for the value of y. Give 
 Find the inverse of the matrix 5 4 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −2 (value of the determinant) B1
 > 1 ⎛ 4 −2 ⎞ 2 B1 (oe)
@@ -117,7 +132,10 @@ Find the inverse of the matrix 5 4
 Use your answer to part (a) to find the value of x and the values of y that satisfy ⎛ 2 2⎞ ⎛ y 2 − 9 x⎞ ⎛ 0 ⎞ = 5 4 x −2 a b⎞ 1 ⎛ d − b⎞ ⎤ ⎢Inverse of matrix: ⎜ = ⎥ ⎣ ⎝ c d ad − bc −c a 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 ⎛ 4 −5 ⎞ ⎛ 2 2 ⎞ ⎛ y² − 9x ⎞ M1
 > " " −1
@@ -159,7 +177,10 @@ Bag B1 and bag B2 each contain soil. The weight of soil in B1 is 7.5 kg to the n
 the lower bound for the total weight of soil in the two bags …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12 445g
 
@@ -170,7 +191,10 @@ the lower bound for the total weight of soil in the two bags …………… , �
 the upper bound for the difference in the weights of soil in the two bags …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7550 − 4995 M1
 > 2.555 kg or 2555g 2 A1
@@ -182,7 +206,10 @@ the upper bound for the difference in the weights of soil in the two bags ……
 the lower bound, to the nearest 50 g, for the difference in the weights of soil in the two bags. A large jar is to be filled with sweets. The jar will be filled using bags of sweets. The weight of the sweets in each bag of sweets is 220 g to the nearest 5 g. When the jar is full of sweets, the weight of sweets in the jar is 10 kg to the nearest 0.2 kg. Bertie has 45 bags of sweets.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7450 − 5005 M1 (= 2.445 kg or 2445g)
 > 2.45 kg or 2450g 2 A1
@@ -194,7 +221,10 @@ the lower bound, to the nearest 50 g, for the difference in the weights of soil 
 Giving your reasons, determine whether Bertie has a sufficient number of bags of sweets to be sure that he can fill the jar with sweets.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.2175, 0.2225, 10.1, 9.9 M1 any one correct bound (217.5, 222.5, 10100,
 > 9900)
@@ -226,7 +256,10 @@ Solve = 54 Show clear algebraic working. (4)
 Solve = 54 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Rewrite 45 as 32 × 5 (can be implied) M1
 > 1− 2 x 2(1− 2 x ) 1− 2 x M1 (DEP)
@@ -261,7 +294,10 @@ The functions f, g and h are defined as f : x ↦ x + 3 g : x ↦ x² – 2x + 3
 Find (i) g(–3) (ii) f h ⎜ − 4⎠
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -271,7 +307,10 @@ Find (i) g(–3) (ii) f h ⎜ − 4⎠
 Express the inverse of the composite function hf in the form (hf)–1 : x ↦ ... and simplify your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x+3
 > y ( x + 3) = 6 OR x ( y + 3) = 6 M1 (DEP)
@@ -286,7 +325,10 @@ Express the inverse of the composite function hf in the form (hf)–1 : x ↦ ..
 State the value of x that must be excluded from any domain of (hf )–1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x = 0 is excluded 4 B1 ft (oe) NB: ft on an inverse function (eg “y =
 > ax + b
@@ -300,7 +342,10 @@ State the value of x that must be excluded from any domain of (hf )–1
 Find the two values of x for which hgf(x) = 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 M1 Must be of the form
 > hgf(x)=
@@ -333,7 +378,10 @@ Write down all the multiples of 3 lying between 1 and 20 Ahmed and Hani play a g
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_7_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3, 6, 9, 12, 15, 18 1 B1
 
@@ -346,7 +394,10 @@ Complete the probability tree diagram for Ahmed and Hani’s game.
 ![diagram — official paper figure (qp.pdf p.14) — shared with 7(a)](assets/asset_7_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 16 B1
 > (oe), (oe)
@@ -368,7 +419,10 @@ Complete the probability tree diagram for Ahmed and Hani’s game.
 Determine which player, Ahmed or Hani, is more likely to win the game. Give a reason for your answer. Ahmed wins Hani wins Ahmed does not Ahmed win wins Hani Hani does not wins win Ahmed does not win Hani does not win
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 16 14 3 M1
 > P(Ahmed wins) = " "+ " "× " " × " "
@@ -400,7 +454,10 @@ Diagram NOT A accurately drawn 100 cm E D 30 cm 70° B M C Figure 1 Figure 1 sho
 the size, in degrees, of ∠ABC …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 30 100 M1
 > =
@@ -417,7 +474,10 @@ the size, in degrees, of ∠ABC …………… , ……………
 the length, in cm, of BC. As shown in Figure 1, the point E lies on AB and the point D lies on AC such that ED and BC are parallel and AD : DC = 1 : 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > BC 100 M1
 > =
@@ -439,7 +499,10 @@ the length, in cm, of BC. As shown in Figure 1, the point E lies on AB and the p
 Write down the length, in cm, of DC. The midpoint of BC is the point M.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 20 (cm) 1 B1
 
@@ -450,7 +513,10 @@ Write down the length, in cm, of DC. The midpoint of BC is the point M.
 Calculate the area, in cm² to 3 significant figures, of triangle DCM. area Δ ABC Given that = k, area ΔDCM
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > VDCM = 12 × 12 × " BC " × (" DC ") × sin 70 M1
 > 498, 499 (cm²) 2 A1 (for reference: 498.9991215…)
@@ -463,7 +529,10 @@ Calculate the area, in cm² to 3 significant figures, of triangle DCM. area Δ A
 find the value of k without working out the area of triangle ABC. ⎡ Sine rule a = b = c ⎤ ⎢ sin A sin B sin C ⎥ ⎢ ⎥ ⎢Cosine rule $a^2$ = $b^2$ + $c^2$ − 2bc cos A ⎥ ⎢ ⎥ ⎢ 1 ⎥ ⎢⎣ Area of triangle = ab sin C ⎥⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 1 B1
 > Total 10 marks
@@ -482,7 +551,10 @@ On the grid, draw and label triangle A. Triangle B is the image of triangle A un
 ![grid — official paper figure (qp.pdf p.21)](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Triangle A drawn 1 B1 vertices of A are ( −5, 2 ) , ( −11, 0 ) , ( −7, 6 )
 
@@ -495,7 +567,10 @@ On the grid, draw and label triangle B. Triangle C is the image of triangle B un
 ![grid — official paper figure (qp.pdf p.21) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Either lengths of sides of B half that of A (so M1 – two correct points can imply this mark
 > implying a scale factor of a half)
@@ -514,7 +589,10 @@ On the grid, draw and label triangle C.
 ![grid — official paper figure (qp.pdf p.21) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Either lengths of sides of C same as B M1 – two correct points imply this mark
 > OR At least two construction lines through (3,1)
@@ -531,7 +609,10 @@ Describe fully the single transformation that maps triangle C onto triangle A.
 ![grid — official paper figure (qp.pdf p.21) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Enlargement B1 – note that more than one transformation
 > stated scores no marks in this part
@@ -554,7 +635,10 @@ a C 2 B Diagram NOT accurately drawn M N D O A a Figure 2 Figure 2 shows trapezi
 AB (ii) AC (iii) CD (iv) AM → → → → The lines OB and AM intersect at N so that AN = λ AM and ON = μOB , where λ and μ are positive constants. →
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -564,7 +648,10 @@ AB (ii) AC (iii) CD (iv) AM → → → → The lines OB and AM intersect at N s
 Find and simplify an expression in terms of a, b and λ for ON
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎝ 4 2 ⎠ ON = OD + DC + CB + BA + AN in terms of a,
 > b and λ
@@ -582,7 +669,10 @@ Find and simplify an expression in terms of a, b and λ for ON
 Hence find the value of λ and the value of μ The area of triangle OAB is 14 square units.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7 M1
 > uuur or uuu
@@ -610,7 +700,10 @@ Hence find the value of λ and the value of μ The area of triangle OAB is 14 sq
 Find the area of triangle BNA.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 10 (sq units) 1 B1
 > (area of BNA = " "× area of OAB)
@@ -639,7 +732,10 @@ Complete the table of values for $y = -\frac{x^3}{6} + \frac{6x^2}{5} - \frac{3x
 ![grid — official paper figure (qp.pdf p.29) — shared with ?](assets/asset_11_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > − 0.47, 0.47, 2.53, 2.36 3 B3 (-1eeoo)
 
@@ -659,7 +755,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![grid — official paper figure (qp.pdf p.29) — shared with ?](assets/asset_11_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Curve drawn 3 B3ft (NB: ft on their (a) values)
 > For reference: −1 mark for
@@ -691,7 +790,10 @@ Use the two curves on the grid to find an estimate, to 2 decimal places, of the 
 ![grid — official paper figure (qp.pdf p.29) — shared with ?](assets/asset_11_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Penalise failure to round correctly ONCE
 > only
@@ -708,7 +810,10 @@ Use the two curves on the grid to find an estimate, to 2 decimal places, of the 
 Find an estimate, to 1 decimal place, of the gradient of the straight line through P and Q. The equation of the straight line through P and Q has the form y = ax + b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (Accurate values for P and Q are (0.845, −0.511) M1 Using their coordinates for P and Q (or any
 > and other points on their line)
@@ -726,7 +831,10 @@ Find an estimate, to 1 decimal place, of the gradient of the straight line throu
 Find, to 1 decimal place, the value of b.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (a = 0.641) ∴ M1 Using their gradient (which must be positive)
 > e.g. b = "− 0.511"− "( d )"× "0.845" and their coordinates for P or Q (or any other point

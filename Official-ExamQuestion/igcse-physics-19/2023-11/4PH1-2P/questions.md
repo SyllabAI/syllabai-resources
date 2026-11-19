@@ -1,6 +1,6 @@
 # 4PH1/2P — 2023-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-11:4PH1/2P` · qp sha256 `4a08ebd92a86e394…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-11:4PH1/2P` · qp sha256 `4a08ebd92a86e394…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -13,7 +13,10 @@ Nuclear fusion and nuclear fission release energy from the nuclear stores of ato
 ![table — official paper figure (qp.pdf p.4)](assets/asset_1_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all five rows correct = 3 marks row cannot score if
 > 3-4 rows correct = 2 marks both boxes ticked
@@ -29,7 +32,10 @@ Nuclear fusion and nuclear fission release energy from the nuclear stores of ato
 In nuclear fusion, two positively charged nuclei must overcome the effects of the repulsive electrostatic force between them. Explain the two conditions needed to overcome the effects of this repulsive force and achieve nuclear fusion. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > high temperature; ignore references to
 > repulsion or
@@ -58,7 +64,10 @@ This question is about moments. Diagram 1 shows the raised lower leg of a person
 The moment of the weight of the lower leg about the pivot is 19 N m. A vertical force, F, is applied to the person’s foot to keep the lower leg raised. The lower leg does not move. Calculate the magnitude of force F, using the formula moment = force × perpendicular distance from pivot force F = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement;
 > evaluation;
@@ -79,7 +88,10 @@ Which distance is used to calculate the moment of the weight of the lower leg ab
 - **(D)** 0.55 m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (0.25 m);
 > B is incorrect because this is not a perpendicular
@@ -96,7 +108,10 @@ Which distance is used to calculate the moment of the weight of the lower leg ab
 The centre of gravity of the lower leg is 0.25 m away from support A and 0.35 m away from support B. Explain whether force X or force Y is larger. Ignore the weight of the upper leg.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Note: no credit for
 > repeating question I.e.
@@ -118,7 +133,10 @@ The centre of gravity of the lower leg is 0.25 m away from support A and 0.35 m 
 A bag of ice is placed on the lower leg, vertically above the centre of gravity. This causes force X and force Y to increase. The bag is then moved towards the person’s foot. Describe how force X and force Y change as the bag is moved towards the person’s foot.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > force X decreases;
@@ -142,7 +160,10 @@ Describe how a student could use this apparatus to determine the specific heat c
 ![apparatus — official paper figure (qp.pdf p.10) — shared with asset_3_a_apparatus_stem](assets/asset_3_a_apparatus_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from:
 > MP1. idea of mass of water = [mass of water and accept zeroing
@@ -193,7 +214,10 @@ The table shows the student’s results. energy transferred to the thermal 54 00
 ![table — official paper figure (qp.pdf p.12)](assets/asset_3_b_i_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula;
 > rearrangement;
@@ -214,7 +238,10 @@ The table shows the student’s results. energy transferred to the thermal 54 00
 Give two reasons why the energy from the heater is not all retained in the thermal store of the water. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore references to
 > KE or sound
@@ -243,7 +270,10 @@ The diagram shows a step-down transformer. primary coil secondary coil iron core
 The input power to the transformer is 16 W. The transformer is used for 2.5 hours. Calculate the energy transferred to the transformer during this time. energy transferred = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; ignore units
 > rearrangement;
@@ -267,7 +297,10 @@ The input power to the transformer is 16 W. The transformer is used for 2.5 hour
 Explain how a transformer works. In your answer, include reasons for using • two coils • the iron core • an a.c. power supply
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any six from:
 > MP1. it steps up or steps down the voltage; allow “increases”,
@@ -298,7 +331,10 @@ Explain how a transformer works. In your answer, include reasons for using • t
 State how the primary coil of the transformer can be changed to increase the output voltage.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > less turns (on the primary coil) / eq; ignore any reference to
 > secondary
@@ -324,7 +360,10 @@ A sample of steam (water in a gas state) is cooled using a very cold freezer.
 The steam is cooled from an initial temperature of 150 °C. Calculate the initial temperature of the steam in kelvin (K). initial temperature = K
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 423 (K); allow 423.15 (K),
 > 423.16(K)
@@ -338,7 +377,10 @@ The graph shows five stages, A, B, C, D and E, of the cooling process. State whi
 ![graph — official paper figure (qp.pdf p.16) — shared with asset_5_b_graph_stem](assets/asset_5_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B and D only; both required
 
@@ -349,7 +391,10 @@ The graph shows five stages, A, B, C, D and E, of the cooling process. State whi
 Describe the differences in the arrangement of particles when the sample is in a gas state (steam) and a solid state (ice). You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > particles closer together in solid; accept RA
 > ignore motion
@@ -366,7 +411,10 @@ Describe the differences in the arrangement of particles when the sample is in a
 Explain whether or not the energy in the kinetic store of the particles changes when the sample is changing state.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > kinetic energy stays constant / eq;
 > and any two from:
@@ -393,7 +441,10 @@ This question is about momentum and forces.
 State the principle of conservation of momentum.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that (total) momentum before = (total) ignore ‘momentum is
 > momentum after (event); conserved’
@@ -405,7 +456,10 @@ State the principle of conservation of momentum.
 State the momentum of the spacecraft engine when it is at rest. momentum = kg m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > zero/0/nought/nothing;
 
@@ -416,7 +470,10 @@ State the momentum of the spacecraft engine when it is at rest. momentum = kg m 
 The spacecraft engine ejects large numbers of xenon ions to the left. A mass of 2.6 × 10⁻⁸ kg of xenon ions leaves the engine with a mean speed of 26 km / s. Calculate the momentum of all the ejected xenon ions. momentum = kg m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > recall of momentum = mass × velocity; allow standard symbols
 > e.g. p = m × v
@@ -434,7 +491,10 @@ The spacecraft engine ejects large numbers of xenon ions to the left. A mass of 
 State the magnitude and direction of the spacecraft engine’s momentum after these xenon ions leave the engine. magnitude of momentum = kg m / s direction of momentum =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6.8 × 10⁻⁴ (kg m/s); allow ecf from (ii)
 > right;
@@ -446,7 +506,10 @@ State the magnitude and direction of the spacecraft engine’s momentum after th
 The ions exert a force of 2.6 mN on the spacecraft engine. The spacecraft engine has a mass of 1.2 kg. Calculate the acceleration of the engine. Give your answer to 2 significant figures. acceleration = m / s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into ‘F=ma’; ignore units
 > rearrangement;
@@ -465,7 +528,10 @@ The ions exert a force of 2.6 mN on the spacecraft engine. The spacecraft engine
 The engine is designed to accelerate a spacecraft while the spacecraft is travelling through space. The spacecraft carries a mass of 0.75 kg of xenon ions for the engine. When the engine is used, 9.9 × 10⁻⁸ kg of xenon ions leave the engine each second. A student suggests that this small spacecraft engine would not be useful because the acceleration it produces is very small. Evaluate the student’s suggestion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore idea of simple
 > yes/no
@@ -495,7 +561,10 @@ The diagram shows the screen of an oscilloscope when a sound wave is detected, a
 Give the name of the piece of equipment that is connected to the oscilloscope to detect the sound wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > microphone;
 
@@ -506,7 +575,10 @@ Give the name of the piece of equipment that is connected to the oscilloscope to
 Use the trace on the oscilloscope to determine the time period of the detected sound wave. time period = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > determination of number of squares for one period; allow 5.2 − 5.5 squares
 > use of timebase to determine appropriate period in ‘5 x 0.002’ or ‘0.01’
@@ -526,7 +598,10 @@ Use the trace on the oscilloscope to determine the time period of the detected s
 Calculate the frequency of the detected sound wave. frequency = Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of f = 1 / T to evaluate frequency; allow ecf from (i)
 > e.g.
@@ -539,7 +614,10 @@ Calculate the frequency of the detected sound wave. frequency = Hz
 State the formula linking energy transferred, charge and voltage.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > energy (transferred) = charge × voltage; allow rearrangements and
 > standard symbols e.g
@@ -554,7 +632,10 @@ State the formula linking energy transferred, charge and voltage.
 The effective voltage of the oscilloscope trace can be calculated using the formula amplitude of trace in V effective voltage = Use the effective voltage to calculate the energy transferred when 6.3 × 10⁻⁵ C of charge passes through the oscilloscope. energy transferred = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > amplitude of signal in volts determined;
 > evaluation of effective voltage; ecf amplitude in volts
@@ -581,7 +662,10 @@ The diagram shows two identical stars, A and B, orbiting each other. direction o
 ![diagram — official paper figure (qp.pdf p.24)](assets/asset_8_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > X at 3 o’clock position on orbit by eye; any indicative mark
 > within a star’s radius of
@@ -594,7 +678,10 @@ The diagram shows two identical stars, A and B, orbiting each other. direction o
 Light is received on Earth from a distant galaxy. The longest wavelength of light arriving at Earth from the galaxy is 561 nm. A lamp on Earth produces the same light with a wavelength of 550 nm. Calculate the velocity of the galaxy. [speed of light = 3.0 × 10⁸ m / s] velocity = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > difference in wavelength: 11 (nm);
 > all substitutions correct in formula; allow ecf from clear

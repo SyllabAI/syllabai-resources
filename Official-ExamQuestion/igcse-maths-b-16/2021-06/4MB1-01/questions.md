@@ -1,6 +1,6 @@
 # 4MB1/01 — 2021-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-06:4MB1/01` · qp sha256 `2df233cbb53e1eb4…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-06:4MB1/01` · qp sha256 `2df233cbb53e1eb4…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Factorise fully 8 xy 2 − 18 xy
 Factorise fully 8 xy 2 − 18 xy
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 x(4 y 2 − 9 y) or 2 y(4 xy − 9 x) or M1 Correct partial factorisation by taking out a common factor
 > consisting of at least 2 different terms. Implied by correct
@@ -37,7 +40,10 @@ Shade one more square to make a pattern with exactly one line of symmetry.
 ![diagram — official paper figure (qp.pdf p.2)](assets/asset_2_grids.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 No other squares shaded
 
@@ -48,7 +54,10 @@ Shade one more square to make a pattern with exactly one line of symmetry.
 Shade two more squares to make a pattern that has rotational symmetry of order 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 No other squares shaded
 > Total 2 marks
@@ -65,7 +74,10 @@ Make x the subject of y = t x + 4 y 2
 Make x the subject of y = t x + 4 y 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y 4 y²
 > y − 4 y 2 = tx or = x+ M1
@@ -91,7 +103,10 @@ Each time Arhan plays a game of chess, the probability that he does not win is 0
 Each time Arhan plays a game of chess, the probability that he does not win is 0.64 Arhan plays 75 games of chess. Calculate an estimate for the number of games he wins.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (1 − 0.64 ) × 75 or 0.64 × 75 or
 > M1
@@ -113,7 +128,10 @@ Solve the simultaneous equations 4 x + 4 y = 18 4 x + 6 y = 35 Show clear algebr
 Solve the simultaneous equations 4 x + 4 y = 18 4 x + 6 y = 35 Show clear algebraic working. x = y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Method 1 Method 2
 > 2 y = 17 oe 4 x = −16 oe M1 Eliminating either x or y to get a correct equation in one unknown
@@ -146,7 +164,10 @@ The diagram shows a quadrilateral ABCD in which BC = 25 cm AB = 50 cm CD = 35 cm
 ![diagram — official paper figure (qp.pdf p.3)](assets/asset_6_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ AD =] 252 − ( 50 − 35) [ = 20]
 > Allow using their h = ( 50 − 35 ) if marked on their diagram
@@ -170,7 +191,10 @@ Michael’s age is n years. Navtej’s age is three times Michael’s age. Indre
 Michael’s age is n years. Navtej’s age is three times Michael’s age. Indre is 8 years younger than Navtej and 20 years older than Michael. Find the value of n. Show clear algebraic working. n =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Sight of 3n or 3n – 8 or n + 20 M1 One correct expression seen. May be seen as part of an equation
 > n + 20 = 3n − 8 oe A1 Correct equation
@@ -196,7 +220,10 @@ A D The diagram shows the rectangle ABCD. The region R consists of all the point
 ![diagram — official paper figure (qp.pdf p.5)](assets/asset_8_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Ignore any parts outside of ABCD. Arc drawn should lie between
 > Arc, centred B, radius 4 cm, drawn
@@ -226,7 +253,10 @@ A shopkeeper sells a radio for $27 For this selling price, the shopkeeper makes 
 A shopkeeper sells a radio for \$27 For this selling price, the shopkeeper makes a profit of 8% Calculate the selling price of the radio so that the shopkeeper would make a profit of 35% \$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 27 27 M1 For a correct method to find the original
 > or ×100 [=25]
@@ -254,7 +284,10 @@ The integer N is greater than 120 When N is divided by 28 the remainder is 3 Whe
 The integer N is greater than 120 When N is divided by 28 the remainder is 3 When N is divided by 120 the remainder is 3 Find the least value of N. You must show your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 28 = 2 × 2 × 7 or 4 × 7
 > 120 = 2 × 2 × 2 × 3 × 5 or 4 × 30 oe M1 For prime factorisation of 28 and 120 (may be at ends of a
@@ -281,7 +314,10 @@ Greg is organising a day out for his students. Each of his students has to choos
 Greg is organising a day out for his students. Each of his students has to choose to take part in at least one activity chosen from rock climbing (R) and canoeing (C ). The cost for rock climbing is \$42 The cost for canoeing is \$34 The total cost for all the activities chosen by the students is \$3702 Given that n(R ∩ C ʹ ) = 32 and that n(R ∪ C ) = 68 find the number of Greg’s students who chose to take part in both rock climbing and canoeing.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Calculating the cost for either R or C. May be seen as part of a
 > ( 68 − 32 ) × 34 or ( 32 + x ) × 42 oe calculation
@@ -304,7 +340,10 @@ Write as a single fraction in its simplest form x − 6 8x + 2 − 3 4 Show clea
 Write as a single fraction in its simplest form x − 6 8x + 2 − 3 4 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4( x − 6) − 3(8 x + 2) M1 Correct method to reduce to a single fraction. Condone
 > oe invisible brackets if multiplied out correctly with one sign
@@ -332,7 +371,10 @@ In the diagram, A, B, C and D are points on a circle. BED and AEC are straight l
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_13_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠BAE = ∠CDE
 > angles in the same segment OR Allow BAC and CDB Do not accept other notations such as
@@ -368,7 +410,10 @@ The diagram shows a square based right pyramid ABCDE. The point X is the centre 
 ![diagram — official paper figure (qp.pdf p.10)](assets/asset_14_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 2 2
 > [ AX =] 42 + 42 ⎡⎣= 32 or 5.656.... ⎤⎦ oe M1 Allow [ AX =] 8 +8
@@ -425,7 +470,10 @@ Without using a calculator and showing all your working, express 4 − 12 4 + 12
 Without using a calculator and showing all your working, express 4 − 12 4 + 12 in the form a − b where a and b are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 − 12 4 − 12 4 − 12 2− 3 2− 3 4 − 12 2 − 3
 > × oe M1 multiplying by or × or × oe
@@ -441,7 +489,10 @@ Without using a calculator and showing all your working, express 4 − 12 4 + 12
 Simplify fully (5a²b³)²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 25a 4b6 M1 Any 2 terms correct 25a 4 ... or ...a 4b6 or 25...b6
 > 25a 4b6 2 A1
@@ -453,7 +504,10 @@ Simplify fully (5a²b³)²
 Simplify fully (9 x 4 y 2 ) 2 3 x 2 y −4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 1
 > 3x y y 1
@@ -473,7 +527,10 @@ Simplify fully (9 x 4 y 2 ) 2 3 x 2 y −4
 Find the set of values of x for which −2x + 4 ≤ 3x − 6 < 2x + 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 5x or x < 8 oe M1 Condone 10 < 5x and x
 > 10 5x and x < 8 oe M1 Correct inequality signs must be used.
@@ -488,7 +545,10 @@ Find the set of values of x for which −2x + 4 ≤ 3x − 6 < 2x + 2
 On the number line below, represent the set of values of x for which −2x + 4 ≤ 3x − 6 < 2x + 2 x 0 1 2 3 4 5 6 7 8 9 10
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B1 ft their inequality if answer to (a) is in the form a x < b or
 > 1 a < x b (one closed dot one open dot – do not accept
@@ -511,7 +571,10 @@ In the diagram, AB represents a vertical cliff of height 25 m. The points C and 
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_18_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 25 M1 A correct method to find AD eg 25tan57 – 20
 > [ AD =] − 20 [ = 18.496...]
@@ -579,7 +642,10 @@ ABCD is a rectangle in which AB = x 3 cm and BC = x cm. EFG is an equilateral tr
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_19_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Correct method for finding the area of the triangle eg
 > 1 ⎛1 ⎞ ⎡ 3 2⎤ 1 2 1 y² y²
@@ -613,7 +679,10 @@ A solid right circular cone is made of brass. The mass of the cone is 5080 grams
 A solid right circular cone is made of brass. The mass of the cone is 5080 grams, to the nearest 10 grams. The radius of the base of the cone is 8.5 cm, to 2 significant figures. The density of the brass is 8.73 g / cm³, to 3 significant figures. Given that mass density = volume and taking the value of π as 3.142 calculate the upper bound of the height of the cone. Give your answer to one decimal place cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [mLB =]5075, [mUB =]5085 [dLB =]8.725, [dUB =]8.735
 > B1 For one correct LB or UB stated or used.
@@ -648,7 +717,10 @@ A and B are two mathematically similar containers. Container A has surface area 
 …………… mm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M2 The correct scale factor (17.576)
 > 3
@@ -703,7 +775,10 @@ In the diagram AB, BC, CD, DE, EF, FG and GH are seven sides of a regular n-side
 ![diagram — official paper figure (qp.pdf p.17)](assets/asset_22_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x + 7 x = 180 [⇒ x = 22.5] M1 Correct method to find the value of x or 7x Allow if 22.5 or
 > 157.5 seen
@@ -745,7 +820,10 @@ In a region of a country, two types of eagle, type A and type B, can be found. I
 In a region of a country, two types of eagle, type A and type B, can be found. In 2003 the ratio of the number of type A eagles to the number of type B eagles was 2 : 5 In 2015 the ratio of the number of type A eagles to the number of type B eagles was 4 : 3 From 2003 to 2015, the number of type A eagles had increased by 16 From 2003 to 2015, the number of type B eagles had decreased by 107 Calculate the number of type B eagles in this region in 2015
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 x + 16 and 5 x − 107 M1 or X + 16 and Y − 107 and 5 X = 2Y
 > X + 16 4
@@ -793,7 +871,10 @@ One solution of the equation 6x3 + 17x2 − 5x − 6 = 0 is − Find the other 2
 One solution of the equation 6x3 + 17x2 − 5x − 6 = 0 is − Find the other 2 solutions of the equation. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Method 1 Method 2
 > ⎛ 1⎞
@@ -828,7 +909,10 @@ A particle P is moving along a straight line. At time t seconds, t ≥ 0, the di
 A particle P is moving along a straight line. At time t seconds, t ≥ 0, the displacement, x metres, of P from a fixed point O on the line is given by x = k + 6t − 2kt2 where k is a constant. When t = 0, P is at the point A on the line. When P is at the point B on the line, P is instantaneously at rest. Given that AB = 0.9 m, calculate the value of k. Show your working clearly. k =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡ dx ⎤
 > ⎢⎣ dt = ⎥⎦ 6 − 4kt M1 Differentiating – at least one term correct
@@ -858,7 +942,10 @@ There are 30 students in a class. All the students in the class take a test. Her
 Find the median of the girls’ marks. The mean mark for the 12 girls is 54.5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Ordering the numbers. x to be greater than 69 ie it could also
 > 21,24, 32,35,42,49,56,67,69, x,83,98
@@ -874,7 +961,10 @@ Find the median of the girls’ marks. The mean mark for the 12 girls is 54.5
 Find the value of x. x = The mean mark for the boys is 56
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Forming an equation – need not be simplified
 > 576 + x
@@ -891,7 +981,10 @@ Find the value of x. x = The mean mark for the boys is 56
 Calculate the mean mark for the 30 students in the class.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (30 − 12) × 56 [ = 1008] M1
 > "1008"+ 12 × 54.5
@@ -916,7 +1009,10 @@ Calculate the mean mark for the 30 students in the class.
 Given that the inverse of matrix A is a 2 −3 find the value of a. a = ⎛ 9 −11⎞
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 ⎛ 3 −1 ⎞⎛ 2 −1 ⎞ 1 ⎛ 4 0 = M1 Allow for [det A =] ( 3 × −2 ) − ( 2 × −1) or –4
 > a ⎝ 2 −2 ⎠⎝ 2 −3 ⎠ a ⎝ 0 4 ⎠
@@ -931,7 +1027,10 @@ Given that the inverse of matrix A is a 2 −3 find the value of a. a = ⎛ 9 �
 Hence find the matrix B such that ABA−1 = 8 −11 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (
 > AB = ABA

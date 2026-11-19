@@ -1,6 +1,6 @@
 # 4MB1/02R — 2019-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-01:4MB1/02R` · qp sha256 `848256f9a89fa6d7…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-01:4MB1/02R` · qp sha256 `848256f9a89fa6d7…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (4 marks)
 
@@ -13,7 +13,10 @@ Z Diagram NOT accurately drawn h cm X Y Figure 1 In Figure 1, △XYZ has base XY
 Write down the lower bound for the length of XY. The area of △XYZ is 29 cm², to 2 significant figures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7.15 (cm) 1 B1
 
@@ -24,7 +27,10 @@ Write down the lower bound for the length of XY. The area of △XYZ is 29 cm², 
 Write down the upper bound for the area of △XYZ.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 29.5 (cm²) 1 B1
 
@@ -35,7 +41,10 @@ Write down the upper bound for the area of △XYZ.
 Calculate, to 3 decimal places, the upper bound of h.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > “29.5” ÷ (0.5 × “7.15”) 2 M1 “their (b)” ÷ (0.5 × “their(a)”)
 > Or their (b) = (0.5 × “their(a)”) × h
@@ -54,7 +63,10 @@ Complete the table of values for $y = x^2 - 3x + 1$
 | $y$ |  |  | $-1$ |  | $1$ | $5$ |  |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5, 1, −1, 11 2 B2 all correct or B1 for 2 or 3 correct
 
@@ -73,7 +85,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![grid — official paper figure (qp.pdf p.5)](assets/asset_2_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (–1,5)(0,1)(1, –1)(2, –1)(3,1)(4,5)(5,11) Correct 2 B1 Completely correct curve.
 > curve
@@ -89,7 +104,10 @@ Use your graph to find an estimate for the minimum value of y.
 ![graph — official paper figure (qp.pdf p.5) — shared with asset_2_b_grid](assets/asset_2_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −1.25 1 B1ft from their graph but not −1 as an
 > answer, theirs ±0.1
@@ -105,7 +123,10 @@ Use your graph to find estimates, to one decimal place, for the solutions of the
 ![graph — official paper figure (qp.pdf p.5) — shared with asset_2_b_grid](assets/asset_2_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.6, 0.4 1 B1 answers ±0.1
 
@@ -122,7 +143,10 @@ By drawing a suitable straight line on your grid, find estimates, to one decimal
 ![grid — official paper figure (qp.pdf p.5) — shared with asset_2_b_grid](assets/asset_2_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Line y = x – 1 3 M1 for indication that y = x – 1 is the
 > graph. Allow written if incorrectly drawn
@@ -142,7 +166,10 @@ Hugh and Pau are planning to sell ice creams at a charity event. They buy enough
 Calculate the number of chocolate flavour ice creams they make. Hugh and Pau buy all the ingredients for the 270 ice creams at a total cost of £64.80 They calculate the selling price of each ice cream so that if they sell all 270 ice creams, they would make a profit of £1.20 on each ice cream.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 270 ÷ (2 + 3 + 4) (=30) 3 M1
 > 30 × 4 M1
@@ -155,7 +182,10 @@ Calculate the number of chocolate flavour ice creams they make. Hugh and Pau buy
 Calculate the percentage profit that Hugh and Pau would make if they sell all 270 ice creams at their calculated selling price. At the charity event, Hugh and Pau sell of the 270 ice creams at their calculated selling price. 9 They then sell the remainder of the ice creams at half this selling price.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 270 × 1.2(0) (=324) or 64.8(0) ÷ 270 (=0.24) oe 3 M1
 > 324÷64.8(0) × 100 or 1.2(0) ÷ 0.24 × 100 oe M1
@@ -168,7 +198,10 @@ Calculate the percentage profit that Hugh and Pau would make if they sell all 27
 Calculate the total profit, in pounds, that they make by selling all 270 ice creams.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 1 3 M1
 > × 270( = 240) or × 270( = 30)
@@ -192,7 +225,10 @@ B 3a C Diagram NOT 6b accurately drawn M O 6a A Figure 2 → → → In Figure 2
 AB (ii) AC (iii) AM → → The point N is such that ON = μOM where μ > 1 and such that BCN is a straight line. →
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6b – 6a 1 B1 oe
 
@@ -205,7 +241,10 @@ Find and simplify an expression, in terms of a and b, for ON . Given that the ar
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ON = μ (5a + 2b ) or ON = 6b + na M1
 > ON = μ (5a + 2b ) and ON = 6b + na M1
@@ -219,7 +258,10 @@ Find and simplify an expression, in terms of a and b, for ON . Given that the ar
 find the area, in cm², of △NMC.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > for sides in ratio 1 : 2 oe M1
 > 2² × 12 M1
@@ -239,7 +281,10 @@ On the grid opposite, triangle B is the image of triangle A under a single trans
 Describe fully the single transformation. Triangle B is transformed to triangle C under the transformation with matrix M where ⎛ −1 0⎞ M= −3 −1 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Enlargement, 3 B1 Enlargement (not stretch)
 > scale factor 0.5, B1 scale factor 0.5
@@ -257,7 +302,10 @@ On the grid, draw and label triangle C. Triangle C is transformed to triangle D 
 ![figure — official paper figure (qp.pdf p.15)](assets/asset_5_5-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −1 0 ⎞ ⎛ −1 −1 −2 ⎞ ⎛ 1 1 2 ⎞ C correctly plotted 3 B2 for all points correctly calculated (may
 >  = be in any order)
@@ -276,7 +324,10 @@ On the grid, draw and label triangle D. Triangle D is the image of triangle B un
 ![figure — official paper figure (qp.pdf p.15)](assets/asset_5_5-c.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 3 −1 ⎞ ⎛ 1 1 2 ⎞ ⎛ 1 3 1⎞ D correctly 3 B2 for all points correctly calculated (ft (b))
 >  = plotted B1 for 2 correctly calculated coordinates
@@ -290,7 +341,10 @@ On the grid, draw and label triangle D. Triangle D is the image of triangle B un
 Describe fully this transformation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Reflection in 2 NB: If not a single transformation then
 > y=x B0B0
@@ -314,7 +368,10 @@ Show all this information on the Venn diagram, giving the number of elements in 
 ![diagram — official paper figure (qp.pdf p.20)](assets/asset_6_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 B3 fully correct
 > B2 for 6 or 7 correct entries
@@ -329,7 +386,10 @@ Show all this information on the Venn diagram, giving the number of elements in 
 Find the value of x.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 11− x + x – 4 + 18 – x + 3 + 4 + 2 + 3 + 5 = 35 M1 Sum of all their 8 values = 35
 > or “their 3” + “their 4”
@@ -342,7 +402,10 @@ Find the value of x.
 n(R ∪ F )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 19 2 B1ft
 
@@ -356,7 +419,10 @@ n(R ∩ [C ∪ F ]) Some of the 14 students in class 11T, who like rugby, play f
 ![diagram — official paper figure (qp.pdf p.20) — shared with 6(a)](assets/asset_6_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 B1 ft
 
@@ -369,7 +435,10 @@ Complete the probability tree diagram. A student who likes rugby in class 11T is
 ![diagram — official paper figure (qp.pdf p.20) — shared with 6(a)](assets/asset_6_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 3 1 2 5 3 1
 > , , B2 for all of , ,
@@ -383,7 +452,10 @@ Complete the probability tree diagram. A student who likes rugby in class 11T is
 Find the probability that this student plays rugby for a club team.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9 6 5 4 M1 Correct method using their prob from
 > × + × oe
@@ -404,7 +476,10 @@ B Diagram NOT accurately drawn A O F 59° D C 27° 12 cm E Figure 3 In Figure 3,
 Explain why ∠OCE = 90°
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > The angle between a radius and 1 B1 Oe
 > a tangent is 90°
@@ -416,7 +491,10 @@ Explain why ∠OCE = 90°
 Calculate the area, in cm² to 3 significant figures, of △OEC.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > OC 12 M1 for correct use of trig
 > e.g. tan 27° = or tan 63° =
@@ -434,7 +512,10 @@ Calculate the area, in cm² to 3 significant figures, of △OEC.
 Giving reasons, calculate the size, in degrees, of ∠ABC.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AOC = 126° or DOC and DOA both marked or M1 0.5 × 126
 > stated as 63°
@@ -451,7 +532,10 @@ Giving reasons, calculate the size, in degrees, of ∠ABC.
 Calculate the size, in degrees, of ∠ADC.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 180 – “63” or 0.5 × (360 – 2 × “63”) M1 180 – their (c)
 > 117° 2 A1
@@ -463,7 +547,10 @@ Calculate the size, in degrees, of ∠ADC.
 Calculate the size, in degrees, of ∠BAO.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > OCB BAC = 59 reflex AOC = M1 1 of the angles. May be on diagram
 > = 90 – 59 OAC = 360 – 2 × “63”
@@ -486,7 +573,10 @@ Solve the simultaneous equations 2x2 + y2 = 6 x − 2y = 3 Show clear algebraic 
 Solve the simultaneous equations 2x2 + y² = 6 x − 2y = 3 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > ⎛ x−3⎞
@@ -525,7 +615,10 @@ Figure 4 shows a histogram that gives information about the time, in minutes, ea
 ![diagram — official paper figure (qp.pdf p.30)](assets/asset_9_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg (3×5+2×15+3.6×10+0.6×20+1.7×10) M1 for use of area of bar, showing at least
 > or 2 products or for statement such as 44
@@ -565,7 +658,10 @@ Diagram NOT accurately drawn 2x cm y cm 2x cm Figure 5 Figure 5 shows a cuboid w
 show that x² + xy − 30 = 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8x² + 8xy = 240 M1
 > 8x² + 8xy = 240
@@ -579,7 +675,10 @@ show that x² + xy − 30 = 0
 Using calculus, calculate the exact value of x for which the volume of the cuboid is a maximum.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (volume = ) 4x²y M1 Correct volume
 > 30 − x 2 M1 Finding y in terms of x allow 1 sign
@@ -607,7 +706,10 @@ The three functions, f, g and h, are defined as f : x ↦ x² + 3x − 4 g : x �
 Write down the value of x that must be excluded from any domain of h.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 25 1 B1 oe
 
@@ -618,7 +720,10 @@ Write down the value of x that must be excluded from any domain of h.
 Find f(6)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 50 1 B1
 
@@ -629,7 +734,10 @@ Find f(6)
 Solve the equation h(x) = 7
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x M1 for h = 7 and for getting rid of
 > = 7 and 7(3x − 25) = x
@@ -645,7 +753,10 @@ Solve the equation h(x) = 7
 Find hg(4)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > g(4) = 11 2x + 3
 > M1 hg( x ) =
@@ -659,7 +770,10 @@ Find hg(4)
 Express the inverse function h−1 in the form h−1 : x ↦ …
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y (3 x − 25) = x or x (3 y − 25) = y M1 for y = or x = and first stage of
 > rearrangement.
@@ -676,7 +790,10 @@ Express the inverse function h−1 in the form h−1 : x ↦ …
 Solve the equation fg(x) = 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [fg(x) =] (2x + 3)² + 3(2x + 3) − 4 M1 fg(x)correct or x² + 3x – 4 = 0 oe
 > 4x² + 18x + 14 (= 0) oe M1 Allow for g(x) = 1 or g(x) = −4

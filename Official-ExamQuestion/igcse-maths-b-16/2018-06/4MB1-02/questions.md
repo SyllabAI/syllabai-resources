@@ -1,6 +1,6 @@
 # 4MB1/02 — 2018-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2018-06:4MB1/02` · qp sha256 `c56feff316165c24…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2018-06:4MB1/02` · qp sha256 `c56feff316165c24…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -17,7 +17,10 @@ find the total number of seats in the theatre. The following table gives informa
 ![figure — official paper figure (qp.pdf p.0)](assets/asset_1_1-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Full method to find total M1
 > 600
@@ -31,7 +34,10 @@ find the total number of seats in the theatre. The following table gives informa
 Calculate the total amount of money, in \$, paid for all the tickets sold for this concert. For a concert held in 2018, the total amount of money paid for all the tickets sold was \$175 000 For this concert in 2018, the costs of each ticket for a seat in the Stalls, in the Dress Circle and in the Balcony were the same as the costs in 2017 Also for this concert, the number of tickets sold for seats in the Stalls was the same as in 2017 and the number of tickets sold for seats in the Dress Circle was the same as in 2017
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Stalls: 1800 Dress Circle: 1350 B1
 > ( ''1800''× 65) + ( 0.9 × ( ''1350''× 40 ) ) + ( 0.25 × ( 600 × 25) ) M1
@@ -44,7 +50,10 @@ Calculate the total amount of money, in \$, paid for all the tickets sold for th
 Calculate the number of tickets sold for seats in the Balcony for the concert in 2018
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 175000 − ''169350 '' M1
 > (= 226) or
@@ -70,7 +79,10 @@ Figure 1 Figure 1 shows a rectangular based right pyramid, ABCDE. The point O is
 ![diagram — official paper figure (qp.pdf p.5)](assets/asset_2_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AC=
 > 52 + 122 or AC = 13 or Correct method to find M1
@@ -100,7 +112,10 @@ A=⎜ B=⎜ ⎝ 4 −1⎟⎠ ⎝ 4 10⎟⎠ ⎛ 1 0⎞ Given that A2 – B = λI
 A=⎜ B= 4 −1 4 10 1 0⎞ Given that A2 – B = λI where λ is an integer and I = 0 1 find the value of a and the value of λ.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > answer of 177.(4823...)
 > Or p = 30, q = 35 A1
@@ -129,7 +144,10 @@ The Venn diagram shows information about the elements in a universal set, E, and
 X ∩ Y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > {h, l} B1
 
@@ -140,7 +158,10 @@ X ∩ Y
 (X ∪ Y ) ∩ Z′ Find
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > {a, b, c, f, g, h} B1
 
@@ -151,7 +172,10 @@ X ∩ Y
 n([X ∪ Y ]′)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 B1
 
@@ -162,7 +186,10 @@ n([X ∪ Y ]′)
 n([X ∩ Z ] ∪ Y′) Here are five symbols used in connection with sets. ∈ ∅ ⊂ ∉ ∩
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 B1
 
@@ -173,7 +200,10 @@ n([X ∩ Z ] ∪ Y′) Here are five symbols used in connection with sets. ∈ �
 Use one of these symbols to complete the following statement correctly {d, e} Z A letter is chosen at random from E
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⊂ B1
 
@@ -184,7 +214,10 @@ Use one of these symbols to complete the following statement correctly {d, e} Z 
 Find the probability that this letter is in set Y given that it is in set X.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 Decimals or % to 2dp B1 1
 > 7 truncated or rounded
@@ -204,7 +237,10 @@ f and g are two functions such that f : x 6 3 + 5x where x < 0 5 − 4x g:x 6 3x
 Find the value of a for which f(a) = 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 + 5a =
 > 0 M1
@@ -217,7 +253,10 @@ Find the value of a for which f(a) = 0
 Write down the range of f
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Accept any equivalent B1
 > f(x) < 3
@@ -230,7 +269,10 @@ Write down the range of f
 State the value of x that must be excluded from any domain of g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B1
 > x=
@@ -242,7 +284,10 @@ State the value of x that must be excluded from any domain of g
 Find the value of x for which f(x) = g(x) Show your working clearly. Give your answer to 3 significant figures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 3 + 5 x )( 3x − 2 ) =5 − 4 x Removing denominator M1oe
 > in a correct equation
@@ -262,7 +307,10 @@ Find the value of x for which f(x) = g(x) Show your working clearly. Give your a
 Express the inverse function g–1 in the form g–1 : x 6 … ⎡ 2 −b ± b 2 − 4ac ⎤ ⎢Solutions of ax + bx + c = 0 are x = ⎥ ⎣⎢ 2a ⎦⎥
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Write in x or y in terms of M1
 > y= x= y or x and multiply
@@ -294,7 +342,10 @@ The six numbers x y y 12 (x + y) 12 are in ascending order of size. The mode of 
 Find the value of x and the value of y.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B1indep
 > x+ y =
@@ -320,7 +371,10 @@ Find the value of x and the value of y.
 Hence find the median of the six numbers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "9"+ 12 Correct calculation with M1ft
 > Median =
@@ -343,7 +397,10 @@ On the grid, draw and label triangle A. Triangle A is transformed to triangle B 
 ![grid — official paper figure (qp.pdf p.19)](assets/asset_7_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Triangle A drawn Penalise labelling B1
 > ONCE only
@@ -359,7 +416,10 @@ On the grid, draw and label triangle B. ⎛ 1⎞ Triangle B is transformed to tr
 ![grid — official paper figure (qp.pdf p.19) — shared with asset_7_a_grid](assets/asset_7_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x = −2 drawn Implied by correct B1
 > triangle or two correct
@@ -378,7 +438,10 @@ On the grid, draw and label triangle C. Triangle C is transformed to triangle D 
 ![grid — official paper figure (qp.pdf p.19) — shared with asset_7_a_grid](assets/asset_7_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( −4, −2 ) , ( −4,0 ) , ( −3,0 ) Triangle C drawn ft from their B B2 (-1 ee)
 
@@ -391,7 +454,10 @@ On the grid, draw and label triangle D.
 ![grid — official paper figure (qp.pdf p.19) — shared with asset_7_a_grid](assets/asset_7_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > NB: coordinates may be M1ft
 > ⎛ −2 0 ⎞ ⎛ −4 −4 −3 '' '' in any order
@@ -407,7 +473,10 @@ On the grid, draw and label triangle D.
 Find the inverse matrix, M–1, of the matrix M
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B1 for one correct row B2
 > ⎛ −0.5 0 ⎞ 1 ⎛ −2 0 
@@ -428,7 +497,10 @@ Describe fully the single transformation represented by the matrix M⁻¹.
 ![grid — official paper figure (qp.pdf p.19) — shared with asset_7_a_grid](assets/asset_7_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > enlargement
 > scale factor −0.5 oe B1
@@ -451,7 +523,10 @@ The equation of a curve is y = x ( x − 1) − x³ + 11x + 2 3 3 The point A on
 Show that p is a root of the equation 2p3 – 5p2 – p + 6 = 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Expanding(at least1 M1
 > 1 4 1 2 5 3
@@ -476,7 +551,10 @@ Show that p is a root of the equation 2p3 – 5p2 – p + 6 = 0
 Show that (2p – 3) is a factor of 2p3 – 5p2 – p + 6
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Substitute 1.5 into cubic M1
 > 2 (1.5 ) − 5 (1.5 ) − (1.5 ) + 6
@@ -494,7 +572,10 @@ Show that (2p – 3) is a factor of 2p3 – 5p2 – p + 6
 Hence factorise completely 2p3 – 5p2 – p + 6 Given that p >
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > p²....... Showing division with M1
 > at least p² in quotient
@@ -513,7 +594,10 @@ Hence factorise completely 2p3 – 5p2 – p + 6 Given that p >
 find the value of q.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 5 1 substitution of 2 into y to M1
 > =
@@ -540,7 +624,10 @@ E ȝa D Diagram NOT accurately drawn λb F C B b O A a Figure 2 → → → → 
 AB (ii) CF
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > b−a Must be lower case a, b B1
 
@@ -551,7 +638,10 @@ AB (ii) CF
 CD (ii) AE → → Given that AE = 4CD
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > → → M1ft
 > CD = '− 2a '+ λb + µa or AE= 3' ( b − a ) '+ λb
@@ -568,7 +658,10 @@ find the value of μ and the value of λ. Given also that ]a] = 4 cm, ]b] = 1 cm
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Forming equation for a M1ft
 > −3
@@ -585,7 +678,10 @@ find the value of μ and the value of λ. Given also that ]a] = 4 cm, ]b] = 1 cm
 calculate the size, in degrees to 3 significant figures, of ∠CFE. ⎡ 1 ⎤ ⎢⎣ Area of trapezium = 2 (a + b)h ⎥⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1
 > ( 4µ + −2a ) h =5 oe eg ½(5 + 8)h = 5 Using their
@@ -618,7 +714,10 @@ Complete the table of values for $y$, giving your values of $y$ to 2 decimal pla
 | $y$ |  | $4$ | $-2$ |  | $-2$ |  | $7.33$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6.64, −3.33, 1.6 Penalise rounding once B1,B1,B1
 
@@ -637,7 +736,10 @@ On the grid, plot the points from your completed table and join them to form a s
 ![grid — official paper figure (qp.pdf p.31)](assets/asset_10_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Curve -1 mark for straight line segments A correct curve B3 ft
 > Each point missed (−1 eeoo)
@@ -661,7 +763,10 @@ By drawing a suitable straight line on the grid, find an estimate, to 1 decimal 
 ![grid — official paper figure (qp.pdf p.31) — shared with asset_10_b_grid](assets/asset_10_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1
 > x² − 5x + = ax + b or x 2 + 8 < 21 x + 3 oe
@@ -697,7 +802,10 @@ Complete the probability tree diagram. First coin Second coin Third coin 5 cent 
 ![diagram — official paper figure (qp.pdf p.34)](assets/asset_11_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 9 Ignore extra branches B1
 > ,
@@ -716,7 +824,10 @@ Complete the probability tree diagram. First coin Second coin Third coin 5 cent 
 Calculate the probability that exactly two coins are taken from the bag. A is the event that the total value of the coins taken from the bag is 15 cents. B is the event that the total value of the coins taken from the bag is 20 cents.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 9 3 3 3 4 3 6 5 ft their tree diagram M1
 > × ' ' or × ' ' or × ' ' or ×1 or ×
@@ -735,7 +846,10 @@ Calculate the probability that exactly two coins are taken from the bag. A is th
 Determine which of the events, A or B, is the more likely. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Complete method to M1ft
 > ⎛2 9 ⎞ ⎛2 5 4 ⎞ ⎛3 3 ⎞

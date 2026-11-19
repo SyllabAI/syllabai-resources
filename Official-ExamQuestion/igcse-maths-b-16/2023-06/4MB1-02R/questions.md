@@ -1,6 +1,6 @@
 # 4MB1/02R — 2023-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-06:4MB1/02R` · qp sha256 `4af9561ce7c0feaa…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-06:4MB1/02R` · qp sha256 `4af9561ce7c0feaa…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (8 marks)
 
@@ -11,7 +11,10 @@ On Monday, Tisam buys 600 watermelons in India to sell in the UK. On Tuesday, Ti
 Work out how much money Tisam receives from the sale of the watermelon slices on Tuesday. On Wednesday, Tisam sells 60% of the remaining watermelons. She sells them for £1.40 each.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 200 × 8 × 0.60 2 M1 correct method.
 > [£] 960 A1 cao (cas)
@@ -23,7 +26,10 @@ Work out how much money Tisam receives from the sale of the watermelon slices on
 Work out how much money Tisam receives from the sale of the watermelons on Wednesday. Tisam gives away for free the watermelons she has left. Tisam bought the 600 watermelons at a cost of 90 rupees each. The cost to send the watermelons to the UK was £700 Using an exchange rate of 1 rupee = £0.0097
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (600 – 200) × 0.6 [= 240] 2 M1 correct method to find 60% of remaining melons.
 > [“240” × 1.40] [£] 336 A1 cao (cas)
@@ -35,7 +41,10 @@ Work out how much money Tisam receives from the sale of the watermelons on Wedne
 calculate the percentage profit, to one decimal place, that Tisam makes from the sale of the watermelons.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg 90 × 0.0097 eg “960” ÷ 0.0097[=98969(.0..)] 4 M1 Conversion of any value in Rupees to £ or any value
 > [= 0.873 or 87.3p] in £ to Rupees.
@@ -79,7 +88,10 @@ E is the universal set and A, B and C are three sets. E = { p, q, r, s, t, u } A
 List the elements of the set A ∩ Bʹ Given that n(C ) = 3 n(A ∩ C ) = 2 n(B ∩ C ) = 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > p, t 1 B1 cao (cas) (elements can be stated in either order)
 > Note: do not accept p, t seen in the correct region on
@@ -92,7 +104,10 @@ List the elements of the set A ∩ Bʹ Given that n(C ) = 3 n(A ∩ C ) = 2 n(B 
 list all the possible sets C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > {p, q, t} 3 B3 (cas)for all 4 correct sets listed with no incorrect
 > {p, s, t} sets listed.
@@ -119,7 +134,10 @@ list all the possible sets C
 Solve 4x – 3 ≤ 11 y+8
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4x ≤ 11 + 3 2 M1 for adding 3 to both sides or dividing throughout by 4 (in an inequality or equation) as a first step
 > or
@@ -136,7 +154,10 @@ Solve 4x – 3 ≤ 11 y+8
 Solve ≥3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y 2 M1 for a correct start by either
 > y + 8 ≥ 3 × 2 or ≥3–4
@@ -156,7 +177,10 @@ On the grid opposite, by drawing suitable straight lines and using shading, show
 ![figure — official paper figure (qp.pdf p.8)](assets/asset_3_3-c.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 4 B1ft Vertical line through 3.5 on x axis ft answer to (a)
 > B1ft Horizontal line through –2 on y axis ft answer to (b)
@@ -180,7 +204,10 @@ x = 4.2 × 105 and y = 6 × 10–100
 Write x as an ordinary number.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 420 000 1 B1cao
 > 82 − 2.52 + 3.52 − 2.52 ⎢ = 231 + 6 = 7.60 + 2.45⎥
@@ -192,7 +219,10 @@ Write x as an ordinary number.
 Calculate xy Give your answer in standard form. x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 252 ×10 –96 or 25.2 ×10 –95 or 2.52 ×10n or 2 M1 n is any integer or 1 ≤ k < 10
 > k ×10 –94 126
@@ -207,7 +237,10 @@ Calculate xy Give your answer in standard form. x
 Calculate y Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –2 O 2 4 x
 > –
@@ -224,7 +257,10 @@ Calculate y Give your answer in standard form.
 Using the values of x and y above, write the following in order of size x y x y Start with the smallest value.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 Fully correct (cas)
 > y, y , x, x
@@ -251,7 +287,10 @@ B Diagram NOT accurately drawn 8m 3.5 m 2.5 m A D C Figure 1 Figure 1 shows a fr
 Calculate, giving your answer to the nearest metre, the length of AC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -261,7 +300,10 @@ Calculate, giving your answer to the nearest metre, the length of AC
 Calculate, giving your answer to one decimal place, the size, in degrees, of ∠BAD A fourth beam DE is added to the framework. The point E lies on AB and is such that DE is perpendicular to AB
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.5 sin A sin 90 2.5sin 90
 > sin ∠BAD = or = oe eg sin A =
@@ -283,7 +325,10 @@ Calculate, giving your answer to one decimal place, the size, in degrees, of ∠
 Calculate the length, in metres to 3 significant figures, of DE
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > DE 2 M1 Forming an equation in DE.
 > eg sin"18.2" = [(DE=) “7.6” sin “18.2”]
@@ -323,7 +368,10 @@ Triangles A and B are shown on the grid opposite.
 Describe fully the single transformation that maps triangle A onto triangle B Triangle A is transformed to triangle C under the translation
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Reflection 2 B1 for reflection (Allow reflaction, refraction, reflation)
 > B0 if multiple transformations listed. Multiple transformations are when more than one of
@@ -340,7 +388,10 @@ On the grid, draw and label triangle C Triangle A is transformed to triangle D u
 ![grid — official paper figure (qp.pdf p.17)](assets/asset_6_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 2 B2 Fully correct triangle
 > triangle C B1 For 2 of 3 points correct and joined to make a triangle or for 3 correct points stated (could be
@@ -357,7 +408,10 @@ On the grid, draw and label triangle D Triangle B is transformed to triangle E b
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_6_b_grid](assets/asset_6_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 0 1 ⎞⎛ −2 −2 −6 ⎞ 3 M1 For intention to multiply the correct way, can be implied by writing in the correct order or
 >  oe one correct point stated or (1 point correctly plotted)
@@ -379,7 +433,10 @@ On the grid, draw and label triangle E
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_6_b_grid](assets/asset_6_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 Triangle B rotated by 180° about any centre
 > or for 2 of 3 points correct and joined to make a triangle or for 3 correct points stated (could be
@@ -399,7 +456,10 @@ Find the matrix which represents the transformation that maps triangle A onto tr
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_6_b_grid](assets/asset_6_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −1 0 ⎞ 2 B2 (cas) Correct matrix given
 >  B1 for stating transformation as reflection in y axis/x = 0
@@ -417,7 +477,10 @@ y Diagram NOT accurately drawn B C E D A O x Figure 2 → 8.5 → 15 Figure 2 sh
 Find as a column vector BC The point E has coordinates (6, 4) Given that AE : AC = 3 : 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 6.5 ⎞ 1 B1 cao
 >  isw if find the magnitude
@@ -430,7 +493,10 @@ Find as a column vector BC The point E has coordinates (6, 4) Given that AE : AC
 find the coordinates of the point A Given that ABCD is a kite …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 ⎡ 9 ⎤ 3 M1 correct use of ratio on AC to find either AE or EC
 > ( AE = ) 53 × 5 = 3 oe
@@ -466,7 +532,10 @@ find the coordinates of the point A Given that ABCD is a kite …………… , 
 find the coordinates of the point D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −3 ⎞ ⎛ 8.5 ⎞ ⎡ ⎛ 5.5 ⎞ ⎤ ⎛ −8.5 ⎞ ⎛ 3 ⎞ ⎛ 6 ⎞ ⎡ ⎛ 0.5 ⎞ ⎤ 3 M1 for a correct start to find OB or BE
 > ( )
@@ -548,7 +617,10 @@ The function f is such that where x ≠ 0 f:x ↦ 1 – x
 State a value that cannot be in the range of the function f
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 B1 cao allow f ≠ 1, y ≠ 1 or suitable interval notation
 > Condone f = 1, f:x=1, y = 1
@@ -563,7 +635,10 @@ State a value that cannot be in the range of the function f
 Solve 16 f(x) = x + 8
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 1⎞ 4 M1 Set 16 f(x) = x + 8 to give a correct equation in one unknown.
 > 16 ⎜1 – ⎟ = x + 8 Only condone missing brackets if they’re recovered
@@ -583,7 +658,10 @@ Solve 16 f(x) = x + 8
 Show that ff(x) = f –1(x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 or
 > x –1
@@ -632,7 +710,10 @@ Show that ff(x) = f –1(x)
 State a value that cannot be in the domain of the function f –1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 B1 ft follow through their answer to part (a) or their inverse in (c) provided
 > this is a rational function with a linear denominator.
@@ -644,7 +725,10 @@ State a value that cannot be in the domain of the function f –1
 Evaluate fff(2)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 1 B1 cao
 
@@ -662,7 +746,10 @@ The curve C has equation for 0 < x ≤ 5 y = x² + – 25 x
 Find, to one decimal place, the coordinates of the stationary point of C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡⎣ y = x 2 ⎤⎦ + 24 x −1 [ −25] 5
 > M1 expressing as 24x −1 , may be implied by correct derivative of this term( –24x –2 )
@@ -686,7 +773,10 @@ Complete the table of values for $y = x^2 + \frac{24}{x} - 25$ Give your values 
 | $y$ | $35.2$ |  |  | $0$ |  | $-8$ | $-3$ | $4.8$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x 0.4 0.6 0.8 1 2 3 4 5 2 B2 –1eeoo
 > penalise not rounded to 1dp only once.
@@ -707,7 +797,10 @@ On the grid opposite, plot the stationary point and plot the points from your co
 ![grid — official paper figure (qp.pdf p.27)](assets/asset_9_c_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Stationary point from part (a) plotted 4 B1 ft follow through answer to part (a) (ft is dep on at least 3 method marks awarded in
 > part (a) and not being one of the points from the table)
@@ -727,7 +820,10 @@ By drawing a suitable straight line on the grid, find estimates, to one decimal 
 ![grid — official paper figure (qp.pdf p.27) — shared with asset_9_c_grid](assets/asset_9_c_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 24 4 M1 divide through by x
 > x² + 8x – 49 + = 0 or
@@ -764,7 +860,10 @@ Hugo is learning a new game. Each time he plays the game the possible outcomes a
 Show that the probability that Hugo loses the first game is The second time Hugo plays the game the probability that he wins is he draws is he loses is
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 1 1 2 1 B1 Correct answer with correct method to find P(lose). Do not allow 1 + 1 + 2 = 1
 > 1− − 1− − =
@@ -794,7 +893,10 @@ Use the information to complete the tree diagram opposite. Hugo plays the game t
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_10_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B1 1 , 1 and 2 all placed correctly
 > 4 12
@@ -809,7 +911,10 @@ Use the information to complete the tree diagram opposite. Hugo plays the game t
 Find the probability that he draws both of his games. Hugo scores points each time he plays. He scores 3 points if he wins, 2 points if he draws and 1 point if he loses. After 2 games Hugo has 3 points.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "
 > 1
@@ -831,7 +936,10 @@ Find the probability that Hugo lost the first game. First game Second game win w
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_10_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 3 ⎡ 1⎤ 2 1 ⎡ 1⎤ 5 M1 ft their tree diagram
 > " "× " " ⎢ = ⎥ or " "× " " ⎢ = ⎥ Calculate probability of draw then lose or lose then draw (can be embedded within
@@ -895,7 +1003,10 @@ C Diagram NOT accurately drawn x cm³ 5 cm 15° A B 4 3 cm Figure 3 Figure 3 sho
 show that x is a solution of the equation x² – 6 2 2 6 x + 3 = 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 5 2 = $x^2$ + 4 3 2 – 2 x × 4 3 × cos15 oe or 3 M1 correct substitution into cosine rule accept values correct to 3 sf.
 > ( $6.71^2$ = $x^2$ + $6.93^2$ − 2 × 6.93 × 0.966 )
@@ -930,7 +1041,10 @@ show that x is a solution of the equation x² – 6 2 2 6 x + 3 = 0
 Write the equation given in part (a) in the form (x – k)² = 21 + 12 3 where k is a constant that should be stated as a simplified surd.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [( x − k )² =] x 2 − 2kx... 2 M1 for expansion of ( x – k ) 2 to find the first two terms or comparing of coefficients of x
 > or
@@ -955,7 +1069,10 @@ Write the equation given in part (a) in the form (x – k)² = 21 + 12 3 where k
 Show that 3 2 3 = 21 + 12 3 Given that ∠ABC is obtuse
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9 + 6 3 + 6 3 +12 2 M1 expand binomial to give 12 (which can be written as 4 × 3 ) with two other terms
 > correct if 4 terms given and one other term correct if 3 terms given
@@ -968,7 +1085,10 @@ Show that 3 2 3 = 21 + 12 3 Given that ∠ABC is obtuse
 use parts (b) and (c) to find the exact value of x Give your answer in the form a + b 2 + c 3 + d where a, b, c and d are integers. Cosine rule: $a^2$ = $b^2$ + $c^2$ − 2bc cos A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( x – "(3 2 + 6 )” ) = (3 + 2 3 ) oe
 > ( ) (ft their result from part(b)) to find x

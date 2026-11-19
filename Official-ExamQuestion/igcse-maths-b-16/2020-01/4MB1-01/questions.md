@@ -1,6 +1,6 @@
 # 4MB1/01 — 2020-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-01:4MB1/01` · qp sha256 `ebf3700630ae6021…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-01:4MB1/01` · qp sha256 `ebf3700630ae6021…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (1 marks)
 
@@ -11,7 +11,10 @@ Write 0.000 315 in standard form.
 Write 0.000 315 in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.15 × 10 −4 1 B1
 > Total 1 marks
@@ -30,7 +33,10 @@ The bearing of village A from village B is 124° Find the bearing of village B f
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 124 + 180 oe 2 M1 270 + 34 commonly seen.
 > 304 A1
@@ -53,7 +59,10 @@ p° H E B G 135° A D ABC and DEF are parallel straight lines and GBEH is a stra
 ![diagram — official paper figure (qp.pdf p.2)](assets/asset_3_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 180 – 135 or ∠BED = 45 or 2 M1 Allow values marked on the
 > ∠ BEF = 135 or ∠ DEH = 135 or diagram
@@ -75,7 +84,10 @@ Without using a calculator and showing all your working, work out 7 3 1 ×2 8 5 
 Without using a calculator and showing all your working, work out 7 3 1 ×2 8 5 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 13 2 M1 Or equivalent method for
 > × or
@@ -96,7 +108,10 @@ E = {even numbers between 1 and 29} A = {prime numbers} B = {factors of 24} List
 B¢
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10, 14, 16, 18, 20, 22, 26, 28 2 B1 Ignore brackets
 
@@ -107,7 +122,10 @@ B¢
 A ∩ B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B1 Ignore brackets
 
@@ -123,7 +141,10 @@ Here are the twelve most recent batting scores of a cricketer. 23 45 3 56 23 18 
 Here are the twelve most recent batting scores of a cricketer. 23 45 3 56 23 18 78 56 6 87 11 26 Find the median of these twelve scores.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Rearranging scores in ascending/ 2 M1
 > descending order (at least seven in
@@ -145,7 +166,10 @@ The nth term of a sequence is given by 2 − 5n Write down the 3rd, 4th and 5th 
 The nth term of a sequence is given by 2 − 5n Write down the 3rd, 4th and 5th terms of the sequence …………… , …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for 2 correct terms or k , k – 5 , k –
 > 10 (where k is an integer)
@@ -168,7 +192,10 @@ Express 42 minutes as a percentage of 5 hours
 …………… %
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 .
 > 0.14 oe M1 or
@@ -189,7 +216,10 @@ Here is a number line. −8 −7 −6 −5 −4 −3 −2 −1 0 1 2 3 4 5 6 7 8
 Show on the number line the inequality −3 ≤ x < 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct circle around one of x = −3 2 M1
 > or x = 4 and corresponding line
@@ -206,7 +236,10 @@ Show on the number line the inequality −3 ≤ x < 4
 Write down the integer values of x for which −3 ≤ x < 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −3, −2, −1,0,1, 2,3 B1
 
@@ -226,7 +259,10 @@ Calculate
 **(a)** A + B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A + B = \$\begin{pmatrix} 7 & -3 \\ 8 & -1 \end{pmatrix}\$
 > 
@@ -239,7 +275,10 @@ Calculate
 **(b)** 2A − 4B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2A = \$\begin{pmatrix} 4 & -6 \\ 8 & 2 \end{pmatrix}\$   4B = \$\begin{pmatrix} 20 & 0 \\ 16 & -8 \end{pmatrix}\$
 > 
@@ -257,7 +296,10 @@ Express as a single fraction in its simplest form 5 2 − 3 − 2 x 2 + 5x
 Express as a single fraction in its simplest form 5 2 − 3 − 2 x 2 + 5x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 ( 2 + 5x ) − 2 (3 − 2 x ) 3 M1 for correct single fraction
 > (oe)
@@ -284,7 +326,10 @@ Given that, for all values of x, 4x3 − 8x2 − 12x + 11 = (2x + k)Q(x) + 11 wh
 Given that, for all values of x, 4x3 − 8x2 − 12x + 11 = (2x + k)Q(x) + 11 where Q(x) is a quadratic expression in x, find the positive value of k. k =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4x3 8x2 12x 2x k Q(x) 3 B1 Eliminate 11 from both sides allow
 > Qx rather than Q(x)
@@ -320,7 +365,10 @@ Simplify ( 3x 2 y 3 ) 9 xy 2
 Simplify ( 3x 2 y 3 ) 9 xy 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 27 x 6 y 9 3 M1 Expansion of numerator – at least
 > two components correct
@@ -342,7 +390,10 @@ Solve the simultaneous equations 3x + 2y = 8 −4x + 9y = 22 Show clear algebrai
 Solve the simultaneous equations 3x + 2y = 8 −4x + 9y = 22 Show clear algebraic working. x = y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12x + 8y = 32 or 27x + 18y = 72 4 M1 Fully correct method to obtain equation in a
 > –12x +27y = 66 −8x + 18y = 44 single variable.
@@ -382,7 +433,10 @@ y accurately drawn y=5+x y = 6 − 2x R x O The diagram shows the shaded region 
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_15_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y ≥ 6 − 2x 4 B1 Allow strict inequalities
 > y ≤ 5+ x B1 Allow strict inequalities
@@ -407,7 +461,10 @@ A model of a ship is made to a scale of 3 : 400 The surface area of the model is
 …………… m²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 400 : 3 or or 4 M1 state or use scale factor squared
 > ⎛ 400 ⎞ M1 dep correct method to find surface area M2 for
@@ -434,7 +491,10 @@ The diagram shows △ABD and △BCD such that AB = 6.5 cm, AD = 2.5 cm, BC = 4.2
 ![diagram — official paper figure (qp.pdf p.11)](assets/asset_17_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ($BD^2$=)$6.5^2$-$2.5^2$ (=36) 4 M3 Completely correct method to find area ABCD or
 > Area of ABD = 2.5 BD (=7.5) M2 Completely correct method to find the area of ABD or
@@ -458,7 +518,10 @@ p=⎜ q = ⎜⎝ 5 ⎟⎠ ⎝ 2 x − 1⎟⎠ The vectors p and q are such that 
 p= q = 5 2 x − 1 The vectors p and q are such that ½ p½ = ½ q½ Given that x < 0 find the value of x. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > |p|² = x² + (2x−1)² and |q|² = (−9)² + 5² M1 Attempt at both moduli or both moduli squared (or equivalent)
 > |p|=|q|⇒5x² − 4x − 105 (=0) M1 dep. Forming three term quadratic in x allow a maximum of 1 arithmetic or sign error
@@ -482,7 +545,10 @@ BOC is a sector of a circle, centre O, with ∠BOC = 30° The sector AOD of the 
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_19_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 30 30 4 M1 Allow OA = r or r or OB = r or 2r
 > ( 2π )( OB ) or ( 2π )( OA ) (oe)
@@ -522,7 +588,10 @@ The temperature (T °C ) at midday in a city was recorded each day for 50 days. 
 Write down the modal class.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 14 < T ≤ 17 5 B1 Condone any indication of interval 14
 > to 17 (eg 14<T<17 or 14 to 17)
@@ -534,7 +603,10 @@ Write down the modal class.
 Calculate an estimate, to the nearest °C, of the mean temperature at midday in this city during these 50 days °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Use of at least 3 correct midpoints M1
 > ⅀fT = 6.5×3 + 9.5×12 + 12.5×12 + 15.5×16 + M1 indep values of T in the interval,
@@ -558,7 +630,10 @@ The functions f and g are defined for all values of x by f (x) = 3x − 5 g(x) =
 Write down the range of g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > g(x) ≥ 1 5 B1 Allow y or g but not x. Allow set
 > notation but must indicate ≥ 1
@@ -570,7 +645,10 @@ Write down the range of g
 Solve the equation f (x) = gf (2) x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > gf (2) = g(1) or 2 3 2 5 1 or M1 Correct order. An answer of 3 with
 > 2 3x 5 1 no incorrect working implies this mark
@@ -593,7 +671,10 @@ x= c a = 8.45 correct to 2 decimal places. b = 1.93 correct to 2 decimal places.
 x= c a = 8.45 correct to 2 decimal places. b = 1.93 correct to 2 decimal places. c = 3.415 correct to 3 decimal places. The upper bound of x and the lower bound of x are the same correct to n decimal places. Calculate the value of x correct to n decimal places, for the largest integer n. You must show all your working and give a reason for your final answer. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > UB: a = 8.455, b = 1.935, c = 3.4155 5 M1 Any two correct UB seen
 > LB: a = 8.445, b = 1.925, c = 3.4145 M1 Any two correct LB seen
@@ -617,7 +698,10 @@ x= c a = 8.45 correct to 2 decimal places. b = 1.93 correct to 2 decimal places.
 Factorise completely 10a − 25ab
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a (10 − 25b) or 5( 2a − 5ab) 6 M1
 > 5a ( 2 − 5b ) A1
@@ -630,7 +714,10 @@ Factorise completely 10a − 25ab
 Factorise x² − 3x − 10
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( x − 5)( x + 2) M1 Factorised expression that expands to
 > give 2 of 3 terms correct
@@ -644,7 +731,10 @@ Factorise x² − 3x − 10
 Factorise completely 50x2 − 72y2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 ( 25 x 2 − 36 y 2 ) or (10x – 12y)(5x + 6y) or M1
 > (10x + 12y)(5x – 6y)
@@ -664,7 +754,10 @@ The equation of a curve C is y = ( 2 x − 3) ( kx + 5) , where k is a constant.
 The equation of a curve C is y = ( 2 x − 3) ( kx + 5) , where k is a constant. x The point A on C is a stationary point. Given that the x coordinate of A is find the value of k. k =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > kx2 x kx 6 M1 Expanding numerator achieving a
 > y minimum of 3 correct terms in numerator
@@ -696,7 +789,10 @@ Diagram NOT accurately drawn A B 116° O C 40° D In the diagram, A, B, C and D 
 Calculate, giving your reasons, the size in degrees of ∠OAD. ° ∠ OAD =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (∠ADC=)180-116(=64) 7 M1
 > (∠OAD=)“64”–40 M1 dep ft their ADC < 90
@@ -714,7 +810,10 @@ Calculate, giving your reasons, the size in degrees of ∠OAD. ° ∠ OAD =
 Calculate, giving your reasons, the size in degrees of ∠ACD. ° ∠ACD =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠AOD = 180 − 2 ( '24') (=132) M1
 > 66 A1 ft follow through their answer to
@@ -737,7 +836,10 @@ Calculate, giving your reasons, the size in degrees of ∠ACD. ° ∠ACD =
 26 30 people travelled from London to Manchester for a conference. Of these people 15 travelled by train 9 travelled by plane some travelled by both train and plane 12 did not travel by either train or plane Three people are chosen at random from those who travelled by plane. Find the probability that exactly two of these people also travelled by train.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 – x , x, 9 – x, 12 seen on Venn diagram 6 M1 Venn diagram or setting up an
 > equation in one variable.
@@ -778,7 +880,10 @@ Calculate, giving your reasons, the size in degrees of ∠ACD. ° ∠ACD =
 ![diagram — official paper figure (qp.pdf p.22)](assets/asset_27_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A B = A O + O B = − 3a + 5 b 5 B1 may be embedded within working
 > uuur 3 M1

@@ -1,6 +1,6 @@
 # 4PH1/2P — 2024-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2024-11:4PH1/2P` · qp sha256 `f3fb3b9bb313cb25…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2024-11:4PH1/2P` · qp sha256 `f3fb3b9bb313cb25…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -16,7 +16,10 @@ Which of these is the same as a beta particle?
 - **(D)** neutron
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B - electron;
 > A cannot be correct as a beta particle is not an EM
@@ -38,7 +41,10 @@ Which of these is the same as an alpha particle?
 - **(D)** proton
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B - helium nucleus;
 > A cannot be correct as an alpha particle is not an
@@ -56,7 +62,10 @@ Which of these is the same as an alpha particle?
 Complete the nuclear equation for an alpha decay. 241 Am → 237 Np + α
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > bottom left box: 93
 > bottom right box: 2;
@@ -77,7 +86,10 @@ The diagram shows a rod and a cloth. cloth rod When the rod is rubbed with the c
 Explain how the cloth has become positively charged.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of negative charge transfer;
 > cloth loses electrons; this statement alone
@@ -93,7 +105,10 @@ Explain how the cloth has become positively charged.
 Explain why the ammeter shows a current for a short time and then shows no current.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > electrons flow (through metal/towards Earth)/eq ; accept ‘charge(s)’ for
 > ‘electrons’
@@ -108,7 +123,10 @@ Explain why the ammeter shows a current for a short time and then shows no curre
 State the formula linking charge transferred, current and time.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > charge = current × time; allow standard
 > symbols and
@@ -124,7 +142,10 @@ State the formula linking charge transferred, current and time.
 The mean current displayed on the ammeter is 6.8 × 10⁻⁶ A. The current lasts for 3.7 ms. Calculate the charge transferred. charge = C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of ms to s; mark independently
 > substitution; allow ECF from missing
@@ -154,7 +175,10 @@ The mean current displayed on the ammeter is 6.8 × 10⁻⁶ A. The current last
 State the principle of conservation of momentum.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (total) momentum before (collision) = (total)
 > momentum after (collision) / eq;
@@ -169,7 +193,10 @@ State the principle of conservation of momentum.
 State the magnitude of the momentum of object B before the collision. momentum = kg m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 39 (kg m/s); ignore sign
 
@@ -180,7 +207,10 @@ State the magnitude of the momentum of object B before the collision. momentum =
 State the formula linking momentum, mass and velocity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > momentum = mass × velocity; allow standard
 > symbols and
@@ -194,7 +224,10 @@ State the formula linking momentum, mass and velocity.
 The mass of object A is 8.1 kg. Calculate the velocity of object A before the collision. velocity = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution or rearrangement;
 > correct evaluation;
@@ -213,7 +246,10 @@ The mass of object A is 8.1 kg. Calculate the velocity of object A before the co
 The time taken for the collision is 0.56 s. Calculate the average force on object A. force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution of time and change in momentum accept use of F = ma
 > into given formula; AND a = (v-u) ÷ t with
@@ -232,7 +268,10 @@ The time taken for the collision is 0.56 s. Calculate the average force on objec
 Give the direction and magnitude of the force on object B from object A. magnitude = N direction =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > magnitude: candidate’s answer to (iv);
 > direction: right / eq;
@@ -254,7 +293,10 @@ Draw a cross to show the position of the Sun on the HR diagram.
 ![diagram — official paper figure (qp.pdf p.8) — shared with asset_4_a_diagram_stem](assets/asset_4_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > X drawn anywhere in rectangle on main sequence by eye and use extreme
 > as shown below; left edge of red giant
@@ -269,7 +311,10 @@ In approximately 4 billion years, the Sun will enter the next stage of its evolu
 ![diagram — official paper figure (qp.pdf p.9) — shared with asset_4_a_diagram_stem](assets/asset_4_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > red giants in top right encircled as shown below; allow any loop that
 > overlaps correct area
@@ -284,7 +329,10 @@ Describe the stars that are in the top left corner of the HR diagram.
 ![diagram — official paper figure (qp.pdf p.9) — shared with asset_4_a_diagram_stem](assets/asset_4_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore reference to
 > absolute magnitude
@@ -300,7 +348,10 @@ Describe the stars that are in the top left corner of the HR diagram.
 Determine the period of the variation in brightness for these stars. period = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any attempt at an average over more than one mark independently
 > period;
@@ -313,7 +364,10 @@ Determine the period of the variation in brightness for these stars. period = s
 Calculate the frequency of the variation in brightness for these stars. frequency = Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > candidate’s answer to (i) substituted into given ignore POT for this MP
 > formula;
@@ -333,7 +387,10 @@ Calculate the frequency of the variation in brightness for these stars. frequenc
 State what is meant by the term absolute magnitude.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > brightness of an object at a standard distance allow intensity, power,
 > (from the Earth) / eq; luminosity for
@@ -349,7 +406,10 @@ State what is meant by the term absolute magnitude.
 Star A and star B have the same absolute magnitude but star A is always brighter than star B in the night sky. Explain how this is possible.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that the stars are not the same distance
 > away; allow RA
@@ -371,7 +431,10 @@ Diagram 1 shows the apparatus a student uses to determine the specific heat capa
 Describe a suitable method the student could use to determine the specific heat capacity of the liquid.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5
 > MP1 Mass found on balance; accept “scales”
@@ -423,7 +486,10 @@ What is happening to the liquid between points P and Q on the graph?
 ![graph — official paper figure (qp.pdf p.12) — shared with asset_5_b_graph_stem](assets/asset_5_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C - boiling;
 > A cannot be correct because the substance is already
@@ -442,7 +508,10 @@ Use the graph to determine the change in temperature of the liquid after 15 minu
 ![graph — official paper figure (qp.pdf p.12) — shared with asset_5_b_graph_stem](assets/asset_5_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 35 (°C);
 
@@ -453,7 +522,10 @@ Use the graph to determine the change in temperature of the liquid after 15 minu
 The power of the heater is 48 W and the mass of the liquid is 0.53 kg. Calculate the specific heat capacity of the liquid. specific heat capacity = J / kg °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ECF candidate’s time
 > taken and temp
@@ -495,7 +567,10 @@ The diagram shows forces used to turn a tap. 8.1 N 2.6 cm 2.6 cm pivot 8.1 N
 State the formula linking moment, force and perpendicular distance from a pivot.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > moment = force × (perpendicular) distance allow standard symbols and
 > rearrangements e.g. ‘F =
@@ -509,7 +584,10 @@ State the formula linking moment, force and perpendicular distance from a pivot.
 Calculate the total moment of the two forces required to turn the tap around the pivot. Give your answer in N cm. total moment = N cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into correct formula for one force;
 > attempt to combine two moments; accept however expressed
@@ -528,7 +606,10 @@ Calculate the total moment of the two forces required to turn the tap around the
 The tap is used to put some water in a bucket. Describe the arrangement and motion of the water particles in liquid water. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > arrangement: mark can be scored from a
 > at least one from diagram
@@ -555,7 +636,10 @@ The photograph shows a wind turbine used for supplying energy on a large scale. 
 Describe a change in the turbine’s energy stores from when the turbine is at rest to when it is moving at full speed.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > kinetic energy (store); accept thermal store
 > reject ‘heat’
@@ -573,7 +657,10 @@ Describe a change in the turbine’s energy stores from when the turbine is at r
 Describe a change in the turbine’s energy stores when the wind is blowing but the turbine moves at constant speed.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > thermal (store); ignore ‘heat'
 > increases; DOP
@@ -585,7 +672,10 @@ Describe a change in the turbine’s energy stores when the wind is blowing but 
 State the formula linking efficiency to useful energy output and total energy output.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > efficiency = useful energy (output) ÷ total accept omission of 100%
 > energy(output) x100% accept power for energy
@@ -599,7 +689,10 @@ State the formula linking efficiency to useful energy output and total energy ou
 The wind transfers 1.2 × 10⁶ J of energy to the turbine. The total mass of the turbine blades is 16 000 kg. The wind causes the turbine blades to accelerate from rest to an average speed of 7.6 m/s. Calculate the efficiency of the turbine. efficiency =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > KE = ½ m v² seen; accept substitution
 > evaluation of KE of blades; correct KE is 462 080 (J)
@@ -630,7 +723,10 @@ A student investigates the speed of sound by making a loud sound in front of a l
 Give an appropriate method for measuring the distance between the student and the wall.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore any attempt at
 > using speed of sound
@@ -652,7 +748,10 @@ Give an appropriate method for measuring the distance between the student and th
 The student uses a stopwatch to determine the time taken for the sound to travel from them to the wall and back again. The distance from the student to the wall is 65 m. The student measures a time of 0.35 seconds when the sound has travelled to the wall and back again. Calculate the speed of sound from the student’s data. speed of sound = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of average speed = distance ÷ time taken;
 > substitution; scores first two MP
@@ -676,7 +775,10 @@ The student uses a stopwatch to determine the time taken for the sound to travel
 Evaluate this method for determining an accurate value for the speed of sound.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1 idea of original method did not repeat (and need to repeat (and
@@ -702,7 +804,10 @@ Evaluate this method for determining an accurate value for the speed of sound.
 Explain an improvement to the student’s method.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore use of
 > oscilloscope to

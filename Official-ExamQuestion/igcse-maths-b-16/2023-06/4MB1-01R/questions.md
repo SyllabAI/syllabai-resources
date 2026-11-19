@@ -1,6 +1,6 @@
 # 4MB1/01R — 2023-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-06:4MB1/01R` · qp sha256 `01d9685cf4dab24c…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-06:4MB1/01R` · qp sha256 `01d9685cf4dab24c…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Find the Lowest Common Multiple (LCM) of 12, 14 and 15 Show your working clearly
 Find the Lowest Common Multiple (LCM) of 12, 14 and 15 Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Two from 2 M1 for correct prime factors for 12 and one of 14 or 15. We are
 > 12 = 22 × 3 (or 12 = 4 × 3 ), 14 = 2 × 7 or accepting 12 = 4 × 3 (may be seen on factor tree)
@@ -31,7 +34,10 @@ Without using your calculator and showing each stage of your working, calculate 
 Without using your calculator and showing each stage of your working, calculate 1 7 1 × 5 12 Give your answer as a fraction in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 7 Use of table method for 12 and one of 14 or 15. Do not need all the
 
@@ -44,7 +50,10 @@ Without using your calculator and showing each stage of your working, calculate 
 Simplify 5x2 + 3x2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8x2 1 B1 cao Do not ISW
 
@@ -55,7 +64,10 @@ Simplify 5x2 + 3x2
 Simplify 2y2 × 3y3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6y5 1 B1 cao Do not ISW
 
@@ -71,7 +83,10 @@ The shape above is made from four squares. Two of the squares are shaded.
 Draw, on the shape above, all the lines of symmetry of the shape. The shape above is made from four identical equilateral triangles. Three of the triangles are half shaded.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 cao two lines(allow dashed or dotted) joining opposite corners
 > drawn on diagram. No extra incorrect lines must be drawn unless
@@ -84,7 +99,10 @@ Draw, on the shape above, all the lines of symmetry of the shape. The shape abov
 Write down the order of rotational symmetry of the shape.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 1 B1 cao must be a single number
 
@@ -100,7 +118,10 @@ Here are the first 5 terms of a sequence 3 10 17 24 31
 Write down the next 2 terms of the sequence , The 15th term of the sequence is 101
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 38, 45 1 B1 Ignore extra terms. Accept 45, 38
 
@@ -111,7 +132,10 @@ Write down the next 2 terms of the sequence , The 15th term of the sequence is 1
 Find the 12th term of the sequence.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 80 1 B1
 
@@ -127,7 +151,10 @@ Factorise x2 – 5x – 14
 Factorise x² – 5x – 14
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( x – 7 )( x + 2) 2 M1 Factorised form must expand to give 2 terms of the quadratic.
 > eg ( x – 2)( x + 7 ) = x + 5x − 14
@@ -147,7 +174,10 @@ Here are ten numbers 3 5 8 5 2 7 9 11 5 10
 Write down the mode.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 1 B1 cao no other numbers must be given
 
@@ -158,7 +188,10 @@ Write down the mode.
 Find the median.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2,3,5,5,5,7,8,9,10,11 2 M1 place numbers in order (at least 6 with none missing) or sight of
 > 5+7
@@ -180,7 +213,10 @@ A regular polygon has 24 sides. Calculate the size, in degrees, of each interior
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 ÷ 24 [= 15] oe or 3 M1 for a correct method to find an exterior angle or total of the
 > 24 ×180 – 360 [= 3960] or interior angles. Implied by seeing 15 or 3960 or 165
@@ -204,7 +240,10 @@ Make g the subject of T = g
 Make g the subject of T = g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2r 2 M1 correctly remove square root sign or make root g the
 > 2r or 2 g=
@@ -214,7 +253,7 @@ Make g the subject of T = g
 > 2r A1 cao Condone missing "g =" on answer line if fully correct
 > (unless from obvious incorrect working) T2
 > expression seen in working. Allow g = 2r or g = 2rT −2
->  T 
+>  T
 
 - **(2)** 2r 2 M1 correctly remove square root sign or make root g the
 
@@ -230,7 +269,10 @@ Given that y = 5x4 + x² (3x + 1) dy find dx dy = ……………dx
 Given that y = 5x4 + x² (3x + 1) dy find dx dy = dx
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡⎣ x (3 x + 1) = ⎤⎦ 3 x + x
 > 2 3 2 3 M1 correct expansion of brackets before
@@ -258,7 +300,10 @@ ABC is an arc of a circle centre O Angle AOC is 120° Sector OABC has an area of
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_11_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 120
 > π r 2 = 48π [⇒ r = 12]
@@ -287,7 +332,10 @@ Solve 6 4 Show clear algebraic working. x = ....................................
 Solve 6 4 Show clear algebraic working. x = ……………Solve 6 4 Show clear algebraic working. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg 2 ( x + 2 ) + 3 ( x – 3) = 60 or 3 M1 Clear intention to multiply all terms by a multiple of 12
 > If correct expression with brackets in is not seen allow a maximum
@@ -319,7 +367,10 @@ For the two non-zero, non-parallel vectors a and b 5 (3a – b) – p (a + 2b) =
 For the two non-zero, non-parallel vectors a and b 5 (3a – b) – p (a + 2b) = qb where p and q are scalars. Find the value of p and the value of q p = q =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > p = 15 3 B1 cao
 > –5 – 2 p or –5 – 2 × "15" M1 compare coefficients of b Allow one sign error in –5 – 2 p eg
@@ -345,7 +396,10 @@ A factory makes bottles. Of all the bottles the factory made on Monday 7% are ma
 Write down an expression, in terms of y, for the number of bottles that machine A made on Monday. On Monday machine B made 60 more bottles than machine A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.07y 1 ⎛ 7 ⎞
 > B1 cao oe ⎜ y 100 ⎠
@@ -357,7 +411,10 @@ Write down an expression, in terms of y, for the number of bottles that machine 
 Find the value of y y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > number bottle B = 0.12y 1 M1 for sight of 0.12y or 12 y or 0.05y or 5 y or 5% 12% − 7%
 > increase = 0.05y or 5% 100 100
@@ -382,7 +439,10 @@ Solve the simultaneous equations 20x + 7y = 4 2x – 2y = –5 Show clear algebr
 Solve the simultaneous equations 20x + 7y = 4 2x – 2y = –5 Show clear algebraic working. x = y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 20x + 7y = 4 40x + 14y = 8 4 M1 eliminating either x or y (equate coefficient and use correct
 > 20x – 20y = –50 14x – 14y = –35 operation) Allow 1 error either one incorrect term in equating the
@@ -424,7 +484,10 @@ Solve the simultaneous equations 20x + 7y = 4 2x – 2y = –5 Show clear algebr
 …………… %
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Let t = total number of students and c = number of students who travel by car Allow any letters for t and c
 > 208 or 4 M1 correct method to find t or c or correct equation (any form)
@@ -484,7 +547,10 @@ Calculate, in cm to 3 significant figures, the length of the engine of the model
 …………… cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg 16.1 [= 0.335] or 1610 or 2 M1 correct method or equation to find length in m or cm. Implied
 > 48 48 by 0.335
@@ -507,7 +573,10 @@ Calculate, in m³ to 3 significant figures, the volume of this carriage on the t
 …………… m³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 483 [= 110 592] or 3 M1 Consideration of cube of 995
 > M2 for × 483
@@ -541,7 +610,10 @@ The diagram shows triangle ABC A B C The point P is inside the triangle ABC such
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_18_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > angle bisector 4 B2 for a line within the limits and a pair of suitable arcs.
 > constructed One arc centred on a point D on BC and one centred on the
@@ -570,7 +642,10 @@ Use the information above to complete the Venn diagram, giving answers in terms 
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_19_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 15 − x , 16 − x and 3 in correct regions on Venn diagram
 > B1 2 of 15 − x , 16 − x and 3 in correct regions or all 3 values
@@ -587,7 +662,10 @@ Use the information above to complete the Venn diagram, giving answers in terms 
 Find the value of x x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 + "15 – x "+ x + "16 – x " = 30 oe 2 M1 Correct equation formed, in x, ft their values for B ∩ P and
 > B ∩ P May see only one of these values used eg
@@ -603,7 +681,10 @@ Find the value of x x =
 One of these 30 students is chosen at random. Write down the probability that this student has a black pen but does not have a pencil.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 11 1 B1 ft follow through their answer to part (b), if 0 < part(b) < 15 only
 > 30 ie 15 − " their (b)" with numerator a single number. Allow awrt 0.367
@@ -624,7 +705,10 @@ cm The diagram shows a solid shape made by fixing a solid right circular cone of
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_20_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Throughout this question condone mis-labelling. eg if they label the volume of the cone as being the hemisphere
 > 2 ⎡ 2000π ⎤ 5 4 3 ⎡ 4000π ⎤
@@ -678,7 +762,10 @@ E F Diagram NOT accurately drawn 3 cm C D G H 4 cm A 12 cm B The diagram shows t
 Show that AF = 13 cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡⎣ AG 2 = ⎤⎦ 122 + 42 ( = 160 ) or 3 M1 A correct method to find AG2, AC2, AE2, AG,
 > AC or AE. Allow use of trig but must be fully
@@ -711,7 +798,10 @@ Show that AF = 13 cm
 Find, in degrees to one decimal place, the size of angle GAF ° ∠GAF =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 2 M1 A correct method to find ∠GAF or trig ratio of ∠GAF
 > 3 or tan GAF =
@@ -739,7 +829,10 @@ Given that (x + k) is a factor of x3 + 4x2 –20x + k where k is a non-zero cons
 Given that (x + k) is a factor of x³ + 4x2 –20x + k where k is a non-zero constant, find the possible values of k k =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( – k ) + 4 ( −k ) − 20 ( −k ) − ( −k ) [ = 0] or
 > 3
@@ -780,7 +873,10 @@ B Diagram NOT accurately drawn 19.5 cm O N E A C 8 cm D A, B, C and D are points
 Show that ON = 7.5 cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡$ON^2$ = ⎤ $19.5^2$ − $18^2$ or $19.5^2$ = $ON^2$ + $18^2$ 2 M1 use of Pythagoras or trig seen – allow angles given to at
 > ⎣ ⎦
@@ -804,7 +900,10 @@ Show that ON = 7.5 cm
 Calculate the length, in cm to 3 significant figures, of AC AC = cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > EN = 36 –18 – 8[ = 10] or EN = 36 − 8 4 M1 Find EN either labelled or comes from correct working
 > 2 may be seen on diagram or AE × EC = 224 or AC + 7.5 and
@@ -854,7 +953,10 @@ The table shows the number of children in each of the families from a town.
 $k$ is an unknown integer. The mean number of children in a family = 2.0 to 2 significant figures. Find the range of possible values of $k$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.95 or 2.05 seen 6 B1
 > 215[×1] + 362 × 2 + 181× 3 + M1 Find total number of children, at least 4 correct
@@ -900,7 +1002,10 @@ $k$ is an unknown integer. The mean number of children in a family = 2.0 to 2 si
 Show that C is the inverse of A AB = D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 3 1 ⎞⎛ 2 −1 ⎞ 2 M1 for writing down either of the
 > [ AC =] or multiplications or the correct method
@@ -924,9 +1029,12 @@ Show that C is the inverse of A AB = D
 Find D D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
 
->  (B1 2 numbers correct)
+
+**Official mark scheme (evidence of record)**
+
+> (B1 2 numbers correct)
 > ⎝ 35 13 ⎠ ignore order of matrices
 
 - **(2)** ⎜ ⎟ (B1 2 numbers correct)
@@ -936,7 +1044,10 @@ Find D D
 Show that BA = D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 5 1 ⎞⎛ 3 1 ⎞ 1 B1 for seeing the matrices given in the
 >  correct order
@@ -949,7 +1060,10 @@ Show that BA = D
 Using part (a) and part (b), show that BC = CB
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AB = BA or C−1B = BC−1 2 M1 for either expression implied by a
 > fully correct expression required for
@@ -975,7 +1089,10 @@ Prove that PT = QT Give a reason for each stage of your working. The area of tri
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Method 1 for c = d or ∠SRT = ∠QPT oe angles in the same 4 M1 For one pair of angles equated from these 6
 > Method 2 for a = b or ∠PQT = ∠RST oe segment are equal M1 For both pairs of angles for the same method equated
@@ -1003,7 +1120,10 @@ Find the area of quadrilateral PQSR
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > PT : TS = 1:2 or TQ : RT =1:2 or realising ratio of sides 1:2 4 M1 eg RT/TQ = 2 Allow any 2 sides. Implied by 2nd M
 > [Area of PTR or QTS =] M1 for a correct method to find the area of triangle PTR or

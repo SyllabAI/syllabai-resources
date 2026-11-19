@@ -1,6 +1,6 @@
 # 4MB1/01 — 2018-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2018-06:4MB1/01` · qp sha256 `4bcabda63f95c9db…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2018-06:4MB1/01` · qp sha256 `4bcabda63f95c9db…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ The nth term of a sequence is given by 5n – 7 Write down the second, third and
 The nth term of a sequence is given by 5n – 7 Write down the second, third and fourth terms of the sequence …………… , …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3, 8, 13 -1 for every error or B2
 > omission
@@ -30,7 +33,10 @@ The bearing of town A from town B is 054° Find the bearing of town B from town 
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 180 + 54 M1
 > 234° A1
@@ -49,7 +55,10 @@ At the beginning of the summer, Amrit’s weight was 75 kg. At the end of the su
 …………… %
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (75 − 69) M1
 > ×100 ± ( 75 − 69 )
@@ -70,7 +79,10 @@ The point A is mapped onto the point (–1, 3) under the translation ⎜ ⎟ ⎝
 The point A is mapped onto the point (–1, 3) under the translation −5 Find the coordinates of A. ( …………… , …………… )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A(−3,8) B1 for each coordinate B2
 > SC B1B0 for (1, −2 )
@@ -88,7 +100,10 @@ BEARING Write down all the letters of the above word that have
 exactly two lines of symmetry
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > I B1 1
 
@@ -99,7 +114,10 @@ exactly two lines of symmetry
 rotational symmetry of order 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > IN B1
 
@@ -115,7 +133,10 @@ Write down which two of the following six numbers are equivalent to irrational n
 Write down which two of the following six numbers are equivalent to irrational numbers. 7 27 1 2π 16 4 4 2 0.3 12 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2π -1 for each error or B2
 > omission
@@ -135,7 +156,10 @@ Without using a calculator and showing all your working, calculate 7 ⎛1 1⎞ �
 Without using a calculator and showing all your working, calculate 7 ⎛1 1⎞ −⎜ ×2 ⎟ 8 ⎝3 4⎠ Give your answer as a fraction in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 9 B1
 > 2 =
@@ -158,7 +182,10 @@ Solve the equation 4x + (5.2 q 105) = (7.1 q 107) – 12x Give your answer in st
 Solve the equation 4x + (5.2 × 10⁵) = (7.1 × 10⁷) – 12x Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4
 > 16 x = ( 7.1× 107 ) − ( 5.2 × 105 )
@@ -187,7 +214,10 @@ Showing all your working, express 3 180 − 2 80 in the form a b where a is an i
 Showing all your working, express 3 180 − 2 80 in the form a b where a is an integer and b is a prime number.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > =
 > 80 ( 16 × =5 ) 4 5 M1 for one term simplified
@@ -215,7 +245,10 @@ The determinant of the matrix ⎜ is equal to 9 ⎝ 5 x 4⎟⎠ Find the value o
 The determinant of the matrix is equal to 9 5 x 4 Find the value of x. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B1
 > =
@@ -235,7 +268,10 @@ Express as a single fraction in its simplest form 3 4 − 2x − 1 x + 2
 Express as a single fraction in its simplest form 3 4 − 2x − 1 x + 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 ( x + 2 ) − 4 ( 2 x − 1) M1 for correct first stage M1
 > ( 2 x − 1)( x + 2 )
@@ -266,7 +302,10 @@ Diagram NOT accurately drawn A O 32° C B ABC is a triangle such that the points
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 64 B1 1
 
@@ -279,7 +318,10 @@ Diagram NOT accurately drawn A O 32° C B ABC is a triangle such that the points
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 180 − "64" M1 for M1
 > − 32
@@ -298,7 +340,10 @@ Prove that (4n + 3)2 – (4n – 3)2 is a multiple of 12 for all positive intege
 Prove that (4n + 3)² – (4n – 3)² is a multiple of 12 for all positive integer values of n.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (16n + 24n + 9 ) − (16n − 24n + 9 )
 > 2 2 Either bracket expanded
@@ -323,7 +368,10 @@ Prove that (4n + 3)² – (4n – 3)² is a multiple of 12 for all positive inte
 ⎛ 2 x − 1⎞ a= −3 Given that a = 5 find the possible values of x.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Attempt at modulus (or M1
 > = ( 2 x − 1) + ( −3)
@@ -354,7 +402,10 @@ A, B and D are three points on a circle. The point C is such that CD and CB are 
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_15_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AB = AD - triangle is isosceles M1 for each M1
 > BC = CD - tangents to a circle from an external M1
@@ -373,7 +424,10 @@ A, B and D are three points on a circle. The point C is such that CD and CB are 
 Simplify (4x5)²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 16x10 B1 for either 16 or for x10 B2 2
 
@@ -384,7 +438,10 @@ Simplify (4x5)²
 Simplify (27 y 9 ) 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B2
 > 81y12 B1 for either 81 or for y12
@@ -401,7 +458,10 @@ The lengths of the sides of a rectangular piece of paper, measured to the neares
 the lower bound, in mm, for the perimeter of the piece of paper, mm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > LB = 295.5 and 209.5 One correct lower bound M1 2
 > 2 ( 295.5 ) + 2 ( 209.5 )
@@ -416,7 +476,10 @@ the upper bound, to the nearest mm², for the area of the piece of paper
 …………… mm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > UB = 296.5 and 210.5 One correct upper bound M1
 > 296.5 × 210.5 = 62413.25 62413 A1
@@ -433,7 +496,10 @@ y varies inversely as the cube of x. y = 297 when x = Find the value of x2 when 
 y varies inversely as the cube of x. y = 297 when x = Find the value of x² when y = 704 x² =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −3 M1
 > ⎛1⎞ SC B1 for 297 =
@@ -461,7 +527,10 @@ Simplify fully 10 x + 5 y − 2 x 2 − xy 4 x2 − y 2
 Simplify fully 10 x + 5 y − 2 x 2 − xy 4 x² − y 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct first step for M1
 > factorising numerator
@@ -502,7 +571,10 @@ The diagram below is an incomplete histogram representing this information. Use 
 ![diagram — official paper figure (qp.pdf p.14) — shared with asset_20_q_diagram_stem](assets/asset_20_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Heights at (10), B1 for each correct bar B4
 > 8, 4, 3.5 and 10 (widths and heights). For
@@ -530,7 +602,10 @@ The diagram shows a sector, AOB, of a circle centre O and radius 8 cm. The angle
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_21_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 35 Correct method for sector M1
 > Area of sector = × π × 82
@@ -557,7 +632,10 @@ Two containers, A and B, are mathematically similar. Container A has a volume of
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 972 M2
 > ⎛ 972 ⎞ 3 M1 for
@@ -585,7 +663,10 @@ Jenny has 18 sweets in a bag. There are 11 orange sweets and 7 green sweets in t
 Jenny has 18 sweets in a bag. There are 11 orange sweets and 7 green sweets in the bag. Jenny takes at random 3 sweets from the bag. Calculate the probability that the 3 sweets are not all of the same colour.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 11 10 9 7 6 5 M1 for one correct term M2
 > × × and × ×
@@ -622,7 +703,10 @@ Diagram NOT accurately drawn O The diagram shows a circle and a square. The circ
 Show that 8A = 2λN 2 – 3k2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 Correct expression for the M1 3
 > ⎛k⎞
@@ -647,7 +731,10 @@ Show that 8A = 2λN 2 – 3k2
 Hence find an expression for k in terms of A and λ. k =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct factorisation M1
 > =
@@ -668,7 +755,10 @@ A particle is moving along a straight line. At time t seconds, the displacement,
 Find an expression for a in terms of t. a =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Two terms correct for M1 M1 3
 > v = 3t 2 − 12t + 15 A1
@@ -681,7 +771,10 @@ Find an expression for a in terms of t. a =
 Find the least speed of the particle m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6t − 12 =
 > 0 Sets their a equal to zero M1
@@ -702,7 +795,10 @@ The straight line L has equation 2x + y = 8
 Find the gradient of L. L meets the y-axis at the point A and the x-axis at the point B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y=−2 x + 8 Complete re-arrangement M1 2
 > to make y the subject
@@ -715,7 +811,10 @@ Find the gradient of L. L meets the y-axis at the point A and the x-axis at the 
 Find the area of triangle AOB, where O is the origin.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A(0,8) B1
 > B ( 4,0 )
@@ -744,7 +843,10 @@ B Diagram NOT accurately drawn 120q (x + 3) cm 2x cm A (3x + 1) cm C The diagram
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_27_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 2 2 M1
 > $9x^2$ + 6x + 1 = x² + 6 x + 9 + 4 x² + 2 x² + 6 x Expand brackets (condone M1
@@ -770,7 +872,10 @@ B Diagram NOT accurately drawn 120q (x + 3) cm 2x cm A (3x + 1) cm C The diagram
 Solve the inequality 4(x – 2) 1 + x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 x − 8 < 1 + x ⇒ 3x < 9 Expanding and M1 2
 > re-arranging to ax < b with
@@ -785,7 +890,10 @@ Solve the inequality 4(x – 2) 1 + x
 Without using a calculator and showing all your working, solve the inequality 2x2 - 7x + 9
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Rewriting and solving M1
 > trinomial quadratic
@@ -804,7 +912,10 @@ Without using a calculator and showing all your working, solve the inequality 2x
 Hence find the range of values of x for which both 4(x – 2) 1 + x and 2x2 - 7x + 9
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −1 ≤ x < 3 Follow through their values B1ft
 > but must be correct

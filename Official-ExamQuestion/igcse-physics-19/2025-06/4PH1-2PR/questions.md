@@ -1,6 +1,6 @@
 # 4PH1/2PR — 2025-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2025-06:4PH1/2PR` · qp sha256 `58bb413788dc3b4d…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2025-06:4PH1/2PR` · qp sha256 `58bb413788dc3b4d…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -13,7 +13,10 @@ A flour mill is a factory where flour is produced. The photograph shows some flo
 Explain how the flour particles can become charged.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of rubbing / friction; condone rubbing between
 > particles
@@ -27,7 +30,10 @@ Explain how the flour particles can become charged.
 The charged flour particles move away from each other as they fall from the end of each channel. Complete the passage by writing a suitable word or words in each blank space. Flour particles move away from each other because they have charges. This causes the flour particles to exert forces on each other.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > like / identical / (the) same / similar; allow equivalent phrases
 > e.g. both have negative
@@ -44,7 +50,10 @@ The charged flour particles move away from each other as they fall from the end 
 The dust created by producing flour in a flour mill is dangerous because the dust is flammable. This creates a risk of an explosion. Explain why connecting the metal channels to earth reduces the risk of an explosion in a flour mill.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that earthing prevents the metal channels / allow idea that
 > particles from becoming charged; {charge/electrons/current}
@@ -77,7 +86,10 @@ Uranium‑239 is an isotope of the element uranium.
 State what is meant by the term isotopes.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > electrons
@@ -98,7 +110,10 @@ How many protons are in the nucleus of an atom of uranium‑239?
 - **(D)** 331
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (92);
 > B is incorrect because this is the number of
@@ -115,7 +130,10 @@ How many protons are in the nucleus of an atom of uranium‑239?
 Give the name of the other particle found in the nucleus of an atom of uranium‑239.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > neutron; ignore n
 > condone spelling
@@ -128,7 +146,10 @@ Give the name of the other particle found in the nucleus of an atom of uranium�
 A sample of uranium‑239 has an initial mass of 60 g. Calculate the mass of uranium‑239 remaining after 46 minutes. mass = g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > recognition that 46 minutes is 2 half-lives; allow attempt to halve
 > twice in calculation
@@ -145,7 +166,10 @@ A sample of uranium‑239 has an initial mass of 60 g. Calculate the mass of ura
 When uranium‑239 undergoes beta decay, an isotope of the element neptunium, Np, is produced. Which of these is the correct symbol for the neptunium nucleus produced in the beta decay of uranium‑239? 239 A 92Np 240 B 92Np 239 C 93Np 240 D 93Np
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C( );
 > A is incorrect because neither the number of
@@ -170,7 +194,10 @@ The photograph shows the tidal power station across the estuary of the river Ran
 Give two advantages of generating electricity using tidal power. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore references to cost
 > MP1. idea that it is renewable; allow idea that resource
@@ -194,7 +221,10 @@ Give two advantages of generating electricity using tidal power. 1 2
 Give two disadvantages of generating electricity using tidal power. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore references to cost
 > MP1. potential impact on wildlife; allow idea that it blocks
@@ -214,7 +244,10 @@ Give two disadvantages of generating electricity using tidal power. 1 2
 Calculate the energy transferred from the gravitational store of the water when 1.0 kg of water flows through the turbine shaft. Use the formula change in gravitational potential energy = mass × g × height energy transferred = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow use of g = 9.8, 9.81
 > (N/kg)
@@ -234,7 +267,10 @@ Calculate the energy transferred from the gravitational store of the water when 
 The tidal power station has a maximum power output of 240 000 kW when water falls through a height of 8.0 m. Calculate the mass of water flowing through the turbine shaft in 1 second when the power station is operating at maximum power. Assume the power station is 100% efficient. mass of water = kg
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of kW to W;
 > setting up calculation; allow ecf from (i) and from
@@ -264,7 +300,10 @@ This question is about transformers.
 Describe the structure of a step‑up transformer. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all marking points can be
 > awarded from labelled
@@ -290,7 +329,10 @@ Describe the structure of a step‑up transformer. You may draw a diagram to hel
 State the formula linking input power and output power for a transformer that is 100% efficient.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > input power = output power; allow if expressed in
 > terms of voltages and
@@ -305,7 +347,10 @@ State the formula linking input power and output power for a transformer that is
 Calculate the output voltage of the transformer. output voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -333,7 +378,10 @@ Diagram 1 shows the tennis ball at the instant it is released. Diagram 1 On diag
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_5_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore any additional
 > arrows
@@ -352,7 +400,10 @@ Diagram 1 shows the tennis ball at the instant it is released. Diagram 1 On diag
 The mass of the tennis ball is 0.057 kg. Calculate the change in momentum of the tennis ball when it hits the ground. Give the unit. change in momentum = unit =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > initial momentum calculated; ignore any minus signs
 > final momentum calculated; allow if calculated in
@@ -376,7 +427,10 @@ The mass of the tennis ball is 0.057 kg. Calculate the change in momentum of the
 The ball is in contact with the ground for a time of 6.0 ms. Calculate the force exerted on the ball by the ground. Give the direction of this force. force = N direction =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; allow ecf from (i)
 > ignore units
@@ -397,7 +451,10 @@ The coefficient of restitution can be used to determine how high a ball will bou
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_5_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two marks max. from: related to variables
 > MP1. independent variable is type of ball; allow material of ball
@@ -437,7 +494,10 @@ This question is about cosmic microwave background radiation (CMBR) and the Big 
 State the formula linking wave speed, frequency and wavelength.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (wave) speed = frequency × wavelength; allow standard symbols
 > and rearrangements i.e.
@@ -452,7 +512,10 @@ State the formula linking wave speed, frequency and wavelength.
 Show that the mean wavelength of CMBR is about 2 mm. [speed of light = 3.0 × 10⁸ m/s]
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -470,7 +533,10 @@ Show that the mean wavelength of CMBR is about 2 mm. [speed of light = 3.0 × 10
 CMBR was first released after the Big Bang. When CMBR was first released it had a wavelength of about 9 × 10⁻⁵ mm, but now it has a wavelength of about 2 mm. Using this information, explain how CMBR supports the Big Bang theory.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that wavelength has increased (over time); allow wavelength has
 > stretched
@@ -486,7 +552,10 @@ CMBR was first released after the Big Bang. When CMBR was first released it had 
 Explain how the cosmological red‑shift of galaxies also supports the Big Bang theory.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (most galaxies show a) red-shift because they are condone use of stars,
 > moving away (from Earth / each other); planets, objects for
@@ -513,7 +582,10 @@ The photograph shows a cup that is designed to keep a drink hot. shiny silver-co
 The inside surface of the cup is shiny and silver‑coloured. Explain how the shiny silver‑coloured surface helps to keep a drink hot.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > mention of infrared (radiation); allow IR for infrared
 > idea that surface is a poor absorber (of infrared); allow idea that surface is
@@ -528,7 +600,10 @@ The inside surface of the cup is shiny and silver‑coloured. Explain how the sh
 Explain why a drink in the cup will stay hot for longer when the lid is placed on the cup.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > lid traps air; allow steam/gas for air
 > ignore traps heat/energy
@@ -543,7 +618,10 @@ On the graph, draw a tangent to the curve when the temperature is 40 °C.
 ![graph — official paper figure (qp.pdf p.20) — shared with asset_7_c_graph_stem](assets/asset_7_c_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable tangent drawn at point on curve if extrapolated, line
 > corresponding to a temperature of 40 °C; should intersect
@@ -557,7 +635,10 @@ On the graph, draw a tangent to the curve when the temperature is 40 °C.
 Calculate the gradient of the tangent to find the rate of temperature change of the water when the temperature is 40 °C. Give your answer in °C / minute. rate of temperature change = °C / minute
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > attempt at gradient calculation; allow ecf from (i)
 > allow any clear change in
@@ -579,7 +660,10 @@ The student is working in a laboratory with a room temperature of 20 °C. Draw a
 ![graph — official paper figure (qp.pdf p.20) — shared with asset_7_c_graph_stem](assets/asset_7_c_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > curve drawn consistently below existing curve; curve may start at 80°C,
 > but does not have to for
@@ -600,7 +684,10 @@ A high‑frequency sound wave is detected by a microphone and displayed on an os
 Give the maximum frequency of sound that can be heard by humans.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 20 000 (Hz); allow if full range given
 > i.e. 20 - 20 000 (Hz)
@@ -614,7 +701,10 @@ Give the maximum frequency of sound that can be heard by humans.
 Determine if the sound wave displayed on the oscilloscope could be heard by humans.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of time period;
 > use of f = 1/T; allow ecf from incorrect
@@ -640,7 +730,10 @@ A student changes the settings of the oscilloscope to alter the displayed wave i
 ![table — official paper figure (qp.pdf p.23)](assets/asset_8_c_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (10 × 10⁻⁶ seconds per square, 5 mV per square);
 > B is incorrect because this will cause the amplitude to decrease

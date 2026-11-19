@@ -1,6 +1,6 @@
 # 4CH1/1C — 2021-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2021-11:4CH1/1C` · qp sha256 `fa4c64a38fa6438c…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2021-11:4CH1/1C` · qp sha256 `fa4c64a38fa6438c…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 **(a)** The diagram shows the particles in four substances, A, B, C and D. A B C D
@@ -12,7 +12,14 @@ Which substance contains single atoms of one element? A B C D
 ![F94 option-drawing follow-up: the four particle boxes A-D the (i)-(iii) trio answers from; siblings carry shared refs — official paper figure (qp.pdf p.4)](assets/asset_1_a_i_particles.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: A.**
+
+A is the correct answer because it contains single atoms of one element, and these atoms are not joined to other atoms. B is incorrect because it contains molecules of an element. C is incorrect because it contains molecules of a compound. D is incorrect because it contains an element, but the atoms are joined together to form a giant covalent structure.
+
+
+**Official mark scheme (evidence of record)**
 
 > A
 > A is the correct answer because A contains one
@@ -35,7 +42,14 @@ Which substance is a compound? A B C D
 ![particle diagrams of substances A-D — official paper figure (qp.pdf p.4) — shared with 1(a)(i)](assets/asset_1_a_i_particles.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.**
+
+C is the correct answer because it contains atoms of two different elements chemically bonded together, which is the definition of a compound. A is incorrect because it is an element. B is incorrect because it is an element. D is incorrect because it is an element.
+
+
+**Official mark scheme (evidence of record)**
 
 > C
 > C is the correct answer because C contains atoms of
@@ -49,20 +63,27 @@ Which substance is a compound? A B C D
 
 ### 1(a)(iii) [1]
 
-Which substance could have the formula H2? A B C D
+Which substance could have the formula H₂? A B C D
 
 ![particle diagrams of substances A-D — official paper figure (qp.pdf p.4) — shared with 1(a)(i)](assets/asset_1_a_i_particles.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.**
+
+B is correct because it shows two atoms of the same element chemically bonded together, which matches the formula H₂. A is incorrect because it contains single atoms of an element, not bonded atoms. C is incorrect because it contains molecules of a compound, such as H₂O, not an element. D is incorrect because it contains a giant covalent structure that could have a formula like C, not H₂.
+
+
+**Official mark scheme (evidence of record)**
 
 > B
 > B is correct because B shows two atoms of the same
-> element chemically bonded together e.g. H2
+> element chemically bonded together e.g. H₂
 > A is incorrect because A contains atoms of an
 > element
 > C in incorrect because C contains molecules of a
-> compound with the formula e.g. H2O
+> compound with the formula e.g. H₂O
 > D is incorrect because C contains a giant covalent
 > structure that could have the formula C
 
@@ -75,7 +96,14 @@ The diagram shows the particles in substance E. E Give two reasons why substance
 ![diagram — official paper figure (qp.pdf p.5)](assets/asset_1_b_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 1. It contains two different elements (or two different types of atoms). 2. The atoms are not chemically joined together.**
+
+Substance E is a mixture because it contains two different elements (or two different types of atoms). Additionally, these atoms are not chemically joined or bonded together, which is characteristic of a mixture rather than a compound.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 two different elements ALLOW two different
 > types of/sizes of atom.
@@ -97,7 +125,14 @@ This question is about Group 7 elements and their reactions.
 State why fluorine has the smallest atoms in Group 7.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Fluorine has the fewest number of shells / energy levels.
+
+In Group 7, elements are arranged in order of increasing atomic number from fluorine to astatine. As we go down the group, each successive element has an additional electron shell compared to the one above it. Since fluorine is at the top of Group 7, it has the fewest electron shells, making it have the smallest atomic size in the group.
+
+
+**Official mark scheme (evidence of record)**
 
 > fluorine has the fewest number of shells / energy ALLOW fluorine has the
 > levels fewest number of
@@ -119,7 +154,20 @@ Which row gives the correct number of occupied electron shells and the correct n
 - **(D)** 7                                                                                                      5
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.**
+
+C is the correct answer because iodine is in period 5 of the Periodic Table, which means it has 5 occupied electron shells. It is also in group 7, which means it has 7 electrons in its outer shell.
+
+A is incorrect because while arsenic does have 5 electron shells, it has 4 electrons in its outer shell, not 5.
+
+B is incorrect because selenium has 4 electron shells, not 5, although it does have 6 electrons in its outer shell.
+
+D is incorrect because the number of electron shells and the number of outer shell electrons in iodine have been reversed.
+
+
+**Official mark scheme (evidence of record)**
 
 > C
 > C is the correct answer because iodine is in period
@@ -142,7 +190,15 @@ The table gives descriptions of the reactions of some Group 7 elements with iron
 ![table — official paper figure (qp.pdf p.7)](assets/asset_2_b_i_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** • does not need heating
+• reacts very quickly
+
+Fluorine is the most reactive element in Group 7. Its small atomic size means it can attract electrons more strongly than other halogens, making its reactions extremely vigorous. Unlike chlorine, bromine, and iodine which require heating to react with iron wool, fluorine reacts spontaneously and very quickly with iron wool at room temperature.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 does not need heating
 > M2 reacts very quickly must imply quicker
@@ -156,7 +212,14 @@ The table gives descriptions of the reactions of some Group 7 elements with iron
 State the relationship between the reactivity of the Group 7 elements and the size of their atoms.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** As the atoms get bigger, the reactivity decreases.
+
+The reactivity of Group 7 elements decreases as we go down the group. This is because as the atoms get larger, the outer electrons are further from the nucleus and are more shielded by inner electron shells. This makes it harder for the nucleus to attract and gain new electrons during reactions, reducing the element's reactivity.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 as the atoms get bigger
 > M2 the reactivity decreases ACCEPT reverse
@@ -179,10 +242,17 @@ This question is about the rusting of iron.
 Name one other substance needed for iron to rust.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: oxygen.**
+
+For iron to rust, it needs both water and oxygen. The question already states that water is needed, so the other essential substance is oxygen (O₂).
+
+
+**Official mark scheme (evidence of record)**
 
 > oxygen IGNORE air
-> ACCEPT O2
+> ACCEPT O₂
 
 - **(1)** oxygen IGNORE air
 
@@ -191,7 +261,14 @@ Name one other substance needed for iron to rust.
 Give the chemical name for rust.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: hydrated iron(III) oxide.**
+
+Rust is a compound formed when iron reacts with oxygen and water in the presence of moisture. The chemical name for rust is hydrated iron(III) oxide, which can also be called ferric oxide.
+
+
+**Official mark scheme (evidence of record)**
 
 > (hydrated) iron (III) oxide ALLOW iron oxide
 > /ferric oxide
@@ -205,7 +282,15 @@ Give the chemical name for rust.
 Explain how method A prevents iron from rusting.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Method A prevents rusting by acting as a barrier.**
+
+*Step 1:* The plastic coating acts as a barrier or protective layer over the iron.
+*Step 2:* This barrier prevents oxygen and water from reaching the iron surface, which stops the rusting process from occurring.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 plastic acts as a barrier ALLOW forms a
 > protective layer
@@ -220,7 +305,14 @@ Explain how method A prevents iron from rusting.
 Give the name of method B.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: galvanising.**
+
+Method B is called galvanising. This is a process where a layer of zinc is applied to the iron to protect it from rusting. It's also known as sacrificial protection.
+
+
+**Official mark scheme (evidence of record)**
 
 > galvanising ALLOW sacrificial
 > protection
@@ -234,7 +326,14 @@ Give the name of method B.
 Explain how method B prevents iron from rusting even when the zinc coating is damaged.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: zinc is more reactive than iron, so it reacts in preference to the iron.**
+
+Zinc sits higher than iron in the reactivity series. When the coating is scratched and air and water reach both metals, the zinc is the one that oxidises: it reacts (and corrodes) in preference to the iron, giving up its electrons instead of letting the iron give up theirs. The iron underneath stays protected even though the zinc layer is damaged — this is sacrificial protection, and it only works because zinc is the more reactive of the two metals.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 zinc is more reactive than iron /higher in the
 > reactivity series than iron
@@ -255,7 +354,14 @@ Explain how method B prevents iron from rusting even when the zinc coating is da
 Give the mass number of F.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 14.**
+
+The mass number is the sum of protons and neutrons in an atom. For species F, which has 7 protons and 7 neutrons, the mass number is 7 + 7 = 14.
+
+
+**Official mark scheme (evidence of record)**
 
 > 14
 
@@ -266,7 +372,14 @@ Give the mass number of F.
 Give the electronic configuration of G.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 2.5**
+
+G is a neutral atom: 7 protons and 7 electrons. Two electrons fill the first shell and the remaining five sit in the second shell, so the electronic configuration is written 2.5. (G and F share the same configuration because both have 7 electrons; H, with 10 electrons, has both shells completely full.)
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.5 REJECT any charge
 > shown
@@ -279,7 +392,12 @@ Give the electronic configuration of G.
 Explain why F and G are isotopes of the same element. Refer to subatomic particles in your answer.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** F and G are isotopes of the same element because they have the same number of protons, which determines the element identity. However, they have different numbers of neutrons, which affects their mass but not their chemical properties.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 same number of protons IGNORE references to
 > numbers of electrons
@@ -293,7 +411,12 @@ Explain why F and G are isotopes of the same element. Refer to subatomic particl
 Explain why H is a negative ion. Refer to subatomic particles and their charges in your answer.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** H is a negative ion because it has three more electrons (10) than protons (7). Electrons carry a negative charge while protons carry a positive charge, so the extra electrons give H an overall negative charge.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (three) more electrons than protons REJECT incorrect
 > numbers of electrons
@@ -310,7 +433,20 @@ A sample of carbon contains atoms of mass number 12 and 13 The table shows the p
 ![table — official paper figure (qp.pdf p.11)](assets/asset_4_b_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 12.01**
+
+*Step 1 — weight each mass number by its percentage.* 98.930 × 12 = 1187.16 and 1.070 × 13 = 13.91.
+
+*Step 2 — add the contributions.* 1187.16 + 13.91 = 1201.07.
+
+*Step 3 — divide by 100 and round.* 1201.07 ÷ 100 = 12.0107, which is 12.01 given to two decimal places.
+
+The relative atomic mass lies much closer to 12 than to 13 because carbon-12 atoms make up 98.930% of the sample; the tiny carbon-13 fraction pulls the mean up only slightly.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (98.930 × 12) + (1.070 × 13) ÷ 100
 > M2 12.01 ALLOW 1 mark for
@@ -329,20 +465,27 @@ A sample of carbon contains atoms of mass number 12 and 13 The table shows the p
 
 Two experiments are done to determine the percentage composition by volume of a mixture of three gases, carbon dioxide, oxygen and argon.
 
-**(b)** When the apparatus in experiment 1 is set up correctly, the mixture of gases is bubbled gently through the limewater so that all the carbon dioxide is removed. The volume of the mixture of gases in syringe A at the start is 76 cm3. The volume of the mixture of gases in syringe B at the end is 66 cm3.
+**(b)** When the apparatus in experiment 1 is set up correctly, the mixture of gases is bubbled gently through the limewater so that all the carbon dioxide is removed. The volume of the mixture of gases in syringe A at the start is 76 cm³. The volume of the mixture of gases in syringe B at the end is 66 cm³.
 
 **(c)** In experiment 2, a teacher pushes the remaining gases over hot copper powder. The diagram shows the apparatus the teacher uses. copper powder gas syringe HEAT The copper powder turns black as it reacts with oxygen. Argon is extremely unreactive, so it does not react with copper.
 
 ### 5(a) [1]
 
-In experiment 1, a student bubbles the mixture of gases through limewater. Carbon dioxide reacts with limewater. The diagram shows the apparatus the student uses. syringe A syringe B mixture of gases gas syringe in 1 cm3 divisions limewater The student pushes the mixture of gases out of syringe A, but no gas bubbles appear in the limewater. Give one change the student needs to make to the apparatus for gas bubbles to appear in the limewater.
+In experiment 1, a student bubbles the mixture of gases through limewater. Carbon dioxide reacts with limewater. The diagram shows the apparatus the student uses. syringe A syringe B mixture of gases gas syringe in 1 cm³ divisions limewater The student pushes the mixture of gases out of syringe A, but no gas bubbles appear in the limewater. Give one change the student needs to make to the apparatus for gas bubbles to appear in the limewater.
 
 ![apparatus — official paper figure (qp.pdf p.14) — shared with asset_5_a_apparatus_stem](assets/asset_5_a_apparatus_stem.png)
 
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_5_a_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Add more limewater to cover the tube on the left.
+
+For gas bubbles to appear in the limewater, the glass tube on the left must be submerged in the limewater. The student needs to add more limewater so that the end of the tube is completely covered, allowing the gas to bubble through the limewater.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any one from:
 > M1 add more limewater (to cover tube on left)
@@ -356,9 +499,18 @@ In experiment 1, a student bubbles the mixture of gases through limewater. Carbo
 Calculate the percentage by volume of carbon dioxide in the mixture of gases in syringe A. percentage of carbon dioxide = %
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 volume of carbon dioxide = 10 (cm3)
+**Answer:** 13.2%
+
+*Step 1:* Calculate the volume of carbon dioxide removed by finding the difference between the initial and final volumes: 76 cm³ - 66 cm³ = 10 cm³.
+
+*Step 2:* Calculate the percentage of carbon dioxide in the original mixture: (10 ÷ 76) × 100 = 13.2%.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 volume of carbon dioxide = 10 (cm³)
 > M2 10÷76 × 100 = 13.2 (%) correct answer with or
 > without working scores
 > 2 marks.
@@ -373,7 +525,7 @@ Calculate the percentage by volume of carbon dioxide in the mixture of gases in 
 > ALLOW 66/76 x 100 =
 > 86.8 for 1 mark
 
-- **(1)** volume of carbon dioxide = 10 (cm3)
+- **(1)** volume of carbon dioxide = 10 (cm³)
 - **(1)** 10÷76 × 100 = 13.2 (%) correct answer with or
 
 ### 5(b)(ii) [1]
@@ -381,7 +533,14 @@ Calculate the percentage by volume of carbon dioxide in the mixture of gases in 
 Give the change in the appearance of the limewater.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Limewater turns cloudy or milky.
+
+When carbon dioxide reacts with limewater, it forms calcium carbonate, which is insoluble in water. This causes the limewater to turn from colorless to cloudy or milky in appearance.
+
+
+**Official mark scheme (evidence of record)**
 
 > limewater turns (from colourless to) cloudy or milky ALLOW white
 > precipitate
@@ -393,13 +552,20 @@ Give the change in the appearance of the limewater.
 Explain why the gas syringes in experiment 1 cannot be used to find the percentage of carbon dioxide in a typical sample of air.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: because the percentage of carbon dioxide in air is far too small for the syringes to measure.**
+
+Air contains only about 0.04% carbon dioxide, so pushing a sample of air through the limewater would remove a volume far smaller than the 1 cm³ divisions marked on the gas syringes. The reading on the end syringe would therefore change by less than one division, so the change could not be read accurately enough to calculate a percentage. Experiment 1 works only because the mixture is deliberately rich in carbon dioxide: 76 cm³ in and 66 cm³ out is a 10 cm³ change, easily big enough to read.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 the percentage/amount of carbon dioxide in the ALLOW there is 0.04%
 > air is too small of carbon dioxide in the
 > air
 > M2 therefore the reading on the syringe would ALLOW the change on
-> change by less than 1 cm3 the gas syringe would
+> change by less than 1 cm³ the gas syringe would
 > be too small
 > ALLOW syringe not
 > precise/accurate
@@ -414,7 +580,14 @@ Explain why the gas syringes in experiment 1 cannot be used to find the percenta
 Name the black substance that forms on the copper powder.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Copper(II) oxide (or CuO).
+
+When copper reacts with oxygen, it forms copper(II) oxide, which appears as a black substance. This is a characteristic reaction of copper with oxygen when heated.
+
+
+**Official mark scheme (evidence of record)**
 
 > copper(II) oxide ALLOW copper oxide
 > /CuO
@@ -427,7 +600,14 @@ Name the black substance that forms on the copper powder.
 Suggest why the teacher uses copper powder instead of the same mass of large pieces of copper.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The powder has a greater surface area than larger pieces of copper.
+
+Copper powder has a much larger surface area compared to the same mass of large pieces of copper. A larger surface area means more copper atoms are exposed to react with oxygen, making the reaction occur more quickly.
+
+
+**Official mark scheme (evidence of record)**
 
 > the powder has a greater surface area (than larger ALLOW the powder
 > pieces of copper) reacts more quickly
@@ -441,7 +621,14 @@ Suggest why the teacher uses copper powder instead of the same mass of large pie
 Explain why argon is extremely unreactive.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Argon has a full outer shell of electrons, so it does not lose, gain, or share electrons.
+
+Argon is a noble gas in Group 0 of the periodic table. It has a complete outer shell of eight electrons (except for helium, which has two). This stable electron configuration means argon does not readily participate in chemical reactions as it has no tendency to lose, gain, or share electrons.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 argon/it has a full outer shell of electrons ALLOW has eight outer
 > shell electrons
@@ -467,7 +654,14 @@ Give the letter of the compound that is not a hydrocarbon.
 ![displayed formulae of compounds U, V, W, X and Y — official paper figure (qp.pdf p.16)](assets/asset_6_stem_compounds-grid.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Y.**
+
+A hydrocarbon contains hydrogen and carbon only. Y's displayed formula includes an oxygen atom — an O linking the carbon chain to an H, the –OH group of an alcohol — so Y is not a hydrocarbon. U, V, W and X show only C and H atoms, so they are all hydrocarbons.
+
+
+**Official mark scheme (evidence of record)**
 
 > Y
 
@@ -475,10 +669,17 @@ Give the letter of the compound that is not a hydrocarbon.
 
 ### 6(a)(ii) [1]
 
-Give the letter of the compound that is a saturated hydrocarbon with the empirical formula CH2
+Give the letter of the compound that is a saturated hydrocarbon with the empirical formula CH₂
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: V.**
+
+Saturated means no carbon–carbon double bond, and V shows only single bonds; yet every carbon carries exactly two hydrogens, so the carbon-to-hydrogen ratio is one carbon to two hydrogens and the empirical formula is CH₂. (The only way to hold two hydrogens per carbon with no C=C bond is a ring of carbon atoms, so V is cyclobutane.) U and X are ruled out by their double bonds, and W is the alkane with ten hydrogens over four carbons, whose ratio simplifies differently.
+
+
+**Official mark scheme (evidence of record)**
 
 > V
 
@@ -491,7 +692,14 @@ Give the letter of the compound that reacts with bromine in the presence of ultr
 ![structure formed with bromine + UV (2-bromobutane) — official paper figure (qp.pdf p.16)](assets/asset_6_a_iii_structure.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: W.**
+
+The product drawn is a straight four-carbon chain with one bromine on an end carbon — one H of an alkane has been swapped for a Br. That is substitution, the reaction alkanes undergo with bromine in ultraviolet light. W is the alkane (butane): shine ultraviolet radiation on butane with bromine vapour and a hydrogen on an end carbon is replaced, giving exactly the structure shown. U and X are alkenes and would add bromine across their C=C bonds without needing ultraviolet light, so they cannot be the answer.
+
+
+**Official mark scheme (evidence of record)**
 
 > W
 
@@ -504,7 +712,14 @@ Give the letter of the compound that forms an addition polymer with this repeat 
 ![addition polymer repeat unit (poly(propene)) — official paper figure (qp.pdf p.17)](assets/asset_6_a_iv_repeat-unit.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: X.**
+
+Read the printed repeat unit: each of the two backbone carbons carries one CH₃ group and one H. That pattern is the fingerprint of but-2-ene, whose C=C carbons each bear a CH₃ and an H. When those double bonds open and the molecules join end to end, the chain repeats exactly this unit, so the alkene is X. (U would leave an ethyl, C₂H₅, side group hanging off the chain, not the single CH₃ shown, so U is not it.)
+
+
+**Official mark scheme (evidence of record)**
 
 > X
 
@@ -515,7 +730,14 @@ Give the letter of the compound that forms an addition polymer with this repeat 
 Give the displayed formula of an alkene that is an isomer of compound X.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** H₂C=CH-CH₂-CH₃ (but-1-ene) or H₃C-C(CH₃)=CH₂ (2-methylpropene)
+
+Compound X is C₄H₈, which is an alkene. An isomer would have the same molecular formula but a different structural arrangement. But-1-ene and 2-methylpropene are both isomers of X with the molecular formula C₄H₈.
+
+
+**Official mark scheme (evidence of record)**
 
 > displayed formula of but-1-ene or methylpropene
 
@@ -526,7 +748,15 @@ Give the displayed formula of an alkene that is an isomer of compound X.
 Compounds U and X are members of the same homologous series. Members of the same homologous series have the same functional group. Give two other characteristics of compounds in the same homologous series. 1 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** 1. Same general formula (or same empirical formula)
+2. Similar chemical properties (or they react in a similar way)
+
+Compounds in the same homologous series share the same functional group and have similar chemical properties. They also follow the same general formula, and each consecutive member differs by a CH₂ group. There is also a trend in physical properties such as boiling points.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any two from
 > M1 same general formula ALLOW same empirical
@@ -537,16 +767,33 @@ Compounds U and X are members of the same homologous series. Members of the same
 > M3 trend in physical properties ACCEPT named physical
 > property e.g. trend in
 > boiling points
-> M4 each consecutive member differs by a CH2 group
+> M4 each consecutive member differs by a CH₂ group
 
 - **(2)** Any two from
 
 ### 6(b)(i) [2]
 
-Show by calculation that the empirical formula of compound Z is CH3O
+Show by calculation that the empirical formula of compound Z is CH₃O
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The empirical formula of compound Z is CH₃O.
+
+*Step 1:* Convert the percentage composition to moles by dividing by the atomic masses:
+Carbon: 38.7 ÷ 12 = 3.225 mol
+Hydrogen: 9.7 ÷ 1 = 9.7 mol
+Oxygen: 51.6 ÷ 16 = 3.225 mol
+
+*Step 2:* Divide by the smallest number of moles (3.225):
+Carbon: 3.225 ÷ 3.225 = 1
+Hydrogen: 9.7 ÷ 3.225 ≈ 3
+Oxygen: 3.225 ÷ 3.225 = 1
+
+This gives the ratio 1:3:1, so the empirical formula is CH₃O.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 38.7 9.7 51.6 0 marks if upside down
 > 12 1 16 calculation or use of
@@ -563,14 +810,28 @@ Show by calculation that the empirical formula of compound Z is CH3O
 The relative formula mass (Mr) of compound Z is 62 Deduce the molecular formula of compound Z. molecular formula =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 Mr of CH3O = 31 C2H6O2 without working
+**Answer:** C₂H₆O₂
+
+*Step 1:* Calculate the relative formula mass of the empirical formula CH₃O:
+(1 × 12) + (3 × 1) + (1 × 16) = 12 + 3 + 16 = 31
+
+*Step 2:* Divide the given relative formula mass of compound Z by the empirical formula mass:
+62 ÷ 31 = 2
+
+*Step 3:* Multiply the empirical formula by this result to get the molecular formula:
+C₂H₆O₂
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 Mr of CH₃O = 31 C₂H₆O₂ without working
 > scores 2
-> M2 (62 ÷ 31 = 2 so molecular formula is) C2H6O2
+> M2 (62 ÷ 31 = 2 so molecular formula is) C₂H₆O₂
 
-- **(1)** Mr of CH3O = 31 C2H6O2 without working
-- **(1)** (62 ÷ 31 = 2 so molecular formula is) C2H6O2
+- **(1)** Mr of CH₃O = 31 C₂H₆O₂ without working
+- **(1)** (62 ÷ 31 = 2 so molecular formula is) C₂H₆O₂
 
 
 ## Question 7 (14 marks)
@@ -581,28 +842,42 @@ This question is about nitrogen and some of its compounds.
 
 **(b)** Nitrogen monoxide gas can be removed from car exhaust fumes when it reacts with carbon monoxide gas.
 
-**(c)** Ammonia is a simple molecule with the formula NH3
+**(c)** Ammonia is a simple molecule with the formula NH₃
 
 ### 7(a)(i) [1]
 
 Give a chemical equation for this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> N2 + O2 → 2NO ALLOW fractions and
+**Answer: N₂ + O₂ → 2NO.**
+
+At engine temperatures the very strong N≡N and O=O bonds are broken and the free atoms recombine as nitrogen monoxide: one molecule of nitrogen plus one molecule of oxygen gives two NO molecules, so the equation balances with two nitrogen atoms and two oxygen atoms on each side. Fractions or multiples are equally correct (½N₂ + ½O₂ → NO), and state symbols are not needed.
+
+
+**Official mark scheme (evidence of record)**
+
+> N₂ + O₂ → 2NO ALLOW fractions and
 > multiples
 > IGNORE state symbols,
 > even if incorrect
 
-- **(1)** N2 + O2 → 2NO ALLOW fractions and
+- **(1)** N₂ + O₂ → 2NO ALLOW fractions and
 
 ### 7(a)(ii) [1]
 
 Give a reason why this reaction only occurs at high temperatures.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: The reaction has a high activation energy.**
+
+This reaction only occurs at high temperatures because it has a high activation energy. Activation energy is the minimum energy required for reactant molecules to overcome the energy barrier and react. At high temperatures, molecules have more kinetic energy, making it more likely that they will have sufficient energy to react. Alternatively, a lot of energy is required to break the strong triple bond in nitrogen molecules, making nitrogen relatively unreactive.
+
+
+**Official mark scheme (evidence of record)**
 
 > the reaction has a high activation energy / Ea ACCEPT to give the
 > reactants enough
@@ -620,7 +895,14 @@ Give a reason why this reaction only occurs at high temperatures.
 State why it is important that oxides of nitrogen are not released into the atmosphere.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Acid rain.**
+
+It is important that oxides of nitrogen are not released into the atmosphere because they contribute to acid rain. When oxides of nitrogen react with water in the atmosphere, they form nitric acid, which can harm ecosystems, damage buildings, and acidify lakes and rivers. Other acceptable answers include references to respiratory problems, smog formation, and their contribution to greenhouse gases and climate change.
+
+
+**Official mark scheme (evidence of record)**
 
 > acid rain ACCEPT references to
 > respiratory problems
@@ -642,7 +924,15 @@ State why it is important that oxides of nitrogen are not released into the atmo
 The rate of the reaction is increased by passing the gases over a catalyst. Explain how a catalyst increases the rate of a reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: A catalyst provides an alternative reaction pathway with lower activation energy.**
+
+*Step 1:* A catalyst provides an alternative reaction pathway or route for the reaction to occur.
+*Step 2:* This alternative pathway has a lower activation energy than the uncatalyzed reaction. By lowering the activation energy, a larger proportion of reactant molecules have sufficient energy to react when they collide, which increases the rate of reaction.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 catalyst provides an alternative reaction route/
 > pathway
@@ -656,7 +946,16 @@ The rate of the reaction is increased by passing the gases over a catalyst. Expl
 Explain how increasing the pressure of gases increases the rate of reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Increasing pressure brings particles closer together, leading to more frequent collisions per unit time.**
+
+*Step 1:* When the pressure of gases is increased, the particles or molecules are forced closer together. This means there are more particles in a given volume or space.
+*Step 2:* With the particles closer together, there are more collisions occurring between them.
+*Step 3:* These collisions happen more frequently per unit time, which increases the rate of reaction.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 particles / molecules are closer together ACCEPT more particles
 > in a smaller volume
@@ -680,7 +979,18 @@ Complete the diagram to show the outer shell electrons in ammonia. N H H H
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_7_c_i_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+
+The completed diagram should show:
+- One pair of electrons (a single bond) between the nitrogen atom and each hydrogen atom.
+- Two non-bonding electrons (a lone pair) on the nitrogen atom.
+
+The nitrogen atom has five outer shell electrons. It forms three single covalent bonds with three hydrogen atoms, using three of its electrons. The remaining two electrons are a lone pair on the nitrogen atom.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 one pair of electrons between the nitrogen and
 > each hydrogen
@@ -694,7 +1004,14 @@ Complete the diagram to show the outer shell electrons in ammonia. N H H H
 The bonds in ammonia are covalent. Describe the forces of attraction in a covalent bond.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: In a covalent bond, there is an electrostatic attraction between the nuclei of both atoms and the shared pair(s) of electrons.**
+
+In a covalent bond, there is an electrostatic attraction between the positively charged nuclei of both atoms and the negatively charged shared pair(s) of electrons (also called bonding pair(s) of electrons). This attraction holds the atoms together in the molecule. Alternatively, the electrostatic attraction can be described as being between the shared pair(s) of electrons and the nuclei of both atoms.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (electrostatic) attraction between nuclei nuclei must be plural
 > M2 and shared pair(s) of electrons ALLOW bonding pair(s)
@@ -711,7 +1028,14 @@ The bonds in ammonia are covalent. Describe the forces of attraction in a covale
 Explain why ammonia has a low boiling point.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Ammonia has weak intermolecular forces, so little energy is required to overcome them.**
+
+Ammonia is a simple molecular substance, so the forces between molecules (intermolecular forces) are weak. These weak forces require little energy to overcome, which is why ammonia has a low boiling point. It's important to note that these are the forces between molecules, not the covalent bonds within the ammonia molecules themselves, which are strong.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 forces between molecules/intermolecular forces ALLOW intermolecular
 > (of attraction) are weak bonds are weak
@@ -729,10 +1053,24 @@ This question is about barium chloride.
 
 ### 8(a) [6]
 
-Barium chloride can be made by reacting barium carbonate with dilute hydrochloric acid. The chemical equation for the reaction is BaCO3(s) + 2HCl(aq) → BaCl2(aq) + H2O(l) + CO2(g) Describe a method to produce dry crystals of hydrated barium chloride, starting with barium carbonate powder and dilute hydrochloric acid.
+Barium chloride can be made by reacting barium carbonate with dilute hydrochloric acid. The chemical equation for the reaction is BaCO₃(s) + 2HCl(aq) → BaCl₂(aq) + H₂O(l) + CO₂(g) Describe a method to produce dry crystals of hydrated barium chloride, starting with barium carbonate powder and dilute hydrochloric acid.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: react the dilute hydrochloric acid with excess barium carbonate, filter, crystallise the filtrate, then dry the crystals gently.**
+
+- Add the barium carbonate powder to the dilute hydrochloric acid in a beaker, one spatula-measure at a time, stirring between additions; the mixture fizzes as carbon dioxide is released.
+- Keep adding until the fizzing stops and some solid barium carbonate is left on the bottom: the carbonate is now in excess, so every trace of acid has reacted and the crystals will not be contaminated with acid.
+- Filter to remove the excess solid; the filtrate is a solution of barium chloride.
+- Heat the filtrate in an evaporating basin to evaporate some of the water, stopping when crystals begin to form on a glass rod dipped into the solution — do not boil all the water away at this stage.
+- Leave the hot, concentrated solution to cool slowly so that crystals of hydrated barium chloride form.
+- Filter the crystals from the remaining solution, then leave them to dry in a warm place (on filter paper, in a warm oven or in a desiccator) to give dry hydrated crystals.
+
+Evaporating only until crystallisation starts, then drying gently, keeps the water of crystallisation inside the crystals so they stay hydrated.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any six from:
 > M1 add barium carbonate (one spatula at a time) to
@@ -772,7 +1110,14 @@ Barium chloride can be made by reacting barium carbonate with dilute hydrochlori
 A colourless solution contains sodium carbonate and sodium sulfate. Describe a test using barium chloride to show that the colourless solution contains sulfate ions.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Add dilute acid (like nitric acid) to the solution before adding barium chloride solution. A white precipitate will form, confirming the presence of sulfate ions.
+
+First, add a dilute acid (any acid except sulfuric acid) to the solution. This step is important because carbonate ions would also form a white precipitate with barium chloride, which would interfere with the test. Adding acid converts any carbonate ions to carbon dioxide gas, removing them from the solution. Then, add barium chloride solution to the acidified mixture. The formation of a white precipitate indicates the presence of sulfate ions, as barium sulfate is insoluble. This test specifically identifies sulfate ions in the presence of carbonate ions.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 add (dilute) acid before adding the barium ALLOW any named acid
 > chloride except sulfuric acid
@@ -786,7 +1131,7 @@ A colourless solution contains sodium carbonate and sodium sulfate. Describe a t
 
 A student investigates the reaction between solid hydrated sodium carbonate and dilute hydrochloric acid.
 
-**(a)** She uses this method to investigate the temperature change during the reaction. Step 1 pour 25.0 cm3 of dilute hydrochloric acid into a polystyrene cup Step 2 record the temperature of the dilute hydrochloric acid Step 3 add 0.5 g of sodium carbonate and stir the mixture Step 4 record the lowest temperature of the mixture Step 5 add further 0.5 g portions of sodium carbonate, one portion at a time, stir the mixture and record the lowest temperature each time The table shows the student’s results. Mass of sodium carbonate Temperature in °C added in g 0.0 17.0 0.5 15.6 1.0 14.1 1.5 13.0 2.0 12.9 2.5 12.2 3.0 11.8 3.5 11.5 4.0 11.2 4.5 11.0 5.0 11.0
+**(a)** She uses this method to investigate the temperature change during the reaction. Step 1 pour 25.0 cm³ of dilute hydrochloric acid into a polystyrene cup Step 2 record the temperature of the dilute hydrochloric acid Step 3 add 0.5 g of sodium carbonate and stir the mixture Step 4 record the lowest temperature of the mixture Step 5 add further 0.5 g portions of sodium carbonate, one portion at a time, stir the mixture and record the lowest temperature each time The table shows the student’s results. Mass of sodium carbonate Temperature in °C added in g 0.0 17.0 0.5 15.6 1.0 14.1 1.5 13.0 2.0 12.9 2.5 12.2 3.0 11.8 3.5 11.5 4.0 11.2 4.5 11.0 5.0 11.0
 
 **(b)** The student does another experiment using the same reaction. The diagram shows the student’s apparatus. cotton wool sodium carbonate dilute hydrochloric acid balance g The mass on the balance decreases as carbon dioxide gas escapes.
 
@@ -797,7 +1142,14 @@ Plot the student’s results on the grid.
 ![grid — official paper figure (qp.pdf p.27)](assets/asset_9_a_i_grid.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** All points correctly plotted to the nearest half a square.
+
+To plot the results, locate each mass of sodium carbonate on the x-axis and its corresponding temperature on the y-axis. For example, for 0.5 g of sodium carbonate, plot a point at (0.5, 15.6). Continue this for all the data points: (1.0, 14.1), (1.5, 13.0), (2.0, 12.9), (2.5, 12.2), (3.0, 11.8), (3.5, 11.5), (4.0, 11.2), (4.5, 11.0), and (5.0, 11.0).
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 and M2 all points correctly plotted to the deduct 1 mark for each
 > nearest half a square error
@@ -809,7 +1161,14 @@ Plot the student’s results on the grid.
 Draw a curve of best fit, ignoring the anomalous result. Temperature in °C 0 1 2 3 4 5 Mass of hydrated sodium carbonate added in g
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** A smooth curve of best fit, ignoring the anomalous result.
+
+Draw a smooth curve that passes as close as possible to all the plotted points, except for the anomalous result at 2.0 g. The curve should show a general downward trend that gradually flattens out as more sodium carbonate is added, indicating that the temperature decrease is slowing down.
+
+
+**Official mark scheme (evidence of record)**
 
 > smooth curve of best fit
 
@@ -820,7 +1179,14 @@ Draw a curve of best fit, ignoring the anomalous result. Temperature in °C 0 1 
 Explain why it is better to use a polystyrene cup instead of a glass beaker in this experiment.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Polystyrene is an insulator that reduces heat transfer from the surroundings to the reaction mixture, making the temperature decrease more accurate.
+
+Polystyrene is an excellent insulator, which means it prevents heat from entering the reaction mixture from the surroundings. This reduces heat loss or gain, ensuring that the temperature change measured is more accurately due to the reaction itself rather than external influences. As a result, the experimental results are more reliable and accurate.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links any two of the following
 > points
@@ -837,7 +1203,14 @@ Explain why it is better to use a polystyrene cup instead of a glass beaker in t
 Suggest a reason for the anomalous result.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The student may have recorded the temperature before it had stopped decreasing or forgot to stir the mixture.
+
+The anomalous result could have occurred if the student recorded the temperature before the temperature had stopped decreasing after adding the sodium carbonate. Alternatively, the student might have forgotten to stir the mixture properly, leading to uneven mixing and an inaccurate temperature reading.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any one from:
 > M1 the student recorded the temperature before ALLOW less than 0.5 g
@@ -852,7 +1225,14 @@ Suggest a reason for the anomalous result.
 State how the results show that all the dilute hydrochloric acid has reacted.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The temperature stops decreasing when all the acid has reacted.
+
+The results show that all the dilute hydrochloric acid has reacted because the temperature stops decreasing after adding 4.5 g and 5.0 g of sodium carbonate. The temperature remains constant at 11.0 °C, indicating that no more heat is being absorbed by the reaction, meaning all the acid has been used up.
+
+
+**Official mark scheme (evidence of record)**
 
 > (two) results at the end are the same ALLOW the
 > temperature stops
@@ -865,7 +1245,14 @@ State how the results show that all the dilute hydrochloric acid has reacted.
 Use the results of the experiment to explain the type of reaction that occurs when sodium carbonate is added to dilute hydrochloric acid.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The reaction is endothermic because it absorbs heat from the surroundings, causing the temperature to decrease.
+
+The reaction between sodium carbonate and hydrochloric acid is endothermic because it takes in thermal energy from the surroundings. This is shown by the temperature decrease of the reaction mixture as more sodium carbonate is added. The reaction absorbs heat, causing the surrounding mixture to cool down.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links together
 > M1 the reaction is endothermic REJECT exothermic for
@@ -887,7 +1274,14 @@ Use the results of the experiment to explain the type of reaction that occurs wh
 Give a reason for the cotton wool plug in the conical flask.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** To prevent acid or liquid splashing out of the conical flask.
+
+The cotton wool plug prevents acid or liquid from splashing out of the conical flask during the reaction. This ensures that all reactants remain in the flask, allowing for accurate measurement of mass changes and preventing potential hazards from splashing chemicals.
+
+
+**Official mark scheme (evidence of record)**
 
 > to prevent acid / liquid / solution splashing out
 
@@ -895,10 +1289,25 @@ Give a reason for the cotton wool plug in the conical flask.
 
 ### 9(b)(ii) [3]
 
-The student adds 2.12 g of sodium carbonate to an excess of dilute hydrochloric acid. The chemical equation for the reaction is Na2CO3(s) + 2HCl(aq) → 2NaCl(aq) + H2O(l) + CO2(g) Calculate the maximum mass, in g, of carbon dioxide formed in the reaction. mass = g
+The student adds 2.12 g of sodium carbonate to an excess of dilute hydrochloric acid. The chemical equation for the reaction is Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g) Calculate the maximum mass, in g, of carbon dioxide formed in the reaction. mass = g
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 0.88 g.**
+
+*Step 1 — formula mass.* The relative formula mass of sodium carbonate, Na₂CO₃, is 106.
+
+*Step 2 — moles of sodium carbonate.* 2.12 ÷ 106 = 0.02 mol.
+
+*Step 3 — moles of carbon dioxide.* The equation Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g) shows one mole of CO₂ forming for every one mole of Na₂CO₃, so n(CO₂) = 0.02 mol.
+
+*Step 4 — mass of carbon dioxide.* mass = 0.02 × 44 = 0.88 g.
+
+The acid is in excess, so the sodium carbonate is the limiting reactant and 0.88 g is the maximum mass the reaction can give.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (Mr of sodium carbonate) = 106
 > M2 (moles of sodium carbonate 2.12 ÷ 106 =) 0.02 ALLOW ecf from M1
@@ -918,7 +1327,14 @@ The student adds 2.12 g of sodium carbonate to an excess of dilute hydrochloric 
 Suggest why the mass of carbon dioxide produced is less than the calculated maximum mass.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The sodium carbonate may be impure or some of the carbon dioxide may dissolve in the acid.
+
+The mass of carbon dioxide produced may be less than the calculated maximum mass because the sodium carbonate sample might not be pure, containing impurities that don't react with the acid. Alternatively, some of the carbon dioxide gas might dissolve in the hydrochloric acid solution rather than escaping, leading to a lower measured mass.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any one from:
 > M1 the sodium carbonate is impure
@@ -932,7 +1348,7 @@ Suggest why the mass of carbon dioxide produced is less than the calculated maxi
 
 A teacher uses this apparatus to separate a mixture of ethanol and water. B A HEAT
 
-**(b)** The mixture contains 15.5 cm3 of ethanol. 1.0 cm3 of ethanol has a mass of 0.79 g. One mole of ethanol contains 6.00 × 10²³ molecules. [Mr of ethanol = 46]
+**(b)** The mixture contains 15.5 cm³ of ethanol. 1.0 cm³ of ethanol has a mass of 0.79 g. One mole of ethanol contains 6.00 × 10²³ molecules. [Mr of ethanol = 46]
 
 **(c)** After five minutes, the teacher collects a sample of colourless liquid in a new beaker.
 
@@ -945,7 +1361,14 @@ Name this method of separation.
 ![distillation apparatus — official paper figure (qp.pdf p.30)](assets/asset_10_stem_distillation.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: fractional distillation.**
+
+Fractional distillation is a method used to separate liquid mixtures with different boiling points. In this case, it's being used to separate ethanol and water, which have different boiling points. The mixture is heated, and the component with the lower boiling point (ethanol) evaporates first, travels up the fractionating column, and is collected as a distillate.
+
+
+**Official mark scheme (evidence of record)**
 
 > fractional distillation ALLOW distillation
 > REJECT simple
@@ -958,7 +1381,14 @@ Name this method of separation.
 Name the change of state taking place at A.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: evaporation.**
+
+At point A, the liquid mixture is being heated, causing the ethanol (which has a lower boiling point than water) to change from liquid to gas. This change of state from liquid to gas is called evaporation (or boiling in this context).
+
+
+**Official mark scheme (evidence of record)**
 
 > evaporation ALLOW evaporating
 > /boiling
@@ -970,7 +1400,14 @@ Name the change of state taking place at A.
 Name the change of state taking place at B.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: condensation.**
+
+At point B, the ethanol vapor is cooling as it moves away from the heat source. As it cools, it changes back from a gas to a liquid. This change of state from gas to liquid is called condensation.
+
+
+**Official mark scheme (evidence of record)**
 
 > condensation ALLOW condensing
 
@@ -978,10 +1415,19 @@ Name the change of state taking place at B.
 
 ### 10(b)(i) [2]
 
-Calculate the amount, in moles, of ethanol in 15.5 cm3 of ethanol. amount = mol
+Calculate the amount, in moles, of ethanol in 15.5 cm³ of ethanol. amount = mol
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 0.266 mol.**
+
+*Step 1:* Calculate the mass of ethanol: mass = volume × density = 15.5 cm³ × 0.79 g/cm³ = 12.245 g
+
+*Step 2:* Calculate the amount in moles: moles = mass ÷ Mr = 12.245 g ÷ 46 = 0.266 mol
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (mass ethanol 15.50 × 0.79 =) 12.245 (g)
 > M2 (moles ethanol = 12.245 ÷ 46 =) 0.266 (mol) ALLOW any number of
@@ -989,8 +1435,8 @@ Calculate the amount, in moles, of ethanol in 15.5 cm3 of ethanol. amount = mol
 > except 1
 > ALLOW ecf from M1
 > OR
-> M1 (1 cm3 ethanol = 0.79 ÷ 46 =) 0.0172 mol
-> M2 (15.5 cm3 ethanol = 0.0172 × 15.5 =) 0.267 (mol) ALLOW any number of
+> M1 (1 cm³ ethanol = 0.79 ÷ 46 =) 0.0172 mol
+> M2 (15.5 cm³ ethanol = 0.0172 × 15.5 =) 0.267 (mol) ALLOW any number of
 > significant figures
 > except 1
 > ALLOW ecf from M1
@@ -1002,10 +1448,17 @@ Calculate the amount, in moles, of ethanol in 15.5 cm3 of ethanol. amount = mol
 
 ### 10(b)(ii) [1]
 
-Calculate the number of molecules of ethanol in 15.5 cm3 of ethanol. number of molecules =
+Calculate the number of molecules of ethanol in 15.5 cm³ of ethanol. number of molecules =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 1.60 × 10²³.**
+
+Number of molecules = moles × Avogadro's number = 0.266 mol × 6.00 × 10²³ molecules/mol = 1.60 × 10²³ molecules
+
+
+**Official mark scheme (evidence of record)**
 
 > answer from (b)(i) × 6 × 10²³ ALLOW any number of
 > e.g. (0.266 × 6.0 x 1023 =) 1.60 x 1023 significant figures
@@ -1020,7 +1473,14 @@ Calculate the number of molecules of ethanol in 15.5 cm3 of ethanol. number of m
 Describe a chemical test to show that the colourless liquid contains water.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Add anhydrous copper sulfate to the liquid. If it turns blue, water is present.
+
+To test for the presence of water in the colorless liquid, you would add anhydrous copper sulfate (which is white) to the sample. Anhydrous copper sulfate undergoes a chemical reaction with water, changing from white to blue. This color change indicates the presence of water in the liquid. An alternative test would be to add anhydrous cobalt chloride, which turns pink in the presence of water.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 add anhydrous copper sulfate ALLOW add white copper
 > sulfate
@@ -1040,7 +1500,14 @@ Describe a chemical test to show that the colourless liquid contains water.
 Describe a physical test to show if the colourless liquid is pure water.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Measure the boiling point. If it is 100°C, the liquid is pure water.
+
+To determine if the colorless liquid is pure water, you could measure its boiling point. Pure water has a characteristic boiling point of 100°C at standard atmospheric pressure. If the liquid boils at exactly 100°C, it is likely pure water. Alternatively, you could measure the freezing point, which should be 0°C for pure water.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 measure boiling point
 > M2 is 100°C
@@ -1055,7 +1522,17 @@ Describe a physical test to show if the colourless liquid is pure water.
 Calculate the heat energy change (Q) in joules. [specific heat capacity of water is 4.2 J/g/°C] Q = J
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 20 790 J.**
+
+*Step 1:* Calculate the temperature change: ΔT = 70.5°C - 21.0°C = 49.5°C
+
+*Step 2:* Use the formula Q = mcΔT where m = 100 g, c = 4.2 J/g/°C, and ΔT = 49.5°C:
+Q = 100 × 4.2 × 49.5 = 20 790 J
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 ΔT = 49.5°C correct answer with or
 > without working scores 3
@@ -1071,7 +1548,18 @@ Calculate the heat energy change (Q) in joules. [specific heat capacity of water
 The student burns 0.0200 mol of ethanol. Use this information and your value for Q to calculate the molar enthalpy change (ΔH), in kJ/mol, for the combustion of ethanol. Include a sign in your answer. ΔH = kJ/mol
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: -1039.5 kJ/mol.**
+
+*Step 1:* Convert the heat energy from joules to kilojoules: 20 790 J = 20.790 kJ
+
+*Step 2:* Calculate the molar enthalpy change: ΔH = -Q ÷ moles = -20.790 kJ ÷ 0.0200 mol = -1039.5 kJ/mol
+
+The negative sign indicates that the reaction is exothermic, releasing heat energy to the surroundings.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 20.790 kJ ALLOW answer to 10(c)(i)
 > ÷ 1 000
@@ -1094,14 +1582,21 @@ This question is about the reactivity of metals.
 
 **(a)** Table 1 shows whether a reaction occurs between a metal and an aqueous solution of a metal sulfate. Metal Metal sulfate Does a reaction occur? manganese chromium sulfate yes tin cadmium sulfate no chromium cadmium sulfate yes Table 1
 
-**(c)** A different experiment can be used to place metals in order of reactivity. This is the method. Step 1 add 1 g of a metal to 25 cm3 of dilute sulfuric acid Step 2 measure the volume of gas produced in one minute
+**(c)** A different experiment can be used to place metals in order of reactivity. This is the method. Step 1 add 1 g of a metal to 25 cm³ of dilute sulfuric acid Step 2 measure the volume of gas produced in one minute
 
 ### 11(a)(i) [1]
 
 Name the type of reaction that occurs between manganese and chromium sulfate.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** displacement
+
+The reaction between manganese and chromium sulfate is a displacement reaction. In this type of reaction, a more reactive metal displaces a less reactive metal from its compound. Here, manganese displaces chromium from chromium sulfate solution, forming manganese sulfate and chromium metal. This is also a redox reaction as manganese is oxidized and chromium is reduced.
+
+
+**Official mark scheme (evidence of record)**
 
 > displacement ALLOW redox
 
@@ -1114,7 +1609,14 @@ Use the information in Table 1 to complete the order of reactivity. most reactiv
 ![table — official paper figure (qp.pdf p.34) — shared with asset_11_a_table_stem](assets/asset_11_a_table_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** chromium, cadmium, tin
+
+Based on the information in Table 1, we can determine the order of reactivity. Since manganese reacts with chromium sulfate, manganese is more reactive than chromium. Chromium reacts with cadmium sulfate, making chromium more reactive than cadmium. Tin does not react with cadmium sulfate, indicating tin is less reactive than cadmium. Therefore, the complete order of reactivity from most to least reactive is: manganese > chromium > cadmium > tin.
+
+
+**Official mark scheme (evidence of record)**
 
 > (manganese)
 > chromium
@@ -1130,7 +1632,14 @@ Table 2 shows the colours of four metals and the colours of their metal sulfate 
 ![table — official paper figure (qp.pdf p.35)](assets/asset_11_b_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Copper added to magnesium sulfate solution: No colour change occurs because copper is less reactive than magnesium (or copper is below magnesium in the reactivity series). Therefore, copper cannot displace magnesium from magnesium sulfate solution.
+
+Zinc added to iron sulfate solution: The zinc metal turns from light grey to dark grey as it becomes coated in a dark grey metal (iron). The solution turns from green to colourless as the iron ions are displaced from the solution. This happens because zinc is more reactive than iron (or zinc is above iron in the reactivity series), so zinc displaces iron from iron sulfate solution.
+
+
+**Official mark scheme (evidence of record)**
 
 > (copper and magnesium sulfate)
 > M1 no colour change
@@ -1165,7 +1674,16 @@ Table 2 shows the colours of four metals and the colours of their metal sulfate 
 Give two variables that should be controlled in this experiment. 1 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** 1. Concentration of dilute sulfuric acid, 2. Temperature
+
+The two variables that should be controlled in this experiment are:
+1. The concentration of the dilute sulfuric acid should be kept the same for each test to ensure a fair comparison of reactivity.
+2. The temperature should be kept constant as temperature can affect the rate of reaction and thus the volume of gas produced.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any two from
 > M1 concentration of dilute sulfuric acid
@@ -1180,7 +1698,14 @@ Give two variables that should be controlled in this experiment. 1 2
 A small piece of calcium is added to some dilute sulfuric acid in a beaker. One of the products of the reaction, calcium sulfate, is insoluble in water. Suggest why the reaction stops after a short time, even though the beaker still contains calcium and dilute sulfuric acid.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Calcium sulfate forms a layer or coating around the calcium metal.
+
+Calcium sulfate is insoluble in water, so when calcium reacts with sulfuric acid, the calcium sulfate product forms a solid layer around the remaining calcium metal. This coating prevents the sulfuric acid from coming into contact with the calcium metal, stopping the reaction even though there is still excess acid and calcium present.
+
+
+**Official mark scheme (evidence of record)**
 
 > calcium sulfate forms a layer / coating around the ALLOW calcium sulfate
 > calcium metal prevents the sulfuric
@@ -1191,10 +1716,24 @@ A small piece of calcium is added to some dilute sulfuric acid in a beaker. One 
 
 ### 11(d) [2]
 
-1.00 g of aluminium is added to 0.0600 mol of dilute sulfuric acid. The equation for the reaction is 2Al(s) + 3H2SO4(aq) → Al2(SO4)3(aq) + 3H2(g) Show by calculation that the sulfuric acid is in excess.
+1.00 g of aluminium is added to 0.0600 mol of dilute sulfuric acid. The equation for the reaction is 2Al(s) + 3H₂SO₄(aq) → Al₂(SO₄)₃(aq) + 3H₂(g) Show by calculation that the sulfuric acid is in excess.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Sulfuric acid is in excess.
+
+*Step 1:* Calculate moles of aluminium used:
+Moles of aluminium = mass ÷ molar mass = 1.00 g ÷ 27 g/mol = 0.0370 mol
+
+*Step 2:* Calculate moles of sulfuric acid required to react with this amount of aluminium:
+From the balanced equation (2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂), the mole ratio of Al to H₂SO₄ is 2:3
+Moles of sulfuric acid required = 0.0370 mol × (3/2) = 0.0556 mol
+
+Since we have 0.0600 mol of sulfuric acid, which is more than the 0.0556 mol required, the sulfuric acid is in excess.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (moles of aluminium =) 1÷27 OR 0.0370 moles ALLOW any number of
 > significant figures

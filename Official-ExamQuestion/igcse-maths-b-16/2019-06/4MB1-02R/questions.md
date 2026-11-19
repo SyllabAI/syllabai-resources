@@ -1,6 +1,6 @@
 # 4MB1/02R — 2019-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-06:4MB1/02R` · qp sha256 `43e05b1dc1d04c1b…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-06:4MB1/02R` · qp sha256 `43e05b1dc1d04c1b…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (8 marks)
 
@@ -13,7 +13,10 @@ Complete the Venn diagram for the sets 2 A, B and C. é B AC List the elements o
 ![diagram — official paper figure (qp.pdf p.2) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 B3 all 6 regions correct
 > B2 4 or 5 regions correct
@@ -26,7 +29,10 @@ Complete the Venn diagram for the sets 2 A, B and C. é B AC List the elements o
 BANC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > {2, 4, 8} 1 B1 or ft their Venn diagram
 
@@ -37,7 +43,10 @@ BANC
 AUB
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > {2,4,5,6,8,10,12} 1 B1 or ft their Venn diagram With or without
 > brackets
@@ -49,7 +58,10 @@ AUB
 (AUBUCY Find
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > {3,7,9,11} 1 B1 or ft their Venn diagram
 
@@ -60,7 +72,10 @@ AUB
 (BUC)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7 1 B1 or ft their Venn diagram
 
@@ -73,7 +88,10 @@ Find
 n(B′ ∩ C′)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5  B1 or ft their Venn diagram, also
 > ft number of elements in answer to (d) + number of elements
@@ -88,7 +106,10 @@ n(B′ ∩ C′)
 Solve the inequality 6x + 10 > 2x + 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6x – 2x ≥ 2 – 10 oe eg 4x ≥ 2 M1 allow = sign for this mark
 > −8
@@ -101,7 +122,10 @@ Solve the inequality 6x + 10 > 2x + 2
 Represent your solution on the number line on the next page.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Shaded circle at −2 1 B1ft (if line has arrow, it can stop anywhere, without arrow it
 > and line to right of −2 must go to at least 3 on the scale)
@@ -113,7 +137,10 @@ Represent your solution on the number line on the next page.
 Solve the inequality (4x + 3)(2x — 1) < (6x + 5)(x — 2)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8x² + 2x − 3 < 6x² − 7x − 10 5 M1 oe correctly expanding brackets in a correct equation or
 > inequality – allow one error (simplified or unsimplified)
@@ -135,7 +162,10 @@ Solve the inequality (4x + 3)(2x — 1) < (6x + 5)(x — 2)
 Represent your solution on the same number line.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Open circles at −3.5 1 B1ft an inequality of the form a < x < b where a and b are
 > and −1 and line values from −5 to 5
@@ -150,7 +180,10 @@ Write down the set of values for which
 **both** $6x + 10 \geqslant 2x + 2$ **and** $(4x + 3)(2x - 1) < (6x + 5)(x - 2)$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −2 ≤ x < −1  B1 for the correct answer oe eg −1 > x ≥ −2 or x < −1 (and) x ≥
 > −2 or [−2, −1) even if (b)(i) does not have the correct answer
@@ -172,7 +205,10 @@ Complete the probability tree diagram. First counter Second counter orange orang
 ![diagram — official paper figure (qp.pdf p.6)](assets/asset_3_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 7 3 B1 oe
 > ,
@@ -185,7 +221,10 @@ Complete the probability tree diagram. First counter Second counter orange orang
 Calculate the probability that Priya takes 2 white counters.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -195,7 +234,10 @@ Calculate the probability that Priya takes 2 white counters.
 Calculate the probability that the counters Priya takes are not of the same colour.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5/15 × 3/14 + 5/15 × 7/14 + 3/15 × 5/14 + 3/15 × 7/14 +
 > 7/15 × 5/14 + 7/15 × 3/14  or
@@ -231,7 +273,10 @@ The total amount of money that was spent last March by Marco’s family was \$42
 Calculate the percentage of the total amount that was spent on healthcare. The amount spent on travel was divided between Marco’s car, his wife’s car and other transport in the ratios $4 : 3 : 2$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 7 5 2 7 5 3 6 B2 for all remaining branches correct, B1 for 5,6, 7 or 8 correct
 > , , , , , , , , (where necessary decimals must be 2dp or better truncated or
@@ -249,7 +294,10 @@ Calculate the percentage of the total amount that was spent on healthcare. The a
 Calculate the amount, in \$, that was spent on Marco’s car. The amount last February. that was spent on food last March was 12% more than was spent on food
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7 6 2 M1ft their tree diagram for white, white
 > × Ft dep on probabilities between 0 and 1
@@ -265,7 +313,10 @@ Calculate the amount, in \$, that was spent on Marco’s car. The amount last Fe
 Calculate the amount, in \$, that was spent on food last February. The amount of money of was that money not spent spent on on entertainment last March healthcare, insurance, was food 12.5% and of the total amount travel.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 3 5 7 3 5 3 7 3 M2ft for a fully correct method
 > × + × + × + × + ft dep on probabilities between 0 and 1
@@ -285,7 +336,10 @@ Calculate the amount, in \$, that was spent on food last February. The amount of
 Calculate the amount, in \$, that was spent on entertainment. Marco draws a pie chart for the amounts his family spent on all the items last March.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4200 – (336 + 504 + 546 + 3 M1
 > 630)(=2184)
@@ -301,7 +355,10 @@ Calculate the amount, in \$, that was spent on entertainment. Marco draws a pie 
 Calculate the size of the angle, in degrees, for insurance. The angle in the pie chart for housing is 114°
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 504 2 M1
 > × 360
@@ -317,7 +374,10 @@ The angle in the pie chart for housing is 114°
 Calculate the amount, in \$, that was spent on housing.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 114/360 × 4200  oe   M1
 > 
@@ -335,7 +395,10 @@ Triangles 4 and B are drawn on the grid opposite.
 Describe fully the single transformation that maps triangle A onto triangle B. Triangle A is reflected in the y-axis to give triangle C.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Enlargement, 3 B1 Enlargement, enlarge, enlarged If more than one
 > transformation is
@@ -353,7 +416,10 @@ On the grid, draw and label triangle C. Triangle D is the image of triangle C un
 ![grid — official paper figure (qp.pdf p.12) — shared with asset_5_b_grid_stem](assets/asset_5_b_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct reflection 1 B1
 > (−2, 1),(−2, 4),(−3, 3)
@@ -367,7 +433,10 @@ On the grid, draw and label triangle D. Triangle D is the image of triangle A un
 ![grid — official paper figure (qp.pdf p.12) — shared with asset_5_b_grid_stem](assets/asset_5_b_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 3 12 7 8
 > × + × + × oe answer to (b))
@@ -394,7 +463,10 @@ Find the matrix $\mathbf{N}$.
 ![grid — official paper figure (qp.pdf p.12) — shared with asset_5_b_grid_stem](assets/asset_5_b_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\begin{pmatrix} 0 & 2 \\ -2 & 0 \end{pmatrix}$ $\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}$  or
 > 
@@ -429,7 +501,10 @@ M is the midpoint of PQ so that XM is an axis of symmetry of the pentagon.
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_6_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (MR =) √(6² + 12²)  (= √180 = 6√5 = 13.4...)  M1
 > 
@@ -467,7 +542,10 @@ Complete the table of values for $y = 5 - \frac{x}{2} - x^2$
 | $y$ | $-9$ |  | $2$ | $4.5$ |  | $3.5$ | $0$ |  |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −2.5, 5, −5.5 2 B2 all correct, B1 for 2 correct
 
@@ -486,7 +564,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![figure — official paper figure (qp.pdf p.20)](assets/asset_7_7-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for at least 6 points plotted correctly ft table
 > A1 a fully correct graph where all points have been
@@ -500,7 +581,10 @@ On the grid opposite, plot the points from your completed table and join them to
 Using x your curve, find an estimate of the maximum value, to one decimal place, of y=5- a x?
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5.1 1 B1ft their graph (must be 1 dp and not part of a
 > coordinate)
@@ -512,7 +596,10 @@ Using x your curve, find an estimate of the maximum value, to one decimal place,
 xUse your curve to find the range of values of x, to one decimal place, for which 5 - 5 -x?>3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −1.7 ≤ x ≤ 1.2 2 B2ft oe eg 1.2 ≥ x ≥ −1.7 or [−1.7, 1.2] ft from their
 > graph and not from calculation (allow 2 dp but readings
@@ -528,7 +615,10 @@ xUse your curve to find the range of values of x, to one decimal place, for whic
 By drawing a suitable straight line on the grid, find estimates, to one decimal place, for the solutions of the equation $3 - x - x^2 = 0$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for $y = 0.5x + 2$ stated or shown in working,
 > eg $5 - 0.5x - x^2 = 2 + 0.5x$
@@ -552,7 +642,10 @@ The functions f and g are defined as fixr3x-5 gixre 2x —3
 State the value of x that must be excluded from any domain of g.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.5 1 B1
 
@@ -563,7 +656,10 @@ State the value of x that must be excluded from any domain of g.
 Find gf(4) The function h is defined as h:ixre x where x # 3 x_
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > f(4) = 7 2 M1
 > 1 A1
@@ -575,7 +671,10 @@ Find gf(4) The function h is defined as h:ixre x where x # 3 x_
 Solve fh(x) = 7
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6x 3 2x
 > − 5(= 7) or 3x – 5 =7 M1 allow 3. − 5(=7)
@@ -592,7 +691,10 @@ Solve fh(x) = 7
 Express the inverse function h™! in the form ht! : x +>...
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2x 2y 3 M1
 > y= x=
@@ -618,7 +720,10 @@ Show your working clearly.
 Give your solutions in the form $a \pm \sqrt{b}$ where $a$ and $b$ are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg $\dfrac{1(x - 3)}{(2x - 3)(x - 3)} + \dfrac{2x(2x - 3)}{(2x - 3)(x - 3)}$  (= 1)  oe
 > 
@@ -654,7 +759,10 @@ The pyramid is divided into a smaller right square-based pyramid of height 10 cm
 Calculate the volume, in cm³, of the smaller pyramid.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Volume = 1³ : 2³  oe  or
 > side of square base of pyramid = √(960 × 3 ÷ 20)  (= 12)
@@ -674,7 +782,10 @@ Calculate the volume, in cm³, of the smaller pyramid.
 Calculate the total surface area, in cm² to 3 significant figures, of the frustum of the pyramid.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg 960 × 3 ÷ 20 + “120” × 3 ÷ 10  or  12² + 6²  or  144 + 36
 > 
@@ -715,7 +826,10 @@ s = t³ − 7t² − 5t + 121    (t ⩾ 0)
 Find the displacement, in metres, of P from O when P is instantaneously at rest.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (v =) 3t² − 14t − 5
 > 
@@ -757,7 +871,10 @@ Calculate, in its simplest form, the ratio OR : RB
 ![diagram — official paper figure (qp.pdf p.34) — shared with asset_11_q_diagram_stem](assets/asset_11_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\overrightarrow{AP} = \frac{2}{3}\mathbf{b} - \frac{2}{3}\mathbf{a}$  or  $\overrightarrow{PA} = \frac{2}{3}\mathbf{a} - \frac{2}{3}\mathbf{b}$  or
 > $\overrightarrow{BP} = \frac{1}{3}\mathbf{a} - \frac{1}{3}\mathbf{b}$  or  $\overrightarrow{PB} = \frac{1}{3}\mathbf{b} - \frac{1}{3}\mathbf{a}$  or

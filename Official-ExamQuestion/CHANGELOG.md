@@ -1,5 +1,151 @@
 # CHANGELOG — official_examq_extract.py (ADR-037 converter)
 
+## converter v0.37.0 — 2026-11-15 · the IAL Physics lane Wave F (T-OEQ-IAL-PHYSICS-1, RUN-006, F-IAL-3)
+
+- **The last RED resolved: the tranche stands at 27/27 GREEN.** The 2019-10
+  remedy investigation (F48 150/300dpi renders + tesseract OCR cross-check +
+  MS corroboration, evidence of record
+  `Official-ExamQuestion/ial-physics-19/evidence/wave-f/`) found the Wave-D/E
+  G1 label "F41 image-only pages 8+27" was a MISCLASSIFICATION: those pages
+  (and p17) are the paper's own PRINTED BLANK PAGES — the OCR source layer was
+  never needed; OCR served as the cross-check that adjudicated the real fix.
+- **The part-marker inner padding law (QP side)**: `L1_RE` now tolerates
+  `'(  b )'` shapes — the rulegen's positional reconstruction puts the staged
+  layout spaces inside the reconstructed parens (the QoWC star is the PDF-side
+  recovery), so 2019-10 13(b) `*(  b )` refused to match and the 6-mark QoWC
+  part was swallowed into part (a)'s problem_md (census read 5/11). The same
+  stray-padding class the MS side already acknowledged via pdftotext
+  `'(a )'` shapes. Post-fix: Q13 = (a) 5 + (b) 6 = 11, parts-sum True for all
+  17 questions; G2-D 32 parts at ≥0.95; 13(b) honestly `unmatched` +
+  review-queued (the QoWC indicative-content table does not auto-link — the
+  established 2019-06 16(c) behavior).
+- **The printed blank-page census law**: pages whose PDF text prints
+  "BLANK PAGE" are a distinct class — disclosed in the G1 details as
+  `blank_pages` (24 of 27 WPH11 slices carry them, e.g. 2019-10 [8, 17, 27])
+  and excluded from the F41 image-only/defect attribution. The old
+  sub-threshold census both mislabeled printed blanks as image-only (2019-10
+  pp8/27) and missed printed blanks above the threshold (2019-10 p17).
+- The committed Wave-F driver (`official_examq_wph11_wave_f_batch.py`) re-ran
+  the whole 27-slice tranche: 27/27 GREEN, NC 9/9 per slice; the 26
+  previously-green slices moved by the intended disclosed deltas only
+  (generated_utc/generator version strings, the blank_pages disclosure,
+  2026-06's MCQ edits[] tool string) — zero content drift; the repair table's
+  rules content is byte-identical (765 rules; only wave_meta run timestamps
+  moved). The Wave-E receipt's `parts_served: 908 "across the 26 green
+  slices"` figure is corrected of record: 908 was the ALL-27 total including
+  the RED slice's 31 parts — the 26-green figure was 877; the Wave-F census
+  of record is 909 parts across 27 green slices.
+
+## converter v0.36.0 — 2026-11-15 · the IAL Physics lane Wave E (T-OEQ-IAL-PHYSICS-1, RUN-005, F-IAL-1/F-IAL-2)
+
+- **The render-adjudication queue cleared**: all 12 Wave-D fail-closed slices
+  convert GREEN (G0–G7 + NC 9/9 + G3 keyed) — the tranche stands at 26/27
+  GREEN, 1 honest RED (2019-10 OCR remedy queued). The repair-rule generator
+  gains the per-line render-adjudication law (`RENDER_ADJUDICATED`, explicit /
+  byte-map / suppress forms, sha1-guarded per the F52 rules diff): the 2024+
+  SymbolMT subsets are re-encoded per document, so cid truths are adjudicated
+  per line against 150/300dpi renders of record
+  (`Official-ExamQuestion/ial-physics-19/evidence/wave-e/`) — the same 0x1F is
+  '−' in 2025-10, '°' in 2024-10, '×' in 2026-06 p5, '=' in 2026-06 p8, 'Δ' on
+  the 01A formula sheet, and within 2024-06 Q6 it is '−' (option B), '+' (option
+  C) and '−' (option D) on three lines the context classes cannot separate.
+- **Wave-E structural laws (converter)**: the 01A Answer-Book apparatus law
+  (the footer census dedupes to the first occurrence per question number; the
+  apparatus blocks — the answer grid + write-in pages — blank out of the
+  assembly layer; disclosed as `answer_book_apparatus`); the 01A part-marker
+  law (repeated-number markers '13 (a) (i)' and the QoWC shape '*16 (b)'
+  normalized for the part parser; disclosed as `answer_book_part_markers`);
+  the WPH11 MCQ law (an MCQ part prints exactly A–D — partial label runs are
+  the table-rows class and demote to structured with an edits[] disclosure —
+  2026-06 16(b)); the manifest fallback law (schema-v1 manifests without
+  series.normalized fall back to series.type, disclosed in G0; output dir
+  resolves through `dir_series_override` — the specimen slice lands at
+  `specimen/`).
+- **F-IAL-2 (defect finding, corrected)**: the N-family control selectors
+  carried a free variable (`next(p for q … for pp … if <pred on pp>)` yields
+  the enclosing-scope `p` — the G7 census loop's last part — instead of the
+  predicate-matched part). The N8 control therefore mutated the SERVED topic
+  (not its deep copy): every Wave-D-committed slice shipped with the last
+  part's mark_points bumped by +1 (15 slices × 1 part) while G7 had already
+  evaluated. All five selectors (N4/N6/N7/N8/N9) now yield the matched part;
+  a **post-control corpus integrity re-check** re-evaluates the sum law after
+  the controls and aborts before the dump (fail-closed). The landed layer was
+  re-derived: the 15 corrupted mark_points are corrected to the true values
+  (e.g. 2023-01 18(b) 4→3), disclosed per slice in the Wave-E receipts.
+- Repair table of record: 765 rules (413 WPH11 across 27 staged files + 352
+  maths-B legacy), sha256 `55c4a852…`; the maths-B rules byte-unchanged.
+- Version-constant note: the Wave-D release declared v0.35.0 while the
+  constant stayed 0.34.0 — bumped to 0.36.0 here (label-only defect).
+
+## converter v0.35.0 — 2026-11-14 · the IAL Physics lane (T-OEQ-IAL-PHYSICS-1, Wave D, F-IAL-1)
+
+- The WPH11 lane lands as SPECS["wph11"] (lane ial-physics-19, 2018 spec Unit 1
+  Mechanics and Materials): paper_totals {"01": 80, "01A": 80}; footer law
+  '(Total for Question N = X marks?)' (the 4MB1 singular-mark family);
+  staging_prefixed txt/manifest law (official-WPH11-<paper>-<series>-*.txt /
+  manifest-WPH11-<series>-<paper>.yaml — the F52 repair-table keys) with
+  per-layer fallback; the 4MB1 implicit-single-part law generalized to the
+  lane flag; G6 no-registry posture (documented gap, honest pending-llm).
+- Wave B (RUN-002): the source-layer repair generator
+  `scripts/official_examq_wph11_rulegen.py` — the F48/F52 class decode for the
+  -29 ASCII shift + custom-cmap glyph slots (í→−, ò→½, ¶→’, î→×, ı→σ, İ→ε,
+  ș→θ, Ș→η, ȡ→ρ, Ȉ→Σ, \u05cb→θ, ±(cid 0xB1)→−, (cid:3032)→invisible,
+  (cid:652)→π, (cid:117)→×), the font-aware difflib alignment on raw byte
+  values, PDF-only broken-char recoveries (the wrap-split '9' of '9.81', the
+  dropped '(' of bracketed expressions — size-gated against the box-edge
+  furniture), top-band visual-line clustering (raised superscripts must sort
+  with their base line), and per-line sha1-guarded rules into the text-repairs
+  table. 2020 radical-option rows restored render-evidenced ('√75g − √30g' —
+  the F52 ∠ precedent). Visual-line separator controls (\x1c-\x1f) are
+  shifted printables, not whitespace.
+- Wave C (RUN-003, F-IAL-4): the Section A MCQ laws — the article-'A' stem
+  cannot hijack the option run (WPH11 last-complete-run selection), bare-label
+  option rows, whole-label-strip rows (STRICT expected sequence after the
+  2022-10 'A E' energy-symbol lesson), stacked-fraction content tolerance,
+  the inverted positive '<L> is the only correct answer' (2022-01 MS law),
+  the L1_RE QoWC-asterisk tolerance ('*(c)'), and the N4/N5 control target
+  selection (the paraphrase-resistance law bites at ≥104-word blocks;
+  shorter corpora report N5 honestly inapplicable). WPH11 staged streams
+  FAIL CLOSED on any surviving C0 byte; the page-level figure-anchoring path
+  decodes the same shift class instead (raw+0x1D).
+- Wave D (RUN-004): the tranche matrix — 14/27 slices GREEN (G0-G7 + NC 9/9 +
+  G3 10/10 keyed on every green slice), 1 RED (2019-10 F41 image-only pages),
+  12 fail-closed to the render-adjudication queue. `LANE-STATUS.md` is the
+  disclosure of record; the receipts live in the wave dossier.
+
+## converter v0.34.0 — 2026-11-13/14 · the canonical solution contract (T-OEQ-SOLUTION-CONTRACT-1, F-SC1)
+
+- The contract (`SOLUTION-CONTRACT.md`, law of record): schema bumps to
+  `syllabai.official-paper-questions/0.3` — `solution_md` is the
+  SyllabAI-authored teaching explanation (explicit authorship + review
+  provenance, serving-allowed only at `authored_verified`); the verbatim MS
+  block relocates to `official_mark_scheme.text_md` (grading evidence of
+  record, never deleted, `correction_history` carried); `mark_points[]`
+  unchanged (official awardable criteria, sum law intact).
+- Converter: `build_solution` relocates the MS block per S-L4 and emits
+  `solution_status`/`solution_provenance` (the enrichment-ledger overlay
+  stamps authored_verified where a reviewed SOLUTION-ENRICH entry exists —
+  honest `missing` otherwise, never padded); G7 rebuilt as the
+  solution-contract gate (status declaration + provenance + no-masquerade +
+  evidence presence + sum law); negative controls re-targeted (N1/N2/N3
+  plus the contract battery L1–L7).
+- Migration tool `scripts/official_examq_solution_migrate.py` (deterministic,
+  idempotent — dry-run 175/175 already-0.3): 175 topic.json converted,
+  receipts agg relocated 4,689 + authored 2,607 + preserved_pending 2 +
+  already_absent 6; questions.md re-rendered under the 0.3 renderer law.
+- G8 becomes the authored-coverage & readiness audit
+  (`scripts/official_examq_g8_solution_audit.py` →
+  `G8-SOLUTION-AUDIT.{json,md}`): chemistry SERVING-READY (2,607/2,607),
+  physics + maths-B honestly NOT (missing disclosed, never fabricated).
+- Exporter: precedence law (authored_verified → authored solutionMd, else
+  null + additive `solutionStatus`; 0.2 corpora keep the F-W20-3 bridge) and
+  the S-L1 masquerade refusal FAIL-CLOSED at the emitted string
+  (`export_masquerade_refusal`, containment ≥0.95 vs the part's own MS
+  evidence — run-001 addendum: comment-only before, now enforced + tested).
+- CI: the solution-contract battery (L1–L7, 21 checks) wired into
+  scripts-tests.yml corpus-gates (+ `Official-ExamQuestion/census` in
+  sparse-checkout).
+
 ## exporter-v6+F127 — 2026-10-31 · the Mode-A notation pass (T-OEQ-NOTATION-1) — converter & exporter unchanged
 
 - The wave: flat print notation (PDF text layer flattened the QP's true sub/superscripts) repaired

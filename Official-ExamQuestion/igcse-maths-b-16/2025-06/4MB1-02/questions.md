@@ -1,6 +1,6 @@
 # 4MB1/02 — 2025-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2025-06:4MB1/02` · qp sha256 `a16203fbf2c38d66…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2025-06:4MB1/02` · qp sha256 `a16203fbf2c38d66…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (3 marks)
 
@@ -11,7 +11,10 @@ Charles asks each of the students in his class which flavour of ice cream they p
 Charles asks each of the students in his class which flavour of ice cream they prefer. There are 30 students in his class. He uses the information he collects to draw this accurate pie chart. mint fudge vanilla strawberry chocolate Find how many of the 30 students prefer chocolate ice cream.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 84 (±2) seen or 276 (±2) 3 B1 may be seen in a calculation. May be implied
 > by oe
@@ -39,7 +42,10 @@ P Q Scale: 1 cm represents 2 metres S R The trapezium PQRS is a scale drawing of
 Construct the locus of all points inside the trapezium that are 6 metres from P
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > an arc centre P with radius 1 B1 for a correct arc
 > 3 cm NB The arc does not have to touch/cross PQ and PS
@@ -51,7 +57,10 @@ Construct the locus of all points inside the trapezium that are 6 metres from P
 Construct the locus of all points inside the trapezium that are 12 metres from QR
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a line parallel to QR drawn 1 B1 for a correct line
 > 6 cm from QR NB The line does not have to touch/cross PQ and SR
@@ -63,7 +72,10 @@ Construct the locus of all points inside the trapezium that are 12 metres from Q
 Using ruler and compasses only and showing all your construction lines, construct the locus of all points inside the trapezium that are equidistant from PS and RS Abdul is going to put a fountain in his garden. The fountain must be greater than 6 metres from P greater than 12 metres from QR closer to PS than to RS
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a correct bisector with arcs 2 B2 for a correct bisector with arcs that have been drawn
 > shown from a point on SP (x) and a point on SR (y) such that Sx =
@@ -82,7 +94,10 @@ Using ruler and compasses only and showing all your construction lines, construc
 Show, by shading, the region in which Abdul can place the fountain. Label the region R
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct region indicated 1 B1ft only follow through if they have an arc centre P and a
 > line parallel to QR and at least B1 for part (c) with the 3
@@ -101,7 +116,10 @@ Show, by shading, the region in which Abdul can place the fountain. Label the re
 Write 34 700 000 in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.47 ×107 1 B1 cao
 
@@ -112,7 +130,10 @@ Write 34 700 000 in standard form.
 Write 9.8 10 3 as an ordinary number. x 5.4 10121 y 2 10120
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.0098 1 B1 cao
 
@@ -123,7 +144,10 @@ Write 9.8 10 3 as an ordinary number. x 5.4 10121 y 2 10120
 Calculate xy Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 108 ×10240 or 10.8 ×10241 or 1.08 ×10n or k ×10242 2 M1 where n is any integer or 1 ≤ k < 10
 > or for a correct answer in any form
@@ -136,7 +160,10 @@ Calculate xy Give your answer in standard form.
 Calculate x + y Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (54 ×10 ) + ( 2 ×10 ) or (5.4 ×10 ) + ( 0.2 ×10 ) or
 > 120 120 121 121 2 M1 where n is any integer or 1 ≤ k < 10
@@ -160,7 +187,10 @@ Calculate the area, in m² to 3 significant figures, of the sector ADB Grass is 
 …………… m²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 50 125 2 M1 a correct method to find the area
 > × π × 52 [= π = 10.908...] of the sector. May be implied by
@@ -177,7 +207,10 @@ Calculate the area, in m² to 3 significant figures, of the sector ADB Grass is 
 Calculate, in g to the nearest g, the weight of grass seed needed to cover this section of the park. Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > BC = 5sin 40 or BC = 5cos 50 [=3.213938048] 4 M1 for a correct method to find BC
 > CD = 5cos 40 or CD = 5sin 50 [=3.830222216] or CD May be implied by awrt 3.2 or
@@ -222,7 +255,10 @@ A company buys blankets, cushions and towels in the ratios number of blankets : 
 Calculate the number of blankets that the company buys. The company sells each cushion for £15.95 The company makes a profit of 16% on each cushion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3850 2 3850
 > ×2 M1 for × n where n = 2 or 3 or 6
@@ -236,7 +272,10 @@ Calculate the number of blankets that the company buys. The company sells each c
 Calculate, in £, how much the company pays for each cushion. The company buys 1500 small towels for £7 each and 600 large towels for £11 each. In January, it sells of the small towels for £15 each and 95% of the large towels for £18 each. The remaining towels were given away for free.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15.95 2 15.95
 > ×100 M1 for x ×1.16 = 15.95 or x ×116 = 15.95 or
@@ -250,7 +289,10 @@ Calculate, in £, how much the company pays for each cushion. The company buys 1
 Calculate the percentage profit that the company makes in January. Give your answer to one decimal place. The company buys some items from a new supplier. The company spends \$9460 Using the exchange rate of £1 = \$1.23
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1500 × 7 + 600 ×11(= 10500 + 6600 = 17100) 4 M1 for a correct method to find the total cost of the
 > towels. May be seen as two separate calculations and
@@ -277,7 +319,10 @@ Calculate the percentage profit that the company makes in January. Give your ans
 calculate the amount, in £ to the nearest £, that the company spends with this new supplier.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7691 1 B1 awrt 7691
 
@@ -293,7 +338,10 @@ The Venn diagram shows information about the number of students in a school who 
 Find the value of x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 21 + x + 37 = 2(10 + 21) 2 M1 for a correct equation May be implied a correct answer
 > on its own
@@ -306,7 +354,10 @@ Find the value of x
 Find the number of these students who are not members of the Chess Club.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 50 1 B1 cao
 
@@ -317,7 +368,10 @@ Find the number of these students who are not members of the Chess Club.
 Find the number of these students who are members of all three clubs.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 21 1 B1 cao
 
@@ -328,7 +382,10 @@ Find the number of these students who are members of all three clubs.
 Find n B C ' At the start of 2022, the Drama Club had 80 members. From the start of 2022 until the start of 2023, the number of members of the Drama Club increased by 12.5% From the start of 2023 until the start of 2024, the number of members of the Drama Club increased by 30%
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 71 1 B1 cao
 
@@ -339,7 +396,10 @@ Find n B C ' At the start of 2022, the Drama Club had 80 members. From the start
 Calculate the number of students who were members of the Drama Club in 2024
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 80 ×1.125 ×1.3 2 M1 correct method to find no of students
 > Condone 80 ×112.5% ×130% May be seen as separate
@@ -364,7 +424,10 @@ Complete the tree diagram below. First counter Second counter red red yellow red
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_7_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 5 9 5 10 4
 > B2 for LH branch oe and RH branches oe
@@ -382,7 +445,10 @@ Complete the tree diagram below. First counter Second counter red red yellow red
 Calculate the probability that the two counters taken are the same colour. Bag B contains 4 red counters and 3 yellow counters. The two counters that have been taken from bag A are both placed into bag B so that there are a total of 9 counters in bag B. A counter is then taken at random from bag B. Given that each of the two counters taken from bag A and the one counter taken from bag B are all the same colour …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 9 5 4 2 M1 fully correct method ft their tree diagram
 > × " "+ " "× " " or
@@ -398,7 +464,10 @@ Calculate the probability that the two counters taken are the same colour. Bag B
 calculate the probability that the three counters are all red.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 10 9 6 ⎞ ⎛ 5 4 5⎞ 3 M2 probability of all the same colour ft their tree diagram. Do
 > ⎜ × " "× ⎟ + ⎜ " "× " "× ⎟ not ft any probability greater than 1
@@ -426,7 +495,10 @@ y cm x cm 2x cm Figure 2 Figure 2 shows a solid cuboid with length 2x cm, width 
 Show that S 4 x 2 x Given that the minimum value of S is 400
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2x 2 y = a oe 4 M1 for a correct expression for the volume of the cuboid
 > [ S =] 2 × 2 x 2 + 2 × xy + 2 × 2 xy[= 4 x 2 + 6 xy] M1 for a correct expression for the surface area of the cuboid.
@@ -448,7 +520,10 @@ Show that S 4 x 2 x Given that the minimum value of S is 400
 Find, to 3 significant figures, the value of a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > S = 4 x 2 + 3ax −1 5 3a dS
 > −1 −2
@@ -489,7 +564,10 @@ X M Diagram NOT F E accurately drawn A D O B C Figure 3 Figure 3 shows a solid r
 Find the area, in cm² to one decimal place, of the hexagonal base.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 60° or 120° or 30° 3 M1 for seeing any of these angles. May be
 > seen in the diagram or embedded in a
@@ -566,7 +644,10 @@ Find the area, in cm² to one decimal place, of the hexagonal base.
 Calculate the size, in degrees to 3 significant figures, of ∠AMX Show all your working. Area of triangle = absinC Cosine rule : a b c 2bc cos A 2 2 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 M1 for correct use of Pythagoras to find XA or XD
 > [ XA = XD = ] 5 + 3 = 2
@@ -662,7 +743,10 @@ f(x) x 3 3 x
 Use the factor theorem to show that that x 2 is a factor of f( x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 2) − 3 ( 2) − 2 2 M1 Attempt to find f (±2) (M0 if long division used)
 > ( 2) − 3( 2) − 2 = 0 A1 Find f(2) must see working including the “ = 0”
@@ -675,7 +759,10 @@ Use the factor theorem to show that that x 2 is a factor of f( x)
 Hence, factorise f( x) completely.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡⎣( x − 2 ) ⎤⎦ ( x 2 + 2 x + 1) 2 1 0 –3 –2
 > 3 M1 (For any two terms of the quadratic factor).
@@ -699,7 +786,10 @@ Complete the table of values for y x 3 3 x Give your values of y to one decimal 
 ![figure — official paper figure (qp.pdf p.21)](assets/asset_10_10-c.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0, −0.6, −3.1 2 B2 All values correct to 1 dp or better
 > (actual values are 0, −0.625, −3.125)
@@ -720,7 +810,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![grid — official paper figure (qp.pdf p.27)](assets/asset_10_d_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Curve drawn 3 B3 Fully correct smooth curve ±1 small square. Allow if curve goes
 > through points, even if the points are not plotted.
@@ -740,7 +833,10 @@ By drawing a suitable straight line on the grid, find an estimate, to one decima
 ![grid — official paper figure (qp.pdf p.27) — shared with asset_10_d_grid](assets/asset_10_d_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 for identifying the required line` (allow 0.5 x + 1 or f ( x) = 0.5 x + 1 )
 > x³ − 3x − 2 = 0.5 x + 1 or y = 0.5 x + 1
@@ -766,7 +862,10 @@ The functions f, g and h are defined as f : x ↦ 6 − x² 0< x<3 x 1 g : x ↦
 Write g(x) as a single fraction in its simplest form. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡⎣ x 2 + 6 x + 8 = ⎤⎦ ( x + 4)( x + 2) 3 B1 factorising quadratic
 > x+x+4 ⎡ 2x + 4 2( x + 2) ⎤ M1 for writing both fractions with a common denominator
@@ -788,7 +887,10 @@ Write g(x) as a single fraction in its simplest form. Show clear algebraic worki
 Find hf(2)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 − 1 x² + 5 2 M1 for f(2) = 4
 > f (2) = 4 or
@@ -809,7 +911,10 @@ Find hf(2)
 Find the inverse function h–1 in the form h −1 : x ↦ ... Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 xy + 3 y = x + 5 4 M1 For a correct expression.
 > May use 2 other letters eg 2 xy + 3x = y + 5 (from
@@ -833,7 +938,10 @@ Find the inverse function h–1 in the form h −1 : x ↦ ... Give your answer 
 Solve the equation hh( x) = x Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x+5 5 − 3x 3 M1 for recognising that question can be answered by
 > =" " oe
@@ -877,7 +985,10 @@ Triangle A and triangle E are drawn on the grid opposite.
 Describe fully the single transformation that maps triangle A onto triangle E Triangle A is transformed to triangle B under a reflection in the y-axis.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Enlargement 3 B1 Allow enlarge. Do not allow bigger
 > B0 if multiple transformations stated. Multiple transformations are when
@@ -897,7 +1008,10 @@ On the grid, draw and label triangle B Triangle A is transformed to triangle C u
 ![grid — official paper figure (qp.pdf p.35)](assets/asset_12_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 2 B2 correct triangle drawn (–2, 1) (–5, 1) (–3, 4)
 > triangle B Award 2 marks for a correct triangle drawn irrespective of working in the
@@ -915,7 +1029,10 @@ On the grid, draw and label triangle C
 ![grid — official paper figure (qp.pdf p.35) — shared with asset_12_b_grid](assets/asset_12_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for a triangle translated either 4 units to the right or 3 units down.
 > Correct A1 correct triangle drawn (6, –2) (9, –2) (7, 1) Ignore triangle C not
@@ -931,7 +1048,10 @@ On the grid, draw and label triangle D Triangle F is transformed to triangle A u
 ![grid — official paper figure (qp.pdf p.35) — shared with asset_12_b_grid](assets/asset_12_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −2 1 ⎞ ⎛ 2 3 5 ⎞ 3 M1 for the intention to multiply the right way. Points can be in any order.
 >  May be implied by writing the matrices in the correct order or correctly
@@ -956,7 +1076,10 @@ calculate the value of k.
 ![grid — official paper figure (qp.pdf p.35) — shared with asset_12_b_grid](assets/asset_12_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −2 1 ⎞ ⎛ k −5 ⎞ 4 M1 for intention to multiply the two matrices, implied by one correct value
 >  or once multiplied or finding the determinant of the two matrices

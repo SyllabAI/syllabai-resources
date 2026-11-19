@@ -1,6 +1,6 @@
 # 4PH1/2PR — 2021-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-01:4PH1/2PR` · qp sha256 `527709a1d1c40787…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-01:4PH1/2PR` · qp sha256 `527709a1d1c40787…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (9 marks)
 
@@ -18,7 +18,10 @@ Which section of the graph shows when the substance is melting?
 ![graph — official paper figure (qp.pdf p.4)](assets/asset_1_a_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B – QR;
 > A is not correct as the substance is a solid
@@ -39,7 +42,10 @@ Which section of the graph shows when all the substance is a solid?
 ![graph — official paper figure (qp.pdf p.4) — shared with 1(a)(i)](assets/asset_1_a_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A – PQ;
 > B is not correct as the substance is part solid,
@@ -54,7 +60,10 @@ Which section of the graph shows when all the substance is a solid?
 Draw particles in the box to show the arrangement of particles when the substance is a gas.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any irregular, spaced out collection of particles;
 
@@ -70,7 +79,10 @@ Which of these statements best describes the motion of particles in a gas?
 - **(D)** they move quickly and randomly  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D – they move quickly and randomly;
 > A is not correct as this is how particles in a solid
@@ -87,7 +99,10 @@ Which of these statements best describes the motion of particles in a gas?
 Name a piece of apparatus that could be used to measure the temperature of the substance.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > thermometer; allow temperature sensor,
 > temperature probe
@@ -99,7 +114,10 @@ Name a piece of apparatus that could be used to measure the temperature of the s
 Determine the boiling point of this substance. boiling point = °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 80 (°C);
 
@@ -110,7 +128,10 @@ Determine the boiling point of this substance. boiling point = °C
 The substance has a mass of 1.2 kg. Calculate the energy required to raise the temperature of the substance from 10 °C to 37 °C. [assume specific heat capacity of substance = 840 J/kg °C] energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > temperature difference = 27 (°C);
 > substitution; allow ECF from incorrect
@@ -136,7 +157,10 @@ The diagram shows a metal block on top of a wooden block. The metal block is hel
 The weight of the metal block acts through point G. Give the name of point G.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > centre of gravity / centre of mass; allow centre of weight
 
@@ -147,7 +171,10 @@ The weight of the metal block acts through point G. Give the name of point G.
 Name a piece of apparatus that could be used to measure the weight of the metal block.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > balance / newtonmeter; allow newton scales
 > ignore scales
@@ -159,7 +186,10 @@ Name a piece of apparatus that could be used to measure the weight of the metal 
 State the formula linking moment, force and perpendicular distance from the pivot.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > moment = force × (perpendicular) distance; allow standard
 > symbols and
@@ -174,7 +204,10 @@ State the formula linking moment, force and perpendicular distance from the pivo
 The weight of the metal block is 0.68 N. Show that the moment of the weight of the metal block about point P is approximately 2.9 N cm.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > e.g.
@@ -187,7 +220,10 @@ The weight of the metal block is 0.68 N. Show that the moment of the weight of t
 Force F is applied to the metal block to stop it from moving. Calculate the magnitude of force F. force F = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that anti-clockwise moment = clockwise stated or implied by
 > moment; working
@@ -215,7 +251,10 @@ The diagram shows an air track that can be used to investigate motion without fr
 Explain the direction of the force acting on magnet A from magnet B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (to the) left; allow towards A, away
 > from B
@@ -230,7 +269,10 @@ Explain the direction of the force acting on magnet A from magnet B.
 State the total momentum of glider A and glider B after the collision. total momentum = kg m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.045 (kg m/s); allow ‘the same’
 
@@ -241,7 +283,10 @@ State the total momentum of glider A and glider B after the collision. total mom
 After the collision, the momentum of glider A is 0.021 kg m/s to the left. Calculate the momentum of glider B after the collision. momentum of glider B = kg m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > momentum of B after collision = 0.045 – (-0.021);
 > evaluation;
@@ -257,7 +302,10 @@ After the collision, the momentum of glider A is 0.021 kg m/s to the left. Calcu
 The time taken for glider B to change its momentum is 0.19 seconds. Calculate the average force on glider B that causes this change in momentum. average force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into allow ECF from (ii)
 > F = change in momentum / time taken;
@@ -274,7 +322,10 @@ The time taken for glider B to change its momentum is 0.19 seconds. Calculate th
 Give the direction of the force on glider B from glider A.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (to the) right; allow towards B, away
 > from A
@@ -292,7 +343,10 @@ Give the direction of the force on glider B from glider A.
 State the formula linking the speed, frequency and wavelength of a wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > speed = frequency × wavelength; allow standard
 > symbols and
@@ -306,7 +360,10 @@ State the formula linking the speed, frequency and wavelength of a wave.
 Use the oscilloscope trace to calculate the speed of the wave. speed = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > determination of period;
 > conversion from ms to s;
@@ -329,7 +386,10 @@ Use the oscilloscope trace to calculate the speed of the wave. speed = m/s
 Another student uses this method to determine the speed of sound. Step 1 The student stands 50 m away from her teacher, measuring the distance with a metre ruler. Step 2 The teacher makes a loud sound and flashes a light at the same time. Step 3 The student starts the stopwatch when she sees the flash of light. Step 4 She stops the stopwatch when she hears the loud sound. The speed of sound is calculated using the formula distance speed of sound = time taken Evaluate whether this method could produce an accurate value for the speed of sound in air.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from: ignore descriptions of
 > different experimental
@@ -369,7 +429,10 @@ An aircraft travels along a runway.
 The aircraft starts from rest and has a constant acceleration of 4.1 m/s². Calculate the distance required to reach take‑off speed of 75 m/s. distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow alternative
 > method of finding the
@@ -392,7 +455,10 @@ The aircraft starts from rest and has a constant acceleration of 4.1 m/s². Calc
 Explain what is meant by background radiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea of radiation that is always present /
@@ -409,7 +475,10 @@ Explain what is meant by background radiation.
 Suggest why there is a limit to the number of hours that an airline pilot can fly at maximum height.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. idea that excessive exposure time can be
@@ -436,7 +505,10 @@ The Big Bang theory describes the evolution of the universe.
 Explain how cosmic microwave background radiation (CMBR) supports the Big Bang theory.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. CMBR appears to be the same in all directions /
@@ -457,7 +529,10 @@ Explain how cosmic microwave background radiation (CMBR) supports the Big Bang t
 Hydrogen gas in a laboratory on Earth emits light with a wavelength of 605 nm. A distant galaxy contains hydrogen which emits light of the same wavelength. The wavelength of the light from the distant galaxy is measured as 683 nm on Earth. Calculate the speed of the distant galaxy. [speed of light = 3.0 × 10⁸ m/s] speed = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > change in wavelength = 78 (nm); ignore units
 > substitution;
@@ -484,7 +559,10 @@ The diagram shows part of a device used to demonstrate electrostatic charge. wat
 Negatively charged water droplets fall into bucket A. Describe how bucket A becomes negatively charged.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > movement of electrons;
 > bucket gains electrons; scores both marks
@@ -496,7 +574,10 @@ Negatively charged water droplets fall into bucket A. Describe how bucket A beco
 Explain why the negatively charged droplets spread out as they fall.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (droplets in each stream are) like/same charge;
 > (like charges) repel; ignore attraction to
@@ -509,7 +590,10 @@ Explain why the negatively charged droplets spread out as they fall.
 A droplet hits bucket A with a speed of 3.8 m/s. Calculate the kinetic energy of the droplet when it hits bucket A. [mass of droplet = 6.2 × 10⁻⁹ kg] kinetic energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of KE = ½mv²; stated or implied by
 > working
@@ -529,7 +613,10 @@ A droplet hits bucket A with a speed of 3.8 m/s. Calculate the kinetic energy of
 The total charge stored in bucket A is –1.1 × 10⁻¹⁰ C. This charge passes through the air between the buckets in 9.2 × 10⁻³ s, causing a spark between bucket A and bucket B. Calculate the mean current between the buckets. mean current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into Q = It; stated or implied by
 > working
@@ -547,7 +634,10 @@ The total charge stored in bucket A is –1.1 × 10⁻¹⁰ C. This charge passe
 The spark transfers a charge of –1.1 × 10⁻¹⁰ C. The mean voltage between the buckets is 1.7 kV. Calculate the energy transferred by the spark. energy transferred = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into E = QV; allow valid substitution
 > into E=VIt
@@ -575,7 +665,10 @@ The diagram shows a step‑down transformer. primary coil (160 turns) iron core 
 Explain the operation of a step‑down transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. idea that step-down means secondary allow RA
@@ -599,7 +692,10 @@ Explain the operation of a step‑down transformer.
 State the formula linking input voltage, output voltage and the turns ratio of a transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (Np/Ns) = (Vp/Vs); allow any correct
 > rearrangement
@@ -620,7 +716,10 @@ State the formula linking input voltage, output voltage and the turns ratio of a
 Calculate the output voltage for the transformer. voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;

@@ -1,6 +1,6 @@
 # 4MB1/01R — 2019-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-06:4MB1/01R` · qp sha256 `7c5e919e253cda4d…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-06:4MB1/01R` · qp sha256 `7c5e919e253cda4d…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Find the Lowest Common Multiple (LCM) of 60 and 135 Show your working clearly.
 Find the Lowest Common Multiple (LCM) of 60 and 135 Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 60, 120, 180, 240, 300, 360, 420, 480, 540, ... M1 for a correct list of multiples up to 540 or 60 and 135 written as a correct
 > 135, 270, 405, 540, ... product of primes - factors may be on ends of trees or in ladder diagrams (so
@@ -41,7 +44,10 @@ The nth term of a sequence is given by 9n − 7 Determine whether 214 is a term 
 The nth term of a sequence is given by 9n − 7 Determine whether 214 is a term of this sequence. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9n – 7 = 214 M1 or for working out the 24th and 25th terms
 > No and n = 2 A1 oe (e.g. No with either 24.5 or 24.6 (or better)) – for A1 must
@@ -70,7 +76,10 @@ Here are four numbers written in order of size. w 7 x 24 The range of the four n
 Here are four numbers written in order of size. w 7 x 24 The range of the four numbers is 18 The median of the four numbers is 10 Find the value of w and the value of x. w = x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7+ x
 > M1 for 24 – 18 (= 6) or = 10 oe or one value correctly stated
@@ -95,7 +104,10 @@ The diagram shows a right circular cylinder of radius 8 cm and height 12 cm. Cal
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_4_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > π × 8² × 12 M1 (or for 768π )
 > 2413 2 A1 accept answer in the range 2412 – 2413
@@ -113,7 +125,10 @@ Solve =9 x = ......................................................
 Solve =9 x = ……………Solve =9 x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2x 3 M1 (oe)
 > 2x = 5 × 9 + 3 or = 9+
@@ -133,7 +148,10 @@ Q = c² − 4c Work out the value of Q when c = −6 Q = .......................
 Q = c² − 4c Work out the value of Q when c = −6 Q = ……………Q = c² − 4c Work out the value of Q when c = −6 Q =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (−6)² − 4 ×−6 oe M1 (must include a bracket around the –6 unless recovered later)
 > e.g. 36 − − 24 or −6(−6 – 4) or for (+)36 or (+)24 seen in their working
@@ -154,7 +172,10 @@ Without using a calculator and showing all your working, work out 3 11 2 ÷ 4 12
 Without using a calculator and showing all your working, work out 3 11 2 ÷ 4 12 Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 11 12 33 11 33 M1
 > × or ÷ =
@@ -187,7 +208,10 @@ x 132° D C A, B, C and D are points on a circle, centre O. Angle ADC = 132° Ca
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_8_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for ABC = 48° or reflex AOC = 264° stated or marked on diagram
 > 96 2 A1
@@ -207,7 +231,10 @@ y = 4x3 − 7/x² dy Find dx dy = ……………dx
 y = 4x3 − 7/x² dy Find dx dy = dx
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 14
 > M1 for 12x² or 14x−3 oe (e.g. )
@@ -228,7 +255,10 @@ Given that a is a positive integer, expand and simplify fully 5a ( 20a + a 5a )
 Given that a is a positive integer, expand and simplify fully 5a ( 20a + a 5a )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for writing 100a 2 + a 25a 2 or 20a = 2 5a or for 10a or 5a²
 > 10a + 5a² 2 A1 or equivalent e.g. 5a ( 2 + a ) but A0 if correct answer replaced
@@ -252,7 +282,10 @@ A, C, B and D are four points on a circle. The chord AB intersects the chord CD 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_11_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (7 × 5) ÷ 4 or 5 × 7 = 4 × CP M1
 > oe e.g. 4CP = 35, ×7 =CP etc
@@ -275,7 +308,10 @@ y x=1 4 1 y= x x+y=6 O 1 2 3 4 5 6 7 x Write down the three inequalities that de
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_12_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x≥1 B1oe accept use of > oe (but B0 for 1 ≤ x ≤ 4 )
 > y ≥ ½x B1oe accept use of > oe (e.g. 2 y ≥ x or y − 12 x ≥ 0 etc.)
@@ -295,7 +331,10 @@ A motorbike was bought for £8600 The motorbike depreciated in value by 20% in t
 A motorbike was bought for £8600 The motorbike depreciated in value by 20% in the first year after it was bought and by 15% in each of the following years. Find the value of the motorbike exactly 3 years after it was bought. £
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.2 × 8600 (=1720) or 0.8 × 8600(=6880) M1 – award M1 only for 5848 (from 8600 × 0.8 × 0.85)
 > M0 for 4300 (reducing by 50%) unless first year explicitly seen
@@ -320,7 +359,10 @@ A= ⎜ B= ⎜ ⎝ 2 −1⎟⎠ ⎝ 2 y 7⎟⎠ ⎛ 8 27⎞ Given that 5A + nB = 
 A= ⎜ B= 2 −1 2 y 7 8 27⎞ Given that 5A + nB = ⎜ where n is an integer, ⎝ 1 −26 find the value of n, the value of x and the value of y. n = x = y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 20 15 ⎞ ⎛ 4 x⎞ M1 for correct matrix sum or 20 + 4n = 8 or −5 + 7n = −26 or
 >  + n oe ⎛ −12 12 ⎞
@@ -338,7 +380,10 @@ A= ⎜ B= 2 −1 2 y 7 8 27⎞ Given that 5A + nB = ⎜ where n is an integer, �
 x u 105 + y u 103 = k u 105 Express k in terms of x and y. Give your answer in its simplest form. k =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (x × 105 + y × 103) ÷ 105 oe M1 for dividing a correct expression in x and y by 105
 > x + y × 10−2 2 A1 oe (e.g. x + 10y2 or x + 100 or
@@ -359,7 +404,10 @@ x u 105 + y u 103 = k u 105 Express k in terms of x and y. Give your answer in i
 Calculate (8.5 u 1064) u (4 u 1068) Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for 34 × 10132
 > 3.4 × 10133 2 A1
@@ -382,7 +430,10 @@ The diagram shows triangle ACE. The point B on CA and the point D on CE are such
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_16_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7.15, 7.25, 9.25, 9.35, 15.35, 15.45 γ
 > B1 for one of the given values, accept 7.149 etc.
@@ -412,7 +463,10 @@ x F G E C The diagram shows three straight lines ABC, DBE and FECG. ∠ABD = 67�
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_17_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 67 + (180 – 123) or M1 – angle(s) could be shown on the diagram
 > 180 − [180− (67 + (180−123)] or
@@ -443,7 +497,10 @@ Martin, Jonas and Suzy are three art students. Martin has x crayons. Jonas has t
 Use all this information to write down an equation in x.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x + 3x + 3x – 7 oe M1
 > x + 3x + 3x – 7 = 56 oe 2 A1 – award if seen in working – condone incorrect simplification
@@ -455,7 +512,10 @@ Use all this information to write down an equation in x.
 Find the number of crayons Suzy has.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7x = 56 + 7 or x = 9 M1ft dep on 3 people’s crayons (so must have three terms in x) – must isolate x
 > terms correctly - award this mark if x = 9 stated in part (a)
@@ -476,7 +536,10 @@ The sum of the interior angles of a regular polygon is 2700° Calculate the size
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 a fully correct method to find the number of sides
 > + 4) or 180 ( n − 2 ) =
@@ -505,7 +568,10 @@ A B Diagram NOT (2 − √2 ) cm accurately drawn D C The diagram shows rectangl
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_20_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3(5 2 − 2) M1
 > oe
@@ -535,7 +601,10 @@ Solve the simultaneous equations 3x + 4y = 4.5 2x – 3y = 11.5 Show clear algeb
 Solve the simultaneous equations 3x + 4y = 4.5 2x – 3y = 11.5 Show clear algebraic working. x = y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6x + 8y = 9 OR 9x + 12y = 13.5 oe M1 for coefficient of x or y the same in both equations and correct operation to
 > 6x – 9y = 34.5 8x – 12y = 46 eliminate selected variable (condone one arithmetic error) or for correct
@@ -580,7 +649,10 @@ ABC is an isosceles triangle with AB = AC. D and E are the midpoints of the side
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_22_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for EC = DB together with D and E are midpoints (oe e.g. middle but must
 > be in words and not just shown algebraically) and one of: equal sides or
@@ -606,7 +678,10 @@ Given that = 32x × 3x + 1 9y find an expression for y in terms of x. Give your 
 Given that = 32x × 3x + 1 9y find an expression for y in terms of x. Give your answer in its simplest form. y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 3x
 > (3 ) M1 for one of (3 ) 3 3x 2 y
@@ -636,7 +711,10 @@ The scale drawing shows the positions of two posts, A and B. N N A B Scale: 1 cm
 Using ruler and compasses only, construct the locus of points that are equidistant from A and B. Given that C is also on a bearing of 250° from B …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 2 B2 correct perpendicular bisector of AB, with 2 sets of arcs and bisector drawn
 > bisector B1 for 2 sets of arcs with no line drawn or for a bisector drawn without arcs
@@ -649,7 +727,10 @@ Using ruler and compasses only, construct the locus of points that are equidista
 find and mark the position of C on the scale drawing with a cross (×). Label the cross C.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C correctly 2 A1 for C in the correct position
 > positioned
@@ -661,7 +742,10 @@ find and mark the position of C on the scale drawing with a cross (×). Label th
 Find by measurement from the scale drawing, the distance, in metres to the nearest metre, of C from A m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 210 – 230 1 B1
 > Inclusive
@@ -679,7 +763,10 @@ The line L1 has equation 5x + 4y = 16 The line L2 is parallel to L1 and passes t
 The line L1 has equation 5x + 4y = 16 The line L2 is parallel to L1 and passes through the point with coordinates (8, 15) L2 crosses the x-axis at the point A and the y-axis at the point B. Calculate the length, to the nearest whole number, of AB.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 5 M1 or for 5 × 8 + 4 × 15 (=100)
 > − x (+4) or gradient = −
@@ -709,7 +796,10 @@ The line L1 has equation 5x + 4y = 16 The line L2 is parallel to L1 and passes t
 Use the factor theorem to show that (2x − 1) is a factor of 6x3 + 23x2 − 5x − 4 6 x + 23 x − 5 x − 4 3 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Use of 0.5 in the factor theorem M1
 > 6 × 0.5³ + 23 × 0.5² − 5 × 0.5 – 4 = 0 Shown 2 A1 – must have = 0
@@ -721,7 +811,10 @@ Use the factor theorem to show that (2x − 1) is a factor of 6x3 + 23x2 − 5x 
 Hence, solve =0 2x − 1 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (3x².....) M1
 > (3x² + 13x + 4) A1 for correct 3TQ (correct 3TQ implies previous M mark)
@@ -748,7 +841,10 @@ The diagram shows quadrilateral ABCD. A 7.2 cm Diagram NOT accurately drawn B 12
 ![diagram — official paper figure (qp.pdf p.20)](assets/asset_27_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (AC²=)7.2² + 9² − 2 × 7.2 × 9 × cos(128°) M1 (correct application of cosine rule – condone if stated as AC)
 > 212.6... (=14.58...) A1
@@ -801,7 +897,10 @@ The incomplete table and incomplete histogram give information about the lengths
 ![table — official paper figure (qp.pdf p.None)](assets/asset_28_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.5 × 8 + 12.5 × 10 + 25 × 15 + 35 × 17 + 50 × M2 (Condone any one error only) if not M2 then
 > 25 award M1 for multiplication of all midpoints by frequencies (without addition) or
@@ -820,7 +919,10 @@ Complete the histogram and the table. Frequency density 0 10 20 30 40 50 60 Time
 ![table — official paper figure (qp.pdf p.None)](assets/asset_28_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for 30 × 1cm² = 75 cars or correct frequency densities (2.4, 2.7 and 0.9)
 > either stated by table or labelled on histogram or one correct value in table
@@ -847,7 +949,10 @@ Given that P is inversely proportional to the square of w and that P = 16 when w
 find the value of P when w = 12.5 P = Given also that P is inversely proportional to y and that P = 75 when y = 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > k M1
 > P= 2
@@ -863,7 +968,10 @@ find the value of P when w = 12.5 P = Given also that P is inversely proportiona
 find the value of y when w = 2 y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > k k M1 – obtaining correct value of k
 > P= , 75 = → k = 300

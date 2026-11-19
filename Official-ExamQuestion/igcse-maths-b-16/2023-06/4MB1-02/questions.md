@@ -1,6 +1,6 @@
 # 4MB1/02 — 2023-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-06:4MB1/02` · qp sha256 `db358a65167770fd…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-06:4MB1/02` · qp sha256 `db358a65167770fd…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -13,7 +13,10 @@ Colour Number of bricks red red 72° yellow green 50 Total 130 A bag contains re
 Find the number of red bricks. A box contains 9 red bricks and 6 green bricks only. Asha takes a brick from the bag and a brick from the box.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 72 360 2 M1 correct calculation or equation to find the number of
 > ×130 or x = 72 oe red bricks
@@ -29,7 +32,10 @@ Complete the tree diagram opposite.
 ![diagram — official paper figure (qp.pdf p.1) — shared with asset_1_b_diagram_stem](assets/asset_1_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for 2 correct probabilities.
 > Allow as decimals 0.62 (actual 0.61538…), 0.6, 0.4, 0.6
@@ -43,7 +49,10 @@ Complete the tree diagram opposite.
 Calculate the probability that exactly one of the bricks is green. Bag Box 15 green green 130 not green green not green not green
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 50 9 80 6 2 3 16
 > × " "+ " "× " " or M1ft their Tree diagram. Allow + May be seen on
@@ -69,7 +78,10 @@ A farmer grows 300 pumpkins. The pumpkins are small or medium or giant. It cost 
 Calculate the percentage profit the farmer makes on each small pumpkin he sells. The farmer sells each medium pumpkin for 20% more than he sells each small pumpkin.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.3 1.3 − 1.25 2 1.3n − 1.25n
 > or oe M1 Allow or 1.04 or 104
@@ -83,7 +95,10 @@ Calculate the percentage profit the farmer makes on each small pumpkin he sells.
 Calculate the price, in \$, that the farmer sells each medium pumpkin for. Of the 300 pumpkins, 28% are small.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.3 ×1.2 or 1.30 + 0.2 ×1.3 2 M1 Condone 1.25 × 1.2 or 1.25 + 0.2 ×1.25
 > 1.56 A1 cas
@@ -95,7 +110,10 @@ Calculate the price, in \$, that the farmer sells each medium pumpkin for. Of th
 Calculate the number of small pumpkins the farmer grows. The remaining pumpkins are medium or giant. The ratio of medium pumpkins to giant pumpkins is 3 : 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.28 × 300 2 M1
 > 84 A1 cas
@@ -107,7 +125,10 @@ Calculate the number of small pumpkins the farmer grows. The remaining pumpkins 
 Calculate the number of giant pumpkins the farmer grows. The farmer sells all of his giant pumpkins for the same price. The farmer’s profit from giant pumpkins is 30% of the selling price of the first 50 giant pumpkins sold, 60% of the selling price of the next 40 giant pumpkins sold, 90% of the selling price of the remaining giant pumpkins sold.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 2 M1 ft their answer to part (c)
 > × ( 300 − "84") or
@@ -123,7 +144,10 @@ Calculate the number of giant pumpkins the farmer grows. The farmer sells all of
 Calculate the percentage of the total selling price of the giant pumpkins that is the farmer’s profit from giant pumpkins. Give your answer to the nearest whole number.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 50 × 0.3) [×P = 15P ] and 40 × 0.6 [×P = 24 P ] 4 M1 working out the profit for the first 90 pumpkins where P
 > can be omitted or can be any value (providing both have same
@@ -184,7 +208,10 @@ The table below shows information about the prices of secondhand cars for sale a
 Calculate an estimate, in dollars, for the mean price of a secondhand car at this garage.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9000 × 3 + 16000 × 23 + 27 000 × 21 + 37 000 × 34 + 51000 ×10⁴ M2 for at least 4 correct products using midpoints with
 > [ = 2 730 000] intention to add. Allow 27000 + 368000 + 567000 +
@@ -215,7 +242,10 @@ Each interior angle of a regular polygon is 172°
 Calculate the number of sides of the polygon. The length of each side of the regular polygon is 5.2 cm to 2 significant figures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Exterior angle = 180° − 172° = 8°
 > 
@@ -229,7 +259,10 @@ Calculate the number of sides of the polygon. The length of each side of the reg
 Calculate, in cm² to 3 significant figures, the upper bound of the area of the polygon. Sum of interior angles of polygon 2n 4 right angles
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [UB =] 5.25 or [LB =] 5.15 B1 A correct upper or lower bound seen or used. Allow [UB/2 =] 2.625 or [LB/2 =] 2.575
 > tan(86) = h/(UB/2) or tan(4) = (UB/2)/h or h/sin(86) = (UB/2)/sin(4) M1 for setting up an equation to find the height of the triangle (h) or side length (S)
@@ -263,7 +296,10 @@ By drawing a suitable straight line on the grid, find estimates, to one decimal 
 ![grid — official paper figure (qp.pdf p.10) — shared with asset_5_a_grid_stem](assets/asset_5_a_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Line y = 3 drawn 2 M1 line drawn.
 > −0.4, 2.4 A1
@@ -279,7 +315,10 @@ Complete the table of values for y x³ x 2 3 x, giving your values to 2 decimal 
 ![figure — official paper figure (qp.pdf p.10)](assets/asset_5_5-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.38, −1, 2 B2 for all 3 correct. Allow 3.375 / 1.125
 > 1.13 (B1 for 2 correct we will allow 3.4 or 3.3 or 3.37 for 3.38 and 1.1 or
@@ -300,7 +339,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![figure — official paper figure (qp.pdf p.10)](assets/asset_5_5-c.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 2 B2 Fully correct graph.
 > graph (B1 All points plotted correctly or 4 points plotted correctly with
@@ -314,7 +356,10 @@ On the grid opposite, plot the points from your completed table and join them to
 Write down the coordinates, to one decimal place, of these 2 points of intersection.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (1.8, 3.7) 1 B1 ft their graph allow values within ±0.1 (inclusive) or allow "their
 > and ( −0.8, values " within ±0.1 (inclusive)
@@ -331,7 +376,10 @@ Work out the equation of the line that passes through these 2 points of intersec
 ![grid — official paper figure (qp.pdf p.10) — shared with asset_5_a_grid_stem](assets/asset_5_a_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "3.7"− "2.4" 3 M1 correct method to find the gradient (allow figures within ±0.1
 > m= or
@@ -364,7 +412,10 @@ Use this information to complete the Venn diagram. E R B 4 6 H
 ![diagram — official paper figure (qp.pdf p.14) — shared with asset_6_a_diagram_stem](assets/asset_6_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 19 1 B1
 
@@ -375,7 +426,10 @@ Use this information to complete the Venn diagram. E R B 4 6 H
 n H B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9 1 B1
 
@@ -386,7 +440,10 @@ n H B
 n H B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 41 1 B1
 
@@ -397,7 +454,10 @@ n H B
 n R B H One of the students is selected at random. Given that this student plays Hockey …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 35 1 B1
 > SC for (b) answers of (i) 2, (ii) 6, (iii) 5
@@ -411,7 +471,10 @@ n R B H One of the students is selected at random. Given that this student plays
 calculate the probability that they also play Rugby. m Give your answer in the form where m and n are integers. n
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3+ 4 2 7 m
 > M1 Allow with (integer n) > 7 or with (integer m) < 25
@@ -431,7 +494,10 @@ The functions f, g and h are defined as f : x ↦ x 2 − 2 x g : x 1 x 0 x 5x 4
 Find f (−3)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 1 B1
 
@@ -442,7 +508,10 @@ Find f (−3)
 Find the inverse function h 1, xgiving your answer in the form h −1 : x ↦ ... x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y( x + 3) = 5 x − 4 or x( y + 3) = 5 y − 4 oe 3 M1 for multiplying by (x + 3) other letters may be
 > used. Condone missing brackets if recovered
@@ -460,7 +529,10 @@ Find the inverse function h 1, xgiving your answer in the form h −1 : x ↦ ..
 Solve fg(x) = −1 54
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 2⎞
 > ⎛ 2⎞ 4 M1 correct expression for fg(x) or f −1 ( x ) = x + 1 + 1
@@ -500,7 +572,10 @@ Figure 1 Figure 1 shows three points A, B and C on a circle with centre O where 
 ![diagram — official paper figure (qp.pdf p.17)](assets/asset_8_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠ABC = 90° 7 M1 using circle theorem. May be seen on diagram with right angle symbol or 90°
 > [let x = BC then] M1 using Pythagoras where AB is 2 less than BC eg
@@ -571,7 +646,10 @@ f ( x) 3 x³ ax 2 20 x b where a and b are integers. (x + 4) is a factor of f(x)
 Use the factor theorem to find the value of a and the value of b One solution of the equation 8 x³ 18 x 2 5 x 0 is
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (x + 4) a factor ⇒ f(−4) = 0:  3(−64) + 16a + 80 + b = 0 ⇒ 16a + b = 112
 > 
@@ -588,7 +666,10 @@ Use the factor theorem to find the value of a and the value of b One solution of
 Without using a calculator and showing all your working, find the other 2 solutions of the equation. Give your answers in exact form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 2 x − 3) 5 B1 ( 2 x − 3) seen or used
 > 4 x 2 ± nx − 2 M1 for a quadratic with any value of n seen. Allow multiples
@@ -625,7 +706,10 @@ Triangle A and triangle B are drawn on the grid opposite.
 Describe fully the single transformation that maps triangle A onto triangle B Triangle A is transformed to triangle C under an enlargement with scale factor 3 and centre of enlargement (6, −2)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Rotation 3 B1 condone rotated. Do not allow if multiple transformations given.
 > Multiple transformation are when more than one of reflection,
@@ -644,7 +728,10 @@ On the grid, draw and label triangle C Triangle A is transformed to triangle D u
 ![grid — official paper figure (qp.pdf p.23)](assets/asset_10_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct triangle 2 B2 Fully correct triangle drawn
 > drawn (−3, 4) (3, 4) (B1 for triangle drawn with same orientation and sides 3 times the
@@ -659,7 +746,10 @@ On the grid, draw and label triangle D Triangle B is transformed to triangle E u
 ![grid — official paper figure (qp.pdf p.23) — shared with asset_10_b_grid](assets/asset_10_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct triangle 2 B2 Fully correct triangle drawn
 > drawn (B1 2 correct points plotted or triangle reflected in any horizontal
@@ -678,7 +768,10 @@ find the coordinates of the vertices of triangle F.
 ![grid — official paper figure (qp.pdf p.23) — shared with asset_10_b_grid](assets/asset_10_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ k 1 ⎞⎛ − k 1 ⎞ 7 M1 matrices in terms of k in correct order. Implied by fully correct
 > N= 2 matrix for N
@@ -723,7 +816,7 @@ find the coordinates of the vertices of triangle F.
 > Points can be in any order. May be implied by correct points
 > (−1, −2), (−3, −2), A1 dependent on all previous marks being awarded. Allow
 > (−1, 0) ⎛ −1 −3 −1 ⎞ or correct triangle drawn. Points can be in any order
->  −2 −2 0 
+>  −2 −2 0
 
 - **(7)** ⎛ k 1 ⎞⎛ − k 1 ⎞ 7 M1 matrices in terms of k in correct order. Implied by fully correct
 
@@ -734,7 +827,10 @@ find the coordinates of the vertices of triangle F.
 Differentiate 4 10t 6t 2 A rocket moves vertically so that at time t seconds, the velocity, v m/s is given by v 4 10t 6t 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 or ±12t 2 M1 one non zero term correct
 > 10 − 12t A1 cas
@@ -746,7 +842,10 @@ Differentiate 4 10t 6t 2 A rocket moves vertically so that at time t seconds, th
 Find the time, in seconds, when the rocket stops accelerating vertically. The vertical displacement, d metres, of the rocket at time t seconds, is given by d 4t 5t 2 2t 3 t≥0 The rocket is launched from a height of k metres above horizontal ground. The height, in metres, above ground when the rocket is first instantaneously at rest is 20 metres.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "10 − 12t " = 0 2 M1 ft for equating their expression in t from part (a) to 0
 > 5 A1 cas oe awrt 0.83
@@ -760,7 +859,10 @@ Find the time, in seconds, when the rocket stops accelerating vertically. The ve
 Find the value of k
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0 = 4 + 10t − 6t 2 5 M1 for equating 4 + 10t − 6t 2 to 0
 > This may be awarded if seen in part (b) This could be implied by gaining
@@ -786,7 +888,10 @@ O Diagram NOT accurately drawn M N A C B Figure 2 → → Figure 2 shows the tri
 Find and simplify an expression for BN in terms of a and b M is the point on OA such that B, N and M are collinear.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡→ ⎤ 1 3 → →
 > ⎢OC = ⎥ 3a + 3 (15b − 3a ) [ = 2a+5b ] M1 A correct method to find OC or CO
@@ -822,7 +927,10 @@ Find and simplify an expression for BN in terms of a and b M is the point on OA 
 Find the ratio OM : MA Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > → → 5 → → → →
 > OM = 3λa or OM = μa M1 Allow OM or MO or AM or MA = ±3λa or ± μa

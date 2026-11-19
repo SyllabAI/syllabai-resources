@@ -1,6 +1,6 @@
 # 4PH1/2PR — 2024-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2024-06:4PH1/2PR` · qp sha256 `e99ecb0e2c52893a…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2024-06:4PH1/2PR` · qp sha256 `e99ecb0e2c52893a…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -13,7 +13,10 @@ Label the axes on the diagram.
 ![diagram — official paper figure (qp.pdf p.4)](assets/asset_1_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y-axis: one from ignore brightness
 > • luminosity;
@@ -37,7 +40,10 @@ There are three shaded areas on the diagram. State the name of the shaded area t
 ![diagram — official paper figure (qp.pdf p.4) — shared with 1(a)](assets/asset_1_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > main sequence;
 
@@ -48,7 +54,10 @@ There are three shaded areas on the diagram. State the name of the shaded area t
 Which star is a white dwarf? A B C D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B;
 > A is incorrect because it is a red giant
@@ -63,7 +72,10 @@ Which star is a white dwarf? A B C D
 At a standard distance from the Earth, which star is brighter than the Sun and has a greater surface temperature than the Sun? A B C D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C;
 > A is incorrect because red giants are cooler than
@@ -88,7 +100,10 @@ The table gives some statements about nuclear fission, or nuclear fusion, or bot
 ![table — official paper figure (qp.pdf p.6)](assets/asset_2_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct row;;;
 
@@ -99,7 +114,10 @@ The table gives some statements about nuclear fission, or nuclear fusion, or bot
 Nuclear fission reactors use control rods and a moderator. Describe the function of the control rods and the function of the moderator in a nuclear fission reactor. control rods moderator
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > control rods absorb neutron(s); ignore controls rate of
 > reaction
@@ -124,7 +142,10 @@ Complete the diagram by drawing the arrangement of particles in a liquid and the
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_3_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > liquid arrangement: ignore if particles don’t
 > fill entire box
@@ -148,7 +169,10 @@ The initial temperature of the sample of liquid gallium is 80 °C. The freezing 
 ![graph — official paper figure (qp.pdf p.9)](assets/asset_3_b_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line drawn decreasing from any high temperature to any allow straight lines and
 > low temperature; curves
@@ -175,7 +199,10 @@ The diagram shows a power station and a school. Add to the diagram by drawing th
 ![diagram — official paper figure (qp.pdf p.10)](assets/asset_4_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > at least one transformer drawn in the space drawing must be clearly
 > between power station and school; recognisable as a
@@ -197,7 +224,10 @@ The diagram shows a power station and a school. Add to the diagram by drawing th
 Explain how the amount of current in the transmission cables increases the efficiency of the transmission of electricity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (because) current causes wires/cables to heat up; link between current
 > and heating must be
@@ -220,7 +250,10 @@ The diagram shows the collision between two balls, A and B. The masses and veloc
 When the balls collide, ball B applies a force on ball A, which causes the velocity of ball A to change. Ball A also applies a force on ball B during the collision. Describe how the force applied on ball A compares with the force applied on ball B during the collision.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > both forces are the same size/magnitude/equal; ignore same force
 > forces are in opposite directions; allow one (force) is left
@@ -240,7 +273,10 @@ When the balls collide, ball B applies a force on ball A, which causes the veloc
 Calculate the momentum of ball A before the collision. momentum of ball A before collision = kg m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into p = m × v;
 > evaluation; -1 for POT error from
@@ -258,7 +294,10 @@ Calculate the momentum of ball A before the collision. momentum of ball A before
 Show that the velocity, v, of ball B after the collision is about 0.6 m / s.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of conservation of momentum; seen explicitly or
 > implied from working
@@ -283,7 +322,10 @@ A collision is considered elastic if the total kinetic energy before the collisi
 ![diagram — official paper figure (qp.pdf p.12) — shared with asset_5_d_diagram_stem](assets/asset_5_d_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of KE = ½ × m × v²; seen explicitly or
 > implied from working
@@ -310,7 +352,10 @@ This question is about generating electricity from renewable energy resources.
 Photograph 1 shows a solar farm in the United Kingdom and photograph 2 shows a geothermal power station in Iceland. Photograph 1 Photograph 2 (Source: © Marcin Jucha / Shutterstock) (Source: © Javarman / Shutterstock) Discuss the advantages and disadvantages of generating electricity using solar power and geothermal resources.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one advantage for solar: ignore renewable
 > • produces no noise;
@@ -345,7 +390,10 @@ The student varies the distance between the solar cell and the lamp and measures
 ![table — official paper figure (qp.pdf p.16)](assets/asset_6_b_i_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > two columns/rows with headings of “distance” and ignore additional column for
 > “voltage”; experiment number
@@ -362,7 +410,10 @@ The student varies the distance between the solar cell and the lamp and measures
 Give a control variable for the student’s investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one of:
 > • power/luminosity (of lamp); condone same lamp
@@ -377,7 +428,10 @@ Give a control variable for the student’s investigation.
 The student states that the solar cell could be used as a power source for the lamp. They suggest that this would work if • the solar cell is connected directly to the lamp • the light from the lamp is used to produce the output power from the solar cell Explain, with reference to the principle of conservation of energy, why the student’s suggestion would not work.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea that lamp / solar cell is not 100%
@@ -403,7 +457,10 @@ The diagram shows two students doing an experiment to measure the speed of sound
 Give a reason why the students do not stand nearer to the wall.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that time (between hits) is too short / ignore thinking
 > reaction/thinking time is an issue; distance, human error
@@ -417,7 +474,10 @@ The students decide that one of their tests shows an anomalous result. Circle th
 ![table — official paper figure (qp.pdf p.18) — shared with asset_7_b_table_stem](assets/asset_7_b_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 11.18 circled;
 
@@ -428,7 +488,10 @@ The students decide that one of their tests shows an anomalous result. Circle th
 Suggest a reason for the anomalous result.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that student miscounted the number of block ignore “reaction time”,
 > hits; human error
@@ -445,7 +508,10 @@ Suggest a reason for the anomalous result.
 Calculate the mean time between starting and stopping the timer. Give your answer to a suitable number of decimal places. mean time = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of a mean value; allow even if anomaly
 > included
@@ -464,7 +530,10 @@ Calculate the mean time between starting and stopping the timer. Give your answe
 The speed of sound in air can be calculated using the formula distance travelled speed = time taken Use the students’ results to calculate a value for the speed of sound in air. speed of sound = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; allow ecf from (iii)
 > condone lack of ×2 and
@@ -497,7 +566,10 @@ The diagram shows a machine that can be used to measure the speed of fast‑movi
 Give a reason why the proton is attracted to the negatively charged plate.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that proton and plate have opposite charges; allow proton is positive
 > ignore different charges
@@ -509,7 +581,10 @@ Give a reason why the proton is attracted to the negatively charged plate.
 The proton accelerates at 1.90 × 10¹¹ m / s² from rest to a speed of 1.38 × 10⁵ m / s. Show that the time taken for this acceleration is about 7 × 10⁻⁷ s.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into a = (v-u)/t;
 > rearrangement;
@@ -534,7 +609,10 @@ The proton accelerates at 1.90 × 10¹¹ m / s² from rest to a speed of 1.38 ×
 Give the direction of the magnetic field.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > into the page / eq;
 > allow
@@ -546,7 +624,10 @@ Give the direction of the magnetic field.
 Suggest how increasing the strength of the magnetic field will affect the proton when it is moving in the magnetic field.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > idea that force increases;
@@ -572,7 +653,10 @@ An oscilloscope can be used to determine the frequency of a sound wave.
 Give the name of the piece of apparatus that must be connected to the oscilloscope to detect the sound wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > microphone;
 
@@ -585,7 +669,10 @@ The diagram shows the screen of the oscilloscope and the oscilloscope settings. 
 ![diagram — official paper figure (qp.pdf p.22)](assets/asset_9_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any roughly sine-shaped wave drawn on the screen; allow triangle wave
 > amplitude of trace = 2 squares;
@@ -606,7 +693,10 @@ The graph shows how the wavelength of sound waves in air varies with their frequ
 ![graph — official paper figure (qp.pdf p.23)](assets/asset_9_c_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > single use of data from graph to show that constant should be
 > frequency × wavelength = constant; between 320 and 360

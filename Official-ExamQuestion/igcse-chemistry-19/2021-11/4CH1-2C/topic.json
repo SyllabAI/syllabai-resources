@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:35:15Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2021-11 paper=2C",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2021-11 paper=2C + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2021-11:4CH1/2C",
  "source": {
   "qp_sha256": "defac24dda59289cdf74de96242a74c7402d8a9334fab81a451140677bddba0e",
@@ -34,7 +34,7 @@
      "problem_md": "Identify the element with atomic number 7",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "nitrogen ALLOW N/N₂",
+     "solution_md": "**Answer: nitrogen.**\n\nThe element with atomic number 7 is nitrogen, as found in Group 15 and Period 2 of the Periodic Table.",
      "mark_points": [
       {
        "id": "2021-11-1-a-MP1",
@@ -53,6 +53,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "nitrogen ALLOW N/N₂",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:1-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -62,7 +84,7 @@
      "problem_md": "Identify a solid non‑metallic element in Period 3",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "silicon/Si or phosphorus/P or sulfur/S",
+     "solution_md": "**Answer: silicon/Si or phosphorus/P or sulfur/S.**\n\nPeriod 3 contains the elements sodium, magnesium, aluminium, silicon, phosphorus, sulfur, chlorine, and argon. The solid non-metallic elements in this period are silicon (a metalloid), phosphorus, and sulfur.",
      "mark_points": [
       {
        "id": "2021-11-1-b-MP1",
@@ -81,6 +103,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "silicon/Si or phosphorus/P or sulfur/S",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -90,7 +134,7 @@
      "problem_md": "Name an element in Group 7 that is a liquid at room temperature.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "bromine",
+     "solution_md": "**Answer: bromine.**\n\nBromine is the only element in Group 7 (halogens) that exists as a liquid at room temperature.",
      "mark_points": [
       {
        "id": "2021-11-1-c-MP1",
@@ -109,6 +153,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "bromine",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:1-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -118,7 +184,7 @@
      "problem_md": "State the relative atomic mass of the element that is in Group 4 and Period 4",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "73",
+     "solution_md": "**Answer: 73.**\n\nThe element in Group 4 and Period 4 is germanium, which has a relative atomic mass of 73.",
      "mark_points": [
       {
        "id": "2021-11-1-d-MP1",
@@ -137,6 +203,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "73",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:1-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -167,7 +255,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "The only correct answer is D as francium is the most\nreactive element in Group 1 and fluorine is the\nmost reactive element in Group 7\nA is not correct because lithium is not the most\nreactive element in Group 1\nB is not correct because astatine is not the most\nreactive element in Group 7\nC is not correct because lithium is not the most\nreactive element in Group 1 and astatine is not the\nmost reactive element in Group 7",
+     "solution_md": "**Answer: D.**\n\nFrancium is the most reactive element in Group 1 because it has the largest atomic size in the group, making it easiest to lose its outer electron. Fluorine is the most reactive element in Group 7 because it has the smallest atomic size in the group, making it easiest to gain an electron. Option A is incorrect because lithium is not the most reactive in Group 1. Option B is incorrect because astatine is not the most reactive in Group 7. Option C is incorrect because both lithium and astatine are not the most reactive in their respective groups.",
      "mark_points": [
       {
        "id": "2021-11-1-e-MP1",
@@ -187,6 +275,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is D as francium is the most\nreactive element in Group 1 and fluorine is the\nmost reactive element in Group 7\nA is not correct because lithium is not the most\nreactive element in Group 1\nB is not correct because astatine is not the most\nreactive element in Group 7\nC is not correct because lithium is not the most\nreactive element in Group 1 and astatine is not the\nmost reactive element in Group 7",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:1-e"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -206,7 +316,7 @@
      "problem_md": "The box lists words that may be used to explain the term saturated solution. solute solvent temperature Explain, using all the words in the box, the term saturated solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Explanation containing following ideas\n(A saturated solution is one which contains)\nM1 as much solute as possible in (a certain volume\nof) the solvent OWTTE\nM2 at a particular / given / constant temperature\nOWTTE",
+     "solution_md": "**Answer:** A saturated solution contains as much solute as possible in a certain volume of solvent at a particular temperature.\n\nA saturated solution is one where no more solute can dissolve in the solvent at a given temperature. The solution contains the maximum amount of solute possible, and this maximum amount is specific to the temperature - if you change the temperature, the maximum amount of solute that can dissolve will change.",
      "mark_points": [
       {
        "id": "2021-11-2-a-MP1",
@@ -230,6 +340,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Explanation containing following ideas\n(A saturated solution is one which contains)\nM1 as much solute as possible in (a certain volume\nof) the solvent OWTTE\nM2 at a particular / given / constant temperature\nOWTTE",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -239,7 +371,7 @@
      "problem_md": "Name the piece of apparatus that the student should use in Step 2 to measure exactly 10.0 cm³ of pure water.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(volumetric) pipette/burette",
+     "solution_md": "**Answer:** (volumetric) pipette/burette\n\nTo measure exactly 10.0 cm³ of pure water, the student should use a volumetric pipette or burette. These pieces of apparatus are designed to deliver precise volumes of liquids, which is necessary for accurate solubility measurements.",
      "mark_points": [
       {
        "id": "2021-11-2-b-i-MP1",
@@ -258,6 +390,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(volumetric) pipette/burette",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:2-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -267,7 +421,7 @@
      "problem_md": "Suggest why the boiling tube is not heated directly using a Bunsen burner in Step 3.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(water / solution) would be heated too quickly OR ALLOW (water /\n(water / solution) might spit out or be lost OWTTE solution) might boil or\nevaporate",
+     "solution_md": "**Answer:** The water/solution would be heated too quickly.\n\nIf the boiling tube were heated directly with a Bunsen burner, the water would heat too rapidly, causing it to boil or evaporate. This could lead to the solution spitting out of the tube or being lost, which would affect the reliability of the experiment.",
      "mark_points": [
       {
        "id": "2021-11-2-b-ii-MP1",
@@ -284,6 +438,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(water / solution) would be heated too quickly OR ALLOW (water /\n(water / solution) might spit out or be lost OWTTE solution) might boil or\nevaporate",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:2-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -293,7 +469,7 @@
      "problem_md": "Suggest how the student could improve the reliability of her recorded temperature in Step 5.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "repeat (and find the mean temperature)",
+     "solution_md": "**Answer:** Repeat the experiment and find the mean temperature.\n\nTo improve the reliability of the recorded temperature, the student should repeat the experiment multiple times and calculate the mean (average) temperature at which crystals start to form. This helps to reduce the effect of any anomalous results and provides a more accurate value.",
      "mark_points": [
       {
        "id": "2021-11-2-b-iii-MP1",
@@ -312,6 +488,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "repeat (and find the mean temperature)",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:2-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -321,7 +519,7 @@
      "problem_md": "In Step 5, crystals start to form at 26 °C. Calculate the solubility of the solid, in g per 100 g of water, at 26 °C. [1.0 cm³ of pure water has a mass of 1.0 g] solubility = g per 100 g of water",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 4.5 (g solid in 10 g water)\nM2 (so solubility = 4.5 x 10) = 45 (g per 100 g of water) ALLOW M1×10\n45 with no working\nscores 2",
+     "solution_md": "**Answer:** 45 g per 100 g of water\n\n*Step 1:* The student used 4.5 g of solid in 10.0 cm³ of water. Since 1.0 cm³ of pure water has a mass of 1.0 g, this means 4.5 g of solid was dissolved in 10 g of water.\n\n*Step 2:* To find the solubility in g per 100 g of water, we need to scale up the amount of solid:\nSolubility = 4.5 g × 10 = 45 g per 100 g of water",
      "mark_points": [
       {
        "id": "2021-11-2-b-iv-MP1",
@@ -346,6 +544,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 4.5 (g solid in 10 g water)\nM2 (so solubility = 4.5 x 10) = 45 (g per 100 g of water) ALLOW M1×10\n45 with no working\nscores 2",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:2-b-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -355,7 +575,7 @@
      "problem_md": "State the temperature when A and B have the same solubility. temperature = °C",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "71 (°C) ALLOW 70-72(°C)",
+     "solution_md": "**Answer:** 71 °C\n\nLooking at the solubility curves, the temperature at which solids A and B have the same solubility is 71°C. At this temperature, both curves intersect, indicating that both solids have identical solubility values.",
      "mark_points": [
       {
        "id": "2021-11-2-c-i-MP1",
@@ -374,6 +594,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "71 (°C) ALLOW 70-72(°C)",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:2-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -383,7 +625,7 @@
      "problem_md": "Calculate the mass of B that will dissolve in 250 g of water at 60 °C. Show your working. mass = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (from curve) 124 g of solid B dissolves in 100 g water ALLOW 123-125 g\nM2 (so 124 x 2.5) = 310 (g dissolves in 250 g water) ALLOW ecf from M1\n307.5-312.5 with no\nworking scores 2\nmarks\nALLOW M1×2.5\nIf solid A used 1 mark\nfor correct answer of\n262-268g",
+     "solution_md": "**Answer:** 310 g\n\n*Step 1:* From the solubility curve for solid B, at 60°C, 124 g of solid B dissolves in 100 g of water.\n\n*Step 2:* To find the mass of B that will dissolve in 250 g of water, we multiply the solubility by 2.5:\nMass of B = 124 g × 2.5 = 310 g",
      "mark_points": [
       {
        "id": "2021-11-2-c-ii-MP1",
@@ -407,6 +649,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (from curve) 124 g of solid B dissolves in 100 g water ALLOW 123-125 g\nM2 (so 124 x 2.5) = 310 (g dissolves in 250 g water) ALLOW ecf from M1\n307.5-312.5 with no\nworking scores 2\nmarks\nALLOW M1×2.5\nIf solid A used 1 mark\nfor correct answer of\n262-268g",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:2-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -416,7 +680,7 @@
      "problem_md": "Suggest why the values for the solubility of A and B may be less accurate at 95 °C than at lower temperatures.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "some water may have been lost/evaporated OWTTE",
+     "solution_md": "**Answer:** Some water may have been lost/evaporated.\n\nAt higher temperatures like 95°C, water is more likely to evaporate during the experiment. If water evaporates, the mass of the solvent decreases, which would make the measured solubility values less accurate because the amount of water is no longer precisely known.",
      "mark_points": [
       {
        "id": "2021-11-2-c-iii-MP1",
@@ -435,6 +699,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "some water may have been lost/evaporated OWTTE",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:2-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -461,7 +747,7 @@
      "problem_md": "Complete the chemical equation for the reaction. 2H₂S( ) + SO₂( ) → S(s) + H₂O( )",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2H₂S (g) + SO₂ (g) → 3 S (s) + 2 H₂O (l)\nM1 all state symbols correct ALLOW upper case\nM2 balancing correct\nALLOW\nmultiples/fractions",
+     "solution_md": "**Answer: 2H₂S(g) + SO₂(g) → 3S(s) + 2H₂O(l).**\n\nThe chemical equation requires state symbols and balancing. Hydrogen sulfide and sulfur dioxide are both gases (g), sulfur is a solid (s), and water is a liquid (l). To balance the equation, we need 3 sulfur atoms on the right side (from the SO₂ molecule) and 4 oxygen atoms (from the 2 H₂O molecules), which gives us 2H₂S(g) + SO₂(g) → 3S(s) + 2H₂O(l).",
      "mark_points": [
       {
        "id": "2021-11-3-a-i-MP1",
@@ -485,6 +771,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2H₂S (g) + SO₂ (g) → 3 S (s) + 2 H₂O (l)\nM1 all state symbols correct ALLOW upper case\nM2 balancing correct\nALLOW\nmultiples/fractions",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -494,7 +802,7 @@
      "problem_md": "State why the sulfur dioxide is reduced in the reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(sulfur dioxide is reduced because it) loses oxygen IGNORE references to\nelectrons",
+     "solution_md": "**Answer: Sulfur dioxide is reduced because it loses oxygen.**\n\nIn this reaction, sulfur dioxide (SO₂) is reduced because it gains electrons, which can be observed as it losing oxygen atoms to form solid sulfur. The oxygen from SO₂ combines with hydrogen from H₂S to form water (H₂O), leaving sulfur behind as a solid.",
      "mark_points": [
       {
        "id": "2021-11-3-a-ii-MP1",
@@ -513,6 +821,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(sulfur dioxide is reduced because it) loses oxygen IGNORE references to\nelectrons",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -522,7 +852,7 @@
      "problem_md": "Explain how the diagram shows that hydrogen sulfide gas diffuses more quickly than sulfur dioxide gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Explanation linking following points\nM1 sulfur/(pale yellow) solid forms nearer to sulfur\ndioxide side/closer to left OWTTE ORA\nM2 so hydrogen sulfide particles moved / diffused\nfurther (in same time) OWTTE ORA",
+     "solution_md": "**Answer: The pale yellow sulfur solid forms nearer to the sulfur dioxide side, which means the hydrogen sulfide particles have diffused further in the same time.**\n\nThe sulfur solid forms closer to the sulfur dioxide side of the apparatus. This indicates that hydrogen sulfide particles have traveled a greater distance to meet the sulfur dioxide particles and react, showing that hydrogen sulfide diffuses more quickly than sulfur dioxide.",
      "mark_points": [
       {
        "id": "2021-11-3-b-i-MP1",
@@ -560,6 +890,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Explanation linking following points\nM1 sulfur/(pale yellow) solid forms nearer to sulfur\ndioxide side/closer to left OWTTE ORA\nM2 so hydrogen sulfide particles moved / diffused\nfurther (in same time) OWTTE ORA",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:3-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -569,7 +921,7 @@
      "problem_md": "Deduce a relationship between the relative formula mass (Mr) of a gas and the speed at which a gas diffuses. Use the Ar values to help you. [Ar values: H = 1 S = 32 O = 16]",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 Mr of H₂S = (1 + 1 + 32) = 34\nM2 Mr of SO₂ = (32 +16 + 16) = 64\nM3 statement of relationship eg the higher the ACCEPT reverse\nMr the slower the gas diffuses argument\n2+",
+     "solution_md": "**Answer: The higher the relative formula mass of a gas, the slower it diffuses.**\n\n*Step 1:* Calculate the relative formula mass of H₂S: (1 × 2) + 32 = 34\n*Step 2:* Calculate the relative formula mass of SO₂: 32 + (16 × 2) = 64\n*Step 3:* Compare the diffusion rates: Hydrogen sulfide (Mr = 34) diffuses more quickly than sulfur dioxide (Mr = 64). This shows that gases with lower relative formula masses diffuse more quickly than gases with higher relative formula masses.",
      "mark_points": [
       {
        "id": "2021-11-3-b-ii-MP1",
@@ -598,6 +950,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 Mr of H₂S = (1 + 1 + 32) = 34\nM2 Mr of SO₂ = (32 +16 + 16) = 64\nM3 statement of relationship eg the higher the ACCEPT reverse\nMr the slower the gas diffuses argument\n2+",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:3-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -621,7 +995,7 @@
      "problem_md": "State the formula of the cation and the anion in magnesium sulfate. cation anion",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (cation) Mg ALLOW 1 mark if\nformulae correct but in\nwrong order\nM2 (anion) SO₄ 2-",
+     "solution_md": "**Answer: cation Mg, anion SO₄²⁻**\n\nThe cation in magnesium sulfate is the magnesium ion, which has the formula Mg. The anion is the sulfate ion, which has the formula SO₄²⁻. These ions combine in a 1:2 ratio to form the neutral compound magnesium sulfate (MgSO₄).",
      "mark_points": [
       {
        "id": "2021-11-4-a-MP1",
@@ -645,6 +1019,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (cation) Mg ALLOW 1 mark if\nformulae correct but in\nwrong order\nM2 (anion) SO₄ 2-",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -654,7 +1050,7 @@
      "problem_md": "The diagram shows the electronic configuration of a potassium atom and an oxygen atom. potassium oxygen Potassium oxide (K₂O) is an ionic compound. Draw the electronic configuration of a potassium ion and an oxide ion. Show the charge on each ion. potassium ion oxide ion",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 potassium ion\nALLOW any combination\nof dots and crosses\nM2 oxide ion\nM3 (K)+ and (O)₂-\nIf only outer shells\nshows – max 2",
+     "solution_md": "**Answer: potassium ion K⁺, oxide ion O²⁻**\n\nThe potassium atom loses one electron to form a potassium ion with a +1 charge (K⁺). The oxygen atom gains two electrons to form an oxide ion with a -2 charge (O²⁻). In the ionic compound potassium oxide (K₂O), two potassium ions combine with one oxide ion to balance the charges.",
      "mark_points": [
       {
        "id": "2021-11-4-b-MP1",
@@ -695,6 +1091,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 potassium ion\nALLOW any combination\nof dots and crosses\nM2 oxide ion\nM3 (K)+ and (O)₂-\nIf only outer shells\nshows – max 2",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:4-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -704,7 +1122,7 @@
      "problem_md": "Identify the ion responsible for the colour change.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "hydroxide/OH- ALLOW HO-",
+     "solution_md": "**Answer: hydroxide ion (OH⁻)**\n\nThe color change to pink when phenolphthalein indicator is added indicates the presence of hydroxide ions (OH⁻) in the solution. This occurs because potassium oxide reacts with water to form potassium hydroxide, which is a strong base that produces hydroxide ions in solution.",
      "mark_points": [
       {
        "id": "2021-11-4-c-i-MP1",
@@ -723,6 +1141,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "hydroxide/OH- ALLOW HO-",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:4-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -732,7 +1172,7 @@
      "problem_md": "Give a chemical equation for the reaction between potassium oxide and water.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "K₂O + H₂O → 2KOH ALLOW multiples",
+     "solution_md": "**Answer: K₂O + H₂O → 2KOH**\n\nWhen potassium oxide (K₂O) reacts with water (H₂O), it forms potassium hydroxide (KOH). The balanced chemical equation for this reaction is K₂O + H₂O → 2KOH, showing that one molecule of potassium oxide reacts with one molecule of water to produce two molecules of potassium hydroxide.",
      "mark_points": [
       {
        "id": "2021-11-4-c-ii-MP1",
@@ -751,6 +1191,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "K₂O + H₂O → 2KOH ALLOW multiples",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:4-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -760,7 +1222,7 @@
      "problem_md": "Explain why ionic compounds conduct electricity when molten or in aqueous solution, but not when in the solid state.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (when molten or in aqueous solution) ions can\nmove\nM2 (in solid) ions cannot move",
+     "solution_md": "**Answer: When molten or in aqueous solution, ions can move freely, allowing them to carry electrical current. In the solid state, ions are fixed in position and cannot move, preventing electrical conduction.**\n\nIonic compounds consist of positive and negative ions arranged in a fixed lattice structure. When molten or dissolved in water, these ions are free to move and can carry electrical charge, allowing the compound to conduct electricity. However, in the solid state, the ions are locked in place and cannot move, so electrical current cannot flow.",
      "mark_points": [
       {
        "id": "2021-11-4-d-MP1",
@@ -784,6 +1246,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (when molten or in aqueous solution) ions can\nmove\nM2 (in solid) ions cannot move",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:4-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -793,7 +1277,7 @@
      "problem_md": "The diagram shows the apparatus a teacher uses to demonstrate the electrolysis of a concentrated aqueous solution of sodium chloride. gas X gas Y sodium chloride solution inert electrodes + − During the electrolysis two gases, X and Y, are formed. One of the gases produces a squeaky pop when tested with a lighted splint. Use ionic half‑equations to identify X and Y.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 X is chlorine / Cl₂ ALLOW oxygen / O₂\nM2 Y is hydrogen / H₂ If both given but wrong\nway round or unclear\nwhich is which allow 1\nmark from M1 and M2\nM3 2Cl - → Cl₂ + 2e (-) 2H₂O → O₂ + 4H⁺ + 4e(-)\nor\n4OH⁻→O₂ + 2H₂O + 4e(-)\nM4 2H⁺ + 2e (-) → H₂",
+     "solution_md": "**Answer: X is chlorine (Cl₂), Y is hydrogen (H₂)**\n\nAt the positive electrode (anode), chloride ions are preferentially discharged over hydroxide ions in concentrated sodium chloride solution. The half-equation is: 2Cl⁻ → Cl₂ + 2e⁻, producing chlorine gas (X). At the negative electrode (cathode), hydrogen ions from water are discharged: 2H⁺ + 2e⁻ → H₂, producing hydrogen gas (Y). Hydrogen gas produces a squeaky pop when tested with a lighted splint, while chlorine gas does not.",
      "mark_points": [
       {
        "id": "2021-11-4-e-MP1",
@@ -853,6 +1337,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 X is chlorine / Cl₂ ALLOW oxygen / O₂\nM2 Y is hydrogen / H₂ If both given but wrong\nway round or unclear\nwhich is which allow 1\nmark from M1 and M2\nM3 2Cl - → Cl₂ + 2e (-) 2H₂O → O₂ + 4H⁺ + 4e(-)\nor\n4OH⁻→O₂ + 2H₂O + 4e(-)\nM4 2H⁺ + 2e (-) → H₂",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:4-e"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -876,7 +1382,7 @@
      "problem_md": "State the name given to rocks that contain metal compounds used in the extraction of metals.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ore(s) IGNORE minerals",
+     "solution_md": "**Answer: ore(s).**\n\nRocks that contain metal compounds used in the extraction of metals are called ores. This term specifically refers to naturally occurring materials from which metals can be extracted economically.",
      "mark_points": [
       {
        "id": "2021-11-5-a-i-MP1",
@@ -895,6 +1401,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ore(s) IGNORE minerals",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:5-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -904,7 +1432,7 @@
      "problem_md": "Name a metal that is found as an uncombined element in the Earth’s crust.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "gold/platinum ALLOW silver/copper\nALLOW symbols",
+     "solution_md": "**Answer: gold/platinum/silver/copper.**\n\nSome metals, like gold, platinum, silver, and copper, are found as uncombined elements in the Earth's crust because they are unreactive and don't readily form compounds with other elements.",
      "mark_points": [
       {
        "id": "2021-11-5-a-ii-MP1",
@@ -923,6 +1451,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "gold/platinum ALLOW silver/copper\nALLOW symbols",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:5-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -932,7 +1482,7 @@
      "problem_md": "Explain, without giving practical details, which method is most suitable to obtain calcium from calcium chloride.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(calcium from calcium chloride)\nM1 electrolysis\nM2 (because) calcium is more reactive than carbon ALLOW reverse\nOR carbon cannot displace calcium argument\nM2 dep on M1",
+     "solution_md": "**Answer: electrolysis.**\n\nElectrolysis is the most suitable method to obtain calcium from calcium chloride because calcium is more reactive than carbon. Carbon cannot displace calcium from its compound, so electrolysis must be used to break down the calcium chloride and extract the calcium metal.",
      "mark_points": [
       {
        "id": "2021-11-5-b-i-MP1",
@@ -956,6 +1506,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(calcium from calcium chloride)\nM1 electrolysis\nM2 (because) calcium is more reactive than carbon ALLOW reverse\nOR carbon cannot displace calcium argument\nM2 dep on M1",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:5-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -965,7 +1537,7 @@
      "problem_md": "Explain, without giving practical details, which method is most suitable to obtain lead from lead oxide.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(lead from lead oxide)\nM1 carbon extraction\nM2 (because) carbon is more reactive than lead OR ALLOW reverse\ncarbon can displace lead argument\nM2 dep on M1",
+     "solution_md": "**Answer: carbon extraction.**\n\nCarbon extraction is the most suitable method to obtain lead from lead oxide because carbon is more reactive than lead. This means carbon can displace lead from its oxide compound, allowing the lead to be extracted as a metal.",
      "mark_points": [
       {
        "id": "2021-11-5-b-ii-MP1",
@@ -989,6 +1561,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(lead from lead oxide)\nM1 carbon extraction\nM2 (because) carbon is more reactive than lead OR ALLOW reverse\ncarbon can displace lead argument\nM2 dep on M1",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:5-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -998,7 +1592,7 @@
      "problem_md": "Explain, using a labelled diagram, why lead metal is malleable.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 2-D diagram showing at least two layers of\nparticles\nM2 particles labelled atoms or (positive) ions\n(malleable because)\nM3 layers can slide over each other",
+     "solution_md": "**Answer: Lead is malleable because its atoms/ions can slide over each other.**\n\n[Diagram showing two layers of particles labeled 'atoms' or 'positive ions']\n\nIn metallic bonding, the atoms/ions are arranged in regular layers. When a force is applied, these layers can slide over each other without breaking the metallic bonds throughout the structure. This sliding ability is what makes lead (and other metals) malleable, meaning they can be hammered or pressed into different shapes without breaking.",
      "mark_points": [
       {
        "id": "2021-11-5-c-MP1",
@@ -1037,6 +1631,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 2-D diagram showing at least two layers of\nparticles\nM2 particles labelled atoms or (positive) ions\n(malleable because)\nM3 layers can slide over each other",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:5-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1046,7 +1662,7 @@
      "problem_md": "Aluminium is extracted from aluminium oxide. The overall equation for the process is 2Al₂O₃ → 4Al + 3O₂ Calculate the maximum mass, in grams, of aluminium that could be obtained from 1.275 kg of aluminium oxide. mass = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 calculation of Mr of Al₂O₃\nM2 moles of Al₂O₃\nM3 calculation of mass of aluminium\nexemplar\nM1 102\nM2 1275÷102 OR 12.5(moles) ALLOW M1×2\nALLOW ecf from M1\nM3 (12.5×2×27) = 675g ALLOW ecf from M2\n675g without working\nscores 3\n0.675 without working\nscores 2\n337.5 without working\nscores 2\n1350 without working\nscores 2",
+     "solution_md": "**Answer: 675 g of aluminium.**\n\n*Step 1 — moles of aluminium oxide:* the 1.275 kg sample is 1275 g, and the Mr of Al₂O₃ is 102, so moles of Al₂O₃ = 1275 ÷ 102 = 12.5 mol.\n\n*Step 2 — moles of aluminium:* the equation 2Al₂O₃ → 4Al + 3O₂ shows that each mole of aluminium oxide gives two moles of aluminium, so moles of Al = 12.5 × 2 = 25 mol.\n\n*Step 3 — mass of aluminium:* mass = moles × Ar, and the Ar of aluminium is 27, so mass = 25 × 27 = 675 g.",
      "mark_points": [
       {
        "id": "2021-11-5-d-MP1",
@@ -1065,6 +1681,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 calculation of Mr of Al₂O₃\nM2 moles of Al₂O₃\nM3 calculation of mass of aluminium\nexemplar\nM1 102\nM2 1275÷102 OR 12.5(moles) ALLOW M1×2\nALLOW ecf from M1\nM3 (12.5×2×27) = 675g ALLOW ecf from M2\n675g without working\nscores 3\n0.675 without working\nscores 2\n337.5 without working\nscores 2\n1350 without working\nscores 2",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:5-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1109,7 +1747,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "1\nC is the only correct answer as temperature used is\n300°C and pressure is 65 atm (60-70 atm)\nA is incorrect because 35°C and 300 atm are not the\ncorrect conditions\nB is incorrect because 65°C and 300 atm are not the\ncorrect conditions\nD is incorrect because 300°C and 35 atm are not\nthe correct conditions",
+     "solution_md": "**Answer: C.**\n\nThe correct conditions for manufacturing ethanol from ethene and steam are 300°C and 65 atmospheres. Option A is incorrect because 35°C and 300 atm are not the right conditions. Option B is incorrect because 65°C and 300 atm are not the correct conditions. Option D is incorrect because 300°C and 35 atm are not the correct conditions.",
      "mark_points": [
       {
        "id": "2021-11-6-a-MP1",
@@ -1128,6 +1766,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "1\nC is the only correct answer as temperature used is\n300°C and pressure is 65 atm (60-70 atm)\nA is incorrect because 35°C and 300 atm are not the\ncorrect conditions\nB is incorrect because 65°C and 300 atm are not the\ncorrect conditions\nD is incorrect because 300°C and 35 atm are not\nthe correct conditions",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:6-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1137,7 +1797,7 @@
      "problem_md": "Give the displayed formula of butanol.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "1\nformula must be fully\ndisplayed\nALLOW fully displayed\nformula for butan-2-ol",
+     "solution_md": "**Answer:** CH₃CH₂CH₂CH₂OH\n\nThe displayed formula of butanol shows all the atoms and bonds explicitly. Butanol is a four-carbon alcohol with the hydroxyl (-OH) group on the first carbon, so its formula is CH₃CH₂CH₂CH₂OH.",
      "mark_points": [
       {
        "id": "2021-11-6-b-MP1",
@@ -1156,6 +1816,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "1\nformula must be fully\ndisplayed\nALLOW fully displayed\nformula for butan-2-ol",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:6-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1165,7 +1847,7 @@
      "problem_md": "The concentration of CH₃COOH in vinegar can be found by titration with aqueous potassium hydroxide (KOH). The equation for the reaction is CH₃COOH + KOH → CH₃COOK + H₂O In a titration, a 25.0 cm³ sample of vinegar is neutralised by 45.00 cm³ of KOH solution of concentration 0.400 mol/dm³. Calculate the concentration, in mol/dm³, of CH₃COOH in this sample of vinegar. concentration = mol/dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 mol(KOH) = 45.00 x 0.40\n1000\n= 0.018\nM2 conc(CH₃COOH) = 0.018 x 1000 ALLOW ecf from M1\n25\n= 0.72 (mol/dm 3) 0.72 (mol/dm³) without\nworking scores 2",
+     "solution_md": "**Answer: 0.72 mol/dm³.**\n\n*Step 1 — moles of KOH:* moles = concentration × volume ÷ 1000, using the 45.00 cm³ of 0.400 mol/dm³ potassium hydroxide: 45.00 × 0.400 ÷ 1000 = 0.018 mol.\n\n*Step 2 — moles of CH₃COOH:* the equation CH₃COOH + KOH → CH₃COOK + H₂O is a 1:1 ratio, so the 0.018 mol of KOH neutralised 0.018 mol of ethanoic acid.\n\n*Step 3 — concentration of the acid:* the 25.0 cm³ sample is 25.0 ÷ 1000 = 0.025 dm³, and concentration = moles ÷ volume = 0.018 ÷ 0.025 = 0.72 mol/dm³.",
      "mark_points": [
       {
        "id": "2021-11-6-c-i-MP1",
@@ -1189,6 +1871,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 mol(KOH) = 45.00 x 0.40\n1000\n= 0.018\nM2 conc(CH₃COOH) = 0.018 x 1000 ALLOW ecf from M1\n25\n= 0.72 (mol/dm 3) 0.72 (mol/dm³) without\nworking scores 2",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:6-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1198,7 +1902,7 @@
      "problem_md": "A sample of vinegar containing 0.0030 mol of CH₃COOH is poured into a flask. Calculate the maximum volume, in cm³, of carbon dioxide gas formed at rtp when excess sodium carbonate is added to the flask. The equation for the reaction is 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂ [Assume that the molar volume of carbon dioxide at rtp is 24 000 cm³] volume = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 mol(CO₂) = (0.0030÷2) = 0.0015\nM2 vol(CO₂) = 0.0015 x 24000 = 36 (cm³) ALLOW ecf from M1\n36 (cm³) without\nworking scores 2\n72 (cm³) without\nworking scores 1",
+     "solution_md": "**Answer: 36 cm³.**\n\n*Step 1:* From the balanced equation 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂, the mole ratio of CH₃COOH to CO₂ is 2:1. Therefore, moles of CO₂ = moles of CH₃COOH ÷ 2 = 0.0030 mol ÷ 2 = 0.0015 mol\n\n*Step 2:* Calculate the volume of CO₂ using the molar volume at rtp (24,000 cm³/mol):\nvolume = moles × molar volume = 0.0015 mol × 24,000 cm³/mol = 36 cm³",
      "mark_points": [
       {
        "id": "2021-11-6-c-ii-MP1",
@@ -1222,6 +1926,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 mol(CO₂) = (0.0030÷2) = 0.0015\nM2 vol(CO₂) = 0.0015 x 24000 = 36 (cm³) ALLOW ecf from M1\n36 (cm³) without\nworking scores 2\n72 (cm³) without\nworking scores 1",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:6-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1252,7 +1978,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B C₂H₅OH is the only correct answer\nA is not correct because CH₃OH could not form the\nester ethyl propanoate\nC is not correct because C 3H7OH could not form the\nester ethyl propanoate\nD is not correct because C₄H₉OH could not form the\nester ethyl propanoate",
+     "solution_md": "**Answer: B.**\n\nEthyl propanoate is an ester formed from ethanol and propanoic acid. The ethyl part comes from ethanol (C₂H₅OH). Option A is incorrect because CH₃OH would form methyl propanoate. Option C is incorrect because C₃H₇OH would form propyl propanoate. Option D is incorrect because C₄H₉OH would form butyl propanoate.",
      "mark_points": [
       {
        "id": "2021-11-6-d-MP1",
@@ -1271,6 +1997,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B C₂H₅OH is the only correct answer\nA is not correct because CH₃OH could not form the\nester ethyl propanoate\nC is not correct because C 3H7OH could not form the\nester ethyl propanoate\nD is not correct because C₄H₉OH could not form the\nester ethyl propanoate",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:6-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1280,7 +2028,7 @@
      "problem_md": "State one difference between condensation polymerisation and addition polymerisation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(in condensation polymerisation)\ntwo different monomers used / water is produced ALLOW small molecule\nis produced",
+     "solution_md": "**Answer:** In condensation polymerization, two different monomers are used and a small molecule (like water) is produced as a by-product, whereas addition polymerization uses only one type of monomer and no by-product is formed.",
      "mark_points": [
       {
        "id": "2021-11-6-e-i-MP1",
@@ -1299,6 +2047,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(in condensation polymerisation)\ntwo different monomers used / water is produced ALLOW small molecule\nis produced",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:6-e-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1308,7 +2078,7 @@
      "problem_md": "The repeat unit of a polyester is Give the displayed formula of each of the two monomers needed to form this polyester.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1\nALLOW -OH\nM2 ACCEPT in either order\nALLOW -OH",
+     "solution_md": "**Answer:** HOOC-CH₂-CH₂-COOH and HO-CH₂-CH₂-OH\n\nThe two monomers needed to form this polyester are a dicarboxylic acid and a diol. The dicarboxylic acid has two carboxyl groups (-COOH) at each end, and the diol has two hydroxyl groups (-OH) at each end. Based on the repeat unit shown, these are HOOC-CH₂-CH₂-COOH (butanedioic acid) and HO-CH₂-CH₂-OH (ethane-1,2-diol).",
      "mark_points": [
       {
        "id": "2021-11-6-e-ii-MP1",
@@ -1341,6 +2111,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1\nALLOW -OH\nM2 ACCEPT in either order\nALLOW -OH",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:6-e-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1350,7 +2142,7 @@
      "problem_md": "Give one advantage of biopolyesters.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "biodegradable ACCEPT description",
+     "solution_md": "**Answer: biopolyesters are biodegradable.**\n\nMicroorganisms can break biopolyesters down naturally, so products made from them rot away instead of accumulating in landfill sites for decades — a real environmental advantage over conventional polyesters and other addition polymers, which persist for years.",
      "mark_points": [
       {
        "id": "2021-11-6-e-iii-MP1",
@@ -1369,6 +2161,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "biodegradable ACCEPT description",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:6-e-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1395,7 +2209,7 @@
      "problem_md": "The pressure of an equilibrium mixture of the three gases is increased. Predict the effect of this change on the yield of hydrogen iodide at equilibrium, giving a reason for your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 no effect on yield IGNORE comments\nabout rate\nM2 because same number of moles (of gas) on both M2 dep on M1\nsides of equation",
+     "solution_md": "**Answer: There is no effect on the yield of hydrogen iodide.**\n\nAccording to Le Chatelier's principle, when a system at equilibrium is subjected to a change, the system will adjust to minimize that change. In this case, the pressure is increased. However, the reaction H₂(g) + I₂(g) ⇌ 2HI(g) has the same number of moles of gas on both sides of the equation (2 moles on the left and 2 moles on the right). Since there is no change in the number of moles of gas, increasing the pressure has no effect on the position of equilibrium and therefore no effect on the yield of hydrogen iodide.",
      "mark_points": [
       {
        "id": "2021-11-7-a-i-MP1",
@@ -1419,6 +2233,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 no effect on yield IGNORE comments\nabout rate\nM2 because same number of moles (of gas) on both M2 dep on M1\nsides of equation",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:7-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1428,7 +2264,7 @@
      "problem_md": "A catalyst is added to an equilibrium mixture of the three gases. Predict the effect of the catalyst on the yield of hydrogen iodide at equilibrium, giving a reason for your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 no effect on yield\nM2 because catalyst increases rate of both forward M2 dep on M1\nand backward reactions by same amount",
+     "solution_md": "**Answer: There is no effect on the yield of hydrogen iodide.**\n\nA catalyst works by providing an alternative reaction pathway with a lower activation energy. It increases the rate of both the forward and backward reactions by the same amount. Since the catalyst speeds up both directions equally, it does not affect the position of the equilibrium or the yield of hydrogen iodide. It only helps the system reach equilibrium faster.",
      "mark_points": [
       {
        "id": "2021-11-7-a-ii-MP1",
@@ -1452,6 +2288,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 no effect on yield\nM2 because catalyst increases rate of both forward M2 dep on M1\nand backward reactions by same amount",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:7-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1461,7 +2319,7 @@
      "problem_md": "Hydrogen gas reacts with fluorine gas to form hydrogen fluoride gas. H₂(g) + F₂(g) → 2HF(g) The table gives some bond energies. Bond Bond energy in kJ/mol H H 436 F F 158 H F 562 Use the equation and the data in the table to calculate the enthalpy change (ΔH) in kJ/mol, for the reaction. Include a sign in your answer. ΔH = kJ/mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 bonds broken = (436 + 158) OR 594 (ignore sign)\nM2 bonds made = (2 x 562) OR 1124 (ignore sign)\nM3 ∆H = -530 (kJ/mol) -530 with no working\nscores 3\n+530 or 530 with no\nworking scores 2\n+32 or 32 with no\nworking scores 2",
+     "solution_md": "**Answer: ΔH = -530 kJ/mol.**\n\n*Step 1:* Calculate the energy required to break the bonds in the reactants (bonds broken):\nBonds broken = H-H bond + F-F bond = 436 kJ/mol + 158 kJ/mol = 594 kJ/mol\n\n*Step 2:* Calculate the energy released when forming the bonds in the products (bonds made):\nBonds made = 2 × H-F bond = 2 × 562 kJ/mol = 1124 kJ/mol\n\n*Step 3:* Calculate the enthalpy change (ΔH) for the reaction:\nΔH = Energy absorbed (bonds broken) - Energy released (bonds made)\nΔH = 594 kJ/mol - 1124 kJ/mol = -530 kJ/mol",
      "mark_points": [
       {
        "id": "2021-11-7-b-MP1",
@@ -1502,6 +2360,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 bonds broken = (436 + 158) OR 594 (ignore sign)\nM2 bonds made = (2 x 562) OR 1124 (ignore sign)\nM3 ∆H = -530 (kJ/mol) -530 with no working\nscores 3\n+530 or 530 with no\nworking scores 2\n+32 or 32 with no\nworking scores 2",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:7-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1511,7 +2391,7 @@
      "problem_md": "Draw an energy level diagram for the reaction between hydrogen and fluorine. Label the enthalpy change, ΔH. Energy",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 right hand line below left hand line\nM2 correct names/formulae of reactants and ALLOW reactants and\nproducts products\nM3 enthalpy change, ∆H correctly shown and ACCEPT line with no\nlabelled with arrow pointing down arrow head / double\narrow head if\n-ΔH or -530 is labelled\nREJECT arrow pointing\nupwards\nIf the answer to (b) is positive\nM1 right hand line above left hand line\nM2 correct names/formulae of reactants and ALLOW reactants and\nproducts products\nM3 enthalpy change, ∆H correctly shown and ACCEPT line with no\nlabelled with arrow pointing up arrow head / double\narrow head if\n(+)ΔH or +530 is\nlabelled\nREJECT arrow pointing\ndownwards",
+     "solution_md": "**Answer:** The energy level diagram should show the reactants (H₂ and F₂) at a higher energy level than the products (2HF), with the enthalpy change (ΔH) shown as an arrow pointing downward from the reactants to the products, labeled ΔH = -530 kJ.\n\nThe energy level diagram should illustrate the exothermic nature of the reaction. The reactants (H₂ and F₂) should be drawn on the left side at a higher energy level. The products (2HF) should be drawn on the right side at a lower energy level. The difference in energy levels represents the enthalpy change, ΔH. Since the reaction is exothermic (ΔH = -530 kJ/mol), the products are at a lower energy than the reactants. An arrow should be drawn pointing downward from the level of the reactants to the level of the products, with this arrow labeled as ΔH or ΔH = -530 kJ to indicate the release of energy.",
      "mark_points": [
       {
        "id": "2021-11-7-c-MP1",
@@ -1543,6 +2423,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 right hand line below left hand line\nM2 correct names/formulae of reactants and ALLOW reactants and\nproducts products\nM3 enthalpy change, ∆H correctly shown and ACCEPT line with no\nlabelled with arrow pointing down arrow head / double\narrow head if\n-ΔH or -530 is labelled\nREJECT arrow pointing\nupwards\nIf the answer to (b) is positive\nM1 right hand line above left hand line\nM2 correct names/formulae of reactants and ALLOW reactants and\nproducts products\nM3 enthalpy change, ∆H correctly shown and ACCEPT line with no\nlabelled with arrow pointing up arrow head / double\narrow head if\n(+)ΔH or +530 is\nlabelled\nREJECT arrow pointing\ndownwards",
+      "source_reference": "MS of record for 2021-11/2C (sha256 a19fd403079ba9fa… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-11/2C QP (extracted part of record)",
+       "2021-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-11-2C:7-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

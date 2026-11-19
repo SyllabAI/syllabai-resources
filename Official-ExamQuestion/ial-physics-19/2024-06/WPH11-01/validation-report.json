@@ -1,0 +1,401 @@
+{
+ "schema": "syllabai.official-paper-questions.validation/0.2",
+ "generated_utc": "2026-11-15T20:37:31Z",
+ "series": "2024-06",
+ "paper": "01",
+ "gates": [
+  {
+   "gate": "G0-identity",
+   "status": "PASS",
+   "summary": "paper_id=pearson-edexcel:international-a-level:physics:wph11:2024-06:WPH11/01; series=2024-06; printed='June 2024; June 2024'; sha256 qp/ms match manifest: True; manifest variant '01' == requested '01': True",
+   "details": {
+    "qp_sha256": "5232825a5e35be168aada85d38ea8c4625ccc13fc7b681b4d6f559133f8ee729",
+    "ms_sha256": "59a87039c0fa1807b0c9fb098b774dd7a4fbb2460324425b36d5ddfcab2f5596",
+    "registry_paper_id": "pearson-edexcel:international-a-level:physics:wph11:2024-06:WPH11/01"
+   }
+  },
+  {
+   "gate": "G1-structure",
+   "status": "PASS",
+   "summary": "19 questions; Σ question totals=80/80; parts-sum == printed total for all questions: True",
+   "details": {
+    "mismatches": [],
+    "unattributed": [],
+    "inferred_totals": {},
+    "footer_gaps": [],
+    "image_only_pages": [],
+    "count_expected": null,
+    "blank_pages": [
+     13,
+     28
+    ]
+   }
+  },
+  {
+   "gate": "G2-D-disclosure",
+   "status": "PASS",
+   "summary": "provenance matches reality for all 33 parts (0 disclosed, 33 extracted at ≥0.95 5-gram): True",
+   "details": {
+    "violations": [],
+    "min_ratio": 1.0
+   }
+  },
+  {
+   "gate": "G3-mcq-integrity",
+   "status": "PASS",
+   "summary": "10 MCQ parts; all have printed A–D and MS-keyed answer: True; 0 drawing-option MCQ candidates (census, F94)",
+   "details": {
+    "issues": [],
+    "drawing_option_mcq_candidates": []
+   }
+  },
+  {
+   "gate": "G4-figure-resolution",
+   "status": "PASS",
+   "summary": "5 asset records cover every table/diagram/grid/apparatus mention: 2 cropped to assets/*.png (150 dpi), 3 remain crop-required; 1 parts without page anchor; 0 drawing-linearization gaps (census, F96)",
+   "details": {
+    "dangling": [],
+    "pages_unanchored": 1,
+    "crop_stats": {
+     "crops": 2,
+     "pending": 3,
+     "shared": 1
+    },
+    "drawing_gaps": []
+   }
+  },
+  {
+   "gate": "G5-answer-linkage",
+   "status": "PASS",
+   "summary": "MS linkage 32/33 (97%)",
+   "details": {
+    "unmatched": [
+     "16(a)"
+    ]
+   }
+  },
+  {
+   "gate": "G6-registry-codes",
+   "status": "PASS",
+   "summary": "all emitted codes ∈ spec_point_resolution registry (0 codes) or documented gaps→review; 33 parts pending-llm tagging; 0 parts no-spec-point (terminal, documented per part)",
+   "details": {
+    "violations": [],
+    "allowed_gaps": []
+   }
+  },
+  {
+   "gate": "G7-solution-contract",
+   "status": "PASS",
+   "summary": "solution contract: solution_status explicit on 33/33 parts; authored_verified 0 with valid provenance 0/0; MS masquerade 0 (0 lawful); official_mark_scheme evidence present on 32/32 linked parts; mark_points sum == part marks everywhere: True; MS marks-column digit read for 32 parts, agrees with QP marks on 32; authored teaching coverage 0/32 linked parts (32 missing disclosed per part); 1 mark-point answer gaps (census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
+   "details": {
+    "missing_solution_status": [],
+    "bad_solution_status": [],
+    "provenance_violations": [],
+    "ms_masquerade": [],
+    "evidence_blocks": 32,
+    "authored_verified": 0,
+    "missing_sum": [],
+    "ms_marks_seen": 32,
+    "ms_marks_agree": 32,
+    "ms_marks_disagree": [],
+    "mp_answer_gap": [
+     {
+      "part": "18(b)",
+      "mp_texts": [
+       "Allow P for X throughout\nAllow Q for Y t"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "negative_controls": [
+  {
+   "id": "N1-mark-bump",
+   "expected_gate": "G2-D/value-trace",
+   "detected": true
+  },
+  {
+   "id": "N2-paraphrase",
+   "expected_gate": "G2-D/edits[]",
+   "detected": true,
+   "target": "14(b)"
+  },
+  {
+   "id": "N3-fake-spec-code",
+   "expected_gate": "G6",
+   "detected": true
+  },
+  {
+   "id": "N4-ms-verbatim-in-solution_md",
+   "expected_gate": "G7/masquerade",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N5-adapted-ms-in-solution_md",
+   "expected_gate": "G7/masquerade",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N6-authored-without-provenance",
+   "expected_gate": "G7/provenance",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N7-status-missing-cannot-pass",
+   "expected_gate": "G7/explicit-status",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N8-mark-point-sum-divergence",
+   "expected_gate": "G7/sum-law",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N9-wrong-part-linkage",
+   "expected_gate": "G7/provenance-identity",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "P1-authored-passes",
+   "expected_gate": "G7",
+   "positive": true,
+   "applicable": false,
+   "detected": null
+  },
+  {
+   "id": "P2-ms-evidence-accessible",
+   "expected_gate": "G7",
+   "positive": true,
+   "applicable": false,
+   "detected": null
+  },
+  {
+   "id": "P3-factual-overlap-allowed",
+   "expected_gate": "G7",
+   "positive": true,
+   "applicable": false,
+   "detected": null
+  }
+ ],
+ "review_queue": [
+  {
+   "part": "16(a)",
+   "reason": "figure crop required (apparatus, page 16)"
+  },
+  {
+   "part": "19(a)",
+   "reason": "figure crop required (diagram, page 23)"
+  },
+  {
+   "part": "19(b)(ii)",
+   "reason": "figure crop required (diagram, page 25)"
+  },
+  {
+   "part": "16(a)",
+   "reason": "answer not auto-linked to MS"
+  },
+  {
+   "part": "18(b)",
+   "reason": "mark-point answer gap: MPs are margin-note fragments / marks digit (MS answer is a printed drawing)"
+  },
+  {
+   "part": "1",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "2",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "3",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "4",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "5",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "6",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "7",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "8",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "9",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "10",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "11(a)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "11(b)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "12(a)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "12(b)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "13(a)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "13(b)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "14(a)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "14(b)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "14(c)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "15(a)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "15(b)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "15(c)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "16(b)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "17(a)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "17(b)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "17(c)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "18(a)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "18(b)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "19(a)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "19(b)(i)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "19(b)(ii)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  },
+  {
+   "part": "19(c)",
+   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
+  }
+ ],
+ "ocr_pages": [],
+ "text_repairs": {
+  "qp": {
+   "applied": 10,
+   "fffc_stripped": 0,
+   "table_sha256": "8eb981a33878a0b3014432455be7234f187499475892efe03dc3d72c5e37903f",
+   "rules": [
+    {
+     "line": 208,
+     "sha1_12": "00b6912a8991"
+    },
+    {
+     "line": 212,
+     "sha1_12": "9add630c0b8d"
+    },
+    {
+     "line": 214,
+     "sha1_12": "81e7b01a3004"
+    },
+    {
+     "line": 218,
+     "sha1_12": "9add630c0b8d"
+    },
+    {
+     "line": 220,
+     "sha1_12": "81e7b01a3004"
+    },
+    {
+     "line": 225,
+     "sha1_12": "9add630c0b8d"
+    },
+    {
+     "line": 227,
+     "sha1_12": "81e7b01a3004"
+    },
+    {
+     "line": 1029,
+     "sha1_12": "e2dc1878a379"
+    },
+    {
+     "line": 1104,
+     "sha1_12": "8c4a255be020"
+    },
+    {
+     "line": 1410,
+     "sha1_12": "6228a973c4bd"
+    }
+   ]
+  },
+  "ms": {
+   "applied": 0,
+   "fffc_stripped": 0,
+   "table_sha256": "8eb981a33878a0b3014432455be7234f187499475892efe03dc3d72c5e37903f",
+   "rules": []
+  }
+ },
+ "mcq_keys_applied": [],
+ "ms_link_overrides_applied": [],
+ "spec_tagging": {
+  "tagged": 0,
+  "parts": 33,
+  "pending_llm": 33,
+  "no_spec_point": 0
+ }
+}

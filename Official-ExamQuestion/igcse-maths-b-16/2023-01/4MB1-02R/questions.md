@@ -1,6 +1,6 @@
 # 4MB1/02R — 2023-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-01:4MB1/02R` · qp sha256 `f4cfffbed6743ece…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-01:4MB1/02R` · qp sha256 `f4cfffbed6743ece…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (9 marks)
 
@@ -13,7 +13,10 @@ Rory buys and sells jewellery. Rory buys a necklace for \$180 He sells the neckl
 Calculate, to 3 significant figures, Rory’s percentage profit. Rory sells a bracelet for \$203 This price represents a 16% profit on his cost price.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 230 − 180 230 2 M1 Correct method to find percentage profit award for 28% with
 > ×100 or ×100 − 100 oe no incorrect working seen
@@ -29,7 +32,10 @@ Calculate, to 3 significant figures, Rory’s percentage profit. Rory sells a br
 Calculate the cost price of the bracelet. Rory travelled by plane from New York to Dubai to buy some jewellery. The total flight time for the journey was 12 hours 48 minutes. The average speed for the journey was 860 km/h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 203 ÷ 1.16 or 203 ÷ 116 ×100 oe 2 M1 Fully correct method to find the cost price
 > 203 − x
@@ -45,7 +51,10 @@ Calculate the cost price of the bracelet. Rory travelled by plane from New York 
 Calculate the total distance, in kilometres, travelled by the plane. Rory bought some earrings for a total cost of 91 750 dirhams. Using the exchange rate, 1 dollar = 3.67 dirhams
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Use of 12 hrs 48 mins = 12.8 hrs or 3
 > B1 Convert time to hours or minutes only, accept
@@ -61,7 +70,10 @@ Calculate the total distance, in kilometres, travelled by the plane. Rory bought
 calculate the total cost of the earrings in dollars.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 91 750 ÷ 3.67 2 M1 Correct method to find cost in dollars
 > (\$)25 000 A1 cao
@@ -78,7 +90,10 @@ calculate the total cost of the earrings in dollars.
 Write 76 000 000 in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7.6 × 107 1 B1 cao
 
@@ -89,7 +104,10 @@ Write 76 000 000 in standard form.
 Write 8.3 × 10–4 as an ordinary number.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.000 83 1
 > B1 cao do not accept
@@ -102,7 +120,10 @@ Write 8.3 × 10–4 as an ordinary number.
 Calculate (3 × 10147 ) ÷ (6 × 10122 ) Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.5 × 1025 oe 2 M1 also accept 5 ×10n or x ×1024 where n is an integer and
 > 1 ≤ x < 10 or 1025 ÷ 2 or
@@ -118,7 +139,10 @@ Calculate (3 × 10147 ) ÷ (6 × 10122 ) Give your answer in standard form.
 Write 1.6 × 1041 as a product of its prime factors. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ 1.6 ×1041 =] 16 × 1040 3 M1 For any one of:
 > or 1.6 ×1041 expressed as the product of an integer and a
@@ -153,7 +177,10 @@ Figure 1 Figure 1 shows a solid right circular cone. The radius of the base of t
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_3_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 5 M1 for a correct equation to find the height of the cone
 > × π × 82 × h = 320π oe
@@ -186,7 +213,10 @@ Trapeziums P and Q are drawn on the grid opposite.
 Describe fully the single transformation that maps trapezium P onto trapezium Q ⎛ 2⎞ Trapezium P is transformed to trapezium A under the translation −3⎠
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Enlargement 3 B1 with no mention of any other transformation
 > Scale factor 2 B1
@@ -201,7 +231,10 @@ On the grid, draw and label trapezium A Trapezium P is transformed to trapezium 
 ![grid — official paper figure (qp.pdf p.8) — shared with asset_4_b_grid_stem](assets/asset_4_b_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (3, –2), (4, –1), (5, –1), (7, –2) A correctly shown 2 B2 for A shown in the correct position.
 > (B1 for 2 points plotted correctly or 3 points listed
@@ -221,7 +254,10 @@ On the grid, draw and label trapezium B Trapezium C is the image of trapezium Q 
 ![grid — official paper figure (qp.pdf p.8) — shared with asset_4_b_grid_stem](assets/asset_4_b_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (4, 6), (5, 5), (5, 4), (4, 2) B correctly shown 2 B2 for B shown in the correct position
 > (B1 for 2 points plotted correctly or 3 points listed
@@ -240,7 +276,10 @@ On the grid, draw and label trapezium C
 ![grid — official paper figure (qp.pdf p.8) — shared with asset_4_b_grid_stem](assets/asset_4_b_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 1⎞ 3 M1 for the transformation matrix followed by a either
 > ⎜0 − ⎟
@@ -279,7 +318,10 @@ Calculate the volume, in cm³ to the nearest whole number, of the triangular pri
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_5_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $8^2$ − $5^2$ [ = 39] or 4 M1 Correct use of Pythagoras’ theorem or other
 > method to find BC oe
@@ -302,7 +344,10 @@ Calculate the volume, in cm³ to the nearest whole number, of the triangular pri
 Calculate the perimeter, in cm to the nearest whole number, of the shaded shape.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > QT = 25cos 70 [ = 8.55...] or QT = 25sin 20 [ = 8.55...] or 4 M1 for a correct method to find QT or PT
 > PT = 25sin 70 [ = 23.49...] or PT = 25cos 20 [ = 23.49...] or
@@ -330,7 +375,10 @@ Complete the probability tree diagram. Box A Box B white white not white white n
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_6_a_diagram_stem](assets/asset_6_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 13
 > 9 B1 For Box A correct, and
@@ -349,7 +397,10 @@ Complete the probability tree diagram. Box A Box B white white not white white n
 Calculate the probability that Ted takes at least one white button. Ted also has a bag of buttons. There are 30 buttons in the bag. There are x white buttons in the bag. Ted takes at random a button from Box A, a button from Box B and a button from the bag. 337 The probability that of the 3 buttons Ted has, 2 of the buttons are white is 1000
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 13 ⎞ ⎛ 9 ⎞ ⎡ 117 ⎤ ⎛ 13 ⎞ ⎛ 11 ⎞ ⎡ 143 ⎤ 3 M1Correct product of probabilities ft
 > " "× " " = or " "× " " = or their tree diagram
@@ -374,7 +425,10 @@ Calculate the probability that Ted takes at least one white button. Ted also has
 Work out the value of x Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 13 ⎞ ⎛ 9 ⎞ 30 − x ⎡ 39(30 − x) 1170 − 39 x ⎤ 4 M1for a correct product of 3
 > " "× " "× = = or probabilities
@@ -420,7 +474,10 @@ The function g is defined as g:x ↦ 2x − 3
 Find the value of x that must be excluded from the domain of g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 1
 > B1 oe accept 1.5 allow x ≠
@@ -433,7 +490,10 @@ Find the value of x that must be excluded from the domain of g
 Solve g(x) = 5 The function f is defined as f : x ↦ 3x 2 + 9x – 7 for x > – ⎛ 1⎞
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5(2 x − 3) = 10 oe 3 M1 Setting g(x) = 5 and gaining a correct equation with no
 > fractions
@@ -449,7 +509,10 @@ Solve g(x) = 5 The function f is defined as f : x ↦ 3x 2 + 9x – 7 for x > �
 Find f ⎜ − 2⎠
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 1⎞
 > 1 2 M1
@@ -465,9 +528,11 @@ Find f ⎜ − 2⎠
 Express the inverse function f –1 in the form f –1 : x ↦ ... ⎡ −b ± b 2 − 4ac ⎤ ⎢Solutions of ax + bx + c = 0 are x = ⎥ ⎢⎣ 2a ⎥⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
 
-> 
+
+**Official mark scheme (evidence of record)**
+
 > 3 9 4 M1 for a start to completing the square As a minimum
 > y = 3 x + − − 7 or
 >  2 4 3
@@ -521,7 +586,10 @@ Complete the table of values for y = x – 5x – 3 x –4 –3 –2 –1 0 1 2 
 ![figure — official paper figure (qp.pdf p.22)](assets/asset_8_8-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3, 1.5, –3, –9, –4.5 3 B3 for all 5 correct (B2 for 3 or 4 correct, B1 for 1 or 2
 > correct)
@@ -537,7 +605,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![grid — official paper figure (qp.pdf p.23)](assets/asset_8_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 Attempts to plot at least 7 of their points with at
 > least 5 correct ±1 small square. (Allow if curve goes
@@ -564,7 +635,10 @@ By drawing a suitable straight line on your grid, find estimates, to one decimal
 ![grid — official paper figure (qp.pdf p.23) — shared with asset_8_b_grid](assets/asset_8_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 3 M1 for the correct line drawn (If extended must go
 > y = 1 − x drawn through (–4, 3) and (4, –1) ±1 small square
@@ -590,7 +664,10 @@ By drawing a suitable straight line on your grid, find estimates, to one decimal
 Solve the inequality 5y – 7 > 2y – 13
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5y – 2y > –13 + 7 oe 2 M1 or for an answer of –2 or
 > y and incorrect inequality sign with –2
@@ -603,7 +680,10 @@ Solve the inequality 5y – 7 > 2y – 13
 Hence, represent on the number line at the top of the next page, the values of y for which 5y – 7 > 2y – 13
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 1 B1 for an open circle at –2 with a line to the right as far as 5 if no arrow, or any
 > inequality length with an arrow. Allow alternative notation.
@@ -616,7 +696,10 @@ Hence, represent on the number line at the top of the next page, the values of y
 Solve the inequality 4x 2 + 4x – 35 < 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (2 x + 7)(2 x − 5) 3 M1 for a correct method to solve the quadratic equation If factorising, allow
 > brackets which when expanded give 2 out of 3 terms correct
@@ -643,7 +726,10 @@ Solve the inequality 4x 2 + 4x – 35 < 0
 Hence find the values of x for which 5x – 7 > 2x – 13 and 4x 2 + 4x – 35 < 0 ⎡ −b ± b 2 − 4ac ⎤ ⎢Solutions of ax + bx + c = 0 are x = ⎥ ⎢⎣ 2a ⎥⎦ –5 –4 –3 –2 –1 0 1 2 3 4 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –2 < x < 2.5 1 B1oe ft from (a)(i) and (b)(i)
 > Correct answer scores full marks regardless of previous answers
@@ -663,7 +749,10 @@ Hence find the values of x for which 5x – 7 > 2x – 13 and 4x 2 + 4x – 35 <
 Express in the form a where a is a number to be found. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 98 + 18 = 7 2 + 3 2 ⎡⎣ = 10 2 ⎤⎦ or 3 M1 Expressing 98 and 18 in terms of 2 or
 > 98 + 18 5
@@ -687,7 +776,10 @@ Express in the form a where a is a number to be found. Show your working clearly
 Given that 4 × 3 = 3x 813 find the value of x, giving your answer as a fraction in its simplest form. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∛27 = 3² or ∛27 × ∛3 = 9 = 3² or
 > ∛27 = 3√3 and 3√3 × ∛3 = 3² or
@@ -709,7 +801,10 @@ A curve C and a straight line L are drawn on a grid. C has equation y = 5x 2 –
 Find the coordinates of the points of intersection of C and L Show clear algebraic working. P is the point on the curve with equation y = 5x 2 – 16x – 5 with x coordinate 2 The line Q is the tangent to the curve at the point P The line Q crosses the x‑axis at the point X and the y‑axis at the point Y The point M lies on Q and is such that XM = MY
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7 − 5 x = 5 x 2 − 16 x − 5 or 5 M1 for a correct substitution to gain an equation in one
 > 2 variable
@@ -752,7 +847,10 @@ Find the coordinates of the points of intersection of C and L Show clear algebra
 Calculate the coordinates of the point M Give your coordinates as exact values. ⎡ −b ± b 2 − 4ac ⎤ ⎢Solutions of ax 2 + bx + c = 0 are x = ⎥ ⎢⎣ 2a ⎥⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dy 5 M1 for differentiating with at least one nonzero term
 > = 10 x − 16 correct
@@ -792,7 +890,10 @@ find the perimeter, in cm, of the hexagon. Diagram NOT K L accurately drawn C B 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_12_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 3 3 3d 2 4 M1 for area of one triangle or trapezium or the
 > × x × x × sin 60 or × x × x or or whole hexagon (allow use of their “60” from a
@@ -824,7 +925,10 @@ find the perimeter, in cm, of the hexagon. Diagram NOT K L accurately drawn C B 
 Work out the length, in cm to one decimal place, of the straight line KF ⎡ ⎤ 1 Area of triangle = ab sin C ⎡ ⎤ ⎢ ⎥ 2 ⎢ ⎥ ⎢ ⎥ ⎢ ⎥ ⎢⎣ Sum ⎣⎢ ⎦⎥ ⎥⎦ of interior angles of polygon is (2n – 4) right angles
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Hexagon int ∠ = 120 or ext ∠ = 60, 6 B1 For sight of int or ext ∠ of either shape
 > Octagon int ∠ = 135 or ext ∠ = 45 May be seen on diagram and allow sight of 120 in

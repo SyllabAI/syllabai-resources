@@ -1,6 +1,6 @@
 # 4MB1/01 — 2025-10 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2025-10:4MB1/01` · qp sha256 `6dca2d51a15ae2a5…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2025-10:4MB1/01` · qp sha256 `6dca2d51a15ae2a5…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ The nth term of a sequence is given by 5n2 – 2n Find the difference between th
 The nth term of a sequence is given by 5n2 – 2n Find the difference between the 3rd term and the 4th term of this sequence.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 × 42 − 2 × 4 [ = 72] or 5 × 32 − 2 × 3 [ = 39] 2 M1 A correct method to find the 3rd term or the 4th term
 > This may be embedded within the difference (condone
@@ -32,7 +35,10 @@ Make h the subject of k
 Make h the subject of k
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8h 5 j 2k − 5 j 2 M1 for start by multiplying by 2 or separating the
 > 2k = 8h + 5 j or k = + oe or
@@ -61,7 +67,10 @@ Without using a calculator and showing all your working, evaluate 5 2 1 ×2 6 5 
 Without using a calculator and showing all your working, evaluate 5 2 1 ×2 6 5 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 11 12 2 M1 at least one correct improper fraction
 > × oe or Or at least three correct terms from a method to expand
@@ -91,7 +100,10 @@ Without using a calculator and showing all your working, evaluate 5 2 1 ×2 6 5 
 Write down the order of rotational symmetry of a regular hexagon. A shape is made from a regular hexagon and a square. The vertices of the square lie on the sides of the hexagon.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 1 B1
 > Allow written in words eg six
@@ -104,7 +116,10 @@ Write down the order of rotational symmetry of a regular hexagon. A shape is mad
 For this shape, write down the number of lines of symmetry.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 1 B1
 > Allow written in words eg two
@@ -122,7 +137,10 @@ Using ruler and compasses only and showing all your construction lines, construc
 Using ruler and compasses only and showing all your construction lines, construct the perpendicular bisector of AB A B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Use the overlay when marking this question
 > Accurate bisector 2 B2 for a line within the guidelines and 2 pairs of suitable
@@ -147,7 +165,10 @@ The bearing of point P from point Q is 304° Calculate the bearing of point Q fr
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 304 – 180 or 2 M1 for a complete correct method to find the bearing e.g. 360 − (180 + ( 360 − 304 ) )
 > 180 − ( 360 − 304 ) or
@@ -167,7 +188,10 @@ Find the value of when p = 2 and q = –5 2 p
 Find the value of when p = 2 and q = –5 2 p
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 × −5 − 3 × (−5) 2 2 M1 for correct substitution to evaluate the numerator
 > 2× 2 +1 Allow −85 or −10 − 75 or 2(−5) − 3( −5) 2 or 2( −5) − 3(5) 2 or
@@ -188,7 +212,10 @@ Given that y = x³ + 2x2 – 15x + 7 dy find dx dy = ……………dx
 Given that y = x³ + 2x2 – 15x + 7 dy find dx dy = dx
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 Attempt at differentiation such that x n → x n−1 for at least one
 > non-zero term
@@ -209,7 +236,10 @@ Here are eight numbers. 15 30 18 12 23 19 16 23
 Write down the mode.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 23 1 B1 cao
 
@@ -220,7 +250,10 @@ Write down the mode.
 Find the median.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12, 15, 16, 18, 19, 23, 23, 30 2 M1 for ordered list. Allow the first 5 terms or last 5 terms correct or
 > a list with only one error (either one value omitted, one value added
@@ -245,7 +278,10 @@ The probability that Charlie arrives late to school is 0.35
 Write down the probability that Charlie does not arrive late to school. Charlie attends school 20 times during January.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.65 1 13 65 0.65
 > B1 oe eg or or or 65%
@@ -258,7 +294,10 @@ Write down the probability that Charlie does not arrive late to school. Charlie 
 Calculate the expected number of times that Charlie arrives late to school during January.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.35 × 20 2 M1 for p × 20 where 0 < p < 1
 > Allow for
@@ -277,7 +316,10 @@ A B 7m 4 Find 3A – B Give each element of the matrix in terms of m where appro
 A B 7m 4 Find 3A – B Give each element of the matrix in terms of m where appropriate.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 0 6 − 2m ⎞ 3 B3 a fully correct matrix
 >  21m − 5 18 
@@ -306,7 +348,10 @@ A straight line L passes through the points with coordinates (4, 3) and (6, –8
 A straight line L passes through the points with coordinates (4, 3) and (6, –8) Find an equation of L in the form y = mx + c
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −8 − 3 3 difference in y
 > [ = −5.5] oe M1 correct method to find the gradient using or
@@ -348,7 +393,10 @@ P, Q and R are three points on a circle, centre O ∠POR = 124° Calculate the s
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_13_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Major angle at POR = 360 − 124 [ = 236] 3 M1 for method to find major angle at POR or
 > angle PXR (where X is a point on the circle. May be
@@ -384,7 +432,10 @@ The diagram shows a square ABCD M is the midpoint of AD N is the midpoint of AB 
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_14_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1. AD=DC square 3 M2 two correct statements with reasons
 > 2. AN = DM midpoints of AB (M1 one correct statement with reason or all 3 stated with no
@@ -416,7 +467,10 @@ Without using a calculator and showing all your working, express 11 2 3 2 in the
 Without using a calculator and showing all your working, express 11 2 3 2 in the form a + b 2 where a and b are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 11 + 2 ⎛ 11 + 2 ⎞⎛ 3 2 + 1 ⎞ 3 M1 for multiplying numerator and denominator by 3 2 + 1 or
 > = 
@@ -454,7 +508,10 @@ Write 3x2 + 24x + 1 in the form a(x + b)2 + c where a, b and c are integers.
 Write 3x2 + 24x + 1 in the form a(x + b)² + c where a, b and c are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 2 1⎞ 3 M1 Allow for a = 3 or b = 4 or c = −47 Allow
 > 3 ( x 2 + 8 x ) + 1 or 3 ⎜ x + 8 x + ⎟ oe
@@ -487,7 +544,10 @@ Write 3x2 + 24x + 1 in the form a(x + b)² + c where a, b and c are integers.
 Expand and simplify 3c(2 – 5c) – 2c(5c + 1)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6c − 15c 2 − 10c 2 − 2c 2 M1 for 3 terms correct
 > −25c 2 + 4c A1 do not ISW
@@ -500,7 +560,10 @@ Expand and simplify 3c(2 – 5c) – 2c(5c + 1)
 Factorise fully 2de5 – 9de2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > de 2 (2e3 − 9) 2 B2 for de 2 (2e3 − 9)
 > Do not ISW
@@ -527,7 +590,10 @@ C x cm D Diagram NOT accurately drawn A 6 cm B E 6 cm F 14 cm 10 cm 10 cm H 5x c
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_18_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 × 5 x [ = 50 x ] oe 4 M1 for correct method to find the area of the rectangle AFHG (may
 > or be seen as part of a calculation), may not be simplified eg
@@ -566,7 +632,10 @@ Find the two values of x such that 2 81x 2 x 4x 6 8x Show clear algebraic workin
 Find the two values of x such that 2 81x 2 x 4x 6 8x Show clear algebraic working. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > For 2 of: For 2 of: 4 M1 for writing at least 2 of the terms
 > with the bases of 2 and/or 3. This can be
@@ -612,7 +681,10 @@ Emma asks 420 students to choose one type of movie from Horror, Adventure and Co
 Emma asks 420 students to choose one type of movie from Horror, Adventure and Comedy. 5% of the students choose Horror. of the students choose Adventure. The remaining students choose Comedy. The students who choose Comedy are put into either group A or group B For the students who choose Comedy number in group A : number in group B = 1 : 6 Calculate the number of students who choose Comedy and are in group B Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 3 5
 > × 420 [ = 21] or × 420 [ = 252] M1 for finding 5% of 420 or of 420
@@ -660,7 +732,10 @@ The table shows information about the number of points scored by people in a gam
 calculate the value of x Show all your working. x = One of the people is chosen at random.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (12 × 27) + (14 × 59) + (16 × x) + (18 × 40) + (20 × 15) 4 M1 for at least 3 correct products (need not be
 > or 324 + 826 + 16 x + 720 + 300 [ = 2170 + 16 x ] evaluated but must be added)
@@ -684,7 +759,10 @@ calculate the value of x Show all your working. x = One of the people is chosen 
 Calculate the probability that this person scored more than 16 points.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 40 + 15 55 1
 > B1oe eg , 0.2558…
@@ -706,7 +784,10 @@ Complete the Venn diagram for this information showing the position of each of t
 ![diagram — official paper figure (qp.pdf p.17)](assets/asset_22_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 B3 All 6 regions correct
 > A B C (B2 for 4 or 5 correct regions
@@ -722,7 +803,10 @@ Complete the Venn diagram for this information showing the position of each of t
 Find n(A′∩ B′ ∩ C′)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 1 B1 ft as long as the highlighted region is not empty
 
@@ -733,7 +817,10 @@ Find n(A′∩ B′ ∩ C′)
 Find n(A ∪ B′) A number is chosen at random from the universal set, E
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 1 B1 ft their Venn diagram
 
@@ -744,7 +831,10 @@ Find n(A ∪ B′) A number is chosen at random from the universal set, E
 Find the probability that this number is in the set A ∪ C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 7 m
 > M1 for either where n > 7 or where 0 °°m 10
@@ -764,7 +854,10 @@ Diagram NOT accurately drawn B A C 24 cm The diagram shows a semicircle with dia
 Show that r = 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > r 12 = 3r 1 B1 for a correct relationship for r
 > sin 30 = or 12 − r = 2r or 12 = 3r or 24 = 6r
@@ -780,7 +873,10 @@ Calculate the total area, in cm² to 3 significant figures, of the shaded region
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Triangle and rectangle $8^2$ − $4^2$ × 4 + 2 $8^2$ − $4^2$ × 4 4 M2 for area of the irregular pentagon or a
 > or combination of rectangles
@@ -866,7 +962,10 @@ Express 2 2 as a single fraction in its simplest form. x 3x 2 x 1 2 x x 1 Show c
 Express 2 2 as a single fraction in its simplest form. x 3x 2 x 1 2 x x 1 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡⎣ 2 x 2 − x − 1 = ⎤⎦ ( 2 x + 1)( x − 1) 5 M2 Attempt to factorise all three quadratics. Must
 > multiply to give 2 correct terms
@@ -937,7 +1036,10 @@ The diagram shows a solid shape made by fixing the flat circular face of a solid
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_25_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [Volume of hemisphere is] 6 B1 may be seen in an equation
 > 2 3 ⎡ 250 ⎤
@@ -973,7 +1075,10 @@ D Diagram NOT accurately drawn B A P O C The diagram shows a quadrilateral OABC 
 Find AC in terms of a and b → AC = →
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3b − 2a 1 B1 oe
 
@@ -984,7 +1089,10 @@ Find AC in terms of a and b → AC = →
 Find OP in terms of a and b Give your answer in its simplest form. → OP =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 2 M1 use of correct ratio on their BC
 > 3b +
@@ -1004,7 +1112,10 @@ Find OP in terms of a and b Give your answer in its simplest form. → OP =
 Using a vector method find the ratio OP : PD Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡ → ⎤ ⎛ 12 11 ⎞ 5 M1 finds OD or PD in terms of their OP must include
 > ⎢ OD = ⎥ λ ⎜ " a + b " ⎟ or an unknown parameter.
@@ -1081,7 +1192,10 @@ Using a vector method find the ratio OP : PD Show all your working.
 Use the factor theorem to show that a = 6
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 1⎞
 > ⎛ 1⎞
@@ -1113,7 +1227,10 @@ Use the factor theorem to show that a = 6
 Hence, factorise fully 6x3 + 17x2 + 6x – 8 Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3x 2 + 10 x + 8 3 M1 for two out of three terms correct in the quadratic factor.
 > This may be seen in part (a)
@@ -1133,7 +1250,10 @@ Hence, factorise fully 6x3 + 17x2 + 6x – 8 Show all your working.
 Hence, solve 6(3y + 1)³ + 17(3y + 1)² + 6(3y + 1) – 8 = 0 Show all your working. y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 4 2 M1 for recognising that x = 3y + 1 (can be implied by one
 > 3y + 1 = –2 or 3 y + 1 = or 3 y + 1 = − correct value for y) ft values from their factorisation

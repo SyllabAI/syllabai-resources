@@ -1,6 +1,6 @@
 # 4PH1/2PR — 2026-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2026-06:4PH1/2PR` · qp sha256 `79016f4fb43632ec…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2026-06:4PH1/2PR` · qp sha256 `79016f4fb43632ec…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -13,7 +13,10 @@ Table 1 gives some observations about the universe. Complete table 1 by placing 
 ![table — official paper figure (qp.pdf p.4)](assets/asset_1_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct tick;; if more than two ticks
 > apply −1 mark for each
@@ -31,7 +34,10 @@ Table 2 gives some physical quantities. Complete table 2 by placing a tick (✓ 
 ![table — official paper figure (qp.pdf p.5)](assets/asset_1_b_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct row;;; reject row if more than
 > one tick
@@ -57,7 +63,10 @@ The diagram shows the simplified construction of an electrostatic air filter. Ai
 Explain how the dust particles become positively-charged.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > transfer of electrons; allow grid gains
 > electrons for this mark
@@ -70,7 +79,10 @@ Explain how the dust particles become positively-charged.
 The dust particles then pass near negatively-charged collecting plates. Explain why the dust particles collect on the negatively-charged collecting plates.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dust and plate have opposite/unlike charges; ignore different charges
 > reject references to
@@ -86,7 +98,10 @@ The dust particles then pass near negatively-charged collecting plates. Explain 
 Explain why the electrostatic air filter is contained inside a plastic outer case.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > plastic is an insulator; allow plastic does not
 > conduct
@@ -104,7 +119,10 @@ Explain why the electrostatic air filter is contained inside a plastic outer cas
 A designer suggests that a metal case could be used for the electrostatic air filter if an earth wire were included in the design. Explain how an earth wire would protect the user of the electrostatic air filter if a fault occurred.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. idea that earth wire is connected to (metal)
@@ -138,7 +156,10 @@ The energy density of a fuel is the amount of energy that can be released from t
 Wood has the lowest energy density of the fuels shown in the bar chart. Give an advantage of burning wood to generate electricity instead of the other fuels shown in the bar chart.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > pollution, named
@@ -155,7 +176,10 @@ Wood has the lowest energy density of the fuels shown in the bar chart. Give an 
 Determine the ratio of the energy density of natural gas to the energy density of coal. Give your answer in the form n : 1 ratio = : 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > both values correctly read from bar chart;
 > attempt at ratio calculation; allow ecf for these marks
@@ -177,7 +201,10 @@ Determine the ratio of the energy density of natural gas to the energy density o
 Uranium has an energy density of 3 900 000 MJ / kg. Other than the difference in the process used to generate electricity, explain why uranium is not included in the bar chart.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that energy density (of uranium) is much higher
 > than the other fuels;
@@ -194,7 +221,10 @@ Uranium has an energy density of 3 900 000 MJ / kg. Other than the difference in
 In nuclear fission, a uranium nucleus absorbs a neutron and then splits. The process of nuclear fission releases energy from the uranium nucleus. Give two other products of the nuclear fission of uranium. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (radioactive) {daughter / small(er) / light(er)} nuclei; allow daughter nucleus
 > allow suitably named
@@ -210,7 +240,10 @@ In nuclear fission, a uranium nucleus absorbs a neutron and then splits. The pro
 Give two disadvantages of using the nuclear fission of uranium to generate electricity. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore disadvantages
 > associated with cost
@@ -237,7 +270,10 @@ The pool cue hits the ball and the contact time is measured by the electronic ti
 ![table — official paper figure (qp.pdf p.12)](assets/asset_4_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > idea that the ball is not hit with the same force allow strength, power etc. for
@@ -253,7 +289,10 @@ The pool cue hits the ball and the contact time is measured by the electronic ti
 The student uses their measurements of the time taken for the ball to travel 1.0 m to determine the mean speed of the ball after it is hit with the pool cue. Show that the mean speed of the ball is about 0.5 m / s.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > calculation of mean travel time;
 > substitution into speed = distance / time; allow use of any travel time
@@ -275,7 +314,10 @@ The student uses their measurements of the time taken for the ball to travel 1.0
 The mass of the ball is 0.11 kg. Calculate the mean momentum of the ball after it is hit with the pool cue. Give the unit. mean momentum = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into momentum = mass × velocity; allow use of either 0.5 (m/s) or
 > ecf value from (i) for velocity
@@ -297,7 +339,10 @@ Using the student’s results in the table, calculate the mean contact time. mea
 ![table — official paper figure (qp.pdf p.12) — shared with 4(a)](assets/asset_4_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (mean contact time =) 2.1 (ms) allow 2.07, 2.06… (ms)
 > condone 2.06 (ms)
@@ -310,7 +355,10 @@ Using the student’s results in the table, calculate the mean contact time. mea
 Calculate the mean force exerted on the ball by the pool cue. mean force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of ms to s for contact time; allow ecf from (iii)
 > substitution into allow ecf from (ii)
@@ -331,7 +379,10 @@ Calculate the mean force exerted on the ball by the pool cue. mean force = N
 The student suggests that using a light gate would give a more accurate measurement of the speed of the ball after it is hit with the pool cue. Comment on the student’s suggestion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. idea that light gate removes reaction time
@@ -361,7 +412,10 @@ Gallium is a metal with a very low melting point. The photograph shows a piece o
 The melting point of gallium is 29.8 °C. The mean temperature of the centre of a human hand is 31.4 °C. Explain the changes that occur as the solid piece of gallium melts to form a liquid. You should refer to particles in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. (thermal) energy is transferred from hand to ignore heat is
@@ -388,7 +442,10 @@ The melting point of gallium is 29.8 °C. The mean temperature of the centre of 
 The temperature of the liquid gallium increases from 29.8 °C to 31.4 °C when the liquid gallium gains 7.63 J of energy. Calculate the mass of the liquid gallium. Give your answer to 3 significant figures. [specific heat capacity of liquid gallium = 0.408 J / g °C] mass = g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > determination of temperature change; allow 1.6 seen
 > anywhere in working
@@ -426,7 +483,10 @@ The scientist Henri Becquerel discovered radioactivity in 1896.
 Suggest why the photographic film was wrapped in paper.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > idea that (photographic) film is affected/darkened by
@@ -444,7 +504,10 @@ Suggest why the photographic film was wrapped in paper.
 When Becquerel did the experiment there was no direct sunlight due to cloud cover. The photographic film still produced an image. This image was not predicted by Becquerel’s original theory. Describe what scientists should do when the results of an experiment do not support their original theory.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > repeat experiment; allow idea of looking at
 > results from other
@@ -463,7 +526,10 @@ Becquerel concluded that the rock emitted radiation without absorbing any energy
 ![diagram — official paper figure (qp.pdf p.20)](assets/asset_6_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore statements about
 > the size of the forces
@@ -490,7 +556,10 @@ A uniform metal bar rests horizontally on two tables, as shown in the diagram. E
 The metal bar has a length of 100 cm. The metal bar has a weight of 30 N. Calculate the moment of the weight of the metal bar about pivot A. Assume that the weight of the metal bar acts at the middle of the metal bar. moment = N m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into moment = force × distance; ignore units
 > evaluation;
@@ -507,7 +576,10 @@ The metal bar has a length of 100 cm. The metal bar has a weight of 30 N. Calcul
 When both moments are about pivot A, the moment of the upwards force at pivot B is equal to the moment of the weight of the bar. Calculate the magnitude of the force at pivot B. force at pivot B = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > attempted use of principle of moments equation with allow ecf from (a)
 > any distance; ignore units
@@ -527,7 +599,10 @@ When both moments are about pivot A, the moment of the upwards force at pivot B 
 Calculate the magnitude of the force at pivot A. force at pivot A = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of force A; allow ecf from (b)(i)
 > e.g.
@@ -548,7 +623,10 @@ Diagram 1 shows a simplified cross-sectional view of a microphone receiving a so
 Explain how a sound wave causes the microphone to send an electrical signal to the oscilloscope.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that coil vibrates/oscillates; allow coil moves in and
 > out / back and forth
@@ -574,7 +652,10 @@ Explain how a sound wave causes the microphone to send an electrical signal to t
 Suggest why very loud sounds may damage the microphone.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (very loud) sounds have high amplitude(s); allow amplitude of
 > sound is too big
@@ -595,7 +676,10 @@ Suggest why very loud sounds may damage the microphone.
 The microphone is connected to an oscilloscope. Describe how the oscilloscope should be used to determine the frequency of a sound wave. You should refer to how the oscilloscope settings should be adjusted in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: ignore references to
 > wavelength, amplitude,

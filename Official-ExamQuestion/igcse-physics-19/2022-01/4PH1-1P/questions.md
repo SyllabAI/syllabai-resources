@@ -1,6 +1,6 @@
 # 4PH1/1P — 2022-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-01:4PH1/1P` · qp sha256 `3dd03eab2e82185e…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-01:4PH1/1P` · qp sha256 `3dd03eab2e82185e…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -20,7 +20,10 @@ Which of these diagrams correctly represents the magnetic field around a bar mag
 ![magnetic field diagrams — options A to D — official paper figure (qp.pdf p.3)](assets/asset_1_a_diagram_choices.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B;
 > A is incorrect because the top two field lines are in the wrong direction
@@ -40,7 +43,10 @@ Which of these describes what happens to the two magnets?
 - **(D)** they spin
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B;
 > A is incorrect because there is a magnetic force on each of the magnets
@@ -55,7 +61,10 @@ Which of these describes what happens to the two magnets?
 Which of these magnet arrangements gives a uniform field between the poles? N N S N A B N S S N S S S C D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C;
 > A is incorrect because the field lines are not straight nor parallel to each other
@@ -69,7 +78,10 @@ Which of these magnet arrangements gives a uniform field between the poles? N N 
 State the name of a material that would be suitable for use as a permanent magnet.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > steel / nickel / cobalt / neodymium; condone iron
 
@@ -80,7 +92,10 @@ State the name of a material that would be suitable for use as a permanent magne
 Describe an investigation that could be used to determine the shape of the magnetic field around a bar magnet.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > EITHER: all marks can be
 > awarded from a
@@ -111,7 +126,10 @@ A scientist wants to determine the half-life of a radioactive isotope. The scien
 State how the scientist should correct the count rate for background radiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of subtracting the background
 > count rate;
@@ -123,7 +141,10 @@ State how the scientist should correct the count rate for background radiation.
 Explain what is meant by the term half-life.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > time taken; allow “how long it takes”
 > reject “half the time”
@@ -141,7 +162,10 @@ Use the graph to determine the half-life of this isotope. half-life = minutes
 ![graph — official paper figure (qp.pdf p.8) — shared with asset_2_b_graph_stem](assets/asset_2_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > indication on graph of a half in count rate; e.g. line drawn across from 25
 > until it reaches the curve, then
@@ -162,7 +186,10 @@ Wi-Fi signals are electromagnetic waves that can be transmitted at frequencies o
 State a similarity of the Wi-Fi signals at 2.4 GHz and 5.2 GHz.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > travel at the same speed (in a vacuum) / allow both transverse
 > can travel in a vacuum; waves, both transfer
@@ -176,7 +203,10 @@ State a similarity of the Wi-Fi signals at 2.4 GHz and 5.2 GHz.
 The two Wi-Fi signals have different frequencies. State another difference between the Wi-Fi signals.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > wavelength; allow idea of different
 > range / penetration
@@ -189,7 +219,10 @@ The two Wi-Fi signals have different frequencies. State another difference betwe
 State the formula linking speed, frequency and wavelength.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > speed = frequency × wavelength; allow standard symbols
 > and rearrangements
@@ -204,7 +237,10 @@ State the formula linking speed, frequency and wavelength.
 Calculate the wavelength of Wi-Fi signals transmitted at 5.2 × 10⁹ Hz. [speed of light = 3.0 × 10⁸ m / s] wavelength = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement;
 > evaluation; -1 for POT error
@@ -224,7 +260,10 @@ Which type of wave is a Wi-Fi signal?
 - **(D)** transverse  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D;
 > A is incorrect because electromagnetic waves are not longitudinal
@@ -238,7 +277,10 @@ Which type of wave is a Wi-Fi signal?
 Describe the difference between a transverse wave and a longitudinal wave. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > both marks can be
 > scored from a suitable
@@ -265,7 +307,10 @@ Name the apparatus that can be used to measure angles during the investigation.
 ![apparatus — official paper figure (qp.pdf p.12) — shared with asset_4_a_apparatus_stem](assets/asset_4_a_apparatus_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > protractor;
 
@@ -276,7 +321,10 @@ Name the apparatus that can be used to measure angles during the investigation.
 Label the angle of incidence.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any indication that the angle is between the normal
 > and the incident ray;
@@ -288,7 +336,10 @@ Label the angle of incidence.
 Measure the angle of incidence. angle of incidence = degrees
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 79 (degrees); allow 78-80 (degrees)
 > ecf from indicated
@@ -306,7 +357,10 @@ Complete the diagram to show the ray reflected from the mirror.
 ![diagram — official paper figure (qp.pdf p.12) — shared with asset_4_a_apparatus_stem](assets/asset_4_a_apparatus_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any straight ray to the right of the normal that judge by eye
 > comes from the point of incidence;
@@ -327,7 +381,10 @@ A driver of a car sees an obstruction in the road ahead and must stop the car.
 State the formula linking average speed, distance travelled and time taken.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (average) speed = distance (travelled) ÷ time allow standard symbols
 > (taken); and rearrangements
@@ -342,7 +399,10 @@ State the formula linking average speed, distance travelled and time taken.
 A car travels at 21 m / s. The driver’s reaction time is 0.14 seconds. Calculate the distance travelled by the car during the driver’s reaction time. distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement;
 > evaluation;
@@ -357,7 +417,10 @@ A car travels at 21 m / s. The driver’s reaction time is 0.14 seconds. Calcula
 State the formula linking force, mass and acceleration.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > force = mass × acceleration; allow standard symbols
 > and rearrangements
@@ -370,7 +433,10 @@ State the formula linking force, mass and acceleration.
 Calculate the acceleration of the car. acceleration = m / s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement;
 > evaluation;
@@ -385,7 +451,10 @@ Calculate the acceleration of the car. acceleration = m / s²
 Calculate the braking distance travelled as the speed of the car is reduced from 21 m / s to 0 m / s. distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into v² = u² + 2as; ecf answer from (ii)
 > rearrangement;
@@ -408,7 +477,10 @@ Calculate the braking distance travelled as the speed of the car is reduced from
 Calculate the acceleration of the object. acceleration = m / s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any attempt to find gradient of graph; allow use of acceleration
 > formula
@@ -428,7 +500,10 @@ Calculate the acceleration of the object. acceleration = m / s²
 Calculate the distance the object travels to reach its maximum height. distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > accept alternative method
 > using v² = u² + 2as with
@@ -449,7 +524,10 @@ Calculate the distance the object travels to reach its maximum height. distance 
 Give the name of the two forces acting on the object as it falls. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > weight / gravitational force; ignore unqualified ‘gravity’,
 > gravitational field strength
@@ -464,7 +542,10 @@ Draw arrows on the diagram to show the forces acting on the object at B. object
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_6_b_ii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one upward arrow and one downward arrow drawn; judge by eye
 > arrows originate at object;
@@ -479,7 +560,10 @@ Explain the shape of the graph from A to C. You should use ideas about forces to
 ![graph — official paper figure (qp.pdf p.18) — shared with asset_6_b_graph_stem](assets/asset_6_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. object is accelerating (from A to B); allow speeding up
@@ -510,7 +594,10 @@ A teacher uses this circuit to investigate how the current in a circuit changes 
 Calculate the voltage across the thermistor. voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that voltage across thermistor + voltage across
 > fixed resistor = voltage across cell;
@@ -523,7 +610,10 @@ Calculate the voltage across the thermistor. voltage = V
 State the formula linking voltage, current and resistance.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltage = current × resistance; allow standard symbols
 > and rearrangements
@@ -537,7 +627,10 @@ State the formula linking voltage, current and resistance.
 Calculate the resistance of the thermistor. resistance = Ω
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; ecf answer from (i)
 > rearrangement;
@@ -559,7 +652,10 @@ Calculate the resistance of the thermistor. resistance = Ω
 Describe the relationship between the temperature and the resistance of the thermistor.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that resistance of thermistor decreases with an
 > increase in temperature;
@@ -577,7 +673,10 @@ Describe the relationship between the temperature and the resistance of the ther
 Explain how the reading on the voltmeter changes when the temperature of the room decreases.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltmeter reading decreases; allow voltage across
 > resistor decreases
@@ -601,7 +700,10 @@ Funcube-1 is a satellite that was launched into orbit around the Earth. (Source:
 State how the kinetic store of the rocket changes as the rocket burns fuel.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that kinetic store increases; e.g. chemical
 > transferred to kinetic
@@ -613,7 +715,10 @@ State how the kinetic store of the rocket changes as the rocket burns fuel.
 State how the gravitational store of the rocket changes as the rocket burns fuel.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that gravitational store increases;
 
@@ -626,7 +731,10 @@ The rocket engine stops burning fuel. The rocket continues to go further away fr
 ![table — official paper figure (qp.pdf p.23)](assets/asset_8_b_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > two correct statements ticked;;
 > 3 ticks scores 1 max
@@ -639,7 +747,10 @@ The rocket engine stops burning fuel. The rocket continues to go further away fr
 State the name of the force responsible for keeping Funcube-1 in orbit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > gravitational (force); allow weight, gravity
 
@@ -650,7 +761,10 @@ State the name of the force responsible for keeping Funcube-1 in orbit.
 Funcube-1 has an orbital radius of 7100 km and an orbital period of 5800 s. Calculate the orbital speed, in km / s, of Funcube-1. orbital speed = km / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula;
 > evaluation;
@@ -667,7 +781,10 @@ Funcube-1 spins and is heated by the Sun. The diagram shows two coloured metal b
 ![diagram — official paper figure (qp.pdf p.25)](assets/asset_8_d_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: accept any clear
 > reverse argument
@@ -706,7 +823,10 @@ The diagram shows most of the equipment the student uses in the investigation. c
 ![diagram — official paper figure (qp.pdf p.27)](assets/asset_9_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from: allow any marking points if
 > seen on diagram
@@ -733,7 +853,10 @@ The diagram shows most of the equipment the student uses in the investigation. c
 Plot the student’s results.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scale chosen (>50% of grid used); ignore orientation
 > axes labelled with quantities and units;
@@ -746,7 +869,10 @@ Plot the student’s results.
 Draw a circle around the anomalous point.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > data point at (3.0,9.8) identified; allow (7.0,19.5) as chosen
 > point
@@ -758,7 +884,10 @@ Draw a circle around the anomalous point.
 Draw a line of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight line of best fit passing through origin and ecf from plotting in (i)
 > non-anomalous points; ignore line beyond 6.0N
@@ -770,7 +899,10 @@ Draw a line of best fit.
 Explain whether the spring obeys Hooke’s Law.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. quotation of Hooke’s Law; i.e. force and extension
@@ -796,7 +928,10 @@ Diagram 1 shows a ray of violet light entering a prism. 54° 61° violet light D
 Calculate the angle of refraction for the violet light. angle of refraction = degrees
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 36 (degrees);
 
@@ -807,7 +942,10 @@ Calculate the angle of refraction for the violet light. angle of refraction = de
 State the formula linking refractive index, angle of incidence and angle of refraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > refractive index = sin(i) / sin(r); allow standard symbols
 > and rearrangements
@@ -822,7 +960,10 @@ Calculate the refractive index of the prism for violet light. Give your answer t
 ![diagram — official paper figure (qp.pdf p.30) — shared with asset_10_a_diagram_stem](assets/asset_10_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ecf from (i)
 > evaluation;
@@ -839,7 +980,10 @@ Calculate the refractive index of the prism for violet light. Give your answer t
 Deduce a possible relationship between the wavelength and the refractive index for colours of the visible spectrum.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > red refracts less than violet; allow RA
 > allow red bends less
@@ -868,7 +1012,10 @@ Scientific balloons are tested in a laboratory before they are used.
 The pressure of the air inside the balloon is reduced to 64 kPa by reducing the external air pressure. Calculate the new volume of the balloon. volume = m³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > rearrangement OR substitution into given
 > formula;
@@ -884,7 +1031,10 @@ The pressure of the air inside the balloon is reduced to 64 kPa by reducing the 
 Give an assumption that is made in the calculation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > constant temperature / amount of air / mass of however expressed
 > air; e.g. number of particles
@@ -897,7 +1047,10 @@ Give an assumption that is made in the calculation.
 Explain why the pressure of the air in the balloon decreases when the temperature of the air decreases.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. (reduction in temperature) reduces
@@ -916,7 +1069,10 @@ Explain why the pressure of the air in the balloon decreases when the temperatur
 Calculate the temperature of the air when the pressure of the air in the balloon is 64 kPa. Give your answer in kelvin. temperature = K
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula;
 > rearrangement;
@@ -940,7 +1096,10 @@ This question is about an electric fan.
 A battery supplies a voltage of 12 V and a current of 0.25 A to the fan. The fan is switched on for 12 seconds and the fan gains 25 J in its kinetic energy store. Calculate the efficiency of this energy transfer. efficiency = %
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > calculation of energy transferred by battery; 36 (J) seen
 > efficiency formula stated; seen or implied
@@ -963,7 +1122,10 @@ A battery supplies a voltage of 12 V and a current of 0.25 A to the fan. The fan
 Explain why the coil starts to rotate when there is a current in the coil.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > current / coil has a magnetic field;
 > interaction between fields;
@@ -984,7 +1146,10 @@ Which side of the coil moves vertically upwards?
 - **(D)** ZW
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C - YZ;
 > A is incorrect because WX moves downwards

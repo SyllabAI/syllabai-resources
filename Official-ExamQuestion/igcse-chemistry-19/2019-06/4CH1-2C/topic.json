@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:34:38Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2019-06 paper=2C",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2019-06 paper=2C + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2019-06:4CH1/2C",
  "source": {
   "qp_sha256": "78737827bc8fd0e2ae630ca8b4f733b4565ebb6e30c7f3667a8202d972e885b8",
@@ -34,7 +34,7 @@
      "problem_md": "The box gives the names of some particles. electron ion molecule neutron proton Use words from the box to label the diagram.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "1 mark for each correct",
+     "solution_md": "**Answer: Label the three kinds of particle proton, neutron and electron.**\n\nThe proton and the neutron are the two particles packed together in the nucleus at the centre of the atom, and the electron is the particle found in the shells around the nucleus. The two words left over in the box label nothing in this diagram: an ion is an atom that has lost or gained electrons, and this diagram shows a neutral atom, while a molecule is two or more atoms bonded together, and this is a single atom. So the labels pointing into the nucleus are proton (the positive one) and neutron (the one with no charge at all), and every label pointing to a shell is an electron. Each label just needs the correct word from the box.",
      "mark_points": [
       {
        "id": "2019-06-1-a-MP1",
@@ -67,6 +67,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "1 mark for each correct",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:1-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -76,7 +98,7 @@
      "problem_md": "Give the mass number of this atom.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "13",
+     "solution_md": "**Answer:** 13\n\nThe mass number of an atom is the total number of protons and neutrons in its nucleus. From the diagram, we can count the particles in the nucleus: there are 6 protons and 7 neutrons. Therefore, the mass number is 6 + 7 = 13.",
      "mark_points": [
       {
        "id": "2019-06-1-b-MP1",
@@ -95,6 +117,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "13",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -104,7 +148,7 @@
      "problem_md": "Complete the sentence about isotopes. Isotopes are atoms that have the same number of but have a different number of",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 protons IGNORE electrons\nM2 neutrons",
+     "solution_md": "**Answer: Isotopes are atoms that have the same number of protons but have a different number of neutrons.**\n\nAtoms of the same element always have the same number of protons — that is what fixes the atomic number and the element's identity — so isotopes of one element are identical in proton count and, in the neutral atom, in electrons too. What differs is the number of neutrons in the nucleus: adding additional neutrons raises the mass number but leaves the chemical behaviour unchanged, because chemistry is decided by the electrons, which stay the same in the neutral atom.",
      "mark_points": [
       {
        "id": "2019-06-1-c-MP1",
@@ -128,6 +172,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 protons IGNORE electrons\nM2 neutrons",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:1-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -147,7 +213,7 @@
      "problem_md": "Complete the table.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ALLOW black\nALLOW any combination of\ngrey and black eg grey-black",
+     "solution_md": "**Answer: black.**\n\nThe colour of iodine is black. This is a characteristic physical property of iodine at room temperature.",
      "mark_points": [
       {
        "id": "2019-06-2-a-MP1",
@@ -194,6 +260,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ALLOW black\nALLOW any combination of\ngrey and black eg grey-black",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -203,7 +291,7 @@
      "problem_md": "Chlorine has two isotopes of mass numbers 35 and 37 The relative percentage of each isotope in a sample of chlorine is chlorine-35 77.78% chlorine-37 22.22% Calculate the relative atomic mass of this sample of chlorine. Give your answer to one decimal place. relative atomic mass =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (35 × 77.78) + (37 × 22.22)\nOR 3544.44\nM2 3544.44 ÷ 100 OR 35.4444 OR M1 ÷ 100 (35 × 0.7778) + (37\n× 0.2222)\nOR\n35.4444/35.444/35.44 with\nno working scores 2\nM3 35.4 35.4 with no working scores\n3\nM3 can be ECF from an\nincorrect M2",
+     "solution_md": "**Answer: 35.4.**\n\n*Step 1:* Calculate the contribution of each isotope to the relative atomic mass:\n(35 × 77.78) + (37 × 22.22) = 3544.44\n\n*Step 2:* Divide by 100 to find the weighted average:\n3544.44 ÷ 100 = 35.4444\n\n*Step 3:* Round to one decimal place:\n35.4",
      "mark_points": [
       {
        "id": "2019-06-2-b-MP1",
@@ -232,6 +320,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (35 × 77.78) + (37 × 22.22)\nOR 3544.44\nM2 3544.44 ÷ 100 OR 35.4444 OR M1 ÷ 100 (35 × 0.7778) + (37\n× 0.2222)\nOR\n35.4444/35.444/35.44 with\nno working scores 2\nM3 35.4 35.4 with no working scores\n3\nM3 can be ECF from an\nincorrect M2",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -241,7 +351,7 @@
      "problem_md": "A student is given an aqueous solution of chlorine and an aqueous solution of potassium bromide. Explain how he can use these two solutions to compare the reactivity of chlorine with the reactivity of bromine.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following four points:\nM1 add chlorine (solution) to potassium bromide ACCEPT mix the two\n(solution) solutions\nM2 (solution) turns orange ALLOW any combination of\norange/yellow/brown\nIGNORE other observations\neg bubbles\nM3 bromine/Br₂ is displaced ALLOW bromine/Br₂ is\nproduced/formed\nIGNORE state of bromine\nREJECT bromide\nIGNORE a displacement\nreaction occurs\nM3 can be scored by Br₂ as\na product in an equation\nM4 (therefore) chlorine is more reactive (than bromine) ACCEPT reverse argument\n“If a reaction occurs then\nchlorine is more reactive\nthan bromine” scores M4",
+     "solution_md": "**Answer: Mix the aqueous chlorine with the aqueous potassium bromide — the mixture turns orange because bromine is displaced, which proves chlorine is the more reactive of the two halogens.**\n\nAdd the chlorine solution to the potassium bromide solution in a test tube. Chlorine sits above bromine in Group 7, and a more reactive halogen can displace a less reactive one from its salt: the chlorine takes bromine's place in the compound and bromine, Br₂, is set free in the solution. The bromine is what you see — the colourless potassium bromide solution turns orange (any orange/yellow/brown shade counts as the bromine appearing). Ionic equation: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂. The observation therefore settles the comparison: because a displacement reaction happens, chlorine is more reactive than bromine. The reverse argument holds too — if no change had been seen, bromine would have been the more reactive of the pair.",
      "mark_points": [
       {
        "id": "2019-06-2-c-MP1",
@@ -275,6 +385,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following four points:\nM1 add chlorine (solution) to potassium bromide ACCEPT mix the two\n(solution) solutions\nM2 (solution) turns orange ALLOW any combination of\norange/yellow/brown\nIGNORE other observations\neg bubbles\nM3 bromine/Br₂ is displaced ALLOW bromine/Br₂ is\nproduced/formed\nIGNORE state of bromine\nREJECT bromide\nIGNORE a displacement\nreaction occurs\nM3 can be scored by Br₂ as\na product in an equation\nM4 (therefore) chlorine is more reactive (than bromine) ACCEPT reverse argument\n“If a reaction occurs then\nchlorine is more reactive\nthan bromine” scores M4",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:2-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -294,7 +426,7 @@
      "problem_md": "State two variables the student should control to make sure her results are valid. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 the volume of liquid/alcohol ALLOW amount of liquid/alcohol\nIGNORE mass\nIGNORE volume of water\nM2 the temperature of the water ALLOW temperature of surroundings\nIGNORE references to temperature of\nthe alcohol",
+     "solution_md": "**Answer:** the volume of liquid/alcohol and the temperature of the water\n\nFor the results to be valid, the student must control certain variables. First, the volume of liquid/alcohol must be kept the same for each alcohol. This ensures that any differences in evaporation time are due to the type of alcohol and not the amount of liquid. Second, the temperature of the water must be controlled. The water provides the heat energy for evaporation, so keeping its temperature constant ensures that each alcohol receives the same amount of heat energy.",
      "mark_points": [
       {
        "id": "2019-06-3-a-MP1",
@@ -331,6 +463,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 the volume of liquid/alcohol ALLOW amount of liquid/alcohol\nIGNORE mass\nIGNORE volume of water\nM2 the temperature of the water ALLOW temperature of surroundings\nIGNORE references to temperature of\nthe alcohol",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:3-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -340,7 +494,7 @@
      "problem_md": "State why it is not safe to heat the evaporating basin directly with a Bunsen flame.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "alcohols/the liquids are flammable/catch fire ALLOW alcohols/the liquids can be\neasily easily ignited\nALLOW any named alcohol from the\ntable",
+     "solution_md": "**Answer:** alcohols/the liquids are flammable/catch fire\n\nAlcohols are flammable substances, meaning they can easily ignite when exposed to a flame or heat. If the evaporating basin were heated directly with a Bunsen flame, the alcohol could catch fire, creating a safety hazard. Using a water bath provides indirect heating, which is safer and prevents direct contact between the flame and the flammable alcohol.",
      "mark_points": [
       {
        "id": "2019-06-3-b-MP1",
@@ -357,6 +511,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "alcohols/the liquids are flammable/catch fire ALLOW alcohols/the liquids can be\neasily easily ignited\nALLOW any named alcohol from the\ntable",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:3-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -366,7 +542,7 @@
      "problem_md": "Calculate the mean (average) time for butanol to evaporate. mean time = s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (64 + 63 + 60) ÷3\nM2 = 62\nALLOW 62.3\n62/62.3 with no working scores 2\nALLOW 69/69.25/69.3 for 1 mark",
+     "solution_md": "**Answer:** mean time = 62 s\n\n*Step 1:* Add the three valid times for butanol: 64 s + 63 s + 60 s = 187 s\n\n*Step 2:* Divide by the number of valid readings: 187 s ÷ 3 = 62.3 s ≈ 62 s",
      "mark_points": [
       {
        "id": "2019-06-3-c-i-MP1",
@@ -402,6 +578,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (64 + 63 + 60) ÷3\nM2 = 62\nALLOW 62.3\n62/62.3 with no working scores 2\nALLOW 69/69.25/69.3 for 1 mark",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:3-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -411,7 +609,7 @@
      "problem_md": "Explain how the results show which alcohol evaporates most easily.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation including the following two\npoints:\nM1 methanol/CH₃OH (evaporates most easily)\nM2 because the time taken is the shortest ACCEPT because has lowest (mean)\ntime",
+     "solution_md": "**Answer:** methanol/CH₃OH evaporates most easily because the time taken is the shortest\n\nThe results show that methanol has the shortest mean evaporation time at 23 seconds. Ethanol takes longer at 33 seconds, propanol at 48 seconds, and butanol the longest at 62 seconds. Since a shorter evaporation time indicates faster evaporation, methanol evaporates most easily among the four alcohols tested.",
      "mark_points": [
       {
        "id": "2019-06-3-c-ii-MP1",
@@ -436,6 +634,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation including the following two\npoints:\nM1 methanol/CH₃OH (evaporates most easily)\nM2 because the time taken is the shortest ACCEPT because has lowest (mean)\ntime",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:3-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -445,7 +665,7 @@
      "problem_md": "State the relationship between the number of carbon atoms in the molecule and how easily the alcohol evaporates.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 as the number of carbon atoms increases\nM2 the ease of evaporation decreases/the less ALLOW the less volatile the alcohol\neasily the alcohol evaporates\nIGNORE the slower the alcohol\nevaporates\nIGNORE references to time taken\nALLOW correct reverse argument",
+     "solution_md": "**Answer:** as the number of carbon atoms increases, the ease of evaporation decreases\n\nThe results show a clear relationship between molecular size and evaporation rate. Methanol (1 carbon atom) evaporates most easily, followed by ethanol (2 carbon atoms), propanol (3 carbon atoms), and butanol (4 carbon atoms). As the number of carbon atoms in the alcohol molecule increases, the ease of evaporation decreases. This is because larger molecules have stronger intermolecular forces, making it harder for them to escape from the liquid state into the gas state.",
      "mark_points": [
       {
        "id": "2019-06-3-c-iii-MP1",
@@ -469,6 +689,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 as the number of carbon atoms increases\nM2 the ease of evaporation decreases/the less ALLOW the less volatile the alcohol\neasily the alcohol evaporates\nIGNORE the slower the alcohol\nevaporates\nIGNORE references to time taken\nALLOW correct reverse argument",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:3-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -492,7 +734,7 @@
      "problem_md": "Which statement describes metallic bonding? A electrostatic attraction between oppositely charged ions B electrostatic attraction between the nuclei of two atoms and a pair of electrons shared between them C electrostatic attraction between positively charged particles and delocalised electrons D electrostatic attraction between atoms",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C (electrostatic attraction between positively charged\nparticles and delocalised electrons) is correct as it\ndescribes metallic bonding\nA is incorrect since it describes ionic bonding not metallic\nbonding\nB is incorrect since it describes covalent bonding not\nmetallic bonding\nD is incorrect since it describes interatomic or\nintermolecular forces not metallic bonding",
+     "solution_md": "**Answer: C.**\n\nMetallic bonding is the electrostatic attraction between positively charged particles (metal ions) and delocalized electrons. Option A describes ionic bonding, which involves attraction between oppositely charged ions. Option B describes covalent bonding, which involves sharing electron pairs between atoms. Option D is too vague and doesn't specifically mention the role of delocalized electrons in metallic bonding.",
      "mark_points": [
       {
        "id": "2019-06-4-a-MP1",
@@ -511,6 +753,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C (electrostatic attraction between positively charged\nparticles and delocalised electrons) is correct as it\ndescribes metallic bonding\nA is incorrect since it describes ionic bonding not metallic\nbonding\nB is incorrect since it describes covalent bonding not\nmetallic bonding\nD is incorrect since it describes interatomic or\nintermolecular forces not metallic bonding",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -520,7 +784,7 @@
      "problem_md": "Aluminium is malleable and can be easily shaped to make saucepans used for cooking food. State two other properties of aluminium that make it suitable for saucepans used for cooking food. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two from the following:\nM1 good conductor of heat/thermal energy\nM2 does not react with food/affect flavour of food IGNORE non-toxic\nM3 resistant to corrosion ALLOW does not corrode/rust\nIGNORE unreactive/inert\nM4 high melting point IGNORE references to recycling\nM5 low density/lightweight/strong IGNORE light",
+     "solution_md": "**Answer: good conductor of heat/thermal energy and resistant to corrosion.**\n\nAluminium is a good conductor of heat, which allows it to transfer heat efficiently from the stove to the food. It is also resistant to corrosion, meaning it won't rust or degrade when exposed to moisture and food acids during cooking. These properties make it suitable for saucepans as they ensure efficient cooking and longevity of the cookware.",
      "mark_points": [
       {
        "id": "2019-06-4-b-MP1",
@@ -539,6 +803,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two from the following:\nM1 good conductor of heat/thermal energy\nM2 does not react with food/affect flavour of food IGNORE non-toxic\nM3 resistant to corrosion ALLOW does not corrode/rust\nIGNORE unreactive/inert\nM4 high melting point IGNORE references to recycling\nM5 low density/lightweight/strong IGNORE light",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:4-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -548,7 +834,7 @@
      "problem_md": "State what is meant by the term alloy.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "a mixture of (two or more) elements, one of which is ACCEPT a mixture of (two or\na metal more) metals\nALLOW combination for mixture\nREJECT compound or references to\nchemical bonding",
+     "solution_md": "**Answer: a mixture of (two or more) elements, one of which is a metal.**\n\nAn alloy is a mixture of two or more elements, where at least one of them is a metal. The elements are physically combined but not chemically bonded, which means the properties of the alloy can be different from the properties of the individual elements.",
      "mark_points": [
       {
        "id": "2019-06-4-c-i-MP1",
@@ -581,6 +867,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "a mixture of (two or more) elements, one of which is ACCEPT a mixture of (two or\na metal more) metals\nALLOW combination for mixture\nREJECT compound or references to\nchemical bonding",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:4-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -590,7 +898,7 @@
      "problem_md": "Explain why magnalium is harder than aluminium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following three\npoints:\nM1 the regular arrangement of atoms is ALLOW lattice/layers/rows of\ndistorted/disrupted OWTTE atoms are disrupted/distorted\nALLOW lattice/layers/rows of\natoms less regular\nM2 because magnesium atoms are larger than ALLOW magnesium and aluminium\naluminium atoms atoms are of different sizes\nM3 and therefore it is more difficult for the layers to ALLOW layers cannot (as easily)\nslide over one another slide over one another\nIGNORE references to strength of\nmetallic bonds",
+     "solution_md": "**Answer: The regular arrangement of atoms in aluminium is disrupted by the larger magnesium atoms in magnalium, making it more difficult for the layers to slide over one another.**\n\n*Step 1:* The regular arrangement of atoms in aluminium is distorted or disrupted by the presence of magnesium atoms in the alloy.\n\n*Step 2:* Magnesium atoms are larger than aluminium atoms, causing irregularities in the atomic structure.\n\n*Step 3:* This disruption makes it more difficult for the layers of atoms to slide over one another, which is what happens when a metal is deformed. As a result, magnalium is harder than pure aluminium.",
      "mark_points": [
       {
        "id": "2019-06-4-c-ii-MP1",
@@ -620,6 +928,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following three\npoints:\nM1 the regular arrangement of atoms is ALLOW lattice/layers/rows of\ndistorted/disrupted OWTTE atoms are disrupted/distorted\nALLOW lattice/layers/rows of\natoms less regular\nM2 because magnesium atoms are larger than ALLOW magnesium and aluminium\naluminium atoms atoms are of different sizes\nM3 and therefore it is more difficult for the layers to ALLOW layers cannot (as easily)\nslide over one another slide over one another\nIGNORE references to strength of\nmetallic bonds",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:4-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -643,7 +973,7 @@
      "problem_md": "Use the data in the tables to calculate the total amount of energy required to break all of the bonds in the reactants. energy required = kJ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(bonds broken)\n3861 (kJ)",
+     "solution_md": "**Answer: 3861 kJ.**\n\nTo calculate the total energy required to break all bonds in the reactants, we need to identify all bonds broken in N₂H₄ and 2H₂O₂ and sum their bond energies:\n\nIn N₂H₄:\n- 1 N—N bond: 159 kJ/mol\n- 4 N—H bonds: 4 × 391 kJ/mol = 1564 kJ/mol\n\nIn 2H₂O₂:\n- 2 O—O bonds: 2 × 143 kJ/mol = 286 kJ/mol\n- 4 O—H bonds: 4 × 463 kJ/mol = 1852 kJ/mol\n\nTotal energy required = 159 + 1564 + 286 + 1852 = 3861 kJ",
      "mark_points": [
       {
        "id": "2019-06-5-a-i-MP1",
@@ -705,6 +1035,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(bonds broken)\n3861 (kJ)",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:5-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -714,7 +1066,7 @@
      "problem_md": "Use the data in the tables to calculate the total amount of energy released when all of the bonds in the products are made. energy released = kJ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(bonds made)\n4649 (kJ)",
+     "solution_md": "**Answer: 4649 kJ.**\n\nTo calculate the total energy released when all bonds in the products are made, we need to identify all bonds formed in N₂ and 4H₂O and sum their bond energies:\n\nIn N₂:\n- 1 N=N bond: 945 kJ/mol\n\nIn 4H₂O:\n- 8 O—H bonds: 8 × 463 kJ/mol = 3704 kJ/mol\n\nTotal energy released = 945 + 3704 = 4649 kJ",
      "mark_points": [
       {
        "id": "2019-06-5-a-ii-MP1",
@@ -733,6 +1085,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(bonds made)\n4649 (kJ)",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:5-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -742,7 +1116,7 @@
      "problem_md": "Calculate the enthalpy change, ∆H, in kJ/mol, for the reaction. Include a sign in your answer. ∆H = kJ/mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 subtraction of Σ(bonds made) made and In (iii) ECF from (i) and\nΣ(bonds broken) (ii) must be applied\nSubtraction can be in any\norder\nM2 correct evaluation of the calculation shown in M1 IGNORE sign\nM3 If Σ(bonds made) > Σ(bonds broken) final answer must\nbe negative\nIf Σ(bonds made) < Σ(bonds broken) final answer must Expected final answer is\nbe positive (and + sign given) ‒788 (kJ/mol)\n-788 with no working\nscores 3\n(+) 788 scores 2",
+     "solution_md": "**Answer: -788 kJ/mol.**\n\n*Step 1:* The enthalpy change (∆H) is calculated by subtracting the energy required to break bonds from the energy released when bonds are formed:\n∆H = Σ(bonds made) - Σ(bonds broken)\n∆H = 4649 kJ - 3861 kJ\n\n*Step 2:* Calculate the numerical value:\n∆H = 788 kJ/mol\n\n*Step 3:* Since more energy is released when bonds are formed than is required to break bonds, the reaction is exothermic, and the enthalpy change must be negative.\n∆H = -788 kJ/mol",
      "mark_points": [
       {
        "id": "2019-06-5-a-iii-MP1",
@@ -772,6 +1146,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 subtraction of Σ(bonds made) made and In (iii) ECF from (i) and\nΣ(bonds broken) (ii) must be applied\nSubtraction can be in any\norder\nM2 correct evaluation of the calculation shown in M1 IGNORE sign\nM3 If Σ(bonds made) > Σ(bonds broken) final answer must\nbe negative\nIf Σ(bonds made) < Σ(bonds broken) final answer must Expected final answer is\nbe positive (and + sign given) ‒788 (kJ/mol)\n-788 with no working\nscores 3\n(+) 788 scores 2",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:5-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -781,7 +1177,7 @@
      "problem_md": "Explain, in terms of bonds broken and bonds made, why this reaction is exothermic.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following two points:\nM1 more energy is given out when the bonds are made If state/imply that energy\nrequired to make bonds\nOR\nIf state/imply that energy\nreleased when bonds are\nbroken scores 0/2\nM2 than is taken in when the bonds are broken\nACCEPT correct reverse\nargument",
+     "solution_md": "**Answer: More energy is given out making the new bonds than is taken in breaking the original bonds, so there is a net release of energy to the surroundings — that is why the reaction is exothermic.**\n\nBreaking a bond always takes in energy; making a bond always gives energy out. Here, breaking the N–H and O–O bonds in the reactants absorbs 3861 kJ/mol, while making the new nitrogen-to-nitrogen bond in the N₂ and the O–H bonds in the steam releases 4649 kJ/mol. Since 4649 − 3861 = 788 kJ/mol more energy leaves the bond making than enters the bond breaking, ΔH is negative (−788 kJ/mol) and the mixture heats up. Keep the direction right: energy is released when bonds are made and absorbed when bonds are broken — swapping those two reverses the logic.",
      "mark_points": [
       {
        "id": "2019-06-5-b-MP1",
@@ -805,6 +1201,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following two points:\nM1 more energy is given out when the bonds are made If state/imply that energy\nrequired to make bonds\nOR\nIf state/imply that energy\nreleased when bonds are\nbroken scores 0/2\nM2 than is taken in when the bonds are broken\nACCEPT correct reverse\nargument",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:5-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -814,7 +1232,7 @@
      "problem_md": "Draw an energy level diagram for the reaction between N₂H₄ and H₂O₂ energy",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "IGNORE horizontal axis\ndrawn\nIGNORE enthalpy change\nshown\nIGNORE activation\nenergy shown\nM1 right hand line below left hand line\nM2 correct names/formulae of both reactants If only use words\nreactants (on left) and\nM3 correct names/formulae of both products products (on right) award\n1 mark from M2 and M3",
+     "solution_md": "**Answer: Draw the reactants on a higher energy line at the left and the products on a lower energy line at the right — the right-hand line sits below the left-hand line because the reaction releases energy.**\n\nLabel the vertical axis \"energy\" and give each level its correct names or formulae. On the upper, left-hand line write the reactants: N₂H₄ + 2H₂O₂ (hydrazine and hydrogen peroxide). On the lower, right-hand line write the products: N₂ + 4H₂O (nitrogen and steam). Join the two levels with a downhill arrow from reactants to products and label the drop ΔH; because the products have less energy than the reactants, ΔH is negative (−788 kJ/mol) and the surplus energy is given out to the surroundings. The essentials to draw are the two levels with the reactants above the products and the gap between them; a horizontal axis and the activation energy hump are optional extras.",
      "mark_points": [
       {
        "id": "2019-06-5-c-MP1",
@@ -856,6 +1274,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "IGNORE horizontal axis\ndrawn\nIGNORE enthalpy change\nshown\nIGNORE activation\nenergy shown\nM1 right hand line below left hand line\nM2 correct names/formulae of both reactants If only use words\nreactants (on left) and\nM3 correct names/formulae of both products products (on right) award\n1 mark from M2 and M3",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:5-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -879,7 +1319,7 @@
      "problem_md": "Name the substance that is added to the sugar solution that causes glucose to ferment.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "yeast IGNORE zymase",
+     "solution_md": "**Answer: yeast.** Yeast is a single-celled fungus containing enzymes that catalyse the fermentation of glucose into ethanol and carbon dioxide. Adding yeast to the sugar solution starts the reaction: its enzymes convert the glucose into ethanol (the fuel) and carbon dioxide, and this works best in warm, anaerobic conditions.",
      "mark_points": [
       {
        "id": "2019-06-6-a-i-MP1",
@@ -898,6 +1338,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "yeast IGNORE zymase",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:6-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -928,7 +1390,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "C (30 °C) is correct as it is the most\nsuitable temperature for fermentation\nA is incorrect as at 0°C the enzymes\nwould not be active so not the most\nsuitable temperature for fermentation\nB is incorrect as at 10°C the enzymes\nwould not be very active so not the most\nsuitable temperature for fermentation\nD is incorrect as at 80°C the enzymes\nwould be denatured so not the most\nsuitable temperature for fermentation",
+     "solution_md": "**Answer: C.**\n\n30°C is the most suitable temperature for fermentation because it provides enough thermal energy for the enzymes in yeast to work at their optimal rate without being denatured. Option A (0°C) is incorrect as at this temperature the enzymes would not be active. Option B (10°C) is incorrect as at this temperature the enzymes would not be very active. Option D (80°C) is incorrect as at this temperature the enzymes would be denatured.",
      "mark_points": [
       {
        "id": "2019-06-6-a-ii-MP1",
@@ -947,6 +1409,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C (30 °C) is correct as it is the most\nsuitable temperature for fermentation\nA is incorrect as at 0°C the enzymes\nwould not be active so not the most\nsuitable temperature for fermentation\nB is incorrect as at 10°C the enzymes\nwould not be very active so not the most\nsuitable temperature for fermentation\nD is incorrect as at 80°C the enzymes\nwould be denatured so not the most\nsuitable temperature for fermentation",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:6-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -956,7 +1440,7 @@
      "problem_md": "Explain why fermentation is done in the absence of air.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation using either of the\nfollowing linked pairs:\nM1 oxygen in the air would react with ACCEPT ethanol would be oxidised\nethanol\nM2 to form ethanoic acid ALLOW to form carboxylic acid\nALLOW to form vinegar\nOR\nM1 the fermentation/reaction/respiration\nneeds to be anaerobic\nM2 ethanol would not be formed /CO₂\nand H₂O would form",
+     "solution_md": "**Answer: Fermentation is done in the absence of air because oxygen would react with ethanol to form ethanoic acid.**\n\nFermentation must occur in the absence of air (anaerobic conditions) because if oxygen were present, it would oxidize the ethanol to ethanoic acid (also known as carboxylic acid or vinegar). This would reduce the yield of ethanol, which is the desired product. Alternatively, the fermentation process needs to be anaerobic; if oxygen were present, aerobic respiration would occur instead, producing carbon dioxide and water rather than ethanol.",
      "mark_points": [
       {
        "id": "2019-06-6-a-iii-MP1",
@@ -975,6 +1459,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation using either of the\nfollowing linked pairs:\nM1 oxygen in the air would react with ACCEPT ethanol would be oxidised\nethanol\nM2 to form ethanoic acid ALLOW to form carboxylic acid\nALLOW to form vinegar\nOR\nM1 the fermentation/reaction/respiration\nneeds to be anaerobic\nM2 ethanol would not be formed /CO₂\nand H₂O would form",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:6-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -984,7 +1490,7 @@
      "problem_md": "State what is meant by the term fuel.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "a substance that releases thermal IGNORE energy on its own\nenergy/heat (energy) when\nburned/combusted",
+     "solution_md": "**Answer: a fuel is a substance that releases thermal energy (heat) when it is burned.** Ethanol is the fuel here: burning it in air is an exothermic combustion reaction, so it transfers heat energy to the surroundings — which is exactly what a car engine needs from it. The oxygen in the air combines with the fuel, and the stored chemical energy comes out as heat.",
      "mark_points": [
       {
        "id": "2019-06-6-b-i-MP1",
@@ -1001,6 +1507,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "a substance that releases thermal IGNORE energy on its own\nenergy/heat (energy) when\nburned/combusted",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:6-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1010,7 +1538,7 @@
      "problem_md": "Write a chemical equation for the complete combustion of ethanol in air.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O ACCEPT multiples\nM1 all formulae correct\nM2 correctly balanced M2 DEP M1",
+     "solution_md": "**Answer: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O.**\nGet the formulae correct first: ethanol is C₂H₅OH, and complete combustion sends every carbon atom to CO₂ and every hydrogen atom to H₂O. Then balance: the carbon gives 2CO₂ and the hydrogen gives 3H₂O, and the oxygen atoms finish level when 3O₂ sits on the left, because the ethanol molecule already carries an oxygen of its own. Counting each element on both sides confirms the equation is balanced — every atom type has equal numbers either side of the arrow.",
      "mark_points": [
       {
        "id": "2019-06-6-b-ii-MP1",
@@ -1035,6 +1563,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O ACCEPT multiples\nM1 all formulae correct\nM2 correctly balanced M2 DEP M1",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:6-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1044,7 +1594,7 @@
      "problem_md": "Ethanol is also manufactured by reacting steam with ethene, C₂H₄ The equation for this reaction is C₂H₄(g) + H₂O(g) → C₂H₅OH(g) State the conditions of temperature and pressure used in this process. temperature pressure",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (temperature) 300 °C ACCEPT any value or range of values\nbetween 250 and 350 °C\nIf no unit given assume it is Celsius\nACCEPT equivalent temperatures in other\nunits provided the unit is given\nM2 60 ‒ 70 atm ACCEPT any value or range of values\nbetween 60 and 70 atm\nIf no unit given assume it is atm\nACCEPT equivalent pressures in other units\nprovided the unit is given",
+     "solution_md": "**Answer: temperature: 300°C, pressure: 60-70 atm.**\n\nThe industrial process of manufacturing ethanol from ethene and steam requires specific conditions to optimize yield. The temperature used is typically around 300°C (with acceptable values between 250-350°C). The pressure used is typically in the range of 60-70 atmospheres (atm). These conditions provide the right balance between reaction rate and yield for this industrial process.",
      "mark_points": [
       {
        "id": "2019-06-6-c-MP1",
@@ -1068,6 +1618,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (temperature) 300 °C ACCEPT any value or range of values\nbetween 250 and 350 °C\nIf no unit given assume it is Celsius\nACCEPT equivalent temperatures in other\nunits provided the unit is given\nM2 60 ‒ 70 atm ACCEPT any value or range of values\nbetween 60 and 70 atm\nIf no unit given assume it is atm\nACCEPT equivalent pressures in other units\nprovided the unit is given",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:6-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1077,7 +1649,7 @@
      "problem_md": "State the colour change that occurs in the potassium dichromate(VI) during this reaction. from to",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(from) orange (to) green",
+     "solution_md": "**Answer: from orange to green.**\n\nDuring the oxidation of ethanol to ethanoic acid using acidified potassium dichromate(VI), the potassium dichromate(VI) undergoes a characteristic color change. The solution changes from its initial orange color to green. This color change is a positive test for the presence of ethanol or other primary alcohols.",
      "mark_points": [
       {
        "id": "2019-06-6-d-i-MP1",
@@ -1096,6 +1668,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(from) orange (to) green",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:6-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1105,7 +1699,7 @@
      "problem_md": "The structural formula of ethanoic acid is CH₃COOH Draw the displayed formula of ethanoic acid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "IGNORE bond angles\nscores 1 mark",
+     "solution_md": "**Answer: H−C(=O)−OH or equivalent.**\n\nThe displayed formula of ethanoic acid (CH₃COOH) shows all the atoms and bonds in the molecule. It consists of a carboxyl group (−COOH) where the carbon is double-bonded to one oxygen and single-bonded to another oxygen, which is in turn bonded to a hydrogen. The other part of the molecule is a methyl group (CH₃) bonded to the carbon of the carboxyl group. Bond angles are not required for full marks in this question.",
      "mark_points": [
       {
        "id": "2019-06-6-d-ii-MP1",
@@ -1139,6 +1733,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "IGNORE bond angles\nscores 1 mark",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:6-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1148,7 +1764,7 @@
      "problem_md": "Complete the equation for the reaction of ethanoic acid with sodium CH₃COOH(aq) + Na(s) → (aq) + (g)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "CH₃COONa + ½ H₂ ALLOW NaCH₃COO\nM1 for both products correct\nM2 for correctly balanced ACCEPT multiples\nM2 DEP M1",
+     "solution_md": "**Answer: CH₃COONa(aq) + ½H₂(g).**\n\n*Step 1:* Identify the products when ethanoic acid reacts with sodium metal:\nEthanoic acid (CH₃COOH) reacts with sodium (Na) to produce sodium ethanoate (CH₃COONa) and hydrogen gas (H₂).\n\n*Step 2:* Write the unbalanced equation:\nCH₃COOH(aq) + Na(s) → CH₃COONa(aq) + H₂(g)\n\n*Step 3:* Balance the equation:\nCH₃COOH(aq) + Na(s) → CH₃COONa(aq) + ½H₂(g)\n\nThe equation is now balanced. Note that sodium ethanoate can also be written as NaCH₃COO, and any multiple of the balanced equation would also be accepted.",
      "mark_points": [
       {
        "id": "2019-06-6-d-iii-MP1",
@@ -1173,6 +1789,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "CH₃COONa + ½ H₂ ALLOW NaCH₃COO\nM1 for both products correct\nM2 for correctly balanced ACCEPT multiples\nM2 DEP M1",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:6-d-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1196,7 +1834,7 @@
      "problem_md": "Explain what is meant by the term dynamic equilibrium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following\ntwo points:\nM1 reaction is taking place in both directions (at ACCEPT both forward and\nsame time) backward reactions are taking place\n(at same time)\nIGNORE it is a reversible reaction\nM2 at equal rate M2 DEP M1\nrate of the forward reaction is equal\nto the rate of the backward reaction\nscores 2 marks\nREJECT both forward and backward\nreactions occur at constant rate for\nM2\nALLOW the concentrations of the\nreactants and products remains\nconstant scores 1 mark\nindependently of M1\nbut\nREJECT concentrations of the\nreactants and products are\nequal/the same",
+     "solution_md": "**Answer:** Dynamic equilibrium is when the forward and backward reactions occur at the same time at equal rates.\n\nIn a dynamic equilibrium, the reaction is taking place in both directions simultaneously. This means that N₂O₄ is decomposing into 2NO₂ at the same rate that 2NO₂ is combining to form N₂O₄. Because these two processes occur at equal rates, the concentrations of both N₂O₄ and NO₂ remain constant over time, even though the reactions are still happening.",
      "mark_points": [
       {
        "id": "2019-06-7-a-MP1",
@@ -1220,6 +1858,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following\ntwo points:\nM1 reaction is taking place in both directions (at ACCEPT both forward and\nsame time) backward reactions are taking place\n(at same time)\nIGNORE it is a reversible reaction\nM2 at equal rate M2 DEP M1\nrate of the forward reaction is equal\nto the rate of the backward reaction\nscores 2 marks\nREJECT both forward and backward\nreactions occur at constant rate for\nM2\nALLOW the concentrations of the\nreactants and products remains\nconstant scores 1 mark\nindependently of M1\nbut\nREJECT concentrations of the\nreactants and products are\nequal/the same",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:7-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1229,7 +1889,7 @@
      "problem_md": "The pressure of the gas in the syringe is increased by pushing in the piston. The mixture is then allowed to reach a new equilibrium at the same temperature as before. Explain why the new equilibrium mixture contains less NO₂ than the original equilibrium mixture.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links together the following\ntwo points:\nM1 (the position of) equilibrium has ALLOW (position of) equilibrium\nmoved to the left has shifted in backwards direction\nALLOW (position of) equilibrium\nhas shifted towards the N₂O₄\n/reactants (side)\nALLOW increasing pressure shifts\n(position of) equilibrium in direction\nthat produces fewer moles (of gas)\nIGNORE references to Le\nChatelier’s Principle eg increasing\npressure favours the side that has\nfewer moles of gas / increasing\npressure favours the backwards\nreaction\nM2 because there are fewer moles/molecules (of ALLOW particles\ngas) on the left REJECT atoms\nALLOW because there are fewer\nmoles of N₂O₄ (than NO₂)\nALLOW because there are fewer\nmoles of reactant (than product)\nACCEPT reverse argument",
+     "solution_md": "**Answer:** The position of equilibrium shifts to the left because there are fewer moles of gas on the left side of the equation.\n\nWhen the pressure is increased by pushing in the piston, the system responds by shifting the position of equilibrium to reduce this pressure. According to Le Chatelier's principle, the equilibrium shifts in the direction that produces fewer moles of gas. In the equation N₂O₄(g) ⇌ 2NO₂(g), there is 1 mole of gas on the left (N₂O₄) and 2 moles of gas on the right (2NO₂). Therefore, the equilibrium shifts to the left, producing more N₂O₄ and less NO₂.",
      "mark_points": [
       {
        "id": "2019-06-7-b-i-MP1",
@@ -1267,6 +1927,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links together the following\ntwo points:\nM1 (the position of) equilibrium has ALLOW (position of) equilibrium\nmoved to the left has shifted in backwards direction\nALLOW (position of) equilibrium\nhas shifted towards the N₂O₄\n/reactants (side)\nALLOW increasing pressure shifts\n(position of) equilibrium in direction\nthat produces fewer moles (of gas)\nIGNORE references to Le\nChatelier’s Principle eg increasing\npressure favours the side that has\nfewer moles of gas / increasing\npressure favours the backwards\nreaction\nM2 because there are fewer moles/molecules (of ALLOW particles\ngas) on the left REJECT atoms\nALLOW because there are fewer\nmoles of N₂O₄ (than NO₂)\nALLOW because there are fewer\nmoles of reactant (than product)\nACCEPT reverse argument",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:7-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1276,7 +1958,7 @@
      "problem_md": "A student suggests that the new equilibrium mixture would be lighter in colour than the original equilibrium mixture, as there is now less NO₂ present. Suggest why the new equilibrium mixture is actually darker than the original.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "the concentration of NO₂ has increased ALLOW molecules/particles of NO₂\nare closer together\nALLOW molecules/particles of NO₂\nare in a smaller volume\nREJECT more NO₂ produced",
+     "solution_md": "**Answer:** The concentration of NO₂ has increased because the gas molecules are now in a smaller volume.\n\nAlthough the equilibrium position has shifted to produce less NO₂, the volume of the gas has decreased significantly due to the increased pressure. This reduction in volume causes the NO₂ molecules to be packed closer together, increasing their concentration. Since the color intensity of NO₂ depends on its concentration, the higher concentration results in a darker color.",
      "mark_points": [
       {
        "id": "2019-06-7-b-ii-MP1",
@@ -1295,6 +1977,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "the concentration of NO₂ has increased ALLOW molecules/particles of NO₂\nare closer together\nALLOW molecules/particles of NO₂\nare in a smaller volume\nREJECT more NO₂ produced",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:7-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1304,7 +2008,7 @@
      "problem_md": "State how oxides of nitrogen are produced in the car engine.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "nitrogen/N₂ reacts with oxygen/O₂ (both from the IGNORE nitrogen burns/combusts\nair) in oxygen\nIGNORE nitrogen is oxidised",
+     "solution_md": "**Answer:** Nitrogen reacts with oxygen in the air.\n\nIn a car engine, when petrol is burned at high temperatures, nitrogen gas (N₂) from the air reacts with oxygen gas (O₂) also from the air. This reaction produces oxides of nitrogen, such as nitrogen monoxide (NO) and nitrogen dioxide (NO₂).",
      "mark_points": [
       {
        "id": "2019-06-7-c-i-MP1",
@@ -1323,6 +2027,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "nitrogen/N₂ reacts with oxygen/O₂ (both from the IGNORE nitrogen burns/combusts\nair) in oxygen\nIGNORE nitrogen is oxidised",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:7-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1332,7 +2058,7 @@
      "problem_md": "Give a disadvantage of allowing oxides of nitrogen to escape into the atmosphere.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(they form) acid rain ACCEPT references to respiratory\nproblems\nALLOW a specified harmful effect of\nacid rain\nALLOW references to smog\nALLOW references to greenhouse\ngases/global warming/climate\nchange",
+     "solution_md": "**Answer:** They form acid rain.\n\nWhen oxides of nitrogen escape into the atmosphere, they can react with water vapor to form nitric acid. This acid then falls to the ground as acid rain, which can damage buildings, harm aquatic life, and damage forests. Other acceptable answers include causing respiratory problems, contributing to smog formation, or acting as greenhouse gases that contribute to global warming.",
      "mark_points": [
       {
        "id": "2019-06-7-c-ii-MP1",
@@ -1351,6 +2077,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(they form) acid rain ACCEPT references to respiratory\nproblems\nALLOW a specified harmful effect of\nacid rain\nALLOW references to smog\nALLOW references to greenhouse\ngases/global warming/climate\nchange",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:7-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1360,7 +2108,7 @@
      "problem_md": "Write a chemical equation for the reaction between nitrogen monoxide, NO, and carbon monoxide to form carbon dioxide and nitrogen.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2 NO + 2 CO → N₂ + 2 CO₂ ACCEPT multiples and fractions",
+     "solution_md": "**Answer:** 2NO + 2CO → N₂ + 2CO₂\n\nThe balanced chemical equation for the reaction between nitrogen monoxide (NO) and carbon monoxide (CO) to form nitrogen gas (N₂) and carbon dioxide (CO₂) is 2NO + 2CO → N₂ + 2CO₂. This reaction occurs in the catalytic converter, converting harmful gases into less harmful ones.",
      "mark_points": [
       {
        "id": "2019-06-7-c-iii-MP1",
@@ -1379,6 +2127,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2 NO + 2 CO → N₂ + 2 CO₂ ACCEPT multiples and fractions",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:7-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1405,7 +2175,7 @@
      "problem_md": "Explain a safety precaution that should be taken when doing this experiment.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation using either of the following\nlinked pairs:\nM1 use a fume cupboard\nM2 because chlorine is toxic/poisonous IGNORE chlorine is\ndangerous/harmful/irritant\nOR\nM1 wear goggles/safety glasses/gloves\nM2 because acid/bleach (may be)\nirritant/corrosive\nIGNORE laboratory coats",
+     "solution_md": "**Answer:** Use a fume cupboard because chlorine gas is toxic. Alternatively, wear goggles because hydrochloric acid and bleach may be irritants. The experiment involves producing chlorine gas, which is toxic and harmful if inhaled. Additionally, both hydrochloric acid and bleach can cause irritation to the eyes and skin if they come into contact with them. Therefore, using a fume cupboard protects from toxic fumes, while wearing goggles protects the eyes from potential splashes of corrosive chemicals.",
      "mark_points": [
       {
        "id": "2019-06-8-a-MP1",
@@ -1422,6 +2192,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation using either of the following\nlinked pairs:\nM1 use a fume cupboard\nM2 because chlorine is toxic/poisonous IGNORE chlorine is\ndangerous/harmful/irritant\nOR\nM1 wear goggles/safety glasses/gloves\nM2 because acid/bleach (may be)\nirritant/corrosive\nIGNORE laboratory coats",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:8-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1431,7 +2223,7 @@
      "problem_md": "Calculate the amount, in moles, of chlorine gas produced. Assume one mole of chlorine gas occupies 24 000 cm³ . amount of chlorine = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 60 ÷ 24 000\nM2 0.0025 (mol) 0.0025 with no working scores 2 marks\nREJECT 0.003 for M2",
+     "solution_md": "**Answer:** 0.0025 mol\n\n*Step 1:* Use the molar volume of chlorine gas to find the amount in moles:\namount = volume ÷ molar volume\n\n*Step 2:* Substitute the given values:\namount = 60.0 cm³ ÷ 24 000 cm³/mol = 0.0025 mol",
      "mark_points": [
       {
        "id": "2019-06-8-b-i-MP1",
@@ -1455,6 +2247,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 60 ÷ 24 000\nM2 0.0025 (mol) 0.0025 with no working scores 2 marks\nREJECT 0.003 for M2",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:8-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1464,7 +2278,7 @@
      "problem_md": "Determine the amount, in moles, of NaClO in 4.00 cm³ of bleach. amount of NaClO = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "0.0025 OR answer to M2 from (i)",
+     "solution_md": "**Answer:** 0.0025 mol\n\nFrom the balanced equation NaClO(aq) + 2HCl(aq) → NaCl(aq) + H₂O(l) + Cl₂(g), we can see that 1 mole of NaClO produces 1 mole of Cl₂. Since 0.0025 moles of Cl₂ were produced, 0.0025 moles of NaClO must have been present in the 4.00 cm³ of bleach solution.",
      "mark_points": [
       {
        "id": "2019-06-8-b-ii-MP1",
@@ -1483,6 +2297,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "0.0025 OR answer to M2 from (i)",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:8-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1492,7 +2328,7 @@
      "problem_md": "Calculate the concentration, in mol/dm³, of the bleach solution. concentration = mol/dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (0.0025 ÷ 4.00) × 1000 Mark CSQ on (b)(ii)\nM2 0.625 (mol/dm³) ACCEPT any number of sig fig except 1\n(unless ECF answer is exactly 1 sig fig\ncorrect answer with no working\nthroughout (b) scores 2 marks",
+     "solution_md": "**Answer: 0.625 mol/dm³.**\n*Step 1 — moles of chlorine:* the bleach releases 60.0 cm³ of Cl₂, and one mole of gas occupies 24,000 cm³, so n(Cl₂) = 60.0 ÷ 24,000 = 0.0025 mol.\n*Step 2 — moles of NaClO:* in NaClO(aq) + 2HCl(aq) → NaCl(aq) + H₂O(l) + Cl₂(g) the mole ratio of NaClO to Cl₂ is one to one, so the 4.00 cm³ sample of bleach contains 0.0025 mol of NaClO.\n*Step 3 — concentration:* convert the volume first: 4.00 ÷ 1000 = 0.004 dm³. Then concentration = moles ÷ volume = 0.0025 ÷ 0.004 = 0.625 mol/dm³, which is the same as working out (0.0025 ÷ 4.00) × 1000.",
      "mark_points": [
       {
        "id": "2019-06-8-b-iii-MP1",
@@ -1516,6 +2352,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (0.0025 ÷ 4.00) × 1000 Mark CSQ on (b)(ii)\nM2 0.625 (mol/dm³) ACCEPT any number of sig fig except 1\n(unless ECF answer is exactly 1 sig fig\ncorrect answer with no working\nthroughout (b) scores 2 marks",
+      "source_reference": "MS of record for 2019-06/2C (sha256 c12b4a056d1f37e8… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2019-06/2C QP (extracted part of record)",
+       "2019-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2019-06-2C:8-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

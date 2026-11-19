@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:35:50Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2023-06 paper=2CR",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2023-06 paper=2CR + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2023-06:4CH1/2CR",
  "source": {
   "qp_sha256": "e200f7eb08b55d55bedd5ddc9a02a776e29651eaf7594380285eda7ae93a7314",
@@ -35,7 +35,7 @@
      "problem_md": "The table lists three subatomic particles. Complete the table by giving the missing information. Subatomic particle Relative mass Relative charge proton +1 neutron electron 0.0005",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nSubatomic Relative Relative All 4 correct = (2)\nparticle mass charge 2 or 3 correct = (1)\n0 or 1 correct = (0)\nproton 1 +1\nneutron 1\nelectron 0.0005 −1",
+     "solution_md": "**Answer: proton — relative mass 1, relative charge +1; neutron — relative mass 1, relative charge 0; electron — relative mass 0.0005, relative charge −1.**\n\nProtons and neutrons have essentially the same mass, so both take a relative mass of 1 on this scale; the electron is tiny by comparison, at just 0.0005. For the charges: a proton is +1, a neutron is neutral (charge 0), and an electron is −1 — the same size of charge as the proton but opposite in sign, which is why atoms are neutral overall.",
      "mark_points": [
       {
        "id": "2023-06-1-a-MP1",
@@ -66,6 +66,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nSubatomic Relative Relative All 4 correct = (2)\nparticle mass charge 2 or 3 correct = (1)\n0 or 1 correct = (0)\nproton 1 +1\nneutron 1\nelectron 0.0005 −1",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:1-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -96,7 +118,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "A increasing atomic number\nB is incorrect as elements are not arranged in order\nof increasing melting point\nC is incorrect as elements are not arranged in order\nof increasing reactivity\nD is incorrect as elements are not arranged in order\nof increasing relative atomic mass",
+     "solution_md": "**Answer: A — in order of increasing atomic number.**\n\nMoving left to right across the Periodic Table, each element has one more proton in its nucleus than the one before, so the table is arranged by increasing atomic number. Option B is wrong: melting points rise and fall in complicated patterns across a period, so the elements are not arranged by increasing melting point. Option C is wrong: reactivity climbs to a peak in the middle of a period and then falls away, so it cannot be the organising order. Option D is wrong: relative atomic masses happen to increase broadly across the table, but the strict order is atomic number — sorting by relative atomic mass would place a few pairs of elements in the wrong slots.",
      "mark_points": [
       {
        "id": "2023-06-1-b-i-MP1",
@@ -115,6 +137,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A increasing atomic number\nB is incorrect as elements are not arranged in order\nof increasing melting point\nC is incorrect as elements are not arranged in order\nof increasing reactivity\nD is incorrect as elements are not arranged in order\nof increasing relative atomic mass",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:1-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -145,7 +189,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "D Group 5 Period 3\nA is incorrect as phosphorus is not in Group 2 and\nPeriod 5\nB is incorrect as phosphorus is not in Group 3 and\nPeriod 5\nC is incorrect as phosphorus is not in Group 5 and\nPeriod 2",
+     "solution_md": "**Answer: D — phosphorus is in Group 5 and Period 3.**\n\nCount the electrons in phosphorus's outer shell (5 of them) to get the group, and count its occupied shells (3) to get the period. Option A is wrong: Group 2 and Period 5 would put phosphorus among the alkaline-earth metals far down the table. Option B is wrong: Group 3 with Period 5 mixes the two coordinates. Option C is wrong: Group 5 and Period 2 swaps the true position, because Period 2 belongs to nitrogen and its horizontal neighbours, not to phosphorus.",
      "mark_points": [
       {
        "id": "2023-06-1-b-ii-MP1",
@@ -164,6 +208,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "D Group 5 Period 3\nA is incorrect as phosphorus is not in Group 2 and\nPeriod 5\nB is incorrect as phosphorus is not in Group 3 and\nPeriod 5\nC is incorrect as phosphorus is not in Group 5 and\nPeriod 2",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:1-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -173,7 +239,7 @@
      "problem_md": "Explain which of the four elements in the diagram is least reactive.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 Xe / xenon\nM2 because it has a full outer shell (of M2 dep on M1\nelectrons) / 8 electrons in the outer\nshell IGNORE refs to noble\ngas",
+     "solution_md": "**Answer: xenon (Xe) is the least reactive of the four elements shown.**\n\nXenon is a noble gas: its atoms have a full outer shell, with 8 electrons in the outermost shell. A full outer shell is uniquely stable, so xenon atoms neither need to lose electrons nor gain them, and xenon takes part in hardly any reactions. Beryllium, fluorine and phosphorus all have incomplete outer shells, so they react readily to reach a full one — fluorine in particular is extremely reactive.",
      "mark_points": [
       {
        "id": "2023-06-1-b-iii-MP1",
@@ -211,6 +277,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 Xe / xenon\nM2 because it has a full outer shell (of M2 dep on M1\nelectrons) / 8 electrons in the outer\nshell IGNORE refs to noble\ngas",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:1-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -234,7 +322,7 @@
      "problem_md": "Complete the table by giving the missing information.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nPhysical state at\nColour\nroom temperature\ngas pale green / yellow\ngas green\nliquid red-brown\nsolid grey",
+     "solution_md": "**Answer: fluorine is a pale yellow gas; chlorine is a green gas; bromine is a red-brown liquid; iodine is a grey solid.**\n\nGoing down Group 7 the halogen molecules get bigger, so the physical state at room temperature changes from gas (fluorine, chlorine) to liquid (bromine) to solid (iodine), and the colour deepens from pale yellow through green and red-brown to grey. In dilute aqueous solution the halogens give colourless solutions for fluorine and chlorine, orange for bromine and brown for iodine — those solution colours matter when you meet displacement reactions.",
      "mark_points": [
       {
        "id": "2023-06-2-a-MP1",
@@ -267,6 +355,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nPhysical state at\nColour\nroom temperature\ngas pale green / yellow\ngas green\nliquid red-brown\nsolid grey",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -276,7 +386,7 @@
      "problem_md": "Describe a test to show that a colourless liquid is an alkene.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 bromine water / bromine solution ALLOW aqueous bromine\nM2 turns colourless / decolourised IGNORE any starting colour\nM2 is dep on mention of\nbromine in M1",
+     "solution_md": "**Answer: shake the colourless liquid with bromine water — with an alkene, the orange bromine water is decolourised (it turns colourless).**\n\nAlkenes contain a C=C double bond, which lets them add bromine atoms straight across the double bond in an addition reaction. As the bromine is used up, the bromine water loses its orange colour and goes colourless, and this happens whatever colour the alkene itself started as. A saturated alkane cannot do this, so seeing no colour change means the liquid is not an alkene.",
      "mark_points": [
       {
        "id": "2023-06-2-b-MP1",
@@ -300,6 +410,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 bromine water / bromine solution ALLOW aqueous bromine\nM2 turns colourless / decolourised IGNORE any starting colour\nM2 is dep on mention of\nbromine in M1",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -309,7 +441,7 @@
      "problem_md": "A student is given an aqueous solution of chlorine and an aqueous solution of sodium iodide. The student mixes the two solutions. Explain the colour change that occurs.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (mixture) turns (from colourless) to brown ALLOW red-brown / orange-\nbrown\nM2 iodine / I₂ is displaced REJECT iodide\nOR IGNORE a displacement\nreaction occurs\n(chlorine reacts with iodide ions) to produce /\nform iodine M2 can be scored by I₂ as a\nproduct in a balanced\nequation or by a word\nequation\nM3 (because) chlorine is more reactive (than ALLOW reverse argument\niodine)\nREJECT iodide, except if\nalready penalised in M2",
+     "solution_md": "**Answer: the mixture turns from colourless to brown, because iodine is displaced.**\n\nChlorine is the more reactive halogen, so it takes iodine's place: the chlorine reacts with the iodide ions, iodine (I₂) is displaced and shows itself as the brown colour. In symbols: Cl₂ + 2NaI → 2NaCl + I₂. Displacement only works in one direction — the more reactive halogen always wins — so if you added iodine solution to sodium chloride instead, nothing would happen, because iodine is less reactive than chlorine.",
      "mark_points": [
       {
        "id": "2023-06-2-c-MP1",
@@ -338,6 +470,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (mixture) turns (from colourless) to brown ALLOW red-brown / orange-\nbrown\nM2 iodine / I₂ is displaced REJECT iodide\nOR IGNORE a displacement\nreaction occurs\n(chlorine reacts with iodide ions) to produce /\nform iodine M2 can be scored by I₂ as a\nproduct in a balanced\nequation or by a word\nequation\nM3 (because) chlorine is more reactive (than ALLOW reverse argument\niodine)\nREJECT iodide, except if\nalready penalised in M2",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:2-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -357,7 +511,7 @@
      "problem_md": "Identify the metal that burns with a bright white flame.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "magnesium",
+     "solution_md": "**Answer: magnesium.**\n\nMagnesium burns in air with a dazzling bright white flame — bright enough that powdered magnesium was once used in camera flash powder. The other metals in the box cannot match it: calcium burns with a red flame, aluminium and zinc only burn with difficulty, and gold and silver are too unreactive to burn at all.",
      "mark_points": [
       {
        "id": "2023-06-3-a-i-MP1",
@@ -376,6 +530,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "magnesium",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -385,7 +561,7 @@
      "problem_md": "Explain which metal is most likely to be found in the Earth as an uncombined element.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 gold IGNORE silver\nM2 is the least reactive M2 DEP on M1\nALLOW it is (the most)\nunreactive",
+     "solution_md": "**Answer: gold.**\n\nGold is the least reactive of the metals in the box, so over the history of the Earth it has stayed as the element itself instead of joining with oxygen or other substances to form compounds. That is why gold is found native — as uncombined metal in rocks and nuggets — while every other metal listed is reactive enough to exist mainly as an ore that must be chemically extracted.",
      "mark_points": [
       {
        "id": "2023-06-3-a-ii-MP1",
@@ -409,6 +585,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 gold IGNORE silver\nM2 is the least reactive M2 DEP on M1\nALLOW it is (the most)\nunreactive",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -418,7 +616,7 @@
      "problem_md": "State what is meant by the term alloy.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(an alloy is) a mixture of metals\nOR\n(an alloy is) a mixture of a metal and another metal ALLOW (an alloy is) a\nmixture of a metal and\ncarbon\nREJECT references to\ncompounds / combining\nof metals",
+     "solution_md": "**Answer: an alloy is a mixture of a metal with one or more other metals (or with carbon).**\n\nThe ingredients are combined physically, not chemically — no new substance forms, which is exactly why an alloy counts as a mixture rather than a compound. Steel is the everyday example: iron mixed with a small amount of carbon atoms.",
      "mark_points": [
       {
        "id": "2023-06-3-b-i-MP1",
@@ -437,6 +635,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(an alloy is) a mixture of metals\nOR\n(an alloy is) a mixture of a metal and another metal ALLOW (an alloy is) a\nmixture of a metal and\ncarbon\nREJECT references to\ncompounds / combining\nof metals",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:3-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -446,7 +666,7 @@
      "problem_md": "Explain why an alloy is less malleable than a pure metal.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 the regular arrangement of atoms is distorted / ALLOW lattice / layers\ndisrupted / disturbed OWTTE / rows of atoms are\ndisrupted / distorted /\nare less regular / are\nOR irregular\ncarbon atoms are smaller than iron ALLOW carbon and iron\natoms / because iron atoms are larger atoms are of different\nthan carbon atoms sizes\nALLOW the atoms are\nnot the same size / the\natoms are different\nsizes\nM2 (therefore) it is more difficult for IGNORE references to\nthe atoms/layers to slide over one the strength of metallic\nanother bonds",
+     "solution_md": "**Answer: in an alloy the different-sized atoms distort the regular layers, so the layers can no longer slide over one another easily — the alloy is less malleable.**\n\nIn a pure metal every atom is the same size and the atoms sit in neat, regular rows. When a force is applied, whole layers of atoms can slide past one another, so the metal bends without shattering — that is malleability. In steel the carbon atoms are much smaller than the iron atoms, so they wedge into the gaps and the regular arrangement of the atoms becomes irregular and distorted. That misfit makes it more difficult for the layers to slide, so the alloy holds its shape instead of denting.",
      "mark_points": [
       {
        "id": "2023-06-3-b-ii-MP1",
@@ -470,6 +690,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 the regular arrangement of atoms is distorted / ALLOW lattice / layers\ndisrupted / disturbed OWTTE / rows of atoms are\ndisrupted / distorted /\nare less regular / are\nOR irregular\ncarbon atoms are smaller than iron ALLOW carbon and iron\natoms / because iron atoms are larger atoms are of different\nthan carbon atoms sizes\nALLOW the atoms are\nnot the same size / the\natoms are different\nsizes\nM2 (therefore) it is more difficult for IGNORE references to\nthe atoms/layers to slide over one the strength of metallic\nanother bonds",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:3-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -496,7 +738,7 @@
      "problem_md": "Give one use for refinery gases and one use for bitumen. refinery gases bitumen",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "refinery gases: (fuel for) heating / cooking ALLOW bottled gas\nbitumen: tar / road surfacing / road building ALLOW roads\n/ roofing",
+     "solution_md": "**Answer: refinery gases — bottled gas for heating and cooking; bitumen — road surfacing (roads) and roofing.**\n\nRefinery gases come off the top of the fractionating column: these small hydrocarbon molecules burn cleanly, so they are bottled under pressure and sold as a bottled fuel for cooking and heating. Bitumen runs off the bottom as the thick, black, sticky residue: it is spread onto road surfaces when hot, and it also waterproofs flat roofs.",
      "mark_points": [
       {
        "id": "2023-06-4-a-i-MP1",
@@ -515,6 +757,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "refinery gases: (fuel for) heating / cooking ALLOW bottled gas\nbitumen: tar / road surfacing / road building ALLOW roads\n/ roofing",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:4-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -524,7 +788,7 @@
      "problem_md": "Give a reason why refinery gases rise to the top of the column.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any one from:\nrefinery gases have the low(est) boiling point ALLOW they are the\nmost volatile\nOR\nREJECT refs to melting\nrefinery gases do not condense in the column point",
+     "solution_md": "**Answer: because refinery gases have the lowest boiling points of all the fractions.**\n\nTheir small molecules are the most volatile, so they leave the liquid most easily and stay as vapour all the way up the column — they do not condense until a temperature far colder than anywhere in the column. Heavier fractions have higher boiling points, condense much lower down, and so are tapped off near the base.",
      "mark_points": [
       {
        "id": "2023-06-4-a-ii-MP1",
@@ -543,6 +807,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "any one from:\nrefinery gases have the low(est) boiling point ALLOW they are the\nmost volatile\nOR\nREJECT refs to melting\nrefinery gases do not condense in the column point",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:4-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -552,7 +838,7 @@
      "problem_md": "State what must happen to the crude oil before it is pumped into the column.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "it is heated / vaporised IGNORE any\ntemperatures given\nALLOW boiled",
+     "solution_md": "**Answer: it is heated, so that it is vaporised (evaporated) before it enters the column.**\n\nVaporising the crude oil turns most of its hydrocarbons into vapour; inside the hot column each fraction can then rise and condense at the height where the temperature matches its own boiling point, which is what separates the fractions from one another.",
      "mark_points": [
       {
        "id": "2023-06-4-a-iii-MP1",
@@ -571,6 +857,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "it is heated / vaporised IGNORE any\ntemperatures given\nALLOW boiled",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:4-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -580,7 +888,7 @@
      "problem_md": "Give the conditions needed for cracking.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 temperature 600 − 700°C ALLOW any temperature\nin the range\nM2 catalyst alumina / silica / zeolites / aluminium\nIGNORE pressures\noxide / silicon dioxide",
+     "solution_md": "**Answer: a high temperature of about 600 – 700 °C, plus a catalyst.**\n\nThe heat supplies the energy needed to snap the long hydrocarbon chains into smaller pieces, and the catalyst — alumina (aluminium oxide), silica (silicon dioxide) or a synthetic zeolite — lets the reaction happen fast enough to be economical. Pressure is not an important condition here.",
      "mark_points": [
       {
        "id": "2023-06-4-b-i-MP1",
@@ -604,6 +912,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 temperature 600 − 700°C ALLOW any temperature\nin the range\nM2 catalyst alumina / silica / zeolites / aluminium\nIGNORE pressures\noxide / silicon dioxide",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -613,7 +943,7 @@
      "problem_md": "The cracking of tetradecane is shown in the equation. C₁₄H₃₀ → 2C₃H₆ + C₈H₁₈ Explain why there is a high demand for both of the products.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "an explanation containing any three of the following\npoints:\nM1 alkenes / propene / C₃H₆ can be used to make ALLOW used to make\n(addition) polymers / plastics poly(propene)\nALLOW to make\nalcohols / propanol\nIGNORE used as fuels\nM2 (because) they have double bonds / are\nunsaturated\nM3 shorter alkanes / octane / C₈H₁₈ are used as\nfuels / petrol\nM4 (because) they have lower boiling points / are\nmore flammable",
+     "solution_md": "**Answer: propene is in demand for making polymers, and octane is in demand as a fuel (petrol).**\n\nIn the cracking equation C₁₄H₃₀ → 2C₃H₆ + C₈H₁₈, the alkene product propene (C₃H₆) is valuable because its molecules carry a C=C double bond — they are unsaturated, so very many of them can join end to end in addition polymerisation to make polymers such as poly(propene), a useful plastic (alkenes can also be reacted to make alcohols). The shorter alkane octane (C₈H₁₈) is wanted because short-chain alkanes make the best fuels: their lower boiling points mean they vaporise and ignite easily — they are more flammable — and octane is precisely the fraction burned in petrol in car engines.",
      "mark_points": [
       {
        "id": "2023-06-4-b-ii-MP1",
@@ -632,6 +962,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "an explanation containing any three of the following\npoints:\nM1 alkenes / propene / C₃H₆ can be used to make ALLOW used to make\n(addition) polymers / plastics poly(propene)\nALLOW to make\nalcohols / propanol\nIGNORE used as fuels\nM2 (because) they have double bonds / are\nunsaturated\nM3 shorter alkanes / octane / C₈H₁₈ are used as\nfuels / petrol\nM4 (because) they have lower boiling points / are\nmore flammable",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -658,7 +1010,7 @@
      "problem_md": "Describe how solutions of lead nitrate and potassium bromide can be used to make a pure, dry sample of lead(II) bromide.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 mix / react the two solutions (together) IGNORE volumes\nIGNORE heating at this\nstage\nREJECT an indication that\nsolids are mixed for M1\nM2 filter (the solid lead bromide)\nM3 wash (using deionised water) IGNORE any washing before\nfiltering\nM4 method of drying eg leave to dry / dry in an\noven / leave in a warm\nplace / dry with filter\npaper\nREJECT direct heating of\nfinal product for M4\nREJECT if solid is washed\nagain after drying for M4\nMethods of producing a\nsoluble salt eg evaporating\nafter mixing, leaving\nsolutions in an evaporating\nbasin scores M1 only",
+     "solution_md": "**Answer: mix the two solutions, filter off the precipitate, wash it, then dry it.**\n\n*Step 1 — mix:* add the lead nitrate solution to the potassium bromide solution and stir; they react and insoluble lead(II) bromide forms as a precipitate: Pb(NO₃)₂(aq) + 2KBr(aq) → PbBr₂(s) + 2KNO₃(aq).\n\n*Step 2 — filter:* pour the mixture through filter paper. The solid lead bromide is caught on the paper and the soluble potassium nitrate stays in the solution that runs through.\n\n*Step 3 — wash:* rinse the solid on the paper with a little deionised water to wash away any potassium nitrate solution clinging to the crystals.\n\n*Step 4 — dry:* leave the washed solid to dry in a warm place (a low oven works, or dab it dry with filter paper). That leaves a pure, dry sample of lead(II) bromide.\n\nDo not try to evaporate the mixture instead — evaporating to dryness would trap soluble potassium nitrate among the crystals, so the sample would not be pure.",
      "mark_points": [
       {
        "id": "2023-06-5-a-MP1",
@@ -692,6 +1044,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 mix / react the two solutions (together) IGNORE volumes\nIGNORE heating at this\nstage\nREJECT an indication that\nsolids are mixed for M1\nM2 filter (the solid lead bromide)\nM3 wash (using deionised water) IGNORE any washing before\nfiltering\nM4 method of drying eg leave to dry / dry in an\noven / leave in a warm\nplace / dry with filter\npaper\nREJECT direct heating of\nfinal product for M4\nREJECT if solid is washed\nagain after drying for M4\nMethods of producing a\nsoluble salt eg evaporating\nafter mixing, leaving\nsolutions in an evaporating\nbasin scores M1 only",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:5-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -701,7 +1075,7 @@
      "problem_md": "A solution containing 0.150 mol of lead(II) nitrate is reacted with an excess of potassium bromide solution. A mass of 49.6 g of pure, dry lead(II) bromide is produced. Show, by calculation, that the percentage yield of lead(II) bromide is 90.1%. [for PbBr₂ , Mr = 367]",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 0.150 × 367 OR 55.05 g\nM2 (49.6 ÷ 55.05) × 100\nOR\nM1 (49.6 ÷ 367) OR 0.1351 ALLOW 0.135\nM2 (0.1351 ÷ 0.150) x 100\nALLOW a final answer of\n90% by either method\nREJECT\n(49.6 ÷ 0.15) = 330.67\n(330.67 ÷ 367) x 100\nfor both marks",
+     "solution_md": "**Answer: 90.1%.**\n\n*Step 1 — maximum moles of lead(II) bromide:* the equation Pb(NO₃)₂(aq) + 2KBr(aq) → PbBr₂(s) + 2KNO₃(aq) links lead(II) nitrate to lead(II) bromide in a 1 : 1 ratio, so 0.150 mol of lead nitrate could make at most 0.150 mol of PbBr₂.\n\n*Step 2 — theoretical mass:* mass = moles × Mr: 0.150 × 367 = 55.05 g.\n\n*Step 3 — percentage yield:* actual mass ÷ theoretical mass, expressed as a percentage:\n\n49.6 ÷ 55.05 × 100 = 90.1%\n\nThe student harvested 49.6 g of lead(II) bromide, which is 90.1% of the 55.05 g the equation predicts — the rest was lost on the filter paper and in the filtrate.",
      "mark_points": [
       {
        "id": "2023-06-5-b-MP1",
@@ -720,6 +1094,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 0.150 × 367 OR 55.05 g\nM2 (49.6 ÷ 55.05) × 100\nOR\nM1 (49.6 ÷ 367) OR 0.1351 ALLOW 0.135\nM2 (0.1351 ÷ 0.150) x 100\nALLOW a final answer of\n90% by either method\nREJECT\n(49.6 ÷ 0.15) = 330.67\n(330.67 ÷ 367) x 100\nfor both marks",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:5-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -729,7 +1125,7 @@
      "problem_md": "Plot the student’s results on the grid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "all 6 points plotted ± half a square",
+     "solution_md": "**Answer: plot all 6 points from the table, each one landing within half a square of its true position.**\n\nPut the total volume of lead(II) nitrate added on the x-axis (0 to 50 cm³) and the electrical conductivity on the y-axis (9.00 to 10.00 in arbitrary units), then plot the points (0, 10.00), (10, 9.80), (20, 9.77), (30, 9.40), (40, 9.20) and (50, 9.00). Use a sharp pencil and small, neat crosses so each point is easy to read back off the grid.",
      "mark_points": [
       {
        "id": "2023-06-5-c-i-MP1",
@@ -759,6 +1155,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "all 6 points plotted ± half a square",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -768,7 +1186,7 @@
      "problem_md": "Draw a line of best fit, ignoring the anomalous result. 10.00 9.80 9.60 Electrical conductivity in arbitrary units 9.40 9.20 9.00 0 10 20 30 40 50 Total volume of lead(II) nitrate in cm",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "straight line of best fit ignoring the anomalous\nresult at volume = 20 cm³",
+     "solution_md": "**Answer: draw a single straight line of best fit that ignores the anomalous result.**\n\nThe line slopes gently downward, passing as close as possible to the points at 0, 10, 30, 40 and 50 cm³ while leaving the point at 20 cm³ (9.77) sitting clearly above it — that is the anomaly to leave out. Keep the line straight (do not join dot to dot) and balance it so the reliable points are spread evenly above and below.",
      "mark_points": [
       {
        "id": "2023-06-5-c-ii-MP1",
@@ -785,6 +1203,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "straight line of best fit ignoring the anomalous\nresult at volume = 20 cm³",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -794,7 +1234,7 @@
      "problem_md": "Explain the shape of the graph.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 the conductivity decreases (when the volume IGNORE proportional\nof lead(II) nitrate added increases) /inversely proportional\nREJECT directly\nproportional\nACCEPT negative\ncorrelation between\nvolume of lead(II) nitrate\nand electrical conductivity\nALLOW the conductivity\nincreases when the volume\nof lead(II) nitrate decrease\nM2 there are fewer ions in the mixture ALLOW ions are being\nremoved (as lead(II)\nbromide is formed)",
+     "solution_md": "**Answer: the conductivity decreases as more lead(II) nitrate is added, because there are fewer ions in the mixture.**\n\nEach 10 cm³ portion of lead(II) nitrate adds Pb²⁺ ions that pair up with Br⁻ ions from the potassium bromide solution; the two react to form solid lead(II) bromide, PbBr₂, which is insoluble and precipitates out. Ions are the charge carriers in solution, so every ion removed as solid lowers the number of charge carriers in the beaker — and the reading falls steadily from 10.00 towards 9.00.",
      "mark_points": [
       {
        "id": "2023-06-5-c-iii-MP1",
@@ -832,6 +1272,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 the conductivity decreases (when the volume IGNORE proportional\nof lead(II) nitrate added increases) /inversely proportional\nREJECT directly\nproportional\nACCEPT negative\ncorrelation between\nvolume of lead(II) nitrate\nand electrical conductivity\nALLOW the conductivity\nincreases when the volume\nof lead(II) nitrate decrease\nM2 there are fewer ions in the mixture ALLOW ions are being\nremoved (as lead(II)\nbromide is formed)",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:5-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -841,7 +1303,7 @@
      "problem_md": "Suggest a mistake the student could have made to cause the anomalous result.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "the student forgot to stir the mixture ALLOW the student didn’t\nallow enough time for the\nreaction to take place\nbefore measuring\nconductivity\nREJECT the student added\nless / too little lead(iI)\nnitrate solution",
+     "solution_md": "**Answer: the student could have forgotten to stir the mixture in Step 4 before measuring the conductivity.**\n\nWithout thorough stirring, the lead(II) nitrate would sit unevenly in the potassium bromide solution, the precipitation would be incomplete, and the mixture would still hold more dissolved ions than it should — giving a conductivity reading that is too high, like the anomalous value at 20 cm³. Taking the reading too soon, before the reaction had finished, would have the same effect.",
      "mark_points": [
       {
        "id": "2023-06-5-c-iv-MP1",
@@ -858,6 +1320,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "the student forgot to stir the mixture ALLOW the student didn’t\nallow enough time for the\nreaction to take place\nbefore measuring\nconductivity\nREJECT the student added\nless / too little lead(iI)\nnitrate solution",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:5-c-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -867,7 +1351,7 @@
      "problem_md": "Further 10 cm³ volumes of lead(II) nitrate are added to the beaker so the lead(II) nitrate is in excess. Predict what will happen to the conductivity of the mixture when the lead(II) nitrate is in excess.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "the conductivity would increase",
+     "solution_md": "**Answer: the conductivity would increase.**\n\nOnce every Br⁻ ion has been used up, adding still more lead(II) nitrate cannot remove any more ions as precipitate. Instead, each extra 10 cm³ portion simply dissolves and adds its own Pb²⁺ and NO₃⁻ ions to the beaker, so the number of charge carriers rises again and the conductivity climbs back up.",
      "mark_points": [
       {
        "id": "2023-06-5-c-v-MP1",
@@ -886,6 +1370,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "the conductivity would increase",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:5-c-v"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -895,7 +1401,7 @@
      "problem_md": "The diagram shows the electrolysis of molten lead(II) bromide, PbBr₂ + – A B molten lead(II) bromide crucible This is the ionic half‑equation for the formation of bromine at electrode A. 2Br − → Br 2 + 2e− Give a reason why this half‑equation shows oxidation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "electrons are lost (from bromide REJECT bromine / bromine\nions) ions lose electrons",
+     "solution_md": "**Answer: because electrons are lost — the bromide ions lose electrons.**\n\nIn the half-equation 2Br⁻ → Br₂ + 2e⁻ the two bromide ions each give away their extra electron: the electrons appear on the right-hand side as a product. Loss of electrons is exactly what oxidation means (OIL RIG: Oxidation Is Loss of electrons), so the bromide ions are oxidised to bromine molecules at electrode A.",
      "mark_points": [
       {
        "id": "2023-06-5-d-MP1",
@@ -926,6 +1432,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "electrons are lost (from bromide REJECT bromine / bromine\nions) ions lose electrons",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:5-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -949,7 +1477,7 @@
      "problem_md": "Describe the forces of attraction in metallic bonding.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (electrostatic attraction between) ACCEPT (electrostatic attraction\npositive ions between positive) nuclei of (metal)\natoms\nM2 (and) delocalised electrons\nREJECT any references to ionic bonding\n/ sharing of electrons / intermolecular\nforces for both marks",
+     "solution_md": "**Answer: strong electrostatic attraction between the positive ions and the delocalised electrons.**\n\nIn a metal, each atom releases its outer electrons into a shared 'sea' — these electrons are delocalised, free to move through the whole lattice, and they leave behind positive metal ions. The electrostatic attraction between the positive ions and the surrounding delocalised electrons acts in every direction and holds the giant structure together: that attraction is the metallic bond.",
      "mark_points": [
       {
        "id": "2023-06-6-a-MP1",
@@ -973,6 +1501,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (electrostatic attraction between) ACCEPT (electrostatic attraction\npositive ions between positive) nuclei of (metal)\natoms\nM2 (and) delocalised electrons\nREJECT any references to ionic bonding\n/ sharing of electrons / intermolecular\nforces for both marks",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:6-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -982,7 +1532,7 @@
      "problem_md": "Give the test for hydrogen gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(squeaky) pop with lighted splint/lit with a IGNORE just ‘burns with a squeaky pop’\n(Bunsen) flame\nREJECT use of glowing splint",
+     "solution_md": "**Answer: hold a lighted splint at the gas — hydrogen burns with a squeaky pop.**\n\nPut a lighted splint (or the flame of a Bunsen burner) at the mouth of the tube of gas: the hydrogen ignites with the oxygen in the air and you hear the characteristic squeaky pop. A glowing splint is the wrong tool here — that is the test for oxygen, which relights a glowing splint.",
      "mark_points": [
       {
        "id": "2023-06-6-b-i-MP1",
@@ -1001,6 +1551,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(squeaky) pop with lighted splint/lit with a IGNORE just ‘burns with a squeaky pop’\n(Bunsen) flame\nREJECT use of glowing splint",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:6-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1010,7 +1582,7 @@
      "problem_md": "Give two other observations that would be made. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any two from:\nM1 lilac / purple flame ALLOW flame\nREJECT other colours\nM2 potassium melts / turns into a ball\nM3 potassium moves on the surface ALLOW floats\nM4 potassium gets smaller ALLOW potassium disappears / dissolves\nIGNORE fizzing / bubbles etc",
+     "solution_md": "**Answer: the potassium burns with a lilac flame, and the piece melts into a small shiny ball.**\n\nPotassium reacts so exothermically that the heat released melts the soft metal straight away, and the molten ball moves quickly around on the water surface while the flame is coloured lilac. As the reaction goes on the ball gets smaller and smaller until it disappears completely.",
      "mark_points": [
       {
        "id": "2023-06-6-b-ii-MP1",
@@ -1029,6 +1601,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "any two from:\nM1 lilac / purple flame ALLOW flame\nREJECT other colours\nM2 potassium melts / turns into a ball\nM3 potassium moves on the surface ALLOW floats\nM4 potassium gets smaller ALLOW potassium disappears / dissolves\nIGNORE fizzing / bubbles etc",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:6-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1038,7 +1632,7 @@
      "problem_md": "Explain why lithium is less reactive than potassium. Refer to atomic structure in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "an explanation linking the following\npoints:\nM1 lithium has fewer shells than potassium ALLOW lithium has smaller atoms than\npotassium\nALLOW (outer shell) electron in lithium\nis closer to the nucleus\nALLOW correct electron configurations\nREJECT ‘fewer outer shells’\nM2 outer shell / outer electron in lithium ALLOW outer shell / outer electron in\nis more strongly attracted to the nucleus lithium is less shielded (by inner shells)\nACCEPT valence electron\nM3 (so in lithium the outer shell) electron\nis less easily lost\nALLOW reverse argument throughout\nfor potassium",
+     "solution_md": "**Answer: lithium is less reactive because its outer electron is more strongly attracted to the nucleus, so it is less easily lost.**\n\nLithium has fewer occupied shells than potassium — its outer electron sits in the second shell, while potassium's sits in the fourth. Being closer to the nucleus, and shielded from it by fewer inner shells of electrons, the lithium outer electron feels a stronger attraction to the positive nucleus. A more strongly held electron needs more energy to be pulled away, so lithium's outer electron is less easily lost to water than potassium's — and losing that outer electron is what the reaction with water depends on, which is why potassium reacts much more violently.",
      "mark_points": [
       {
        "id": "2023-06-6-c-MP1",
@@ -1067,6 +1661,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "an explanation linking the following\npoints:\nM1 lithium has fewer shells than potassium ALLOW lithium has smaller atoms than\npotassium\nALLOW (outer shell) electron in lithium\nis closer to the nucleus\nALLOW correct electron configurations\nREJECT ‘fewer outer shells’\nM2 outer shell / outer electron in lithium ALLOW outer shell / outer electron in\nis more strongly attracted to the nucleus lithium is less shielded (by inner shells)\nACCEPT valence electron\nM3 (so in lithium the outer shell) electron\nis less easily lost\nALLOW reverse argument throughout\nfor potassium",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:6-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1076,7 +1692,7 @@
      "problem_md": "This is the equation for the reaction between sodium and water. 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g) A mass of 0.750 g of sodium is reacted with an excess of water. Calculate the volume of hydrogen gas produced, in cm³, at room temperature. [molar volume of hydrogen at rtp = 24 000 cm³] [for Na, Ar = 23] Give your answer to three significant figures. volume of hydrogen = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (moles of sodium) 0.75 ÷ 23 OR 0.0326\nmoles\nM2 (moles of hydrogen) 0.0326 ÷ 2 ALLOW M1 ÷ 2\nM3 (volume of hydrogen) 391.304 (cm³) ALLOW M2 × 24 000\nREJECT incorrect rounding / use of 1SF\nonce in M1 – M3\nM4 391 (cm³) ALLOW M3 to 3 significant figures,\nprovided some attempt at calculation\n391 (cm³) scores 4 marks\nIf M1 is rounded to 0.033 moles, final\nanswer of 396 (cm³) scores 4 marks\nIf M2 is absent, final answer of 782 /\n783 (cm³) scores 3 marks\nIf x 2 instead of ÷ 2 in M2 , final answer\nof 1560 (cm³) scores 3 marks",
+     "solution_md": "**Answer: 391 cm³ (to three significant figures).**\n\n*Step 1 — moles of sodium:* n(Na) = mass ÷ Ar = 0.750 ÷ 23 = 0.0326 mol.\n\n*Step 2 — moles of hydrogen:* the equation 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g) shows 2 mol of sodium producing 1 mol of hydrogen, so n(H₂) = 0.0326 ÷ 2 = 0.0163 mol.\n\n*Step 3 — volume of hydrogen:* volume = moles × molar volume: 0.0163 × 24 000 = 391.304, which is 391 cm³ to three significant figures.\n\nThe water is in excess, so the sodium is the limiting reactant and fixes how much hydrogen can be made.",
      "mark_points": [
       {
        "id": "2023-06-6-d-MP1",
@@ -1110,6 +1726,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (moles of sodium) 0.75 ÷ 23 OR 0.0326\nmoles\nM2 (moles of hydrogen) 0.0326 ÷ 2 ALLOW M1 ÷ 2\nM3 (volume of hydrogen) 391.304 (cm³) ALLOW M2 × 24 000\nREJECT incorrect rounding / use of 1SF\nonce in M1 – M3\nM4 391 (cm³) ALLOW M3 to 3 significant figures,\nprovided some attempt at calculation\n391 (cm³) scores 4 marks\nIf M1 is rounded to 0.033 moles, final\nanswer of 396 (cm³) scores 4 marks\nIf M2 is absent, final answer of 782 /\n783 (cm³) scores 3 marks\nIf x 2 instead of ÷ 2 in M2 , final answer\nof 1560 (cm³) scores 3 marks",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:6-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1119,7 +1757,7 @@
      "problem_md": "This is the equation for the reaction between sodium hydroxide and sulfuric acid. 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O A volume of 25.0 cm³ of sodium hydroxide solution is completely neutralised by 16.3 cm³ of 0.0500 mol / dm³ sulfuric acid. Calculate the concentration of the sodium hydroxide solution in mol / dm³. concentration = mol / dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (moles of sulfuric acid)\n(16.3 × 0.0500) ÷ 1000 OR 0.000815 ALLOW 8.15 x 10-4 (moles)\nM2 (moles of sodium hydroxide) = 0.00163 ALLOW M1 × 2\nM3 0.0652 (mol/dm³) ALLOW M2 ÷ 0.025\n0.0652 (mol/dm³) scores 3 marks\nALLOW any SF except 1SF\nIf M2 is absent, final answer of 0.0326\n(mol/dm³) scores 2 marks\nIf ÷ 2 instead of x 2 in M2 , final answer\nof 0.0163 (mol/dm³) scores 2 marks\nREJECT 16.3 / 25.0 = 0.652 (mol/dm³)\nfor all 3 marks",
+     "solution_md": "**Answer: 0.0652 mol/dm³.**\n\n*Step 1 — volume of sulfuric acid in dm³:* 16.3 ÷ 1000 = 0.0163 dm³.\n\n*Step 2 — moles of sulfuric acid:* moles = concentration × volume = 0.0163 × 0.0500 = 0.000815 mol.\n\n*Step 3 — moles of sodium hydroxide:* the equation 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O needs 2 mol of NaOH for every 1 mol of H₂SO₄, so n(NaOH) = 0.000815 × 2 = 0.00163 mol.\n\n*Step 4 — concentration:* 25.0 ÷ 1000 = 0.025 dm³ of alkali, and concentration = moles ÷ volume: 0.00163 ÷ 0.025 = 0.0652 mol/dm³.\n\nThe classic slip is to divide by 2 instead of multiplying — the 2 : 1 ratio runs from acid to alkali, so the alkali moles are double the acid moles.",
      "mark_points": [
       {
        "id": "2023-06-6-e-MP1",
@@ -1149,6 +1787,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (moles of sulfuric acid)\n(16.3 × 0.0500) ÷ 1000 OR 0.000815 ALLOW 8.15 x 10-4 (moles)\nM2 (moles of sodium hydroxide) = 0.00163 ALLOW M1 × 2\nM3 0.0652 (mol/dm³) ALLOW M2 ÷ 0.025\n0.0652 (mol/dm³) scores 3 marks\nALLOW any SF except 1SF\nIf M2 is absent, final answer of 0.0326\n(mol/dm³) scores 2 marks\nIf ÷ 2 instead of x 2 in M2 , final answer\nof 0.0163 (mol/dm³) scores 2 marks\nREJECT 16.3 / 25.0 = 0.652 (mol/dm³)\nfor all 3 marks",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:6-e"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1172,7 +1832,7 @@
      "problem_md": "Give two characteristics of a reaction at dynamic equilibrium. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 the forward and reverse reactions occur\nat the same rate\nM2 so the concentrations of reactants and ALLOW so the moles of\nproducts remain constant reactants and products remain\nconstant\nREJECT so the concentrations of\nreactants and products are the\nsame",
+     "solution_md": "**Answer: the forward and reverse reactions continue at the same rate, so the concentrations of reactants and products remain constant.**\n\nDynamic equilibrium is dynamic: methanol is still forming from H₂ and CO, and still decomposing back, but the two changes happen at exactly the same rate. With no net change either way, the concentrations of hydrogen, carbon monoxide and methanol settle at steady, constant values — constant, note, but not equal to one another, which is a common misconception.",
      "mark_points": [
       {
        "id": "2023-06-7-a-i-MP1",
@@ -1196,6 +1856,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 the forward and reverse reactions occur\nat the same rate\nM2 so the concentrations of reactants and ALLOW so the moles of\nproducts remain constant reactants and products remain\nconstant\nREJECT so the concentrations of\nreactants and products are the\nsame",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:7-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1205,7 +1887,7 @@
      "problem_md": "Give a reason why adding a catalyst does not affect the yield of methanol.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "a catalyst increases the rate of (both) the ALLOW has the same effect on\nforwards and the reverse reaction equally the rate of forward and reverse\nreaction",
+     "solution_md": "**Answer: because a catalyst increases the rate of the forward and the reverse reaction equally.**\n\nA catalyst offers both directions a lower-energy route, so each rate rises by the same factor. The balance between them is untouched: the position of equilibrium does not shift, so the yield of methanol at equilibrium is exactly what it would have been without the catalyst — the mixture just gets there sooner.",
      "mark_points": [
       {
        "id": "2023-06-7-a-ii-MP1",
@@ -1224,6 +1906,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "a catalyst increases the rate of (both) the ALLOW has the same effect on\nforwards and the reverse reaction equally the rate of forward and reverse\nreaction",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:7-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1233,7 +1937,7 @@
      "problem_md": "The temperature of the reaction mixture is decreased at constant pressure. Explain the effect of this change on the yield of methanol.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 yield increases\nM2 the (forward) reaction is exothermic ALLOW the reverse reaction is\nendothermic\nIGNORE any references to Le\nChatelier’s Principle (moves /\nshifts)\nM2 dep on M1 correct or missing",
+     "solution_md": "**Answer: the yield of methanol increases.**\n\nThe forward reaction (2H₂ + CO ⇌ CH₃OH) is the exothermic direction — ΔH is negative, −119 kJ/mol, meaning heat is released going forwards. When the temperature is lowered, the equilibrium responds by producing extra heat: it favours the exothermic forward direction over the endothermic reverse direction, so more methanol forms and the yield rises.",
      "mark_points": [
       {
        "id": "2023-06-7-a-iii-MP1",
@@ -1257,6 +1961,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 yield increases\nM2 the (forward) reaction is exothermic ALLOW the reverse reaction is\nendothermic\nIGNORE any references to Le\nChatelier’s Principle (moves /\nshifts)\nM2 dep on M1 correct or missing",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:7-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1266,7 +1992,7 @@
      "problem_md": "The pressure of the reaction mixture is increased at constant temperature. Explain the effect of this change on the yield of methanol.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 yield increases\nM2 there are more moles of (gaseous) reactants IGNORE any references to Le\nthan products / there are fewer (gaseous) moles Chatelier’s Principle (moves\non the right hand side / there are 3 moles (of /shifts)\ngas) on the left and 1 mole (of gas) on the right\nORA M2 dep on M1 correct or missing",
+     "solution_md": "**Answer: the yield of methanol increases.**\n\nOn the left of the equation the reactants hold 3 mol of gas — 2 mol of H₂ plus 1 mol of CO — while the products on the right hold just 1 mol of gas (the CH₃OH). Raising the pressure squeezes the same molecules into less space, and the equilibrium responds by shifting towards the side with fewer gas moles, the right-hand side; that means more methanol is made, so the yield increases.",
      "mark_points": [
       {
        "id": "2023-06-7-a-iv-MP1",
@@ -1290,6 +2016,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 yield increases\nM2 there are more moles of (gaseous) reactants IGNORE any references to Le\nthan products / there are fewer (gaseous) moles Chatelier’s Principle (moves\non the right hand side / there are 3 moles (of /shifts)\ngas) on the left and 1 mole (of gas) on the right\nORA M2 dep on M1 correct or missing",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:7-a-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1299,7 +2047,7 @@
      "problem_md": "Show that the molar enthalpy change, ΔH, for the reaction is −119 kJ / mol.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (bonds broken) = 436 + 436 + 1072 OR 1944\nM2 (bonds formed) = 414 + 414 + 414 + 358 + 463\nOR 2063\nM3 1944 – 2063 (= – 119)",
+     "solution_md": "**Answer: ΔH = −119 kJ/mol, and the bond energies show exactly where that number comes from.**\n\n*Step 1 — bonds broken in the reactants:* 2 mol of H–H bonds plus 1 mol of C≡O bond: 436 + 436 + 1072 = 1944 kJ/mol absorbed.\n\n*Step 2 — bonds made in the product:* methanol, CH₃OH, contains 3 C–H bonds, 1 C–O bond and 1 O–H bond: 414 + 414 + 414 + 358 + 463 = 2063 kJ/mol released.\n\n*Step 3 — the difference:* 2063 − 1944 = 119 kJ/mol more energy is released making bonds than is absorbed breaking them, so the overall change is ΔH = −119 kJ/mol.",
      "mark_points": [
       {
        "id": "2023-06-7-b-i-MP1",
@@ -1328,6 +2076,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (bonds broken) = 436 + 436 + 1072 OR 1944\nM2 (bonds formed) = 414 + 414 + 414 + 358 + 463\nOR 2063\nM3 1944 – 2063 (= – 119)",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:7-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1337,7 +2107,7 @@
      "problem_md": "Explain why this reaction is exothermic.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "an explanation that links together\nthe following two points:\nM1 more energy is given out when IGNORE refs to numbers of\nthe bonds are made bonds\nM2 than is taken in when the bonds\nare broken ORA\nOR\nM1 breaking bonds is endothermic / takes in\nenergy AND making bonds is exothermic /\nreleases energy\nM2 the energy released is more than the energy DEP on M1\ntaken in\nIf state / imply that energy\nrequired to make bonds\nOR\nIf state / imply that energy\nreleased when bonds are\nbroken scores 0",
+     "solution_md": "**Answer: because more energy is given out when the new bonds are made than is taken in when the original bonds are broken.**\n\nBreaking bonds always takes in energy (it is endothermic): here the 2 H–H bonds and the C≡O bond absorb 1944 kJ/mol. Making bonds always releases energy (it is exothermic): the 3 C–H, 1 C–O and 1 O–H bonds of methanol release 2063 kJ/mol. Since 2063 is the larger figure, the energy released making bonds beats the energy absorbed breaking them, so there is a net transfer of energy to the surroundings — the reaction is exothermic and ΔH comes out negative.",
      "mark_points": [
       {
        "id": "2023-06-7-b-ii-MP1",
@@ -1356,6 +2126,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "an explanation that links together\nthe following two points:\nM1 more energy is given out when IGNORE refs to numbers of\nthe bonds are made bonds\nM2 than is taken in when the bonds\nare broken ORA\nOR\nM1 breaking bonds is endothermic / takes in\nenergy AND making bonds is exothermic /\nreleases energy\nM2 the energy released is more than the energy DEP on M1\ntaken in\nIf state / imply that energy\nrequired to make bonds\nOR\nIf state / imply that energy\nreleased when bonds are\nbroken scores 0",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:7-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1365,7 +2157,7 @@
      "problem_md": "Draw a circle around the functional group of the ester.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "H        H              O\n|        |              ||\nH - C  -   C  -  C\n|        |     \\\nH    H - C - H    O - C - H\n     |                |\n     H                H\n\n(the printed answer cell is a hand-annotated photograph of the QP displayed\nformula: a pen circle is drawn around the ester functional group - the\ncarbonyl C, its double-bond O and the bridging O, i.e. the C(=O)-O- linkage)",
+     "solution_md": "**Answer: circle the ester functional group, the –C(=O)–O– linkage.**\n\nThe functional group of an ester is the carbon of the C=O double bond together with the single-bonded O next to it — 1 carbon and 2 oxygen atoms in total, sitting between the two carbon chains. Circle just that linkage; the H atoms and the rest of the C atoms of the chains stay outside the circle.",
      "mark_points": [
       {
        "id": "2023-06-7-c-i-MP1",
@@ -1409,7 +2201,40 @@
        "tool": "official_examq_extract.py v0.31.0 (F47 ledger application — replay of the F107 adjudication of record)",
        "evidence_ref": "MS-LINK-OVERRIDES.json 2023-06/2CR/7(c)(i): the F47 ledger entry is the adjudication of record — the printed MS answer cell is a hand-annotated photograph; the eyeball evidence chain and transcription_of_record live in the entry."
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "H        H              O\n|        |              ||\nH - C  -   C  -  C\n|        |     \\\nH    H - C - H    O - C - H\n     |                |\n     H                H\n\n(the printed answer cell is a hand-annotated photograph of the QP displayed\nformula: a pen circle is drawn around the ester functional group - the\ncarbonyl C, its double-bond O and the bridging O, i.e. the C(=O)-O- linkage)",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": [
+       {
+        "tool": "official_examq_extract.py v0.31.0 (F47 ledger application — replay of the F107 adjudication of record)",
+        "kind": "structural-repair",
+        "evidence_ref": "MS-LINK-OVERRIDES.json 2023-06/2CR/7(c)(i): the F47 ledger entry is the adjudication of record — the printed MS answer cell is a hand-annotated photograph; the eyeball evidence chain and transcription_of_record live in the entry."
+       },
+       {
+        "tool": "value_trace.solution (F47 ledger transcription)",
+        "kind": "ledger-transcription",
+        "evidence_ref": "ms-image-eyeball-transcription (F47 ledger 2023-06/2CR/7(c)(i))"
+       }
+      ]
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:7-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
     },
     {
      "part_number": "7(c)(ii)",
@@ -1418,7 +2243,7 @@
      "problem_md": "Give the displayed formula of the carboxylic acid used to make this ester.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "REJECT -OH not displayed",
+     "solution_md": "**Answer: 2-methylpropanoic acid, (CH₃)₂CHCOOH.**\n\nMethanol provides the –OCH₃ half of the ester, so the carboxylic acid must provide the (CH₃)₂CHC(=O)– half: the printed displayed formula is methyl 2-methylpropanoate — the carbon next to the ester group carries a CH₃ branch (H–C(H)(H)–C(H)(CH₃)–C(=O)–O–CH₃) — so joining 2-methylpropanoic acid to methanol, with water eliminated, gives the ester shown. Its fully displayed formula draws every bond, including the acid O–H (the MS rejects an undisplayed –OH): the mark-scheme answer cell is a hand-drawn displayed formula of (CH₃)₂CHCOOH with every H shown.\n",
      "mark_points": [
       {
        "id": "2023-06-7-c-ii-MP1",
@@ -1452,6 +2277,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "REJECT -OH not displayed",
+      "source_reference": "MS of record for 2023-06/2CR (sha256 d276d68f038cbddf… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-06/2CR QP (extracted part of record)",
+       "2023-06/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-06-2CR:7-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

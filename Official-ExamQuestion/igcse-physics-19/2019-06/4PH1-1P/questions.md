@@ -1,6 +1,6 @@
 # 4PH1/1P — 2019-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2019-06:4PH1/1P` · qp sha256 `08f3ebee56b9957c…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2019-06:4PH1/1P` · qp sha256 `08f3ebee56b9957c…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -16,7 +16,10 @@ Which of these waves is longitudinal?
 - **(D)** ultraviolet
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (sound waves);
 > A is incorrect because it is a transverse wave
@@ -30,7 +33,10 @@ Which of these waves is longitudinal?
 Draw a straight line linking each electromagnetic wave to its correct hazard. Electromagnetic wave Hazard microwave infrared skin burns blindness internal heating of body tissue cell mutation
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct line;;
 > two lines from any left
@@ -51,7 +57,10 @@ Which of these is a use for x-rays?
 - **(D)** smoke detectors
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (checking for broken bones);
 > B is incorrect because microwaves and infrared have this use
@@ -70,7 +79,10 @@ Which of these is a use for infrared waves?
 - **(D)** sterilising medical instruments
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (cooking food);
 > A is incorrect because x-rays has this use
@@ -90,7 +102,10 @@ This question is about magnetic fields.
 Describe an experiment to investigate the magnetic field pattern around a permanent bar magnet. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all marks may be given
 > from diagram
@@ -120,7 +135,10 @@ The diagram shows two bar magnets. Complete the diagram to show the magnetic fie
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_2_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correctly drawn field line patterns for both bar
 > magnets;
@@ -149,7 +167,10 @@ The diagram shows how gamma radiation is used to irradiate fruit stored in a woo
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_3_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore refences to
 > ionising ability
@@ -167,7 +188,10 @@ The diagram shows how gamma radiation is used to irradiate fruit stored in a woo
 The wooden box has this label. these fruits have been irradiated Explain why fruit irradiated with gamma radiation is safe to eat.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. fruit has no bacteria / (all) bacteria on fruit
@@ -195,7 +219,10 @@ Use the graph to determine the reaction time of the driver. reaction time = s
 ![graph — official paper figure (qp.pdf p.10)](assets/asset_4_a_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.9 (s);
 
@@ -206,7 +233,10 @@ Use the graph to determine the reaction time of the driver. reaction time = s
 Calculate the stopping distance of the car. stopping distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow ECF from incorrect time
 > found in (a)(i)
@@ -228,7 +258,10 @@ Calculate the stopping distance of the car. stopping distance = m
 Calculate the acceleration of the car when the car is braking. acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > acceleration formula seen in working; can be implied from substitution
 > of data
@@ -251,7 +284,10 @@ Calculate the acceleration of the car when the car is braking. acceleration = m/
 The speed of the car affects the thinking distance and the braking distance. Discuss other factors that affect the thinking distance and the braking distance of the car.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > max. two factors linked to thinking distance: allow ‘reaction time’ if no other
 > thinking distance mark achieved
@@ -284,7 +320,10 @@ This question is about stretching a spring.
 Draw a cross on the line to show the elastic limit of the spring.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > cross drawn on line in region shown; cross cannot be drawn
 > at the extreme upper
@@ -297,7 +336,10 @@ Draw a cross on the line to show the elastic limit of the spring.
 Sketch another line to show how the extension will change when the force is decreased from its maximum value back to 0.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any line drawn above and starting at the end of the
 > original that shows a reduction in extension as the force is
@@ -313,7 +355,10 @@ Sketch another line to show how the extension will change when the force is decr
 State which energy store of the spring increases when it is stretched. Assume the spring does not reach its elastic limit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > elastic (potential);
 
@@ -329,7 +374,10 @@ How is this energy transferred to the spring?
 - **(D)** by radiation
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (mechanically);
 > A is incorrect because there is no electrical circuit
@@ -348,7 +396,10 @@ How is this energy transferred to the spring?
 A student investigates how current varies with voltage for a metal filament lamp. Draw a diagram of the circuit that a student could use for this investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > circuit with symbols for ammeter, voltmeter, lamp, variable power
 > any power supply all correct; supplies or variable
@@ -371,7 +422,10 @@ A student investigates how current varies with voltage for a metal filament lamp
 Describe a method the student could use for their investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. record ammeter and voltmeter reading; allow ‘measure voltage
@@ -396,7 +450,10 @@ Describe a method the student could use for their investigation.
 State the unit for current.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ampere / amp / A / mA; reject I
 
@@ -407,7 +464,10 @@ State the unit for current.
 Calculate the missing value of energy for the voltage of 4.0 V. Give your answer to 2 significant figures. energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correctly evaluated energy;
 > given to 2 significant figures; DOP
@@ -422,7 +482,10 @@ Calculate the missing value of energy for the voltage of 4.0 V. Give your answer
 The colour of a star is related to its surface temperature. The Sun is yellow. Use the student’s results to identify a colour for a star that is cooler than the Sun.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > red or orange;
 > Answer Notes Marks
@@ -443,7 +506,10 @@ This question is about refraction.
 State what is meant by the term refraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > waves change {speed / wavelength / allow waves bending
 > direction} when they change medium; allow any reasonable alternative
@@ -458,7 +524,10 @@ State what is meant by the term refraction.
 Draw the path of the ray of light in the water.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight ray bent towards normal at the judge straightness of ray by eye
 > air-water boundary;
@@ -471,7 +540,10 @@ Draw the path of the ray of light in the water.
 State the formula linking refractive index, angle of incidence and angle of refraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > refractive index = sini / sinr; allow rearrangements and
 > standard symbols
@@ -484,7 +556,10 @@ State the formula linking refractive index, angle of incidence and angle of refr
 Show that the refractive index of water is about 1.3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; reject 45/33
 > evaluation to at least 3s.f.; reject 1.36
@@ -502,7 +577,10 @@ Show that the refractive index of water is about 1.3
 Explain the meaning of the term critical angle. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow ideas if clear from diagram
 > the angle of incidence (in the slower
@@ -517,7 +595,10 @@ Explain the meaning of the term critical angle. You may draw a diagram to help y
 State the formula linking critical angle and refractive index.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sin c = 1 / n; allow rearrangements and
 > mixture of symbols and words
@@ -529,7 +610,10 @@ State the formula linking critical angle and refractive index.
 Calculate the critical angle of water. Assume the refractive index of water is 1.3 critical angle = °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -548,7 +632,10 @@ A ray of light leaves the torch as shown in the diagram. Complete the path of th
 ![diagram — official paper figure (qp.pdf p.19)](assets/asset_7_c_iv_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > single straight ray reflected downwards any ray above water surface
 > from water surface; scores zero
@@ -571,7 +658,10 @@ Draw labelled arrows on the diagram to show the forces acting on Schiaparelli as
 ![diagram — official paper figure (qp.pdf p.20)](assets/asset_8_a_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore starting position of
 > arrows and any horizontal
@@ -591,7 +681,10 @@ Draw labelled arrows on the diagram to show the forces acting on Schiaparelli as
 Schiaparelli then opened a parachute to slow down. Explain how the spacecraft reached a low terminal velocity after opening its parachute. Use ideas about forces in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: allow “drag” for air
 > resistance throughout
@@ -620,7 +713,10 @@ Schiaparelli then opened a parachute to slow down. Explain how the spacecraft re
 The parachute was disconnected when Schiaparelli was at a height of 2.0 m from the surface of Mars and travelling at a speed of 0.45 m/s. Calculate the speed of the spacecraft just before it hits the surface of Mars. [acceleration of free-fall on Mars = 3.4 m/s²] speed = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > accept answers in terms of
 > GPE lost = KE gained,
@@ -648,7 +744,10 @@ The parachute was disconnected when Schiaparelli was at a height of 2.0 m from t
 Suggest why Mars has a lower gravitational field strength than Earth.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: allow RA
 > MP1. Mars has a smaller mass; allow Mars is less massive
@@ -671,7 +770,10 @@ The diagram shows a nuclear reactor. control rod moderator fuel rod shielding re
 ![table — official paper figure (qp.pdf p.22)](assets/asset_9_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 mark for each correct answer in the table;;;;;
 > Part Function Suitable material
@@ -693,7 +795,10 @@ The diagram shows a nuclear reactor. control rod moderator fuel rod shielding re
 State the meaning of the term isotope.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > same number of protons; allow same atomic
 > number, same element
@@ -709,7 +814,10 @@ State the meaning of the term isotope.
 Explain the difference between nuclear fission and nuclear fusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > fission is the splitting of a nucleus; allow “breaking down”
 > for splitting
@@ -723,7 +831,10 @@ Explain the difference between nuclear fission and nuclear fusion.
 State a location where nuclear fusion takes place.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > star / fusion reactor / hydrogen bomb / red giant / allow any named star
 > supernova; or fusion reactor, i.e.
@@ -738,7 +849,10 @@ State a location where nuclear fusion takes place.
 Explain why fusion cannot take place at low temperature or low pressure.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: allow RA in terms of
 > high temperature and
@@ -770,7 +884,10 @@ The diagram shows two resistors connected to a battery. 9.2V 12 mA 240Ω R Calcu
 ![diagram — official paper figure (qp.pdf p.25)](assets/asset_10_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of voltage = current × resistance; allow rearrangements
 > and standard symbols
@@ -798,7 +915,10 @@ The diagram shows two resistors connected to a battery. 9.2V 12 mA 240Ω R Calcu
 Explain what happens when there is a current in the coil.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. coil produces a magnetic field; allow coil becomes an
@@ -821,7 +941,10 @@ Draw an arrow on the diagram to show the force acting on side CD of the coil whe
 ![diagram — official paper figure (qp.pdf p.26)](assets/asset_10_b_ii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > vertical arrow UP (on wire CD);
 
@@ -832,7 +955,10 @@ Draw an arrow on the diagram to show the force acting on side CD of the coil whe
 Explain how the ammeter could be changed so that it could measure smaller currents.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. more turns on the coil; allow “more coils”
@@ -864,7 +990,10 @@ The diagram shows a manometer, a device used for measuring differences in pressu
 One side of the manometer has some trapped gas. The other side is left open to the atmosphere. The difference in pressure can be calculated using this formula. [difference in pressure = height × density × 10] The density of the liquid is 1.3 × 10⁴ kg/m³. The difference in the levels of the liquid is 3.8 cm. Calculate the difference in pressure between the atmosphere and the trapped gas. difference in pressure = Pa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of cm to m; seen anywhere in
 > working
@@ -887,7 +1016,10 @@ One side of the manometer has some trapped gas. The other side is left open to t
 Explain, in terms of particles, why the pressure of the trapped gas increases.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. particles have more energy in their kinetic allow particles have
@@ -908,7 +1040,10 @@ Explain, in terms of particles, why the pressure of the trapped gas increases.
 The pressure of the trapped gas in the manometer is 9.95 × 10⁴ Pa and the temperature is 16 °C. Calculate the new pressure of the trapped gas if the temperature increases to 32 °C. [assume volume of the trapped gas remains constant] new pressure = Pa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of temperatures to kelvin; not converting to kelvin
 > giving 199 000 (Pa)
@@ -934,7 +1069,10 @@ The diagram shows a ball of dough, of mass 580 g, held at a height of 92 cm abov
 ![diagram — official paper figure (qp.pdf p.30)](assets/asset_12_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into GPE = mass × g × height; allow substitution with no unit
 > conversions
@@ -954,7 +1092,10 @@ The diagram shows a ball of dough, of mass 580 g, held at a height of 92 cm abov
 The ball of dough hits the floor and does not rebound. Describe the energy transfers taking place from when the dough is dropped to after it has hit the floor. You should refer to energy stores as well as transfers between energy stores at these stages. ● before the dough is dropped ● just before the dough hits the floor ● after the dough has hit the floor
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. mention of energy being transferred

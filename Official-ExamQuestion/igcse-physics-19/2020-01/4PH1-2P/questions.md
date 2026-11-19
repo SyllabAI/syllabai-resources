@@ -1,6 +1,6 @@
 # 4PH1/2P — 2020-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-01:4PH1/2P` · qp sha256 `94798b2297c90391…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2020-01:4PH1/2P` · qp sha256 `94798b2297c90391…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -15,7 +15,10 @@ The table lists some methods of generating electricity using energy resources. P
 ![table — official paper figure (qp.pdf p.3)](assets/asset_1_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 mark for each correct tick;;; 4 candidate ticks = 2
 > marks max.
@@ -35,7 +38,10 @@ How is energy transferred from the Sun to a solar cell?
 - **(D)** mechanically
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (by radiation);
 > A is incorrect because transfers by heating cannot take place through space
@@ -51,7 +57,10 @@ How is energy transferred from the Sun to a solar cell?
 State one disadvantage of using solar cells to generate electricity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any 1 of:
 > MP1. only generates electricity when it is sunny / allow not generating
@@ -74,7 +83,10 @@ The photograph shows a brass mass. © Dudaeva/Shutterstock
 State the formula linking density, mass and volume.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > density = mass / volume; allow standard symbols
 > and rearrangements
@@ -89,7 +101,10 @@ State the formula linking density, mass and volume.
 The brass mass has a mass of 454 g. The density of brass is 8.46 g/cm³. Calculate the volume of the brass mass. Give the unit. volume = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement; equation must be
 > correct
@@ -119,7 +134,10 @@ Curling is a sport played on ice. A player slides stone A across the ice towards
 State the formula linking momentum, mass and velocity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > momentum = mass × velocity; allow standard symbols
 > and rearrangements
@@ -134,7 +152,10 @@ State the formula linking momentum, mass and velocity.
 Show that the momentum of stone A is approximately 50 kg m/s.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation to 2 or 3 s.f.;
@@ -149,7 +170,10 @@ Show that the momentum of stone A is approximately 50 kg m/s.
 After the collision, both stones move in the same direction as the initial direction of stone A. The velocity of stone A after the collision is 0.40 m/s. Calculate the velocity of stone B after the collision. [mass of stone B = 19 kg] velocity of stone B = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of conservation of momentum; seen written explicitly
 > or implied by working
@@ -177,7 +201,10 @@ After the collision, both stones move in the same direction as the initial direc
 When the stones collided, they were in contact for a time of 25 ms. Calculate the magnitude of the force stone A exerted on stone B in this collision. force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of ms to s; allow ÷1000 / 0.025
 > seen anywhere in
@@ -212,7 +239,10 @@ A student uses this apparatus to demonstrate the effect of electric charge. funn
 Explain why the thin piece of metal moves away from the metal rod.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four of:
 > MP1. idea of friction/rubbing (between powder and
@@ -238,7 +268,10 @@ Which statement is true for the metal can?
 - **(D)** it loses positively charged electrons
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (gains negatively charged electrons);
 > B is incorrect because it would leave the metal can positively charged
@@ -252,7 +285,10 @@ Which statement is true for the metal can?
 State the formula linking charge, current and time.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > charge = current × time; allow standard symbols
 > and rearrangements
@@ -267,7 +303,10 @@ State the formula linking charge, current and time.
 It takes a time of 12 s from when the powder starts landing in the metal can until all the powder has landed in the can. Calculate the mean charging current. current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -288,7 +327,10 @@ The student suggests that this demonstration is similar to refuelling an aircraf
 ![diagram — official paper figure (qp.pdf p.8) — shared with asset_4_c_apparatus_stem](assets/asset_4_c_apparatus_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three of:
 > MP1. any relevant danger; e.g. spark, explosion,
@@ -318,7 +360,10 @@ A sonometer is a piece of equipment used to investigate the frequency of waves o
 Describe how an oscilloscope should be used to measure the frequency of the sound wave from the sonometer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any 4 of: ignore references to
 > wavelength, amplitude,
@@ -344,7 +389,10 @@ Describe how an oscilloscope should be used to measure the frequency of the soun
 Give a control variable for the student’s investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any 1 of:
 > MP1. force / tension (on the string);
@@ -361,7 +409,10 @@ The table shows the student’s results. String Frequency in Hz length in cm Tes
 ![table — official paper figure (qp.pdf p.12)](assets/asset_5_b_ii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correctly calculated mean;
 > given to nearest whole number; mark independently
@@ -380,7 +431,10 @@ Plot a graph of the mean frequency and string length data on the grid.
 ![grid — official paper figure (qp.pdf p.13)](assets/asset_5_b_iii_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scale chosen (>50% of grid used); ignore orientation
 > axes labelled with quantities and unit;
@@ -393,7 +447,10 @@ Plot a graph of the mean frequency and string length data on the grid.
 Draw the curve of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > acceptable curve of best fit drawn; i.e. smooth curve
 > within 1 small square of
@@ -409,7 +466,10 @@ Draw the curve of best fit.
 Determine the string length needed to produce a sound wave of frequency 75 Hz. string length = cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > string length in range 26-31cm; allow ecf from
 > candidate’s line
@@ -421,7 +481,10 @@ Determine the string length needed to produce a sound wave of frequency 75 Hz. s
 The student cannot hear the sound from the sonometer for some of the string lengths tested. Explain which of the string lengths produce sounds that humans cannot hear.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > both 120cm and 140cm strings / eq; allow correctly read
 > string length from graph
@@ -442,7 +505,10 @@ This question is about stars.
 Astronomers measure the absolute magnitude of stars. State what is meant by the term absolute magnitude.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (a measurement of) the brightness (of a star); allow
 > measurement of
@@ -462,7 +528,10 @@ The evolution of stars can be shown on a Hertzsprung‑Russell diagram (HR diagr
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_6_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct absolute magnitude scale; i.e. going from +15 to -5
 > in regular intervals
@@ -491,7 +560,10 @@ The photograph shows a glass plate made from uranium glass. © Laura Healey/Shut
 State what information the numbers 92 and 238 give about the nucleus of this isotope of uranium. 92 238
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (92 =) number of protons ignore atomic number
 > (238 =) number of nucleons / allow mass
@@ -504,7 +576,10 @@ State what information the numbers 92 and 238 give about the nucleus of this iso
 Uranium‑238 decays by alpha emission. Describe how the nucleus of a uranium‑238 atom changes as a result of alpha emission.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (nucleus) loses two protons;
 > (nucleus) loses two neutrons;
@@ -516,7 +591,10 @@ Uranium‑238 decays by alpha emission. Describe how the nucleus of a uranium‑
 Calculate the number of uranium‑238 atoms in the plate. number of atoms =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of mass of U-238 in plate; accept 49.5 g or 0.0495
 > kg or correct standard
@@ -533,7 +611,10 @@ Calculate the number of uranium‑238 atoms in the plate. number of atoms =
 Uranium‑238 is an alpha emitter and has a half‑life of 4.5 billion years. Explain why it is safe to eat food from the uranium glass plate.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from
 > idea that food is irradiated / not contaminated;
@@ -566,7 +647,10 @@ Diagram 1 shows a positively charged proton moving downwards in a uniform magnet
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_8_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (into the page);
 > B is incorrect because this field would produce a force into the page
@@ -582,7 +666,10 @@ When a current passes through a flat circular coil, a magnetic field is produced
 ![diagram — official paper figure (qp.pdf p.19)](assets/asset_8_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore breaking of field
 > lines as they pass
@@ -601,7 +688,10 @@ When a current passes through a flat circular coil, a magnetic field is produced
 Explain how the wireless charging base charges the battery of the mobile phone.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three of:
 > MP1. (current produces) alternating magnetic field allow equivalent words
@@ -621,7 +711,10 @@ Explain how the wireless charging base charges the battery of the mobile phone.
 Discuss the advantages and disadvantages of using a high current in the wireless charging base.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one advantage;
 > e.g. battery will charge faster / stronger magnetic
