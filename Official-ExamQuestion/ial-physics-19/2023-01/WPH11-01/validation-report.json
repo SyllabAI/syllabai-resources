@@ -1,6 +1,6 @@
 {
  "schema": "syllabai.official-paper-questions.validation/0.2",
- "generated_utc": "2026-11-20T08:23:44Z",
+ "generated_utc": "2026-11-20T10:49:59Z",
  "series": "2023-01",
  "paper": "01",
  "gates": [
@@ -89,14 +89,14 @@
   {
    "gate": "G7-solution-contract",
    "status": "PASS",
-   "summary": "solution contract: solution_status explicit on 34/34 parts; authored_verified 0 with valid provenance 0/0; MS masquerade 0 (0 lawful); official_mark_scheme evidence present on 32/32 linked parts; mark_points sum == part marks everywhere: True; MS marks-column digit read for 32 parts, agrees with QP marks on 32; authored teaching coverage 0/32 linked parts (32 missing disclosed per part); 0 mark-point answer gaps (census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
+   "summary": "solution contract: solution_status explicit on 34/34 parts; authored_verified 34 with valid provenance 34/34; MS masquerade 0 (0 lawful); official_mark_scheme evidence present on 32/32 linked parts; mark_points sum == part marks everywhere: True; MS marks-column digit read for 32 parts, agrees with QP marks on 32; authored teaching coverage 34/32 linked parts (0 missing disclosed per part); 0 mark-point answer gaps (census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
    "details": {
     "missing_solution_status": [],
     "bad_solution_status": [],
     "provenance_violations": [],
     "ms_masquerade": [],
     "evidence_blocks": 32,
-    "authored_verified": 0,
+    "authored_verified": 34,
     "missing_sum": [],
     "ms_marks_seen": 32,
     "ms_marks_agree": 32,
@@ -162,22 +162,19 @@
    "id": "P1-authored-passes",
    "expected_gate": "G7",
    "positive": true,
-   "applicable": false,
-   "detected": null
+   "detected": true
   },
   {
    "id": "P2-ms-evidence-accessible",
    "expected_gate": "G7",
    "positive": true,
-   "applicable": false,
-   "detected": null
+   "detected": true
   },
   {
    "id": "P3-factual-overlap-allowed",
    "expected_gate": "G7",
    "positive": true,
-   "applicable": false,
-   "detected": null
+   "detected": true
   }
  ],
  "review_queue": [
@@ -192,134 +189,6 @@
   {
    "part": "18(a)(i)",
    "reason": "answer not auto-linked to MS"
-  },
-  {
-   "part": "1",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "2",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "3",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "4",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "5",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "6",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "7",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "8",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "9",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "10",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "11",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "12(a)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "12(b)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "13(a)(i)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "13(a)(ii)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "13(b)(i)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "13(b)(ii)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "14(a)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "14(b)(i)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "14(b)(ii)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "15(a)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "15(b)(i)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "15(b)(ii)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "16(a)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "16(b)(i)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "16(b)(ii)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "17(a)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "17(b)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "17(c)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "18(a)(ii)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "18(a)(iii)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
-  },
-  {
-   "part": "18(b)",
-   "reason": "solution contract: teaching solution missing of record (no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"
   }
  ],
  "ocr_pages": [],
@@ -327,7 +196,7 @@
   "qp": {
    "applied": 1,
    "fffc_stripped": 0,
-   "table_sha256": "bf1f7d5ff074891a5468a000b6c256a7c4956944bf81dac08bb01beb6568e288",
+   "table_sha256": "fc4fd03e19acf7e18f9f479a369d239164d612af3a808c6e7d9df2c9661cd52d",
    "rules": [
     {
      "line": 192,
@@ -338,7 +207,7 @@
   "ms": {
    "applied": 0,
    "fffc_stripped": 0,
-   "table_sha256": "bf1f7d5ff074891a5468a000b6c256a7c4956944bf81dac08bb01beb6568e288",
+   "table_sha256": "fc4fd03e19acf7e18f9f479a369d239164d612af3a808c6e7d9df2c9661cd52d",
    "rules": []
   }
  },
