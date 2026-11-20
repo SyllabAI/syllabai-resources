@@ -16,6 +16,33 @@
 > (sha256-verified against the archive manifests, G0) and the session record;
 > the rebuild is disclosed per run in the receipts of record.
 
+## Verdict (Wave R, RUN-018 — 2026-11-20)
+
+**Wave R lands the 2022-10 slice live: 414/909 parts authored_verified across
+12 slices** (2019-06 30, 2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40,
+2020-10 40, 2021-01 32, 2021-06 35, 2021-10 36, 2022-01 34, 2022-06 35,
+2022-10 34), **495 honest missing** — nothing fabricated; official MS
+evidence untouched per part.
+
+- **Fourth environment rewind — deeper than the third, covered again**: the
+  window opened with BOTH repos struck — the outer workspace repo
+  re-initialized to platform checkpoints and the monorepo rolled back to the
+  Wave-F state (branch wave-f at 8bcfb955, main at the biology tip
+  de832c5f, no wave-g..wave-q refs or objects, the recurring 278-file
+  mode-only residue with 0 content drift). The chain was recovered live
+  from the RUN-017 bundle (sha256-verified against the receipt; its
+  prerequisites were natively present in the monorepo odb), refs restored,
+  worktree re-checked out clean, ledger sha re-verified against the
+  snapshot of record — the bundle resilience design now covers the rewind
+  class for the fourth time.
+- **Authoring disclosure (the Wave-M..Q class)**: the graph/vector-figure
+  option rows (Q4, Q7) and the fraction/radical option rows (Q8, Q9, Q10)
+  are discussed via the preserved flattened shapes; the unmatched parts
+  (*14(b), the QWC response; 17(a)(i), whose grading evidence survives in
+  the flattened sibling MS block) are authored from the grading evidence of
+  record; seven figure classes (Q4, Q6, Q7, Q8, Q9, Q10, Q18(a)) were
+  adjudicated eyes-on against page renders of record before authoring.
+
 ## Verdict (Wave Q, RUN-017 — 2026-11-20)
 
 **Wave Q lands the 2022-06 slice live: 380/909 parts authored_verified across
@@ -232,14 +259,14 @@ interpreted.
 
 1. **Spec-point registry join** (G6): the SME ial-physics-19 corpus exists
    upstream; the spec-labels wave follows the IGCSE pattern.
-2. **The authored wave** (S-L5): **380/909 parts authored_verified**
+2. **The authored wave** (S-L5): **414/909 parts authored_verified**
    (Waves G-M third landing, RUN-007..RUN-013 reland-r2: 2019-06 30,
    2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32;
    Wave N, RUN-014 — the first execution-backed landing: 2021-06 35;
    Wave O, RUN-015: 2021-10 36; Wave P, RUN-016: 2022-01 34;
-   Wave Q, RUN-017: 2022-06 35);
-   the remaining 529 parts across 17 slices stay honest `missing` until
-   their waves (the next slice of record would be 2022-10).
+   Wave Q, RUN-017: 2022-06 35; Wave R, RUN-018: 2022-10 34);
+   the remaining 495 parts across 16 slices stay honest `missing` until
+   their waves (the next slice of record would be 2023-01).
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
    counts as PASS).
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
