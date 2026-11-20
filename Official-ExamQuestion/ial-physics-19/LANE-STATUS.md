@@ -16,6 +16,23 @@
 > (sha256-verified against the archive manifests, G0) and the session record;
 > the rebuild is disclosed per run in the receipts of record.
 
+## Verdict (Wave P, RUN-016 — 2026-11-20)
+
+**Wave P lands the 2022-01 slice live: 345/909 parts authored_verified across
+10 slices** (2019-06 30, 2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40,
+2020-10 40, 2021-01 32, 2021-06 35, 2021-10 36, 2022-01 34), **564 honest
+missing** — nothing fabricated; official MS evidence untouched per part.
+
+- **Execution-backed generation**: landed on the chain recovered at RUN-015
+  from the RUN-014 bundle (the environment-rewind class is now covered by the
+  archived bundle of record; this window opened clean at main `f2d50ff1` with
+  the 311-entry snapshot sha verified — no rewind this time).
+- **Authoring disclosure (the Wave-M/N/O class)**: the label-only MCQ option
+  rows (Q3, Q5) are discussed qualitatively or via the fraction shapes the
+  flattened staged stream preserves; the unmatched part (*14, the QWC
+  response) is authored from the sibling-preserved grading evidence, like
+  every unmatched part of the landed slices.
+
 ## Verdict (Wave O, RUN-015 — 2026-11-20)
 
 **Wave O lands the 2021-10 slice live: 311/909 parts authored_verified across
@@ -193,13 +210,13 @@ interpreted.
 
 1. **Spec-point registry join** (G6): the SME ial-physics-19 corpus exists
    upstream; the spec-labels wave follows the IGCSE pattern.
-2. **The authored wave** (S-L5): **311/909 parts authored_verified**
+2. **The authored wave** (S-L5): **345/909 parts authored_verified**
    (Waves G-M third landing, RUN-007..RUN-013 reland-r2: 2019-06 30,
    2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32;
    Wave N, RUN-014 — the first execution-backed landing: 2021-06 35;
-   Wave O, RUN-015: 2021-10 36);
-   the remaining 598 parts across 19 slices stay honest `missing` until
-   their waves (the next slice of record would be 2022-01).
+   Wave O, RUN-015: 2021-10 36; Wave P, RUN-016: 2022-01 34);
+   the remaining 564 parts across 18 slices stay honest `missing` until
+   their waves (the next slice of record would be 2022-06).
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
    counts as PASS).
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
