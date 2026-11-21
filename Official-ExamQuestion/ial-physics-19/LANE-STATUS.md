@@ -16,6 +16,44 @@
 > (sha256-verified against the archive manifests, G0) and the session record;
 > the rebuild is disclosed per run in the receipts of record.
 
+## Verdict (Wave Z, RUN-026 — 2026-11-21)
+
+**Wave Z lands the 2025-06 slice live: 678/909 parts authored_verified across
+20 slices** (2019-06 30, 2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40,
+2020-10 40, 2021-01 32, 2021-06 35, 2021-10 36, 2022-01 34, 2022-06 35,
+2022-10 34, 2023-01 34, 2023-06 34, 2023-10 34, 2024-01 33, 2024-06 33,
+2024-10 33, 2025-01 31, 2025-06 32), **231 honest missing** — nothing
+fabricated; official MS evidence untouched per part.
+
+- **Twelfth environment rewind, covered again**: the window opened with the
+  monorepo rolled back to the Wave-F state (branch wave-f at 8bcfb955, main
+  at the biology tip de832c5f, no wave-g..wave-y refs); the outer workspace
+  repo survived, so the RUN-025 ledger snapshot of record stayed on disk as
+  the content-first anchor. The chain was recovered live from the RUN-025
+  bundle (sha256-verified against the report of record; its prerequisites
+  were natively present in the monorepo odb), refs restored (wave-g..wave-y,
+  each object-verified against its subject), worktree re-checked out clean,
+  ledger sha re-verified against the snapshot of record — the bundle
+  resilience design now covers the rewind class for the twelfth time.
+- **Authoring disclosure (the Wave-M..Y class)**: the fraction option rows
+  (Q3, Q9, Q10) and the radical option row (Q7) are discussed via the
+  printed shapes adjudicated eyes-on against page renders of record (QP
+  pages 3, 5, 6, 7, 8, 11, 13, 14, 18, 22, 23, 26 and 29 at 110 dpi,
+  including the Q6 displacement-time graph set, the Q12(b) velocity-time
+  graph, the Q14 electric-car-on-a-hill figure, the Q15(a)
+  force-compression graph, the Q17(a) force-extension graph, the Q18(b)
+  pendulum diagram, the Q18(c) Newton's-cradle diagram pair, the Q19(b)(i)
+  rail force diagram and the Q20(b) displacement-time graph; pages 15 and
+  24 are the paper's own printed BLANK pages — the G1 disclosure); the
+  unmatched part (18(c), the 6-mark QWC energy-and-momentum description) is
+  authored from the grading evidence of record preserved in the staged
+  mark-scheme text stream (the IC1-IC6 indicative-content lines, which ride
+  the 18(b) block of the served stream — the converter's MS layout of
+  record); the scoped pre-verification loop surfaced the ledger-key slug
+  re-derivation and six V4 census findings against the draft entries, fixed
+  before anything was built on them and re-verified to 0 (32/32 clean
+  scoped, 678/678 clean full-ledger).
+
 ## Verdict (Wave Y, RUN-025 — 2026-11-21)
 
 **Wave Y lands the 2025-01 slice live: 646/909 parts authored_verified across
@@ -488,7 +526,7 @@ interpreted.
 
 1. **Spec-point registry join** (G6): the SME ial-physics-19 corpus exists
    upstream; the spec-labels wave follows the IGCSE pattern.
-2. **The authored wave** (S-L5): **646/909 parts authored_verified**
+2. **The authored wave** (S-L5): **678/909 parts authored_verified**
    (Waves G-M third landing, RUN-007..RUN-013 reland-r2: 2019-06 30,
    2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32;
    Wave N, RUN-014 — the first execution-backed landing: 2021-06 35;
@@ -497,9 +535,9 @@ interpreted.
    Wave S, RUN-019: 2023-01 34; Wave T, RUN-020: 2023-06 34;
    Wave U, RUN-021: 2023-10 34; Wave V, RUN-022: 2024-01 33;
    Wave W, RUN-023: 2024-06 33; Wave X, RUN-024: 2024-10 33;
-   Wave Y, RUN-025: 2025-01 31);
-   the remaining 263 parts across 8 slices stay honest `missing` until
-   their waves (the next slice of record would be 2025-06).
+   Wave Y, RUN-025: 2025-01 31; Wave Z, RUN-026: 2025-06 32);
+   the remaining 231 parts across 7 slices stay honest `missing` until
+   their waves (the next slice of record would be 2025-10).
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
    counts as PASS).
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
