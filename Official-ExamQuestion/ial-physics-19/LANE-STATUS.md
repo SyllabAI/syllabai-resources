@@ -54,6 +54,47 @@ fabricated; official MS evidence untouched per part.
   before anything was built on them and re-verified to 0 (32/32 clean
   scoped, 678/678 clean full-ledger).
 
+## Verdict (Wave AB, RUN-028 — 2026-11-23)
+
+**Wave AB lands the 2026-01 slice live: 743/909 parts authored_verified across
+22 slices** (2019-06 30, 2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40,
+2020-10 40, 2021-01 32, 2021-06 35, 2021-10 36, 2022-01 34, 2022-06 35,
+2022-10 34, 2023-01 34, 2023-06 34, 2023-10 34, 2024-01 33, 2024-06 33,
+2024-10 33, 2025-01 31, 2025-06 32, 2025-10 34, 2026-01 31), **166 honest
+missing** — nothing fabricated; official MS evidence untouched per part.
+
+- **The fourteenth environment rewind, covered by the bundle of record**: the
+  window opened with the monorepo rolled back to the Wave-F state; the
+  wave-aa bundle (sha256 73ee831f..., byte-verified against the RUN-027
+  report) restored the full G..AA chain (main de832c5f -> 0253220e), the 20
+  wave branch refs were rebuilt object-verified against their subjects, and
+  the ledger snapshot of record re-verified (426ee4a1... on disk and as the
+  main blob). The carried-summary staleness class struck a fourteenth time;
+  the repository won over carried memory.
+- **Authoring disclosure (the Wave-M..AA class)**: the fraction/radical
+  option rows (Q5, Q9, Q10) are discussed via the printed shapes adjudicated
+  eyes-on against page renders of record (QP pages 3, 4, 5, 6, 7, 8, 10, 14,
+  15, 23 and 27 at 110 dpi, including the Q6 four velocity-time option
+  graphs, the Q9 force-extension graph reaching 400 N at 8 mm, the Q8
+  two-wires table, the Q11 free-body grid, the Q14 bracket geometry with its
+  55-degree supporting-bar angle and 0.16 m / 0.28 m distances, the Q17(b)
+  sketch displacement-time graph and the Q19 toaster three-panel figure;
+  pages 9, 21, 31 and 32 are the paper's own printed BLANK pages — the G1
+  disclosure); the unmatched part (17(b), the 6-mark QWC displacement-time
+  explanation) is authored from the grading evidence of record preserved in
+  the staged mark-scheme text stream (the IC1-IC6 indicative-content lines,
+  which ride the 17(a) block of the served stream — the converter's MS
+  layout of record); the 15(c) mark-scheme cell prints the ball-bearing mass
+  as 2.4 x 10^-5 N where the question paper gives 2.4 x 10^-5 kg — the
+  cell's own 2.35 x 10^-4 N product confirms the kilogram reading, disclosed
+  per ADR-039; the scoped pre-verification loop surfaced the comma-joined
+  Q5 chain re-join (the Wave-AA class), the unevidenced unit-conversion and
+  subtraction operands (re-anchored onto the printed 5700 W / 0.021 m /
+  2.35 x 10^-4 N lines of record), the unevidenced 1.2 J mantissa
+  (re-anchored onto the printed option C) and the 2:1 arrow ratio (re-derived
+  by the plain chain 15000 / 7500 = 2), fixed before anything was built on
+  them and re-verified to 0 (31/31 clean scoped, 743/743 clean full-ledger).
+
 ## Verdict (Wave AA, RUN-027 — 2026-11-21)
 
 **Wave AA lands the 2025-10 slice live: 712/909 parts authored_verified across
@@ -560,7 +601,7 @@ interpreted.
 
 1. **Spec-point registry join** (G6): the SME ial-physics-19 corpus exists
    upstream; the spec-labels wave follows the IGCSE pattern.
-2. **The authored wave** (S-L5): **712/909 parts authored_verified**
+2. **The authored wave** (S-L5): **743/909 parts authored_verified**
    (Waves G-M third landing, RUN-007..RUN-013 reland-r2: 2019-06 30,
    2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32;
    Wave N, RUN-014 — the first execution-backed landing: 2021-06 35;
@@ -570,9 +611,9 @@ interpreted.
    Wave U, RUN-021: 2023-10 34; Wave V, RUN-022: 2024-01 33;
    Wave W, RUN-023: 2024-06 33; Wave X, RUN-024: 2024-10 33;
    Wave Y, RUN-025: 2025-01 31; Wave Z, RUN-026: 2025-06 32;
-   Wave AA, RUN-027: 2025-10 34);
-   the remaining 197 parts across 6 slices stay honest `missing` until
-   their waves (the next slice of record would be 2026-01).
+   Wave AA, RUN-027: 2025-10 34; Wave AB, RUN-028: 2026-01 31);
+   the remaining 166 parts across 5 slices stay honest `missing` until
+   their waves (the next slice of record would be 2026-06).
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
    counts as PASS).
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
