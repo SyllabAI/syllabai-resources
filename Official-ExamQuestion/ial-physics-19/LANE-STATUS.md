@@ -54,6 +54,43 @@ fabricated; official MS evidence untouched per part.
   before anything was built on them and re-verified to 0 (32/32 clean
   scoped, 678/678 clean full-ledger).
 
+## Verdict (Wave AC, RUN-029 — 2026-11-23)
+
+**Wave AC lands the 2026-06 slice live: 776/909 parts authored_verified across
+23 slices** (2019-06 30, 2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40,
+2020-10 40, 2021-01 32, 2021-06 35, 2021-10 36, 2022-01 34, 2022-06 35,
+2022-10 34, 2023-01 34, 2023-06 34, 2023-10 34, 2024-01 33, 2024-06 33,
+2024-10 33, 2025-01 31, 2025-06 32, 2025-10 34, 2026-01 31, 2026-06 33),
+**133 honest missing** — nothing fabricated; official MS evidence untouched per part.
+
+- **The fifteenth environment rewind, covered by the bundle of record**: the
+  window opened with the monorepo rolled back to the Wave-F state; the
+  wave-ab bundle (sha256 92951cd4..., byte-verified against the RUN-028
+  report) restored the full G..AB chain (main de832c5f -> 6cd19e41), the 22
+  wave branch refs were rebuilt object-verified against their subjects, and
+  the ledger snapshot of record re-verified (84332288... on disk in the
+  workspace scripts/ledger_snapshots/ of record and as the main blob). The
+  carried-summary staleness class struck a fifteenth time; the repository
+  won over carried memory.
+- **Authoring disclosure (the Wave-M..AB class)**: the served choice texts
+  of record for Q6 B/C/D are empty and for Q8/Q9 carry fragments only, so
+  the fraction/radical option rows are discussed via the printed shapes
+  adjudicated eyes-on against page renders of record (QP pages 3, 5, 7, 8,
+  14, 16, 20, 25 and 26 at 110 dpi, including the Q6 acceleration-time
+  graph with its rise-to-amax-then-plateau shape and four area expressions,
+  the Q8 free-body cross with its four radical/square option shapes, the
+  Q9 four diameter radicals, the Q15 velocity-time plateau curve, the Q16
+  beam suspension diagram, the Q18 cliff diagram with the 42.0-degree
+  UPWARD launch arrow and the Q20 ladder diagram); the unmatched part
+  (17(b), the 6-mark QWC bubble explanation) is authored from the grading
+  evidence of record preserved in the staged mark-scheme text stream (the
+  IC1-IC6 indicative-content lines, which ride the 17(a) block of the
+  served stream — the converter's MS layout of record); the 13(b) answer
+  line of record prints 58 g while the printed example calculation gives
+  57.5 g — both quoted, disclosed per ADR-039; the scoped pre-verification
+  loop re-verified everything to 0 (33/33 clean scoped, 776/776 clean
+  full-ledger; 42-chain and 123-token batteries clean).
+
 ## Verdict (Wave AB, RUN-028 — 2026-11-23)
 
 **Wave AB lands the 2026-01 slice live: 743/909 parts authored_verified across
@@ -601,7 +638,7 @@ interpreted.
 
 1. **Spec-point registry join** (G6): the SME ial-physics-19 corpus exists
    upstream; the spec-labels wave follows the IGCSE pattern.
-2. **The authored wave** (S-L5): **743/909 parts authored_verified**
+2. **The authored wave** (S-L5): **776/909 parts authored_verified**
    (Waves G-M third landing, RUN-007..RUN-013 reland-r2: 2019-06 30,
    2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32;
    Wave N, RUN-014 — the first execution-backed landing: 2021-06 35;
@@ -611,9 +648,11 @@ interpreted.
    Wave U, RUN-021: 2023-10 34; Wave V, RUN-022: 2024-01 33;
    Wave W, RUN-023: 2024-06 33; Wave X, RUN-024: 2024-10 33;
    Wave Y, RUN-025: 2025-01 31; Wave Z, RUN-026: 2025-06 32;
-   Wave AA, RUN-027: 2025-10 34; Wave AB, RUN-028: 2026-01 31);
-   the remaining 166 parts across 5 slices stay honest `missing` until
-   their waves (the next slice of record would be 2026-06).
+   Wave AA, RUN-027: 2025-10 34; Wave AB, RUN-028: 2026-01 31;
+   Wave AC, RUN-029: 2026-06 33);
+   the remaining 133 parts across 4 slices stay honest `missing` until
+   their waves (the next slice of record would be the specimen slice,
+   then the three 01A variants).
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
    counts as PASS).
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
