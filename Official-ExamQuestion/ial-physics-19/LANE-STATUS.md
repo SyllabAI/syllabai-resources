@@ -54,6 +54,50 @@ fabricated; official MS evidence untouched per part.
   before anything was built on them and re-verified to 0 (32/32 clean
   scoped, 678/678 clean full-ledger).
 
+## Verdict (Wave AD, RUN-030 — 2026-11-24)
+
+**Wave AD lands the specimen slice live: 808/909 parts authored_verified across
+24 slices** (2019-06 30, 2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40,
+2020-10 40, 2021-01 32, 2021-06 35, 2021-10 36, 2022-01 34, 2022-06 35,
+2022-10 34, 2023-01 34, 2023-06 34, 2023-10 34, 2024-01 33, 2024-06 33,
+2024-10 33, 2025-01 31, 2025-06 32, 2025-10 34, 2026-01 31, 2026-06 33,
+specimen 32), **101 honest missing** across the three 01A Answer-Book
+variants — nothing fabricated; official MS evidence untouched per part.
+
+- **The sixteenth environment rewind, covered by the bundle of record**: the
+  window opened with the monorepo rolled back to the Wave-F state; the
+  wave-ac bundle (sha256 a3da9380..., byte-verified against the RUN-029
+  report) restored the full G..AC chain (main de832c5f -> ca164522), the 23
+  wave branch refs were rebuilt object-verified against their subjects, and
+  the ledger snapshot of record re-verified (5ecc3b17... on disk in the
+  workspace scripts/ledger_snapshots/ of record and as the main blob,
+  834970 bytes identical). The carried-summary staleness class struck a
+  sixteenth time; the repository won over carried memory.
+- **Slice identity of record**: the specimen paper is staged as the
+  manifest-defective None series (no series.normalized; identity falls back
+  to series.type = specimen per the Wave-E manifest fallback law) and is
+  served at specimen/WPH11-01; the authored keys join as specimen-01:*.
+- **Authoring disclosures (ADR-039)**: the load-bearing figure claims were
+  adjudicated eyes-on against page renders of record (QP PDF pages 4, 5, 6,
+  10, 11 and 16 at 110 dpi, archived at
+  download/ial-physics-lane/wave-ad/evidence/): the Q5 photograph (smooth
+  streamlines over the wing at X against the broken wake at Y), the Q7 Fe
+  position, the Q8 option shapes (C = unloading line parallel to the
+  initial straight line with a positive extension-axis intercept), the Q9
+  band positions (3 and 4 the deepest pair), the Q14 centre-of-gravity
+  offset (the ~1.3 cm horizontal perpendicular distance from O to the
+  vertical line of action, order of magnitude corroborated by the render),
+  and the Q17 0.30 m span (base line to release position, so the fall of
+  record is 0.19 m + 0.06 m). Print-oddity disclosures of record: the 15(a)
+  tolerance line prints '1.9 x 10^5 N +/- 0.2 N' (the drawing tolerance
+  rides the 10^5 scale); the 17(b)(iii) mark line prints the stiffness unit
+  as 'N kg-1' (the physics unit is N m-1); the 13 marks line offers
+  '20cos 75' while the printed example calculation works in sin75/sin15
+  (the example's sin form quoted); the 15(a)/13 degree glyphs ride the PUA
+  slot of the staged MS stream (the F48/F52 class). The 6-mark QWC 19(c)
+  discussion is authored across the six indicative-content points of
+  record, like every unmatched part of the landed slices.
+
 ## Verdict (Wave AC, RUN-029 — 2026-11-23)
 
 **Wave AC lands the 2026-06 slice live: 776/909 parts authored_verified across
@@ -638,7 +682,7 @@ interpreted.
 
 1. **Spec-point registry join** (G6): the SME ial-physics-19 corpus exists
    upstream; the spec-labels wave follows the IGCSE pattern.
-2. **The authored wave** (S-L5): **776/909 parts authored_verified**
+2. **The authored wave** (S-L5): **808/909 parts authored_verified**
    (Waves G-M third landing, RUN-007..RUN-013 reland-r2: 2019-06 30,
    2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32;
    Wave N, RUN-014 — the first execution-backed landing: 2021-06 35;
@@ -649,10 +693,10 @@ interpreted.
    Wave W, RUN-023: 2024-06 33; Wave X, RUN-024: 2024-10 33;
    Wave Y, RUN-025: 2025-01 31; Wave Z, RUN-026: 2025-06 32;
    Wave AA, RUN-027: 2025-10 34; Wave AB, RUN-028: 2026-01 31;
-   Wave AC, RUN-029: 2026-06 33);
-   the remaining 133 parts across 4 slices stay honest `missing` until
-   their waves (the next slice of record would be the specimen slice,
-   then the three 01A variants).
+   Wave AC, RUN-029: 2026-06 33; Wave AD, RUN-030: specimen 32);
+   the remaining 101 parts across the three 01A Answer-Book variants stay
+   honest `missing` until their waves (the next slice of record would be
+   2025-10 01A, then 2026-01 01A, then 2026-06 01A).
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
    counts as PASS).
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
