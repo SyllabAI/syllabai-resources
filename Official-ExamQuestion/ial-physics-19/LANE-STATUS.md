@@ -54,6 +54,40 @@ fabricated; official MS evidence untouched per part.
   before anything was built on them and re-verified to 0 (32/32 clean
   scoped, 678/678 clean full-ledger).
 
+## Verdict (Wave AE, RUN-031 — 2026-11-24)
+
+**Wave AE lands the 2025-10 01A Answer-Book variant live (the first 01A
+slice): 841/909 parts authored_verified across 25 slices** (2019-06 30,
+2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32,
+2021-06 35, 2021-10 36, 2022-01 34, 2022-06 35, 2022-10 34, 2023-01 34,
+2023-06 34, 2023-10 34, 2024-01 33, 2024-06 33, 2024-10 33, 2025-01 31,
+2025-06 32, 2025-10 34, 2026-01 31, 2026-06 33, specimen 32, 2025-10 01A
+33), **68 honest missing** across the two remaining 01A variants — nothing
+fabricated; official MS evidence untouched per part.
+
+- **The window opened intact** at the RUN-030 tip 74ef717d (HEAD == main,
+  worktree clean, no rewind — the first intact window since RUN-027; no
+  recovery needed). "Proceed with next" mapped 1:1 onto the repository's
+  own next-item pointer per the RUN-030 report of record.
+- **Authoring disclosures (ADR-039)**: the load-bearing figure claims were
+  adjudicated eyes-on against page renders of record (QP PDF pages 4, 5, 7
+  and 14 at 110 dpi, archived at download/ial-physics-lane/wave-ae/
+  evidence/): the Q5 four vector-diagram option shapes (D the tip-to-tail
+  triangle of record), the Q7 force-extension curve (bends over above the
+  straight (e1, F1) chord, so W > 0.5 F1 e1), the Q11 plank geometry (950 N
+  at the far end, 650 N at x, the 250 N weight 1.10 m beyond the pivot)
+  and the Q19 apparatus (the balance rising 315 g to 465 g as the sphere is
+  submerged). The served choice rows for Q5 and for Q7 C/D carry fragments
+  only (the flattened-stem class), so the option shapes are discussed via
+  the preserved printed shapes. The 6-mark QWC *14 (vacuum vs oil
+  velocity-time graphs) is served answer_status unmatched with an empty MS
+  cell of record and is authored from the IC1-IC6 indicative-content points
+  preserved in the staged mark-scheme stream. The scoped pre-verification
+  loop surfaced 2 arithmetic mis-parse findings (13(b) and 17(a)(iii) —
+  10^n/superscript-token interference with the chain parser, not
+  arithmetic errors; the values of record re-verified by code and the
+  chain shapes re-expressed parser-safe) and fixed them to 0.
+
 ## Verdict (Wave AD, RUN-030 — 2026-11-24)
 
 **Wave AD lands the specimen slice live: 808/909 parts authored_verified across
@@ -682,7 +716,7 @@ interpreted.
 
 1. **Spec-point registry join** (G6): the SME ial-physics-19 corpus exists
    upstream; the spec-labels wave follows the IGCSE pattern.
-2. **The authored wave** (S-L5): **808/909 parts authored_verified**
+2. **The authored wave** (S-L5): **841/909 parts authored_verified**
    (Waves G-M third landing, RUN-007..RUN-013 reland-r2: 2019-06 30,
    2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32;
    Wave N, RUN-014 — the first execution-backed landing: 2021-06 35;
@@ -693,10 +727,11 @@ interpreted.
    Wave W, RUN-023: 2024-06 33; Wave X, RUN-024: 2024-10 33;
    Wave Y, RUN-025: 2025-01 31; Wave Z, RUN-026: 2025-06 32;
    Wave AA, RUN-027: 2025-10 34; Wave AB, RUN-028: 2026-01 31;
-   Wave AC, RUN-029: 2026-06 33; Wave AD, RUN-030: specimen 32);
-   the remaining 101 parts across the three 01A Answer-Book variants stay
-   honest `missing` until their waves (the next slice of record would be
-   2025-10 01A, then 2026-01 01A, then 2026-06 01A).
+   Wave AC, RUN-029: 2026-06 33; Wave AD, RUN-030: specimen 32;
+   Wave AE, RUN-031: 2025-10 01A 33);
+   the remaining 68 parts across the two 01A Answer-Book variants (2026-01,
+   2026-06) stay honest `missing` until their waves (the next slice of
+   record would be 2026-01 01A, then 2026-06 01A).
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
    counts as PASS).
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
