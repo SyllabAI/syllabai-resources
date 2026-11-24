@@ -16,7 +16,9 @@ Which of the following is a vector quantity?
 - **(D)** time
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.** Momentum is defined as mass multiplied by velocity, and velocity is a vector, so momentum inherits a direction: p = mv is a vector quantity. A is wrong because mass is a pure amount of matter with no direction — a scalar. C is wrong because temperature has no direction in space — a scalar measured in kelvin or degrees Celsius. D is wrong because time does not point anywhere in space — a scalar. Only momentum of the four carries both a magnitude and a direction through the velocity it contains.
 
 
 **Official mark scheme (evidence of record)**
@@ -43,7 +45,9 @@ Which of the following is a correct unit for acceleration?
 - **(D)** N m s⁻¹
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.** Acceleration is measured in m s−2, and Newton's second law F = ma fixes how the units combine: the newton is kg m s−2, so dividing both sides by the mass gives a = F ÷ m with the unit N kg−1 — the unit the formula sheet itself prints for gravitational field strength g. A is wrong because kg m s−1 is the unit of momentum (and of impulse). B is wrong because kg m s−2 is the unit of force, not of acceleration. D is wrong because N m s−1 assembles to units of power: a newton-metre is a joule, and a joule per second is a watt.
 
 
 **Official mark scheme (evidence of record)**
@@ -70,7 +74,9 @@ A student determines a value for the acceleration due to gravity by dropping a s
 - **(D)** mass of the ball and the final velocity of the ball
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.** With air resistance ignored the ball falls from rest with uniform acceleration g, and the uniform-acceleration equation for a fall from rest links exactly three quantities: the distance fallen, the time taken and the acceleration itself. Measuring the distance the ball falls and the time taken therefore fixes the acceleration due to gravity — and nothing else is needed. A is wrong because the diameter of the ball and the viscosity of the air belong to the Stokes'-law drag model, which the question excludes, and neither helps time the fall. C is wrong because the viscosity of the air again plays no role, and a final velocity without a distance or a time cannot pin the acceleration down. D is wrong because the mass cancels out of free-fall motion — all masses fall alike — so a mass and a final velocity still leave the acceleration undetermined.
 
 
 **Official mark scheme (evidence of record)**
@@ -102,7 +108,9 @@ The graph below shows the motion of a person of mass 80 kg walking a short dista
 ![graph — official paper figure (qp.pdf p.3) — shared with asset_4_q_graph_stem](assets/asset_4_q_graph_stem.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.** On the velocity-time graph of record the person walks at a steady 3 m s−1 from 2 s to 7 s — the line is horizontal there, so the gradient, which is the acceleration, is zero. Newton's second law then gives F = ma = 80 × 0 = 0 N: at constant velocity the weight and the normal contact force are balanced and the resultant force is zero. A is wrong because 80 g is the person's weight, a single force that is already balanced and contributes nothing to the resultant. C is wrong because 0.5 × (10 + 5) × 3 is the trapezium area under the whole graph — as plain chains, 10 + 5 = 15 and 0.5 × 15 × 3 = 22.5, the total distance of 22.5 m — not a force. D is wrong because 3 is just the magnitude of the walking velocity in m s−1, a quantity with the wrong units for a force.
 
 
 **Official mark scheme (evidence of record)**
@@ -130,7 +138,9 @@ Which of the following gives the stiffness of the spring? 5N 4m 4m 5N
 - **(D)** 0.5 × 5 N × 4 m
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B — the fraction 5 N ÷ 4 m.** Stiffness is defined as the force divided by the extension it produces. The graph of record is a straight line through the origin reaching 5 N at an extension of 4 m, so as a plain chain the stiffness is 5 ÷ 4 = 1.25 N per m — exactly the printed fraction of option B. A is wrong because 5 N × 4 m multiplies where the definition divides, giving N m — the unit of energy, not of stiffness. C is wrong because it inverts the ratio to 4 m ÷ 5 N, giving metres per newton. D is wrong because 0.5 × 5 N × 4 m = 10 J is the triangular area under the force-extension graph — the energy stored — not the stiffness.
 
 
 **Official mark scheme (evidence of record)**
@@ -160,7 +170,9 @@ A force of 5 N is applied to the spring. Which of the following gives the energy
 - **(D)** 0.5 × 5 N × 4 m  ✔
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D.** The energy stored in a stretched spring is the area under its force-extension graph. The graph of record is a straight line from the origin to 5 N at 4 m, so the area is the triangle with base 4 m and height 5 N: the printed option D, 0.5 × 5 N × 4 m — as a plain chain, 0.5 × 5 × 4 = 10 J of stored energy. A is wrong because 5 N × 4 m = 20 J treats the area as a full rectangle, twice the stored energy, dropping the one-half that comes from the force growing linearly from zero. B is wrong because 5 N ÷ 4 m is the stiffness of the spring, not an energy. C is wrong because 4 m ÷ 5 N is the reciprocal stiffness with the wrong units altogether. Only the one-half-times-base-times-height form matches the area of the triangular graph.
 
 
 **Official mark scheme (evidence of record)**
@@ -187,7 +199,9 @@ A ball of weight 8 N falls through the air. A horizontal wind exerts a force of 
 - **(D)** 23 N
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.** The weight of 8 N acts vertically downwards and the wind force of 15 N acts horizontally, so the two forces are perpendicular. The resultant therefore follows from Pythagoras' theorem on the 8-15 right-angled triangle: as plain chains, 8 × 8 = 64 and 15 × 15 = 225, summing to 289, and the printed square root of record is 17 N. A is wrong because 7 N would be the resultant if the two forces acted along one line in opposite directions: 15 − 8 = 7. B is wrong because 13 N has no vector meaning here — perpendicular forces add in quadrature, not arithmetic. D is wrong because 23 N is the straight sum 15 + 8 = 23, which applies only when the two forces point the same way.
 
 
 **Official mark scheme (evidence of record)**
@@ -214,7 +228,9 @@ In certain circumstances, Stokes’ law can be applied when an object is falling
 - **(D)** The object should be in a laminar flow.  ✔
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D.** Stokes' law is derived for a small sphere moving slowly through a fluid in laminar flow — the fluid layers slide smoothly past the object and the drag grows linearly with speed. The printed condition of record is that the falling object should be in laminar flow. A is wrong because the law requires the object to be spherical — the option says the opposite. B is wrong because Stokes' law applies in any fluid, gas or liquid alike; falling through a liquid is not the requirement. C is wrong because the object should be moving slowly: at high speed the flow around the sphere turns turbulent and the linear drag law breaks down.
 
 
 **Official mark scheme (evidence of record)**
@@ -241,7 +257,9 @@ Two springs each with stiffness k are arranged next to each other, as shown spri
 - **(D)** k ²
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: A.** The diagram of record shows the two identical springs hung side by side from the same support to the same bar — the parallel arrangement. Under a load both springs stretch by the same extension x and each carries the same restoring force kx, so the combined restoring force is kx + kx = 2kx for the shared extension: the stiffnesses add, giving 2k — the printed answer of record. B is wrong because k is the stiffness of a single spring; the pair is stiffer than one. C is wrong because k ÷ 2 belongs to the series arrangement, where the same force passes through both springs one after another so the extensions add and the combined stiffness halves. D is wrong because the spring constants would add together, not multiply — stiffness is not squared by doubling the springs.
 
 
 **Official mark scheme (evidence of record)**
@@ -268,7 +286,9 @@ A car is travelling at a velocity v. The car brakes with a constant force and co
 - **(D)** 
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.** The same constant braking force gives the same deceleration a in both runs. From the motion equation v2 = 2ax (coming to rest from speed v over distance x), the braking distance is proportional to the square of the speed: doubling v quadruples v2, so the car now travels 4x — the printed answer of record. A prints √2x and B prints 2x: both scale the distance by less than the square of the speed ratio, as would fit a distance growing linearly with speed, which uniform braking does not give. D prints x ÷ √2, which would make the faster car stop in a shorter distance — backwards. Only the square-of-the-ratio form 4x matches the v-squared law of uniformly decelerated motion.
 
 
 **Official mark scheme (evidence of record)**
@@ -291,7 +311,9 @@ A man drives his car along a road at a constant speed. The road has many bends. 
 A man drives his car along a road at a constant speed. The road has many bends. Explain how the speed of the car can be constant but the velocity of the car changes.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: speed is a scalar but velocity is a vector.** Speed is specified by a magnitude alone, so the car's speed can hold one steady value along the whole journey. Velocity additionally specifies a direction, and the road has many bends, so the direction of travel is continually changing as the car steers through them. With the direction changing while the magnitude stays fixed, the velocity changes even though the speed is constant — velocity has magnitude and direction, but speed does not have direction.
 
 
 **Official mark scheme (evidence of record)**
@@ -316,7 +338,9 @@ A painting is hung from a peg on a wall using two identical wires, as shown. peg
 A painting is hung from a peg on a wall using two identical wires, as shown. peg wire wire T T 25° 25° painting Calculate the tension T in each of the wires. mass of the painting = 1.8 kg
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: T ≈ 21 N (printed as 20.89 N).** The painting hangs in equilibrium, so the vertical components of the two identical tensions together carry the weight. As a plain chain, W = mg = 1.8 × 9.81 = 17.658 N, quoted as 17.66 N. Each wire makes 25° with the horizontal, so each contributes T × sin(25°) vertically (the trigonometry quoted), and the two wires give 2 × T × sin(25°) = 17.66 N. The printed working of record is T = 17.66 ÷ (2 × sin(25°)) = 20.89 N, which rounds to 21 N to two significant figures.
 
 
 **Official mark scheme (evidence of record)**
@@ -344,7 +368,9 @@ A ski lift takes skiers from the base of a mountain to its top, as shown. carria
 Show that the maximum work done lifting the 50 carriages through the vertical height of 200 m is about 4 × 107 J. mass of empty carriage = 120 kg
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: work done ≈ 4.1 × 107 J (printed as 4.12 × 107 J).** Each carriage lifts its maximum passenger load of 300 kg plus its own 120 kg: as plain chains, 300 + 120 = 420 kg per carriage and 50 × 420 = 21000 kg lifted in total. The work done against gravity is ∆W = mg∆h: as plain chains, 21000 × 9.81 = 206010 N and 206010 × 200 = 41202000 J — the printed 4.12 × 107 J, which rounds to 4.1 × 107 J and matches the show-that target of about 4 × 107 J.
 
 
 **Official mark scheme (evidence of record)**
@@ -364,7 +390,9 @@ Show that the maximum work done lifting the 50 carriages through the vertical he
 The ski lift engine has an output power of 135 kW. It takes 8 minutes for all 50 carriages to move through the vertical height of 200 m. Determine the work done against resistive forces. Ignore the descending carriages.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 2.4 × 107 J (printed as 2.36 × 107 J).** The engine's total input over the 8 minutes is E = Pt: as plain chains, 8 × 60 = 480 s and 135000 × 480 = 64800000 J — the printed 6.48 × 107 J. Energy conservation splits the input between the useful lifting work and the work done against resistive forces. The useful lifting work of (a)(i) is the printed 4.12 × 107 J, so the resistive part is the difference — as a mantissa chain, 6.48 − 4.12 = 2.36 — i.e. 2.36 × 107 J, quoted as 2.4 × 107 J. The descending carriages deliver no useful lift and are excluded from the ledger, as the question directs.
 
 
 **Official mark scheme (evidence of record)**
@@ -385,7 +413,9 @@ The ski lift engine has an output power of 135 kW. It takes 8 minutes for all 50
 Calculate the efficiency of the ski lift.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 0.64 (64%).** Efficiency is the useful energy output divided by the total energy input. The useful output is the printed 4.12 × 107 J from (a)(i) and the input is the printed 6.48 × 107 J from (a)(ii): as a plain mantissa chain, 4.12 ÷ 6.48 = 0.636 to three decimal places — the printed value of record — which rounds to 0.64, an efficiency of 64 percent. Consistently, the wasted share of the input is the resistive work found in (a)(ii) — the printed 2.36 × 107 J.
 
 
 **Official mark scheme (evidence of record)**
@@ -415,7 +445,9 @@ Calculate the efficiency of the ski lift.
 Explain how lubricating all the moving parts could improve the efficiency of the ski lift.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: lubrication cuts friction, so less of the engine's input is wasted.** Friction in the moving parts dissipates mechanical energy as thermal energy — work that does no lifting. Lubricating all the moving parts reduces the frictional forces, so the work done against friction decreases. With less input energy diverted into heating the machinery, a larger share of the 135 kW input reaches the useful work of raising the carriages, so the efficiency — useful output divided by total input — rises.
 
 
 **Official mark scheme (evidence of record)**
@@ -440,7 +472,9 @@ A ball is dropped from rest and falls towards the ground. It hits the ground and
 Explain why the height of each bounce is less than the height of the previous bounce.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: because energy is dissipated in each bounce.** Each collision with the ground is inelastic: during the deformation and recovery of the ball and the ground, part of the ball's kinetic energy is transferred to thermal energy (and to sound), so the kinetic energy decreases during the collision. After each bounce the ball therefore leaves the ground with less kinetic energy than it arrived with. On the way up that reduced kinetic energy is transferred to gravitational potential energy, and since the maximum height is set by the energy stored — the reduced kinetic energy transferred to gravitational potential energy — each bounce peaks lower than the one before, until the ball comes to rest.
 
 
 **Official mark scheme (evidence of record)**
@@ -462,7 +496,9 @@ Explain why the height of each bounce is less than the height of the previous bo
 Show that the velocity of the ball, as it hits the ground, is about 6 m s–1.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 6.3 m s−1 (printed as 6.26 m s−1).** The ball falls 2.0 m from rest with acceleration g. Using v2 = u2 + 2as with u = 0: as a plain chain, 2 × 9.81 × 2.0 = 39.2, so v2 = 39.2 m2 s−2 and the printed square root of record is v = 6.26 m s−1 — quoted as about 6.3 m s−1 to two significant figures, the show-that target of about 6 m s−1. The energy route of record reaches the same value from mgh converted into ½mv2.
 
 
 **Official mark scheme (evidence of record)**
@@ -481,7 +517,9 @@ Show that the velocity of the ball, as it hits the ground, is about 6 m s–1.
 Show that the time taken for the ball to fall to the ground is about 0.6 s.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 0.6 s (printed as 0.64 s).** With the impact speed from (b)(i) and the downward acceleration g, the printed working of record is v = u + at rearranged as t = 6.26 ÷ 9.81 = 0.639 s — the printed value of record — which rounds to 0.64 s, the show-that target of about 0.6 s. The fall is uniform because air resistance is negligible, so the time is set by the speed gained per second alone.
 
 
 **Official mark scheme (evidence of record)**
@@ -504,7 +542,9 @@ Sketch a velocity-time graph to show the motion of the ball from when it is drop
 > 🖼 crop required: grid (qp.pdf p.9)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a saw-tooth of shrinking peak speeds on velocity-time axes.** The axes carry time t horizontally and velocity vertically, and the graph starts as a straight line from the origin — the uniform g-accelerated fall. Each of the three bounces prints as a vertical line: the velocity reverses direction instantaneously to a smaller magnitude, because the inelastic collision dissipates energy at every bounce. Between bounces the gradient is the same throughout — the same g acting all the way down — so the falling segments are parallel straight lines, each rebound reaching a smaller speed, until the ball finally rests at zero velocity.
 
 
 **Official mark scheme (evidence of record)**
@@ -540,7 +580,9 @@ Compare and contrast the stress-strain graph for each bar.
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_15_a_graph_stem](assets/asset_15_a_graph_stem.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: same initial stiffness, then the toffee gives way progressively while the biscuit breaks.** Both curves climb from the origin with the same initial gradient — at low strain the stress is similar for both bars, so the Young modulus is similar. As the strain increases the gradient of both graphs decreases, but the gradient of the toffee graph decreases more than that of the biscuit graph — for a given stress the toffee bar strains further. Both bars fail at about the same breaking stress (the same ultimate tensile stress), but the biscuit breaks at a lower strain than the toffee bar. Past its peak the toffee's stress decreases with strain — its gradient becomes negative — while the biscuit's stress only increases with strain until it snaps; the area under the toffee graph at breaking is greater, so the toffee absorbs more energy before failure.
 
 
 **Official mark scheme (evidence of record)**
@@ -570,7 +612,9 @@ Compare and contrast the stress-strain graph for each bar.
 State what is meant by elastic deformation.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the material returns to its original shape when the load is removed.** Elastic deformation is the behaviour in which the material returns to its original shape, size or length when the stress — the force or tension deforming it — is removed. While elastically deformed the strain is reversible: the atoms are displaced from their equilibrium positions but not permanently rearranged, so no permanent set remains once the stress is taken off. It is the opposite of plastic deformation, where the material keeps part of the stretch after unloading.
 
 
 **Official mark scheme (evidence of record)**
@@ -585,7 +629,9 @@ State what is meant by elastic deformation.
 Explain how the equipment shown should be used to determine the extension of the toffee bar for a range of masses. You should include the use of a suitable piece of measuring equipment. 10 P87903A
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: measure the bar's length before and after each load with a metre rule and subtract.** Clamp the toffee bar and record its initial length with a metre rule placed alongside it (a vernier or digital calliper would also serve). Add a mass to the hanger so the string over the pulley tensions the bar, let it settle, and measure the extended length with the same rule; repeat for a range of masses, taking one reading before and one after each added load. The extension for each mass is then the extended length minus the original length — calculating the difference between the two readings, not reading an extension scale directly.
 
 
 **Official mark scheme (evidence of record)**
@@ -606,7 +652,9 @@ The food technician plotted a force-extension graph for the toffee bar, as shown
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_15_a_graph_stem](assets/asset_15_a_graph_stem.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 4.9 × 104 Pa (printed as 48800 Pa).** Read a corresponding force-extension pair from the linear graph — the printed reading of record is 4.0 N at an extension of 0.10 m. Stress = F ÷ A: as a mantissa chain, 4.0 ÷ 1.27 = 3.15, carried through the 10−4 m2 area to the printed 31500 Pa. Strain = extension ÷ original length: as a plain chain, 0.10 ÷ 0.155 = 0.645 (the 15.5 cm length expressed as 0.155 m). Young modulus E = stress ÷ strain: as a plain chain, 31500 ÷ 0.645 = 48800 to the printed figures — the printed Young modulus of record, 48800 Pa, quoted as 4.9 × 104 Pa, inside the accepted reading range of about 4.7 × 104 Pa to 5.1 × 104 Pa.
 
 
 **Official mark scheme (evidence of record)**
@@ -641,7 +689,9 @@ A white ball, mass 2m, on a snooker table is moving with a velocity of 2.1 m s�
 Calculate the velocity of the green ball after the collision.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 3.0 m s−1.** Momentum is conserved: the total momentum before the collision equals the total after. Before, only the white ball moves, and p = mv gives 2m × 2.1 = 4.2m (as a plain chain). After, the white ball carries 2m × 0.6 = 1.2m (as a plain chain) and the green ball carries mv in the same direction. Setting 4.2m = 1.2m + mv and cancelling the mass terms: 4.2 − 1.2 = 3.0, so v = 3.0 m s−1 — the printed value of record.
 
 
 **Official mark scheme (evidence of record)**
@@ -699,7 +749,9 @@ Calculate the velocity of the green ball after the collision.
 Discuss how momentum is conserved in this collision. You should refer to Newton’s laws of motion in your answer.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: momentum is conserved because the balls exchange equal and opposite forces.** Initially the white ball has all the momentum, mass 2m moving at 2.1 m s−1 while the green ball rests. During contact the white ball applies a force to the green ball and the green ball applies a force to the white ball. By Newton's third law these forces are equal in magnitude and opposite in direction, and they act for the same contact time. So there is a resultant force on each ball for that same time: by Newton's second law the white ball decelerates and the green ball accelerates. Equal forces for equal times mean equal and opposite changes of momentum, so the momentum of the white ball decreases by exactly the amount the momentum of the green ball increases — the total momentum of the two-ball system is unchanged by the collision, as (a) confirmed numerically: 4.2m before and 1.2m + 3.0m = 4.2m after.
 
 
 ## Question 17 (8 marks)
@@ -711,7 +763,9 @@ A cupboard is attached to a wall using a screw, as shown. screw cupboard 75 cm b
 State the two conditions necessary for the cupboard to be in equilibrium.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: resultant force zero and resultant moment zero.** For the cupboard to be in equilibrium two independent conditions must both hold. First, the resultant force on it is zero — the screw's pull, the wall's push and the weights must cancel as vectors, so the cupboard has no linear acceleration. Second, the resultant moment about any point is zero — the clockwise turning effects balance the anticlockwise ones, so the cupboard has no rotational acceleration. Together the two conditions keep the cupboard fixed and upright.
 
 
 **Official mark scheme (evidence of record)**
@@ -726,7 +780,9 @@ State the two conditions necessary for the cupboard to be in equilibrium.
 State what is meant by the centre of gravity of an object.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the point through which the weight appears to act.** The centre of gravity of an object is the single point at which the whole weight of the object — here the cupboard — may be taken to act. However the object is oriented, the distributed pull of gravity on all its parts is equivalent to one force, its weight, applied at that point. For the uniform cupboard of part (b) the centre of gravity sits at mid-depth of the 60 cm base — half of the 0.60 m depth, the 0.30 m from the wall that part (b)'s moment balance takes for the cupboard's weight.
 
 
 **Official mark scheme (evidence of record)**
@@ -741,7 +797,9 @@ State what is meant by the centre of gravity of an object.
 The maximum force the screw can withstand is 200 N. It is suggested that a box with a mass of 50 kg can be safely placed anywhere on the base of the cupboard. The weight of the cupboard is 80 N and the cupboard can be assumed to be uniform. Deduce whether this suggestion is correct.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the suggestion is not correct — the screw force reaches about 425 N, more than twice its 200 N limit.** As a plain chain, the box weight is W = mg = 50 × 9.81 = 490.5 N, quoted as 491 N, and the worst case is the box at the outer edge of the base, 0.60 m from the wall. Taking moments about the front edge of the base, the screw force 0.75 m above the base must balance the clockwise moments: as plain chains, 80 × 0.30 = 24 for the uniform cupboard's weight and 491 × 0.60 = 294.6 for the box, and 24 + 294.6 = 318.6 — the printed moment total of record, 319 N m. The screw force is 318.6 ÷ 0.75 = 424.8 N, the printed 425 N — greater than 200 N, so the screw would fail and the suggestion is incorrect.
 
 
 **Official mark scheme (evidence of record)**
@@ -779,7 +837,9 @@ A gardener sprays water on his plants using a hosepipe. The water leaves the hos
 Show that u is about 5 m s−1
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 4.9 m s−1 (printed as 4.88 m s−1).** At the highest point the water's vertical velocity is momentarily zero, and it has risen 1.6 − 1.2 = 0.4 m above the nozzle (as a plain chain). With the vertical launch component u sin(35°), the motion equation v2 = u2 + 2as gives, as a plain chain, 2 × 9.81 × 0.4 = 7.848, and the printed square root of record is u sin(35°) = 2.80 m s−1. The printed trigonometry of record is u = 2.80 ÷ sin(35°) = 4.88 m s−1 — about 5 m s−1, the show-that target.
 
 
 **Official mark scheme (evidence of record)**
@@ -797,7 +857,9 @@ Show that u is about 5 m s−1
 Determine the horizontal distance d.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 3.4 m (printed as 3.44 m).** Horizontally the water moves at constant velocity; vertically it accelerates down at g. The printed working of record: the vertical component is 4.88 × sin(35°) = 2.8 m s−1 (quoted), and solving the motion equation for the fall to the ground 1.2 m below — −1.2 = 2.8 × t − ½ × 9.81 × t2, quoted — gives the printed time t = 0.86 s. The horizontal component is the printed 4.88 × cos(35°) = 4.00 m s−1 (quoted), and with no horizontal acceleration the range is s = ut: as a plain chain, 4.00 × 0.86 = 3.44 m, quoted as d = 3.4 m.
 
 
 **Official mark scheme (evidence of record)**
@@ -853,12 +915,16 @@ An iceberg is a large mass of ice that floats in seawater. Most of the volume of
 A book about icebergs claims that 70% of the mass of an iceberg is below the surface of the seawater. Deduce whether this claim is correct. density of ice = 917 kg m−3 density of seawater = 1025 kg m−3
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the claim is not correct — about nine-tenths of the iceberg lies below the surface, far more than 70 percent.** The iceberg floats in equilibrium, so the resultant force on it is zero and the upthrust equals its weight: the weight of displaced seawater equals the weight of the iceberg. Writing each weight as ρ V g: ρ_seawater × V_displaced × g = ρ_ice × V_ice × g, the g cancels, and as a plain chain the displaced fraction is the density ratio 917 ÷ 1025 = 0.89 to two decimal places — the displaced fraction of record. Because the iceberg is uniform, the fraction of its mass below the surface equals the fraction of its volume below the surface: about nine-tenths, not the claimed 70 percent — the book's claim is not true.
 
 ### 19(b) [3]
 
 An iceberg is near the North Pole where it is very cold. The iceberg moves away from the North Pole and the temperature of the seawater increases slightly. The iceberg does not melt and the density of the surrounding seawater decreases. Explain what happens to the volume of the iceberg, under the surface of the seawater, as it moves away from the North Pole.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the submerged volume increases.** The iceberg does not melt, so its weight is constant; it keeps floating, so the upthrust must remain equal to that constant weight — the weight of seawater displaced stays constant. Upthrust is proportional to the volume of seawater displaced, through ρ V g. As the seawater warms its density decreases, so to keep the same upthrust from a less dense fluid the volume of seawater displaced must increase — and with it the volume of the iceberg under the surface of the seawater.
 
