@@ -16,7 +16,9 @@ Which of the following is a vector quantity?
 - **(D)** work done
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.** A vector quantity has a direction as well as a magnitude, and velocity — speed with its direction of motion — is a vector. A is wrong because distance is a scalar quantity: it has magnitude only, with no direction attached. B is wrong because speed is the magnitude of the velocity and is a scalar. D is wrong because work done is a scalar quantity: although a force is a vector, the work it does is the energy transferred, a plain number of joules with no direction. Only velocity is a vector.
 
 
 **Official mark scheme (evidence of record)**
@@ -43,7 +45,9 @@ A cylinder of weight 1.5 N is placed on top of a vertical spring, and the spring
 - **(D)** 50 N m  ✔
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D.** The spring constant is the force per unit extension, k = ΔF ÷ Δx, and the printed working of record gives k = 1.5 N ÷ 0.030 m = 50 N m−1. As a check, 1.5 ÷ 0.03 = 50, so the cylinder's 1.5 N weight compressing the spring by 3.0 cm (0.030 m) gives 50 N m−1. A, B and C are wrong for the same reason: each understates the stiffness by a factor of ten to thousands, which would follow only from misreading the 3.0 cm as metres or applying the wrong power of ten.
 
 
 **Official mark scheme (evidence of record)**
@@ -76,7 +80,9 @@ Which of the following SI units can only be used with a scalar quantity? –1 �
 - **(D)** ms
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.** The second is the SI unit of time, and time is a quantity that never carries a direction, so s can only ever be used with a scalar. A is wrong because displacement is measured in metres — the metre serves the vector displacement as well as the scalar distance. C is wrong because metres per second measures velocity, a vector, as well as speed. D is wrong because metres per second squared measures acceleration, which is a vector. Only the second is tied exclusively to a scalar.
 
 
 **Official mark scheme (evidence of record)**
@@ -107,7 +113,9 @@ A student measures the time t taken for a ball bearing to fall different measure
 ![table — official paper figure (qp.pdf p.3) — shared with asset_4_q_graph_stem](assets/asset_4_q_graph_stem.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.** For a ball bearing falling from rest, s = ½gt², so doubling the left side gives 2s = g t²: a graph of 2s on the y-axis against t² on the x-axis is a straight line through the origin whose gradient is exactly g. A is wrong because plotting s against t² gives a gradient of g ÷ 2. C is wrong because plotting t² against s gives a gradient of 2 ÷ g. D is wrong because plotting t² against 2s gives a gradient of 1 ÷ g. Only row B produces the acceleration due to gravity as the gradient.
 
 
 **Official mark scheme (evidence of record)**
@@ -136,7 +144,9 @@ Two forces P and Q act on an object as shown. P Q Which of the following is a co
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_5_q_diagram_stem](assets/asset_5_q_diagram_stem.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D.** Vectors are added tip-to-tail: P is drawn first, Q is drawn starting from the tip of P, and the resultant R closes the triangle from the tail of P to the tip of Q, pointing the way the object would actually be pushed — along the direction between P and Q. Option D shows exactly that construction, with R running from the start point to the tip of Q. A is wrong because the arrows are not added tip-to-tail and its R points backwards, towards the start. B is wrong because its R points the wrong way along the closing side. C is wrong because its R is drawn between the wrong two points, running down the middle of the triangle instead of closing it. (Option shapes adjudicated eyes-on against the page render of record.)
 
 
 **Official mark scheme (evidence of record)**
@@ -165,7 +175,9 @@ The path of a projectile is shown. launch position landing position The projecti
 - **(D)** The initial vertical velocity is equal to the final vertical velocity.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.** With no air resistance the only force on the projectile is its weight, which acts vertically, so the horizontal component of the velocity never changes: the initial horizontal velocity equals the final horizontal velocity. A is wrong because a constant horizontal velocity has no minimum — it does not dip at the top. B is wrong because at the maximum height the vertical velocity is momentarily zero, the minimum, not a maximum. D is wrong because the projectile lands below its launch height, so it is still gaining downward speed when it lands: the final vertical velocity is larger in magnitude than the initial one.
 
 
 **Official mark scheme (evidence of record)**
@@ -198,7 +210,9 @@ The force-extension graph for a wire is shown. When a force F1 is applied across
 ![graph — official paper figure (qp.pdf p.5) — shared with asset_7_q_graph_stem](assets/asset_7_q_graph_stem.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.** The work done to stretch the wire is the area under the force-extension graph up to the extension e1. On the printed graph of record the curve rises steeply and then bends over, so it lies above the straight line joining the origin to the point (e1, F1): the area under the curve is greater than the area of the triangle 0.5 F1 e1, which gives W > 0.5 F1 e1. A is wrong because it counts only the triangle under the straight line and ignores the extra area the bent-over curve adds. C and D are wrong because they divide the force by the extension — work done is a force multiplied by a distance, never divided by one. (The curve's shape adjudicated eyes-on against the page render of record.)
 
 
 **Official mark scheme (evidence of record)**
@@ -228,7 +242,9 @@ A ball is thrown vertically upwards with a velocity of +3.0 m s . Which of the f
 - **(D)** –9.8 m s  ✔
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D.** At its maximum height the ball's velocity is momentarily zero, but it is still in free fall: the only force on it is its weight, so its acceleration is the acceleration due to gravity, 9.8 m s−2, directed downwards — that is, −9.8 m s−2. A is wrong because a zero velocity does not mean a zero acceleration; the ball is still under gravity's pull. B is wrong because the acceleration is set by gravity, not by the ball's own speed. C is wrong because gravity acts downwards, so the acceleration carries a negative sign with the upwards direction taken as positive.
 
 
 **Official mark scheme (evidence of record)**
@@ -255,7 +271,9 @@ Which of the following statements is not correct for a Newton’s 3rd law pair o
 - **(D)** The forces have the same magnitude.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.** A Newton's-third-law pair acts on two different bodies — A pushes B and B pushes A — so the statement that the forces act on the same body is not correct, and that is the pair's defining test: two forces on one body can never be a third-law pair. A is wrong as an answer because third-law forces really do act in opposite directions. C is wrong as an answer because the two forces are always of the same type (both contact, both gravitational, and so on). D is wrong as an answer because the two forces are always equal in magnitude.
 
 
 **Official mark scheme (evidence of record)**
@@ -286,7 +304,9 @@ The diagram shows a roller coaster. A roller coaster car stops momentarily at P 
 ![diagram — official paper figure (qp.pdf p.6)](assets/asset_10_diagram.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D.** The car rolls from P down to Q with friction negligible, so the energy dropped by the car equals the kinetic energy gained: mgΔh = ½mv², which rearranges to v² = 2gΔh. The fall in height is 75 m − 30 m = 45 m, so v² = 2 × g × (75 − 30) = 90 g and the velocity at Q follows from v² = 90g — the expression of option D. A is wrong because it subtracts the heights as 79 − 30 rather than 75 − 30. B is wrong because it doubles both heights before subtracting, which is not what the energy law asks for. C is wrong because 45g is only the height difference times g — it omits the factor of 2 that converting the potential energy into kinetic energy requires.
 
 
 **Official mark scheme (evidence of record)**
@@ -314,7 +334,9 @@ Add to the diagram in the answer book to show the forces acting on the plank.
 > 🖼 crop required: diagram (qp.pdf p.7)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: four forces act on the plank — three downwards and one upwards.** Add three downward arrows: the 950 N weight of the person standing at the far end of the plank, the 250 N weight of the plank itself acting at its centre (2.0 m from either end, so 1.10 m beyond the pivot), and the 650 N weight of the second person standing a distance x beyond the pivot. Add one upward arrow drawn at the pivot: the upward reaction force of the pivot on the plank, which balances the three downward forces together.
 
 
 **Official mark scheme (evidence of record)**
@@ -332,7 +354,9 @@ Add to the diagram in the answer book to show the forces acting on the plank.
 Calculate the distance x.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: x = 0.89 m.** Take moments about the pivot. The person's 950 N weight acts 0.90 m from the pivot, giving a moment of 950 N × 0.90 m = 855 N m turning the plank one way. On the other side, the plank's 250 N weight acts at its centre, 1.10 m from the pivot, giving 1.10 m × 250 N = 275 N m, and the 650 N person's weight acts at the unknown distance x. In equilibrium the moments balance: 855 − 275 = 580 N m must equal 650 N × x, so x = 580 ÷ 650 = 0.89 m, the value the printed working of record gives.
 
 
 **Official mark scheme (evidence of record)**
@@ -362,7 +386,9 @@ Moving walkways are often found in airports. One moving walkway carries passenge
 A single passenger of mass 72 kg stands on the walkway. –1 The speed of the walkway is 0.51 m s . Show that the rate at which the walkway does work on the passenger is about 200 W.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 200 W — the printed working gives 180 W.** The walkway lifts the passenger along the 30° incline, so the rate of working against gravity is the weight component along the slope times the speed. The printed working of record gives 72 kg × 9.81 N kg−1 × sin(30°) = 353 N for the component of the passenger's weight along the walkway, and P = 353 N × 0.51 m s−1 = 180 W — the same 180 W the printed example gives, which rounds to the 'about 200 W' the question asks to show. (Equivalently, the vertical rise per second is 0.51 m s−1 × sin(30°) = 0.255 m s−1, and P = mg × that rise, reaching the same 180 W.)
 
 
 **Official mark scheme (evidence of record)**
@@ -388,7 +414,9 @@ A single passenger of mass 72 kg stands on the walkway. –1 The speed of the wa
 The walkway system has an efficiency of 78%. Calculate the power input to the system when 15 passengers of average mass 72 kg are standing on the walkway.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 3500 W.** With 15 passengers each needing the 180 W found in (a), the useful power output is 15 × 180 = 2700 W. The efficiency is the useful power output divided by the total power input, so the input is 2700 W ÷ 0.78 = 3462 W — the printed working of record gives 3460 W, quoted as 3500 W. (Using the 'show that' 200 W per passenger instead of the computed 180 W would give about 3800 W; the computed value of record is 3500 W.)
 
 
 **Official mark scheme (evidence of record)**
@@ -422,7 +450,9 @@ Stokes’ law can be used to determine the magnitude of the viscous drag for sma
 State one other condition that must be met in order for Stokes’ law to apply to the moving object. –1
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the object must move slowly enough for the flow around it to stay laminar — an absence of turbulent flow.** Stokes' law is derived for a small sphere moving at low speed through a fluid, so the flow lines around it remain smooth and layered; if the speed is too high the flow becomes turbulent and the drag no longer follows the 6πηrv law. (The small-sphere condition is already given in the stem, so the speed/laminar condition is the one to state.)
 
 
 **Official mark scheme (evidence of record)**
@@ -438,7 +468,9 @@ State one other condition that must be met in order for Stokes’ law to apply t
 A sphere falls through water at a constant speed of 0.50 m s . Assess whether Stokes’ law can be applied to the falling sphere. You should include calculations in your answer. –3 diameter of sphere = 6.0 × 10 m –4 mass of sphere = 9.1 × 10 kg –3 upthrust on sphere = 1.1 × 10 N –4 viscosity of water = 8.9 × 10 Pa s.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: no — Stokes' law cannot be applied to this falling sphere, because the drag it actually needs is far larger than the Stokes prediction.** The printed working of record gives, first, the weight: W = 9.1 × 10−4 kg × 9.81 N kg−1 = 8.93 × 10−3 N. At constant speed the forces balance, U + D = W, so the drag the water actually exerts is the weight less the upthrust, which the printed working gives as 7.83 × 10−3 N (8.93 × 10−3 N less 1.1 × 10−3 N). Stokes' law for the same sphere (radius 3.0 × 10−3 m, half the printed 6.0 × 10−3 m diameter) predicts F = 6π × 8.9 × 10−4 Pa s × 3.0 × 10−3 m × 0.50 m s−1, which the printed working gives as 2.52 × 10−5 N. The comparison of record is 7.83 × 10−3 N ≠ 2.52 × 10−5 N: the required drag is hundreds of times the Stokes value, so the flow around the sphere cannot be laminar low-speed flow and Stokes' law does not apply.
 
 
 **Official mark scheme (evidence of record)**
@@ -501,7 +533,9 @@ A sphere falls through water at a constant speed of 0.50 m s . Assess whether St
 8 P87440A *14 A teacher demonstrated the motion of a small sphere falling through a vacuum and through oil. The teacher used a motion sensor and data logger connected to a computer. The computer plotted graphs of velocity against time for the sphere as shown. velocity vacuum oil time Explain the differences between the shapes of the graphs.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the vacuum graph is a straight line of constant gradient through the origin; the oil graph starts steep and flattens off to a constant velocity.** The gradient of a velocity-time graph is the acceleration. In the vacuum there is no fluid, so the drag is zero and the upthrust is zero: the only force acting on the sphere is its weight, so the resultant force is constant and equal to the weight, and the acceleration — the gradient of the vacuum graph — is constant from release to the end of the fall. In the oil the sphere meets drag and upthrust: as the speed increases, the drag force increases, so the resultant force (weight − drag − upthrust) shrinks and the acceleration — the gradient of the oil graph — decreases as the graph curves over. The flattening continues until the resultant force becomes zero, that is until the weight equals the drag plus the upthrust; from then on the acceleration is zero and the oil graph runs horizontally at the sphere's terminal velocity. (Authored from the IC1–IC6 indicative content of record preserved in the staged mark-scheme stream of the slice; the 6-mark credit also rewards a coherent, logically structured answer with linkages between the points and fully sustained lines of reasoning.)
 
 
 ## Question 15 (9 marks)
@@ -515,7 +549,9 @@ A student carried out an experiment to determine the Young modulus of copper. Sh
 State the meaning of the term Young modulus.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the Young modulus of a material is its stiffness — the ratio of stress to strain in the linear (Hooke's-law) region of its behaviour, E = stress ÷ strain.** In that region the stress is the force per unit cross-sectional area, σ = F ÷ A, and the strain is the fractional extension, ε = Δx ÷ x; the Young modulus is the constant that links them, and it is a property of the material itself (here the copper), not of the particular wire's length or thickness.
 
 
 **Official mark scheme (evidence of record)**
@@ -534,7 +570,9 @@ State the meaning of the term Young modulus.
 Determine the cross-sectional area of the sample of wire used.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 4.3 × 10−8 m².** The four diameter readings give a mean of 0.230 + 0.235 + 0.230 + 0.240 = 0.935 mm, and 0.935 ÷ 4 = 0.23375 mm, quoted as 0.234 mm in the printed working of record (0.234 × 10−3 m). The wire's cross-section is a circle of that mean diameter, and the printed working gives A = π × (0.234 × 10−3 m)² ÷ 4 = 4.30 × 10−8 m² (equal to 4.3 × 10−2 mm²). Repeating the measurement at different positions and orientations then averaging removes the effect of a non-uniform or slightly oval wire.
 
 
 **Official mark scheme (evidence of record)**
@@ -559,7 +597,9 @@ The student plotted a graph of m against Δ x. She measured the gradient and –
 > 🖼 crop required: graph (qp.pdf p.10)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 1.6 × 10¹¹ Pa.** The graph plots the added mass m against the extension Δx, and the weight of the added mass is F = mg, so the stiffness of the wire is the gradient times g. The printed working of record gives 195 kg m−1 × 9.81 N kg−1 = 1913 N m−1 for the stiffness. The Young modulus follows from the stiffness: E = stiffness × length ÷ cross-sectional area, and the printed working gives E = 1913 N m−1 × 3.50 m ÷ (4.30 × 10−8 m²) = 1.557 × 10¹¹ Pa, quoted as a Young modulus of 1.6 × 10¹¹ Pa for the copper (the value carries any error from the area found in (b)(i), since that area sits in the denominator).
 
 
 **Official mark scheme (evidence of record)**
@@ -584,7 +624,9 @@ The student plotted a graph of m against Δ x. She measured the gradient and –
 The experiment was repeated by another student, using a 2.00 m length of the copper wire. Suggest how the values obtained for the gradient and hence the Young modulus will differ between the students.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the shorter wire gives a steeper gradient, but the same Young modulus.** For the same added mass the extension is proportional to the original length (strain = Δx ÷ x), so halving the length to 2.00 m roughly halves the extension each mass produces: the mass against extension graph is steeper, and the gradient the second student measures will be greater than 195 kg m−1. The Young modulus, though, is computed as gradient × g × length ÷ area, and the shorter length cancels the steeper gradient: E depends only on the material, so both students obtain the same Young modulus for the copper (any difference between their values comes from measurement uncertainty, not from the wire's length).
 
 
 **Official mark scheme (evidence of record)**
@@ -607,7 +649,9 @@ The photograph shows a fireboat used to put out fires on ships at sea. A pump, f
 The mass of seawater pumped each second is 300 kg. The pipe has a radius of 5.0 cm. –3 density of seawater = 1030 kg m . Show that the speed at which the seawater is projected from the pipe is –1 about 37 m s .
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 37 m s−1.** Each second, 300 kg of seawater leaves the pipe. The printed working of record gives the volume per second as V = 300 kg ÷ 1030 kg m−3 = 0.291 m³, and the pipe's cross-sectional area as A = π × (0.050 m)² = 7.85 × 10−3 m². The volume passing through in one second is the area times the speed, so the printed working gives v = 0.291 m³ s−1 ÷ 7.85 × 10−3 m² = 37.10 m s−1 — about 37 m s−1 as required.
 
 
 **Official mark scheme (evidence of record)**
@@ -631,7 +675,9 @@ The mass of seawater pumped each second is 300 kg. The pipe has a radius of 5.0 
 Projecting water from the pipe causes a force to be exerted on the pump. Explain the direction of the force on the pump.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: backwards — away from the direction the water is projected.** The pump applies a forward force to the water to accelerate it out of the pipe; by Newton's third law the water applies an equal and opposite force backward on the pump (and so on the boat). The same reasoning runs through the pipe: the pump pushes the pipe forward, the pipe pushes back on the pump. Either route gives the same direction: the reaction to pushing water (or pipe) forwards is a force on the pump pointing backwards.
 
 
 **Official mark scheme (evidence of record)**
@@ -657,7 +703,9 @@ Projecting water from the pipe causes a force to be exerted on the pump. Explain
 Initially the pump is turned off and the fireboat moves forwards through the water at a constant speed. The boat’s engine provides a constant forward force. When the pump is turned on, water is projected forwards and the fireboat slows to a lower constant speed. Explain why the boat now has a lower constant speed.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: turning on the pump adds a backward force, so the boat slows until the forces balance again at a lower speed.** When the pump is turned on there is a resultant force backwards on the boat (the engine's forward thrust is no longer the only horizontal force), so the boat decelerates. As the speed decreases, the drag force from the water decreases with it. The boat settles at the lower constant speed at which the resultant force is zero — when the drag plus the backward force from pumping equals the forward force from the engine — and below that speed the balance would tip the other way, so the boat holds that lower steady speed.
 
 
 **Official mark scheme (evidence of record)**
@@ -689,7 +737,9 @@ The flare was launched to the right from the launch position marked × on the bo
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_17_a_i_diagram.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a symmetrical parabolic arc.** From the marked × the path leaves the launch position at 30° to the horizontal, rises in a smooth parabola with its highest point above the middle of the flight, and curves back down at a mirror-image angle to hit the sea surface downrange to the right. The sketch should show the curve leaving the × at the printed launch angle and returning to sea level, judged by eye for the parabolic shape — rising vertical component shrinking to zero at the top and growing downward afterwards, while the horizontal progress stays steady.
 
 
 **Official mark scheme (evidence of record)**
@@ -704,7 +754,9 @@ The flare was launched to the right from the launch position marked × on the bo
 The maximum height of the flare above the launch position was 42 m. –1 Show that the flare was launched at a speed of about 60 m s .
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 60 m s−1 — the printed working gives 57.4 m s−1.** At the maximum height the vertical velocity is zero, and the printed working of record applies the equations of motion to the vertical motion: 0² = (u vertical)² + 2 × (−9.81 m s−2) × 42 m, so the vertical launch component is u vertical = √824 = 28.7 m s−1. That component is u sin(30°), and the printed working completes the trigonometry: u = 28.7 m s−1 ÷ sin(30°) = 57.4 m s−1 — a launch speed of about 60 m s−1 as the question asks to show.
 
 
 **Official mark scheme (evidence of record)**
@@ -726,7 +778,9 @@ The maximum height of the flare above the launch position was 42 m. –1 Show th
 The flare was visible from a maximum distance of 8 km. A rescue boat was 8.2 km from the boat in distress. Determine whether the flare travelled a sufficient distance to be visible from the rescue boat. You should assume that the flare was launched in the direction of the rescue boat.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: yes — the flare travels about 291 m, which is farther than the 200 m by which the rescue boat lies beyond the flare's visibility radius.** The printed working of record gives the flight time from the vertical motion: t = 2 × 57.4 m s−1 × sin(30°) ÷ 9.81 m s−2 = 5.85 s, and the horizontal component u horizontal = 57.4 m s−1 × cos(30°) = 49.7 m s−1. The horizontal distance travelled is then s = 49.7 × 5.85 = 291 m, which the printed working gives as 291 m. The rescue boat is 8.2 km from the distress boat while the flare is visible only from 8 km — a shortfall of 200 m — and 291 m is greater than 200 m, so the flare closes the gap and can be seen from the rescue boat (the 'show that' speed of 60 m s−1 would give about 320 m, also greater than 200 m).
 
 
 **Official mark scheme (evidence of record)**
@@ -763,7 +817,9 @@ A game is played where each player must use a ‘mallet’ to hit a disc across 
 Calculate a value for v. Assume that frictional forces are negligible. mass of disc = 0.035 kg mass of mallet = 0.17 kg.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: v = 6.3 m s−1.** Momentum is conserved in the collision: the printed working of record gives the momentum before as 0.17 kg × 1.6 m s−1 = 0.272 kg m s−1, and after as 0.17 kg × 0.30 m s−1 + 0.035 kg × v (the mallet keeps moving forward at its lower 0.30 m s−1 while the disc carries off the rest). Equating before and after: 0.272 − 0.051 = 0.221 kg m s−1 belongs to the disc, so v = 0.221 ÷ 0.035 = 6.31 m s−1, quoted as 6.3 m s−1 in the same direction as the mallet's motion.
 
 
 **Official mark scheme (evidence of record)**
@@ -784,7 +840,9 @@ Calculate a value for v. Assume that frictional forces are negligible. mass of d
 To reach the goal, the disc must move up a ramp which is at an angle of 30° to the horizontal. goal disc 30° –1 The velocity of the disc at the bottom of the ramp is 5.0 m s . The disc moves up the ramp and work is done by the disc against the frictional force. The disc moves a distance of 6.5 cm up the ramp before moving back down. Determine the frictional force acting on the disc. mass of disc = 0.035 kg
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: about 6.6 N.** At the bottom of the ramp the disc's kinetic energy is Ek = ½mv² with m = 0.035 kg and v = 5.0 m s−1. Climbing the 6.5 cm ramp at 30°, the disc gains the vertical height 0.065 m × sin(30°) — the printed working shows exactly that trigonometry — so it stores gravitational potential energy ΔEgrav = mgΔh on the way up (equivalently, it works against the component of its weight acting along the slope). By conservation of energy, whatever kinetic energy is not stored as height gain has been worked against the frictional force; dividing that energy by the 0.065 m travelled gives the frictional force, and the printed working of record gives F = 6.6 N.
 
 
 **Official mark scheme (evidence of record)**
@@ -836,7 +894,9 @@ Draw a free-body force diagram for the sphere when it is suspended in water as s
 ![diagram — official paper figure (qp.pdf p.14) — shared with asset_19_a_diagram_stem](assets/asset_19_a_diagram_stem.png)
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: three forces — the tension and the upthrust upwards, the weight downwards.** From the marked dot draw an upward arrow labelled T (or F thread) along the thread: the tension with which the thread supports the sphere. Draw a second upward arrow labelled U: the upthrust exerted on the sphere by the water. Draw a downward arrow labelled W (or mg): the sphere's weight. All arrows start from the dot, and because the sphere hangs in equilibrium the downward arrow's length is drawn equal to the two upward arrows' lengths combined.
 
 
 **Official mark scheme (evidence of record)**
@@ -855,7 +915,9 @@ Draw a free-body force diagram for the sphere when it is suspended in water as s
 Explain the increase in the reading on the balance. Your answer should include a reference to Newton’s third law. 14 P87440A
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the water pushes the sphere up, and by Newton's third law the sphere pushes the water down, adding to the balance's reading.** When the sphere hangs in the water, the water exerts an upwards force on it — the upthrust. By Newton's third law the sphere exerts an equal and opposite downward force on the water. That extra downward force is transmitted through the water (and the beaker) to the balance, so the force the balance reads increases by the size of the upthrust, and the reading rises from 315 g to 465 g.
 
 
 **Official mark scheme (evidence of record)**
@@ -873,7 +935,9 @@ Explain the increase in the reading on the balance. Your answer should include a
 Determine the mass of the sphere. –3 density of water = 1000 kg m –3 density of sphere = 2000 kg m
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 0.30 kg.** The reading rose by 465 − 315 = 150 g, an increase of 0.150 kg, and the printed working of record identifies that increase with the mass of water displaced by the sphere: 0.465 kg − 0.315 kg = 0.150 kg. The volume of the sphere follows from the density of water: the printed working gives 0.150 kg ÷ 1000 kg m−3 = 1.50 × 10−4 m³. The sphere's own density is 2000 kg m−3, so the printed working completes it: mass of sphere = 2000 kg m−3 × 1.50 × 10−4 m³ = 0.30 kg. (The same answer follows directly from the sphere being twice as dense as the water it displaces.)
 
 
 **Official mark scheme (evidence of record)**
@@ -901,7 +965,9 @@ Determine the mass of the sphere. –3 density of water = 1000 kg m –3 density
 The water was replaced with the same mass of oil and the experiment repeated. The density of the oil is less than the density of water. Explain the change in the reading on the balance when the sphere was suspended in oil.
 
 
-*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the reading will increase by less than before — the final reading will be lower than 465 g.** The oil is less dense than the water, so the same sphere displaces a smaller weight of oil: the upthrust on the sphere will be less (equivalently, the weight of displaced oil is less). By Newton's third law the downward force the sphere exerts on the liquid is correspondingly less, so the balance reading increases by less than the 150 g it gained in water, and the final reading settles below 465 g.
 
 
 **Official mark scheme (evidence of record)**
