@@ -54,6 +54,44 @@ fabricated; official MS evidence untouched per part.
   before anything was built on them and re-verified to 0 (32/32 clean
   scoped, 678/678 clean full-ledger).
 
+## Verdict (Wave AF, RUN-032 — 2026-11-24)
+
+**Wave AF lands the 2026-01 01A Answer-Book variant live (the second 01A
+slice): 876/909 parts authored_verified across 26 slices** (2019-06 30,
+2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32,
+2021-06 35, 2021-10 36, 2022-01 34, 2022-06 35, 2022-10 34, 2023-01 34,
+2023-06 34, 2023-10 34, 2024-01 33, 2024-06 33, 2024-10 33, 2025-01 31,
+2025-06 32, 2025-10 34, 2026-01 31, 2026-06 33, specimen 32, 2025-10 01A
+33, 2026-01 01A 35), **33 honest missing** (2026-06 01A, the last slice) —
+nothing fabricated; official MS evidence untouched per part.
+
+- **The window opened REWOUND — the 18th strike of the rewind class, twice
+  this window**: the git store was reset to the Wave-F era before the
+  window and again re-opened rewound at AF execution time; both times the
+  archived bundle protocol restored main = 04729dbd (git bundle verify OK,
+  worktree deltas verified pre-authoring-era before restore, the 25 wave
+  branch refs rebuilt). "Proceed" mapped 1:1 onto the repository's own
+  next-item pointer per the RUN-031 report of record.
+- **Authoring disclosures (ADR-039)**: the load-bearing figure claims were
+  adjudicated eyes-on against page renders of record (QP PDF pages 2, 6,
+  7, 15, 16, 17 and 19 at 110 dpi, archived at download/ial-physics-lane/
+  wave-af/evidence/): the Q2 vector diagrams (C the tip-to-tail resultant
+  from the start of X to the end of Y; D the reversed arrow), the Q8
+  spring arrangements (P series 2E, Q parallel half E), the Q9 rubber-band
+  regions (P spurious above the loading curve; work done stretching =
+  Q + R), the Q16 acceleration-time graph (+2.0 / 0 / -0.8 m s-2 shape of
+  record), the Q17 bumper-car layout and the Q19 pulley frame (two rope
+  segments on the moving pulley — the factor-of-2 law). The served choice
+  rows for Q2 carry fragments only (the flattened-stem class). The 6-mark
+  QWC *15 (Galilean thermometer) is served answer_status unmatched with an
+  empty MS cell of record and is authored from the IC1-IC6
+  indicative-content points preserved in the staged mark-scheme stream.
+  The scoped pre-verification loop surfaced 6 + 4 findings across two
+  passes — the 10^n / one-half-glyph parser-interference class plus
+  evidence-token form gaps — none an arithmetic error; every value of
+  record re-verified by the standalone 51-chain and 141-token batteries
+  and the chain shapes re-expressed parser-safe or quote-form, to 0.
+
 ## Verdict (Wave AE, RUN-031 — 2026-11-24)
 
 **Wave AE lands the 2025-10 01A Answer-Book variant live (the first 01A
@@ -716,7 +754,7 @@ interpreted.
 
 1. **Spec-point registry join** (G6): the SME ial-physics-19 corpus exists
    upstream; the spec-labels wave follows the IGCSE pattern.
-2. **The authored wave** (S-L5): **841/909 parts authored_verified**
+2. **The authored wave** (S-L5): **876/909 parts authored_verified**
    (Waves G-M third landing, RUN-007..RUN-013 reland-r2: 2019-06 30,
    2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32;
    Wave N, RUN-014 — the first execution-backed landing: 2021-06 35;
@@ -728,10 +766,10 @@ interpreted.
    Wave Y, RUN-025: 2025-01 31; Wave Z, RUN-026: 2025-06 32;
    Wave AA, RUN-027: 2025-10 34; Wave AB, RUN-028: 2026-01 31;
    Wave AC, RUN-029: 2026-06 33; Wave AD, RUN-030: specimen 32;
-   Wave AE, RUN-031: 2025-10 01A 33);
-   the remaining 68 parts across the two 01A Answer-Book variants (2026-01,
-   2026-06) stay honest `missing` until their waves (the next slice of
-   record would be 2026-01 01A, then 2026-06 01A).
+   Wave AE, RUN-031: 2025-10 01A 33; Wave AF, RUN-032: 2026-01 01A 35);
+   the remaining 33 parts of the last 01A Answer-Book variant (2026-06)
+   stay honest `missing` until its wave (the next slice of record is
+   2026-06 01A — the final slice of the lane).
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
    counts as PASS).
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
