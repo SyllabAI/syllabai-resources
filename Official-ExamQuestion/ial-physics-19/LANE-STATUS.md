@@ -54,6 +54,43 @@ fabricated; official MS evidence untouched per part.
   before anything was built on them and re-verified to 0 (32/32 clean
   scoped, 678/678 clean full-ledger).
 
+## Verdict (Wave AG, RUN-033 — 2026-11-24)
+
+**Wave AG lands the 2026-06 01A Answer-Book variant live (the final slice
+of the lane): 909/909 parts authored_verified across 27 slices — the lane
+census COMPLETE** (2019-06 30, 2019-01 32, 2019-10 32, 2020-01 34,
+2020-06 40, 2020-10 40, 2021-01 32, 2021-06 35, 2021-10 36, 2022-01 34,
+2022-06 35, 2022-10 34, 2023-01 34, 2023-06 34, 2023-10 34, 2024-01 33,
+2024-06 33, 2024-10 33, 2025-01 31, 2025-06 32, 2025-10 34, 2026-01 31,
+2026-06 33, specimen 32, 2025-10 01A 33, 2026-01 01A 35, 2026-06 01A 33),
+**0 honest missing** — nothing fabricated; official MS evidence untouched
+per part.
+
+- **The window opened REWOUND — the 19th strike of the rewind class, the
+  third window in a row**: the git store was reset to the Wave-F era; the
+  archived bundle protocol restored main = bceccad1 (git bundle verify OK
+  on the wave-af bundle with sha256 exact match, the 25 wave branch refs
+  rebuilt, worktree clean modulo the known untracked file). "Proceed"
+  mapped 1:1 onto the repository's own next-item pointer per the RUN-032
+  receipt of record.
+- **Authoring disclosures (ADR-039)**: the load-bearing figure claims were
+  adjudicated eyes-on against page renders of record (QP PDF pages 3, 4,
+  6, 7, 10, 13 and 14 at 110 dpi, archived at download/ial-physics-lane/
+  wave-ag/evidence/): the Q4 velocity-time walking graph (zero gradient
+  between 2 s and 7 s), the Q5/Q6 force-extension line (5 N at 4 m), the
+  Q9 parallel-spring frame, the Q12 wire angles, the Q15 stress-strain
+  pair and rig, the Q17 cupboard geometry and the Q18 hosepipe diagram.
+  The served choice rows for Q5/Q6, Q9 and Q10 carry fragments or empty
+  text_md (the flattened-stem class) — the Q10 option shapes of record
+  (A √2x, B 2x, C 4x, D x/√2) were read eyes-on from the page render.
+  The 6-mark QWC *16(b) and the two iceberg parts 19(a)/19(b) are served
+  answer_status unmatched with empty MS cells of record and are authored
+  from the points of record preserved in the staged mark-scheme stream
+  (the IC1-IC6 table for *16(b); the density-ratio chain for 19(a); the
+  constant-weight/upthrust chain for 19(b)). All numeric chains were
+  code-verified pre-authoring and pre-landing (the 37-chain battery and
+  the 135-token battery clean).
+
 ## Verdict (Wave AF, RUN-032 — 2026-11-24)
 
 **Wave AF lands the 2026-01 01A Answer-Book variant live (the second 01A
@@ -754,22 +791,21 @@ interpreted.
 
 1. **Spec-point registry join** (G6): the SME ial-physics-19 corpus exists
    upstream; the spec-labels wave follows the IGCSE pattern.
-2. **The authored wave** (S-L5): **876/909 parts authored_verified**
-   (Waves G-M third landing, RUN-007..RUN-013 reland-r2: 2019-06 30,
-   2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40, 2020-10 40, 2021-01 32;
-   Wave N, RUN-014 — the first execution-backed landing: 2021-06 35;
-   Wave O, RUN-015: 2021-10 36; Wave P, RUN-016: 2022-01 34;
-   Wave Q, RUN-017: 2022-06 35; Wave R, RUN-018: 2022-10 34;
+2. **The authored wave** (S-L5): **909/909 parts authored_verified —
+   the lane census COMPLETE** (Waves G-M third landing, RUN-007..RUN-013
+   reland-r2: 2019-06 30, 2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40,
+   2020-10 40, 2021-01 32; Wave N, RUN-014 — the first execution-backed
+   landing: 2021-06 35; Wave O, RUN-015: 2021-10 36; Wave P, RUN-016:
+   2022-01 34; Wave Q, RUN-017: 2022-06 35; Wave R, RUN-018: 2022-10 34;
    Wave S, RUN-019: 2023-01 34; Wave T, RUN-020: 2023-06 34;
    Wave U, RUN-021: 2023-10 34; Wave V, RUN-022: 2024-01 33;
    Wave W, RUN-023: 2024-06 33; Wave X, RUN-024: 2024-10 33;
    Wave Y, RUN-025: 2025-01 31; Wave Z, RUN-026: 2025-06 32;
    Wave AA, RUN-027: 2025-10 34; Wave AB, RUN-028: 2026-01 31;
    Wave AC, RUN-029: 2026-06 33; Wave AD, RUN-030: specimen 32;
-   Wave AE, RUN-031: 2025-10 01A 33; Wave AF, RUN-032: 2026-01 01A 35);
-   the remaining 33 parts of the last 01A Answer-Book variant (2026-06)
-   stay honest `missing` until its wave (the next slice of record is
-   2026-06 01A — the final slice of the lane).
+   Wave AE, RUN-031: 2025-10 01A 33; Wave AF, RUN-032: 2026-01 01A 35;
+   Wave AG, RUN-033: 2026-06 01A 33); 0 parts missing — nothing
+   fabricated.
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
    counts as PASS).
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
