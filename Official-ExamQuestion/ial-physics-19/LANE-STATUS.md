@@ -807,7 +807,20 @@ interpreted.
    Wave AG, RUN-033: 2026-06 01A 33); 0 parts missing — nothing
    fabricated.
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
-   counts as PASS).
+   counts as PASS). **RUN-035 status (2026-11-25)**: the leg is BLOCKED in
+   the current environment — the frozen benchmark contract (cases.json v4,
+   175 cases) carries zero ial-physics-19 cases; the G9 corpus reader and
+   the H3-cutover exporter are lane-scoped to the three ADR-037 lanes (no
+   wph11 entry); the syllabai-v2 hub app is absent from the sandbox
+   (agent-browser 0.43.0 present, no hub to drive). The one runnable leg
+   re-ran live GREEN in this environment: static-corpus **175/175 PASS**
+   with both anti-gaming controls DETECTED (mutated fact refused; mutated
+   label refused, original derives), receipts of record
+   `benchmark/receipts/2026-11-25-run0/` (g9-static-receipt/0.1, validator
+   g9-static-check/0.3, benchmark v4) carrying the WPH11 blockage map and
+   the unblocking requirements (hub app + content plane in the environment;
+   a governed WPH11 exporter-lane extension under G-E1..G-E5; the casegen
+   re-derivation for the lane with a benchmark-version bump + LEDGER entry).
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
    `gates=N/7` (fixed to /8 in the Wave-F driver); the Wave-D release declared
    v0.35.0 while the version constant stayed 0.34.0 (bumped to 0.36.0 in Wave
