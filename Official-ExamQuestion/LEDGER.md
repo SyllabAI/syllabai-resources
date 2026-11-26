@@ -1485,3 +1485,43 @@ correction is structural and lane-side:
 - Author does not self-merge: the lane sits on task branch
   `t-oeq-ial-physics-1/wave-aj` for operator review; artifacts in
   `download/ial-physics-lane/run-038/` + the receipts dir of record.
+
+
+## 2026-11-26 — F-IAL-8 (Wave AK, RUN-039): the G9 rendered leg EXECUTED LIVE — the syllabai-v2 hub arrives, the WPH11 export is placed, the production app renders the lane surface 18/19 per case, the leg lands FAIL on the single crop-plane upstream-absence class, the F105 aggregate moves REVIEW → FAIL (new information)
+
+- **The mapped item**: the operator's "Proceed" (Discord DM, trace
+  `69597c8ef49f0d63516ec7ba4eeb10be`, 2026-11-26T16:07:59Z) mapped 1:1 onto
+  the next-item pointer of record ("Say the word and that runs" — the
+  rendered-leg sequence reported after the hub access step, itself mapped
+  from the RUN-038 receipt's `next_operator_actions[1]` blocker). One item
+  per go signal — nothing else executed.
+- **The hub access (operator: "You have the PaT right. Access the
+  syllabai-v2 repo", trace `02d6b14b323122e970d07a504fb4a9c3`)**: the
+  access right proved live server-side; no local token material was
+  handled; the clone of `main` @ `aa85a750` is clean at
+  `work/syllabai-v2` (12,237 files, 1.3 GB).
+- **The legs of record** (`benchmark/receipts/2026-11-26-run1/`):
+  static-corpus **PASS 202/202** + both negative controls DETECTED;
+  static-bundles **PASS 27/27** WPH11 scope of record + the hub-plane
+  widening finding receipt (161/202 — the igcse drift class, 41 cases,
+  upstream contract re-derivation item); rendered **FAIL** — 27/27 WPH11
+  cases driven live, **18/19 required checks PASS per case**, failing
+  union exactly `completeness:images-loaded` (the export's crop URLs 404
+  at raw.githubusercontent — the authored corpus never pushed upstream;
+  HTTP 404 proven). The F105 aggregate: **FAIL** ("blocked-by: leg
+  rendered: FAIL") — the honest gate movement from RUN-038's REVIEW: the
+  leg RAN this time; the gate now sees the surfaces.
+- **The disclosed postures**: session = the hub's own self-issued e2e test
+  session (the guided-walk mint; no production credential, no gate
+  modification); build = compile-mode `next build` (the ~4.7k-page
+  prerender phase exceeds the session cap; past-paper routes are Dynamic —
+  on-demand SSR through the same production component tree);
+  `DEMO_DATA_MODE=mock` per the .env.example local doctrine. The hub-side
+  placement + the 14 box-law exemption entries are upstream-PR-able; the
+  hub clone carries them uncommitted (the hub's own governance owns its
+  PRs).
+- **The lane census is unchanged**: 27/27 GREEN, authored 909/909, zero
+  corpus deltas — the wave touches only receipts + docs.
+- Author does not self-merge: the lane sits on task branch
+  `t-oeq-ial-physics-1/wave-ak` for operator review; artifacts in
+  `download/ial-physics-lane/run-039/` + the receipts dir of record.

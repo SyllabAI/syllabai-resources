@@ -1,0 +1,581 @@
+{
+ "receipt_schema": "syllabai.g9-static-receipt/0.1",
+ "validator_version": "g9-static-check/0.3",
+ "benchmark_version": 5,
+ "generated_utc": "2026-11-26T18:07:35Z",
+ "leg": "static-bundles (hub-plane widening \u2014 DISCLOSED FINDING)",
+ "scope": "full 202-case bundle mode against the syllabai-v2 hub content plane (apps/hub/content @ aa85a750) \u2014 the scope RUN-038 disclosed-blocked is now runnable; 161/202 PASS; the 41 failures are the igcse DRIFT class: the hub's igcse bundles of record evolved past the frozen v5 case expectations (e.g. chemistry-2c-2021-01 fact, physics-1p-2022-01 counts-crops) \u2014 an upstream contract re-derivation item, NOT a WPH11 class (the WPH11 scope passes 27/27)",
+ "exit_code": 1,
+ "cases": {
+  "chemistry-1c-2019-06": "PASS",
+  "chemistry-1c-2020-01": "PASS",
+  "chemistry-1c-2020-11": "PASS",
+  "chemistry-1c-2021-01": "PASS",
+  "chemistry-1c-2021-06": "PASS",
+  "chemistry-1c-2021-11": "PASS",
+  "chemistry-1c-2022-01": "PASS",
+  "chemistry-1c-2022-06": "PASS",
+  "chemistry-1c-2023-01": "PASS",
+  "chemistry-1c-2023-06": "PASS",
+  "chemistry-1c-2023-11": "PASS",
+  "chemistry-1c-2024-06": "PASS",
+  "chemistry-1c-2024-11": "PASS",
+  "chemistry-1c-2025-06": "PASS",
+  "chemistry-1c-2025-11": "PASS",
+  "chemistry-1c-2026-06": "PASS",
+  "chemistry-1cr-2019-06": "PASS",
+  "chemistry-1cr-2020-01": "PASS",
+  "chemistry-1cr-2020-11": "PASS",
+  "chemistry-1cr-2021-01": "PASS",
+  "chemistry-1cr-2022-01": "PASS",
+  "chemistry-1cr-2022-06": "PASS",
+  "chemistry-1cr-2023-01": "PASS",
+  "chemistry-1cr-2023-06": "PASS",
+  "chemistry-1cr-2024-06": "PASS",
+  "chemistry-1cr-2025-06": "PASS",
+  "chemistry-1cr-2026-06": "PASS",
+  "chemistry-2c-2019-06": "PASS",
+  "chemistry-2c-2020-01": "PASS",
+  "chemistry-2c-2020-11": "PASS",
+  "chemistry-2c-2021-06": "PASS",
+  "chemistry-2c-2021-11": "PASS",
+  "chemistry-2c-2022-01": "PASS",
+  "chemistry-2c-2022-06": "PASS",
+  "chemistry-2c-2023-01": "PASS",
+  "chemistry-2c-2023-06": "PASS",
+  "chemistry-2c-2023-11": "PASS",
+  "chemistry-2c-2024-06": "PASS",
+  "chemistry-2c-2024-11": "PASS",
+  "chemistry-2c-2025-06": "PASS",
+  "chemistry-2c-2025-11": "PASS",
+  "chemistry-2c-2026-06": "PASS",
+  "chemistry-2cr-2019-06": "PASS",
+  "chemistry-2cr-2020-01": "PASS",
+  "chemistry-2cr-2020-11": "PASS",
+  "chemistry-2cr-2021-01": "PASS",
+  "chemistry-2cr-2022-01": "PASS",
+  "chemistry-2cr-2022-06": "PASS",
+  "chemistry-2cr-2023-01": "PASS",
+  "chemistry-2cr-2023-06": "PASS",
+  "chemistry-2cr-2024-06": "PASS",
+  "chemistry-2cr-2025-06": "PASS",
+  "chemistry-2cr-2026-06": "PASS",
+  "physics-1p-2019-06": "PASS",
+  "physics-1p-2020-01": "PASS",
+  "physics-1p-2020-06": "PASS",
+  "physics-1p-2020-11": "PASS",
+  "physics-1p-2021-01": "PASS",
+  "physics-1p-2021-06": "PASS",
+  "physics-1p-2021-11": "PASS",
+  "physics-1p-2022-06": "PASS",
+  "physics-1p-2023-01": "PASS",
+  "physics-1p-2023-06": "PASS",
+  "physics-1p-2023-11": "PASS",
+  "physics-1p-2024-11": "PASS",
+  "physics-1p-2025-06": "PASS",
+  "physics-1p-2025-11": "PASS",
+  "physics-1p-2026-06": "PASS",
+  "physics-1pr-2019-06": "PASS",
+  "physics-1pr-2020-01": "PASS",
+  "physics-1pr-2020-06": "PASS",
+  "physics-1pr-2021-01": "PASS",
+  "physics-1pr-2022-01": "PASS",
+  "physics-1pr-2022-06": "PASS",
+  "physics-1pr-2023-01": "PASS",
+  "physics-1pr-2023-06": "PASS",
+  "physics-1pr-2024-06": "PASS",
+  "physics-1pr-2025-06": "PASS",
+  "physics-1pr-2026-06": "PASS",
+  "physics-2p-2019-06": "PASS",
+  "physics-2p-2020-01": "PASS",
+  "physics-2p-2020-06": "PASS",
+  "physics-2p-2021-01": "PASS",
+  "physics-2p-2021-06": "PASS",
+  "physics-2p-2021-11": "PASS",
+  "physics-2p-2022-01": "PASS",
+  "physics-2p-2022-06": "PASS",
+  "physics-2p-2023-01": "PASS",
+  "physics-2p-2023-06": "PASS",
+  "physics-2p-2023-11": "PASS",
+  "physics-2p-2024-06": "PASS",
+  "physics-2p-2024-11": "PASS",
+  "physics-2p-2025-06": "PASS",
+  "physics-2p-2025-11": "PASS",
+  "physics-2p-2026-06": "PASS",
+  "physics-2pr-2019-06": "PASS",
+  "physics-2pr-2020-01": "PASS",
+  "physics-2pr-2020-06": "PASS",
+  "physics-2pr-2021-01": "PASS",
+  "physics-2pr-2022-01": "PASS",
+  "physics-2pr-2022-06": "PASS",
+  "physics-2pr-2023-01": "PASS",
+  "physics-2pr-2023-06": "PASS",
+  "physics-2pr-2024-06": "PASS",
+  "physics-2pr-2025-06": "PASS",
+  "physics-2pr-2026-06": "PASS",
+  "maths-01-2018-06": "PASS",
+  "maths-01-2019-01": "PASS",
+  "maths-01-2020-01": "PASS",
+  "maths-01-2020-06": "PASS",
+  "maths-01-2020-11": "PASS",
+  "maths-01-2021-01": "PASS",
+  "maths-01-2021-11": "PASS",
+  "maths-01-2022-01": "PASS",
+  "maths-01-2022-06": "PASS",
+  "maths-01-2023-01": "PASS",
+  "maths-01-2023-11": "PASS",
+  "maths-01-2024-06": "PASS",
+  "maths-01-2025-06": "PASS",
+  "maths-01-2025-10": "PASS",
+  "maths-01-2026-06": "PASS",
+  "maths-01r-2018-06": "PASS",
+  "maths-01r-2019-01": "PASS",
+  "maths-01r-2020-06": "PASS",
+  "maths-01r-2020-11": "PASS",
+  "maths-01r-2022-01": "PASS",
+  "maths-01r-2024-06": "PASS",
+  "maths-01r-2026-06": "PASS",
+  "maths-02-2019-01": "PASS",
+  "maths-02-2020-01": "PASS",
+  "maths-02-2023-11": "PASS",
+  "maths-02-2026-06": "PASS",
+  "maths-02r-2020-06": "PASS",
+  "maths-02r-2020-11": "PASS",
+  "wph11-01-2019-01": "PASS",
+  "wph11-01-2019-06": "PASS",
+  "wph11-01-2019-10": "PASS",
+  "wph11-01-2020-01": "PASS",
+  "wph11-01-2020-06": "PASS",
+  "wph11-01-2020-10": "PASS",
+  "wph11-01-2021-01": "PASS",
+  "wph11-01-2021-06": "PASS",
+  "wph11-01-2021-10": "PASS",
+  "wph11-01-2022-01": "PASS",
+  "wph11-01-2022-06": "PASS",
+  "wph11-01-2022-10": "PASS",
+  "wph11-01-2023-01": "PASS",
+  "wph11-01-2023-06": "PASS",
+  "wph11-01-2023-10": "PASS",
+  "wph11-01-2024-01": "PASS",
+  "wph11-01-2024-06": "PASS",
+  "wph11-01-2024-10": "PASS",
+  "wph11-01-2025-01": "PASS",
+  "wph11-01-2025-06": "PASS",
+  "wph11-01-2025-10": "PASS",
+  "wph11-01-2026-01": "PASS",
+  "wph11-01-2026-06": "PASS",
+  "wph11-01-specimen": "PASS",
+  "wph11-01a-2025-10": "PASS",
+  "wph11-01a-2026-01": "PASS",
+  "wph11-01a-2026-06": "PASS"
+ },
+ "delegated": {
+  "chemistry-1c-2019-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2020-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2020-11": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2021-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2021-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2021-11": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2022-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2022-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2023-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2023-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2023-11": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2024-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2024-11": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2025-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2025-11": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1c-2026-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1cr-2019-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1cr-2020-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1cr-2020-11": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1cr-2021-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1cr-2022-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1cr-2022-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1cr-2023-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1cr-2023-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1cr-2024-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1cr-2025-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-1cr-2026-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2019-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2020-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2020-11": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2021-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2021-11": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2022-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2022-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2023-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2023-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2023-11": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2024-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2024-11": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2025-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2025-11": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2c-2026-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2cr-2019-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2cr-2020-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2cr-2020-11": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2cr-2021-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2cr-2022-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2cr-2022-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2cr-2023-01": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2cr-2023-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2cr-2024-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2cr-2025-06": [
+   "'solution-contract-0.3'"
+  ],
+  "chemistry-2cr-2026-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2019-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2020-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2020-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2020-11": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2021-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2021-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2021-11": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2022-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2023-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2023-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2023-11": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2024-11": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2025-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2025-11": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1p-2026-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1pr-2019-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1pr-2020-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1pr-2020-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1pr-2021-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1pr-2022-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1pr-2022-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1pr-2023-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1pr-2023-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1pr-2024-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1pr-2025-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-1pr-2026-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2019-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2020-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2020-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2021-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2021-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2021-11": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2022-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2022-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2023-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2023-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2023-11": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2024-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2024-11": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2025-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2025-11": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2p-2026-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2pr-2019-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2pr-2020-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2pr-2020-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2pr-2021-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2pr-2022-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2pr-2022-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2pr-2023-01": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2pr-2023-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2pr-2024-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2pr-2025-06": [
+   "'solution-contract-0.3'"
+  ],
+  "physics-2pr-2026-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2018-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2019-01": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2020-01": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2020-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2020-11": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2021-01": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2021-11": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2022-01": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2022-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2023-01": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2023-11": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2024-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2025-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2025-10": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01-2026-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01r-2018-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01r-2019-01": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01r-2020-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01r-2020-11": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01r-2022-01": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01r-2024-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-01r-2026-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-02-2019-01": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-02-2020-01": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-02-2023-11": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-02-2026-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-02r-2020-06": [
+   "'solution-contract-0.3'"
+  ],
+  "maths-02r-2020-11": [
+   "'solution-contract-0.3'"
+  ]
+ },
+ "summary": {
+  "PASS": 161
+ },
+ "overall": "NOT_RUN",
+ "note": ""
+}

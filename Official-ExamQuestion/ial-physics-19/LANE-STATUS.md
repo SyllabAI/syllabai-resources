@@ -16,6 +16,98 @@
 > (sha256-verified against the archive manifests, G0) and the session record;
 > the rebuild is disclosed per run in the receipts of record.
 
+## Verdict (Wave AK, RUN-039 — 2026-11-26)
+
+**Wave AK executes the G9 rendered leg LIVE against the real production hub:
+the syllabai-v2 hub arrived in the environment, the WPH11 staged export of
+record is placed into its content plane, the production app builds and
+serves, and all 27 WPH11 cases are driven through a real browser — the
+learner surface RENDERS (18/19 required checks per case) and the leg lands
+FAIL on exactly one structural class: the crop figures' upstream raw URLs
+404, because the authored corpus (Wave G..AJ) has never been pushed
+upstream. The F105 aggregate moves REVIEW → FAIL — new information, not a
+regression: the gate now SEES the surfaces it previously could not run.**
+
+The lane census is unchanged: 27/27 GREEN, authored 909/909; this wave
+touches no lane output — only receipts + docs of record.
+
+- **The window opened REWOUND — the 26th strike of the rewind class, the
+  ninth window in a row**: HEAD parked on `t-oeq-ial-physics-1/wave-f` at
+  `8bcfb955`, main at `de832c5f`, tip `c7b55b56` absent from the odb. The
+  standing bundle protocol (`scripts/rewind25_waveaj_recovery.py`, the
+  Wave-AJ parameters) restored main = `c7b55b56` (R0b direction law PASS
+  278 mode-only; R1 bundle sha256 `58687b43…` MATCH; R2 verify OK; R3
+  fetch; R4 30 wave refs object-verified; R5 clean checkout; R6 ledger
+  `8291fdeb…` MATCH + byte identity 951,826 bytes; R6b registry
+  re-materialized `5f920035…` MATCH) and `verify_lane_green` ran **27/27
+  GREEN, authored 909/909** BEFORE the leg.
+- **The hub arrives (the RUN-038 receipt's structural blocker cleared by
+  the operator)**: "You have the PaT right. Access the syllabai-v2 repo" —
+  the access right proved live server-side (no local token material; the
+  remote resolved refs directly). Cloned single-branch `main` @ `aa85a750`
+  (12,237 files, 1.3 GB, clean): `apps/hub` is the real production app
+  (Next.js 16.1.1 / React 19, bun), and `apps/hub/content/` carries the
+  three legacy lanes' bundle planes (chemistry 54 / igcse-physics 55 /
+  maths-B 66 sets — the v5 per-lane case counts exactly).
+- **The WPH11 content-plane placement (the governed law)**: the staged
+  RUN-038 export of record (`official-papers.json`, sha256 `f79c511d…`,
+  2,181,092 bytes, byte-verified post-copy) placed into
+  `content/ial-physics-19/`; the hub lane's REAL SME plane
+  (`questions.json`, 1.17 MB bank of record) untouched — the placement
+  rides the hub's OFFICIAL-PLANE-ONLY law (paper playback resolves from
+  `officialPaperTopics` alone). The hub's own prebuild chain of record ran
+  with the new bank: all six verifiers exit-0, including the qbox box law
+  after **14 documented physical-box exemption entries** (the law's own
+  spec mechanism, `qbox_box_law_spec.json`; every flag was a physical box
+  in a mechanics stem or the paper front-cover instruction — none was a
+  collapsed option-box construct; upstream-PR-able).
+- **The build posture (disclosed)**: `bun install --frozen-lockfile` (990
+  packages); compile-mode `next build` (the ~4.7k-page static prerender
+  phase exceeds the session execution cap; the past-paper routes are
+  Dynamic — on-demand SSR through the same production component tree);
+  standalone assembly per the build script; served per the start script
+  with `DEMO_DATA_MODE=mock` (the .env.example local doctrine).
+- **The session posture (disclosed, the hub's own e2e doctrine)**: the
+  route gate (T-ACCOUNT-ONLY, operator ruling 2026-11-07) session-gates
+  `/courses/<slug>/…` — the leg drives the gated learner surface of
+  record, so the drive authenticates with the self-issued test session
+  exactly as `tests/e2e/guided-stage-walk.spec.ts` mints it (HS256
+  `sai_session`, role student, the walk's documented
+  `E2E_SESSION_SECRET`/`SESSION_SECRET` pairing, "never a production
+  credential"; the token's claims name the test identity). No production
+  credential exists in this environment; no gate was modified, no cookie
+  forged against any production secret.
+- **The rendered leg of record — RUN, not NOT_RUN**: all 27 WPH11 cases
+  driven live (9 chunk invocations under the session-execution-cap law,
+  ~137 s/case measured; agent-browser 0.43.0). Per case: **18/19 required
+  checks PASS** — question blocks (18 vs 18), marks meta, MCQ options
+  served, semantic fact snippets, zero KaTeX errors / raw-TeX / markdown
+  artifacts, the MCQ interaction law (correct → "Correct — well done.",
+  distractor → "Not quite."), the solution reveal, and the FULL F120 label
+  law (rows, chip census, per-label grammar, the null law). The failing
+  union across all 27 cases is **exactly `completeness:images-loaded`**:
+  the export of record's crop URLs resolve to
+  `raw.githubusercontent.com/SyllabAI/syllabai-resources@main`, and the
+  authored corpus has never been pushed upstream (HTTP 404 proven by
+  direct fetch). The leg overall: **FAIL** — honest; NOT_RUN would have
+  been the lie of convenience here.
+- **The static legs**: static-corpus **PASS 202/202** live at the Wave-AK
+  tip with both anti-gaming controls DETECTED; static-bundles **PASS 27/27
+  at the WPH11 scope of record** (the staged export). The hub-plane
+  widening attempt (the scope RUN-038 disclosed-blocked, now runnable) is
+  minted as a separate disclosed finding receipt: **161/202 PASS; the 41
+  failures are the igcse DRIFT class** — the hub's igcse bundles of record
+  evolved past the frozen v5 case expectations (an upstream contract
+  re-derivation item, NOT a WPH11 class).
+- **The F105 aggregate: FAIL** ("blocked-by: leg rendered: FAIL") — the
+  gate's honest posture: the lane's served surface is one upstream push
+  away from a full PASS attempt (crops resolve once the authored corpus
+  lands upstream via the content PR; the box-law exemptions ride it).
+- **The igcse rendered re-proof**: stands on the pre-gate receipts of
+  record (2026-11-01 run2, 175/175 PASS, `localhost:3101`, pre-T-ACCOUNT-
+  ONLY); the post-gate re-proof is session-cap constrained (~137 s/case ×
+  175) and is queued as open work.
+
 ## Verdict (Wave AJ, RUN-038 — 2026-11-26)
 
 **Wave AJ executes the G9 rendered-leg run as far as it honestly goes: the
@@ -1036,6 +1128,7 @@ interpreted.
    agent-browser 0.43.0 present, no hub to drive). The RUN-035 v4-era
    receipts (`benchmark/receipts/2026-11-25-run0/`) remain the historical
    record of the pre-extension state.
+   **RUN-039 status (2026-11-26, Wave AK)**: the leg EXECUTED LIVE — the hub arrived, the export placed, the production app served, all 27 WPH11 cases driven (18/19 required checks PASS per case); the leg lands FAIL on the single crop-plane class (the export's raw.githubusercontent crop URLs 404: the authored corpus has never been pushed upstream — the content PR is the fix); the F105 aggregate moves REVIEW → FAIL accordingly. The post-gate igcse re-proof is queued (session-cap constrained, ~137 s/case). The hub-plane widening finding (161/202, the igcse drift class) adds a NEW item: the v5 igcse case expectations re-derive against the hub-main bundles of record.
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
    `gates=N/7` (fixed to /8 in the Wave-F driver); the Wave-D release declared
    v0.35.0 while the version constant stayed 0.34.0 (bumped to 0.36.0 in Wave

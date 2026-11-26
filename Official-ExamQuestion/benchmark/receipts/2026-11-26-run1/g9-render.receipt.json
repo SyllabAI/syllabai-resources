@@ -1,0 +1,4128 @@
+{
+ "receipt_schema": "syllabai.g9-render-receipt/0.1",
+ "validator_version": "g9-render-check/0.7",
+ "benchmark_version": 5,
+ "label": "run039-waveak-rendered-leg-wph11-scope",
+ "base_url": "http://localhost:3000",
+ "renderer": {
+  "class": "syllabai-v2-local-runtime",
+  "base_url": "http://localhost:3000",
+  "note": "production syllabai-v2 app (apps/hub @ aa85a750, compile-mode build, on-demand SSR) driven through a real browser (agent-browser 0.43.0); not a mock or standalone prototype"
+ },
+ "session_posture": {
+  "law": "the hub route gate (T-ACCOUNT-ONLY run-001, operator ruling 2026-11-07) session-gates /courses/<slug>/... \u2014 the rendered leg drives the gated learner surface of record, so the drive authenticates with the hub's OWN e2e doctrine: the self-issued test session (tests/e2e/guided-stage-walk.spec.ts mint: HS256 sai_session cookie, role student, SESSION_SECRET = E2E_SESSION_SECRET default of record, 'never a production credential')",
+  "disclosure": "no production credential exists in this environment; the token's claims name the self-issued test identity (sub e2e-guided-walk); the served build receives the same SESSION_SECRET, exactly as the guided walk config injects it"
+ },
+ "build_posture": "bun install --frozen-lockfile; the 6 prebuild verifiers of record all exit-0 (incl. the qbox box law after the 14 documented physical-box exemption entries the law's own spec provides); next build --experimental-build-mode=compile (the ~4.7k-page static prerender phase exceeds the session execution cap \u2014 the paper routes are Dynamic (on-demand SSR) in the production build, so the served component tree is unchanged)",
+ "data_posture": "content/ial-physics-19/official-papers.json placed = the staged RUN-038 export of record (sha256 f79c511d..., byte-verified post-copy); the hub lane's real SME questions.json (1.17 MB bank of record) untouched; DEMO_DATA_MODE=mock (the .env.example local doctrine)",
+ "chunks": [
+  {
+   "dir": "/tmp/render-chunk-A",
+   "cases": [
+    "wph11-01-2019-01",
+    "wph11-01-2019-06",
+    "wph11-01-2019-10"
+   ],
+   "overall": "FAIL",
+   "started_utc": "2026-11-26T17:03:09Z",
+   "finished_utc": "2026-11-26T17:09:56Z"
+  },
+  {
+   "dir": "/tmp/render-chunk-B",
+   "cases": [
+    "wph11-01-2020-01",
+    "wph11-01-2020-06",
+    "wph11-01-2020-10"
+   ],
+   "overall": "FAIL",
+   "started_utc": "2026-11-26T17:10:07Z",
+   "finished_utc": "2026-11-26T17:16:55Z"
+  },
+  {
+   "dir": "/tmp/render-chunk-C",
+   "cases": [
+    "wph11-01-2021-01",
+    "wph11-01-2021-06",
+    "wph11-01-2021-10"
+   ],
+   "overall": "FAIL",
+   "started_utc": "2026-11-26T17:17:00Z",
+   "finished_utc": "2026-11-26T17:23:48Z"
+  },
+  {
+   "dir": "/tmp/render-chunk-D",
+   "cases": [
+    "wph11-01-2022-01",
+    "wph11-01-2022-06",
+    "wph11-01-2022-10"
+   ],
+   "overall": "FAIL",
+   "started_utc": "2026-11-26T17:23:53Z",
+   "finished_utc": "2026-11-26T17:30:41Z"
+  },
+  {
+   "dir": "/tmp/render-chunk-E",
+   "cases": [
+    "wph11-01-2023-01",
+    "wph11-01-2023-06",
+    "wph11-01-2023-10"
+   ],
+   "overall": "FAIL",
+   "started_utc": "2026-11-26T17:30:47Z",
+   "finished_utc": "2026-11-26T17:37:35Z"
+  },
+  {
+   "dir": "/tmp/render-chunk-F",
+   "cases": [
+    "wph11-01-2024-01",
+    "wph11-01-2024-06",
+    "wph11-01-2024-10"
+   ],
+   "overall": "FAIL",
+   "started_utc": "2026-11-26T17:37:40Z",
+   "finished_utc": "2026-11-26T17:44:28Z"
+  },
+  {
+   "dir": "/tmp/render-chunk-G",
+   "cases": [
+    "wph11-01-2025-01",
+    "wph11-01-2025-06",
+    "wph11-01-2025-10"
+   ],
+   "overall": "FAIL",
+   "started_utc": "2026-11-26T17:44:33Z",
+   "finished_utc": "2026-11-26T17:51:21Z"
+  },
+  {
+   "dir": "/tmp/render-chunk-H",
+   "cases": [
+    "wph11-01-2026-01",
+    "wph11-01-2026-06",
+    "wph11-01-specimen"
+   ],
+   "overall": "FAIL",
+   "started_utc": "2026-11-26T17:51:27Z",
+   "finished_utc": "2026-11-26T17:58:14Z"
+  },
+  {
+   "dir": "/tmp/render-chunk-I",
+   "cases": [
+    "wph11-01a-2025-10",
+    "wph11-01a-2026-01",
+    "wph11-01a-2026-06"
+   ],
+   "overall": "FAIL",
+   "started_utc": "2026-11-26T17:58:20Z",
+   "finished_utc": "2026-11-26T18:05:07Z"
+  }
+ ],
+ "cases": [
+  {
+   "case_id": "wph11-01-2019-01",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 blocks vs 18 expected; head=['offq_2019-01_01_1', 'offq_2019-01_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "5 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2019-01/WPH11-01/assets/asset_6_q_table_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2019-01/WPH11-0"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2019-01_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2019-01_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2019-01_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2019-01_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2019-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2019-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is D.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2019-01_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=32 vs parts=32"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=20 vs labelled=20 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2019-01_01_16-a-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -2250, 'chipBottom': -2234, 'chipRight': 258, 'textTop': -2255, 'textLeft': 264}}"
+    },
+    {
+     "id": "labels:label:offp_2019-01_01_12-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4839, 'chipBottom': -4823, 'chipRight': 246, 'textTop': -4844, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2019-01_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2019-06",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 blocks vs 18 expected; head=['offq_2019-06_01_1', 'offq_2019-06_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "4 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2019-06/WPH11-01/assets/asset_2_q_table_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2019-06/WPH11-0"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2019-06_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2019-06_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2019-06_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2019-06_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2019-06_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2019-06_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is D.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2019-06_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=30 vs parts=30"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=18 vs labelled=18 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2019-06_01_14-a-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -3387, 'chipBottom': -3371, 'chipRight': 258, 'textTop': -3392, 'textLeft': 264}}"
+    },
+    {
+     "id": "labels:label:offp_2019-06_01_13-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4353, 'chipBottom': -4337, 'chipRight': 246, 'textTop': -4358, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2019-06_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2019-10",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "17 blocks vs 17 expected; head=['offq_2019-10_01_1', 'offq_2019-10_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "17 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "7 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2019-10/WPH11-01/assets/asset_1_table.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2019-10/WPH11-01/asset"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2019-10_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2019-10_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2019-10_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2019-10_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2019-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2019-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is A.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2019-10_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=32 vs parts=32"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=21 vs labelled=21 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2019-10_01_14-a-ii",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -3054, 'chipBottom': -3038, 'chipRight': 261, 'textTop': -3059, 'textLeft': 267}}"
+    },
+    {
+     "id": "labels:label:offp_2019-10_01_12-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4770, 'chipBottom': -4754, 'chipRight': 246, 'textTop': -4775, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2019-10_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2020-01",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_2020-01_01_1', 'offq_2020-01_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "6 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2020-01/WPH11-01/assets/asset_9_q_graph_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2020-01/WPH11-0"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2020-01_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2020-01_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2020-01_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2020-01_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2020-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2020-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is C.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2020-01_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=34 vs parts=34"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=22 vs labelled=22 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2020-01_01_16-a-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -2689, 'chipBottom': -2673, 'chipRight': 258, 'textTop': -2694, 'textLeft': 264}}"
+    },
+    {
+     "id": "labels:label:offp_2020-01_01_12-b",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4973, 'chipBottom': -4957, 'chipRight': 247, 'textTop': -4978, 'textLeft': 253}}"
+    },
+    {
+     "id": "labels:label-null:offp_2020-01_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2020-06",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_2020-06_01_1', 'offq_2020-06_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "8 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2020-06/WPH11-01/assets/asset_2_q_diagram_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2020-06/WPH11"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2020-06_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2020-06_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2020-06_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2020-06_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2020-06_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2020-06_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is C.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2020-06_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=40 vs parts=40"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=29 vs labelled=29 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2020-06_01_15-a-ii",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -3948, 'chipBottom': -3932, 'chipRight': 261, 'textTop': -3953, 'textLeft': 267}}"
+    },
+    {
+     "id": "labels:label:offp_2020-06_01_11-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -6522, 'chipBottom': -6506, 'chipRight': 246, 'textTop': -6527, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2020-06_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2020-10",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_2020-10_01_1', 'offq_2020-10_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "8 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2020-10/WPH11-01/assets/asset_2_q_diagram_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2020-10/WPH11"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2020-10_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2020-10_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2020-10_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2020-10_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2020-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2020-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is C.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2020-10_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=40 vs parts=40"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=29 vs labelled=29 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2020-10_01_15-a-ii",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -3918, 'chipBottom': -3902, 'chipRight': 261, 'textTop': -3923, 'textLeft': 267}}"
+    },
+    {
+     "id": "labels:label:offp_2020-10_01_11-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -6492, 'chipBottom': -6476, 'chipRight': 246, 'textTop': -6497, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2020-10_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2021-01",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 blocks vs 18 expected; head=['offq_2021-01_01_1', 'offq_2021-01_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "5 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2021-01/WPH11-01/assets/asset_3_graph.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2021-01/WPH11-01/asset"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2021-01_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2021-01_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2021-01_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2021-01_01_2"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2021-01_01_2: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2021-01_01_2: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is C.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2021-01_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=modal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=32 vs parts=32"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=21 vs labelled=21 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2021-01_01_14-a-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -3254, 'chipBottom': -3238, 'chipRight': 258, 'textTop': -3259, 'textLeft': 264}}"
+    },
+    {
+     "id": "labels:label:offp_2021-01_01_11-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5051, 'chipBottom': -5035, 'chipRight': 246, 'textTop': -5056, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2021-01_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2021-06",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 blocks vs 18 expected; head=['offq_2021-06_01_1', 'offq_2021-06_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "6 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2021-06/WPH11-01/assets/asset_7_diagram.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2021-06/WPH11-01/ass"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2021-06_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2021-06_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2021-06_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2021-06_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2021-06_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2021-06_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is D.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2021-06_01_2",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=modal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=35 vs parts=35"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=24 vs labelled=24 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2021-06_01_13-a-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4127, 'chipBottom': -4111, 'chipRight': 258, 'textTop': -4132, 'textLeft': 264}}"
+    },
+    {
+     "id": "labels:label:offp_2021-06_01_11-b",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5155, 'chipBottom': -5139, 'chipRight': 247, 'textTop': -5160, 'textLeft': 253}}"
+    },
+    {
+     "id": "labels:label-null:offp_2021-06_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2021-10",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_2021-10_01_1', 'offq_2021-10_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "7 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2021-10/WPH11-01/assets/asset_1_q_graph_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2021-10/WPH11-0"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2021-10_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2021-10_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2021-10_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2021-10_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2021-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2021-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is B.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2021-10_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=36 vs parts=36"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=25 vs labelled=25 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2021-10_01_13-b-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4177, 'chipBottom': -4161, 'chipRight': 259, 'textTop': -4182, 'textLeft': 265}}"
+    },
+    {
+     "id": "labels:label:offp_2021-10_01_11-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5631, 'chipBottom': -5615, 'chipRight': 246, 'textTop': -5636, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2021-10_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2022-01",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 blocks vs 18 expected; head=['offq_2022-01_01_1', 'offq_2022-01_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "10 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2022-01/WPH11-01/assets/asset_1_q_graph_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2022-01/WPH11-"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2022-01_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2022-01_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2022-01_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2022-01_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2022-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2022-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is A.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2022-01_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=34 vs parts=34"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=23 vs labelled=23 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2022-01_01_11-b-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4856, 'chipBottom': -4840, 'chipRight': 259, 'textTop': -4861, 'textLeft': 265}}"
+    },
+    {
+     "id": "labels:label:offp_2022-01_01_11-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5078, 'chipBottom': -5062, 'chipRight': 246, 'textTop': -5083, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2022-01_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2022-06",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_2022-06_01_1', 'offq_2022-06_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "7 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2022-06/WPH11-01/assets/asset_2_q_table_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2022-06/WPH11-0"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2022-06_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2022-06_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2022-06_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2022-06_01_2"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2022-06_01_2: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2022-06_01_2: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is B.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2022-06_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=modal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=35 vs parts=35"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=24 vs labelled=24 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2022-06_01_12-b-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4790, 'chipBottom': -4774, 'chipRight': 259, 'textTop': -4795, 'textLeft': 265}}"
+    },
+    {
+     "id": "labels:label:offp_2022-06_01_11-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5788, 'chipBottom': -5772, 'chipRight': 246, 'textTop': -5793, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2022-06_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2022-10",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_2022-10_01_1', 'offq_2022-10_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "4 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2022-10/WPH11-01/assets/asset_1_graph.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2022-10/WPH11-01/asset"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2022-10_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2022-10_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2022-10_01_4",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2022-10_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2022-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2022-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is B.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2022-10_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=34 vs parts=34"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=24 vs labelled=24 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2022-10_01_12-b-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4477, 'chipBottom': -4461, 'chipRight': 259, 'textTop': -4482, 'textLeft': 265}}"
+    },
+    {
+     "id": "labels:label:offp_2022-10_01_11-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5476, 'chipBottom': -5460, 'chipRight': 246, 'textTop': -5481, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2022-10_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2023-01",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 blocks vs 18 expected; head=['offq_2023-01_01_1', 'offq_2023-01_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "3 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2023-01/WPH11-01/assets/asset_6_diagram.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2023-01/WPH11-01/ass"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2023-01_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2023-01_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2023-01_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2023-01_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2023-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2023-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is C.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2023-01_01_2",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=modal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=34 vs parts=34"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=23 vs labelled=23 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2023-01_01_13-a-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4410, 'chipBottom': -4394, 'chipRight': 258, 'textTop': -4415, 'textLeft': 264}}"
+    },
+    {
+     "id": "labels:label:offp_2023-01_01_12-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5021, 'chipBottom': -5005, 'chipRight': 246, 'textTop': -5026, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2023-01_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2023-06",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 blocks vs 20 expected; head=['offq_2023-06_01_1', 'offq_2023-06_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "7 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2023-06/WPH11-01/assets/asset_3_q_table_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2023-06/WPH11-0"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2023-06_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2023-06_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2023-06_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2023-06_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2023-06_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2023-06_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is D.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2023-06_01_2",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=modal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=34 vs parts=34"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=21 vs labelled=21 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2023-06_01_12-a-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5169, 'chipBottom': -5153, 'chipRight': 258, 'textTop': -5174, 'textLeft': 264}}"
+    },
+    {
+     "id": "labels:label:offp_2023-06_01_12-a-ii",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4902, 'chipBottom': -4886, 'chipRight': 261, 'textTop': -4907, 'textLeft': 267}}"
+    },
+    {
+     "id": "labels:label-null:offp_2023-06_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2023-10",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 blocks vs 18 expected; head=['offq_2023-10_01_1', 'offq_2023-10_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "7 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2023-10/WPH11-01/assets/asset_1_q_table_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2023-10/WPH11-0"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2023-10_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2023-10_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2023-10_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2023-10_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2023-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2023-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is A.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2023-10_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=34 vs parts=34"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=24 vs labelled=24 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2023-10_01_12-b-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4644, 'chipBottom': -4628, 'chipRight': 259, 'textTop': -4649, 'textLeft': 265}}"
+    },
+    {
+     "id": "labels:label:offp_2023-10_01_11-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5432, 'chipBottom': -5416, 'chipRight': 246, 'textTop': -5437, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2023-10_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2024-01",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 blocks vs 18 expected; head=['offq_2024-01_01_1', 'offq_2024-01_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "11 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2024-01/WPH11-01/assets/asset_2_q_table_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2024-01/WPH11-"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2024-01_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2024-01_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2024-01_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2024-01_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2024-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2024-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is D.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2024-01_01_2",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=modal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=33 vs parts=33"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=22 vs labelled=22 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2024-01_01_14-a-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -3714, 'chipBottom': -3698, 'chipRight': 258, 'textTop': -3719, 'textLeft': 264}}"
+    },
+    {
+     "id": "labels:label:offp_2024-01_01_11-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5301, 'chipBottom': -5285, 'chipRight': 246, 'textTop': -5306, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2024-01_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2024-06",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_2024-06_01_1', 'offq_2024-06_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "2 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2024-06/WPH11-01/assets/asset_2_graph.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2024-06/WPH11-01/asset"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2024-06_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2024-06_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2024-06_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2024-06_01_2"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2024-06_01_2: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2024-06_01_2: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is C.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2024-06_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=modal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=33 vs parts=33"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=23 vs labelled=23 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2024-06_01_19-b-ii",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': 441, 'chipBottom': 457, 'chipRight': 262, 'textTop': 436, 'textLeft': 268}}"
+    },
+    {
+     "id": "labels:label:offp_2024-06_01_11-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5452, 'chipBottom': -5436, 'chipRight': 246, 'textTop': -5457, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2024-06_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2024-10",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_2024-10_01_1', 'offq_2024-10_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "8 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2024-10/WPH11-01/assets/asset_2_q_table_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2024-10/WPH11-0"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2024-10_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2024-10_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2024-10_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2024-10_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2024-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2024-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is D.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2024-10_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=33 vs parts=33"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=21 vs labelled=21 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2024-10_01_14-b-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4038, 'chipBottom': -4022, 'chipRight': 259, 'textTop': -4043, 'textLeft': 265}}"
+    },
+    {
+     "id": "labels:label:offp_2024-10_01_13-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4939, 'chipBottom': -4923, 'chipRight': 246, 'textTop': -4944, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2024-10_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2025-01",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 blocks vs 20 expected; head=['offq_2025-01_01_1', 'offq_2025-01_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "9 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2025-01/WPH11-01/assets/asset_1_graph.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2025-01/WPH11-01/asset"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2025-01_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2025-01_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2025-01_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2025-01_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2025-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2025-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is B.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2025-01_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=31 vs parts=31"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=19 vs labelled=19 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2025-01_01_17-b-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -1858, 'chipBottom': -1842, 'chipRight': 259, 'textTop': -1863, 'textLeft': 265}}"
+    },
+    {
+     "id": "labels:label:offp_2025-01_01_13-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4571, 'chipBottom': -4555, 'chipRight': 246, 'textTop': -4576, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2025-01_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2025-06",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 blocks vs 20 expected; head=['offq_2025-06_01_1', 'offq_2025-06_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "10 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2025-06/WPH11-01/assets/asset_1_q_boxes_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2025-06/WPH11-"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2025-06_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2025-06_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2025-06_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2025-06_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2025-06_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2025-06_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is D.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2025-06_01_2",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=modal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=32 vs parts=32"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=19 vs labelled=19 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2025-06_01_19-b-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -615, 'chipBottom': -599, 'chipRight': 259, 'textTop': -620, 'textLeft': 265}}"
+    },
+    {
+     "id": "labels:label:offp_2025-06_01_12-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5079, 'chipBottom': -5063, 'chipRight': 246, 'textTop': -5084, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2025-06_01_2",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2025-10",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 blocks vs 20 expected; head=['offq_2025-10_01_1', 'offq_2025-10_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "8 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2025-10/WPH11-01/assets/asset_2_q_table_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2025-10/WPH11-0"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2025-10_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2025-10_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2025-10_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2025-10_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2025-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2025-10_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is C.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2025-10_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=34 vs parts=34"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=22 vs labelled=22 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2025-10_01_13-b-ii",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4760, 'chipBottom': -4744, 'chipRight': 262, 'textTop': -4765, 'textLeft': 268}}"
+    },
+    {
+     "id": "labels:label:offp_2025-10_01_13-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5273, 'chipBottom': -5257, 'chipRight': 246, 'textTop': -5278, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2025-10_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2026-01",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_2026-01_01_1', 'offq_2026-01_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "7 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2026-01/WPH11-01/assets/asset_3_q_table_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2026-01/WPH11-0"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2026-01_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2026-01_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2026-01_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2026-01_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2026-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2026-01_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is C.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2026-01_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=31 vs parts=31"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=19 vs labelled=19 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2026-01_01_18-a-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -885, 'chipBottom': -869, 'chipRight': 258, 'textTop': -890, 'textLeft': 264}}"
+    },
+    {
+     "id": "labels:label:offp_2026-01_01_13-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4429, 'chipBottom': -4413, 'chipRight': 246, 'textTop': -4434, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2026-01_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2026-06",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 blocks vs 20 expected; head=['offq_2026-06_01_1', 'offq_2026-06_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "10 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2026-06/WPH11-01/assets/asset_2_q_table_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2026-06/WPH11-"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2026-06_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2026-06_01_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2026-06_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2026-06_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2026-06_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2026-06_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is C.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2026-06_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=33 vs parts=33"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=21 vs labelled=21 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2026-06_01_18-a-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -1554, 'chipBottom': -1538, 'chipRight': 258, 'textTop': -1559, 'textLeft': 264}}"
+    },
+    {
+     "id": "labels:label:offp_2026-06_01_13-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4864, 'chipBottom': -4848, 'chipRight': 246, 'textTop': -4869, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2026-06_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-specimen",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_specimen_01_1', 'offq_specimen_01_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "8 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/specimen/WPH11-01/assets/asset_1_q_table_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/specimen/WPH11"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_specimen_01_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_specimen_01_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_specimen_01_4",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_specimen_01_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_specimen_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_specimen_01_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is A.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_specimen_01_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=32 vs parts=32"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=20 vs labelled=20 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_specimen_01_15-b-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -2893, 'chipBottom': -2877, 'chipRight': 259, 'textTop': -2898, 'textLeft': 265}}"
+    },
+    {
+     "id": "labels:label:offp_specimen_01_12-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4844, 'chipBottom': -4828, 'chipRight': 246, 'textTop': -4849, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_specimen_01_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01a-2025-10",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_2025-10_01a_1', 'offq_2025-10_01a_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "7 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2025-10/WPH11-01A/assets/asset_4_q_graph_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2025-10/WPH11-"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2025-10_01a_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2025-10_01a_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2025-10_01a_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2025-10_01a_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2025-10_01a_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2025-10_01a_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is C.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2025-10_01a_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=33 vs parts=33"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=22 vs labelled=22 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2025-10_01a_15-b-ii",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -2822, 'chipBottom': -2806, 'chipRight': 262, 'textTop': -2827, 'textLeft': 268}}"
+    },
+    {
+     "id": "labels:label:offp_2025-10_01a_11-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5429, 'chipBottom': -5413, 'chipRight': 246, 'textTop': -5434, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2025-10_01a_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01a-2026-01",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_2026-01_01a_1', 'offq_2026-01_01a_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "6 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2026-01/WPH11-01A/assets/asset_3_graph.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2026-01/WPH11-01A/ass"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2026-01_01a_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2026-01_01a_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2026-01_01a_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2026-01_01a_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2026-01_01a_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2026-01_01a_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is D.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2026-01_01a_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=35 vs parts=35"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=24 vs labelled=24 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2026-01_01a_12-b-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4690, 'chipBottom': -4674, 'chipRight': 259, 'textTop': -4695, 'textLeft': 265}}"
+    },
+    {
+     "id": "labels:label:offp_2026-01_01a_11-a",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -5478, 'chipBottom': -5462, 'chipRight': 246, 'textTop': -5483, 'textLeft': 252}}"
+    },
+    {
+     "id": "labels:label-null:offp_2026-01_01a_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01a-2026-06",
+   "disposition": "FAIL",
+   "checks": [
+    {
+     "id": "completeness:question-blocks",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 blocks vs 19 expected; head=['offq_2026-06_01a_1', 'offq_2026-06_01a_2']"
+    },
+    {
+     "id": "completeness:marks-meta",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 questions \u00b7 80 marks \u00b7 \u2248 1 hour"
+    },
+    {
+     "id": "completeness:images-loaded",
+     "area": "completeness",
+     "outcome": "FAIL",
+     "requirement": "required",
+     "detail": "3 content imgs, broken=['https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2026-06/WPH11-01A/assets/asset_4_q_graph_stem.png', 'https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/ial-physics-19/2026-06/WPH11-"
+    },
+    {
+     "id": "completeness:mcq-options-served",
+     "area": "completeness",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "radiogroups=10 options=40 (expected mcq_parts=10)"
+    },
+    {
+     "id": "semantic:fact:offp_2026-06_01a_1",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2026-06_01a_2",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "semantic:fact:offp_2026-06_01a_3",
+     "area": "semantic",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "snippet visible in rendered text"
+    },
+    {
+     "id": "visual:no-katex-errors",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 .katex-error nodes"
+    },
+    {
+     "id": "visual:no-raw-tex",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 raw-TeX markers in page text"
+    },
+    {
+     "id": "visual:no-md-artifacts",
+     "area": "visual",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 markdown artifacts"
+    },
+    {
+     "id": "interaction:qblock-resolves",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offq_2026-06_01a_1"
+    },
+    {
+     "id": "interaction:submit-correct",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2026-06_01a_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': True, 'destructive': False}, 'feedback': ['Correct \u2014 well done.']}"
+    },
+    {
+     "id": "interaction:submit-distractor",
+     "area": "interaction",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "offp_2026-06_01a_1: {'rowCorrect': {'success': True, 'destructive': False}, 'rowChosen': {'success': False, 'destructive': True}, 'feedback': ['Not quite. The correct answer is B.']}"
+    },
+    {
+     "id": "solution:solution-fact:offp_2026-06_01a_1",
+     "area": "solution",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact visible on surface=reveal"
+    },
+    {
+     "id": "labels:labels-rows-served",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "rows=33 vs parts=33"
+    },
+    {
+     "id": "labels:labels-chip-census",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "chips=21 vs labelled=21 badGrammar=0"
+    },
+    {
+     "id": "labels:label:offp_2026-06_01a_13-a-i",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4504, 'chipBottom': -4488, 'chipRight': 258, 'textTop': -4509, 'textLeft': 264}}"
+    },
+    {
+     "id": "labels:label:offp_2026-06_01a_13-a-ii",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'vis': True, 'sameLine': True, 'flex': 'flex', 'align': 'baseline', 'rect': {'chipTop': -4202, 'chipBottom': -4186, 'chipRight': 261, 'textTop': -4207, 'textLeft': 267}}"
+    },
+    {
+     "id": "labels:label-null:offp_2026-06_01a_1",
+     "area": "labels",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "{'ok': True, 'chip': None, 'hasText': True}"
+    }
+   ]
+  }
+ ],
+ "overall": "FAIL",
+ "analysis": {
+  "per_case": [
+   {
+    "case_id": "wph11-01-2019-01",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2019-06",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2019-10",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2020-01",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2020-06",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2020-10",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2021-01",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2021-06",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2021-10",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2022-01",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2022-06",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2022-10",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2023-01",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2023-06",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2023-10",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2024-01",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2024-06",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2024-10",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2025-01",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2025-06",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2025-10",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2026-01",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-2026-06",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01-specimen",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01a-2025-10",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01a-2026-01",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   },
+   {
+    "case_id": "wph11-01a-2026-06",
+    "disposition": "FAIL",
+    "checks_pass": 18,
+    "checks_total": 19,
+    "failing": [
+     "completeness:images-loaded"
+    ]
+   }
+  ],
+  "failing_check_union": {
+   "completeness:images-loaded": 27
+  },
+  "finding_of_record": "the ONE failing required class is completeness:images-loaded \u2014 the export of record's crop URLs resolve to raw.githubusercontent.com/SyllabAI/syllabai-resources@main, and the authored corpus (Wave G..AJ) has never been pushed upstream (the lane lands on local main + bundles of record; upstream is the operator's content PR). HTTP 404 proven by direct fetch of asset_6_q_table_stem.png. Every other required check PASSES 27/27 \u2014 blocks, marks meta, MCQ options served, semantic facts, KaTeX/raw-TeX/markdown, MCQ interaction, solution reveal, and the full F120 label law (rows, chip census, per-label, null-law)."
+ },
+ "staged_utc": "2026-11-26T18:07:35Z",
+ "scope": "WPH11-scope of record: all 27 ial-physics-19 cases driven live through the production hub in 9 chunk invocations (session-execution-cap law); the igcse 175 re-proof stands on the pre-gate receipts of record (2026-11-01 run2, 175/175 PASS) \u2014 the post-gate igcse re-proof is session-cap constrained (~137s/case measured) and is queued as open work"
+}

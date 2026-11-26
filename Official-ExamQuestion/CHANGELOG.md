@@ -1,5 +1,24 @@
 # CHANGELOG — official_examq_extract.py (ADR-037 converter)
 
+## the WPH11 rendered-leg wave (converter v0.38.0 unchanged) — 2026-11-26 · the IAL Physics lane Wave AK (T-OEQ-IAL-PHYSICS-1, RUN-039, F-IAL-8)
+
+- **The G9 rendered leg EXECUTED LIVE against the real production hub
+  (syllabai-v2 `apps/hub` @ `aa85a750`)**: the staged RUN-038 export placed
+  into the hub content plane (the SME bank untouched, the
+  OFFICIAL-PLANE-ONLY law rides), all six prebuild verifiers exit-0 (the
+  qbox box law green after 14 documented physical-box exemptions), the
+  production app served locally, and all 27 WPH11 cases driven through a
+  real browser: **18/19 required checks PASS per case** — the failing union
+  is exactly `completeness:images-loaded` (the crop URLs 404 at
+  raw.githubusercontent: the authored corpus has never been pushed
+  upstream). Leg FAIL; static-corpus PASS 202/202; static-bundles PASS
+  27/27 WPH11 scope; F105 aggregate **FAIL** (blocked-by rendered) — new
+  information, not a regression. Session posture: the hub's own self-issued
+  e2e test session; build posture: compile-mode build disclosed; the
+  hub-plane widening finding minted separately (161/202, the igcse drift
+  class).
+
+
 ## the WPH11 serving-surface wave (converter v0.38.0 unchanged) — 2026-11-26 · the IAL Physics lane Wave AJ (T-OEQ-IAL-PHYSICS-1, RUN-038, F-IAL-7)
 
 - **The G9 rendered-leg run executed as far as it honestly goes: the WPH11
