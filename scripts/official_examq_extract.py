@@ -58,7 +58,7 @@ SCHEMA = "syllabai.official-paper-questions/0.3"
 # official_mark_scheme.text_md (evidence of record, never deleted);
 # solution_status is the explicit authorship/serving state. Additive and
 # backward-compatible; the laws live in Official-ExamQuestion/SOLUTION-CONTRACT.md.
-CONVERTER_VERSION = "0.37.0"  # see Official-ExamQuestion/CHANGELOG.md + LEDGER.md
+CONVERTER_VERSION = "0.38.0"  # see Official-ExamQuestion/CHANGELOG.md + LEDGER.md
 # v0.21.0 (F85, the QP-side wave): two 4PH1-gated QP parser fixes — (1) the
 # repeat-first-label print-defect completion in parse_mcq_block, (2) the
 # marks-law structural disqualification in finalize_part. Chemistry/4MB1
@@ -277,11 +277,15 @@ SPECS = {
     seeds_paper="01",
     allowed_gaps=set(),
     course_id="ial-physics-19",
-    # IAL SME spec-point registry not joined in this wave (the SME ial-physics-19
-    # corpus carries no spec_point_resolution.json in this checkout) — the 4MB1
-    # no-registry posture: G6 vacuous with a documented gap, all parts honest
-    # pending-llm, never invented codes.
-    spec_resolution=False,
+    # IAL SME spec-point registry joined (Wave AH, F-IAL-5 posture correction):
+    # the registry of record is the repo's own tracked tree
+    # (SME-ExamQuestion/ial-physics-19/spec_point_resolution.json, blob
+    # 56b3c64e) with the F15 staged fallback upload/spc-resolution.json —
+    # G6 NON-vacuous: the 151-code closed vocabulary guards every emitted
+    # code, out-of-registry fail-closed to registry-gap-review. The lane
+    # emits ZERO codes until the spec-labels wave (no seeds, no staged
+    # wph11 spec-labels) — all parts honest pending-llm, never invented codes.
+    spec_resolution=True,
     nc_fake_code="4PH1-9.99",        # N-family fake-code parity with the physics lane
     default_paper="01",
     crop_review_legacy=False,

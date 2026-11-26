@@ -16,6 +16,59 @@
 > (sha256-verified against the archive manifests, G0) and the session record;
 > the rebuild is disclosed per run in the receipts of record.
 
+## Verdict (Wave AH, RUN-036 — 2026-11-26)
+
+**Wave AH executes the G6 spec-point registry join: the no-registry posture
+reversed, the 151-code closed vocabulary live — G6 non-vacuous for the
+first time in the lane.** The tranche stands 27/27 GREEN, G6 27/27 PASS
+'(151 codes)' with zero violations, NC 9/9 per slice, authored 909/909
+unchanged; the lane emits ZERO codes (spec_tagging honest of record
+tagged:0 / pending_llm:909 — nothing invented; the spec-labels wave remains
+open work); official MS evidence untouched per part.
+
+- **The window opened REWOUND — the 22nd strike of the rewind class, the
+  fifth window in a row**: HEAD parked on `t-oeq-ial-physics-1/wave-f` at
+  `8bcfb955`, `main` at `de832c5f`, tip `13d0c807` absent from the odb. The
+  standing bundle protocol (`scripts/rewind20_run035_recovery.py`, the
+  RUN-035 parameters of record) restored main = `13d0c807` (bundle
+  `lane-chain-run035-live-13d0c807.bundle` sha256 `c653c484…` exact match,
+  `git bundle verify` OK, the 27 wave branch refs rebuilt each
+  object-verified against its subject, worktree clean modulo the known
+  untracked receipt-bundles file, ledger snapshot `8291fdeb…` MATCH and
+  byte-identical to the main-tip SOLUTION-ENRICH.json blob, 951,826 bytes);
+  `verify_lane_green` 27/27 GREEN before the leg executed.
+- **F-IAL-5 (posture defect of record, corrected)**: since Wave D the wph11
+  SPECS entry carried `spec_resolution=False` — the 2026-11-14 environment
+  recycle had removed the staged registry, so G6 ran vacuous ('(0 codes)')
+  with a documented gap across the whole Wave-D..AG chain. The registry of
+  record was located in the repo's own tracked tree
+  (`SME-ExamQuestion/ial-physics-19/spec_point_resolution.json`, blob
+  `56b3c64e`, in the ODB since the Wave-F-era checkout, excluded from the
+  worktree by the sparse patterns) and materialized single-file from the
+  tracked blob, byte-identical (sha256 `5f920035…`, 132,400 bytes) to the
+  F15 staged fallback `upload/spc-resolution.json`; 151 unique resolved
+  codes of 265 ids / 209 resolved / 56 unresolved-by-design, schema
+  `syllabai.sme-spec-point-resolution/1.0`, upstream
+  SyllabAI/syllabai-resources, unchanged since INCIDENT-RESTORE-1
+  2026-10-19; validation disclosure carried as-is (AI_VALIDATED
+  operator-delegated chain; HUMAN_VALIDATED reserved for human review).
+- **The posture flip** (`spec_resolution=True`, converter v0.38.0) + the
+  **full 27-slice tranche re-run** under the Wave-AG explicit-mount driver
+  of record (batched foreground execution over the same `main()`): the
+  worktree delta census (57 status lines: 54 lane outputs + the converter
+  script + the repair table + the known untracked file) machine-classified
+  leaf-by-leaf — every delta a disclosed class (generated_utc family;
+  generator stamp v0.37.0→v0.38.0 incl. 2026-06's MCQ edits[] tool string;
+  G6 summary '(0 codes)'→'(151 codes)'; text_repairs table_sha256 moving
+  with the rules table's wave_meta run timestamps — rules content
+  byte-identical at 765 rules); zero content drift; review queues unchanged
+  per slice.
+- Directives of record: **"Proceed g6"** (trace `6b81869c…`, the registry
+  recovery window) authorized the join; **"Proceed"** (trace
+  `10756249dfda4e1ce91233654bcf36b9`, 2026-11-26T02:36:46Z, Discord DM,
+  external_msg_id `1575339504225488927`) continued it 1:1 onto the same
+  registered item.
+
 ## Verdict (Wave Z, RUN-026 — 2026-11-21)
 
 **Wave Z lands the 2025-06 slice live: 678/909 parts authored_verified across
@@ -789,8 +842,13 @@ interpreted.
 
 ## Open work (pick up from here)
 
-1. **Spec-point registry join** (G6): the SME ial-physics-19 corpus exists
-   upstream; the spec-labels wave follows the IGCSE pattern.
+1. **Spec-point registry join** (G6): **DONE for the join (Wave AH,
+   RUN-036)** — the 151-code closed vocabulary is live and G6 is
+   non-vacuous ('(151 codes)', 27/27 PASS). **The spec-labels wave remains**
+   the open remainder: per-part tagging of the 909 parts following the
+   IGCSE pattern (codes drawn only from the 151-code registry vocabulary;
+   parts whose SME ids are unresolved stay uncoded by design — no-guess
+   discipline, never invented).
 2. **The authored wave** (S-L5): **909/909 parts authored_verified —
    the lane census COMPLETE** (Waves G-M third landing, RUN-007..RUN-013
    reland-r2: 2019-06 30, 2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40,

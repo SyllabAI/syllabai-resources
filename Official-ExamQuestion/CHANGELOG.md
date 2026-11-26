@@ -1,5 +1,47 @@
 # CHANGELOG — official_examq_extract.py (ADR-037 converter)
 
+## converter v0.38.0 — 2026-11-26 · the IAL Physics lane Wave AH (T-OEQ-IAL-PHYSICS-1, RUN-036, F-IAL-5)
+
+- **The G6 spec-point registry join: the no-registry posture reversed, the
+  151-code closed vocabulary live.** F-IAL-5 (posture defect of record,
+  corrected): since Wave D the wph11 SPECS entry carried
+  `spec_resolution=False` — the 2026-11-14 environment recycle had removed
+  the staged registry, so G6 ran vacuous ('(0 codes)') with a documented gap
+  across the whole Wave-D..AG chain. The registry of record was located in
+  the repo's own tracked tree
+  (`SME-ExamQuestion/ial-physics-19/spec_point_resolution.json`, blob
+  `56b3c64e`, present in the ODB since the Wave-F-era checkout but excluded
+  from the worktree by the sparse-checkout patterns
+  `.github`/`Official-ExamQuestion`/`scripts`) and materialized single-file
+  from the tracked blob, byte-identical to the F15 staged fallback
+  `upload/spc-resolution.json` (sha256 `5f920035…`, 132,400 bytes; 151
+  unique resolved codes of 265 ids / 209 resolved / 56 unresolved-by-design,
+  schema `syllabai.sme-spec-point-resolution/1.0`, upstream
+  SyllabAI/syllabai-resources, unchanged since INCIDENT-RESTORE-1
+  2026-10-19; validation disclosure carried as-is — AI_VALIDATED
+  operator-delegated chain, HUMAN_VALIDATED reserved). The posture flip
+  (`spec_resolution=True`): **G6 NON-vacuous for the first time in the lane**
+  — the 151-code closed vocabulary guards every emitted code,
+  out-of-registry fail-closed to registry-gap-review exactly like the
+  chemistry/4PH1 lanes; the lane emits ZERO codes (no seeds, no staged wph11
+  spec-labels), spec_tagging honest of record tagged:0 / pending_llm:909 —
+  nothing invented; the spec-labels wave (per-part tagging of the 909 parts)
+  remains open work.
+- **The full 27-slice tranche re-ran under the Wave-AG explicit-mount driver
+  of record** (batched foreground execution over the same `main()`):
+  27/27 GREEN, G6 27/27 PASS '(151 codes)' with zero violations, NC 9/9 per
+  slice, review queues unchanged per slice, authored 909/909 unchanged; the
+  worktree delta census (57 status lines: 54 lane outputs + the converter
+  script + the repair table + the known untracked receipt-bundles file)
+  machine-classified leaf-by-leaf — every delta a disclosed class
+  (the `generated_utc` family; the generator stamp v0.37.0→v0.38.0 incl.
+  2026-06's MCQ edits[] tool string per the Wave-F disclosure class; the G6
+  summary '(0 codes)'→'(151 codes)'; the `text_repairs.*.table_sha256`
+  moving with the rules table's `wave_meta` run timestamps — rules content
+  byte-identical at 765 rules, non-wave_meta identical) plus this CHANGELOG,
+  LEDGER F-IAL-5, LANE-STATUS and the posture flip itself. Zero content
+  drift.
+
 ## converter v0.37.0 — 2026-11-15 · the IAL Physics lane Wave F (T-OEQ-IAL-PHYSICS-1, RUN-006, F-IAL-3)
 
 - **The last RED resolved: the tranche stands at 27/27 GREEN.** The 2019-10

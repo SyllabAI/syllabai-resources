@@ -1312,3 +1312,53 @@ learner surface (no export consumed the Wave-D lane corpus).
   `t-oeq-ial-physics-1/wave-e` for operator review; PR materials in the wave
   dossier (`download/ial-physics-lane/wave-e/`).
 
+## 2026-11-26 — F-IAL-5 (Wave AH, RUN-036): the G6 spec-point registry join — the vacuous-posture defect corrected, the 151-code closed vocabulary live
+
+**F-IAL-5 (posture defect of record, corrected in Wave AH)**: since Wave D
+the wph11 SPECS entry carried `spec_resolution=False` — the 2026-11-14
+environment recycle had removed the staged registry, so G6 ran VACUOUS
+('(0 codes)') with a documented gap across the whole Wave-D..AG chain. The
+defect class is the staged-copy dependency itself (the F15 fallback was the
+only registry path and the recycle wiped it), so the correction is
+structural:
+
+- **The registry of record is the repo's own tracked tree**
+  (`SME-ExamQuestion/ial-physics-19/spec_point_resolution.json`, blob
+  `56b3c64e`, in the ODB since the Wave-F-era checkout, excluded from the
+  worktree by the sparse-checkout patterns
+  `.github`/`Official-ExamQuestion`/`scripts`) — materialized single-file
+  from the tracked blob, byte-identical (sha256 `5f920035…`, 132,400 bytes)
+  to the re-staged F15 fallback `upload/spc-resolution.json`; 151 unique
+  resolved codes of 265 ids / 209 resolved / 56 unresolved-by-design (the
+  registry's own no-guess allowlist note: parts whose ids are all unresolved
+  stay uncoded by design), schema `syllabai.sme-spec-point-resolution/1.0`,
+  upstream SyllabAI/syllabai-resources, unchanged since INCIDENT-RESTORE-1
+  2026-10-19; validation disclosure carried as-is (AI_VALIDATED
+  operator-delegated chain; HUMAN_VALIDATED reserved for human review).
+- **The posture flip** (`spec_resolution=True`, converter v0.38.0): G6
+  NON-vacuous — the 151-code closed vocabulary guards every emitted code,
+  out-of-registry fail-closed to registry-gap-review exactly like the
+  chemistry/4PH1 lanes; the N3 fake-spec-code control now exercises the live
+  membership check (4PH1-9.99 refused, registry empty set → live set).
+- **The lane emits ZERO codes** — no seeds, no staged wph11 spec-labels;
+  spec_tagging honest of record tagged:0 / pending_llm:909 — nothing
+  invented; the spec-labels wave (per-part tagging of the 909 parts,
+  following the IGCSE pattern) remains open work.
+- **Full 27-slice tranche re-run** under the Wave-AG explicit-mount driver
+  of record (batched foreground): 27/27 GREEN, G6 27/27 PASS '(151 codes)',
+  zero violations, NC 9/9 per slice, review queues unchanged, authored
+  909/909 unchanged; the worktree delta census machine-classified
+  leaf-by-leaf — every delta a disclosed class (generated_utc family;
+  generator stamp v0.37.0→v0.38.0; G6 summary '(0 codes)'→'(151 codes)';
+  text_repairs table_sha256 moving with the rules table's wave_meta run
+  timestamps — rules content byte-identical at 765 rules). Zero content
+  drift.
+- Artifacts: converter CHANGELOG v0.38.0, LANE-STATUS Wave AH verdict +
+  open work item 1 (registry join DONE, spec-labels wave remains),
+  `download/ial-physics-lane/wave-ah-g6-join/` (slice matrix 27 rows +
+  RUN-036 receipt), chain bundle of record
+  `lane-chain-waveah-live-<tip>.bundle`.
+- Author does not self-merge: the lane sits on task branch
+  `t-oeq-ial-physics-1/wave-ah` for operator review; PR materials in the
+  wave dossier (`download/ial-physics-lane/wave-ah-g6-join/`).
+
