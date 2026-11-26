@@ -16,6 +16,64 @@
 > (sha256-verified against the archive manifests, G0) and the session record;
 > the rebuild is disclosed per run in the receipts of record.
 
+## Verdict (Wave AI, RUN-037 — 2026-11-26)
+
+**Wave AI executes the spec-labels wave: the lane's first per-part spec
+codes — 75 of the 909 parts tagged with 96 codes drawn from the 151-code
+registry vocabulary, nothing invented.** The tranche stands 27/27 GREEN,
+G6 27/27 PASS with zero violations, NC 9/9 per slice, authored 909/909
+unchanged; spec_tagging of record lane-total **tagged 75 / pending_llm
+834 / no_spec_point 0**; official MS evidence untouched per part.
+
+- **The window opened REWOUND — the 23rd strike of the rewind class, the
+  sixth window in a row**: HEAD parked on `t-oeq-ial-physics-1/wave-f` at
+  `8bcfb955`, `main` at `de832c5f`, tip `b932bb88` absent from the odb, the
+  registry materialization gone. The standing bundle protocol
+  (`scripts/rewind23_waveah_recovery.py`, the Wave-AH parameters of
+  record) restored main = `b932bb88` (bundle
+  `lane-chain-waveah-live-b932bb88.bundle` sha256 `a6a0f93f…` exact
+  match, `git bundle verify` OK, 28 wave branch refs rebuilt each
+  object-verified against its subject, worktree clean modulo the known
+  untracked receipt-bundles file, ledger snapshot `8291fdeb…` MATCH and
+  byte-identical to the main-tip SOLUTION-ENRICH.json blob, 951,826
+  bytes) and re-materialized the SME registry of record single-file from
+  the tracked blob (`56b3c64e`, sha256 `5f920035…` MATCH);
+  `verify_lane_green` 27/27 GREEN before the leg executed.
+- **The join law of record** (the IGCSE spec-labels pattern): codes come
+  EXCLUSIVELY from the SME harvest's own part-level spec_point_ids,
+  joined by source-paper provenance ((series(date), paper WPH11/01,
+  question_number, question_part) exact vs the official part_number) with
+  mark equality and a content-agreement check (the official part text,
+  answer furniture stripped, contained in the SME md OR token Jaccard
+  ≥ 0.3 — the eyes-on adjudication showed the low-overlap class is
+  stem-context asymmetry), resolved via the SME registry of record;
+  delivered as `syllabai.spec-labels/0.1` wave files
+  (`wph11-2021-06.json` 24 parts, `wph11-2021-10.json` 26, `wph11-2022-01.json`
+  25) under `Official-ExamQuestion/spec-labels/` — the converter consumes
+  them UNCHANGED (v0.38.0) and G6 re-validates every code.
+- **F-IAL-6 (upstream join defect of record, defended lane-side — the
+  unit law)**: the upstream S1_name_match resolved SME 'Density'
+  (`spcpt_Z7rxw4cRym4D2YFy`) to IAL_PHYSICS:105 'magnetic flux density'
+  (unit 4, score 0.6675) — a name-fragment false friend. The registry of
+  record is upstream-validated and NOT edited; the unit law drops every
+  code whose registry unit attribution is known and ≠ 1 (69 codes are
+  unit-attributed upstream; only 105 was hit) — 3 emissions dropped, 1
+  part (2021-06 Q2) returns to pending-llm, 2 parts keep their unit-1
+  code 24.
+- **The fail-closed tail is honest**: 12 SME parts whose official part is
+  sub-split beyond the SME letter stay pending-llm (their would-be codes
+  listed in the join report, NOT applied); 1 mixed-id part carries its
+  resolved code only; 24 of 27 slices have no WPH11/01 SME citations (the
+  harvest cites WPH12..WPH16 for the other units; undated citations
+  cannot join). The 88 WPH11/01-citing SME parts are exactly accounted:
+  88 = 76 exact + 12 sub-split; 76 = 75 tagged + 1 unit-dropped.
+- **The tranche of record**: 27/27 GREEN (batched foreground over the
+  Wave-AG explicit-mount driver); the worktree delta census
+  machine-classified leaf-by-leaf — zero undisclosed deltas,
+  questions.md content unchanged on all 27 slices, rules content
+  byte-identical at 765 rules (wave_meta timestamps only). Join report +
+  slice matrix of record: `download/ial-physics-lane/wave-ai-spec-labels/`.
+
 ## Verdict (Wave AH, RUN-036 — 2026-11-26)
 
 **Wave AH executes the G6 spec-point registry join: the no-registry posture
@@ -842,13 +900,16 @@ interpreted.
 
 ## Open work (pick up from here)
 
-1. **Spec-point registry join** (G6): **DONE for the join (Wave AH,
-   RUN-036)** — the 151-code closed vocabulary is live and G6 is
-   non-vacuous ('(151 codes)', 27/27 PASS). **The spec-labels wave remains**
-   the open remainder: per-part tagging of the 909 parts following the
-   IGCSE pattern (codes drawn only from the 151-code registry vocabulary;
-   parts whose SME ids are unresolved stay uncoded by design — no-guess
-   discipline, never invented).
+1. **Spec-point registry join** (G6): **DONE (Waves AH + AI, RUN-036/
+   RUN-037)** — the 151-code closed vocabulary is live and G6 is
+   non-vacuous; the spec-labels wave LANDED: 75/909 parts tagged with 96
+   registry codes (SME provenance join; the unit law defending against
+   the upstream Density→105 false friend), the honest tail disclosed
+   (12 sub-split officials + 24 citation-less slices stay pending-llm —
+   no-guess discipline, never invented). Possible follow-on (a NEW item,
+   not a remainder): an upstream registry correction ticket for the
+   Density→105 mis-resolution (operator-delegated chain; the lane does
+   not edit the upstream-validated registry).
 2. **The authored wave** (S-L5): **909/909 parts authored_verified —
    the lane census COMPLETE** (Waves G-M third landing, RUN-007..RUN-013
    reland-r2: 2019-06 30, 2019-01 32, 2019-10 32, 2020-01 34, 2020-06 40,

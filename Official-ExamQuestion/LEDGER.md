@@ -1362,3 +1362,67 @@ structural:
   `t-oeq-ial-physics-1/wave-ah` for operator review; PR materials in the
   wave dossier (`download/ial-physics-lane/wave-ah-g6-join/`).
 
+
+## 2026-11-26 — F-IAL-6 (Wave AI, RUN-037): the spec-labels wave — the lane's first per-part spec codes, 75/909 tagged with 96 codes, nothing invented; the upstream Density→105 name-fragment false friend defended lane-side by the unit law
+
+**F-IAL-6 (upstream join defect of record, defended lane-side)**: the
+upstream resolver's `S1_name_match` mapped the SME spec point **'Density'**
+(`spcpt_Z7rxw4cRym4D2YFy`) to `IAL_PHYSICS:105` 'understand and use the
+terms magnetic flux density B, flux φ and flux linkage Nφ' (unit 4, score
+0.6675) — the token 'density' matching the flux-density statement's tail.
+Had the wave trusted the resolution blindly, unit-4 content would have been
+served as the tag of unit-1 WPH11 parts (2022-01 15(a) brass-cylinder
+floating, 2021-06 18(b), 2021-06 Q2). The registry of record is
+upstream-validated (AI_VALIDATED carried as-is) and is NOT edited here; the
+correction is structural and lane-side:
+
+- **The unit law (wave gate d)**: a code whose registry unit attribution is
+  KNOWN and ≠ 1 is structurally impossible on a WPH11 (unit-1 Mechanics &
+  Materials) paper — dropped per-code with disclosure. 69 of the 151
+  registry codes carry a known unit upstream; only 105 was hit by this
+  wave (3 emissions dropped). Codes with no upstream unit attribution are
+  allowed (absence of attribution is not evidence against; wording
+  spot-checks govern: 5 vector resolution, 9 terminal velocity, 14 momentum,
+  25 Stokes' law, 29 limit of proportionality — all unit-1 statements).
+- **The join law of record** (the spec-labels wave, IGCSE pattern): codes
+  come EXCLUSIVELY from the SME harvest's own part-level spec_point_ids,
+  joined by source-paper provenance ((series(date), paper WPH11/01,
+  question_number, question_part) exact vs the official part_number) with
+  mark equality and a content-agreement check (official part text, answer
+  furniture stripped, contained in the SME md OR token Jaccard ≥ 0.3 — the
+  eyes-on adjudication showed the low-overlap class is stem-context
+  asymmetry: the official extracted problem_md is a substring of the SME
+  md, which carries the full stem), resolved via the SME registry of record
+  (blob `56b3c64e`, sha256 `5f920035…`, the same 151-code closed vocabulary
+  G6 guards). Delivery: `syllabai.spec-labels/0.1` wave files
+  (`wph11-2021-06.json`, `wph11-2021-10.json`, `wph11-2022-01.json`) under
+  `Official-ExamQuestion/spec-labels/`, consumed by the converter's
+  spec-tag block unchanged (v0.38.0); G6 re-validates membership.
+- **The fail-closed tail is honest (nothing invented)**: tagged 75 / 909
+  parts, 96 codes, lane-total pending_llm 834, no_spec_point 0. The tail:
+  12 SME parts whose official part is sub-split beyond the SME letter
+  (SME 'a' vs official 'N(a)(i)') stay pending-llm — per-part attribution
+  cannot be pinned; the codes they would have carried are listed in the
+  join report, NOT applied. 1 part carries a mixed id set (resolved code
+  9 emitted; the unresolved id uncoded per the registry's no-guess
+  allowlist). 24 of 27 slices have no WPH11/01 SME citations at all (the
+  harvest cites WPH12..WPH16 for the other-unit topics; undated citations
+  cannot join — fail-closed). The SME harvest's 88 WPH11/01-citing parts
+  are exactly accounted: 76 exact-match candidates → 75 tagged (1 lost to
+  the unit law) + 12 sub-split... i.e. 76 = 75 tagged + 1 unit-dropped;
+  88 = 76 exact + 12 sub-split.
+- **The tranche of record**: full 27-slice re-run under the Wave-AG
+  explicit-mount driver (batched foreground) — 27/27 GREEN, G6 27/27 PASS
+  zero violations, NC 9/9 per slice, review queues unchanged, authored
+  909/909; the worktree delta census machine-classified leaf-by-leaf with
+  zero undisclosed deltas and questions.md content unchanged on all 27
+  slices; rules content byte-identical at 765 rules (wave_meta timestamps
+  only). Join report + slice matrix of record:
+  `download/ial-physics-lane/wave-ai-spec-labels/` (join-report.json carries
+  per-part evidence: SME part id, source-paper citation, ids, codes,
+  content check); the builder of record `wave_ai_spec_labels_build.py`
+  (workspace scripts, not tracked) re-runs the join deterministically from
+  the tracked tree.
+- Author does not self-merge: the lane sits on task branch
+  `t-oeq-ial-physics-1/wave-ai` for operator review; PR materials in the
+  wave dossier (`download/ial-physics-lane/wave-ai-spec-labels/`).

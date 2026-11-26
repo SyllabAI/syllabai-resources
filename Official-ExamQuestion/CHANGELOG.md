@@ -1,5 +1,56 @@
 # CHANGELOG — official_examq_extract.py (ADR-037 converter)
 
+## spec-labels wave 1 (converter v0.38.0 unchanged) — 2026-11-26 · the IAL Physics lane Wave AI (T-OEQ-IAL-PHYSICS-1, RUN-037, F-IAL-6)
+
+- **The spec-labels wave executed: the lane's first per-part spec codes —
+  75 of the 909 parts tagged, 96 codes emitted, nothing invented.** The
+  wave files of record (`Official-ExamQuestion/spec-labels/wph11-2021-06.json`,
+  `wph11-2021-10.json`, `wph11-2022-01.json`, schema
+  `syllabai.spec-labels/0.1`, wave 1) carry the IGCSE-pattern parts map;
+  the converter's spec-tag block consumes them unchanged (v0.38.0; G6
+  re-validates every code against the same 151-code closed vocabulary).
+  Codes come exclusively from the SME harvest's own part-level
+  spec_point_ids joined by source-paper provenance ((series(date), paper
+  WPH11/01, question_number, question_part) exact vs the official
+  part_number + mark equality + a content-agreement check — the official
+  part text (furniture stripped) contained in the SME md or token
+  Jaccard ≥ 0.3; the eyes-on adjudication showed the low-overlap class is
+  stem-context asymmetry), resolved via the SME registry of record (blob
+  `56b3c64e`, sha256 `5f920035…`); the upstream AI_VALIDATED disclosure is
+  carried as-is, not re-endorsed.
+- **F-IAL-6 (upstream join defect of record, defended lane-side — the
+  unit law)**: the upstream S1_name_match resolved SME 'Density'
+  (`spcpt_Z7rxw4cRym4D2YFy`) to IAL_PHYSICS:105 'magnetic flux density'
+  (unit 4, score 0.6675) — a name-fragment false friend that would have
+  put unit-4 content on a unit-1 paper. The registry of record is
+  upstream-validated and is NOT edited; the lane-side unit law drops
+  every code whose registry unit attribution is known and ≠ 1 (69 codes
+  are unit-attributed upstream; only 105 was hit by the wave) — 3
+  emissions dropped (2022-01 15(a) and 2021-06 18(b) keep their unit-1
+  code 24 upthrust; 2021-06 Q2 loses its only code and returns to
+  pending-llm). Codes with no upstream unit attribution are allowed
+  (absence of attribution is not evidence against; wording spot-checks
+  govern).
+- **The fail-closed tail is honest**: 12 SME parts whose official part is
+  sub-split beyond the SME letter (SME 'a' vs official 'N(a)(i)') stay
+  pending-llm — per-part attribution cannot be pinned (the codes they
+  would have carried are listed in the join report, NOT applied); 1 part
+  carries a mixed id set (its resolved code 9 emitted, the unresolved id
+  uncoded per the registry's no-guess allowlist); the other 24 slices
+  have no WPH11/01 SME citations at all (the SME harvest cites WPH12..
+  WPH16 for its other-unit topics; undated citations cannot join).
+  spec_tagging of record lane-total: tagged 75 / pending_llm 834 /
+  no_spec_point 0.
+- **Full 27-slice tranche re-run** (the Wave-AG explicit-mount driver,
+  batched foreground): 27/27 GREEN, G6 27/27 PASS with zero violations,
+  NC 9/9 per slice, review queues unchanged per slice, authored 909/909
+  unchanged; worktree delta census machine-classified leaf-by-leaf —
+  every delta a disclosed class (the generated_utc family, the
+  spec_point_codes/tagging + spec_tagging + G6-summary leaves on the
+  three tagged slices only, the rules-table wave_meta with rules content
+  byte-identical at 765 rules). Zero content drift; questions.md content
+  unchanged on all 27 slices.
+
 ## converter v0.38.0 — 2026-11-26 · the IAL Physics lane Wave AH (T-OEQ-IAL-PHYSICS-1, RUN-036, F-IAL-5)
 
 - **The G6 spec-point registry join: the no-registry posture reversed, the
