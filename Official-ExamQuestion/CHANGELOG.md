@@ -1,5 +1,66 @@
 # CHANGELOG — official_examq_extract.py (ADR-037 converter)
 
+## the WPH11 serving-surface wave (converter v0.38.0 unchanged) — 2026-11-26 · the IAL Physics lane Wave AJ (T-OEQ-IAL-PHYSICS-1, RUN-038, F-IAL-7)
+
+- **The G9 rendered-leg run executed as far as it honestly goes: the WPH11
+  lane surface enters the benchmark contract (v5) and the H3-cutover
+  serving export — the RUN-035 blockage map's three runnable blockers
+  CLOSED — with static-corpus 202/202 PASS, static-bundles 27/27 PASS at
+  the WPH11 scope, the rendered leg honestly NOT_RUN on the absent hub
+  (F105), and the overall gate REVIEW.** Zero corpus changes (no lane
+  output moves; the converter stays v0.38.0; this entry covers the
+  exporter/casegen/static-check/benchmark layer only).
+- **Exporter lane bootstrap (`official_examq_export_hub.py`, governed
+  under the G-E law)**: `LANES["wph11"]` — lane `ial-physics-19`, code
+  `WPH11`, prefix `official-wph11-`, syllabus 2018, curriculum level IAL
+  (the level field is now lane-scoped; the two igcse lanes stay
+  byte-identical). The lane is official-only: no SME questions.json exists,
+  so the G-E4 passthrough is the honest empty bundle of record (2 bytes,
+  disclosed in the note). Paper schedules of record: 01 = 23 series + the
+  specimen (series dir `specimen`, the Wave-E dir_series_override law),
+  01A = the three two-variant sessions (2025-10/2026-01/2026-06); the
+  month labels are lane-scoped (IAL October sessions) and the specimen
+  label is `Specimen`. The G-E3 census constants of record are the
+  authored-wave census (derived live from the topic.json tree at the tip:
+  909 parts / 27 × 80 = 2,160 marks / 508 questions). All gates green on
+  the bootstrap run (G-E5 27/27 at data cut `main@0eae63b8…`; G-E3 27/27;
+  G-E2 sum laws + spec-code shapes — 75 parts carry their registry codes;
+  G-E1 the 909-part disclosure == the fresh census exactly; G-E6 601
+  labels + 308 path-less; G-E4; G-E7 93 group stems restored), and the
+  reproducibility re-run against the staged bundle of record is a
+  **byte-level no-op** (G-E1 zero deltas; `diff -r` clean). Export of
+  record: 27 sets / 508 questions / 909 parts / 868 markPoints / 183
+  figure crops / 28 honest stubs; the manifest stamped to the declared
+  data cut. The bootstrap delta disclosure of record:
+  `download/ial-physics-lane/run-038/export/disclosure-new-census.json`.
+- **Static-check reader entry (`official_examq_g9_static_check.py`)**:
+  `LANE_BY_SPEC` gains `wph11 → ial-physics-19`, both spec-code maps gain
+  `WPH11`, and `parse_topic_slug` admits the specimen series token. A
+  `--only` case filter joins (mirroring the render check's flag) so the
+  WPH11-scoped bundles leg can run honestly against the staged export
+  while the igcse bundle scope stays disclosed-blocked.
+- **Benchmark contract v4 → v5 (`official_examq_g9_casegen.py`, the
+  anti-gaming rule: version BUMP + LEDGER entry)**: the COMPLETE WPH11
+  case universe joins the all-papers contract — 27 cases derived from the
+  staged export bundles (3 fact parts + 2 solution facts + label samples
+  per case, all verbatim-anchored); the 175 v4 igcse cases carry verbatim
+  (byte-identical case objects, machine-asserted in the merge of record).
+  A `--spec` derivation filter scopes a derivation to one lane's bundles.
+  v5 derivation-layer hardening (the casegen sentence-fallback): the WPH11
+  authored solutions open with the emphasis-marked verdict head
+  (`**Answer: D.** …`), so the of-record line picker froze zero solution
+  facts for the lane; the fallback re-tries at sentence level on rejected
+  lines and freezes only sentences that pass the same char/debris filters
+  AND are verbatim substrings of the raw solutionMd (0 violations,
+  machine-checked) — a snippet the surface can render, never one it
+  cannot.
+- **The legs of record** (`benchmark/receipts/2026-11-26-run0/`):
+  static-corpus 202/202 PASS live at corpus head `0eae63b8` + both
+  anti-gaming controls DETECTED; static-bundles 27/27 PASS (WPH11 scope);
+  rendered NOT_RUN (hub odb-verified absent — no `apps/hub`, no Next.js
+  `package.json` in `main`/`origin/main`'s tree; the machinery driven
+  live, connection refused); the overall aggregate gate REVIEW per F105.
+
 ## spec-labels wave 1 (converter v0.38.0 unchanged) — 2026-11-26 · the IAL Physics lane Wave AI (T-OEQ-IAL-PHYSICS-1, RUN-037, F-IAL-6)
 
 - **The spec-labels wave executed: the lane's first per-part spec codes —

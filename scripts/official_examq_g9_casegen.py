@@ -49,12 +49,23 @@ from official_examq_g9_semantics import (  # noqa: E402 — the F120 shared labe
 #   path) — never a snippet the surface cannot render.
 #   FIX-5 is a runner fix (either-surface solution probing) and lives in
 #   official_examq_g9_render_check.py 0.7.
-BENCHMARK_VERSION = 4
+#
+# v5 bump (Wave AJ, RUN-038 — the benchmark anti-gaming rule: a version BUMP
+# + LEDGER entry): the WPH11 lane joins the all-papers contract. Every
+# official paper of the ial-physics-19 lane (27 sets: 23 series x01 + the
+# specimen 01 + 3 x01A) is a frozen case, derived from the staged WPH11
+# export bundles of record (the RUN-038 bootstrap export at data cut
+# main@0eae63b8..., all G-E gates live). The 175 igcse cases of v4 carry
+# verbatim (byte-identical case objects) — their bundles of record live in
+# the syllabai-v2 hub repo and are NOT re-derived here; --spec wph11 derives
+# only the WPH11 subset for the merge.
+BENCHMARK_VERSION = 5
 VALIDATOR_VERSION = "g9-render-check/0.7"
 
 # (case_id, lane, course, topic_slug_suffix) — the COMPLETE official paper
-# universe of the three lanes at the bundles of record (175 papers:
-# chemistry 54, physics 55, maths-B 66), sorted per lane by slug.
+# universe of the four lanes at the bundles of record (202 papers: chemistry
+# 54, igcse-physics 55, maths-B 66, ial-physics WPH11 27), sorted per lane by
+# slug.
 CASE_DEFS = [
     ("chemistry-1c-2019-06", "igcse-chemistry-19", "igcse-chemistry-19", "official-4ch1-1c-2019-06"),
     ("chemistry-1c-2020-01", "igcse-chemistry-19", "igcse-chemistry-19", "official-4ch1-1c-2020-01"),   # v3 legacy case (hand rationale kept)
@@ -231,6 +242,37 @@ CASE_DEFS = [
     ("maths-02r-2024-06", "igcse-maths-b-16", "igcse-maths-b-16", "official-4mb1-02r-2024-06"),
     ("maths-02r-2025-06", "igcse-maths-b-16", "igcse-maths-b-16", "official-4mb1-02r-2025-06"),
     ("maths-02r-2026-06", "igcse-maths-b-16", "igcse-maths-b-16", "official-4mb1-02r-2026-06"),
+    # ---- WPH11 lane (v5, Wave AJ/RUN-038): the COMPLETE official paper
+    # universe of ial-physics-19 (27 papers), sorted per lane by slug (the
+    # 01 sets by series, then the specimen, then the 01A two-variant sets —
+    # the string-slug order of record).
+    ("wph11-01-2019-01", "ial-physics-19", "ial-physics-19", "official-wph11-01-2019-01"),
+    ("wph11-01-2019-06", "ial-physics-19", "ial-physics-19", "official-wph11-01-2019-06"),
+    ("wph11-01-2019-10", "ial-physics-19", "ial-physics-19", "official-wph11-01-2019-10"),
+    ("wph11-01-2020-01", "ial-physics-19", "ial-physics-19", "official-wph11-01-2020-01"),
+    ("wph11-01-2020-06", "ial-physics-19", "ial-physics-19", "official-wph11-01-2020-06"),
+    ("wph11-01-2020-10", "ial-physics-19", "ial-physics-19", "official-wph11-01-2020-10"),
+    ("wph11-01-2021-01", "ial-physics-19", "ial-physics-19", "official-wph11-01-2021-01"),
+    ("wph11-01-2021-06", "ial-physics-19", "ial-physics-19", "official-wph11-01-2021-06"),
+    ("wph11-01-2021-10", "ial-physics-19", "ial-physics-19", "official-wph11-01-2021-10"),
+    ("wph11-01-2022-01", "ial-physics-19", "ial-physics-19", "official-wph11-01-2022-01"),
+    ("wph11-01-2022-06", "ial-physics-19", "ial-physics-19", "official-wph11-01-2022-06"),
+    ("wph11-01-2022-10", "ial-physics-19", "ial-physics-19", "official-wph11-01-2022-10"),
+    ("wph11-01-2023-01", "ial-physics-19", "ial-physics-19", "official-wph11-01-2023-01"),
+    ("wph11-01-2023-06", "ial-physics-19", "ial-physics-19", "official-wph11-01-2023-06"),
+    ("wph11-01-2023-10", "ial-physics-19", "ial-physics-19", "official-wph11-01-2023-10"),
+    ("wph11-01-2024-01", "ial-physics-19", "ial-physics-19", "official-wph11-01-2024-01"),
+    ("wph11-01-2024-06", "ial-physics-19", "ial-physics-19", "official-wph11-01-2024-06"),
+    ("wph11-01-2024-10", "ial-physics-19", "ial-physics-19", "official-wph11-01-2024-10"),
+    ("wph11-01-2025-01", "ial-physics-19", "ial-physics-19", "official-wph11-01-2025-01"),
+    ("wph11-01-2025-06", "ial-physics-19", "ial-physics-19", "official-wph11-01-2025-06"),
+    ("wph11-01-2025-10", "ial-physics-19", "ial-physics-19", "official-wph11-01-2025-10"),
+    ("wph11-01-2026-01", "ial-physics-19", "ial-physics-19", "official-wph11-01-2026-01"),
+    ("wph11-01-2026-06", "ial-physics-19", "ial-physics-19", "official-wph11-01-2026-06"),
+    ("wph11-01-specimen", "ial-physics-19", "ial-physics-19", "official-wph11-01-specimen"),
+    ("wph11-01a-2025-10", "ial-physics-19", "ial-physics-19", "official-wph11-01a-2025-10"),
+    ("wph11-01a-2026-01", "ial-physics-19", "ial-physics-19", "official-wph11-01a-2026-01"),
+    ("wph11-01a-2026-06", "ial-physics-19", "ial-physics-19", "official-wph11-01a-2026-06"),
 ]
 
 # v3 legacy cases keep their hand-written selection records verbatim; the
@@ -359,21 +401,54 @@ MS_DEBRIS_RE = re.compile(
 
 
 def pick_solution_facts(parts, want=2, minlen=24, maxlen=120):
+    """Pick stable plain-prose snippets from solutionMd (no md/TeX syntax).
+
+    v5 sentence fallback (Wave AJ, RUN-038): the WPH11 authored solutions open
+    with the emphasis-marked verdict head ('**Answer: D.** ...'), so the
+    LINE-level candidate always carries a '*' and the of-record line picker
+    freezes zero facts for the whole lane — the honest but coverage-losing
+    answer. The fallback re-tries at SENTENCE level inside the line (analysis
+    on the marker-stripped text), and freezes the sentence only when it is a
+    VERBATIM substring of the raw line (marker-boundary safety — a snippet
+    that crosses a '**' boundary is not present in the raw md and would
+    false-FAIL the static bundle check), passes the same char/debris filters,
+    and renders verbatim (the renderer drops the emphasis markers; a
+    marker-free sentence survives rendering unchanged). Papers whose
+    solutions carry no clean prose still freeze NO fact — never a snippet the
+    surface cannot render."""
     out = []
     for p in parts:
         md = p.get("solutionMd") or ""
+        cand = None
         for line in md.split("\n"):
-            cand = norm(line)
-            if not (minlen <= len(cand) <= maxlen):
-                continue
-            if re.search(r"[$<>|_\\*]|https?:", cand):
-                continue
-            if re.match(r"^\s*[-*•]\s", cand):  # FIX-4: list-item head —
-                continue                           # rendered form drops the marker
-            if MS_DEBRIS_RE.search(cand):          # FIX-4: MS table debris
-                continue
+            c = norm(line)
+            # line-level candidate (the of-record path)
+            if (minlen <= len(c) <= maxlen
+                    and not re.search(r"[$<>|_\\]|https?:", c)
+                    and not re.match(r"^\s*[-*•]\s", c)
+                    and not MS_DEBRIS_RE.search(c)
+                    and "*" not in c):
+                cand = c
+                break
+            # v5 sentence fallback: try the marker-free sentences inside ANY
+            # rejected line (a >120-char paragraph line, an emphasis-marked
+            # verdict head) — the sentences are length/char/debris-filtered
+            # themselves and must be verbatim in the RAW md line.
+            for s in re.split(r"(?<=[.?!])\s+", c.replace("**", "")):
+                s = s.strip()
+                if not (minlen <= len(s) <= maxlen):
+                    continue
+                if re.search(r"[$<>|_*\\]|https?:", s):
+                    continue
+                if MS_DEBRIS_RE.search(s):
+                    continue
+                if s in line:  # verbatim in the RAW md line (no crossed marker)
+                    cand = s
+                    break
+            if cand:
+                break
+        if cand:
             out.append({"part_id": p["id"], "snippet": cand})
-            break
         if len(out) >= want:
             break
     return out
@@ -459,14 +534,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--bundles-dir", required=True)
     ap.add_argument("--out", required=True)
+    ap.add_argument("--spec", default=None, choices=sorted({d[1] for d in CASE_DEFS}),
+                    help="derive only the named lane's cases (lane value, e.g. "
+                         "ial-physics-19 — the Wave-AJ WPH11 derivation runs against the "
+                         "staged WPH11 export; the igcse cases carry verbatim in the "
+                         "committed contract and are NOT re-derived here)")
     args = ap.parse_args()
 
+    defs = CASE_DEFS if not args.spec else [d for d in CASE_DEFS if d[1] == args.spec]
     bundles = {}
-    for _course in ("igcse-chemistry-19", "igcse-physics-19", "igcse-maths-b-16"):
+    for _course in sorted({d[2] for d in defs}):
         bundles[_course] = json.load(open(f"{args.bundles_dir}/{_course}/official-papers.json"))
 
     cases = []
-    for case_id, lane, course, slug_suffix in CASE_DEFS:
+    for case_id, lane, course, slug_suffix in defs:
         topics = [t for t in bundles[course] if (t.get("slug") or "").endswith(slug_suffix)]
         if len(topics) != 1:
             sys.exit(f"casegen: expected exactly 1 topic for {slug_suffix}, got {len(topics)}")
@@ -535,7 +616,11 @@ def main():
                 "resources corpus of record). Re-derive only via official_examq_g9_casegen.py "
                 "with a benchmark_version BUMP + LEDGER entry (anti-gaming rule). v4 (F129): "
                 "the all-papers contract — every official paper of the three ADR-037 lanes "
-                "is a frozen case, with the 0.7 census expectations.",
+                "is a frozen case, with the 0.7 census expectations. v5 (Wave AJ, RUN-038): "
+                "the WPH11 lane joins — every official paper of ial-physics-19 (27 sets) is "
+                "a frozen case derived from the staged WPH11 export bundles of record (the "
+                "RUN-038 bootstrap export, all G-E gates live, data cut main@0eae63b8...); "
+                "the 175 v4 igcse cases carry verbatim (byte-identical case objects).",
         "cases": cases,
     }
     json.dump(out, open(args.out, "w"), indent=1, ensure_ascii=False)

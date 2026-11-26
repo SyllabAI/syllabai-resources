@@ -58,7 +58,12 @@ VALIDATOR_VERSION = "g9-static-check/0.3"
 # gate. Delegation is only lawful because those legs are mandatory.
 RESP_SERVED_TEXT = "static-bundles + rendered legs"
 
-LANE_BY_SPEC = {"4ph1": "igcse-physics-19", "4ch1": "igcse-chemistry-19", "4mb1": "igcse-maths-b-16"}
+# T-OEQ-IAL-PHYSICS-1 Wave AJ (RUN-038): the WPH11 lane joins the reader map
+# (the RUN-035 blocker "no reader entry" closes here) — the lane's corpus
+# slices live at ial-physics-19/<series>/WPH11-<paper>/topic.json, the
+# specimen slice at series dir "specimen" (dir_series_override, Wave E).
+LANE_BY_SPEC = {"4ph1": "igcse-physics-19", "4ch1": "igcse-chemistry-19", "4mb1": "igcse-maths-b-16",
+                "wph11": "ial-physics-19"}
 
 
 def norm(s):
@@ -67,8 +72,9 @@ def norm(s):
 
 def parse_topic_slug(slug):
     # official-<spec>-<paper>-<series>  e.g. official-4ph1-2p-2023-06,
-    # official-4mb1-02r-2019-06 (paper may itself be <num><r?>)
-    m = re.match(r"^official-([a-z0-9]+)-([0-9][a-z0-9]*r?)-(\d{4}-\d{2})$", slug or "")
+    # official-4mb1-02r-2019-06 (paper may itself be <num><r?>); the WPH11
+    # specimen slice's series token is the literal "specimen" (Wave AJ law).
+    m = re.match(r"^official-([a-z0-9]+)-([0-9][a-z0-9]*r?)-(\d{4}-\d{2}|specimen)$", slug or "")
     if not m:
         return None
     return m.group(1), m.group(2), m.group(3)
@@ -164,8 +170,10 @@ class TopicSource:
 def load_corpus_topic(corpus_dir, lane, series, paper):
     lane_dir = Path(corpus_dir) / lane / series
     paper_upper = paper.upper()
-    # maths uses 4MB1-02R style; physics/chemistry 4PH1-2P / 4CH1-1C
-    spec_code = {"igcse-physics-19": "4PH1", "igcse-chemistry-19": "4CH1", "igcse-maths-b-16": "4MB1"}[lane]
+    # maths uses 4MB1-02R style; physics/chemistry 4PH1-2P / 4CH1-1C;
+    # ial-physics-19 uses WPH11-01 / WPH11-01A (the Wave-AJ reader entry)
+    spec_code = {"igcse-physics-19": "4PH1", "igcse-chemistry-19": "4CH1", "igcse-maths-b-16": "4MB1",
+                 "ial-physics-19": "WPH11"}[lane]
     td = lane_dir / f"{spec_code}-{paper_upper}"
     f = td / "topic.json"
     if not f.exists():
@@ -216,6 +224,10 @@ def main():
     ap.add_argument("--corpus", help="Official-ExamQuestion dir (resources corpus of record)")
     ap.add_argument("--bundles", help="syllabai-v2 apps/hub/content dir (serving bundles)")
     ap.add_argument("--cases", default=None)
+    ap.add_argument("--only", default=None,
+                    help="comma-separated case ids: run only these frozen cases (the "
+                         "Wave-AJ WPH11-scoped bundles leg; mirrors the render check's "
+                         "flag — the receipt records the scope it actually ran)")
     ap.add_argument("--negative-control", action="store_true",
                     help="anti-gaming self-test: mutate the first frozen fact and prove "
                          "the corpus text layer REFUSES it while accepting the original "
@@ -234,6 +246,11 @@ def main():
     cases_path = Path(args.cases) if args.cases else here / "cases.json"
     bench = json.loads(cases_path.read_text())
     cases = bench["cases"]
+    if args.only:
+        keep = set(args.only.split(","))
+        cases = [c for c in cases if c["id"] in keep]
+        if len(cases) != len(keep):
+            sys.exit(f"--only: {len(keep) - len(cases)} named case id(s) not found in the contract")
 
     if args.negative_control:
         def ctl_out(status, detail):
@@ -579,7 +596,8 @@ def main():
             if mode == "corpus":
                 spec, paper, series = parsed
                 td = Path(args.corpus) / LANE_BY_SPEC[spec] / series / (
-                    {"igcse-physics-19": "4PH1", "igcse-chemistry-19": "4CH1", "igcse-maths-b-16": "4MB1"}[LANE_BY_SPEC[spec]]
+                    {"igcse-physics-19": "4PH1", "igcse-chemistry-19": "4CH1", "igcse-maths-b-16": "4MB1",
+                     "ial-physics-19": "WPH11"}[LANE_BY_SPEC[spec]]
                     + "-" + paper.upper())
                 missing = [a.get("path") for a in topic.crop_assets() if not (td / (a.get("path") or "_")).exists()]
                 checks.append(check("asset-files-exist", not missing, f"missing: {missing[:3]}"))

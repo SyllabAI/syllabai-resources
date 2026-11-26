@@ -1,0 +1,4202 @@
+{
+ "receipt_schema": "syllabai.g9-static-receipt/0.1",
+ "validator_version": "g9-static-check/0.3",
+ "benchmark_version": 5,
+ "source": {
+  "corpus": null,
+  "corpus_git_head": "0eae63b81f7a1423b30952330b2a3c2a4a010065",
+  "bundles": "/home/z/my-project/download/ial-physics-lane/run-038/export/staged/content"
+ },
+ "cases": [
+  {
+   "case_id": "wph11-01-2019-01",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 vs 18"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "32 vs 32"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "5 vs 5"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "1 vs 1"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "5 vs 5"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2019-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2019-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2019-01_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2019-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2019-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 labelled parts vs 20 frozen"
+    },
+    {
+     "id": "label:offp_2019-01_01_16-a-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2019-01_01_12-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2019-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2019-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2019-06",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 vs 18"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "30 vs 30"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "4 vs 4"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "6 vs 6"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "4 vs 4"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2019-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2019-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2019-06_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2019-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2019-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 labelled parts vs 18 frozen"
+    },
+    {
+     "id": "label:offp_2019-06_01_14-a-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2019-06_01_13-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2019-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2019-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2019-10",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "17 vs 17"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "32 vs 32"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "2 vs 2"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2019-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2019-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2019-10_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2019-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2019-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "21 labelled parts vs 21 frozen"
+    },
+    {
+     "id": "label:offp_2019-10_01_14-a-ii",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2019-10_01_12-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2019-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2019-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2020-01",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "34 vs 34"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "6 vs 6"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "1 vs 1"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "6 vs 6"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2020-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2020-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2020-01_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2020-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2020-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "22 labelled parts vs 22 frozen"
+    },
+    {
+     "id": "label:offp_2020-01_01_16-a-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2020-01_01_12-b",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2020-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2020-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2020-06",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "40 vs 40"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "8 vs 8"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "8 vs 8"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2020-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2020-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2020-06_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2020-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2020-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "29 labelled parts vs 29 frozen"
+    },
+    {
+     "id": "label:offp_2020-06_01_15-a-ii",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2020-06_01_11-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2020-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2020-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2020-10",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "40 vs 40"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "8 vs 8"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "8 vs 8"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2020-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2020-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2020-10_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2020-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2020-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "29 labelled parts vs 29 frozen"
+    },
+    {
+     "id": "label:offp_2020-10_01_15-a-ii",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2020-10_01_11-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2020-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2020-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2021-01",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 vs 18"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "32 vs 32"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "5 vs 5"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "2 vs 2"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "5 vs 5"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2021-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2021-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2021-01_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2021-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2021-01_01_4",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "21 labelled parts vs 21 frozen"
+    },
+    {
+     "id": "label:offp_2021-01_01_14-a-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2021-01_01_11-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2021-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2021-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2021-06",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 vs 18"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "35 vs 35"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "6 vs 6"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "1 vs 1"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "6 vs 6"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2021-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2021-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2021-06_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2021-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2021-06_01_4",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "24 labelled parts vs 24 frozen"
+    },
+    {
+     "id": "label:offp_2021-06_01_13-a-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2021-06_01_11-b",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2021-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2021-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2021-10",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "36 vs 36"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "1 vs 1"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2021-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2021-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2021-10_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2021-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2021-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "25 labelled parts vs 25 frozen"
+    },
+    {
+     "id": "label:offp_2021-10_01_13-b-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2021-10_01_11-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2021-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2021-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2022-01",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 vs 18"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "34 vs 34"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "10 vs 10"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "10 vs 10"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2022-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2022-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2022-01_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2022-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2022-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "23 labelled parts vs 23 frozen"
+    },
+    {
+     "id": "label:offp_2022-01_01_11-b-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2022-01_01_11-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2022-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2022-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2022-06",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "35 vs 35"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "4 vs 4"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2022-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2022-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2022-06_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2022-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2022-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "24 labelled parts vs 24 frozen"
+    },
+    {
+     "id": "label:offp_2022-06_01_12-b-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2022-06_01_11-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2022-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2022-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2022-10",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "34 vs 34"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "4 vs 4"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "4 vs 4"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2022-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2022-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2022-10_01_4",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2022-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2022-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "24 labelled parts vs 24 frozen"
+    },
+    {
+     "id": "label:offp_2022-10_01_12-b-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2022-10_01_11-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2022-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2022-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2023-01",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 vs 18"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "34 vs 34"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "3 vs 3"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "3 vs 3"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2023-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2023-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2023-01_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2023-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2023-01_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "23 labelled parts vs 23 frozen"
+    },
+    {
+     "id": "label:offp_2023-01_01_13-a-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2023-01_01_12-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2023-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2023-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2023-06",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 vs 20"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "34 vs 34"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2023-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2023-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2023-06_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2023-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2023-06_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "21 labelled parts vs 21 frozen"
+    },
+    {
+     "id": "label:offp_2023-06_01_12-a-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2023-06_01_12-a-ii",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2023-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2023-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2023-10",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 vs 18"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "34 vs 34"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2023-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2023-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2023-10_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2023-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2023-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "24 labelled parts vs 24 frozen"
+    },
+    {
+     "id": "label:offp_2023-10_01_12-b-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2023-10_01_11-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2023-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2023-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2024-01",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "18 vs 18"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "33 vs 33"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "11 vs 11"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "11 vs 11"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2024-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2024-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2024-01_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2024-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2024-01_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "22 labelled parts vs 22 frozen"
+    },
+    {
+     "id": "label:offp_2024-01_01_14-a-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2024-01_01_11-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2024-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2024-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2024-06",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "33 vs 33"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "2 vs 2"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "3 vs 3"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "2 vs 2"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2024-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2024-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2024-06_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2024-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2024-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "23 labelled parts vs 23 frozen"
+    },
+    {
+     "id": "label:offp_2024-06_01_19-b-ii",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2024-06_01_11-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2024-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2024-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2024-10",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "33 vs 33"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "8 vs 8"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "1 vs 1"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "8 vs 8"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2024-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2024-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2024-10_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2024-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2024-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "21 labelled parts vs 21 frozen"
+    },
+    {
+     "id": "label:offp_2024-10_01_14-b-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2024-10_01_13-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2024-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2024-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2025-01",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 vs 20"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "31 vs 31"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "9 vs 9"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "1 vs 1"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "9 vs 9"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2025-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2025-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2025-01_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2025-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2025-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 labelled parts vs 19 frozen"
+    },
+    {
+     "id": "label:offp_2025-01_01_17-b-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2025-01_01_13-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2025-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2025-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2025-06",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 vs 20"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "32 vs 32"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "10 vs 10"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "10 vs 10"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2025-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2025-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2025-06_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2025-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2025-06_01_4",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 labelled parts vs 19 frozen"
+    },
+    {
+     "id": "label:offp_2025-06_01_19-b-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2025-06_01_12-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2025-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2025-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2025-10",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 vs 20"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "34 vs 34"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "8 vs 8"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "1 vs 1"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "8 vs 8"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2025-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2025-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2025-10_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2025-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2025-10_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "22 labelled parts vs 22 frozen"
+    },
+    {
+     "id": "label:offp_2025-10_01_13-b-ii",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2025-10_01_13-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2025-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2025-10_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2026-01",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "31 vs 31"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2026-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2026-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2026-01_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2026-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2026-01_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 labelled parts vs 19 frozen"
+    },
+    {
+     "id": "label:offp_2026-01_01_18-a-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2026-01_01_13-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2026-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2026-01_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-2026-06",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 vs 20"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "33 vs 33"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "10 vs 10"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "10 vs 10"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2026-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2026-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2026-06_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2026-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2026-06_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "21 labelled parts vs 21 frozen"
+    },
+    {
+     "id": "label:offp_2026-06_01_18-a-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2026-06_01_13-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2026-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2026-06_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01-specimen",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "32 vs 32"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "8 vs 8"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "8 vs 8"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_specimen_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_specimen_01_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_specimen_01_4",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_specimen_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_specimen_01_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "20 labelled parts vs 20 frozen"
+    },
+    {
+     "id": "label:offp_specimen_01_15-b-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_specimen_01_12-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_specimen_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_specimen_01_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01a-2025-10",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "33 vs 33"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "2 vs 2"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "7 vs 7"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2025-10_01a_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2025-10_01a_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2025-10_01a_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2025-10_01a_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2025-10_01a_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "22 labelled parts vs 22 frozen"
+    },
+    {
+     "id": "label:offp_2025-10_01a_15-b-ii",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2025-10_01a_11-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2025-10_01a_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2025-10_01a_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01a-2026-01",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "35 vs 35"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "6 vs 6"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "0 vs 0"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "6 vs 6"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2026-01_01a_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2026-01_01a_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2026-01_01a_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2026-01_01a_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2026-01_01a_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "24 labelled parts vs 24 frozen"
+    },
+    {
+     "id": "label:offp_2026-01_01a_12-b-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2026-01_01a_11-a",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2026-01_01a_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2026-01_01a_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "case_id": "wph11-01a-2026-06",
+   "mode": "bundle",
+   "disposition": "PASS",
+   "checks": [
+    {
+     "id": "counts-questions",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "19 vs 19"
+    },
+    {
+     "id": "counts-parts",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "33 vs 33"
+    },
+    {
+     "id": "marks-total-law",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "80 vs 80"
+    },
+    {
+     "id": "counts-mcq",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "mcq 10 vs 10; keyed 10 vs 10"
+    },
+    {
+     "id": "counts-crops",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "3 vs 3"
+    },
+    {
+     "id": "counts-stubs",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "2 vs 2"
+    },
+    {
+     "id": "figures-inlined-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "3 vs 3"
+    },
+    {
+     "id": "marks-sum-per-question",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "violations: []"
+    },
+    {
+     "id": "solution-contract-status-vocabulary",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "unlawful: []"
+    },
+    {
+     "id": "solution-contract-authored-nonempty",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "empty authored: []"
+    },
+    {
+     "id": "solution-contract-no-ms-masquerade",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "MS-verbatim served as authored teaching: []"
+    },
+    {
+     "id": "fact:offp_2026-06_01a_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2026-06_01a_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "fact:offp_2026-06_01a_3",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2026-06_01a_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "solfact:offp_2026-06_01a_2",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "solution fact present in this text layer"
+    },
+    {
+     "id": "labels-field-count",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": "21 labelled parts vs 21 frozen"
+    },
+    {
+     "id": "label:offp_2026-06_01a_13-a-i",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label:offp_2026-06_01a_13-a-ii",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "label-null:offp_2026-06_01a_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    },
+    {
+     "id": "mcq-key:offp_2026-06_01a_1",
+     "area": "static",
+     "outcome": "PASS",
+     "requirement": "required",
+     "detail": ""
+    }
+   ]
+  }
+ ],
+ "overall": "PASS",
+ "summary": {
+  "wph11-01-2019-01": "PASS",
+  "wph11-01-2019-06": "PASS",
+  "wph11-01-2019-10": "PASS",
+  "wph11-01-2020-01": "PASS",
+  "wph11-01-2020-06": "PASS",
+  "wph11-01-2020-10": "PASS",
+  "wph11-01-2021-01": "PASS",
+  "wph11-01-2021-06": "PASS",
+  "wph11-01-2021-10": "PASS",
+  "wph11-01-2022-01": "PASS",
+  "wph11-01-2022-06": "PASS",
+  "wph11-01-2022-10": "PASS",
+  "wph11-01-2023-01": "PASS",
+  "wph11-01-2023-06": "PASS",
+  "wph11-01-2023-10": "PASS",
+  "wph11-01-2024-01": "PASS",
+  "wph11-01-2024-06": "PASS",
+  "wph11-01-2024-10": "PASS",
+  "wph11-01-2025-01": "PASS",
+  "wph11-01-2025-06": "PASS",
+  "wph11-01-2025-10": "PASS",
+  "wph11-01-2026-01": "PASS",
+  "wph11-01-2026-06": "PASS",
+  "wph11-01-specimen": "PASS",
+  "wph11-01a-2025-10": "PASS",
+  "wph11-01a-2026-01": "PASS",
+  "wph11-01a-2026-06": "PASS"
+ },
+ "run": "RUN-038 (Wave AJ, window 2026-11-26, operator directive trace 63ff2ddee00014c5dd52938e03bc02c9)",
+ "scope": "WPH11-scoped (--only, the render-check flag precedent): the 27 ial-physics-19 cases against the staged RUN-038 bootstrap export. The igcse bundle scope stays NOT_RUN-blocked in this environment \u2014 those bundles of record live in the syllabai-v2 hub repo, absent here (the RUN-035 blockage class, unchanged)."
+}

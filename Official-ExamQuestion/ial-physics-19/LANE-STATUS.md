@@ -16,6 +16,95 @@
 > (sha256-verified against the archive manifests, G0) and the session record;
 > the rebuild is disclosed per run in the receipts of record.
 
+## Verdict (Wave AJ, RUN-038 — 2026-11-26)
+
+**Wave AJ executes the G9 rendered-leg run as far as it honestly goes: the
+WPH11 lane surface enters the G9 benchmark contract and the serving export —
+the RUN-035 blockage map's three runnable blockers CLOSED (exporter lane,
+corpus reader, casegen) — with two of the three G9 legs GREEN at the new
+scope and the rendered leg honestly NOT_RUN on the absent hub (F105).**
+The lane census is unchanged: 27/27 GREEN, authored 909/909; this wave
+touches no lane output — only the serving/benchmark layer + docs of record.
+
+- **The window opened REWOUND — the 24th strike of the rewind class, the
+  seventh window in a row**: HEAD parked on `t-oeq-ial-physics-1/wave-f` at
+  `8bcfb955`, `main` at `de832c5f`, tip `0eae63b8` absent from the odb, the
+  registry materialization gone. The standing bundle protocol
+  (`scripts/rewind24_waveai_recovery.py`, the Wave-AI parameters of record)
+  restored main = `0eae63b8` (bundle
+  `lane-chain-waveai-live-0eae63b8.bundle` sha256 `074e2469…` exact match,
+  `git bundle verify` OK, 29 wave branch refs rebuilt each object-verified
+  against its subject, worktree clean modulo the known untracked
+  receipt-bundles file, ledger snapshot `8291fdeb…` MATCH and byte-identical
+  to the main-tip SOLUTION-ENRICH.json blob, 951,826 bytes) and
+  re-materialized the SME registry of record single-file from the tracked
+  blob (`56b3c64e`, sha256 `5f920035…` MATCH); `verify_lane_green` **27/27
+  GREEN, authored_verified 909/909** (R7) — executed BEFORE the leg.
+- **The exporter lane bootstrap (the RUN-035 blocker "no wph11 entry"
+  closes — a governed extension under the G-E law)**: `LANES["wph11"]`
+  (lane ial-physics-19, code WPH11, the official-only lane — no SME
+  questions.json exists, the G-E4 passthrough is the honest empty bundle of
+  record, disclosed), the paper schedules of record (01 = 23 series + the
+  specimen, 01A = the three two-variant sessions), the G-E3 census
+  constants of record derived live from the topic.json tree at the tip and
+  equal to the authored-wave census (909 parts, 27 × 80 = 2,160 marks), the
+  lane-scoped month labels (IAL October sessions + the Specimen law) and
+  the IAL curriculum level. **All gates live and green**: G-E5 27/27
+  staging topics content-identical to the declared data cut
+  `main@0eae63b8…`; G-E3 27/27; G-E2 sum laws + spec-code shapes (75 parts
+  carry their registry codes, all strings); G-E1 the 909-part bootstrap
+  census matching the disclosure of record exactly; G-E1b identity fields;
+  G-E6 601 printed labels (349 one-level + 252 two-level, 308 path-less —
+  the fail-closed null class); G-E4 the 2-byte empty passthrough; G-E7 93
+  group stems restored (0 splice-guarded, 0 cuts — no ledger keys, honest).
+  The reproducibility re-run against the staged bundle of record is a
+  **byte-level no-op** (G-E1 zero deltas, G-E1b 27/27, `diff -r` clean).
+  Export of record: 27 sets / 508 questions / 909 parts / 868 markPoints /
+  183 figure crops / 28 honest stubs; manifest stamped to the data cut.
+- **The corpus reader entry closes the RUN-035 blocker "no reader entry"**:
+  `LANE_BY_SPEC` gains `wph11 → ial-physics-19`, the spec-code map gains
+  `WPH11`, and the slug grammar admits the specimen series token (the
+  dir_series_override law).
+- **The benchmark contract bumps v4 → v5 per the anti-gaming rule (version
+  BUMP + LEDGER entry)**: the casegen of record gains the COMPLETE WPH11
+  case universe (27 cases — 23 series x01 + the specimen + 3 x01A, derived
+  from the staged export bundles with the 0.7 validator; 3 fact parts + 2
+  solution facts + label samples per case) and a `--spec` derivation filter;
+  the 175 v4 igcse cases carry verbatim (byte-identical case objects,
+  machine-asserted). The v5 derivation-layer hardening (the casegen's
+  sentence-fallback for the emphasis-marked authored-solution class) is
+  verbatim-anchored: every frozen snippet is a substring of the raw
+  solutionMd (0 violations, machine-checked) so it renders verbatim.
+- **The legs of record (`benchmark/receipts/2026-11-26-run0/`)**:
+  static-corpus **202/202 PASS live** (the full v5 contract at corpus head
+  `0eae63b8`) with both anti-gaming controls DETECTED (mutated fact
+  refused; mutated label `'(z)(i)'` refused, original derives);
+  static-bundles **27/27 PASS at the WPH11 scope** (bundle mode against the
+  staged export — counts/crops/inlined figures/labels/facts all REQUIRED
+  and green; the igcse bundle scope stays NOT_RUN-blocked, those bundles of
+  record live in the syllabai-v2 hub repo, disclosed);
+  rendered **NOT_RUN** — the machinery of record driven live, hub
+  connection refused, every case `renderer-available` NOT_RUN per its own
+  honesty law ("BLOCKED — renderer not reachable; NOT_RUN is not PASS");
+  the overall aggregate gate **REVIEW** per the F105 aggregation law.
+- **The only remaining blocker is the hub itself** (odb-verified absent:
+  no `apps/hub`, no Next.js `package.json` in `main` or `origin/main`'s
+  tree — the RUN-035 absence claim re-proven at the new tip). Unblocking
+  the rendered leg requires the syllabai-v2 hub app + content plane
+  available in the environment; the content-plane exporter half is now
+  staged (`download/ial-physics-lane/run-038/export/`).
+- **F-IAL-7 (blockage-map defect class of record, closed where runnable)**:
+  the RUN-035 §2 map named three lane-scoped blockers as future governed
+  work; this wave closes all three by governed extension (the exporter
+  lane, the reader entry, the casegen v5) with every gate green and the
+  reproducibility law proven, and reduces the map to its one structural
+  remainder (the hub app). Nothing improvised: the transform is the
+  exporter of record's own; the census constants are the authored-wave
+  census of record; nothing was served that the corpus does not carry.
+- Author does not self-merge: the lane sits on task branch
+  `t-oeq-ial-physics-1/wave-aj` for operator review; artifacts in
+  `download/ial-physics-lane/run-038/` + the receipts dir of record.
+
 ## Verdict (Wave AI, RUN-037 — 2026-11-26)
 
 **Wave AI executes the spec-labels wave: the lane's first per-part spec
@@ -926,20 +1015,27 @@ interpreted.
    Wave AG, RUN-033: 2026-06 01A 33); 0 parts missing — nothing
    fabricated.
 3. **G9 rendered leg** for the WPH11 lane surface (per F105: NOT_RUN never
-   counts as PASS). **RUN-035 status (2026-11-25)**: the leg is BLOCKED in
-   the current environment — the frozen benchmark contract (cases.json v4,
-   175 cases) carries zero ial-physics-19 cases; the G9 corpus reader and
-   the H3-cutover exporter are lane-scoped to the three ADR-037 lanes (no
-   wph11 entry); the syllabai-v2 hub app is absent from the sandbox
-   (agent-browser 0.43.0 present, no hub to drive). The one runnable leg
-   re-ran live GREEN in this environment: static-corpus **175/175 PASS**
-   with both anti-gaming controls DETECTED (mutated fact refused; mutated
-   label refused, original derives), receipts of record
-   `benchmark/receipts/2026-11-25-run0/` (g9-static-receipt/0.1, validator
-   g9-static-check/0.3, benchmark v4) carrying the WPH11 blockage map and
-   the unblocking requirements (hub app + content plane in the environment;
-   a governed WPH11 exporter-lane extension under G-E1..G-E5; the casegen
-   re-derivation for the lane with a benchmark-version bump + LEDGER entry).
+   counts as PASS). **RUN-038 status (2026-11-26, Wave AJ)**: the RUN-035
+   blockage map's three runnable blockers are **CLOSED by governed
+   extension** — the exporter lane is live (`LANES["wph11"]`, all G-E gates
+   green, the reproducibility re-run a byte-level no-op, the staged export
+   at `download/ial-physics-lane/run-038/export/`); the corpus reader entry
+   is live (`LANE_BY_SPEC` + the WPH11 spec-code map + the specimen slug
+   law); the benchmark contract is **v5** (the COMPLETE WPH11 case universe,
+   27 cases derived from the staged export, the 175 v4 igcse cases carried
+   byte-identical, the anti-gaming bump + LEDGER entry). The legs of record
+   (`benchmark/receipts/2026-11-26-run0/`): static-corpus **202/202 PASS**
+   with both anti-gaming controls DETECTED; static-bundles **27/27 PASS at
+   the WPH11 scope** (the igcse bundle scope stays blocked — those bundles
+   of record live in the syllabai-v2 hub repo, disclosed); rendered
+   **NOT_RUN** (the machinery driven live, hub connection refused — its own
+   honesty law: "NOT_RUN is not PASS"); the overall gate **REVIEW** per
+   F105. **The one remaining blocker is the hub app + content plane
+   available in the environment** (odb-verified absent at the tip — no
+   `apps/hub`, no Next.js `package.json` in `main`/`origin/main`'s tree;
+   agent-browser 0.43.0 present, no hub to drive). The RUN-035 v4-era
+   receipts (`benchmark/receipts/2026-11-25-run0/`) remain the historical
+   record of the pre-extension state.
 4. Carried cosmetic/history notes: the Wave-D driver's progress label printed
    `gates=N/7` (fixed to /8 in the Wave-F driver); the Wave-D release declared
    v0.35.0 while the version constant stayed 0.34.0 (bumped to 0.36.0 in Wave

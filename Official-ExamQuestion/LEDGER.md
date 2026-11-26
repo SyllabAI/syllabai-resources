@@ -1426,3 +1426,62 @@ correction is structural and lane-side:
 - Author does not self-merge: the lane sits on task branch
   `t-oeq-ial-physics-1/wave-ai` for operator review; PR materials in the
   wave dossier (`download/ial-physics-lane/wave-ai-spec-labels/`).
+
+## 2026-11-26 — F-IAL-7 (Wave AJ, RUN-038): the G9 rendered-leg run — the WPH11 surface enters the benchmark contract (v5) and the serving export; the RUN-035 blockage map's three runnable blockers closed by governed extension; the rendered leg honestly NOT_RUN on the absent hub
+
+- **The mapped item**: the operator's bare "Proceed" (Discord DM, trace
+  `63ff2ddee00014c5dd52938e03bc02c9`, 2026-11-26T11:11:11Z) mapped 1:1 onto
+  the repository's own next-item pointer per the RUN-037 receipt (open work:
+  the G9 rendered leg, "runnable as its own run on the operator's go") —
+  one item per go signal; the window opened REWOUND (the 24th strike, the
+  seventh window in a row) and the standing bundle protocol
+  (`scripts/rewind24_waveai_recovery.py`) restored main = `0eae63b8` (R0b
+  direction law PASS; R1 bundle sha256 `074e2469…` MATCH; R2 verify OK;
+  R3 fetch; R4 29 wave refs object-verified; R5 clean checkout; R6 ledger
+  `8291fdeb…` MATCH + byte identity; R6b registry re-materialized
+  `5f920035…` MATCH) with `verify_lane_green` 27/27 GREEN, 909/909 (R7)
+  BEFORE the leg.
+- **The exporter lane bootstrap** (`official_examq_export_hub.py`):
+  `LANES["wph11"]` — the first official-only lane (no SME questions.json;
+  the G-E4 passthrough is the honest empty bundle of record, 2 bytes);
+  paper schedules of record (01 = 23 series + specimen; 01A = the three
+  two-variant sessions); lane-scoped month labels (October) + the Specimen
+  law + the IAL curriculum level; the G-E3 census constants of record =
+  the authored-wave census (909 parts / 2,160 marks / 508 questions).
+  All gates green: G-E5 27/27 staging topics = the declared data cut
+  `main@0eae63b8…`; G-E3 27/27; G-E2 sum laws + spec-code shapes (75 parts
+  carry registry codes, all strings); G-E1 the 909-part bootstrap census ==
+  the disclosure of record exactly; G-E1b identity fields; G-E6 601 labels
+  (349 one-level + 252 two-level, 308 path-less — the fail-closed null
+  class); G-E7 93 group stems restored (0 splice-guarded, 0 cuts). The
+  reproducibility re-run is a byte-level no-op. Export of record: 27 sets /
+  508 questions / 909 parts / 868 markPoints / 183 crops / 28 honest stubs;
+  manifest stamped to the data cut. The bootstrap disclosure of record:
+  `download/ial-physics-lane/run-038/export/disclosure-new-census.json`
+  (the bare-census shape the gate compares — {"new","gone","changed"}).
+- **The reader entry** (`official_examq_g9_static_check.py`):
+  `LANE_BY_SPEC` + `wph11 → ial-physics-19`, both spec-code maps + `WPH11`,
+  `parse_topic_slug` admits the specimen series token, and a `--only` case
+  filter joins (mirroring the render check's flag).
+- **The benchmark contract v5** (`official_examq_g9_casegen.py`, the
+  anti-gaming rule: BUMP + this LEDGER entry): the COMPLETE WPH11 case
+  universe (27 cases from the staged export; 3 fact parts + 2 solution
+  facts + label samples per case) + a `--spec` derivation filter; the 175
+  v4 igcse cases carry verbatim (byte-identical, machine-asserted). The
+  sentence-fallback hardening for the emphasis-marked authored-solution
+  class (`**Answer: D.** …`) freezes only sentences that are verbatim
+  substrings of the raw solutionMd (0 violations machine-checked) — never
+  a snippet the surface cannot render.
+- **The legs of record** (`benchmark/receipts/2026-11-26-run0/`):
+  static-corpus 202/202 PASS live (the v5 contract at corpus head
+  `0eae63b8`) with both anti-gaming controls DETECTED; static-bundles
+  27/27 PASS at the WPH11 scope (the igcse bundle scope disclosed-blocked —
+  the hub repo's bundles are absent here); rendered NOT_RUN (driven live,
+  connection refused, its own law: "NOT_RUN is not PASS"); the overall
+  gate REVIEW per F105. **The one remaining blocker: the syllabai-v2 hub
+  app + content plane in the environment** (odb-verified absent at the
+  tip). The lane census is unchanged: 27/27 GREEN, 909/909, zero corpus
+  deltas — the wave touches only the serving/benchmark layer + docs.
+- Author does not self-merge: the lane sits on task branch
+  `t-oeq-ial-physics-1/wave-aj` for operator review; artifacts in
+  `download/ial-physics-lane/run-038/` + the receipts dir of record.

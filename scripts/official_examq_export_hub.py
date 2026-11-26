@@ -277,10 +277,36 @@ _PHYS_MANIFEST_NOTE = (
     "the serving manifest. 55 official sets (17x1P + 16x2P + 11x1PR + 11x2PR), "
     "540 questions, 2,254 parts, all spec-tagged.")
 
+# T-OEQ-IAL-PHYSICS-1 Wave AJ (RUN-038): the WPH11 lane bootstrap note of
+# record (the manifest-side bump the staging law requires — the v2 content
+# PR assembles the full chained note; this is the exporter-side hardcode).
+_WP11_MANIFEST_NOTE = (
+    "ADR-037 exporter at this cut (the WPH11 lane bootstrap - T-OEQ-IAL-PHYSICS-1 "
+    "Wave AJ, RUN-038): the ial-physics-19 lane (WPH11 2018 spec Unit 1, the "
+    "official-only lane) enters the H3-cutover serving export - 27 official sets "
+    "(23 series x01 + 3 x01A + the specimen 01), 508 questions, 909 parts, 2,160 "
+    "marks, every part authored_verified on the solution contract (the G6 "
+    "registry join + the spec-labels wave of record ride inside: 75 parts carry "
+    "their SME-resolved registry spec codes, tagging llm-spec-wave; the remaining "
+    "834 stay pending-llm by the no-guess law - nothing invented). Official-only "
+    "law disclosed: the lane carries no SME questions.json - questions.json is "
+    "the honest empty passthrough (G-E4 proven on the empty bundle of record). "
+    "The lane's G-E3 census constants of record are the authored-wave census "
+    "(909/909, the RUN-033..037 receipts of record). Wave-15 UX doctrine "
+    "governs under ADR-039 fix-and-disclose: best learner experience, values "
+    "never invented.")
+# The WPH11 month labels of record: the IAL autumn sessions print October
+# ("10"), unlike the IGCSE November ("11") — and the specimen slice's series
+# dir is the literal "specimen" (dir_series_override, the Wave-E law).
+_WP11_SERIES_LABEL = {"01": "January", "06": "June", "10": "October"}
+
 
 def series_label(series):
+    if series == "specimen":
+        return "Specimen"
     year, mm = series.split("-")
-    return f"{SERIES_LABEL.get(mm, mm)} {year}"
+    label_map = _WP11_SERIES_LABEL if LANE_SPEC == "wph11" else SERIES_LABEL
+    return f"{label_map.get(mm, mm)} {year}"
 
 
 def part_slug(pn):
@@ -341,19 +367,30 @@ PAPER = os.environ.get("EXAMQ_EXPORT_PAPERS", "1C,2C")   # legacy env (unused by
 LANE_SPEC = "4ch1"
 LANES = {
     "4ch1": dict(lane="igcse-chemistry-19", code="4CH1", prefix="official-4ch1-",
-                 subject="Chemistry", syllabus="2017 (Issue 3)",
+                 subject="Chemistry", syllabus="2017 (Issue 3)", level="IGCSE",
                  topic_seed=lambda series, paper: series,
                  manifest_note=_CHEM_MANIFEST_NOTE),
     "4ph1": dict(lane="igcse-physics-19", code="4PH1", prefix="official-4ph1-",
-                 subject="Physics", syllabus="2017",
+                 subject="Physics", syllabus="2017", level="IGCSE",
                  topic_seed=lambda series, paper: "4ph1-" + series + "-" + paper,
                  manifest_note=_PHYS_MANIFEST_NOTE),
+    # T-OEQ-IAL-PHYSICS-1 Wave AJ (RUN-038): the WPH11 lane bootstrap — the
+    # first official-only lane (no SME questions.json exists for it; the G-E4
+    # passthrough is the honest empty bundle of record). The 01A slices are
+    # the 2025-10/2026-01/2026-06 two-variant sessions (the answer-book
+    # class, the Wave-E laws); the specimen slice lands at series dir
+    # "specimen" (dir_series_override, the Wave-E manifest fallback law).
+    "wph11": dict(lane="ial-physics-19", code="WPH11", prefix="official-wph11-",
+                  subject="Physics", syllabus="2018", level="IAL",
+                  topic_seed=lambda series, paper: "wph11-" + series + "-" + paper,
+                  manifest_note=_WP11_MANIFEST_NOTE),
 }
 
 
 def apply_lane(spec):
-    """Rebind the lane-scoped globals for --spec 4ph1. The 4ch1 branch is the
-    identity (the module constants are already the chemistry values)."""
+    """Rebind the lane-scoped globals for --spec 4ph1 / --spec wph11. The 4ch1
+    branch is the identity (the module constants are already the chemistry
+    values)."""
     global CORPUS, RAW, OFFICIAL_SLUG_PREFIX, PAPER_SERIES, PAPERS, EXPECTED_CENSUS, LANE_SPEC
     cfg = LANES[spec]
     LANE_SPEC = spec
@@ -363,10 +400,14 @@ def apply_lane(spec):
     RAW = ("https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/"
            "Official-ExamQuestion/" + cfg["lane"])
     OFFICIAL_SLUG_PREFIX = cfg["prefix"]
-    PAPER_SERIES = {"1P": list(_PH_SERIES_1P), "2P": list(_PH_SERIES_2P),
-                    "1PR": list(_PH_SERIES_1PR), "2PR": list(_PH_SERIES_2PR)}
+    if spec == "wph11":
+        PAPER_SERIES = {"01": list(_WP11_SERIES_01), "01A": list(_WP11_SERIES_01A)}
+        EXPECTED_CENSUS = _WP11_EXPECTED_CENSUS
+    else:
+        PAPER_SERIES = {"1P": list(_PH_SERIES_1P), "2P": list(_PH_SERIES_2P),
+                        "1PR": list(_PH_SERIES_1PR), "2PR": list(_PH_SERIES_2PR)}
+        EXPECTED_CENSUS = _PH_EXPECTED_CENSUS
     PAPERS = tuple(PAPER_SERIES)
-    EXPECTED_CENSUS = _PH_EXPECTED_CENSUS
     return cfg
 
 
@@ -451,6 +492,57 @@ _PH_SERIES_1P = ["2019-06", "2020-01", "2020-06", "2020-11", "2021-01", "2021-06
 _PH_SERIES_2P = ["2019-06", "2020-01", "2020-06", "2021-01", "2021-06", "2021-11", "2022-01", "2022-06", "2023-01", "2023-06", "2023-11", "2024-06", "2024-11", "2025-06", "2025-11", "2026-06"]
 _PH_SERIES_1PR = ["2019-06", "2020-01", "2020-06", "2021-01", "2022-01", "2022-06", "2023-01", "2023-06", "2024-06", "2025-06", "2026-06"]
 _PH_SERIES_2PR = ["2019-06", "2020-01", "2020-06", "2021-01", "2022-01", "2022-06", "2023-01", "2023-06", "2024-06", "2025-06", "2026-06"]
+
+# WPH11 paper schedules of record (T-OEQ-IAL-PHYSICS-1, the 27-slice tranche):
+# 01 = all 23 series dirs (2019-01..2026-06) + the specimen slice (series dir
+# "specimen", the Wave-E dir_series_override law) = 24 slices; 01A = the
+# three two-variant sessions (2025-10/2026-01/2026-06, the answer-book class)
+# = 3 slices. 27 total — the authored-wave tranche of record.
+_WP11_SERIES_01 = ["2019-01", "2019-06", "2019-10", "2020-01", "2020-06", "2020-10",
+                   "2021-01", "2021-06", "2021-10", "2022-01", "2022-06", "2022-10",
+                   "2023-01", "2023-06", "2023-10", "2024-01", "2024-06", "2024-10",
+                   "2025-01", "2025-06", "2025-10", "2026-01", "2026-06", "specimen"]
+_WP11_SERIES_01A = ["2025-10", "2026-01", "2026-06"]
+
+# WPH11 frozen census of record (G-E3): generated live from the lane's
+# topic.json tree at main@0eae63b8 (the Wave-AI spec-labels tip) —
+# (questions, parts, marks) per slice; the parts column sums to the
+# authored-wave census 909/909 (the RUN-033..037 receipts of record) and the
+# marks column to 27 x 80 = 2,160 (the 80-mark footer law). A mismatch is a
+# hard stop.
+_WP11_EXPECTED_CENSUS = {
+    "01": {
+        "2019-01": (18, 32, 80),
+        "2019-06": (18, 30, 80),
+        "2019-10": (17, 32, 80),
+        "2020-01": (19, 34, 80),
+        "2020-06": (19, 40, 80),
+        "2020-10": (19, 40, 80),
+        "2021-01": (18, 32, 80),
+        "2021-06": (18, 35, 80),
+        "2021-10": (19, 36, 80),
+        "2022-01": (18, 34, 80),
+        "2022-06": (19, 35, 80),
+        "2022-10": (19, 34, 80),
+        "2023-01": (18, 34, 80),
+        "2023-06": (20, 34, 80),
+        "2023-10": (18, 34, 80),
+        "2024-01": (18, 33, 80),
+        "2024-06": (19, 33, 80),
+        "2024-10": (19, 33, 80),
+        "2025-01": (20, 31, 80),
+        "2025-06": (20, 32, 80),
+        "2025-10": (20, 34, 80),
+        "2026-01": (19, 31, 80),
+        "2026-06": (20, 33, 80),
+        "specimen": (19, 32, 80),
+    },
+    "01A": {
+        "2025-10": (19, 33, 80),
+        "2026-01": (19, 35, 80),
+        "2026-06": (19, 33, 80),
+    },
+}
 
 
 def raw_url(series, paper, rel_path):
@@ -1017,7 +1109,7 @@ def export_series(series, paper, topic=None, stem_ledger=None, enrich=None):
         "sectionSlug": "official-past-papers",
         "curriculum": {
             "board": "Pearson Edexcel",
-            "level": "IGCSE",
+            "level": LANES[LANE_SPEC]["level"],
             "subject": LANES[LANE_SPEC]["subject"],
             "code": LANES[LANE_SPEC]["code"],
             "syllabusVersion": LANES[LANE_SPEC]["syllabus"],
@@ -1601,7 +1693,8 @@ def main():
     ap.add_argument("--manifest", default=None,
                     help="manifest.json beside the bundle of record; staged with bumped note")
     ap.add_argument("--spec", default="4ch1", choices=sorted(LANES),
-                    help="corpus lane (Task 22): 4ch1 (default, byte-identical) | 4ph1")
+                    help="corpus lane (Task 22): 4ch1 (default, byte-identical) | "
+                         "4ph1 | wph11 (the Wave-AJ official-only lane bootstrap)")
     ap.add_argument("--source-cut", default=None,
                     help="the data cut this run consumes, main@<40-hex> (F51: REQUIRED "
                          "with --manifest — stamped into importSource.ref and proven by "

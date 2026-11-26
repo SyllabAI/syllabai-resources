@@ -1,8 +1,8 @@
 {
  "benchmark_schema": "syllabai.g9-benchmark-cases/0.1",
- "benchmark_version": 4,
+ "benchmark_version": 5,
  "validator_version": "g9-render-check/0.7",
- "note": "Frozen rendered-question benchmark contract. Expected facts derived from the syllabai-v2 hub official bundles of record (H3-cutover exports of the resources corpus of record). Re-derive only via official_examq_g9_casegen.py with a benchmark_version BUMP + LEDGER entry (anti-gaming rule). v4 (F129): the all-papers contract — every official paper of the three ADR-037 lanes is a frozen case, with the 0.7 census expectations.",
+ "note": "Frozen rendered-question benchmark contract. Expected facts derived from the syllabai-v2 hub official bundles of record (H3-cutover exports of the resources corpus of record). Re-derive only via official_examq_g9_casegen.py with a benchmark_version BUMP + LEDGER entry (anti-gaming rule). v4 (F129): the all-papers contract — every official paper of the three ADR-037 lanes is a frozen case, with the 0.7 census expectations. v5 (Wave AJ, RUN-038): the WPH11 lane joins — every official paper of ial-physics-19 (27 sets) is a frozen case derived from the staged WPH11 export bundles of record (the RUN-038 bootstrap export, all G-E gates live, data cut main@0eae63b8...); the 175 v4 igcse cases carry verbatim (byte-identical case objects).",
  "cases": [
   {
    "id": "chemistry-1c-2019-06",
@@ -18187,6 +18187,2931 @@
      "part_id": "offp_2026-06_02r_4",
      "label": null,
      "text_start": "A particle P is moving along a straight line.",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2019-01",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2019-01",
+   "topic_id": "off_3e52e9d2f507",
+   "paper": {
+    "date": "January 2019",
+    "number": "WPH11/01"
+   },
+   "paper_key": "january-2019-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/january-2019-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=18, parts=32, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 18,
+    "parts": 32,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 5,
+    "crop_required_stubs": 1,
+    "mark_points": 31,
+    "crop_imgs_inlined": 5,
+    "solutions": 32,
+    "labelled_parts": 20,
+    "question_ids": [
+     "offq_2019-01_01_1",
+     "offq_2019-01_01_2",
+     "offq_2019-01_01_3",
+     "offq_2019-01_01_4",
+     "offq_2019-01_01_5",
+     "offq_2019-01_01_6",
+     "offq_2019-01_01_7",
+     "offq_2019-01_01_8",
+     "offq_2019-01_01_9",
+     "offq_2019-01_01_10",
+     "offq_2019-01_01_11",
+     "offq_2019-01_01_12",
+     "offq_2019-01_01_13",
+     "offq_2019-01_01_14",
+     "offq_2019-01_01_15",
+     "offq_2019-01_01_16",
+     "offq_2019-01_01_17",
+     "offq_2019-01_01_18"
+    ],
+    "content_imgs_inlined": 5,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2019-01_01_1",
+     "snippet": "Which of the following is a vector quantity?"
+    },
+    {
+     "part_id": "offp_2019-01_01_2",
+     "snippet": "Which of the following is equivalent to 1 kilowatt-hour?"
+    },
+    {
+     "part_id": "offp_2019-01_01_3",
+     "snippet": "Stokes’ law can be used to determine the frictional force on an object moving through a fluid."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2019-01_01_1",
+     "snippet": "Displacement has both a magnitude and a direction, which is exactly what defines a vector."
+    },
+    {
+     "part_id": "offp_2019-01_01_2",
+     "snippet": "B also carries the wrong unit: the watt measures power, not energy."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2019-01_01_1",
+    "correct_label": "D",
+    "correct_text_snippet": "displacement",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2019-01_01_16-a-i",
+     "label": "(a)(i)",
+     "text_start": "In 2016, the European Space Agency sent the Schiaparelli probe to Mars.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2019-01_01_12-a",
+     "label": "(a)",
+     "text_start": "A student carries out an experiment to determine a value for g, the acceleration of free fall.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2019-01_01_1",
+     "label": null,
+     "text_start": "Which of the following is a vector quantity?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2019-06",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2019-06",
+   "topic_id": "off_75625f9f5284",
+   "paper": {
+    "date": "June 2019",
+    "number": "WPH11/01"
+   },
+   "paper_key": "june-2019-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/june-2019-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=18, parts=30, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 18,
+    "parts": 30,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 4,
+    "crop_required_stubs": 6,
+    "mark_points": 28,
+    "crop_imgs_inlined": 4,
+    "solutions": 30,
+    "labelled_parts": 18,
+    "question_ids": [
+     "offq_2019-06_01_1",
+     "offq_2019-06_01_2",
+     "offq_2019-06_01_3",
+     "offq_2019-06_01_4",
+     "offq_2019-06_01_5",
+     "offq_2019-06_01_6",
+     "offq_2019-06_01_7",
+     "offq_2019-06_01_8",
+     "offq_2019-06_01_9",
+     "offq_2019-06_01_10",
+     "offq_2019-06_01_11",
+     "offq_2019-06_01_12",
+     "offq_2019-06_01_13",
+     "offq_2019-06_01_14",
+     "offq_2019-06_01_15",
+     "offq_2019-06_01_16",
+     "offq_2019-06_01_17",
+     "offq_2019-06_01_18"
+    ],
+    "content_imgs_inlined": 4,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2019-06_01_1",
+     "snippet": "Quantities in physics are classified as either vectors or scalars."
+    },
+    {
+     "part_id": "offp_2019-06_01_2",
+     "snippet": "Once in orbit above the Earth’s atmosphere, the engines on a space rocket are switched off."
+    },
+    {
+     "part_id": "offp_2019-06_01_3",
+     "snippet": "A sphere of weight 2.5 N floats in water with ½ of its volume beneath the surface."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2019-06_01_1",
+     "snippet": "A scalar quantity is specified completely by a magnitude with a unit, while a vector also needs a direction."
+    },
+    {
+     "part_id": "offp_2019-06_01_2",
+     "snippet": "A is wrong because the velocity is changing, not uniform."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2019-06_01_1",
+    "correct_label": "D",
+    "correct_text_snippet": "kg m−3",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2019-06_01_14-a-i",
+     "label": "(a)(i)",
+     "text_start": "A firework is launched into the air and explodes once it reaches a maximum height.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2019-06_01_13-a",
+     "label": "(a)",
+     "text_start": "A swimmer swims a 100 m race.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2019-06_01_1",
+     "label": null,
+     "text_start": "Quantities in physics are classified as either vectors or scalars.",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2019-10",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2019-10",
+   "topic_id": "off_994765629a44",
+   "paper": {
+    "date": "October 2019",
+    "number": "WPH11/01"
+   },
+   "paper_key": "october-2019-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/october-2019-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=17, parts=32, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 17,
+    "parts": 32,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 7,
+    "crop_required_stubs": 2,
+    "mark_points": 28,
+    "crop_imgs_inlined": 7,
+    "solutions": 32,
+    "labelled_parts": 21,
+    "question_ids": [
+     "offq_2019-10_01_1",
+     "offq_2019-10_01_2",
+     "offq_2019-10_01_3",
+     "offq_2019-10_01_4",
+     "offq_2019-10_01_5",
+     "offq_2019-10_01_6",
+     "offq_2019-10_01_7",
+     "offq_2019-10_01_8",
+     "offq_2019-10_01_9",
+     "offq_2019-10_01_10",
+     "offq_2019-10_01_11",
+     "offq_2019-10_01_12",
+     "offq_2019-10_01_13",
+     "offq_2019-10_01_14",
+     "offq_2019-10_01_15",
+     "offq_2019-10_01_16",
+     "offq_2019-10_01_17"
+    ],
+    "content_imgs_inlined": 7,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2019-10_01_1",
+     "snippet": "Which row of the table gives the meaning of the stated unit prefixes?"
+    },
+    {
+     "part_id": "offp_2019-10_01_2",
+     "snippet": "All quantities may be expressed in terms of SI base units."
+    },
+    {
+     "part_id": "offp_2019-10_01_3",
+     "snippet": "A student measured the diameter of a length of wire in order to determine its cross-sectional area."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2019-10_01_1",
+     "snippet": "The correct row must therefore pair micro with 10⁻⁶ and centi with 10⁻², and that is row A."
+    },
+    {
+     "part_id": "offp_2019-10_01_2",
+     "snippet": "A moment is a force multiplied by a perpendicular distance."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2019-10_01_1",
+    "correct_label": "A",
+    "correct_text_snippet": "10−6 10−2",
+    "distractor_label": "B"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2019-10_01_14-a-ii",
+     "label": "(a)(ii)",
+     "text_start": "Explain what would happen to the boat in windy weather if the centre of gravity G were higher.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2019-10_01_12-a",
+     "label": "(a)",
+     "text_start": "A student set up the apparatus shown.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2019-10_01_1",
+     "label": null,
+     "text_start": "Which row of the table gives the meaning of the stated unit prefixes?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2020-01",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2020-01",
+   "topic_id": "off_6e51c7c7a2df",
+   "paper": {
+    "date": "January 2020",
+    "number": "WPH11/01"
+   },
+   "paper_key": "january-2020-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/january-2020-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=34, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 34,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 6,
+    "crop_required_stubs": 1,
+    "mark_points": 32,
+    "crop_imgs_inlined": 6,
+    "solutions": 34,
+    "labelled_parts": 22,
+    "question_ids": [
+     "offq_2020-01_01_1",
+     "offq_2020-01_01_2",
+     "offq_2020-01_01_3",
+     "offq_2020-01_01_4",
+     "offq_2020-01_01_5",
+     "offq_2020-01_01_6",
+     "offq_2020-01_01_7",
+     "offq_2020-01_01_8",
+     "offq_2020-01_01_9",
+     "offq_2020-01_01_10",
+     "offq_2020-01_01_11",
+     "offq_2020-01_01_12",
+     "offq_2020-01_01_13",
+     "offq_2020-01_01_14",
+     "offq_2020-01_01_15",
+     "offq_2020-01_01_16",
+     "offq_2020-01_01_17",
+     "offq_2020-01_01_18",
+     "offq_2020-01_01_19"
+    ],
+    "content_imgs_inlined": 6,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2020-01_01_1",
+     "snippet": "Which of the following quantities has the SI base units kg m2 s−3?"
+    },
+    {
+     "part_id": "offp_2020-01_01_2",
+     "snippet": "Which of the following statements describes the gravitational field strength acting on a body at a point?"
+    },
+    {
+     "part_id": "offp_2020-01_01_3",
+     "snippet": "The diagrams below show the velocity of an object before and after a force is applied."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2020-01_01_1",
+     "snippet": "B is wrong because momentum is mass times velocity, kg m s⁻¹."
+    },
+    {
+     "part_id": "offp_2020-01_01_2",
+     "snippet": "The definition that pairs force with the mass that feels it is B."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2020-01_01_1",
+    "correct_label": "C",
+    "correct_text_snippet": "power",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2020-01_01_16-a-i",
+     "label": "(a)(i)",
+     "text_start": "Popcorn kernels contain water.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2020-01_01_12-b",
+     "label": "(b)",
+     "text_start": "A sphere falls through water at a constant speed of 0.50 m s−1.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2020-01_01_1",
+     "label": null,
+     "text_start": "Which of the following quantities has the SI base units kg m2 s−3?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2020-06",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2020-06",
+   "topic_id": "off_e346fbd2f9dc",
+   "paper": {
+    "date": "June 2020",
+    "number": "WPH11/01"
+   },
+   "paper_key": "june-2020-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/june-2020-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=40, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 40,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 8,
+    "crop_required_stubs": 0,
+    "mark_points": 37,
+    "crop_imgs_inlined": 8,
+    "solutions": 40,
+    "labelled_parts": 29,
+    "question_ids": [
+     "offq_2020-06_01_1",
+     "offq_2020-06_01_2",
+     "offq_2020-06_01_3",
+     "offq_2020-06_01_4",
+     "offq_2020-06_01_5",
+     "offq_2020-06_01_6",
+     "offq_2020-06_01_7",
+     "offq_2020-06_01_8",
+     "offq_2020-06_01_9",
+     "offq_2020-06_01_10",
+     "offq_2020-06_01_11",
+     "offq_2020-06_01_12",
+     "offq_2020-06_01_13",
+     "offq_2020-06_01_14",
+     "offq_2020-06_01_15",
+     "offq_2020-06_01_16",
+     "offq_2020-06_01_17",
+     "offq_2020-06_01_18",
+     "offq_2020-06_01_19"
+    ],
+    "content_imgs_inlined": 8,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2020-06_01_1",
+     "snippet": "Which of the following units is only used with vector quantities?"
+    },
+    {
+     "part_id": "offp_2020-06_01_2",
+     "snippet": "A box was placed at the top of a ramp and released."
+    },
+    {
+     "part_id": "offp_2020-06_01_3",
+     "snippet": "A roller coaster car stops momentarily at P before descending towards Q."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2020-06_01_1",
+     "snippet": "A is wrong because the joule measures energy or work done, and energy has no direction — it is a scalar."
+    },
+    {
+     "part_id": "offp_2020-06_01_2",
+     "snippet": "D is wrong for the same reason about W."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2020-06_01_1",
+    "correct_label": "C",
+    "correct_text_snippet": "N",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2020-06_01_15-a-ii",
+     "label": "(a)(ii)",
+     "text_start": "Another student suggested using an additional rubber band halfway between the top and bottom rubber bands.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2020-06_01_11-a",
+     "label": "(a)",
+     "text_start": "Every litre of fuel used in a car engine releases 32 MJ of energy.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2020-06_01_1",
+     "label": null,
+     "text_start": "Which of the following units is only used with vector quantities?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2020-10",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2020-10",
+   "topic_id": "off_30205b2ce009",
+   "paper": {
+    "date": "October 2020",
+    "number": "WPH11/01"
+   },
+   "paper_key": "october-2020-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/october-2020-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=40, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 40,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 8,
+    "crop_required_stubs": 0,
+    "mark_points": 37,
+    "crop_imgs_inlined": 8,
+    "solutions": 40,
+    "labelled_parts": 29,
+    "question_ids": [
+     "offq_2020-10_01_1",
+     "offq_2020-10_01_2",
+     "offq_2020-10_01_3",
+     "offq_2020-10_01_4",
+     "offq_2020-10_01_5",
+     "offq_2020-10_01_6",
+     "offq_2020-10_01_7",
+     "offq_2020-10_01_8",
+     "offq_2020-10_01_9",
+     "offq_2020-10_01_10",
+     "offq_2020-10_01_11",
+     "offq_2020-10_01_12",
+     "offq_2020-10_01_13",
+     "offq_2020-10_01_14",
+     "offq_2020-10_01_15",
+     "offq_2020-10_01_16",
+     "offq_2020-10_01_17",
+     "offq_2020-10_01_18",
+     "offq_2020-10_01_19"
+    ],
+    "content_imgs_inlined": 8,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2020-10_01_1",
+     "snippet": "Which of the following units is only used with vector quantities?"
+    },
+    {
+     "part_id": "offp_2020-10_01_2",
+     "snippet": "A box was placed at the top of a ramp and released."
+    },
+    {
+     "part_id": "offp_2020-10_01_3",
+     "snippet": "A roller coaster car stops momentarily at P before descending towards Q."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2020-10_01_1",
+     "snippet": "That is why the newton, option C, belongs only to vector quantities."
+    },
+    {
+     "part_id": "offp_2020-10_01_2",
+     "snippet": "A third-law pair always consists of the two sides of a single interaction, acting on two different bodies."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2020-10_01_1",
+    "correct_label": "C",
+    "correct_text_snippet": "N",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2020-10_01_15-a-ii",
+     "label": "(a)(ii)",
+     "text_start": "Another student suggested using an additional rubber band halfway between the top and bottom rubber bands.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2020-10_01_11-a",
+     "label": "(a)",
+     "text_start": "Every litre of fuel used in a car engine releases 32 MJ of energy.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2020-10_01_1",
+     "label": null,
+     "text_start": "Which of the following units is only used with vector quantities?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2021-01",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2021-01",
+   "topic_id": "off_c39fde2b5c35",
+   "paper": {
+    "date": "January 2021",
+    "number": "WPH11/01"
+   },
+   "paper_key": "january-2021-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/january-2021-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=18, parts=32, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 18,
+    "parts": 32,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 5,
+    "crop_required_stubs": 2,
+    "mark_points": 32,
+    "crop_imgs_inlined": 5,
+    "solutions": 32,
+    "labelled_parts": 21,
+    "question_ids": [
+     "offq_2021-01_01_1",
+     "offq_2021-01_01_2",
+     "offq_2021-01_01_3",
+     "offq_2021-01_01_4",
+     "offq_2021-01_01_5",
+     "offq_2021-01_01_6",
+     "offq_2021-01_01_7",
+     "offq_2021-01_01_8",
+     "offq_2021-01_01_9",
+     "offq_2021-01_01_10",
+     "offq_2021-01_01_11",
+     "offq_2021-01_01_12",
+     "offq_2021-01_01_13",
+     "offq_2021-01_01_14",
+     "offq_2021-01_01_15",
+     "offq_2021-01_01_16",
+     "offq_2021-01_01_17",
+     "offq_2021-01_01_18"
+    ],
+    "content_imgs_inlined": 5,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2021-01_01_1",
+     "snippet": "A car is moving towards a stop sign at a speed of 25 m s−1."
+    },
+    {
+     "part_id": "offp_2021-01_01_2",
+     "snippet": "Which of the following gives the energy in joules dissipated by air resistance?"
+    },
+    {
+     "part_id": "offp_2021-01_01_3",
+     "snippet": "The graph shows how the acceleration a of an object varies with time t."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2021-01_01_1",
+     "snippet": "Option C is the only row that squares the speed and keeps the single stopping distance in the denominator."
+    },
+    {
+     "part_id": "offp_2021-01_01_4",
+     "snippet": "For a ball bearing released from rest, s = ½gt²."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2021-01_01_2",
+    "correct_label": "C",
+    "correct_text_snippet": "8.2 × 9.81 × 25 − 0.5 × 8.2 × 202",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2021-01_01_14-a-i",
+     "label": "(a)(i)",
+     "text_start": "The photograph shows a fireboat used to put out fires on ships at sea.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2021-01_01_11-a",
+     "label": "(a)",
+     "text_start": "A uniform plank of length 4.0 m is pivoted 0.90 m from one end.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2021-01_01_1",
+     "label": null,
+     "text_start": "A car is moving towards a stop sign at a speed of 25 m s−1.",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2021-06",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2021-06",
+   "topic_id": "off_97f4b8a00f98",
+   "paper": {
+    "date": "June 2021",
+    "number": "WPH11/01"
+   },
+   "paper_key": "june-2021-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/june-2021-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=18, parts=35, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 18,
+    "parts": 35,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 6,
+    "crop_required_stubs": 1,
+    "mark_points": 34,
+    "crop_imgs_inlined": 6,
+    "solutions": 35,
+    "labelled_parts": 24,
+    "question_ids": [
+     "offq_2021-06_01_1",
+     "offq_2021-06_01_2",
+     "offq_2021-06_01_3",
+     "offq_2021-06_01_4",
+     "offq_2021-06_01_5",
+     "offq_2021-06_01_6",
+     "offq_2021-06_01_7",
+     "offq_2021-06_01_8",
+     "offq_2021-06_01_9",
+     "offq_2021-06_01_10",
+     "offq_2021-06_01_11",
+     "offq_2021-06_01_12",
+     "offq_2021-06_01_13",
+     "offq_2021-06_01_14",
+     "offq_2021-06_01_15",
+     "offq_2021-06_01_16",
+     "offq_2021-06_01_17",
+     "offq_2021-06_01_18"
+    ],
+    "content_imgs_inlined": 6,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2021-06_01_1",
+     "snippet": "Which of the following is a scalar quantity?"
+    },
+    {
+     "part_id": "offp_2021-06_01_2",
+     "snippet": "A cylinder of aluminium has a weight of 35.0 N and a volume of 1.32 × 10−3 m3 ."
+    },
+    {
+     "part_id": "offp_2021-06_01_3",
+     "snippet": "A van travels along a straight, horizontal road at a constant velocity."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2021-06_01_2",
+     "snippet": "Dividing the weight by the gravitational field strength gives the mass: 35.0 ÷ 9.81 = 3.57 kg."
+    },
+    {
+     "part_id": "offp_2021-06_01_4",
+     "snippet": "A is wrong because it multiplies by both the efficiency and the time, giving units of J."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2021-06_01_1",
+    "correct_label": "D",
+    "correct_text_snippet": "kinetic energy",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2021-06_01_13-a-i",
+     "label": "(a)(i)",
+     "text_start": "The photograph shows a submarine below the surface of the sea.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2021-06_01_11-b",
+     "label": "(b)",
+     "text_start": "Calculate the velocity of the second carriage before the collision.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2021-06_01_1",
+     "label": null,
+     "text_start": "Which of the following is a scalar quantity?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2021-10",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2021-10",
+   "topic_id": "off_4631b286937d",
+   "paper": {
+    "date": "October 2021",
+    "number": "WPH11/01"
+   },
+   "paper_key": "october-2021-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/october-2021-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=36, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 36,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 7,
+    "crop_required_stubs": 1,
+    "mark_points": 33,
+    "crop_imgs_inlined": 7,
+    "solutions": 36,
+    "labelled_parts": 25,
+    "question_ids": [
+     "offq_2021-10_01_1",
+     "offq_2021-10_01_2",
+     "offq_2021-10_01_3",
+     "offq_2021-10_01_4",
+     "offq_2021-10_01_5",
+     "offq_2021-10_01_6",
+     "offq_2021-10_01_7",
+     "offq_2021-10_01_8",
+     "offq_2021-10_01_9",
+     "offq_2021-10_01_10",
+     "offq_2021-10_01_11",
+     "offq_2021-10_01_12",
+     "offq_2021-10_01_13",
+     "offq_2021-10_01_14",
+     "offq_2021-10_01_15",
+     "offq_2021-10_01_16",
+     "offq_2021-10_01_17",
+     "offq_2021-10_01_18",
+     "offq_2021-10_01_19"
+    ],
+    "content_imgs_inlined": 7,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2021-10_01_1",
+     "snippet": "Graphs can be used to represent the motion of an object."
+    },
+    {
+     "part_id": "offp_2021-10_01_2",
+     "snippet": "A massive star exerts a gravitational force Fstar on a small distant planet."
+    },
+    {
+     "part_id": "offp_2021-10_01_3",
+     "snippet": "Two different springs, S1 and S2, are suspended from a fixed support."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2021-10_01_1",
+     "snippet": "On a displacement–time graph the gradient is the rate of change of displacement, which is the velocity."
+    },
+    {
+     "part_id": "offp_2021-10_01_2",
+     "snippet": "Row C gives Fplanet = Fstar with opposite directions, which is exactly this relationship."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2021-10_01_1",
+    "correct_label": "B",
+    "correct_text_snippet": "velocity acceleration",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2021-10_01_13-b-i",
+     "label": "(b)(i)",
+     "text_start": "The slope has a total length of 60 m.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2021-10_01_11-a",
+     "label": "(a)",
+     "text_start": "A toy car is released from rest and rolls down a slope, as shown.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2021-10_01_1",
+     "label": null,
+     "text_start": "Graphs can be used to represent the motion of an object.",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2022-01",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2022-01",
+   "topic_id": "off_d9171779c1ee",
+   "paper": {
+    "date": "January 2022",
+    "number": "WPH11/01"
+   },
+   "paper_key": "january-2022-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/january-2022-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=18, parts=34, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 18,
+    "parts": 34,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 10,
+    "crop_required_stubs": 0,
+    "mark_points": 33,
+    "crop_imgs_inlined": 10,
+    "solutions": 34,
+    "labelled_parts": 23,
+    "question_ids": [
+     "offq_2022-01_01_1",
+     "offq_2022-01_01_2",
+     "offq_2022-01_01_3",
+     "offq_2022-01_01_4",
+     "offq_2022-01_01_5",
+     "offq_2022-01_01_6",
+     "offq_2022-01_01_7",
+     "offq_2022-01_01_8",
+     "offq_2022-01_01_9",
+     "offq_2022-01_01_10",
+     "offq_2022-01_01_11",
+     "offq_2022-01_01_12",
+     "offq_2022-01_01_13",
+     "offq_2022-01_01_14",
+     "offq_2022-01_01_15",
+     "offq_2022-01_01_16",
+     "offq_2022-01_01_17",
+     "offq_2022-01_01_18"
+    ],
+    "content_imgs_inlined": 10,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2022-01_01_1",
+     "snippet": "The displacement-time graph for the student is shown."
+    },
+    {
+     "part_id": "offp_2022-01_01_2",
+     "snippet": "Physical quantities may be vectors or scalars."
+    },
+    {
+     "part_id": "offp_2022-01_01_3",
+     "snippet": "The velocity-time graph for a particle is shown."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2022-01_01_1",
+     "snippet": "Answer: A, a final displacement of 2.0 m and a velocity of 0.5 m s⁻¹."
+    },
+    {
+     "part_id": "offp_2022-01_01_2",
+     "snippet": "Force and acceleration are vectors and mass is a scalar."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2022-01_01_1",
+    "correct_label": "A",
+    "correct_text_snippet": "2.0 0.5",
+    "distractor_label": "B"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2022-01_01_11-b-i",
+     "label": "(b)(i)",
+     "text_start": "Before the collision, asteroid A had a velocity of 2.19 × 103 m s−1 and a momentum of 1.80 × 1017 kg m s−1.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2022-01_01_11-a",
+     "label": "(a)",
+     "text_start": "A slow moving asteroid A was hit by a faster asteroid B.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2022-01_01_1",
+     "label": null,
+     "text_start": "A student walks for 6 seconds.",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2022-06",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2022-06",
+   "topic_id": "off_173466763cf6",
+   "paper": {
+    "date": "June 2022",
+    "number": "WPH11/01"
+   },
+   "paper_key": "june-2022-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/june-2022-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=35, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 35,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 7,
+    "crop_required_stubs": 4,
+    "mark_points": 34,
+    "crop_imgs_inlined": 7,
+    "solutions": 35,
+    "labelled_parts": 24,
+    "question_ids": [
+     "offq_2022-06_01_1",
+     "offq_2022-06_01_2",
+     "offq_2022-06_01_3",
+     "offq_2022-06_01_4",
+     "offq_2022-06_01_5",
+     "offq_2022-06_01_6",
+     "offq_2022-06_01_7",
+     "offq_2022-06_01_8",
+     "offq_2022-06_01_9",
+     "offq_2022-06_01_10",
+     "offq_2022-06_01_11",
+     "offq_2022-06_01_12",
+     "offq_2022-06_01_13",
+     "offq_2022-06_01_14",
+     "offq_2022-06_01_15",
+     "offq_2022-06_01_16",
+     "offq_2022-06_01_17",
+     "offq_2022-06_01_18",
+     "offq_2022-06_01_19"
+    ],
+    "content_imgs_inlined": 7,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2022-06_01_1",
+     "snippet": "A machine has a power of 750 W and transfers 150 kJ of energy during a time t."
+    },
+    {
+     "part_id": "offp_2022-06_01_2",
+     "snippet": "A sphere falls through a viscous liquid as shown."
+    },
+    {
+     "part_id": "offp_2022-06_01_3",
+     "snippet": "Which of the following is a scalar quantity?"
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2022-06_01_1",
+     "snippet": "Answer: C, the expression (150 × 1000) ÷ 750."
+    },
+    {
+     "part_id": "offp_2022-06_01_2",
+     "snippet": "Answer: B, upthrust constant and viscous drag increasing."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2022-06_01_2",
+    "correct_label": "B",
+    "correct_text_snippet": "constant increasing",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2022-06_01_12-b-i",
+     "label": "(b)(i)",
+     "text_start": "The elastic limit of a steel cable was reached when a force of 13.4 × 106 N was applied.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2022-06_01_11-a",
+     "label": "(a)",
+     "text_start": "A disc of mass m is held stationary by a force F exerted by a magnetic base, as shown.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2022-06_01_1",
+     "label": null,
+     "text_start": "A machine has a power of 750 W and transfers 150 kJ of energy during a time t.",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2022-10",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2022-10",
+   "topic_id": "off_51522b2c3c67",
+   "paper": {
+    "date": "October 2022",
+    "number": "WPH11/01"
+   },
+   "paper_key": "october-2022-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/october-2022-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=34, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 34,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 4,
+    "crop_required_stubs": 0,
+    "mark_points": 32,
+    "crop_imgs_inlined": 4,
+    "solutions": 34,
+    "labelled_parts": 24,
+    "question_ids": [
+     "offq_2022-10_01_1",
+     "offq_2022-10_01_2",
+     "offq_2022-10_01_3",
+     "offq_2022-10_01_4",
+     "offq_2022-10_01_5",
+     "offq_2022-10_01_6",
+     "offq_2022-10_01_7",
+     "offq_2022-10_01_8",
+     "offq_2022-10_01_9",
+     "offq_2022-10_01_10",
+     "offq_2022-10_01_11",
+     "offq_2022-10_01_12",
+     "offq_2022-10_01_13",
+     "offq_2022-10_01_14",
+     "offq_2022-10_01_15",
+     "offq_2022-10_01_16",
+     "offq_2022-10_01_17",
+     "offq_2022-10_01_18",
+     "offq_2022-10_01_19"
+    ],
+    "content_imgs_inlined": 4,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2022-10_01_1",
+     "snippet": "Which of the following quantities is given by the area under a velocity-time graph?"
+    },
+    {
+     "part_id": "offp_2022-10_01_2",
+     "snippet": "Which of the following quantities is a vector?"
+    },
+    {
+     "part_id": "offp_2022-10_01_4",
+     "snippet": "A car accelerated along a straight road."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2022-10_01_1",
+     "snippet": "Answer: B, displacement."
+    },
+    {
+     "part_id": "offp_2022-10_01_2",
+     "snippet": "B is wrong because mass measures the quantity of matter in a body and has no directional sense at all."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2022-10_01_1",
+    "correct_label": "B",
+    "correct_text_snippet": "displacement",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2022-10_01_12-b-i",
+     "label": "(b)(i)",
+     "text_start": "The student added slotted masses to the wire and determined the corresponding extensions.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2022-10_01_11-a",
+     "label": "(a)",
+     "text_start": "The engine of a motor boat provides a constant horizontal force.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2022-10_01_1",
+     "label": null,
+     "text_start": "Which of the following quantities is given by the area under a velocity-time graph?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2023-01",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2023-01",
+   "topic_id": "off_7a6242bf5453",
+   "paper": {
+    "date": "January 2023",
+    "number": "WPH11/01"
+   },
+   "paper_key": "january-2023-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/january-2023-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=18, parts=34, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 18,
+    "parts": 34,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 3,
+    "crop_required_stubs": 0,
+    "mark_points": 32,
+    "crop_imgs_inlined": 3,
+    "solutions": 34,
+    "labelled_parts": 23,
+    "question_ids": [
+     "offq_2023-01_01_1",
+     "offq_2023-01_01_2",
+     "offq_2023-01_01_3",
+     "offq_2023-01_01_4",
+     "offq_2023-01_01_5",
+     "offq_2023-01_01_6",
+     "offq_2023-01_01_7",
+     "offq_2023-01_01_8",
+     "offq_2023-01_01_9",
+     "offq_2023-01_01_10",
+     "offq_2023-01_01_11",
+     "offq_2023-01_01_12",
+     "offq_2023-01_01_13",
+     "offq_2023-01_01_14",
+     "offq_2023-01_01_15",
+     "offq_2023-01_01_16",
+     "offq_2023-01_01_17",
+     "offq_2023-01_01_18"
+    ],
+    "content_imgs_inlined": 3,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2023-01_01_1",
+     "snippet": "Which of the following is a scalar quantity?"
+    },
+    {
+     "part_id": "offp_2023-01_01_2",
+     "snippet": "Which of the following describes gravitational field strength?"
+    },
+    {
+     "part_id": "offp_2023-01_01_3",
+     "snippet": "An object of mass m is resting on top of a spring."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2023-01_01_2",
+     "snippet": "Answer: A, weight per unit mass."
+    },
+    {
+     "part_id": "offp_2023-01_01_3",
+     "snippet": "D is wrong because it adds the terms correctly but still omits the half on the elastic-energy side."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2023-01_01_1",
+    "correct_label": "C",
+    "correct_text_snippet": "power",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2023-01_01_13-a-i",
+     "label": "(a)(i)",
+     "text_start": "A builder is making a path using uniform rectangular stones.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2023-01_01_12-a",
+     "label": "(a)",
+     "text_start": "A student determined the viscosity of a liquid using the falling-ball method.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2023-01_01_1",
+     "label": null,
+     "text_start": "Which of the following is a scalar quantity?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2023-06",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2023-06",
+   "topic_id": "off_6798fbbc3e6a",
+   "paper": {
+    "date": "June 2023",
+    "number": "WPH11/01"
+   },
+   "paper_key": "june-2023-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/june-2023-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=20, parts=34, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 20,
+    "parts": 34,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 7,
+    "crop_required_stubs": 0,
+    "mark_points": 33,
+    "crop_imgs_inlined": 7,
+    "solutions": 34,
+    "labelled_parts": 21,
+    "question_ids": [
+     "offq_2023-06_01_1",
+     "offq_2023-06_01_2",
+     "offq_2023-06_01_3",
+     "offq_2023-06_01_4",
+     "offq_2023-06_01_5",
+     "offq_2023-06_01_6",
+     "offq_2023-06_01_7",
+     "offq_2023-06_01_8",
+     "offq_2023-06_01_9",
+     "offq_2023-06_01_10",
+     "offq_2023-06_01_11",
+     "offq_2023-06_01_12",
+     "offq_2023-06_01_13",
+     "offq_2023-06_01_14",
+     "offq_2023-06_01_15",
+     "offq_2023-06_01_16",
+     "offq_2023-06_01_17",
+     "offq_2023-06_01_18",
+     "offq_2023-06_01_19",
+     "offq_2023-06_01_20"
+    ],
+    "content_imgs_inlined": 7,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2023-06_01_1",
+     "snippet": "Which of the following is a vector quantity?"
+    },
+    {
+     "part_id": "offp_2023-06_01_2",
+     "snippet": "The wind exerts a force of 225 N on a windsurfer."
+    },
+    {
+     "part_id": "offp_2023-06_01_3",
+     "snippet": "A student applies a force to a copper wire."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2023-06_01_2",
+     "snippet": "Answer: B, 225 × 450 × cos 40°."
+    },
+    {
+     "part_id": "offp_2023-06_01_3",
+     "snippet": "Answer: C, length 2x with diameter D."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2023-06_01_1",
+    "correct_label": "D",
+    "correct_text_snippet": "weight",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2023-06_01_12-a-i",
+     "label": "(a)(i)",
+     "text_start": "A man dives from a platform into a swimming pool.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2023-06_01_12-a-ii",
+     "label": "(a)(ii)",
+     "text_start": "Determine the vertical velocity of the man as he enters the water.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2023-06_01_1",
+     "label": null,
+     "text_start": "Which of the following is a vector quantity?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2023-10",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2023-10",
+   "topic_id": "off_a93d45909714",
+   "paper": {
+    "date": "October 2023",
+    "number": "WPH11/01"
+   },
+   "paper_key": "october-2023-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/october-2023-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=18, parts=34, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 18,
+    "parts": 34,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 7,
+    "crop_required_stubs": 0,
+    "mark_points": 32,
+    "crop_imgs_inlined": 7,
+    "solutions": 34,
+    "labelled_parts": 24,
+    "question_ids": [
+     "offq_2023-10_01_1",
+     "offq_2023-10_01_2",
+     "offq_2023-10_01_3",
+     "offq_2023-10_01_4",
+     "offq_2023-10_01_5",
+     "offq_2023-10_01_6",
+     "offq_2023-10_01_7",
+     "offq_2023-10_01_8",
+     "offq_2023-10_01_9",
+     "offq_2023-10_01_10",
+     "offq_2023-10_01_11",
+     "offq_2023-10_01_12",
+     "offq_2023-10_01_13",
+     "offq_2023-10_01_14",
+     "offq_2023-10_01_15",
+     "offq_2023-10_01_16",
+     "offq_2023-10_01_17",
+     "offq_2023-10_01_18"
+    ],
+    "content_imgs_inlined": 7,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2023-10_01_1",
+     "snippet": "A quantity is either a scalar or a vector."
+    },
+    {
+     "part_id": "offp_2023-10_01_2",
+     "snippet": "Which of the following is an SI unit for momentum?"
+    },
+    {
+     "part_id": "offp_2023-10_01_3",
+     "snippet": "Which of the following could be used to describe the elastic limit of a material?"
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2023-10_01_1",
+     "snippet": "Answer: A, energy is a scalar and momentum is a vector."
+    },
+    {
+     "part_id": "offp_2023-10_01_2",
+     "snippet": "C is wrong because m s⁻² is the SI unit of acceleration."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2023-10_01_1",
+    "correct_label": "A",
+    "correct_text_snippet": "energy momentum",
+    "distractor_label": "B"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2023-10_01_12-b-i",
+     "label": "(b)(i)",
+     "text_start": "A magnet was attached to each glider.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2023-10_01_11-a",
+     "label": "(a)",
+     "text_start": "The photograph shows a rocket.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2023-10_01_1",
+     "label": null,
+     "text_start": "A quantity is either a scalar or a vector.",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2024-01",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2024-01",
+   "topic_id": "off_a231c7678cee",
+   "paper": {
+    "date": "January 2024",
+    "number": "WPH11/01"
+   },
+   "paper_key": "january-2024-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/january-2024-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=18, parts=33, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 18,
+    "parts": 33,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 11,
+    "crop_required_stubs": 0,
+    "mark_points": 32,
+    "crop_imgs_inlined": 11,
+    "solutions": 33,
+    "labelled_parts": 22,
+    "question_ids": [
+     "offq_2024-01_01_1",
+     "offq_2024-01_01_2",
+     "offq_2024-01_01_3",
+     "offq_2024-01_01_4",
+     "offq_2024-01_01_5",
+     "offq_2024-01_01_6",
+     "offq_2024-01_01_7",
+     "offq_2024-01_01_8",
+     "offq_2024-01_01_9",
+     "offq_2024-01_01_10",
+     "offq_2024-01_01_11",
+     "offq_2024-01_01_12",
+     "offq_2024-01_01_13",
+     "offq_2024-01_01_14",
+     "offq_2024-01_01_15",
+     "offq_2024-01_01_16",
+     "offq_2024-01_01_17",
+     "offq_2024-01_01_18"
+    ],
+    "content_imgs_inlined": 11,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2024-01_01_1",
+     "snippet": "Which of the following is an SI unit for stress?"
+    },
+    {
+     "part_id": "offp_2024-01_01_2",
+     "snippet": "Which row of the table only contains vector quantities?"
+    },
+    {
+     "part_id": "offp_2024-01_01_3",
+     "snippet": "A spring is stretched by applying a force of 3.0 N."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2024-01_01_2",
+     "snippet": "Answer: A, acceleration, momentum and weight."
+    },
+    {
+     "part_id": "offp_2024-01_01_3",
+     "snippet": "Answer: A, the extension is 2 × 0.04 ÷ 3.0."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2024-01_01_1",
+    "correct_label": "D",
+    "correct_text_snippet": "N m⁻²",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2024-01_01_14-a-i",
+     "label": "(a)(i)",
+     "text_start": "A child’s slide has a vertical height of 1.7 m as shown.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2024-01_01_11-a",
+     "label": "(a)",
+     "text_start": "A student applied a force F to a rubber band.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2024-01_01_1",
+     "label": null,
+     "text_start": "Which of the following is an SI unit for stress?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2024-06",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2024-06",
+   "topic_id": "off_89cb8f9b4503",
+   "paper": {
+    "date": "June 2024",
+    "number": "WPH11/01"
+   },
+   "paper_key": "june-2024-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/june-2024-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=33, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 33,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 2,
+    "crop_required_stubs": 3,
+    "mark_points": 32,
+    "crop_imgs_inlined": 2,
+    "solutions": 33,
+    "labelled_parts": 23,
+    "question_ids": [
+     "offq_2024-06_01_1",
+     "offq_2024-06_01_2",
+     "offq_2024-06_01_3",
+     "offq_2024-06_01_4",
+     "offq_2024-06_01_5",
+     "offq_2024-06_01_6",
+     "offq_2024-06_01_7",
+     "offq_2024-06_01_8",
+     "offq_2024-06_01_9",
+     "offq_2024-06_01_10",
+     "offq_2024-06_01_11",
+     "offq_2024-06_01_12",
+     "offq_2024-06_01_13",
+     "offq_2024-06_01_14",
+     "offq_2024-06_01_15",
+     "offq_2024-06_01_16",
+     "offq_2024-06_01_17",
+     "offq_2024-06_01_18",
+     "offq_2024-06_01_19"
+    ],
+    "content_imgs_inlined": 2,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2024-06_01_1",
+     "snippet": "An engine is used to remove water from a mine."
+    },
+    {
+     "part_id": "offp_2024-06_01_2",
+     "snippet": "The graph shows how the velocity of an object varies with time."
+    },
+    {
+     "part_id": "offp_2024-06_01_3",
+     "snippet": "Which row of the table states the conditions which must be met for Stokes’ law to apply?"
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2024-06_01_1",
+     "snippet": "Answer: A, the fraction with 180 on top and 240 underneath."
+    },
+    {
+     "part_id": "offp_2024-06_01_2",
+     "snippet": "Answer: C, decreasing acceleration."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2024-06_01_2",
+    "correct_label": "C",
+    "correct_text_snippet": "decreasing acceleration",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2024-06_01_19-b-ii",
+     "label": "(b)(ii)",
+     "text_start": "There is a force on the wheel from the wire of 800 N.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2024-06_01_11-a",
+     "label": "(a)",
+     "text_start": "A train moves up an inclined track at constant velocity.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2024-06_01_1",
+     "label": null,
+     "text_start": "An engine is used to remove water from a mine.",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2024-10",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2024-10",
+   "topic_id": "off_1377ad0bdbd6",
+   "paper": {
+    "date": "October 2024",
+    "number": "WPH11/01"
+   },
+   "paper_key": "october-2024-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/october-2024-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=33, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 33,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 8,
+    "crop_required_stubs": 1,
+    "mark_points": 32,
+    "crop_imgs_inlined": 8,
+    "solutions": 33,
+    "labelled_parts": 21,
+    "question_ids": [
+     "offq_2024-10_01_1",
+     "offq_2024-10_01_2",
+     "offq_2024-10_01_3",
+     "offq_2024-10_01_4",
+     "offq_2024-10_01_5",
+     "offq_2024-10_01_6",
+     "offq_2024-10_01_7",
+     "offq_2024-10_01_8",
+     "offq_2024-10_01_9",
+     "offq_2024-10_01_10",
+     "offq_2024-10_01_11",
+     "offq_2024-10_01_12",
+     "offq_2024-10_01_13",
+     "offq_2024-10_01_14",
+     "offq_2024-10_01_15",
+     "offq_2024-10_01_16",
+     "offq_2024-10_01_17",
+     "offq_2024-10_01_18",
+     "offq_2024-10_01_19"
+    ],
+    "content_imgs_inlined": 8,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2024-10_01_1",
+     "snippet": "Which of the following units is equivalent to the watt?"
+    },
+    {
+     "part_id": "offp_2024-10_01_2",
+     "snippet": "Which row of the table gives two vector quantities?"
+    },
+    {
+     "part_id": "offp_2024-10_01_3",
+     "snippet": "The displacement-time graph for a person running a race is shown."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2024-10_01_1",
+     "snippet": "The watt is the unit of power, and power is the rate of energy transfer — energy divided by time."
+    },
+    {
+     "part_id": "offp_2024-10_01_2",
+     "snippet": "Answer: A, acceleration and weight."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2024-10_01_1",
+    "correct_label": "D",
+    "correct_text_snippet": "J s⁻¹",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2024-10_01_14-b-i",
+     "label": "(b)(i)",
+     "text_start": "The student recorded the distances s fallen by the ball and corresponding values of the time t.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2024-10_01_13-a",
+     "label": "(a)",
+     "text_start": "A bicycle pedal is connected to a circular ‘chain-ring’ by a lever.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2024-10_01_1",
+     "label": null,
+     "text_start": "Which of the following units is equivalent to the watt?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2025-01",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2025-01",
+   "topic_id": "off_d75fdf070ae9",
+   "paper": {
+    "date": "January 2025",
+    "number": "WPH11/01"
+   },
+   "paper_key": "january-2025-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/january-2025-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=20, parts=31, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 20,
+    "parts": 31,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 9,
+    "crop_required_stubs": 1,
+    "mark_points": 30,
+    "crop_imgs_inlined": 9,
+    "solutions": 31,
+    "labelled_parts": 19,
+    "question_ids": [
+     "offq_2025-01_01_1",
+     "offq_2025-01_01_2",
+     "offq_2025-01_01_3",
+     "offq_2025-01_01_4",
+     "offq_2025-01_01_5",
+     "offq_2025-01_01_6",
+     "offq_2025-01_01_7",
+     "offq_2025-01_01_8",
+     "offq_2025-01_01_9",
+     "offq_2025-01_01_10",
+     "offq_2025-01_01_11",
+     "offq_2025-01_01_12",
+     "offq_2025-01_01_13",
+     "offq_2025-01_01_14",
+     "offq_2025-01_01_15",
+     "offq_2025-01_01_16",
+     "offq_2025-01_01_17",
+     "offq_2025-01_01_18",
+     "offq_2025-01_01_19",
+     "offq_2025-01_01_20"
+    ],
+    "content_imgs_inlined": 9,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2025-01_01_1",
+     "snippet": "Stress is applied to a sample of a material."
+    },
+    {
+     "part_id": "offp_2025-01_01_2",
+     "snippet": "A coin and a feather are dropped from the same height, through air."
+    },
+    {
+     "part_id": "offp_2025-01_01_3",
+     "snippet": "A physical quantity can be either a scalar or a vector."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2025-01_01_1",
+     "snippet": "Answer: B, the gradient of the graph."
+    },
+    {
+     "part_id": "offp_2025-01_01_2",
+     "snippet": "Answer: C, same initial acceleration for coin and feather and less time taken for the coin."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2025-01_01_1",
+    "correct_label": "B",
+    "correct_text_snippet": "The gradient of the graph.",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2025-01_01_17-b-i",
+     "label": "(b)(i)",
+     "text_start": "The stress-strain graph for the sample is shown.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2025-01_01_13-a",
+     "label": "(a)",
+     "text_start": "An ‘escape lane’ can stop cars or trucks safely if the brakes stop working when moving downhill.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2025-01_01_1",
+     "label": null,
+     "text_start": "Stress is applied to a sample of a material.",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2025-06",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2025-06",
+   "topic_id": "off_4adf965c0dff",
+   "paper": {
+    "date": "June 2025",
+    "number": "WPH11/01"
+   },
+   "paper_key": "june-2025-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/june-2025-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=20, parts=32, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 20,
+    "parts": 32,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 10,
+    "crop_required_stubs": 0,
+    "mark_points": 31,
+    "crop_imgs_inlined": 10,
+    "solutions": 32,
+    "labelled_parts": 19,
+    "question_ids": [
+     "offq_2025-06_01_1",
+     "offq_2025-06_01_2",
+     "offq_2025-06_01_3",
+     "offq_2025-06_01_4",
+     "offq_2025-06_01_5",
+     "offq_2025-06_01_6",
+     "offq_2025-06_01_7",
+     "offq_2025-06_01_8",
+     "offq_2025-06_01_9",
+     "offq_2025-06_01_10",
+     "offq_2025-06_01_11",
+     "offq_2025-06_01_12",
+     "offq_2025-06_01_13",
+     "offq_2025-06_01_14",
+     "offq_2025-06_01_15",
+     "offq_2025-06_01_16",
+     "offq_2025-06_01_17",
+     "offq_2025-06_01_18",
+     "offq_2025-06_01_19",
+     "offq_2025-06_01_20"
+    ],
+    "content_imgs_inlined": 10,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2025-06_01_1",
+     "snippet": "If pencil is used for diagrams/sketches/graphs it must be dark (HB or B)."
+    },
+    {
+     "part_id": "offp_2025-06_01_2",
+     "snippet": "2: A see‑saw is a uniform beam that balances on a support."
+    },
+    {
+     "part_id": "offp_2025-06_01_3",
+     "snippet": "3: The diagram shows a ball of mass m moving at speed v along a horizontal table."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2025-06_01_2",
+     "snippet": "Answer: A, resultant force zero and resultant moment zero."
+    },
+    {
+     "part_id": "offp_2025-06_01_4",
+     "snippet": "Answer: C, the forces act on the same object."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2025-06_01_1",
+    "correct_label": "D",
+    "correct_text_snippet": "W",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2025-06_01_19-b-i",
+     "label": "(b)(i)",
+     "text_start": "After taking the bicycle off the rack, the student lifts the rail back to its original position.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2025-06_01_12-a",
+     "label": "(a)",
+     "text_start": "12: A person rides a bicycle along the path shown.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2025-06_01_2",
+     "label": null,
+     "text_start": "2: A see‑saw is a uniform beam that balances on a support.",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2025-10",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2025-10",
+   "topic_id": "off_53f7f13c48f9",
+   "paper": {
+    "date": "October 2025",
+    "number": "WPH11/01"
+   },
+   "paper_key": "october-2025-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/october-2025-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=20, parts=34, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 20,
+    "parts": 34,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 8,
+    "crop_required_stubs": 1,
+    "mark_points": 33,
+    "crop_imgs_inlined": 8,
+    "solutions": 34,
+    "labelled_parts": 22,
+    "question_ids": [
+     "offq_2025-10_01_1",
+     "offq_2025-10_01_2",
+     "offq_2025-10_01_3",
+     "offq_2025-10_01_4",
+     "offq_2025-10_01_5",
+     "offq_2025-10_01_6",
+     "offq_2025-10_01_7",
+     "offq_2025-10_01_8",
+     "offq_2025-10_01_9",
+     "offq_2025-10_01_10",
+     "offq_2025-10_01_11",
+     "offq_2025-10_01_12",
+     "offq_2025-10_01_13",
+     "offq_2025-10_01_14",
+     "offq_2025-10_01_15",
+     "offq_2025-10_01_16",
+     "offq_2025-10_01_17",
+     "offq_2025-10_01_18",
+     "offq_2025-10_01_19",
+     "offq_2025-10_01_20"
+    ],
+    "content_imgs_inlined": 8,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2025-10_01_1",
+     "snippet": "Which of the following is a unit for a vector quantity?"
+    },
+    {
+     "part_id": "offp_2025-10_01_2",
+     "snippet": "A lamp has a constant power input and a constant efficiency."
+    },
+    {
+     "part_id": "offp_2025-10_01_3",
+     "snippet": "Which of the following is always true of the forces in a Newton’s third law pair?"
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2025-10_01_1",
+     "snippet": "The printed option C is the only unit of the four that belongs to a vector quantity."
+    },
+    {
+     "part_id": "offp_2025-10_01_2",
+     "snippet": "Answer: B, useful power output constant and total energy output increasing."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2025-10_01_1",
+    "correct_label": "C",
+    "correct_text_snippet": "N",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2025-10_01_13-b-ii",
+     "label": "(b)(ii)",
+     "text_start": "The speed of the metal cylinder through the first light gate was 1.39 m s–1.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2025-10_01_13-a",
+     "label": "(a)",
+     "text_start": "A student used two different methods to investigate the acceleration of a freely falling object.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2025-10_01_1",
+     "label": null,
+     "text_start": "Which of the following is a unit for a vector quantity?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2026-01",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2026-01",
+   "topic_id": "off_a899fc428758",
+   "paper": {
+    "date": "January 2026",
+    "number": "WPH11/01"
+   },
+   "paper_key": "january-2026-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/january-2026-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=31, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 31,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 7,
+    "crop_required_stubs": 0,
+    "mark_points": 30,
+    "crop_imgs_inlined": 7,
+    "solutions": 31,
+    "labelled_parts": 19,
+    "question_ids": [
+     "offq_2026-01_01_1",
+     "offq_2026-01_01_2",
+     "offq_2026-01_01_3",
+     "offq_2026-01_01_4",
+     "offq_2026-01_01_5",
+     "offq_2026-01_01_6",
+     "offq_2026-01_01_7",
+     "offq_2026-01_01_8",
+     "offq_2026-01_01_9",
+     "offq_2026-01_01_10",
+     "offq_2026-01_01_11",
+     "offq_2026-01_01_12",
+     "offq_2026-01_01_13",
+     "offq_2026-01_01_14",
+     "offq_2026-01_01_15",
+     "offq_2026-01_01_16",
+     "offq_2026-01_01_17",
+     "offq_2026-01_01_18",
+     "offq_2026-01_01_19"
+    ],
+    "content_imgs_inlined": 7,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2026-01_01_1",
+     "snippet": "Which of the following units can only be used for a vector quantity?"
+    },
+    {
+     "part_id": "offp_2026-01_01_2",
+     "snippet": "An apple falls freely from rest until it reaches the ground."
+    },
+    {
+     "part_id": "offp_2026-01_01_3",
+     "snippet": "A white ball moving with velocity v collides with a stationary red ball of the same mass."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2026-01_01_1",
+     "snippet": "A is wrong because the joule measures energy, and energy is a scalar quantity — it carries a size but no direction."
+    },
+    {
+     "part_id": "offp_2026-01_01_2",
+     "snippet": "Answer: D, the printed option shape s proportional to t squared."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2026-01_01_1",
+    "correct_label": "C",
+    "correct_text_snippet": "N",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2026-01_01_18-a-i",
+     "label": "(a)(i)",
+     "text_start": "In 2009, a satellite orbiting the Moon fired a projectile towards the surface of the Moon.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2026-01_01_13-a",
+     "label": "(a)",
+     "text_start": "In a game called ‘curling’, players slide circular ‘stones’ across ice towards a target.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2026-01_01_1",
+     "label": null,
+     "text_start": "Which of the following units can only be used for a vector quantity?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-2026-06",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-2026-06",
+   "topic_id": "off_16334e70d496",
+   "paper": {
+    "date": "June 2026",
+    "number": "WPH11/01"
+   },
+   "paper_key": "june-2026-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/june-2026-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=20, parts=33, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 20,
+    "parts": 33,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 10,
+    "crop_required_stubs": 0,
+    "mark_points": 32,
+    "crop_imgs_inlined": 10,
+    "solutions": 33,
+    "labelled_parts": 21,
+    "question_ids": [
+     "offq_2026-06_01_1",
+     "offq_2026-06_01_2",
+     "offq_2026-06_01_3",
+     "offq_2026-06_01_4",
+     "offq_2026-06_01_5",
+     "offq_2026-06_01_6",
+     "offq_2026-06_01_7",
+     "offq_2026-06_01_8",
+     "offq_2026-06_01_9",
+     "offq_2026-06_01_10",
+     "offq_2026-06_01_11",
+     "offq_2026-06_01_12",
+     "offq_2026-06_01_13",
+     "offq_2026-06_01_14",
+     "offq_2026-06_01_15",
+     "offq_2026-06_01_16",
+     "offq_2026-06_01_17",
+     "offq_2026-06_01_18",
+     "offq_2026-06_01_19",
+     "offq_2026-06_01_20"
+    ],
+    "content_imgs_inlined": 10,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2026-06_01_1",
+     "snippet": "Which of the following is an SI unit for the Young modulus of a material?"
+    },
+    {
+     "part_id": "offp_2026-06_01_2",
+     "snippet": "A car moves in a circular path at a constant speed."
+    },
+    {
+     "part_id": "offp_2026-06_01_3",
+     "snippet": "The force-extension graph for the wire is shown."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2026-06_01_1",
+     "snippet": "The Young modulus of a material is defined as stress divided by strain."
+    },
+    {
+     "part_id": "offp_2026-06_01_2",
+     "snippet": "Answer: C, momentum changing and kinetic energy constant."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2026-06_01_1",
+    "correct_label": "C",
+    "correct_text_snippet": "N m⁻²",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2026-06_01_18-a-i",
+     "label": "(a)(i)",
+     "text_start": "A student throws a ball from a cliff into the sea.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2026-06_01_13-a",
+     "label": "(a)",
+     "text_start": "In a game of tennis, a ball collides with a tennis racket.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2026-06_01_1",
+     "label": null,
+     "text_start": "Which of the following is an SI unit for the Young modulus of a material?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01-specimen",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01-specimen",
+   "topic_id": "off_cf1b0050896e",
+   "paper": {
+    "date": "Specimen",
+    "number": "WPH11/01"
+   },
+   "paper_key": "specimen-wph11-01",
+   "url_path": "/courses/ial-physics-19/past-papers/specimen-wph11-01",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=32, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 32,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 8,
+    "crop_required_stubs": 0,
+    "mark_points": 32,
+    "crop_imgs_inlined": 8,
+    "solutions": 32,
+    "labelled_parts": 20,
+    "question_ids": [
+     "offq_specimen_01_1",
+     "offq_specimen_01_2",
+     "offq_specimen_01_3",
+     "offq_specimen_01_4",
+     "offq_specimen_01_5",
+     "offq_specimen_01_6",
+     "offq_specimen_01_7",
+     "offq_specimen_01_8",
+     "offq_specimen_01_9",
+     "offq_specimen_01_10",
+     "offq_specimen_01_11",
+     "offq_specimen_01_12",
+     "offq_specimen_01_13",
+     "offq_specimen_01_14",
+     "offq_specimen_01_15",
+     "offq_specimen_01_16",
+     "offq_specimen_01_17",
+     "offq_specimen_01_18",
+     "offq_specimen_01_19"
+    ],
+    "content_imgs_inlined": 8,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_specimen_01_1",
+     "snippet": "Select the row of the table that correctly states a scalar quantity and a vector quantity."
+    },
+    {
+     "part_id": "offp_specimen_01_3",
+     "snippet": "The driver applies the brakes and the car decelerates until it comes to rest."
+    },
+    {
+     "part_id": "offp_specimen_01_4",
+     "snippet": "A man applies a force F to a box and the box accelerates."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_specimen_01_1",
+     "snippet": "A scalar quantity is specified completely by a magnitude with a unit, while a vector also needs a direction as well."
+    },
+    {
+     "part_id": "offp_specimen_01_2",
+     "snippet": "A thicker, more viscous lava flows more slowly, so the rate of flow decreases at the same time."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_specimen_01_1",
+    "correct_label": "A",
+    "correct_text_snippet": "mass momentum",
+    "distractor_label": "B"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_specimen_01_15-b-i",
+     "label": "(b)(i)",
+     "text_start": "The ship has a velocity of 4.00 m s–1 in the direction of the 1.2 × 105 N force.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_specimen_01_12-a",
+     "label": "(a)",
+     "text_start": "Two trolleys, A and B, are placed on a smooth track so that they are touching.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_specimen_01_1",
+     "label": null,
+     "text_start": "Quantities can be scalar or vector.",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01a-2025-10",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01a-2025-10",
+   "topic_id": "off_5548b68ff36b",
+   "paper": {
+    "date": "October 2025",
+    "number": "WPH11/01A"
+   },
+   "paper_key": "october-2025-wph11-01a",
+   "url_path": "/courses/ial-physics-19/past-papers/october-2025-wph11-01a",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=33, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 33,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 7,
+    "crop_required_stubs": 2,
+    "mark_points": 32,
+    "crop_imgs_inlined": 7,
+    "solutions": 33,
+    "labelled_parts": 22,
+    "question_ids": [
+     "offq_2025-10_01a_1",
+     "offq_2025-10_01a_2",
+     "offq_2025-10_01a_3",
+     "offq_2025-10_01a_4",
+     "offq_2025-10_01a_5",
+     "offq_2025-10_01a_6",
+     "offq_2025-10_01a_7",
+     "offq_2025-10_01a_8",
+     "offq_2025-10_01a_9",
+     "offq_2025-10_01a_10",
+     "offq_2025-10_01a_11",
+     "offq_2025-10_01a_12",
+     "offq_2025-10_01a_13",
+     "offq_2025-10_01a_14",
+     "offq_2025-10_01a_15",
+     "offq_2025-10_01a_16",
+     "offq_2025-10_01a_17",
+     "offq_2025-10_01a_18",
+     "offq_2025-10_01a_19"
+    ],
+    "content_imgs_inlined": 7,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2025-10_01a_1",
+     "snippet": "Which of the following is a vector quantity?"
+    },
+    {
+     "part_id": "offp_2025-10_01a_2",
+     "snippet": "3.0 cm 1.5 N What is the spring constant of the spring?"
+    },
+    {
+     "part_id": "offp_2025-10_01a_3",
+     "snippet": "Which of the following SI units can only be used with a scalar quantity?"
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2025-10_01a_1",
+     "snippet": "A is wrong because distance is a scalar quantity: it has magnitude only, with no direction attached."
+    },
+    {
+     "part_id": "offp_2025-10_01a_2",
+     "snippet": "As a check, 1.5 ÷ 0.03 = 50, so the cylinder's 1.5 N weight compressing the spring by 3.0 cm (0.030 m) gives 50 N m−1."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2025-10_01a_1",
+    "correct_label": "C",
+    "correct_text_snippet": "velocity",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2025-10_01a_15-b-ii",
+     "label": "(b)(ii)",
+     "text_start": "The student plotted a graph of m against Δ x.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2025-10_01a_11-a",
+     "label": "(a)",
+     "text_start": "A uniform plank of length 4.0 m is pivoted 0.90 m from one end.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2025-10_01a_1",
+     "label": null,
+     "text_start": "Which of the following is a vector quantity?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01a-2026-01",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01a-2026-01",
+   "topic_id": "off_19426bd9dec7",
+   "paper": {
+    "date": "January 2026",
+    "number": "WPH11/01A"
+   },
+   "paper_key": "january-2026-wph11-01a",
+   "url_path": "/courses/ial-physics-19/past-papers/january-2026-wph11-01a",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=35, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 35,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 6,
+    "crop_required_stubs": 0,
+    "mark_points": 34,
+    "crop_imgs_inlined": 6,
+    "solutions": 35,
+    "labelled_parts": 24,
+    "question_ids": [
+     "offq_2026-01_01a_1",
+     "offq_2026-01_01a_2",
+     "offq_2026-01_01a_3",
+     "offq_2026-01_01a_4",
+     "offq_2026-01_01a_5",
+     "offq_2026-01_01a_6",
+     "offq_2026-01_01a_7",
+     "offq_2026-01_01a_8",
+     "offq_2026-01_01a_9",
+     "offq_2026-01_01a_10",
+     "offq_2026-01_01a_11",
+     "offq_2026-01_01a_12",
+     "offq_2026-01_01a_13",
+     "offq_2026-01_01a_14",
+     "offq_2026-01_01a_15",
+     "offq_2026-01_01a_16",
+     "offq_2026-01_01a_17",
+     "offq_2026-01_01a_18",
+     "offq_2026-01_01a_19"
+    ],
+    "content_imgs_inlined": 6,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2026-01_01a_1",
+     "snippet": "Which of the following is a scalar quantity?"
+    },
+    {
+     "part_id": "offp_2026-01_01a_2",
+     "snippet": "Which of the following vector diagrams shows the magnitude and direction of the resultant of the two forces?"
+    },
+    {
+     "part_id": "offp_2026-01_01a_3",
+     "snippet": "A copper rod was placed under tensile stress and the tensile strain in the rod was measured."
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2026-01_01a_1",
+     "snippet": "A is wrong because force is a vector: it carries the direction in which it pushes or pulls."
+    },
+    {
+     "part_id": "offp_2026-01_01a_2",
+     "snippet": "(Option shapes adjudicated eyes-on against the page render of record.)"
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2026-01_01a_1",
+    "correct_label": "D",
+    "correct_text_snippet": "work",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2026-01_01a_12-b-i",
+     "label": "(b)(i)",
+     "text_start": "The student added slotted masses to the wire and determined the corresponding extensions.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2026-01_01a_11-a",
+     "label": "(a)",
+     "text_start": "A trolley accelerates from rest at point A, down a straight track to point B.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2026-01_01a_1",
+     "label": null,
+     "text_start": "Which of the following is a scalar quantity?",
+     "kind": "null"
+    }
+   ]
+  },
+  {
+   "id": "wph11-01a-2026-06",
+   "lane": "ial-physics-19",
+   "course": "ial-physics-19",
+   "topic_slug": "official-wph11-01a-2026-06",
+   "topic_id": "off_f8a0ba109a51",
+   "paper": {
+    "date": "June 2026",
+    "number": "WPH11/01A"
+   },
+   "paper_key": "june-2026-wph11-01a",
+   "url_path": "/courses/ial-physics-19/past-papers/june-2026-wph11-01a",
+   "selection": {
+    "rationale": "Full-coverage class (F129 all-papers re-derivation): every official paper of the ial-physics-19 lane is a frozen case, derived from the bundles of record with the 0.7 validator (q=19, parts=33, marks=80).",
+    "risk_classes": [
+     "full-coverage-F129",
+     "mcq",
+     "figures",
+     "crop-required-stubs",
+     "mark-points"
+    ]
+   },
+   "expected": {
+    "questions": 19,
+    "parts": 33,
+    "marks_total": 80,
+    "mcq_parts": 10,
+    "mcq_keyed": 10,
+    "crop_assets": 3,
+    "crop_required_stubs": 2,
+    "mark_points": 30,
+    "crop_imgs_inlined": 3,
+    "solutions": 33,
+    "labelled_parts": 21,
+    "question_ids": [
+     "offq_2026-06_01a_1",
+     "offq_2026-06_01a_2",
+     "offq_2026-06_01a_3",
+     "offq_2026-06_01a_4",
+     "offq_2026-06_01a_5",
+     "offq_2026-06_01a_6",
+     "offq_2026-06_01a_7",
+     "offq_2026-06_01a_8",
+     "offq_2026-06_01a_9",
+     "offq_2026-06_01a_10",
+     "offq_2026-06_01a_11",
+     "offq_2026-06_01a_12",
+     "offq_2026-06_01a_13",
+     "offq_2026-06_01a_14",
+     "offq_2026-06_01a_15",
+     "offq_2026-06_01a_16",
+     "offq_2026-06_01a_17",
+     "offq_2026-06_01a_18",
+     "offq_2026-06_01a_19"
+    ],
+    "content_imgs_inlined": 3,
+    "mcq_options_total": 40
+   },
+   "fact_parts": [
+    {
+     "part_id": "offp_2026-06_01a_1",
+     "snippet": "Which of the following is a vector quantity?"
+    },
+    {
+     "part_id": "offp_2026-06_01a_2",
+     "snippet": "Which of the following is a correct unit for acceleration?"
+    },
+    {
+     "part_id": "offp_2026-06_01a_3",
+     "snippet": "Which of the following are the only two quantities required?"
+    }
+   ],
+   "solution_facts": [
+    {
+     "part_id": "offp_2026-06_01a_1",
+     "snippet": "A is wrong because mass is a pure amount of matter with no direction — a scalar."
+    },
+    {
+     "part_id": "offp_2026-06_01a_2",
+     "snippet": "A is wrong because kg m s−1 is the unit of momentum (and of impulse)."
+    }
+   ],
+   "mcq_interaction": {
+    "part_id": "offp_2026-06_01a_1",
+    "correct_label": "B",
+    "correct_text_snippet": "momentum",
+    "distractor_label": "A"
+   },
+   "part_labels": [
+    {
+     "part_id": "offp_2026-06_01a_13-a-i",
+     "label": "(a)(i)",
+     "text_start": "A ski lift takes skiers from the base of a mountain to its top, as shown.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2026-06_01a_13-a-ii",
+     "label": "(a)(ii)",
+     "text_start": "The ski lift engine has an output power of 135 kW.",
+     "kind": "labelled"
+    },
+    {
+     "part_id": "offp_2026-06_01a_1",
+     "label": null,
+     "text_start": "Which of the following is a vector quantity?",
      "kind": "null"
     }
    ]
