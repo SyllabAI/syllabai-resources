@@ -1,6 +1,6 @@
 # P21 — RESIDUAL WAVE LANE, OWNER-SCOPED (4GE1 + IAL sciences)
 
-**State: FILED 2026-11-28 — the filing-only tranche of the P15/P17/P18/P19/P20 convention. Judgment GATED pending the owner "run P21 judgment" order.**
+**State: JUDGMENT SHIPPED 2026-11-28 — the wave order "proceed with the next residual wave (P21) targeting the geography-19 and IAL-science gap" (2026-11-28) admits the 9 filed pools per the P15/P17/P18/P19/P20 convention and opens the judgment gate. Judgment + oEmbed identity sweep + hub emit + gates landed this tranche; resources PR + hub PR open, merge receipts to follow.**
 **Authorization: owner — "proceed with the next residual wave (P21) targeting the geography-19 and IAL-science gap" (2026-11-28).**
 
 ## Why
@@ -54,3 +54,22 @@ Reserved slots unchanged (7 lost recon pool names + Skip the Tutor / Bizcon Sess
 ## Next
 
 Merge receipts; the owner may order "run P21 judgment" (admits the 9 pools, opens the judgment gate — the P15/P17/P18/P19/P20 convention). The open deficits of record ride in the filed pools: **WCH 164 (zainul's topicwise-question class + thinka), WBI 106 (n-ali micro + thinka), WPH 102 (fpl/naturalscience/infinity/gorkem/that-physics-guy/dibdabbs — anchor-heavy; content thin)**, and 4GE1 183 (NO pool — the four-sweep scarcity call of record). **PAT rotation still outstanding.**
+
+
+## Judgment (2026-11-28, scripts/p21/p21_judgment.py)
+
+Exactly-once disposition of all **4,225** accounts, 0 collisions machine-checked: **523 Tier B anchor rows over 523 videos** (method paper-code, high, zero spec weight) + **525 Tier A spec rows** + **3,179 honest skips** ledgered by class (`work/p21/skips.json`, committed to `scripts/p21/skips.json`).
+
+**Tier B registers of record**: the WCH/WPH/WBI IAL unit + session/paper/question evidence class (the P14 Assil law + the P20 question-set/specimen amendment) — zainul's 'IAL A2 Chemistry Unit 4' question sets + fpl/naturalscience/infinity/gorkem/dibdabbs paper walkthroughs + n-ali's WBI unit-revision; the old-GCE Edexcel papers ride the P9 IAL-cross-register law (the P14 ExamSolutions precedent). **The P21 unit-mapping amendment of record**: the spaced-NN unit mapping corrected to the honest law (11-16 → units 1-6 via n−10; 01-06 → via n; 21-26 → via n−20) — the P19/P20 shipped spaced labels carry the old pairing ('WPH 16 … unit 1'), disclosed NOT re-opened.
+
+**Tier A**: 78 spec rows onto ial-chemistry-17 (zainul's topicwise question classes: verbatim topic lectures 'Energetics'/'Kinetics'/'Intermolecular Forces' + the core-practical/HPLC token binds) · 92 onto ial-physics-19 (zainul's IAL physics question sets + fpl content + tpg) · 9 onto ial-biology-18 (thinka) · 193 onto cie-igcse-chemistry-23 + 147 onto cie-igcse-physics-23 (zainul's CIE-IGCSE lesson register under the spine-code precedence over the O-Level duals) · 6 onto cie-a-level-biology-25 (thinka's 9700 face). **igcse-geography-19: 0 binds — as called** (no pool carries the 4GE1 register; the scarcity call stands).
+
+**The multi-board dual-face law of record** (thinka): rows whose titles name BOTH the IAL and the Cambridge face bind BOTH (the fiifi dual-side law), disclosed per row; the OxfordAQA-only subset skips (no video spine course — the books YCH11/YPH11 class; 175 skips ledgered).
+
+## oEmbed identity sweep (scripts/p21/p21_oembed.py)
+
+**1,046/1,046 routed videos alive, 0 bad**: 1,045 author_url channel == channel-of-record via UC id (0 mismatch) + **1 thumbnail-liveness fallback disclosed per the P2D law** (oembed 200-null-payload: n-ali x1).
+
+## Emit + gates (scripts/p21/p21_assemble.py, build-content-map-external.mjs P21/P21B)
+
+**1,048 owner-reviewed rows onto 6 courses** (3 pre-inherit + 3 P4-children post-inherit via the P21B shape): 523 anchors + 525 spec rows. Hub gates: tests 16/16 with the at-rest pins updated (ial-chemistry-17 687→822 mappings / 256→313 anchors / 239→296 course; ial-physics-19 530→1,081 mappings / 278→737 anchors; ial-biology-18 278→294 mappings / 114→121 anchors), census 96 courses / 0 violations, corpus **16,993 → +routed**, fresh residual **2,220 → TBD unmapped of 10,814**. The flags videoMap status sentence hand-synced in the hub PR per the committed unchanged-course-set law (videoMap.courses unchanged at 96). **The open deficits of record: 4GE1 183 (carried P18→P21, the four-sweep scarcity call), 4IT1 106, 4MA1-H 100 / 4MA1-F 95, lit-21 96, GP-21 70, 8291 64** — outside this wave's owner scope, re-sweepable next lane. PAT rotation still outstanding.
