@@ -3008,6 +3008,160 @@ for (const course of P21) {
   );
 }
 
+
+// ================================================= P22 residual-wave judgment lane =====
+// The P22 residual wave (owner-scoped: the chemistry/ICT/maths registers, owner
+// order "P22 on the chemistry/ICT/maths registers" 2026-11-30) — the 21 filed
+// pools of the filing PR #372 were admitted by the wave order per the
+// P15..P21 convention, judgment tranche (this PR). 6,002 pool uploads
+// dispositioned exactly-once; 974 owner-reviewed rows onto 7 courses (772 Tier B
+// anchors + 202 spec rows). Routing: the P15-P21 gate ladder (the 4IT1
+// practical-paper/solved-paper register — the P20 question-set/specimen amendment
+// + the P22 practical-task class; the 0417/0983 specimen-practical register under
+// the P19 chapter-scoped law; the 4MA1 paper-question register + the 4MA0
+// old-code form 3H/3HR/4H under the P9 successor law 4MA0 -> 4MA1; the WCH
+// unit+session question anchors under the P14 Assil law + the P21 unit-mapping
+// correction; the distinctive-token ladder with the label-agreement + topic-overclaim
+// gates SHARPENED for the short-topic-name maths spines; the fiifi dual-face binds;
+// the mixed-channel register law — untokened titles of mixed-register channels skip,
+// the ginger re-adjudication precedent). The P22-children with direct rows
+// (scripts/p22/p22-courses.json is the committed partition of record) append
+// AFTER the inherit cascade in P22B below (the P11B/.../P21B shape).
+const P22 = [
+  "cie-a-level-chemistry-25",
+  "cie-igcse-chemistry-23",
+  "cie-igcse-ict-21",
+  "igcse-ict-17",
+  "igcse-maths-a-18-higher",
+];
+const P22_LANE_NAME = "external-channels-p22 (p22-residual-wave judgment lane, owner-scoped: the fresh post-P21 residual sweep over the chemistry/ICT/maths registers WCH 141 / 4IT1 106 / 4MA1-H 100 / 4MA1-F 95 — the 4IT1 registers the P18-P21 sweeps never clustered (mr-ike-ict's practical-paper register x287, igcse-ict-cs-by-rebecca's dual-face lesson+practical register, edexcel-it-guru's chapter register p15-sentinel, thecodeq's solved-paper register p17-sentinel, the 0417 specimen-practical face), ahmad-karam-igcse-maths's 4MA1 paper-question register x226 + burdett/mr-flynn/hypatiamath/bjj walkthroughs + the 4MA0 old-code form under the P9 successor law, and chemistry-with-tahsan's Edexcel A2 content register riding the P9 IAL-cross-register law onto the WCH faces + the 0620/9701 CIE faces per the TARGETS convention — the topic-overclaim re-adjudication gate SHARPENED for the short-topic-name maths spines (a paper-question title naming a topic word is not a topic-complete lecture) + the mixed-channel register law (untokened titles of mixed-register channels skip, the ginger re-adjudication precedent); igcse-maths-a-modular-24-* stay inherit-fed (no P22 pool title carries the honest 4XM unit-paper form); igcse-geography-19 = 0 binds AS CALLED (no pool — the scarcity call of record))";
+for (const course of P22) {
+  const D = join(VIDEOS, "drafts", course);
+  const draft = JSON.parse(readFileSync(join(D, "video-map.draft.external-p22.json"), "utf8"));
+  const verdicts = JSON.parse(readFileSync(join(D, "owner-review-verdicts.p22.json"), "utf8"));
+  if (draft.reviewState !== "owner-reviewed-external")
+    throw new Error(`${course}: p22 reviewState is "${draft.reviewState}" — apply review first`);
+  const spine = JSON.parse(readFileSync(join(SPINES, `${course}.json`), "utf8"));
+  const specByCode = new Map(
+    spine.curriculum.nodes.filter((n) => n.family === "SPEC_POINT").map((n) => [n.code, n])
+  );
+  assertSpineMirror(course, spine);
+  const content = JSON.parse(readFileSync(join(MAPDIR, `${course}.json`), "utf8"));
+  if (!existsSync(join(MAPDIR, `${course}.json`)))
+    throw new Error(`${course}: p22 targets only existing covered courses — content file missing`);
+
+  // p22 rows — drop prior rows by video id and the prior p22 lane entry before
+  // re-appending, so a re-emit from post-p22 state is a no-op. The lane-name
+  // token 'p22-residual-wave judgment lane' is DISTINCT from the P18/P21 lane names.
+  const p22Vids = new Set(draft.videos.map((v) => v.id));
+  content.mappings = content.mappings.filter((m) => !p22Vids.has(m.video));
+  content.review.lanes = (content.review.lanes || []).filter(
+    (l) => !String(l.lane || "").includes("p22-residual-wave judgment lane")
+  );
+
+  for (const m of draft.mappings) {
+    if (m.reviewed !== true || !m.reviewer || !m.reviewedUtc)
+      errors.push(`${course}: unreviewed p22 row leaking into content (${m.video})`);
+    if (!/^[\w-]{11}$/.test(m.video)) errors.push(`${course}: bad p22 video id ${m.video}`);
+    if (m.method === "paper-code") {
+      if (!m.anchor || m.anchor.level !== "course" || m.anchor.ref !== course)
+        errors.push(`${course}: p22 paper-code row must carry anchor{level:course, ref:course} (${m.video})`);
+      if (!m.specs || m.specs.length !== 0)
+        errors.push(`${course}: p22 anchor rows carry specs:[] — zero spec weight (§4) (${m.video})`);
+      if (m.confidence !== "high")
+        errors.push(`${course}: p22 paper-code anchor must be high confidence (${m.video})`);
+      if (m.boardMismatch !== false)
+        errors.push(`${course}: p22 paper-code anchor is same-qualification — boardMismatch must be false (${m.video})`);
+      if (m.kind !== "past-paper-walkthrough")
+        errors.push(`${course}: p22 anchor row must carry kind past-paper-walkthrough (${m.video})`);
+    } else if (m.method === "llm-draft-external") {
+      if (m.boardMismatch !== true)
+        errors.push(`${course}: p22 row must carry boardMismatch:true (${m.video})`);
+      if (!m.specs || m.specs.length === 0)
+        errors.push(`${course}: p22 spec rows must carry non-empty specs (${m.video})`);
+      if (m.confidence !== "medium" && m.confidence !== "low")
+        errors.push(`${course}: p22 spec rows are medium/low — high would violate the inherit posture (${m.video})`);
+      for (const code of m.specs || [])
+        if (!specByCode.has(code)) errors.push(`${course}: p22 spec ${code} not in spine (${m.video})`);
+    } else {
+      errors.push(`${course}: p22 row has unexpected method ${m.method} (${m.video})`);
+    }
+  }
+  const haveKeysP22 = new Set(content.mappings.map((m) => m.video + "|" + JSON.stringify(m.specs)));
+  for (const m of draft.mappings) {
+    const k = m.video + "|" + JSON.stringify(m.specs);
+    if (haveKeysP22.has(k)) errors.push(`${course}: duplicate p22 row across union ${k}`);
+    haveKeysP22.add(k);
+  }
+  const haveVidsP22 = new Set(content.videos.map((v) => v.id));
+  for (const v of draft.videos) {
+    if (!haveVidsP22.has(v.id)) content.videos.push(v);
+    if (!v.provider || !v.watchUrl) errors.push(`${course}: p22 video ${v.id} missing provider/watchUrl`);
+    if (!v.identityMethod) errors.push(`${course}: p22 video ${v.id} missing identityMethod`);
+  }
+  if (errors.length) break;
+
+  content.mappings = [...content.mappings, ...draft.mappings];
+  const allSpecsP22 = new Set(content.mappings.flatMap((m) => m.specs));
+  const mappedVidsP22 = new Set(content.mappings.map((m) => m.video));
+  content.coverage = {
+    specPointsTotal: specByCode.size,
+    specPointsMapped: allSpecsP22.size,
+    specPointsUnmapped: specByCode.size - allSpecsP22.size,
+    videosTotal: content.videos.length,
+    videosMapped: mappedVidsP22.size,
+    videosUnmapped: content.videos.length - mappedVidsP22.size,
+    mappingRows: content.mappings.length,
+    byConfidence: {
+      high: content.mappings.filter((m) => m.confidence === "high").length,
+      medium: content.mappings.filter((m) => m.confidence === "medium").length,
+      low: content.mappings.filter((m) => m.confidence === "low").length,
+    },
+  };
+  const p22Lane = {
+    lane: P22_LANE_NAME, task: verdicts.task,
+    ruling: verdicts.source, reviewer: verdicts.reviewer, ruledUtc: verdicts.ruledUtc,
+    evidenceBasis: verdicts.evidenceBasis,
+    rowsApproved: draft.mappings.length, rowsRejected: (verdicts.rejects || []).length,
+    rejects: REJECTS_OF(verdicts, verdicts.task),
+  };
+  content.review.lanes = [
+    ...(content.review.lanes || [{
+      lane: "external-channels (primary)", task: content.review.task,
+      ruling: content.review.ruling, reviewer: content.review.reviewer,
+      ruledUtc: content.review.ruledUtc, evidenceBasis: content.review.evidenceBasis,
+      rowsApproved: content.review.rowsApproved, rowsRejected: content.review.rowsRejected,
+      rejects: content.review.rejects || [],
+    }]),
+    p22Lane,
+  ];
+  content.review.rowsApproved = content.mappings.length;
+  content.source.p22 = {
+    provider: draft.source.provider, method: draft.source.method,
+    enumeratedUtc: draft.source.enumeratedUtc,
+  };
+  content.inputs.p22 = {
+    repo: "SyllabAI/syllabai-resources",
+    path: `Videos/drafts/${course}/video-map.draft.external-p22.json`,
+    task: verdicts.task, reviewAppliedUtc: verdicts.ruledUtc,
+  };
+  content.generatedUtc = new Date().toISOString();
+  writeFileSync(join(MAPDIR, `${course}.json`), JSON.stringify(content, null, 1) + "\n");
+  const baseLaneP22 = registry.courses[course]?.lane || "external-channels";
+  registry.courses[course] = {
+    videos: content.videos.length,
+    mapped: content.coverage.videosMapped,
+    shelf: registry.courses[course]?.shelf ?? null,
+    lane: baseLaneP22.includes("p22-residual-wave") ? baseLaneP22 : baseLaneP22 + " + p22-residual-wave",
+    updatedUtc: new Date().toISOString(),
+  };
+  registry.generatedUtc = new Date().toISOString();
+  console.log(
+    `${course}: SHIPPED +p22 specs ${content.coverage.specPointsMapped}/${content.coverage.specPointsTotal} · videos ${content.coverage.videosMapped}/${content.coverage.videosTotal} · rows ${content.coverage.mappingRows} (+${draft.mappings.length} residual-wave rows, pre-inherit) · 0 reviewed:false in content`
+  );
+}
+
+
 // ================================================= P4 inheritance lane =====
 // 35 child courses derive their external lane from ONE parent course's
 // owner-approved rows via the committed containment map. Child spec -> best
@@ -4912,6 +5066,145 @@ for (const course of P21B) {
     `${course}: SHIPPED +p21 specs ${content.coverage.specPointsMapped}/${content.coverage.specPointsTotal} · videos ${content.coverage.videosMapped}/${content.coverage.videosTotal} · rows ${content.coverage.mappingRows} (+${draft.mappings.length} residual-wave rows, post-inherit) · 0 reviewed:false in content`
   );
 }
+
+// ================================================= P22B — inherit-child append-after-inherit =====
+// Two P4 inherit CHILDREN carry DIRECT P22 rows (scripts/p22/p22-courses.json is
+// the committed partition of record): ial-chemistry-17 (chemistry-with-tahsan's
+// Edexcel A2 content register + unit-question anchors) and igcse-maths-a-18-
+// foundation (bjj-education's 4MA1/1F question register + ahmad's foundation
+// anchors). The children are rebuilt fresh by the inherit section above (the
+// cascade reads the EMITTED parents), so the children's own drafts cannot be
+// appended before it. Same lane, same drafts, the P11B/.../P21B shape. These
+// drafts carry BOTH methods, so the validation mirrors the P15B/P17B/P18B/P20B/P21B
+// dual law.
+const P22B = [
+  "ial-chemistry-17",
+  "igcse-maths-a-18-foundation",
+];
+for (const course of P22B) {
+  const D = join(VIDEOS, "drafts", course);
+  const draft = JSON.parse(readFileSync(join(D, "video-map.draft.external-p22.json"), "utf8"));
+  const verdicts = JSON.parse(readFileSync(join(D, "owner-review-verdicts.p22.json"), "utf8"));
+  if (draft.reviewState !== "owner-reviewed-external")
+    throw new Error(`${course}: p22 reviewState is "${draft.reviewState}" — apply review first`);
+  const spine = JSON.parse(readFileSync(join(SPINES, `${course}.json`), "utf8"));
+  const specByCode = new Map(
+    spine.curriculum.nodes.filter((n) => n.family === "SPEC_POINT").map((n) => [n.code, n])
+  );
+  assertSpineMirror(course, spine);
+  const content = JSON.parse(readFileSync(join(MAPDIR, `${course}.json`), "utf8"));
+
+  // idempotency (the P2B law, video-keyed): the inherit section re-derived the
+  // child's rows from the PARENT's fresh P22 rows; drop prior rows by video id
+  // and the prior p22 lane entry before re-appending so the replay is a no-op.
+  const p22bVids = new Set(draft.videos.map((v) => v.id));
+  content.mappings = content.mappings.filter((m) => !p22bVids.has(m.video));
+  content.review.lanes = (content.review.lanes || []).filter(
+    (l) => !String(l.lane || "").includes("p22-residual-wave judgment lane")
+  );
+
+  for (const m of draft.mappings) {
+    if (m.reviewed !== true || !m.reviewer || !m.reviewedUtc)
+      errors.push(`${course}: unreviewed p22 row leaking into content (${m.video})`);
+    if (!/^[\w-]{11}$/.test(m.video)) errors.push(`${course}: bad p22 video id ${m.video}`);
+    if (m.method === "paper-code") {
+      if (!m.anchor || m.anchor.level !== "course" || m.anchor.ref !== course)
+        errors.push(`${course}: p22b paper-code row must carry anchor{level:course, ref:course} (${m.video})`);
+      if (!m.specs || m.specs.length !== 0)
+        errors.push(`${course}: p22b anchor rows carry specs:[] — zero spec weight (§4) (${m.video})`);
+      if (m.confidence !== "high")
+        errors.push(`${course}: p22b paper-code anchor must be high confidence (${m.video})`);
+      if (m.boardMismatch !== false)
+        errors.push(`${course}: p22b paper-code anchor is same-qualification — boardMismatch must be false (${m.video})`);
+      if (m.kind !== "past-paper-walkthrough")
+        errors.push(`${course}: p22b anchor row must carry kind past-paper-walkthrough (${m.video})`);
+    } else if (m.method === "llm-draft-external") {
+      if (m.boardMismatch !== true)
+        errors.push(`${course}: p22b row must carry boardMismatch:true (${m.video})`);
+      if (!m.specs || m.specs.length === 0)
+        errors.push(`${course}: p22b rows are spec rows — specs must be non-empty (${m.video})`);
+      if (m.confidence !== "medium" && m.confidence !== "low")
+        errors.push(`${course}: p22b rows are medium/low (${m.video})`);
+      for (const code of m.specs || [])
+        if (!specByCode.has(code)) errors.push(`${course}: p22 spec ${code} not in spine (${m.video})`);
+    } else {
+      errors.push(`${course}: p22b rows are paper-code or llm-draft-external — unexpected method (${m.video})`);
+    }
+  }
+  const haveKeysP22b = new Set(content.mappings.map((m) => m.video + "|" + JSON.stringify(m.specs)));
+  for (const m of draft.mappings) {
+    const k = m.video + "|" + JSON.stringify(m.specs);
+    if (haveKeysP22b.has(k)) errors.push(`${course}: duplicate p22 row across union ${k}`);
+    haveKeysP22b.add(k);
+  }
+  const haveVidsP22b = new Set(content.videos.map((v) => v.id));
+  for (const v of draft.videos) {
+    if (!haveVidsP22b.has(v.id)) content.videos.push(v);
+    if (!v.provider || !v.watchUrl) errors.push(`${course}: p22 video ${v.id} missing provider/watchUrl`);
+    if (!v.identityMethod) errors.push(`${course}: p22 video ${v.id} missing identityMethod`);
+  }
+  if (errors.length) break;
+
+  content.mappings = [...content.mappings, ...draft.mappings];
+  const allSpecsP22b = new Set(content.mappings.flatMap((m) => m.specs));
+  const mappedVidsP22b = new Set(content.mappings.map((m) => m.video));
+  content.coverage = {
+    specPointsTotal: specByCode.size,
+    specPointsMapped: allSpecsP22b.size,
+    specPointsUnmapped: specByCode.size - allSpecsP22b.size,
+    videosTotal: content.videos.length,
+    videosMapped: mappedVidsP22b.size,
+    videosUnmapped: content.videos.length - mappedVidsP22b.size,
+    mappingRows: content.mappings.length,
+    byConfidence: {
+      high: content.mappings.filter((m) => m.confidence === "high").length,
+      medium: content.mappings.filter((m) => m.confidence === "medium").length,
+      low: content.mappings.filter((m) => m.confidence === "low").length,
+    },
+  };
+  const p22bLane = {
+    lane: P22_LANE_NAME, task: verdicts.task,
+    ruling: verdicts.source, reviewer: verdicts.reviewer, ruledUtc: verdicts.ruledUtc,
+    evidenceBasis: verdicts.evidenceBasis,
+    rowsApproved: draft.mappings.length, rowsRejected: (verdicts.rejects || []).length,
+    rejects: REJECTS_OF(verdicts, verdicts.task),
+  };
+  content.review.lanes = [
+    ...(content.review.lanes || [{
+      lane: "external-channels (primary)", task: content.review.task,
+      ruling: content.review.ruling, reviewer: content.review.reviewer,
+      ruledUtc: content.review.ruledUtc, evidenceBasis: content.review.evidenceBasis,
+      rowsApproved: content.review.rowsApproved, rowsRejected: content.review.rowsRejected,
+      rejects: content.review.rejects || [],
+    }]),
+    p22bLane,
+  ];
+  content.review.rowsApproved = content.mappings.length;
+  content.source.p22 = {
+    provider: draft.source.provider, method: draft.source.method,
+    enumeratedUtc: draft.source.enumeratedUtc,
+  };
+  content.inputs.p22 = {
+    repo: "SyllabAI/syllabai-resources",
+    path: `Videos/drafts/${course}/video-map.draft.external-p22.json`,
+    task: verdicts.task, reviewAppliedUtc: verdicts.ruledUtc,
+  };
+  content.generatedUtc = new Date().toISOString();
+  writeFileSync(join(MAPDIR, `${course}.json`), JSON.stringify(content, null, 1) + "\n");
+  const baseLaneP22b = registry.courses[course]?.lane || "external-channels";
+  registry.courses[course] = {
+    videos: content.videos.length,
+    mapped: content.coverage.videosMapped,
+    shelf: registry.courses[course]?.shelf ?? null,
+    lane: baseLaneP22b.includes("p22-residual-wave") ? baseLaneP22b : baseLaneP22b + " + p22-residual-wave",
+    updatedUtc: new Date().toISOString(),
+  };
+  registry.generatedUtc = new Date().toISOString();
+  console.log(
+    `${course}: SHIPPED +p22 specs ${content.coverage.specPointsMapped}/${content.coverage.specPointsTotal} · videos ${content.coverage.videosMapped}/${content.coverage.videosTotal} · rows ${content.coverage.mappingRows} (+${draft.mappings.length} residual-wave rows, post-inherit) · 0 reviewed:false in content`
+  );
+}
+
 if (errors.length) {
   console.error("GATE FAILURES:\n" + errors.map((e) => "  - " + e).join("\n"));
   process.exit(1);
@@ -4930,7 +5223,7 @@ console.log(`wrote ${registryPath} (${Object.keys(registry.courses).length} cour
 const flagsPath = join(HUB, "apps/hub/content/flags.json");
 const flags = JSON.parse(readFileSync(flagsPath, "utf8"));
 const want = [...new Set([
-  "igcse-biology-19", ...FRESH, ...P4_FRESH, ...P9, ...P9B, ...P10, ...P11, ...P12, ...P11B, ...P13, ...P13B, ...P14, ...P14B, ...P15, ...P15B, ...P16, ...P17, ...P17B, ...P18, ...P18B, ...P19, ...P19B, ...P20, ...P20B, ...P21, ...P21B, ...Object.keys(inhMap.parents),
+  "igcse-biology-19", ...FRESH, ...P4_FRESH, ...P9, ...P9B, ...P10, ...P11, ...P12, ...P11B, ...P13, ...P13B, ...P14, ...P14B, ...P15, ...P15B, ...P16, ...P17, ...P17B, ...P18, ...P18B, ...P19, ...P19B, ...P20, ...P20B, ...P21, ...P21B, ...P22, ...P22B, ...Object.keys(inhMap.parents),
 ])];
 const have = new Set(flags.flags.videoMap.courses);
 const coursesCurrent = want.every((c) => have.has(c)) && flags.flags.videoMap.courses.length === want.length;
