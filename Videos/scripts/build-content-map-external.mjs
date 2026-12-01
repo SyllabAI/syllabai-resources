@@ -3162,6 +3162,159 @@ for (const course of P22) {
 }
 
 
+// ================================================= P23 residual-wave judgment lane =====
+// The P23 residual wave (owner-scoped: the english/humanities registers, owner
+// order "Proceed" on the P23 proposal, 2026-12-02) — the 15 filed pools of the
+// filing PR #374 PLUS the FIVE un-adjudicated P15-era inventory admissions
+// (english-with-ms-irum / virtual-pathways / miss-cutu / mini-lessons-gp /
+// ace-the-exam — machine-checked zero disposition records across p15..p22, the
+// P16 RESERVED-adjudication precedent) were admitted by the wave order per the
+// P15..P22 convention, judgment tranche (this PR). 19,480 pool uploads
+// dispositioned exactly-once; 174 owner-reviewed rows onto 3 courses (16 Tier B
+// 8021 session/paper anchors + 158 spec rows). Routing: the P16 Class W set-text
+// law + the P17/P18 amendments with the P23 SURNAME author law (last-token
+// equality) and the SHORT-WORK RE-ADJUDICATION GATE of record (binds of
+// single-word/<10-char work names need an agreeing author or the CIE-lit
+// register token — the first run's degenerate idiom/trivia rows corrected), the
+// GP TOPIC >=2-informative-token containment bar (the degenerate single-token
+// bar of the P11 lesson), the 8021 session/paper anchors (the P12 law + the P20
+// worked-example amendment), the EM verbatim topic/section-name binding (the
+// P13 law), the AICE Unit-N-over-code law (the P20 modular-science analog) and
+// the distinctive-token ladder (df<=3). No P23B: none of the three targets is a
+// P4 inherit child (the P16 shape — a pre-inherit-only lane).
+const P23 = [
+  "cie-as-english-general-paper-21",
+  "cie-as-environmental-management-20",
+  "cie-igcse-english-literature-21",
+];
+const P23_LANE_NAME = "external-channels-p23 (p23-residual-wave judgment lane, owner-scoped: the fresh post-P22 residual sweep over the english/humanities registers lit-21 96 / GP-21 70 / EM-20 64 — the lit-21 Class W set-text register (wetherby-senior-english's Vol 2 Part 4 list BY NAME — the school-department channel carrying the biggest lit-21 residual list —, jazmin-henareh's CIE IGCSE Literature register incl. the Stories of Ourselves face, mr-ellis-english's Songs of Ourselves REVISION register, aurora-realm-of-english-literature's Crumbs drama register — the first dedicated drama-list channel any sweep has caught, the multi-work explainer class of thecursed-culture, the prose set texts and the 2023-2025 drama lists), the GP TOPIC register verbatim (ace-the-exam — the fifth un-adjudicated admission of record, the P16 RESERVED-adjudication precedent) + the 8021 session/paper anchors (the P12 law + the P20 worked-example amendment), and the 8291 EM verbatim topic/section binding + the AICE Unit-N-over-code law (the P20 modular-science analog) — the P23 SURNAME author law (last-token equality; the plain 1-token intersection is NOT agreement) and the SHORT-WORK RE-ADJUDICATION GATE of record (binds of single-word/<10-char work names need an agreeing author or the CIE-lit register token — the first run's degenerate idiom/trivia rows corrected: 24 gated) + the GP >=2-informative-token containment bar (the degenerate single-token bar of the P11 lesson); the FIVE un-adjudicated P15-era inventory admissions (english-with-ms-irum 132 / virtual-pathways 349 / miss-cutu 51 / mini-lessons-gp 4 / ace-the-exam 2,500 — machine-checked zero disposition records across p15..p22) admitted per the P16 RESERVED-adjudication precedent; igcse-geography-19 = 0 binds AS CALLED (no pool — the scarcity call of record))";
+for (const course of P23) {
+  const D = join(VIDEOS, "drafts", course);
+  const draft = JSON.parse(readFileSync(join(D, "video-map.draft.external-p23.json"), "utf8"));
+  const verdicts = JSON.parse(readFileSync(join(D, "owner-review-verdicts.p23.json"), "utf8"));
+  if (draft.reviewState !== "owner-reviewed-external")
+    throw new Error(`${course}: p23 reviewState is "${draft.reviewState}" — apply review first`);
+  const spine = JSON.parse(readFileSync(join(SPINES, `${course}.json`), "utf8"));
+  const specByCode = new Map(
+    spine.curriculum.nodes.filter((n) => n.family === "SPEC_POINT").map((n) => [n.code, n])
+  );
+  assertSpineMirror(course, spine);
+  const content = JSON.parse(readFileSync(join(MAPDIR, `${course}.json`), "utf8"));
+  if (!existsSync(join(MAPDIR, `${course}.json`)))
+    throw new Error(`${course}: p23 targets only existing covered courses — content file missing`);
+
+  // p23 rows — drop prior rows by video id and the prior p23 lane entry before
+  // re-appending, so a re-emit from post-p23 state is a no-op. The lane-name
+  // token 'p23-residual-wave judgment lane' is DISTINCT from the P18/P21 lane names.
+  const p23Vids = new Set(draft.videos.map((v) => v.id));
+  content.mappings = content.mappings.filter((m) => !p23Vids.has(m.video));
+  content.review.lanes = (content.review.lanes || []).filter(
+    (l) => !String(l.lane || "").includes("p23-residual-wave judgment lane")
+  );
+
+  for (const m of draft.mappings) {
+    if (m.reviewed !== true || !m.reviewer || !m.reviewedUtc)
+      errors.push(`${course}: unreviewed p23 row leaking into content (${m.video})`);
+    if (!/^[\w-]{11}$/.test(m.video)) errors.push(`${course}: bad p23 video id ${m.video}`);
+    if (m.method === "paper-code") {
+      if (!m.anchor || m.anchor.level !== "course" || m.anchor.ref !== course)
+        errors.push(`${course}: p23 paper-code row must carry anchor{level:course, ref:course} (${m.video})`);
+      if (!m.specs || m.specs.length !== 0)
+        errors.push(`${course}: p23 anchor rows carry specs:[] — zero spec weight (§4) (${m.video})`);
+      if (m.confidence !== "high")
+        errors.push(`${course}: p23 paper-code anchor must be high confidence (${m.video})`);
+      if (m.boardMismatch !== false)
+        errors.push(`${course}: p23 paper-code anchor is same-qualification — boardMismatch must be false (${m.video})`);
+      if (m.kind !== "past-paper-walkthrough")
+        errors.push(`${course}: p23 anchor row must carry kind past-paper-walkthrough (${m.video})`);
+    } else if (m.method === "llm-draft-external") {
+      if (m.boardMismatch !== true)
+        errors.push(`${course}: p23 row must carry boardMismatch:true (${m.video})`);
+      if (!m.specs || m.specs.length === 0)
+        errors.push(`${course}: p23 spec rows must carry non-empty specs (${m.video})`);
+      if (m.confidence !== "medium" && m.confidence !== "low")
+        errors.push(`${course}: p23 spec rows are medium/low — high would violate the inherit posture (${m.video})`);
+      for (const code of m.specs || [])
+        if (!specByCode.has(code)) errors.push(`${course}: p23 spec ${code} not in spine (${m.video})`);
+    } else {
+      errors.push(`${course}: p23 row has unexpected method ${m.method} (${m.video})`);
+    }
+  }
+  const haveKeysP23 = new Set(content.mappings.map((m) => m.video + "|" + JSON.stringify(m.specs)));
+  for (const m of draft.mappings) {
+    const k = m.video + "|" + JSON.stringify(m.specs);
+    if (haveKeysP23.has(k)) errors.push(`${course}: duplicate p23 row across union ${k}`);
+    haveKeysP23.add(k);
+  }
+  const haveVidsP23 = new Set(content.videos.map((v) => v.id));
+  for (const v of draft.videos) {
+    if (!haveVidsP23.has(v.id)) content.videos.push(v);
+    if (!v.provider || !v.watchUrl) errors.push(`${course}: p23 video ${v.id} missing provider/watchUrl`);
+    if (!v.identityMethod) errors.push(`${course}: p23 video ${v.id} missing identityMethod`);
+  }
+  if (errors.length) break;
+
+  content.mappings = [...content.mappings, ...draft.mappings];
+  const allSpecsP23 = new Set(content.mappings.flatMap((m) => m.specs));
+  const mappedVidsP23 = new Set(content.mappings.map((m) => m.video));
+  content.coverage = {
+    specPointsTotal: specByCode.size,
+    specPointsMapped: allSpecsP23.size,
+    specPointsUnmapped: specByCode.size - allSpecsP23.size,
+    videosTotal: content.videos.length,
+    videosMapped: mappedVidsP23.size,
+    videosUnmapped: content.videos.length - mappedVidsP23.size,
+    mappingRows: content.mappings.length,
+    byConfidence: {
+      high: content.mappings.filter((m) => m.confidence === "high").length,
+      medium: content.mappings.filter((m) => m.confidence === "medium").length,
+      low: content.mappings.filter((m) => m.confidence === "low").length,
+    },
+  };
+  const p23Lane = {
+    lane: P23_LANE_NAME, task: verdicts.task,
+    ruling: verdicts.source, reviewer: verdicts.reviewer, ruledUtc: verdicts.ruledUtc,
+    evidenceBasis: verdicts.evidenceBasis,
+    rowsApproved: draft.mappings.length, rowsRejected: (verdicts.rejects || []).length,
+    rejects: REJECTS_OF(verdicts, verdicts.task),
+  };
+  content.review.lanes = [
+    ...(content.review.lanes || [{
+      lane: "external-channels (primary)", task: content.review.task,
+      ruling: content.review.ruling, reviewer: content.review.reviewer,
+      ruledUtc: content.review.ruledUtc, evidenceBasis: content.review.evidenceBasis,
+      rowsApproved: content.review.rowsApproved, rowsRejected: content.review.rowsRejected,
+      rejects: content.review.rejects || [],
+    }]),
+    p23Lane,
+  ];
+  content.review.rowsApproved = content.mappings.length;
+  content.source.p23 = {
+    provider: draft.source.provider, method: draft.source.method,
+    enumeratedUtc: draft.source.enumeratedUtc,
+  };
+  content.inputs.p23 = {
+    repo: "SyllabAI/syllabai-resources",
+    path: `Videos/drafts/${course}/video-map.draft.external-p23.json`,
+    task: verdicts.task, reviewAppliedUtc: verdicts.ruledUtc,
+  };
+  content.generatedUtc = new Date().toISOString();
+  writeFileSync(join(MAPDIR, `${course}.json`), JSON.stringify(content, null, 1) + "\n");
+  const baseLaneP23 = registry.courses[course]?.lane || "external-channels";
+  registry.courses[course] = {
+    videos: content.videos.length,
+    mapped: content.coverage.videosMapped,
+    shelf: registry.courses[course]?.shelf ?? null,
+    lane: baseLaneP23.includes("p23-residual-wave") ? baseLaneP23 : baseLaneP23 + " + p23-residual-wave",
+    updatedUtc: new Date().toISOString(),
+  };
+  registry.generatedUtc = new Date().toISOString();
+  console.log(
+    `${course}: SHIPPED +p23 specs ${content.coverage.specPointsMapped}/${content.coverage.specPointsTotal} · videos ${content.coverage.videosMapped}/${content.coverage.videosTotal} · rows ${content.coverage.mappingRows} (+${draft.mappings.length} residual-wave rows, pre-inherit) · 0 reviewed:false in content`
+  );
+}
+
+
 // ================================================= P4 inheritance lane =====
 // 35 child courses derive their external lane from ONE parent course's
 // owner-approved rows via the committed containment map. Child spec -> best
@@ -5223,7 +5376,7 @@ console.log(`wrote ${registryPath} (${Object.keys(registry.courses).length} cour
 const flagsPath = join(HUB, "apps/hub/content/flags.json");
 const flags = JSON.parse(readFileSync(flagsPath, "utf8"));
 const want = [...new Set([
-  "igcse-biology-19", ...FRESH, ...P4_FRESH, ...P9, ...P9B, ...P10, ...P11, ...P12, ...P11B, ...P13, ...P13B, ...P14, ...P14B, ...P15, ...P15B, ...P16, ...P17, ...P17B, ...P18, ...P18B, ...P19, ...P19B, ...P20, ...P20B, ...P21, ...P21B, ...P22, ...P22B, ...Object.keys(inhMap.parents),
+  "igcse-biology-19", ...FRESH, ...P4_FRESH, ...P9, ...P9B, ...P10, ...P11, ...P12, ...P11B, ...P13, ...P13B, ...P14, ...P14B, ...P15, ...P15B, ...P16, ...P17, ...P17B, ...P18, ...P18B, ...P19, ...P19B, ...P20, ...P20B, ...P21, ...P21B, ...P22, ...P22B, ...P23, ...Object.keys(inhMap.parents),
 ])];
 const have = new Set(flags.flags.videoMap.courses);
 const coursesCurrent = want.every((c) => have.has(c)) && flags.flags.videoMap.courses.length === want.length;

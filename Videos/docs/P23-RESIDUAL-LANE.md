@@ -1,6 +1,6 @@
 # P23 — RESIDUAL WAVE LANE, OWNER-SCOPED (english / humanities registers)
 
-**State: FILED 2026-12-02 — filing-only tranche per the P15/P17/P18/P19/P20/P21/P22 convention — judgment GATED pending the admission step of the wave order (the admission + judgment follow this PR per the P22 session shape).**
+**State: JUDGMENT SHIPPED 2026-12-02 — the wave order "Proceed" on the P23 proposal (2026-12-02) admits the 15 filed pools + the FIVE un-adjudicated admissions per the P15..P22 convention; the filing tranche rode resources PR #374, the judgment tranche rides resources PR #375, the hub emit rides the hub T-VIDEOMAP-P23/run-001 PR.**
 **Authorization: owner — "Proceed" on the P23 proposal, the english/humanities registers (2026-12-02).**
 
 ## Why
@@ -60,3 +60,27 @@ Reserved slots unchanged (7 lost names + Skip the Tutor / Bizcon Sessions / Dr D
 - `scripts/p23/register_gate.json` — 15 filed + drops, with the density census
 - `scripts/p23/p23_file.py` + `filing_stats.json` — the overlap law of record
 - inventories: `inventory/channels/<pool>-uploads.json` ×15 (new filings only)
+
+
+## Judgment (T-VIDEOMAP-P23 run-001)
+
+**174 owner-reviewed rows onto 3 courses (16 Tier B 8021 session/paper anchors + 158 spec rows)** from 19,480 pool uploads (15 filed pools 16,444 + the five un-adjudicated admissions 3,036), exactly-once (0 collisions; the machine check is in p23_judgment.py).
+
+**Tier B (16):** the 8021 session/paper anchors of english-with-ms-irum x12 + miss-cutu x2 + riya-shaharkar x2 (the P12 law + the P20 worked-example amendment — 'AS Level English General Paper 1 (8021) | Oct Nov 2025', 'CAMBRIDGE INTERNATIONAL AS LEVEL ENGLISH GENERAL PAPER 8021 PAPER 1', 'Breaking down & analysing a CANDIDATE RESPONSE | 8021').
+
+**Tier A (158):** lit-21 x132 / GP-21 x21 / EM-20 x5.
+- **lit-21**: the Class W set-text binds — the Vol 2 Part 4 list lands 26 of its 28 year-variant codes (wetherby's register BY NAME, jazmin, mr-ellis, the cursed-culture/Shelley-and-Walcott explainers, mark-beales' Szirtes/Chattarji guides); the prose set texts (Purple Hibiscus, Things Fall Apart, Rebecca, Great Expectations, Life of Pi, To Kill a Mockingbird, The War of the Worlds + the Stories of Ourselves story guides incl. Mrs Mahmood / The Furnished Room); the 2023-2025 drama lists (Crumbs from the Table of Joy x6 from aurora, Death and the King's Horseman x3 from the ELL class, A Taste of Honey, Antony and Cleopatra).
+- **GP-21**: the ace-the-exam TOPIC register verbatim — 21 rows binding 18 distinct topic specs (S1.001 'The role and value of history in modern society' through S1.031 'Rural and urban concerns') at the >=2-informative-token containment bar; the degenerate single-token 'Literature' matches skip honest (the P11 bar).
+- **EM-20**: the verbatim topic binding (the P13 law) + the token ladder (virtual-pathways' 'Managing Human Population' x9 points + the 2.5.4 case-study binds) + the AICE Unit-N-over-code rows (learnwithcat's 'Units 1-4 Review' x81 points / 'Unit 1 Review' x30 points at the disclosed multi-point low bar).
+
+**THE P23 JUDGMENT LAWS SHARPENED OF RECORD (the P22 topic-overclaim precedent):**
+1. **the P23 SURNAME author law** — with a title author present, agreement requires last-token EQUALITY (or a whole-name subset, or a >=2-token intersection); the plain 1-token intersection is NOT agreement ('Before The Rain by Thomas Bailey Aldrich' does NOT agree Edward Thomas on the shared 'Thomas').
+2. **the SHORT-WORK RE-ADJUDICATION GATE** — binds of single-word/<10-char work names (rain/song/boxes/after/wind) need an agreeing author (by-clause or a title segment naming the author after the trailing-junk strip) OR the CIE-lit register token; exact AND suffix binds both gated. The first run's degenerate rows of record: 24 gated on re-adjudication (iswearenglish's idiom/meaning register — 'Get the Show On the Road' -> Cato's 'The Road', 'For a Song' -> Szirtes' 'Song', 'Post Boxes' -> Chattarji's 'Boxes', 'Who is Everest named after?' -> Marston's 'After').
+
+**oEmbed 174/174 alive (0 bad)** with 2 thecursed-culture thumbnail-fallbacks disclosed (the P19 pool-wide null-payload precedent). **Honest skips 19,306 ledgered by class** (work/p23/skips.json): the readings-only class, the iswearenglish idiom remainder x~14k, NT-board/UK-GCSE/WAEC/WASSCE/AP, guidance/technique, promo/meta, the mixed-register untokened GP class (thatgpguy — the 8807 dual), the off-register remainders.
+
+**Honest register calls of record:** miss-h = 0 binds against the CURRENT spine lists AS CALLED (the old-CIE-list pool — the honest-call pool of record); thatgpguy = 0 binds AS CALLED (the bare-GP register — the 8807 mixed-register law); mini-lessons-gp = 0 binds AS CALLED (micro); igcse-geography-19 = 0 binds AS CALLED (no pool — the scarcity call of record stands).
+
+## Emit + gates (hub side)
+
+tests **16/16 (14,851 expects)** — the at-rest pins needed NO updates (none reference the P23 courses; the corpus-at-rest census recomputes green); census **96 courses / 27,814 rows / 100,036 refs / 0 violations** (specjoin-census-p23.json); corpus **19,013 -> 19,187 distinct videos (+174 exact)**; fresh residual **2,125 -> 2,036 unmapped of 10,814 (-89)**: **lit-21 96 -> 42 (107->161 mapped, 53%->79%), GP-21 70 -> 54 (3->19 mapped, 4%->26%), EM-20 64 -> 45 (62->81 mapped, 49%->64%)** — the lit-21 Class W register and the GP TOPIC register moved their courses out of the residual top-8 entirely. flags.json status sentence hand-synced per the committed unchanged-course-set law (videoMap.courses unchanged at 96). Registry lanes + p23 inputs recorded per course (P23_LANE_NAME + the '+ p23-residual-wave' suffix).
