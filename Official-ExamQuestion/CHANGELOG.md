@@ -3292,3 +3292,19 @@ Converter + gates G0–G6 + negative controls N1–N3; verbatim 5-gram gate; pos
 MS linkage; MCQ keying from MS answer text; page-anchored asset stubs; spec seeds
 validated against the SME spec-point resolution registry.
 Result: 10 questions, 64 parts, 110/110 marks, G0–G6 PASS, 6/6 MCQ keyed, NC 3/3.
+
+## 2026-12-02 — Wave AL (RUN-040): benchmark v5 -> v6
+
+- The igcse benchmark contract re-derives against the hub-main bundles of
+  record (syllabai-v2 @ main 8ef5ae81) per the RUN-039 hub-plane widening
+  finding: `official_examq_g9_casegen.py` BUMP to benchmark_version 6 under
+  the anti-gaming law (BUMP + LEDGER F-IAL-9). 95/175 igcse cases re-derive
+  differently (60 solution_facts gaining the enriched Answer-head format,
+  38-39 crop/figure counts, 3 fact_parts, 3 mcq_interaction, 1 part_labels,
+  4 crop_inline_gaps); the 27 WPH11 cases carry byte-equal. static-bundles
+  202/202 PASS at the FULL 202-case scope (the igcse drift class closed);
+  static-corpus 200/202 (the F131 export-lag class disclosed, upstream hub
+  re-export queued); both anti-gaming negative controls DETECTED; F105
+  aggregate FAIL (blocked-by: static-corpus + rendered) — honest posture.
+  Receipts: benchmark/receipts/2026-12-02-run0/; run artifacts:
+  download/ial-physics-lane/run-040/.

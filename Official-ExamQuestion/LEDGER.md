@@ -1525,3 +1525,41 @@ correction is structural and lane-side:
 - Author does not self-merge: the lane sits on task branch
   `t-oeq-ial-physics-1/wave-ak` for operator review; artifacts in
   `download/ial-physics-lane/run-039/` + the receipts dir of record.
+
+## 2026-12-02 — F-IAL-9 (Wave AL, RUN-040): the igcse contract re-derives against the hub-main bundles of record (the RUN-039 widening finding's prescribed item) — benchmark v5 -> v6 BUMP, the 27 WPH11 cases carry byte-equal, static-bundles moves 161/202 -> 202/202 at the FULL scope, the corpus leg receipts the F131 export-lag class honestly (200/202), the aggregate stays FAIL (blocked-by: static-corpus + rendered) — new information, not a regression
+
+- **The mapped item**: the operator's "proceed" (Discord DM, 2026-12-02)
+  mapped 1:1 onto the next-item pointer of record (the RUN-039 status line's
+  NEW item — the v5 igcse case expectations re-derive against the hub-main
+  bundles of record). One item per go signal — nothing else executed.
+- **Entry state**: the window opened REWOUND (strike #30) — the standing
+  bundle protocol (`scripts/rewind28_waveak_recovery.py`) restored
+  main = `f9f765d1` (31 wave refs, ledger `8291fdeb…` byte-identical,
+  registry `5f920035…` MATCH) and `verify_lane_green` ran **27/27 GREEN,
+  authored 909/909** BEFORE the leg.
+- **The re-derivation (governed, deterministic)**: hub clone re-created
+  (upstream main moved `aa85a750` -> `8ef5ae81`); the staged WPH11 export of
+  record placed per the Wave-AK placement law (sha `f79c511d…` byte-verified);
+  `official_examq_g9_casegen.py` full-scope at BENCHMARK_VERSION **6**. The
+  delta of record (`run-040/derivation-diff.json`): **95/175 igcse cases
+  re-derive differently** — 60 `solution_facts` (the igcse solutions gained
+  the enriched "Answer: X —" verdict-head format, the same class the WPH11
+  lane authors), 38-39 crop/figure counts, 3 `fact_parts`, 3
+  `mcq_interaction`, 1 `part_labels`, 4 `crop_inline_gaps`; the 27 WPH11
+  cases carry **byte-equal** (A2 machine-asserted — the staged export is
+  unchanged); the widening's 41-case FAIL set is subsumed (every widening
+  FAIL case re-derives to its current bundle truth).
+- **The legs of record** (`benchmark/receipts/2026-12-02-run0/`):
+  static-bundles **PASS 202/202 at the FULL scope** (the widening's
+  disclosed-blocked scope, now runnable — the igcse drift class is CLOSED);
+  static-corpus **200/202 PASS, 2 honest FAILs** — the F131 EXPORT-LAG class
+  (upstream corpus commit `16bbd4e8`, 2026-11-17, promoted 1(a)(i-iii) /
+  2(a)(i-iii) to multiple_choice and re-baselined the upstream benchmark
+  mcq 1->4; the hub's chemistry bundles predate the promotion — the corpus
+  is AHEAD of the bundles; the fix is the upstream hub re-export,
+  operator-delegated); both anti-gaming negative controls DETECTED;
+  rendered carries on the Wave-AK receipt of record (the WPH11 subset it
+  covers is byte-equal in v6; the crop-404 class stands until the content
+  PR). The F105 aggregate: **FAIL** (blocked-by: static-corpus + rendered) —
+  the gate's honest posture; the lane census is unchanged (27/27 GREEN,
+  authored 909/909, zero corpus deltas).

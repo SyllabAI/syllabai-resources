@@ -59,7 +59,21 @@ from official_examq_g9_semantics import (  # noqa: E402 — the F120 shared labe
 # verbatim (byte-identical case objects) — their bundles of record live in
 # the syllabai-v2 hub repo and are NOT re-derived here; --spec wph11 derives
 # only the WPH11 subset for the merge.
-BENCHMARK_VERSION = 5
+#
+# v6 bump (Wave AL, RUN-040 — the benchmark anti-gaming rule: a version BUMP
+# + LEDGER entry): the igcse contract RE-DERIVES against the hub-main bundles
+# of record (syllabai-v2 @ main 8ef5ae81) — the RUN-039 hub-plane widening
+# finding's prescribed item. The upstream hub content evolved past the frozen
+# v4-era igcse expectations (95 of 175 cases re-derive differently: 60
+# solution_facts — the igcse solutions gained the enriched "Answer: X —"
+# verdict-head format, the same class the WPH11 lane authors; 38-39 crop/
+# figure counts; 3 fact_parts; 3 mcq_interaction; 1 part_labels; 4
+# crop_inline_gaps — the full disclosed delta census rides the RUN-040
+# receipt). The 27 WPH11 cases carry verbatim (byte-equal case objects,
+# machine-asserted in the RUN-040 diff of record — the staged export is
+# unchanged). The widening's 41-case FAIL set is subsumed: every widening
+# FAIL case re-derives to its current bundle truth.
+BENCHMARK_VERSION = 6
 VALIDATOR_VERSION = "g9-render-check/0.7"
 
 # (case_id, lane, course, topic_slug_suffix) — the COMPLETE official paper
@@ -620,7 +634,13 @@ def main():
                 "the WPH11 lane joins — every official paper of ial-physics-19 (27 sets) is "
                 "a frozen case derived from the staged WPH11 export bundles of record (the "
                 "RUN-038 bootstrap export, all G-E gates live, data cut main@0eae63b8...); "
-                "the 175 v4 igcse cases carry verbatim (byte-identical case objects).",
+                "the 175 v4 igcse cases carry verbatim (byte-identical case objects). "
+                "v6 (Wave AL, RUN-040): the igcse contract re-derives against the hub-main "
+                "bundles of record (syllabai-v2 @ 8ef5ae81) per the RUN-039 widening "
+                "finding — 95/175 igcse cases re-derive differently (60 solution_facts "
+                "gaining the enriched Answer-head format, 38-39 crop/figure counts, 3 "
+                "fact_parts, 3 mcq_interaction, 1 part_labels, 4 crop_inline_gaps); the "
+                "27 WPH11 cases carry byte-equal (staged export unchanged).",
         "cases": cases,
     }
     json.dump(out, open(args.out, "w"), indent=1, ensure_ascii=False)
