@@ -213,6 +213,46 @@ status: W-F11-T1 (9701) COMPLETE 2026-11-21 — probe manifest + design of recor
   4d8b9f03->83c49654, update-ref only, no worktree touch;
   clone-condition facts of record: shallow + blob:none promisor
   (pre-existing) — no action taken.
+  The Wave-67 records landing PUSHED 2026-11-27 UTC (trace 1a21848e6cb10a69):
+  the Wave-67 records landing commit
+  4a4c07264d3ca1c0b40b0d7c5696e08d0ddd3b0d (tree
+  cf42ecd513ea77c390bb8b37b7042717d1e9e914 — 2A + 2M: the W-F11j
+  push-confirm receipt + the W-F11j push-confirm worklog entry + the
+  LEDGER Wave-67 section + the fifth clause of record in this file) is
+  on GitHub main via clean fast-forward
+  83c49654eb4db0c09077b217d831df0384f22f6a.4a4c07264d3ca1c0b40b0d7c5696e08d0ddd3b0d,
+  exit 0, no force, attempt 1 of record — pushed on the standing
+  delegated credential ghp_rW7z…71xD with NO freshness gate per the
+  STANDING WAIVER (trace 1a1f7e7bd7a43f81, 'Waive freshness law forever'
+  — freshness/reuse/rotation never a gate). PUSH-COMPLETION cycle of
+  record: the W-F11k round built, verified (V0..V10, 39 gates ALL PASS,
+  manifest cache/w-f11/landing-1a21848e6cb10a69.json verdict ALL PASS)
+  and PINNED this landing (refs/local/wf11k-ridealong-1a21848e6cb10a69)
+  and WITHHELD the push on credential unavailability (the push script
+  aborted at PRE-0, GFH_PAT empty, exit 10, BEFORE any authenticated
+  call — zero credential usage, disclosed); the operator re-presented
+  the standing delegated form (new chat transit, disclosed, trace
+  1a218bb048534b5d) and this push executed UNCHANGED on the pinned
+  composition (no recomposition — the engine composition is
+  pin-verified; the fresh anonymous race gate NO-ADVANCE twice at round
+  start and immediately before the push: remote tip == local main ==
+  parent == prior tip == 83c49654, the Wave-46 re-base law armed and
+  never triggered). Pre-push gate scripts/wf11k_prepush_gate.py 24
+  checks ALL PASS twice (standalone + inside the push script STEP 1);
+  the preflight staging audit re-run (scripts/wf11k_stage_audit.py)
+  FAILS=0; the item-(a) script wf11g_verify_orphan_pins.sh NOT re-run
+  (disclosed — its pinned remote-tip expectation 4f68a838 predates the
+  advances; the orphan/identity proofs carried by the engine gates +
+  pre-push gate P8 for the current lineage). POST-1..9 ALL PASS — zero
+  incidents this round: POST-7 zero-persistence of record (deterministic
+  walk scanned=97217 errors=0 hits=0) + POST-7b re-run PASS (literal 0 /
+  full-form 0); the anonymous compare-API cross-check was rate-limit
+  refused this round (the Wave-62 refusal class, disclosed — the
+  git-transport proofs POST-1/2/3 carry the remote verification; no
+  authenticated API call was made); local CAS
+  83c49654->4a4c0726, update-ref only, no worktree touch;
+  clone-condition facts of record: shallow + blob:none promisor
+  (pre-existing) — no action taken.
 ```
 
 ## 1. Scope of record
