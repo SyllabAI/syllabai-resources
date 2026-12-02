@@ -1563,3 +1563,50 @@ correction is structural and lane-side:
   PR). The F105 aggregate: **FAIL** (blocked-by: static-corpus + rendered) —
   the gate's honest posture; the lane census is unchanged (27/27 GREEN,
   authored 909/909, zero corpus deltas).
+
+## 2026-12-02 — F-IAL-10 (Wave AM, RUN-041): the post-gate igcse rendered re-proof EXECUTES TO COMPLETION — 175/175 igcse cases driven live on the production hub @ 5be8eba5, 173 PASS the full required-check universe, 2 FAIL on one stable per-part interaction class, the leg lands FAIL (honest), the F105 aggregate stays FAIL (blocked-by: static-corpus + rendered) — new information, not a regression
+
+- **The mapped item**: the operator's "Proceed" (Discord DM, 2026-12-02T16:29Z,
+  external_msg_id 1577723353874169998) mapped 1:1 onto the queue's standing
+  item — the post-gate igcse rendered re-proof that RUN-039/RUN-040 had queued
+  as session-cap constrained. One item per go signal — nothing else executed.
+- **Entry state**: the window opened REWOUND (strike #31) — the standing
+  bundle protocol (`scripts/rewind30_waveal_recovery.py`, the Wave-AL
+  parameters) restored main = `126c08d0` (32 wave refs object-verified, ledger
+  `8291fdeb…` byte-identical, registry `5f920035…` MATCH); the census of
+  record re-established by equivalent machine assertions (the AI tranche
+  matrix 27/27 GREEN, ZERO corpus deltas `git diff 0eae63b8..main` over the
+  session dirs, the SOLUTION-ENRICH ledger 909 entries) — the workspace
+  `verify_lane_green` script itself was lost to the recycle.
+- **The renderer of record**: hub re-cloned at upstream main tip `5be8eba5`
+  (one commit past the v6 derivation plane `8ef5ae81`: PR #1198, the
+  past-papers anon amendment). Machine-asserted BEFORE the drive: the igcse
+  content planes are byte-identical `8ef5ae81..5be8eba5` (`git diff --stat`
+  empty), so the v6 contract binds the served surface exactly; the staged
+  WPH11 export placed per the Wave-AK placement law (sha `f79c511d…`
+  byte-verified post-copy and in the built static corpus plane). Session
+  posture ANONYMOUS per the amendment (every case url_path is inside the
+  re-opened past-papers subtree); 185/189 interaction checks PASS anonymous.
+- **The drive**: build posture per of-record (990 packages; 6 prebuild
+  verifiers exit-0 incl. the qbox box law with the documented physical-box
+  exemptions re-applied; compile-mode build, Dynamic SSR); 30 governed chunk
+  invocations (1 probe + 29 x 6 cases, ~63 s/case, 540 s runner cap, one
+  server lifecycle per invocation); 175/175 driven, ZERO cases missed.
+- **The legs of record** (`benchmark/receipts/2026-12-02-run1/`): merged
+  igcse re-proof receipt — **173 PASS / 2 FAIL, overall FAIL**; the 2 FAILs
+  are ONE stable per-part class (`interaction:submit-correct` +
+  `interaction:submit-distractor` on physics-1p-2022-01 offp_2022-01_1p_1-b-i
+  and physics-1p-2024-06 offp_2024-06_1p_2-b): radios render, submit clicks,
+  but NO deterministic submit-marking feedback fires across 2 independent
+  drives x 3 fresh-state retries each (the DIAG re-drive receipt is of
+  record). The same parts PASSED at benchmark v4 pre-gate (2026-11-01-run2)
+  on the then-build — a hub-side per-part player behavior item for the
+  operator; NOT a lane contract issue; NOT the WPH11 crop-404 class.
+  Everything else PASSES at full scope: blocks, marks meta, images loaded
+  (igcse crops resolve upstream), MCQ options, semantic facts, KaTeX/raw-TeX/
+  markdown integrity, solution reveal, the F120 label law. The F105 aggregate
+  re-run: **FAIL** (blocked-by: static-corpus + rendered) — the rendered leg
+  now carries TWO receipts of record (Wave-AK WPH11 crop-404 + run-041 igcse
+  interaction); the aggregate tool takes one input per leg, disclosed in the
+  receipts. The lane census is unchanged (27/27 GREEN, authored 909/909, zero
+  corpus deltas machine-asserted).

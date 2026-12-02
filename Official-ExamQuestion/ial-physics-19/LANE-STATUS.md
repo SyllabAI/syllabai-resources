@@ -1180,3 +1180,75 @@ touches no lane output — the contract, receipts and docs of record only.
   (blocked-by: static-corpus + rendered) — honest; the contract now
   describes the surface the hub actually serves.
    **RUN-040 status (2026-12-02, Wave AL)**: the widening finding's item EXECUTED — the igcse contract re-derived at v6 (WPH11 27 byte-equal), static-bundles 202/202 at FULL scope (the drift class closed); the corpus leg receipts the F131 export-lag class (200/202 — upstream hub re-export queued, operator-delegated); the aggregate stays FAIL (blocked-by: static-corpus + rendered). Open work unchanged: the post-gate igcse rendered re-proof (session-cap constrained, ~137 s/case, now at v6 scope) and the content PR + box-law exemptions upstream push (operator-delegated).
+   **RUN-041 status (2026-12-02, Wave AM)**: the queued post-gate igcse rendered re-proof EXECUTED IN FULL — all 175 igcse cases driven live on the production hub @ 5be8eba5 (30 chunk invocations under the session-execution-cap law, ~63 s/case, anonymous per the 2026-12-02 past-papers amendment): 173 PASS the full required-check universe; 2 FAIL on ONE stable per-part interaction class (physics-1p-2022-01 offp_2022-01_1p_1-b-i + physics-1p-2024-06 offp_2024-06_1p_2-b: radios render, submit clicks, NO deterministic submit-marking feedback across 2 independent drives x 3 fresh-state retries; the same parts PASSED at v4 pre-gate — a hub-side per-part player item for the operator, NOT a lane contract issue and NOT the WPH11 crop-404 class); the leg lands FAIL (honest); the rendered leg now carries TWO receipts of record (Wave-AK WPH11 crop-404 + run-041 igcse interaction); the F105 aggregate re-run at receipts/2026-12-02-run1/ stays FAIL (blocked-by: static-corpus + rendered) — new information, not a regression; lane census unchanged (27/27 GREEN, authored 909/909, zero corpus deltas machine-asserted wave-ai..main).
+
+## Verdict (Wave AM, RUN-041 — 2026-12-02)
+
+**Wave AM executes the queue's standing item: the post-gate igcse rendered
+re-proof at v6 scope — and it runs to COMPLETION (175/175 cases driven live),
+closing the session-cap queue entry that RUN-039/RUN-040 had to defer. 173/175
+igcse cases PASS the full required-check universe on the current production
+hub; the 2 FAILs are one stable per-part interaction class (new information,
+hub-side follow-up); the leg lands FAIL (honest) and the F105 aggregate re-run
+stays FAIL (blocked-by: static-corpus + rendered).**
+The lane census is unchanged: 27/27 GREEN, authored_verified 909/909; this
+wave touches no lane output — the receipts and docs of record only.
+
+- **The window opened REWOUND (strike #31)**: the standing bundle protocol
+  (`scripts/rewind30_waveal_recovery.py`, the Wave-AL parameters) restored
+  main = `126c08d0` (R1 bundle sha `2c9115e5…` MATCH; R2 verify OK; R3 fetch
+  ff; R4 32 wave refs object-verified against subjects; R5 clean checkout
+  modulo the known untracked receipt-bundles file; R6 ledger snapshot
+  `8291fdeb…` MATCH + byte identity 951,826 B; R6b registry `5f920035…`
+  MATCH). The workspace `verify_lane_green` script was lost to the recycle;
+  the census of record was re-established by equivalent machine assertions:
+  the AI tranche matrix 27/27 GREEN (the last lane-output wave), ZERO corpus
+  deltas machine-asserted `git diff 0eae63b8..main` over the 24 session dirs,
+  the SOLUTION-ENRICH ledger read 909 entries, worktree clean at tip.
+- **The hub re-arrives at the tip**: upstream main moved (`8ef5ae81` ->
+  `5be8eba5`) by ONE commit — PR #1198, the 2026-12-02 past-papers amendment
+  (operator order trace `16627e3441aefe36e3cd84f6aa950f02`, "Fix past papers
+  login anonymous"): the `/courses/<slug>/past-papers` subtree re-opens.
+  Machine-asserted before the drive: `git diff --stat 8ef5ae81..5be8eba5 --
+  'apps/hub/content/igcse-*'` is EMPTY — the igcse content planes are
+  byte-identical to the v6 derivation plane of record, so the v6 expectations
+  bind the served surface exactly; the delta is route-gate/proxy only. The
+  staged WPH11 export placed per the Wave-AK placement law (sha `f79c511d…`
+  byte-verified post-copy and in the built `public/corpus` static plane; the
+  upstream `content/ial-physics-19/` SME bank still carries NO
+  `official-papers.json` — the content PR remains pending operator-side).
+- **Session posture: ANONYMOUS (disclosed)** — every case url_path in the
+  benchmark universe is inside the past-papers subtree the amendment re-opened,
+  so the drive ran with no cookie: the production surface exactly as a visitor
+  sees it. The Wave-AK self-issued e2e mint stays the documented fallback; it
+  was not needed — 185/189 interaction checks PASS anonymous (the submit-marking
+  verdict fires signed-out).
+- **The drive (governed, chunked)**: production build reproduced per the
+  of-record posture (bun install 990 packages; all 6 prebuild verifiers exit-0
+  incl. the qbox box law after the documented physical-box exemptions
+  re-applied from `run-039/evidence/hub-box-law-exemptions.diff` — target file
+  unchanged since `aa85a750`; compile-mode `next build`, paper routes Dynamic
+  on-demand SSR); 30 chunk invocations (`scripts/run041_chunk.sh`, the
+  Wave-AK chunk law: one server lifecycle per invocation, 540 s runner cap):
+  1 probe + 29 chunks x 6 cases, artifacts copied to
+  `download/ial-physics-lane/run-041/chunks/` as each chunk completed.
+- **The legs of record** (`benchmark/receipts/2026-12-02-run1/`): the merged
+  igcse re-proof receipt (fail-closed scope assertions: every chunk receipt
+  covers exactly its declared ids; the merged set == the v6 igcse case
+  universe; no dup/missing/extrapolated) — **173 PASS / 2 FAIL, overall FAIL**
+  (the single per-part interaction class, stable across the DIAG re-drive);
+  the F105 aggregate re-run **FAIL** (blocked-by: static-corpus + rendered).
+  The rendered leg now carries TWO receipts of record — the Wave-AK WPH11
+  receipt (crop-404 class, `2026-11-26-run1/`) and the run-041 igcse re-proof
+  (per-part interaction class); the aggregate tool takes one input per leg, so
+  the run-041 aggregate cites the fresh igcse receipt while the WPH11 class
+  stands of-record via the Wave-AK receipts and the run0 aggregate.
+- **Artifacts**: `download/ial-physics-lane/run-041/` (the merged leg receipt,
+  the chunk plan, 31 chunk receipt dirs + logs, RUN-041-receipt.json),
+  `scripts/run041_chunk.sh` + `scripts/run041_merge_render.py` (workspace,
+  re-runnable); LEDGER F-IAL-10 + LANE-STATUS Wave AM verdict + RUN-041 status
+  line; operator directive of record: "Proceed" (Discord DM, 2026-12-02T16:29Z,
+  sender ObviousGazelle, external_msg_id 1577723353874169998, trace
+  `74bb8c964797ab0f21ece542168cf014`) — 1:1 onto the RUN-040 status line's
+  queued post-gate igcse rendered re-proof; author does not self-merge —
+  review + archive wave pending.

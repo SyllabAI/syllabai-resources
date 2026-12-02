@@ -3308,3 +3308,5 @@ Result: 10 questions, 64 parts, 110/110 marks, G0–G6 PASS, 6/6 MCQ keyed, NC 3
   aggregate FAIL (blocked-by: static-corpus + rendered) — honest posture.
   Receipts: benchmark/receipts/2026-12-02-run0/; run artifacts:
   download/ial-physics-lane/run-040/.
+
+## 2026-12-02 — Wave AM (RUN-041): the post-gate igcse rendered re-proof runs to completion — 175/175 driven live (anonymous per the past-papers amendment), 173 PASS / 2 FAIL (one stable per-part interaction class, hub-side follow-up), the leg lands FAIL honest, the aggregate stays FAIL (blocked-by: static-corpus + rendered). No converter or contract change (benchmark stays v6).
