@@ -253,6 +253,50 @@ status: W-F11-T1 (9701) COMPLETE 2026-11-21 — probe manifest + design of recor
   83c49654->4a4c0726, update-ref only, no worktree touch;
   clone-condition facts of record: shallow + blob:none promisor
   (pre-existing) — no action taken.
+  The Wave-68 records landing PUSHED 2026-12-02 UTC (trace 1a2363ea0ea27b8d):
+  the Wave-68 records landing commit
+  c91ae52039ad7399421c2315b2d508daf1bc3acb (tree
+  4006511074ac0560f409e6ba7fa7325001c33038 — 4A + 2M: the W-F11k
+  push-confirm receipt + the W-F11k push-confirm worklog entry + the W-F11k
+  partial-round receipt + the W-F11k partial-round worklog entry + the
+  LEDGER Wave-68 section + the sixth clause of record in this file) is
+  on GitHub main via clean fast-forward
+  f9c485748f7c10a57cd8ea4e88e481d5c7cc1dd5.c91ae52039ad7399421c2315b2d508daf1bc3acb,
+  exit 0, no force, attempt 1 of record — pushed on the standing
+  delegated credential ghp_rW7z…71xD with NO freshness gate per the
+  STANDING WAIVER (trace 1a1f7e7bd7a43f81, 'Waive freshness law forever'
+  — freshness/reuse/rotation never a gate). PUSH-COMPLETION cycle of
+  record: the W-F11l round opened at a context-compaction recovery
+  point (the operative summary truncated mid-sentence — disclosed),
+  rebuilt the true disk state from the cache manifests, receipts of
+  record and refs BEFORE any action, and made TWO discoveries of record:
+  (1) ADVANCE-ABSORB — the external advance 83c49654..f9c4857 (21
+  commits, the Videos residual-wave lane P20..P24 + the src-law lane,
+  merge tip f9c48574 = PR #379 videos/p24-closeout, 353 files ALL
+  outside the landing's surface) was observed at the fresh anonymous
+  race gate BEFORE any authenticated call and absorbed per the Wave-46
+  re-base law (the composition re-based on the fresh tip, the staged
+  payload bytes riding UNCHANGED — the staged composed pins recomputed
+  byte-identical at the fresh base); (2) CAS DISCLOSURE — the Wave-67
+  completion round's STEP-5 local-main CAS (83c49654->4a4c0726) had NOT
+  persisted on disk (local main was still 83c49654 at round start; the
+  remote never regressed; reconciled at POST-9: the CAS moved local main
+  to the new head across the absorbed advance). BUILT, VERIFIED (V0..V10,
+  45 gates ALL PASS, manifest cache/w-f11/landing-1a2363ea0ea27b8d.json
+  verdict ALL PASS) and PINNED this landing
+  (refs/local/wf11l-ridealong-1a2363ea0ea27b8d); pre-push gate of record
+  scripts/wf11l_prepush_gate.py 30 checks ALL PASS twice (standalone +
+  inside the push script STEP 1); race gate PASS immediately before the
+  push; POST-1..9 ALL PASS — ZERO incidents this round: POST-7
+  zero-persistence of record (deterministic walk scanned=96244 errors=0
+  hits=0) + POST-7b re-run PASS (literal 0 / full-form 0); the anonymous
+  compare-API cross-check was rate-limit refused this round (the Wave-62
+  refusal class, disclosed — the git-transport proofs POST-1/2/3 carry
+  the remote verification; no authenticated API call was made); local CAS
+  83c49654->c91ae520, update-ref only, no worktree touch (across the
+  absorbed advance 83c49654..f9c4857);
+  clone-condition facts of record: shallow + blob:none promisor
+  (pre-existing) — no action taken.
 ```
 
 ## 1. Scope of record
