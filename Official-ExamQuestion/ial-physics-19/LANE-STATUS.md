@@ -1181,6 +1181,7 @@ touches no lane output — the contract, receipts and docs of record only.
   describes the surface the hub actually serves.
    **RUN-040 status (2026-12-02, Wave AL)**: the widening finding's item EXECUTED — the igcse contract re-derived at v6 (WPH11 27 byte-equal), static-bundles 202/202 at FULL scope (the drift class closed); the corpus leg receipts the F131 export-lag class (200/202 — upstream hub re-export queued, operator-delegated); the aggregate stays FAIL (blocked-by: static-corpus + rendered). Open work unchanged: the post-gate igcse rendered re-proof (session-cap constrained, ~137 s/case, now at v6 scope) and the content PR + box-law exemptions upstream push (operator-delegated).
    **RUN-041 status (2026-12-02, Wave AM)**: the queued post-gate igcse rendered re-proof EXECUTED IN FULL — all 175 igcse cases driven live on the production hub @ 5be8eba5 (30 chunk invocations under the session-execution-cap law, ~63 s/case, anonymous per the 2026-12-02 past-papers amendment): 173 PASS the full required-check universe; 2 FAIL on ONE stable per-part interaction class (physics-1p-2022-01 offp_2022-01_1p_1-b-i + physics-1p-2024-06 offp_2024-06_1p_2-b: radios render, submit clicks, NO deterministic submit-marking feedback across 2 independent drives x 3 fresh-state retries; the same parts PASSED at v4 pre-gate — a hub-side per-part player item for the operator, NOT a lane contract issue and NOT the WPH11 crop-404 class); the leg lands FAIL (honest); the rendered leg now carries TWO receipts of record (Wave-AK WPH11 crop-404 + run-041 igcse interaction); the F105 aggregate re-run at receipts/2026-12-02-run1/ stays FAIL (blocked-by: static-corpus + rendered) — new information, not a regression; lane census unchanged (27/27 GREEN, authored 909/909, zero corpus deltas machine-asserted wave-ai..main).
+   **RUN-042 status (2026-12-02, Wave AN)**: the RUN-041 interaction class root-caused and CLOSED as a VALIDATOR ARTIFACT — the served player is correct per part (one radio group + one submit button per MCQ part, the group's submit disabled until it holds a selection, live-proven); the 0.7 probes resolved at the question-block level (first label-match radio / first submit / first label-match row) and cannot target a non-first MCQ part — machine census: all 110 interaction-driven PASS cases have the frozen target at MCQ-index 0, both FAIL cases at index 1 behind an image-option MCQ (the v6 re-derivation's new picks); the v5->v6 diff re-derived mcq_interaction for exactly the 3 cases involved; g9-render-check bumps 0.7 -> 0.8 (FIX-6: snippet-first group resolution + the enabled-submit rule + group-scoped state read — behavior-preserving for single-MCQ blocks by construction) and the 4-case live re-drive PASSES 4/4 (both former FAILs + 2 regression representatives). The contract stays v6; the full-scope 0.8 re-drive (175 igcse + 27 WPH11) stays queued (window-cap constrained); the RUN-041 leg receipt stands of record with the diagnosis receipt binding its 2 FAILs to the validator-artifact class; the earlier 'hub-side follow-up' flag is WITHDRAWN — no hub action required.
 
 ## Verdict (Wave AM, RUN-041 — 2026-12-02)
 
@@ -1252,3 +1253,68 @@ wave touches no lane output — the receipts and docs of record only.
   `74bb8c964797ab0f21ece542168cf014`) — 1:1 onto the RUN-040 status line's
   queued post-gate igcse rendered re-proof; author does not self-merge —
   review + archive wave pending.
+
+## Verdict (Wave AN, RUN-042 — 2026-12-02)
+
+**Wave AN executes the operator's "Review and proceed" (Discord DM,
+2026-12-02T18:15Z, trace `8f42426c…`) — the review step of record over Wave
+AM (28/28 battery PASS, verdict REPRODUCIBLE) and the RUN-041 interaction
+class root-cause, which closes as a VALIDATOR ARTIFACT: the served player is
+correct, the 0.7 interaction probes were block-level, g9-render-check bumps
+0.7 -> 0.8 (FIX-6) and the live re-drive proves the class 4/4 PASS.**
+The lane census is unchanged: 27/27 GREEN, authored_verified 909/909; this
+wave touches no lane output — the validator, receipts and docs of record
+only.
+
+- **The review of record** (`scripts/run041_wave_review.py`, 28/28 PASS):
+  tip + subject law, the 6-file commit census, the merged leg receipt's
+  internal consistency (universe equality, dispositions, failing union, 30
+  chunks, stamps ordered), the chunk artifacts + DIAG stability, the
+  aggregate receipt's legs, the docs claims vs receipts, the bundle archive
+  integrity (`9422eda4…`, verify OK), the lane census unchanged, and the
+  prior receipts untouched. Filed: `download/ial-physics-lane/
+  WAVE-AM-REVIEW.md` (verdict REPRODUCIBLE). One battery assertion was
+  corrected mid-run (the DIAG entry count 4 = 2 cases x 2 checks) and the
+  battery re-run to green — no lane artifact changed.
+- **The diagnosis (fail-closed evidence chain)**: E1 the bundle data for
+  both parts is perfect (multiple_choice, linked, B correct, 4 choices);
+  E2 the machine census (all 110 interaction-PASS cases at MCQ-index 0,
+  both FAILs at index 1 behind an image-option MCQ); E3 the v5->v6
+  derivation diff re-derived mcq_interaction for exactly the 3 cases
+  involved; E4 the live DOM proof (8 radios — the image options' spans
+  EMPTY — and TWO submit buttons, both disabled pre-selection); E5 the
+  mechanism (0.7's first-submit click lands on the unanswered first part's
+  DISABLED button — a no-op); E6 the fix proof (0.8 re-drive 4/4 PASS).
+  Filed: `benchmark/receipts/2026-12-02-run2/
+  interaction-class-diagnosis.receipt.json` (and in
+  `download/ial-physics-lane/run-041/`).
+- **The validator bump (FIX-6, the F-law line)**: g9-render-check
+  0.7 -> 0.8 — group resolution by the frozen correct_text_snippet first
+  (fallback = the 0.7 first-match, which single-MCQ blocks keep
+  byte-for-byte), the ENABLED submit button after the selection (exactly
+  one group's submit is enabled post-click; DOM-order fallback), and the
+  marking rows read inside the resolved group. The contract stays **v6** —
+  no benchmark bump; this corrects the measurement instrument to measure
+  the part's player behavior instead of the block's first MCQ.
+- **The re-proof of record** (`benchmark/receipts/2026-12-02-run2/
+  g9-render.reproof-08.receipt.json`, label run041-reproof-08, validator
+  0.8): physics-1p-2022-01 PASS 19/19, physics-1p-2024-06 PASS 20/20,
+  chemistry-1c-2019-06 PASS 19/19 (single-MCQ regression representative),
+  physics-2p-2021-11 PASS 19/19 (v6-pick multi-MCQ regression
+  representative) — 4/4 PASS live on the production hub @ 5be8eba5.
+- **The legs of record, post-AN**: the RUN-041 merged leg receipt (173/2 at
+  0.7) STANDS of record; the diagnosis receipt binds its 2 FAILs to the
+  validator-artifact class; the full-scope 0.8 re-drive (175 igcse + 27
+  WPH11) remains queued (window-cap constrained). The F105 aggregate is
+  unchanged: FAIL (blocked-by: static-corpus + rendered of record).
+- **Artifacts**: `scripts/official_examq_g9_render_check.py` @ 0.8 (the
+  FIX-6 header note), `benchmark/receipts/2026-12-02-run2/` (reproof + 
+  diagnosis), `download/ial-physics-lane/run-041/` (reproof-08-dir + 
+  reproof-08.log + diagnosis receipt + wave-am-review-battery.json), 
+  `scripts/run041_wave_review.py` + `scripts/run041_merge_render.py` (the 
+  review battery of record, re-runnable); LEDGER F-IAL-11 + this verdict + 
+  the RUN-042 status line; operator directive of record: "Review and 
+  proceed" (Discord DM, 2026-12-02T18:15:07Z, sender ObviousGazelle, 
+  external_msg_id 1577749974433669171, trace 8f42426c4e486f44ec731d646195c7ea)
+  — the review step + the interaction-class item, 1:1; author does not 
+  self-merge — review + archive wave pending.

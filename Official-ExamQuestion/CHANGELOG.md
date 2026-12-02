@@ -3310,3 +3310,5 @@ Result: 10 questions, 64 parts, 110/110 marks, G0–G6 PASS, 6/6 MCQ keyed, NC 3
   download/ial-physics-lane/run-040/.
 
 ## 2026-12-02 — Wave AM (RUN-041): the post-gate igcse rendered re-proof runs to completion — 175/175 driven live (anonymous per the past-papers amendment), 173 PASS / 2 FAIL (one stable per-part interaction class, hub-side follow-up), the leg lands FAIL honest, the aggregate stays FAIL (blocked-by: static-corpus + rendered). No converter or contract change (benchmark stays v6).
+
+## 2026-12-02 — Wave AN (RUN-042): the Wave AM review of record (28/28 battery PASS, REPRODUCIBLE) + the RUN-041 interaction class closed as a validator artifact — g9-render-check 0.7 -> 0.8 (FIX-6 multi-MCQ block scoping), live re-drive 4/4 PASS, the contract stays v6, no hub action required.

@@ -1610,3 +1610,40 @@ correction is structural and lane-side:
   interaction); the aggregate tool takes one input per leg, disclosed in the
   receipts. The lane census is unchanged (27/27 GREEN, authored 909/909, zero
   corpus deltas machine-asserted).
+
+## 2026-12-02 — F-IAL-11 (Wave AN, RUN-042): the RUN-041 interaction class closes as a VALIDATOR ARTIFACT — the player is correct per part, the 0.7 probes were block-level, g9-render-check bumps 0.7 -> 0.8 (FIX-6) and the live re-drive proves the class 4/4 PASS — the contract stays v6, no hub action required
+
+- **The mapped item**: the operator's "Review and proceed" (Discord DM,
+  2026-12-02T18:15:07Z, trace 8f42426c…) mapped onto the review step of
+  record over Wave AM + the RUN-041 finding's follow-up. One item per go
+  signal — nothing else executed.
+- **The review of record**: 28/28 battery PASS over the Wave AM delta
+  (commit census, receipt consistency, docs-vs-receipts, bundle integrity,
+  census unchanged) — verdict REPRODUCIBLE, filed.
+- **The evidence chain (fail-closed)**: the bundle data for both parts is
+  perfect (multiple_choice / linked / B correct / 4 choices); the machine
+  census shows all 110 interaction-driven PASS cases carry the frozen
+  target at MCQ-index 0 inside its block while BOTH FAIL cases carry it at
+  index 1 behind an image-option MCQ whose radio spans render EMPTY; the
+  v5->v6 derivation diff re-derived mcq_interaction for exactly the 3
+  cases involved; the live DOM (production hub @ 5be8eba5) shows 8 radios
+  + TWO submit buttons, both disabled pre-selection; the mechanism: 0.7's
+  first-submit click lands on the unanswered first part's DISABLED button
+  — a no-op — so no verdict fires anywhere.
+- **FIX-6 (0.8)**: group resolution by the frozen correct_text_snippet
+  first (fallback = the 0.7 first-match, which single-MCQ blocks keep
+  byte-for-byte), the ENABLED submit button after the selection, the
+  marking rows read inside the resolved group. Behavior-preserving for the
+  passing class by construction and re-proven live (the 4-case re-drive:
+  both former FAILs + 2 regression representatives, 4/4 PASS).
+- **The classification**: VALIDATOR ARTIFACT — NOT a hub bug (the player
+  renders one radio group + one submit per MCQ part and enables exactly
+  one group's submit post-selection), NOT a data issue (E1), NOT a
+  contract issue (the v6 expectations are correct; the contract stays v6 —
+  no benchmark bump). The earlier "hub-side follow-up" flag is WITHDRAWN.
+- **Posture**: the RUN-041 leg receipt (173/2 at 0.7) stands of record with
+  this entry binding its 2 FAILs to the artifact class; the full-scope 0.8
+  re-drive (175 igcse + 27 WPH11) stays queued (window-cap constrained);
+  the F105 aggregate is unchanged (FAIL: blocked-by static-corpus +
+  rendered of record). The lane census is unchanged (27/27 GREEN,
+  authored 909/909).
