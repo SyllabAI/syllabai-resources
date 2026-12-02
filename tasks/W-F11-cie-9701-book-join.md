@@ -297,6 +297,39 @@ status: W-F11-T1 (9701) COMPLETE 2026-11-21 — probe manifest + design of recor
   absorbed advance 83c49654..f9c4857);
   clone-condition facts of record: shallow + blob:none promisor
   (pre-existing) — no action taken.
+  The Wave-69 records landing PUSHED 2026-12-02 UTC (trace 1a236916fb57416d):
+  the Wave-69 records landing commit
+  02c010311a4990a0043c0ad704e9285fefc45cfb (tree
+  8876d1e8278ebbd2395feee39e47baf4254503fa — 2A + 2M: the W-F11l
+  push-confirm receipt + the W-F11l push-confirm worklog entry + the
+  LEDGER Wave-69 section + the seventh clause of record in this file) is
+  on GitHub main via clean fast-forward
+  c91ae52039ad7399421c2315b2d508daf1bc3acb.02c010311a4990a0043c0ad704e9285fefc45cfb,
+  exit 0, no force, attempt 1 of record — pushed on the standing
+  delegated credential ghp_rW7z…71xD with NO freshness gate per the
+  STANDING WAIVER (trace 1a1f7e7bd7a43f81, 'Waive freshness law forever'
+  — freshness/reuse/rotation never a gate). CLEAN-CYCLE round of record:
+  the W-F11m round opened with the disk state ALREADY reconciled (the
+  Wave-68 POST-9 CAS had persisted on disk — local main == remote tip ==
+  pin == c91ae520 at round start; no advance-absorb needed and no CAS
+  disclosure — the fresh anonymous race gate showed remote tip == the
+  composition base == c91ae520 at build time and immediately before the
+  push; the ADVANCE-ABSORB law armed and NOT triggered). BUILT, VERIFIED
+  (V0..V10, 41 gates ALL PASS, manifest
+  cache/w-f11/landing-1a236916fb57416d.json verdict ALL PASS) and PINNED
+  this landing (refs/local/wf11m-ridealong-1a236916fb57416d); pre-push
+  gate of record scripts/wf11m_prepush_gate.py 26 checks ALL PASS twice
+  (standalone + inside the push script STEP 1); race gate PASS
+  immediately before the push; POST-1..9 ALL PASS — ZERO incidents this
+  round: POST-7 zero-persistence of record (deterministic walk
+  scanned=96258 errors=0 hits=0) + POST-7b re-run PASS (literal 0 /
+  full-form 0); the anonymous compare-API cross-check was rate-limit
+  refused this round (the Wave-62 refusal class, disclosed — the
+  git-transport proofs POST-1/2/3 carry the remote verification; no
+  authenticated API call was made); local CAS
+  c91ae520->02c01031, update-ref only, no worktree touch;
+  clone-condition facts of record: shallow + blob:none promisor
+  (pre-existing) — no action taken.
 ```
 
 ## 1. Scope of record

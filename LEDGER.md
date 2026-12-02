@@ -2292,3 +2292,78 @@ Official-Specifications/cie-igcse-physics-2023-2025/, cover_code 0625,
 fidelity polish quota-walled; INTEGRATED/LIVE remains the v2-repo/DB
 lever, not this repo's write face. This section lands with the next
 records landing (append-only convention).
+
+---
+
+## Wave 70 — the Wave-69 records landing is on main: the seventh 9701
+task-file clause enters the remote record (trace 1a236916fb57416d)
+
+The Wave-69 records landing commit of record
+02c010311a4990a0043c0ad704e9285fefc45cfb (tree
+8876d1e8278ebbd2395feee39e47baf4254503fa — 2A + 2M: the W-F11l
+push-confirm receipt + the W-F11l push-confirm worklog entry + the
+LEDGER Wave-69 section + the seventh clause of record in
+tasks/W-F11-cie-9701-book-join.md)
+is on GitHub main via clean fast-forward
+c91ae52039ad7399421c2315b2d508daf1bc3acb.02c010311a4990a0043c0ad704e9285fefc45cfb,
+exit 0, no force, attempt 1 of record — pushed under trace
+1a236916fb57416d (standing delegated credential, the STANDING WAIVER
+trace 1a1f7e7bd7a43f81 'Waive freshness law forever' in force — no
+freshness gate; credential of record ghp_rW7z…71xD — NO new chat transit
+of record this cycle: the operator's message 'Proceed' (trace
+1a236916fb57416d, 2026-12-02) carried no credential material — the form
+rides the standing context; the push executed via one-shot
+credential-helper injection — the token never entered any URL, file,
+config, receipt, ref or script). ROUND CONTEXT of record: a CLEAN CYCLE
+— the W-F11m round opened with the disk state ALREADY reconciled (the
+Wave-68 POST-9 CAS had persisted on disk: local main == remote tip ==
+pin == c91ae520 at round start; the fresh anonymous race gate showed
+remote tip == the composition base == c91ae520 at build time and
+immediately before the push — no external advance, the ADVANCE-ABSORB
+law armed and NOT triggered; no CAS disclosure — the prior round's
+stale-CAS reconciliation held). BUILT, VERIFIED (V0..V10, 41 gates ALL
+PASS, manifest cache/w-f11/landing-1a236916fb57416d.json verdict ALL
+PASS) and PINNED this landing
+(refs/local/wf11m-ridealong-1a236916fb57416d). The pre-push gate of
+record scripts/wf11m_prepush_gate.py: 26 checks ALL PASS twice
+(standalone + inside the push script STEP 1) — pin/parent/tree pins,
+identity SyllabAI <hussaina269a@gmail.com>, P4 message == staged
+composer BYTE-IDENTICAL, braces=0 flaw-guard, surface exactly 2A + 2M,
+blob pins + sha256 dual pins, orphan 4504523b non-ancestry + 5-path
+blob identity vs the deea76f2 supersession anchor, local main == the
+clean reconciled state, remote stability twice; the item-(a) script
+wf11g_verify_orphan_pins.sh NOT re-run (disclosed — its pinned
+remote-tip expectation 4f68a838 predates the advances; the
+orphan/identity proofs carried by the engine gates + pre-push gate P8
+for the current lineage). POST-1..9 ALL PASS — ZERO incidents this
+round: POST-7 zero-persistence of record (the deterministic python walk
+scripts/wf11f_post7_scan.py across /home/z/my-project + HOME excluding
+.git — scanned=96258 errors=0 hits=0) + POST-7b belt-and-braces re-run
+PASS (literal-token files 0, full-form-token files 0); the Wave-64
+remediation holds. The anonymous compare-API cross-check was rate-limit
+refused this round (the Wave-62 refusal class, disclosed — the
+git-transport proofs POST-1/2/3 carry the remote verification; no
+authenticated API call was made). Local CAS
+c91ae520->02c01031, update-ref only, no worktree touch; clone-condition
+facts of record: shallow + blob:none promisor (pre-existing) — no
+action taken. THE 9701 TASK-FILE CLAUSE CHAIN CONTINUES ON MAIN: the
+seventh clause of record (PUSHED 2026-12-02 UTC trace
+1a2363ea0ea27b8d) is on main, and the EIGHTH clause — for 02c01031 —
+rides the next landing (draft cache/w-f11/wf11n-task-push-clause.md,
+anchor: the 3-line tail of the seventh clause block, verified
+against the 02c01031 task blob 7c214c19 exactly-once; the eighth
+clause's TRACE-SCOPED marker 'PUSHED 2026-12-02 UTC (trace
+1a236916fb57416d)' shares the seventh clause's 2026-12-02 date —
+DISCLOSED, keyed trace-scoped per the fourth/fifth-clause precedent:
+'PUSHED 2026-12-02 UTC' total 2 after the eighth lands). Queue state
+(honest): W-F11-T2 (the 9701 join build) NOT STARTED — it follows as
+its own ordered wave on the v1 corpus; the 0625 join NOT STARTED (D-2
+ligature-loss class 488 occurrences, the N-1 folding law applies; spec
+basis pinnable at tip:
+Official-Specifications/cie-igcse-physics-2023-2025/, cover_code 0625,
+61 pages, sha1 794defb5…); YBI11 stays honest-blocked on sourcing
+(operator purchases, never agent-fetches, W-F7-T1 section 7 law); the
+17 unmatched 9702 chapters stay honest NO_TOPIC_MAPPING rows; LLM
+fidelity polish quota-walled; INTEGRATED/LIVE remains the v2-repo/DB
+lever, not this repo's write face. This section lands with the next
+records landing (append-only convention).
