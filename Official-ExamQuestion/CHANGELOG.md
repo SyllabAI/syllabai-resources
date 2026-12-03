@@ -3312,3 +3312,16 @@ Result: 10 questions, 64 parts, 110/110 marks, G0–G6 PASS, 6/6 MCQ keyed, NC 3
 ## 2026-12-02 — Wave AM (RUN-041): the post-gate igcse rendered re-proof runs to completion — 175/175 driven live (anonymous per the past-papers amendment), 173 PASS / 2 FAIL (one stable per-part interaction class, hub-side follow-up), the leg lands FAIL honest, the aggregate stays FAIL (blocked-by: static-corpus + rendered). No converter or contract change (benchmark stays v6).
 
 ## 2026-12-02 — Wave AN (RUN-042): the Wave AM review of record (28/28 battery PASS, REPRODUCIBLE) + the RUN-041 interaction class closed as a validator artifact — g9-render-check 0.7 -> 0.8 (FIX-6 multi-MCQ block scoping), live re-drive 4/4 PASS, the contract stays v6, no hub action required.
+
+## [wave-ao] — 2026-12-03 — RUN-043
+
+### Changed
+
+- G9 rendered leg: the Wave-AN queued full-scope re-drive EXECUTED — all 202 cases
+  (175 igcse + 27 WPH11) driven live on the production hub @ c9cc5bac at
+  g9-render-check/0.8, anonymous posture. igcse 175/175 PASS (the FIX-6 interaction
+  closure holds at full scope); WPH11 27/27 FAIL on the standing crop-404 class
+  (18/19 checks per case). Leg receipt: receipts/2026-12-03-run0/g9-render.fulldrive-08.receipt.json.
+- F105 aggregate re-run on fresh in-window legs (corpus 200/202 F131 reproduced,
+  bundles 202/202 PASS, rendered FAIL): overall FAIL, blocked-by static-corpus +
+  rendered (both operator-delegated). Lane census unchanged (27/27 GREEN, 909/909).

@@ -1318,3 +1318,39 @@ only.
   external_msg_id 1577749974433669171, trace 8f42426c4e486f44ec731d646195c7ea)
   — the review step + the interaction-class item, 1:1; author does not 
   self-merge — review + archive wave pending.
+
+  **RUN-043 status (2026-12-03, Wave AO)**: the Wave-AN queued item EXECUTED IN FULL — the full-scope g9-render-check/0.8 re-drive drove ALL 202 cases live on the production hub @ c9cc5bac (39 chunk invocations, anonymous): 175/175 igcse PASS (the FIX-6 interaction closure holds at full scope — both former RUN-041 cases PASS), 27/27 WPH11 FAIL on the standing crop-404 class (18/19 checks per case, completeness:images-loaded only — the Wave-AK receipt class reproduced); the leg lands FAIL (honest); the F105 aggregate re-ran on FRESH in-window legs (corpus 200/202 F131 reproduced at 02c01031; bundles 202/202 PASS; rendered FAIL) and stays FAIL (blocked-by: static-corpus + rendered — both operator-delegated: the content PR + the upstream hub re-export); 3 transient CDN-404 chunk first-drives re-driven clean, archived. Open work unchanged: the content PR + the upstream hub re-export (operator-delegated); the Wave-AO review + archive wave pending.
+
+## Verdict (Wave AO, RUN-043 — 2026-12-03)
+
+**Wave AO executes the queued full-scope 0.8 re-drive: all 202 cases driven live on the
+production hub @ c9cc5bac — 175/175 igcse PASS, 27/27 WPH11 FAIL on the standing
+crop-404 class, the leg lands FAIL (honest), the F105 aggregate stays FAIL
+(blocked-by: static-corpus + rendered, both operator-delegated).**
+
+- **The queued item closes**: the Wave-AN open-work line ("the full-scope 0.8 re-drive
+  (175 igcse + 27 WPH11) stays queued, window-cap constrained") is EXECUTED — 1 probe
+  + 29 igcse chunks x 6 + 9 WPH11 chunks x 3 = 39 server lifecycles, fail-closed chunk
+  scope assertions (every chunk receipt covers exactly its declared ids; the merged
+  set == the v6 202-case universe; no case missing, duplicated, or extrapolated).
+- **The Wave-AN FIX-6 closure holds at full scope**: both former RUN-041
+  interaction-class cases (physics-1p-2022-01, physics-1p-2024-06) PASS at 0.8 —
+  the validator-artifact diagnosis is confirmed beyond the 4-case re-drive.
+- **The WPH11 class is UNCHANGED of record**: 27/27 FAIL on completeness:images-loaded
+  ONLY (18/19 checks PASS per case) — the export's raw.githubusercontent crop URLs 404
+  because the authored corpus has never been pushed upstream; the content PR is the
+  fix (operator-delegated). Exactly the Wave-AK receipt class, reproduced at 0.8.
+- **Transient disclosure**: 3 chunk first-drives hit raw.githubusercontent CDN 404s
+  (igcse-03, igcse-16, igcse-22); each re-driven clean 6/6 PASS; originals archived;
+  URLs verified HTTP 200 post-drive; upstream lane main unchanged (1b19aff7).
+- **Static legs re-run fresh in-window**: corpus 200/202 (the F131 export-lag class
+  REPRODUCED at the 02c01031 derivation plane); bundles 202/202 PASS on the c9cc5bac
+  planes; both anti-gaming negative controls DETECTED. The F105 aggregate: **FAIL**
+  (blocked-by: static-corpus + rendered). NOT_RUN never promoted — every mandatory
+  leg actually ran.
+- **Artifacts**: `benchmark/receipts/2026-12-03-run0/` (the 5 fresh receipts +
+  aggregate), `download/ial-physics-lane/run-042/` (merged leg receipt + run receipt
+  + 39 chunk receipt dirs + chunks-evidence.tgz); operator directive of record:
+  "proceed" (Discord DM, 2026-12-03T17:40:34Z, sender ObviousGazelle, external_msg_id
+  1578103669205897349, trace defae16f198a36340728203ba7b9305d); author does not
+  self-merge — review + archive wave pending.
