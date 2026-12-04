@@ -363,6 +363,39 @@ status: W-F11-T1 (9701) COMPLETE 2026-11-21 — probe manifest + design of recor
   02c01031->461ea50c, update-ref only, no worktree touch;
   clone-condition facts of record: shallow + blob:none promisor
   (pre-existing) — no action taken.
+  The Wave-71 records landing PUSHED 2026-12-02 UTC (trace 1a237fba0699a845):
+  the Wave-71 records landing commit
+  1b19aff77aabeb46ade71e539ee8f538871e0c0c (tree
+  143ad1b242129429ec5b3ecc91a2ce7fdba6cca3 — 2A + 2M: the W-F11n
+  push-confirm receipt + the W-F11n push-confirm worklog entry + the
+  LEDGER Wave-71 section + the ninth clause of record in this file) is
+  on GitHub main via clean fast-forward
+  461ea50c8ea821989879010bfd3238dc4cb41f9a.1b19aff77aabeb46ade71e539ee8f538871e0c0c,
+  exit 0, no force, attempt 1 of record — pushed on the standing
+  delegated credential ghp_rW7z…71xD with NO freshness gate per the
+  STANDING WAIVER (trace 1a1f7e7bd7a43f81, 'Waive freshness law forever'
+  — freshness/reuse/rotation never a gate). CLEAN-CYCLE round of record:
+  the W-F11o round opened with the disk state ALREADY reconciled (the
+  Wave-70 POST-9 CAS had persisted on disk — local main == remote tip ==
+  origin/main == pin == 461ea50c at round start; no advance-absorb needed
+  and no CAS disclosure — the fresh anonymous race gate showed remote tip
+  == the composition base == 461ea50c at build time and immediately
+  before the push; the ADVANCE-ABSORB law armed and NOT triggered).
+  BUILT, VERIFIED (V0..V10, 41 gates ALL PASS, manifest
+  cache/w-f11/landing-1a237fba0699a845.json verdict ALL PASS) and PINNED
+  this landing (refs/local/wf11o-ridealong-1a237fba0699a845); pre-push
+  gate of record scripts/wf11o_prepush_gate.py 26 checks ALL PASS twice
+  (standalone + inside the push script STEP 1); race gate PASS
+  immediately before the push; POST-1..9 ALL PASS — ZERO incidents this
+  round: POST-7 zero-persistence of record (deterministic walk
+  scanned=96287 errors=0 hits=0) + POST-7b re-run PASS (literal 0 /
+  full-form 0); the anonymous compare-API cross-check RETURNED THE LIVE
+  COMPARE JSON this round (the Wave-62 refusal class did NOT recur — an
+  independent remote verification of the 461ea50c..1b19aff7 compare);
+  local CAS
+  461ea50c->1b19aff7, update-ref only, no worktree touch;
+  clone-condition facts of record: shallow + blob:none promisor
+  (pre-existing) — no action taken.
 ```
 
 ## 1. Scope of record
