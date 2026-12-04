@@ -172,6 +172,10 @@ DISCLOSED_DELTA_CLASSES = {
     # carries it via the disclosed field-write; delta classes of record learned
     # the field in the same reviewed wave that introduced it.
     "sourcePaper",
+    # T-OEQ-SOLUTION-CONTRACT-1: the serving state of record (solution contract
+    # SOLUTION-CONTRACT.md §3) — an additive, disclosed field; the wave that
+    # introduced it files its census under scripts/exporter-disclosures/.
+    "solutionStatus",
     # F131 (T-OEQ-W16-RESIDUE-1, the wave-16 residue extraction from #53):
     # "questionType" joins — the picture-MCQ promotion is the corpus's FIRST
     # questionType delta since the census law (6 parts flip structured ->
@@ -518,6 +522,54 @@ def check_disclosure(delta_rows, new_rows, disclosure_path, stage_eq_current=Fal
     return sum(len(v) for v in flat["changed"].values())
 
 
+def gate_sc(official, quiet=False):
+    """T-OEQ-SOLUTION-CONTRACT-1: the solution-contract serving law at bundle
+    level (SOLUTION-CONTRACT.md §3/§4). For every official-set part:
+      - solutionStatus (when present) is a lawful contract state;
+      - authored_verified parts carry a non-empty solutionMd;
+      - an authored solutionMd is NOT a verbatim/near-verbatim copy of the
+        part's own served markPoints text (the bundle-level masquerade law —
+        marking material never poses as teaching).
+    Legacy 0.2-serving parts (solutionStatus null/absent, MS-derived
+    solutionMd) are out of scope here: their corpus law is enforced at G7 and
+    their serving state retires with the contract bundle sync."""
+    import re as _re
+    vocab = {"authored_verified", "missing", "blocked", "pending_review"}
+    n = n_auth = 0
+    bad = []
+
+    def _grams(text):
+        toks = _re.sub(r"[^a-z0-9\s]", " ", (text or "").lower()).split()
+        return set(tuple(toks[i:i + 5]) for i in range(len(toks) - 4))
+
+    for s in official:
+        slug = s.get("slug") or "?"
+        for q in s["questions"]:
+            for p in q["parts"]:
+                n += 1
+                st = p.get("solutionStatus")
+                if st is not None and st not in vocab:
+                    bad.append(f"{slug} {p['id']}: unlawful solutionStatus {st!r}")
+                    continue
+                if st == "authored_verified":
+                    n_auth += 1
+                    if not (p.get("solutionMd") or "").strip():
+                        bad.append(f"{slug} {p['id']}: authored_verified with empty solutionMd")
+                        continue
+                    mp_text = "\n".join((m.get("textMd") or "") for m in (p.get("markPoints") or []))
+                    g = _grams(p["solutionMd"])
+                    ge = _grams(mp_text)
+                    if g and ge and sum(1 for x in g if x in ge) / len(g) >= 0.95:
+                        bad.append(f"{slug} {p['id']}: solutionMd masquerades as its markPoints text")
+    if bad:
+        raise GateRefusal("G-SC", f"solution-contract serving law: " + "; "
+                          .join(bad[:8]) + (f" (+{len(bad) - 8} more)" if len(bad) > 8 else ""))
+    if not quiet:
+        print(f"G-SC ok: solution-contract serving law holds on {n} parts "
+              f"({n_auth} authored_verified, no masquerade, statuses lawful)")
+    return {"parts": n, "authored": n_auth}
+
+
 def run_gates(stage_path, stage_official_path, current_path, current_official_path,
               report_path=None, allow_new_official=False, quiet=False,
               disclosure_path=None):
@@ -533,6 +585,7 @@ def run_gates(stage_path, stage_official_path, current_path, current_official_pa
     if disclosure_path and os.path.exists(disclosure_path):
         renames = json.load(open(disclosure_path)).get("idRenames")
     rows, new_rows = gate_e1(official, current_official, allow_new_official, renames)
+    sc = gate_sc(official)
     disclosed_n = (check_disclosure(rows, new_rows, disclosure_path,
                                     stage_eq_current=(stage_official_raw == current_official_raw))
                    if disclosure_path else None)

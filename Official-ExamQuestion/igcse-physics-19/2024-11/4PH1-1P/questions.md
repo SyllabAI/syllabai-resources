@@ -1,6 +1,6 @@
 # 4PH1/1P — 2024-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2024-11:4PH1/1P` · qp sha256 `572e731305709b17…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2024-11:4PH1/1P` · qp sha256 `572e731305709b17…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (9 marks)
 
@@ -13,7 +13,10 @@ On Diagram 1, draw the orbit of a comet around the star.
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > elliptical orbit drawn; allow partial elliptical
 > orbits
@@ -29,7 +32,10 @@ On Diagram 1, draw an arrow to show the force the planet exerts on the moon.
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > arrow drawn pointing from moon towards planet; arrow does not need to
 > start at moon but line
@@ -51,7 +57,10 @@ What type of force does the planet exert on the moon?
 - **(D)** nuclear
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B - gravitational;
 > A is incorrect as any electrical force would not be
@@ -67,7 +76,10 @@ What type of force does the planet exert on the moon?
 The planet completes one orbit of the star in a time of 2.5 × 10⁸ s. The radius of the planet’s orbit is 8.7 × 10¹⁰ m. Calculate the orbital speed of the planet. Give your answer to two significant figures. orbital speed = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; allow use of 3.14, 22/7
 > for π
@@ -90,7 +102,10 @@ Diagram 2 shows the region around the Sun, a yellow star, where liquid water can
 ![diagram — official paper figure (qp.pdf p.5)](assets/asset_1_d_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > blue star is hotter (than the Sun); allow blue star is
 > hottest
@@ -113,7 +128,10 @@ An athlete jumps vertically from the ground.
 State the formula linking kinetic energy, mass and speed.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > kinetic energy = ½ × mass × speed²; allow velocity for speed
 > allow standard symbols
@@ -126,7 +144,10 @@ State the formula linking kinetic energy, mass and speed.
 Calculate the athlete’s kinetic energy at a speed of 4.5 m/s. kinetic energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -142,7 +163,10 @@ Calculate the athlete’s kinetic energy at a speed of 4.5 m/s. kinetic energy =
 At the maximum height of the jump, the athlete has a speed of 0 m/s. State the increase in the amount of energy in the athlete’s gravitational potential energy store from the ground to the maximum height of the jump. increase in gravitational potential energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > identical answer to (ii); expect 860 (J)
 > allow ecf from (ii)
@@ -154,7 +178,10 @@ At the maximum height of the jump, the athlete has a speed of 0 m/s. State the i
 State the formula linking gravitational potential energy, mass, gravitational field strength and height.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > gravitational potential energy = mass × g × height; allow standard symbols
 > e.g. GPE = m × g × h
@@ -167,7 +194,10 @@ State the formula linking gravitational potential energy, mass, gravitational fi
 Calculate the maximum height of the athlete’s jump. height = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow use of g = 9.8, 9.81
 > allow ecf from (ii) or (iii)
@@ -191,7 +221,10 @@ Sketch a velocity‑time graph for the athlete’s jump from the ground to the m
 ![graph — official paper figure (qp.pdf p.7)](assets/asset_2_b_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > velocity shown to decrease from an initial positive allow if velocity initially
 > value; increases from 0 (m/s) and
@@ -218,7 +251,10 @@ What feature of the velocity‑time graph gives the acceleration due to gravity?
 ![graph — official paper figure (qp.pdf p.7) — shared with 2(b)(i)](assets/asset_2_b_i_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B - gradient;
 > A is incorrect as that would give the distance
@@ -233,7 +269,10 @@ What feature of the velocity‑time graph gives the acceleration due to gravity?
 Explain why the gravitational field strength on the Moon is different from the gravitational field strength on the Earth.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea that Moon and Earth have different allow RA
@@ -258,7 +297,10 @@ Explain why the gravitational field strength on the Moon is different from the g
 Photograph 1 shows a power supply for some electrical equipment. The electrical equipment is connected to the mains supply. (Source: © 2211575607/ Shutterstock) Photograph 1 Explain why the power supply is completely covered in plastic.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > plastic is an (electrical) insulator; allow idea the plastic
 > doesn’t conduct
@@ -276,7 +318,10 @@ Photograph 1 shows a power supply for some electrical equipment. The electrical 
 State the formula linking power, current and voltage.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > power = current × voltage; allow standard symbols
 > and rearrangements
@@ -290,7 +335,10 @@ State the formula linking power, current and voltage.
 The electrical equipment has a power of 350 W. Calculate the current in the equipment when it is being used. current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement;
 > evaluation;
@@ -305,7 +353,10 @@ The electrical equipment has a power of 350 W. Calculate the current in the equi
 Photograph 2 shows a circuit breaker. (Source: © 509531608 / Shutterstock) Photograph 2 Explain the advantages of using a circuit breaker rather than a fuse.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea the circuit breaker is faster (at isolating allow circuit breaker is
 > circuit); more sensitive
@@ -328,7 +379,10 @@ On the graph, give the unit for activity.
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_4_a_graph_stem](assets/asset_4_a_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > becquerel(s)/Bq; accept with any prefix (e.g.
 > kBq) or recognisable spelling
@@ -341,7 +395,10 @@ On the graph, give the unit for activity.
 Describe what is meant by the term background radiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that background radiation is always present; allow radiation all around us,
 > in the
@@ -364,7 +421,10 @@ Describe what is meant by the term background radiation.
 Describe what is meant by the term half‑life.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (average) time; allow how long it takes
 > for halving of:
@@ -382,7 +442,10 @@ Use the graph to determine the half‑life of this radioactive sample. half‑li
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_4_a_graph_stem](assets/asset_4_a_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > lines drawn on graph indicating an activity and half e.g. line drawn across from
 > of that activity; 600 and down to 19
@@ -398,7 +461,10 @@ The teacher suggests that this formula shows the relationship between activity a
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_4_a_graph_stem](assets/asset_4_a_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > data point taken from graph;
 > constant correctly calculated using data point;
@@ -425,7 +491,10 @@ Draw three field lines on Diagram 1 to show the uniform magnetic field in the sh
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_5_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > at least three horizontal, straight field lines, parallel judge by eye
 > and equally spaced;
@@ -443,7 +512,10 @@ Diagram 2 shows a current‑carrying wire in the uniform magnetic field between 
 ![diagram — official paper figure (qp.pdf p.12) — shared with 5(a)](assets/asset_5_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > vertical arrow; allow arrow drawn
 > anywhere on
@@ -459,7 +531,10 @@ Diagram 3 shows a rectangular loop of wire carrying a current in a uniform magne
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_5_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. wire/coil/current has a magnetic field;
@@ -505,7 +580,10 @@ A student does an investigation to determine the refractive index of a rectangul
 Describe a method to determine the refractive index of the material. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. means of recording position of block; allow drawing around
@@ -531,7 +609,10 @@ Describe a method to determine the refractive index of the material. You may dra
 State the formula linking the refractive index and the critical angle of a material.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sin(c) = 1/n; allow any correct
 > rearrangement
@@ -544,7 +625,10 @@ State the formula linking the refractive index and the critical angle of a mater
 Calculate the critical angle of this material. critical angle = degrees
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement; allow sin(c) = 0.83…
 > evaluation;
@@ -561,7 +645,10 @@ Calculate the critical angle of this material. critical angle = degrees
 Describe what is meant by the term total internal reflection.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea that all light is reflected inside a allow if seen in a diagram
@@ -581,7 +668,10 @@ Describe what is meant by the term total internal reflection.
 Use a protractor to determine the angle of incidence at the point where the ray of light is incident on side AB of the prism. angle of incidence = degrees
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 24 (degrees); allow 22-26 (degrees)
 
@@ -592,7 +682,10 @@ Use a protractor to determine the angle of incidence at the point where the ray 
 Complete the path of the ray of light.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ray emerges into air; allow dashed lines
 > arrow not required
@@ -616,7 +709,10 @@ The diagram shows a submarine at rest underwater.
 One of the forces is called upthrust. Give the name of the other force.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > weight / gravitational (force) / gravitational pull ignore gravity
 > (of Earth);
@@ -630,7 +726,10 @@ Draw two arrows on the diagram to represent the vertical forces acting on the su
 ![diagram — official paper figure (qp.pdf p.18) — shared with asset_7_a_diagram_stem](assets/asset_7_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one vertical upwards arrow and one vertical allow if drawn
 > downwards arrow; anywhere on diagram
@@ -647,7 +746,10 @@ Draw two arrows on the diagram to represent the vertical forces acting on the su
 State the formula linking pressure, density, gravitational field strength and height.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure (difference) = density × g × height; allow standard symbols
 > e.g. p = ρ × g × h
@@ -662,7 +764,10 @@ State the formula linking pressure, density, gravitational field strength and he
 Calculate the pressure from the water at a point 38 m below the surface of the water. [density of sea water = 1030 kg/m³ ] pressure = kPa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow use of g = 9.8,
 > 9.81
@@ -682,7 +787,10 @@ Calculate the pressure from the water at a point 38 m below the surface of the w
 Explain how the air exerts pressure on the walls of the storage tank.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of collisions between particles and the walls of allow atoms, molecules
 > the storage tank; for particles
@@ -702,7 +810,10 @@ Explain how the air exerts pressure on the walls of the storage tank.
 The air in the storage tank starts at a pressure of 410 kPa. As the submarine rises, the air in the storage tank increases in temperature from 2.5 °C to 18 °C. The volume of the storage tank remains constant. Calculate the pressure of the air in the storage tank at 18 °C. pressure = kPa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of either temperature in kelvin; allow if seen anywhere
 > in working
@@ -735,7 +846,10 @@ The diagram shows two whales in the sea. Some species of whale communicate with 
 Describe the difference between the motion of particles in a transverse wave and the motion of particles in a longitudinal wave. You may use a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > both marking points can
 > be awarded from
@@ -755,7 +869,10 @@ Describe the difference between the motion of particles in a transverse wave and
 Whale A makes a sound with a constant frequency. This sound is detected by whale B. When whale A swims towards whale B, the frequency of the sound detected by whale B increases. This is known as the Doppler effect. Explain how the Doppler effect causes the frequency of sound detected by whale B to increase.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > wavefronts (at whale B) are compressed / allow alternative
 > wavelength (at whale B) is smaller; phrases for compressed
@@ -773,7 +890,10 @@ Whale A makes a sound with a constant frequency. This sound is detected by whale
 Visible light from the Sun reaches whale B. The wavelength of this light is 5.4 × 10⁻⁷ m. Calculate the frequency of this light. [speed of light = 3.0 × 10⁸ m/s] frequency = Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into speed = frequency × wavelength;
 > rearrangement;
@@ -805,7 +925,10 @@ The student first investigates how the voltage of a diode affects the current in
 ![diagram — official paper figure (qp.pdf p.24) — shared with asset_9_a_diagram_stem](assets/asset_9_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > complete circuit with correct symbols for cell, condone more than one
 > ammeter and voltmeter; cell / battery drawn
@@ -829,7 +952,10 @@ The student first investigates how the voltage of a diode affects the current in
 Calculate the current in the battery. current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.38 (A);
 
@@ -840,7 +966,10 @@ Calculate the current in the battery. current = A
 State the formula linking voltage, current and resistance.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltage = current × resistance; allow standard symbols
 > and rearrangements
@@ -854,7 +983,10 @@ State the formula linking voltage, current and resistance.
 Calculate the resistance of resistor A. resistance = Ω
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement;
 > evaluation;
@@ -871,7 +1003,10 @@ Diagram 2 shows the same three components connected in a different circuit. 2.9 
 ![diagram — official paper figure (qp.pdf p.25)](assets/asset_9_b_iv_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1. calculation of resistance in diagram 2; allow 19(.3) + 13 or
 > 32(.3) (Ω) seen
@@ -904,7 +1039,10 @@ A student investigates energy transfer by conduction in different metals. The st
 Give the independent variable in this investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > metal/material; ignore unqualified “type of rod”
 
@@ -915,7 +1053,10 @@ Give the independent variable in this investigation.
 Give the dependent variable in this investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > time (taken for coin to fall off); allow how long it takes (for the
 > coin to fall off)
@@ -927,7 +1068,10 @@ Give the dependent variable in this investigation.
 A teacher tells the student that their investigation is not valid (a fair test). Give two ways to improve the validity of the student’s investigation. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. rods the same length; allow a mark for “rods same
@@ -943,7 +1087,10 @@ A teacher tells the student that their investigation is not valid (a fair test).
 The student improves the validity of their investigation. Describe what the student should do to improve the reliability of their results.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > repeat the experiment; reject if method modified e.g.
 > testing additional metals
@@ -959,7 +1106,10 @@ Plot a bar chart of the results on the grid.
 ![grid — official paper figure (qp.pdf p.28)](assets/asset_10_b_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scale for time axis; reject multiples of 30, 45, 60, 80
 > for 10 small squares
@@ -982,7 +1132,10 @@ State why a bar chart is a better choice than a line graph for this investigatio
 ![graph — official paper figure (qp.pdf p.28) — shared with 10(b)(i)](assets/asset_10_b_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > material/data is categoric/discrete/not allow discontinuous for not
 > continuous; continuous
@@ -1002,7 +1155,10 @@ Which of these is the main source of energy in stars?
 - **(D)** nuclear fusion  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D - nuclear fusion;
 > A is incorrect as the abundance of nuclei with high proton
@@ -1019,7 +1175,10 @@ The table lists the stages of development of a star that has a very much larger 
 ![table — official paper figure (qp.pdf p.29)](assets/asset_11_b_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all numbers written in the correct rows = 4 marks;;;;
 > any three numbers written in the correct rows = 3 marks;;;

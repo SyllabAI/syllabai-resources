@@ -1,6 +1,6 @@
 # 4MB1/01R — 2020-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-06:4MB1/01R` · qp sha256 `7c646e3230d16d7f…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-06:4MB1/01R` · qp sha256 `7c646e3230d16d7f…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Ali, Beth and Chari pay rent on a piece of woodland. The annual rent that they p
 Ali, Beth and Chari pay rent on a piece of woodland. The annual rent that they pay is such that the amount Ali pays : the amount Beth pays : the amount Chari pays = 13 : 8 : 11 The amount that Chari pays = \$2563 Calculate how much more rent Ali pays than Beth pays. \$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2563 2563 2563 M1
 > ×13 and × 8 or ×5
@@ -31,7 +34,10 @@ Simplify fully 8 x + 12
 Simplify fully 8 x + 12
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8(2 x + 3)
 > 2(2 x + 3) 2 M1 Factorising the denominator or dividing by 4 or cancelling a
@@ -52,7 +58,10 @@ Without using a calculator and showing all your working, evaluate 1 3 5 ÷2 3 5 
 Without using a calculator and showing all your working, evaluate 1 3 5 ÷2 3 5 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 16 13 M1
 > and or 16 and 5 oe
@@ -77,7 +86,10 @@ Ashley takes 3 hours and 36 minutes to walk around a lake. The distance she walk
 Ashley takes 3 hours and 36 minutes to walk around a lake. The distance she walks is 11 520 m. Calculate Ashley’s average speed. Give your answer in kilometres per hour kilometres per hour
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 36 M1
 > or 3.6 or 3 36
@@ -104,7 +116,10 @@ Liam started a new job on a salary of $45 500 At the end of 1 year he is given a
 Liam started a new job on a salary of \$45 500 At the end of 1 year he is given a pay increase of 5.5% At the end of each subsequent year he is given a pay increase of 1.25% Calculate, to the nearest \$, Liam’s salary at the end of 3 years after he started the job. \$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 45500 ×1.055[ = 48002.5] M1
 > "48002.5"×1.01252 M1 M2 only if after 49210 working out a third year e.g. 49825.1…
@@ -123,7 +138,10 @@ The straight line L has equation 2y – 5 = 3x
 Find the gradient of L
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3x + 5 M1 Attempt to re-arrange to make y the subject – allow sign errors
 > y=
@@ -142,7 +160,10 @@ Find the gradient of L
 Find the coordinates of the point where L meets the y-axis. ( …………… , …………… )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 5⎞ B1
 > ⎜ 0, 2⎠
@@ -159,7 +180,10 @@ Arthur has 10 cards. Each card has a letter on it and the letters spell the word
 Arthur has 10 cards. Each card has a letter on it and the letters spell the word PICCADILLY P I C C A D I L L Y Arthur selects at random 3 of these cards. Calculate the probability that he selects P A L in that order.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 2 M1 Condone if other terms seen (e.g. from considering other
 > × ×
@@ -182,7 +206,10 @@ Without using a calculator and showing all your working, solve the inequality 6x
 Without using a calculator and showing all your working, solve the inequality 6x2 – x – 12 > 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3x 4 2 x 3 ( 0) M1 For solving given quadratic. When factorising must give at
 > least 2 correct terms when multiplied out
@@ -210,7 +237,10 @@ The function f is defined by 3x f :xα x ≠ −2 2( x + 2) Express the inverse 
 The function f is defined by 3x f :xα x ≠ −2 2( x + 2) Express the inverse function f –1 in the form f –1 : x ↦ ... f –1 : x ↦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3x M1
 > y and an attempt to clear
@@ -235,7 +265,10 @@ Without using a calculator and showing all your working, express 2+ 8 in the for
 Without using a calculator and showing all your working, express 2+ 8 in the form a + b where a and b are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6− 8 2− 8 3 − 2 1− 2 M1 6 − 8 −2 + 8
 > × or × Or equivalent, for example, ×
@@ -259,7 +292,10 @@ Given that –3x2 + 6x + 2 can be written in the form a(x + b)2 + c where a, b a
 Given that –3x2 + 6x + 2 can be written in the form a(x + b)² + c where a, b and c are integers, find the value of a, the value of b and the value of c. a = b = c =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −3( x − ...) 2 − ... M1 Or a = −3
 > −3 ( x − 1) − ...
@@ -297,7 +333,10 @@ Complete the table and the pie chart.
 ![table — official paper figure (qp.pdf p.9) — shared with asset_12_q_table_stem](assets/asset_12_q_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > n 144 M1 Or equivalent
 > =
@@ -324,7 +363,10 @@ Here is information about the age, in years, of each of Jelina’s five children
 Here is information about the age, in years, of each of Jelina’s five children when written in order. b a b + a 2b + a + 3 2b + a + 5 It is given that a is the age of the youngest child a ≠ b two of the children have the same age the mean age of the five children is 10.6 years Calculate the value of a and the value of b Show clear algebraic working. a = b =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > b M1
 > b = + a or = a oe
@@ -356,7 +398,10 @@ The diagram shows a triangle ABC. The point D lies on AC so that BD is perpendic
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_14_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > BD = 2tan64 [4.10…] M1 Accept any equivalent form (so BD does not need to be the
 > 2 BD
@@ -382,13 +427,16 @@ The diagram shows a triangle ABC. The point D lies on AC so that BD is perpendic
 A=⎜ B=⎜ 2 − 4 2 2 −2 Calculate 3A – 2B 5 −3⎞ ⎛ 0 1⎞
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 9 −3 ⎞ ⎛ 4 −1 ⎞ M1 Correct implied subtraction or three correct numbers in the
 >  − - final answer in correct places.
 > ⎝ −12 6 ⎠ ⎝ 4 −4 ⎠
 > ⎛ 5 −2 ⎞ A1
->  −16 10 
+>  −16 10
 
 - **(2)** ⎛ 9 −3 ⎞ ⎛ 4 −1 ⎞ M1 Correct implied subtraction or three correct numbers in the
 
@@ -397,7 +445,10 @@ A=⎜ B=⎜ 2 − 4 2 2 −2 Calculate 3A – 2B 5 −3⎞ ⎛ 0 1⎞
 P= QP −1 = −3 2 −10 −17 Find the matrix Q 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 0 1 ⎞⎛ 5 −3 ⎞ M1 Or general Q and P inverse to form simultaneous equations,
 > Q= a b ⎞ ⎛ a b ⎞⎛ 2 3 ⎞ ⎛ 0 1 ⎞
@@ -405,7 +456,7 @@ P= QP −1 = −3 2 −10 −17 Find the matrix Q
 > ⇒ 2a + 3b = 0, 3a + 5b = 1, 2c + 3d = −10, 3c + 5d = −17
 > (must have correct inverse for this alternative method)
 > ⎛ −3 2 ⎞ A1
->  1 −4 
+>  1 −4
 
 - **(2)** ⎛ 0 1 ⎞⎛ 5 −3 ⎞ M1 Or general Q and P inverse to form simultaneous equations,
 
@@ -424,7 +475,10 @@ The diagram shows a circle JKML. JKP and LMP are straight lines. JK = 3 cm, KP =
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_16_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > PK.PJ = PM.PL or 5.5 × 2.5 = 2 × PL M1
 > 5.5 × 2.5 A1
@@ -444,7 +498,10 @@ The diagram shows a circle JKML. JKP and LMP are straight lines. JK = 3 cm, KP =
 Write 0.0234 in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.34×10⁻² B1
 
@@ -455,7 +512,10 @@ Write 0.0234 in standard form.
 Write 2.40 × 10⁵ as an ordinary number.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 240 000 B1
 
@@ -470,7 +530,10 @@ Calculate, giving your answer in standard form
 Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (2.5 × 10¹⁰¹) ÷ (5 × 10⁻⁹⁸) = 0.5 × 10¹⁰¹⁻⁽⁻⁹⁸⁾ = 0.5 × 10¹⁹⁹ = **5 × 10¹⁹⁸**
 > 0.5×10¹⁹⁹ or 5×10ⁿ n = 198 or 200 M1
@@ -486,7 +549,10 @@ Show your working clearly.
 Simplify 3w7y–3 × 4w2y3 4 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9
 > 12w y 0 M1 Two of the three parts correct
@@ -499,7 +565,10 @@ Simplify 3w7y–3 × 4w2y3 4 2
 Simplify (25x )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 125 or x 6 M1
 > 125 x 6 A1
@@ -522,7 +591,10 @@ The diagram shows triangle ABC and triangle ADC. E is the point on BC and AD. F 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_19_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > FE FC M1
 > = , FE = AF
@@ -572,7 +644,10 @@ B A D The diagram shows quadrilateral ABCD. The region R consists of all the poi
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_20_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 For either an arc of a circle with centre B, or the angle
 > bisector of D or a line parallel to CD (some part of these
@@ -602,7 +677,10 @@ x° E D x° C A B The diagram shows a shaded 7-sided shape ABCDEFG. The points A
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_21_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 9 ×180 M1
 > 180 − [ = 147.27...] or
@@ -637,7 +715,10 @@ Calculate the area, in cm² to 3 significant figures, of the shaded sector OACB
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (360 − 76) M1
 > × π ×16 or
@@ -654,7 +735,10 @@ Calculate the area, in cm² to 3 significant figures, of the shaded sector OACB
 Calculate the perimeter, in cm to 3 significant figures, of the shaded sector OACB cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 − 76 M1
 > × 2 × π × 4 [ = 19.8…] Or equivalent, e.g. 2π ( 4 ) − × 2π ( 4 ) (For reference if
@@ -677,7 +761,10 @@ y is directly proportional to x3 x is inversely proportional to the square root 
 y is directly proportional to x³ x is inversely proportional to the square root of w. y = 729 when x = 4.5 x = 25 when w = 0.16 Find a formula for y in terms of w.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y = k1 x³ M1
 > k2 M1 Condone if the same letter is used for the two constants of
@@ -707,7 +794,10 @@ y is directly proportional to x³ x is inversely proportional to the square root
 (2x + 1), (10x – 10) and (35x – 5) are the first three terms of a sequence. The first term of the sequence is (2x + 1) where (2x + 1) ≠ 0 After the first term, all other terms of the sequence are found by using the rule ‘multiply the previous term by d’ Given that x is an integer, find the value of d. d =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 x − 10 35 x − 5 M1 Forming a correct equation any form
 > = or
@@ -741,7 +831,10 @@ ABC is a triangle. → ⎛ 3⎞ → ⎛ x⎞ → AB = BC = where x > 0 and |AC| 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_25_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 3+ x ⎞ B1
 > AC = −2 + 5 x 
@@ -772,7 +865,10 @@ A small ball is thrown into the air from a point that is 1 m above horizontal gr
 Find an expression for v in terms of k and t. Given that the total distance travelled by the ball between the instant when the ball is thrown and when it hits the ground for the first time is 161 m …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > v = k − 10t B1 Allow mark if seen in part (b) – give bod if just right-hand side
 > stated
@@ -784,7 +880,10 @@ Find an expression for v in terms of k and t. Given that the total distance trav
 calculate the value of k. k =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > " k − 10t " = 0 leading to M1 Calculating the time from projection to maximum height (or
 > equivalent) from their (a)

@@ -81,7 +81,7 @@ from official_examq_g9_semantics import (  # noqa: E402
 # set is IDENTICAL to this file's behavior (no unlanded census check ids —
 # the F129 census pinning lives in the v4 completeness comparisons), so this
 # changes the emitted validator_version field and nothing else.
-VALIDATOR_VERSION = "g9-render-check/0.7"
+VALIDATOR_VERSION = "g9-render-check/0.8"
 SCROLL_STEPS = 14
 
 # 0.6 fixes of record (the all-papers audit at full breadth, 2026-11-01):
@@ -120,6 +120,34 @@ SCROLL_STEPS = 14
 #   0.7 also adds the F129 census checks (qids-census, content-imgs-census,
 #   mcq-options-census, marks-meta-strict) — the full-paper contract can pin
 #   exact rendered censuses, not just zero-broken/one-or-more forms.
+#
+# 0.8 fix of record (RUN-041 Wave AM follow-up, 2026-12-02):
+#   FIX-6 (multi-MCQ block scoping) — the interaction probes resolved at the
+#   QUESTION-BLOCK level: click picked the FIRST radio whose span text equals
+#   the label, submit clicked the FIRST 'Submit answer' button in the block,
+#   state read the FIRST label-matching row. The player renders one radio
+#   group + one submit button PER MCQ PART, and a group's submit is DISABLED
+#   until that group holds a selection (live-proven on the production hub:
+#   offq_2022-01_1p_1 carries 8 radios — part 1-a's image options render
+#   EMPTY spans — and TWO submit buttons, both disabled pre-selection). When
+#   the frozen target part is NOT the block's first MCQ (the v6 re-derivation
+#   picked offp_2022-01_1p_1-b-i and offp_2024-06_1p_2-b, both idx=1 behind
+#   an image-option MCQ), the first submit belongs to a DIFFERENT, unanswered
+#   part: clicking it is a disabled no-op, no verdict fires anywhere, and the
+#   target part false-FAILs with an all-false/empty-feedback signature (the
+#   RUN-041 leg's only 2 FAILs, stable across 2 drives x 3 retries; the same
+#   parts PASSED at v4 pre-gate when their idx=0 siblings were the frozen
+#   targets — machine census: 110 interaction-driven cases PASS all idx=0,
+#   both FAILs idx=1). 0.8 scopes the probes to the TARGET PART: the radio
+#   group is resolved by the frozen correct_text_snippet first (falling back
+#   to the first label match — the 0.7 behavior, which single-MCQ blocks
+#   keep byte-for-byte), the submit clicked is the ENABLED one after the
+#   selection (exactly one group's submit is enabled post-click; DOM-order
+#   fallback keeps the 0.7 semantics when none reports enabled), and the
+#   marking rows read inside the resolved group only. Behavior-preserving
+#   for the passing class by construction and re-proven live (see the
+#   run-041/reproof-08 receipt: the 2 former FAILs + 2 regression
+#   representatives, 4/4 PASS).
 
 AUDIT_JS = r"""
 (() => {
@@ -374,28 +402,49 @@ def drive_case(base_url, case, outdir, shots=True):
                 # no feedback) retries instead of false-FAILing; the check
                 # fails only when a fully re-driven cycle still yields no
                 # deterministic marking feedback.
-                click_js = ("(() => { const p = {qb: " + q(qb) + ", label: " + q(label) + "};"
+                # FIX-6 (0.8): group-scoped interaction. Resolve the TARGET
+                # part's radiogroup by the frozen correct_text_snippet (the
+                # group whose text carries it), fall back to the first
+                # label-matching radio's group (the 0.7 behavior). Click the
+                # label radio INSIDE that group; submit the ENABLED submit
+                # button (exactly one group's submit is enabled after a
+                # selection — the disabled first-submit no-op is the 0.7
+                # bug); read the marking rows inside the group only.
+                click_js = ("(() => { const p = {qb: " + q(qb) + ", label: " + q(label) + ", snip: " + q(ix.get('correct_text_snippet') or '') + "};"
                             " const qs = [...document.querySelectorAll('[data-question-block]')];"
                             " const q = qs.find(x => x.getAttribute('data-question-block') === p.qb);"
                             " if (!q) return JSON.stringify({err: 'qblock missing'});"
-                            " const radios = [...q.querySelectorAll('[role=radio]')];"
-                            " const target = radios.find(r => ((r.querySelector('span') || {}).textContent || '').trim() === p.label);"
-                            " if (!target) return JSON.stringify({err: 'radio not found', labels: radios.map(r => ((r.querySelector('span') || {}).textContent || '').trim().slice(0,2))});"
-                            " target.click(); return JSON.stringify({ok: true}); })()")
+                            " const groups = [...q.querySelectorAll('[role=radiogroup]')];"
+                            " const hits = [];"
+                            " for (const g of groups) { const r = [...g.querySelectorAll('[role=radio]')].find(r => ((r.querySelector('span') || {}).textContent || '').trim() === p.label);"
+                            "   if (r) hits.push({g: g, r: r}); }"
+                            " if (!hits.length) return JSON.stringify({err: 'radio not found', groups: groups.length});"
+                            " let hit = hits[0];"
+                            " if (p.snip && hits.length > 1) { const bySnip = hits.find(h => (h.g.textContent || '').includes(p.snip)); if (bySnip) hit = bySnip; }"
+                            " hit.r.click();"
+                            " const gi = groups.indexOf(hit.g);"
+                            " return JSON.stringify({ok: true, gi: gi, groups: groups.length}); })()")
                 submit_js = ("(() => { const p = {qb: " + q(qb) + "};"
                              " const qs = [...document.querySelectorAll('[data-question-block]')];"
                              " const q = qs.find(x => x.getAttribute('data-question-block') === p.qb);"
-                             " const btn = [...q.querySelectorAll('button')].find(b => /Submit answer/.test(b.textContent));"
-                             " if (!btn) return JSON.stringify({err: 'submit button missing'}); btn.click();"
-                             " return JSON.stringify({ok: true}); })()")
-                state_js = ("(() => { const p = {qb: " + q(qb) + ", correct: " + q(ix["correct_label"]) + ", chosen: " + q(label) + "};"
+                             " if (!q) return JSON.stringify({err: 'qblock missing'});"
+                             " const subs = [...q.querySelectorAll('button')].filter(b => /Submit answer/.test(b.textContent));"
+                             " if (!subs.length) return JSON.stringify({err: 'submit button missing'});"
+                             " const enabled = subs.filter(b => !b.disabled);"
+                             " const btn = enabled.length === 1 ? enabled[0] : subs[0];"
+                             " btn.click();"
+                             " return JSON.stringify({ok: true, mode: enabled.length === 1 ? 'enabled' : 'first', subs: subs.length, enabledCount: enabled.length}); })()")
+                state_js = ("(() => { const p = {qb: " + q(qb) + ", correct: " + q(ix["correct_label"]) + ", chosen: " + q(label) + ", snip: " + q(ix.get('correct_text_snippet') or '') + "};"
                             " const qs = [...document.querySelectorAll('[data-question-block]')];"
                             " const q = qs.find(x => x.getAttribute('data-question-block') === p.qb);"
-                            " const radios = [...q.querySelectorAll('[role=radio]')];"
+                            " const groups = [...q.querySelectorAll('[role=radiogroup]')];"
+                            " let g = groups.find(gr => [...gr.querySelectorAll('[role=radio]')].some(r => ((r.querySelector('span') || {}).textContent || '').trim() === p.chosen));"
+                            " if (p.snip && groups.length > 1) { const bySnip = groups.find(gr => (gr.textContent || '').includes(p.snip)); if (bySnip) g = bySnip; }"
+                            " const radios = g ? [...g.querySelectorAll('[role=radio]')] : [...q.querySelectorAll('[role=radio]')];"
                             " const row = (lab) => { const r = radios.find(r => ((r.querySelector('span') || {}).textContent || '').trim() === lab);"
                             "   if (!r) return null; return {success: r.className.includes('border-success'), destructive: r.className.includes('border-destructive')}; };"
                             " const fb = [...q.querySelectorAll('p')].map(x => x.textContent.trim()).filter(t => t.startsWith('Correct') || t.startsWith('Not quite'));"
-                            " return JSON.stringify({rowCorrect: row(p.correct), rowChosen: row(p.chosen), feedback: fb.slice(0, 1)}); })()")
+                            " return JSON.stringify({rowCorrect: row(p.correct), rowChosen: row(p.chosen), feedback: fb.slice(0, 1), group: g ? groups.indexOf(g) : -1, groups: groups.length}); })()")
                 ok, last = False, "not driven"
                 for try_i in range(3):
                     if try_i > 0 or not want_correct:

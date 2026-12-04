@@ -1,0 +1,35 @@
+{
+ "receipt_schema": "syllabai.oeq-diagnosis-receipt/0.1",
+ "run": "RUN-041 follow-up (Wave AN)",
+ "item": "the 2-case interaction class root-cause (the operator's 'Review and proceed' directive, 2026-12-02T18:15:07Z, trace 8f42426c4e486f44ec731d646195c7ea)",
+ "class_of_record": "physics-1p-2022-01 offp_2022-01_1p_1-b-i + physics-1p-2024-06 offp_2024-06_1p_2-b: interaction:submit-correct + interaction:submit-distractor FAIL with an all-false/empty-feedback signature, stable across 2 independent drives x 3 fresh-state retries (C11 + DIAG receipts of record)",
+ "verdict": "VALIDATOR ARTIFACT, NOT a hub bug, NOT a data issue, NOT a contract issue \u2014 the served player is correct; the g9-render-check 0.7 interaction probes resolved at the QUESTION-BLOCK level and cannot target a non-first MCQ part inside a multi-MCQ block",
+ "evidence_chain": [
+  [
+   "E1 bundle data",
+   "both parts are questionType=multiple_choice, answerStatus=linked, marks=1, 4 choices with the correct isCorrect flag (B correct, text 'they attract' / 'beta') \u2014 read from the hub planes of record content/igcse-physics-19/official-papers.json"
+  ],
+  [
+   "E2 machine census",
+   "110 interaction-driven cases PASS the 0.7 drive with the frozen target part at MCQ-index 0 inside its block; BOTH FAIL cases carry the target at index 1 (behind an image-option MCQ whose radio spans render empty) \u2014 no other index/mixed class fails"
+  ],
+  [
+   "E3 v5->v6 derivation",
+   "the RUN-040 derivation diff re-derived mcq_interaction for exactly 3 cases: physics-1p-2022-01, physics-1p-2024-06 (both now failing) + physics-2p-2021-11 (passing \u2014 its new pick is index 0); the v5 picks (1-a, 2-a) WERE index-0/only-MCQ parts, which is why the v4 pre-gate run passed"
+  ],
+  [
+   "E4 live DOM (production hub @ 5be8eba5)",
+   "offq_2022-01_1p_1 renders 8 [role=radio]: part 1-a's four image options carry EMPTY spans, part 1-b-i's four text options carry A/B/C/D spans; TWO 'Submit answer' buttons, BOTH disabled pre-selection \u2014 the player enables exactly one group's submit after a selection"
+  ],
+  [
+   "E5 mechanism",
+   "0.7 submit_js clicks the FIRST submit in the block = part 1-a's DISABLED button (1-a unanswered) = a no-op; the target part's own submit is never clicked; no verdict fires anywhere \u2014 exactly the observed all-false/empty-feedback signature"
+  ],
+  [
+   "E6 fix proof (g9-render-check/0.8 FIX-6)",
+   "group resolution by the frozen correct_text_snippet + the enabled-submit rule + group-scoped state read; the 4-case re-drive PASSES 4/4 (both former FAILs + chemistry-1c-2019-06 single-MCQ + physics-2p-2021-11 v6-pick multi-MCQ) \u2014 the fix is behavior-preserving for the passing class by construction and re-proven live"
+  ]
+ ],
+ "fix_of_record": "g9-render-check/0.7 -> 0.8 (FIX-6, lane-side validator bump \u2014 the benchmark contract stays v6); the full-scope 0.8 re-drive of all 175 igcse cases + the 27 WPH11 cases remains queued (window-cap constrained); until then the RUN-041 leg receipt (173/2 at 0.7) stands of record with this diagnosis receipt binding the 2 FAILs to the validator artifact class",
+ "hub_side_actions": "NONE required \u2014 the player behaves correctly per part; the earlier 'hub-side follow-up' flag is WITHDRAWN by this receipt"
+}

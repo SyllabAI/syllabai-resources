@@ -1,6 +1,6 @@
 # 4PH1/2PR — 2022-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-06:4PH1/2PR` · qp sha256 `81a797320f4eb725…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-06:4PH1/2PR` · qp sha256 `81a797320f4eb725…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -13,7 +13,10 @@ The boxes give four points, A, B, C and D, and four star classifications. Draw l
 ![boxes — official paper figure (qp.pdf p.4)](assets/asset_1_a_boxes.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 mark for each correct line;;;;
 > reject any box from the
@@ -26,7 +29,10 @@ The boxes give four points, A, B, C and D, and four star classifications. Draw l
 Describe what is meant by the term absolute magnitude.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (a measure of) brightness; allow power,
 > luminosity, intensity
@@ -46,7 +52,10 @@ Describe what is meant by the term absolute magnitude.
 Describe an investigation to determine the speed of sound. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from: a fully labelled diagram can score all
 > the marks
@@ -90,7 +99,10 @@ Describe an investigation to determine the speed of sound. You may draw a diagra
 Determine the period of the sound wave. period = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > period represented by 4 squares;
 > correct use of x-scale; allow ECF from wrong number of
@@ -109,7 +121,10 @@ Determine the period of the sound wave. period = s
 Calculate the frequency of the sound wave. frequency = Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; allow ECF from (i)
 > correct evaluation;
@@ -132,7 +147,10 @@ The SPS is a particle accelerator in Geneva. The SPS can accelerate sulfur parti
 Neutral sulfur particles can become positively charged sulfur particles. Describe the difference between a neutral sulfur particle and a positively charged sulfur particle.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > neutral particle has same number of protons and ignore neutral particle has
 > electrons; no charge
@@ -150,7 +168,10 @@ Diagram 1 shows a section of the SPS. positive negative plate plate P Diagram 1 
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_3_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (sulfur particles are) attracted to negative accept correct use of “like
 > plate/repelled by positive plate; charges repel” or “unlike
@@ -165,7 +186,10 @@ Diagram 1 shows a section of the SPS. positive negative plate plate P Diagram 1 
 A magnetic force acts on the positively charged sulfur particle. This force makes the particle travel in a circle. The force is labelled F. Use the left-hand rule to determine the direction of the applied magnetic field. A opposite to the direction of the velocity B along direction of force C out of the page D into the page
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D – (into the page);
 > A is incorrect because the force, direction of travel and
@@ -182,7 +206,10 @@ A magnetic force acts on the positively charged sulfur particle. This force make
 The tube has a radius of 1.1 km and the sulfur particle has an orbital speed of 2.9 × 10⁸ m/s. Calculate the orbital period of the sulfur particle. orbital period = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula;
 > rearrangement;
@@ -206,7 +233,10 @@ A student heats a sample of water. The student measures the temperature of the s
 The sample of water has a mass of 0.45 kg. Calculate the energy required to increase the temperature of the water from 16 °C to 100 °C. [specific heat capacity of water = 4200 J / kg °C] energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > temperature difference calculated; e.g. 84 seen
 > or 100 - 16 seen
@@ -228,7 +258,10 @@ Use the graph to determine the time taken from when the water started to boil to
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_4_b_graph_stem](assets/asset_4_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (7.4 – 3.0) = 4.4 (minutes); allow 4 minutes and 24
 > seconds, 4 and 4/10
@@ -241,7 +274,10 @@ Use the graph to determine the time taken from when the water started to boil to
 The heater used to heat the water has a power rating of 2200 W. Calculate the energy required to boil all of the water. energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of time into seconds; allow ECF from (i)
 > substitution into P = W/t OR rearrangement; allow ECF from (i)
@@ -261,7 +297,10 @@ The heater used to heat the water has a power rating of 2200 W. Calculate the en
 Give a reason why the liquid water should be stirred during the heating.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of all water being the same temperature; allow idea of distributing
 > thermal/heat (energy)
@@ -274,7 +313,10 @@ Give a reason why the liquid water should be stirred during the heating.
 When water boils, the liquid water becomes a gas called steam. Describe the changes in arrangement and motion of the molecules in liquid water and the molecules in steam.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow marks if seen on
 > diagrams
@@ -305,7 +347,10 @@ The diagram shows part of the National Grid. pylon power station step-up transfo
 There is a step-up transformer at the power station end of a transmission line and a step-down transformer at a distant town. Explain why step-up transformers and step-down transformers are used in this way.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > step-up transformer increases voltage OR step-
 > down transformer decreases voltage;
@@ -323,7 +368,10 @@ There is a step-up transformer at the power station end of a transmission line a
 State the formula linking the input voltage, the output voltage and the turns ratio for a transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Np/Ns = Vp/Vs; allow any correct
 > rearrangement or word
@@ -339,7 +387,10 @@ State the formula linking the input voltage, the output voltage and the turns ra
 The primary coil on a step-up transformer has 3300 turns. Calculate the number of turns required on the transformer’s secondary coil to step up the voltage from 15 kV to 340 kV. number of turns =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -356,7 +407,10 @@ The primary coil on a step-up transformer has 3300 turns. Calculate the number o
 Suggest which energy store of the transformer increases as a result of the efficiency being less than 100%.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > thermal (store); condone heat
 
@@ -367,7 +421,10 @@ Suggest which energy store of the transformer increases as a result of the effic
 The iron core of a transformer is an electrical conductor. When the transformer is in use, the primary coil causes a changing magnetic field in the iron core. This causes a small current to be induced in the core. Explain how a current is induced in the core of the transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. field lines cut by core;
@@ -395,7 +452,10 @@ The refractive index, n, of a material can be calculated using this formula. sin
 Name the independent variable in this investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > angle of incidence; ignore incident ray
 
@@ -408,7 +468,10 @@ The table shows the student’s results for an angle of incidence of 40°. Angle
 ![table — official paper figure (qp.pdf p.16)](assets/asset_6_a_ii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > recognising 67 (degrees) as anomalous; allow 1 mark if anomalous
 > result included
@@ -424,7 +487,10 @@ The table shows the student’s results for an angle of incidence of 40°. Angle
 Describe how the student could improve their method to get a more accurate value for the refractive index.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > n calculated for multiple angles;
 > mean value obtained for n;
@@ -439,7 +505,10 @@ Describe how the student could improve their method to get a more accurate value
 Calculate the refractive index of this material. refractive index =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into n = sin(i) ÷ sin(r) ;
 > evaluation; 1.3 scores 1 mark only
@@ -454,7 +523,10 @@ Calculate the refractive index of this material. refractive index =
 State the formula linking critical angle and refractive index.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sin(c) = 1/n; allow any correct
 > rearrangement
@@ -466,7 +538,10 @@ State the formula linking critical angle and refractive index.
 The refractive index of a different material is 1.7 Calculate the critical angle of this material. critical angle = degrees
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution and rearrangement;
 > evaluation;
@@ -483,7 +558,10 @@ Diagram 2 shows a ray of light travelling through an optical fibre. Diagram 2 Th
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_6_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > light undergoes TIR;
 > (because) angle (of incidence) is greater than
@@ -504,7 +582,10 @@ The graph shows some data from an investigation into how the extension of the sp
 ![graph — official paper figure (qp.pdf p.20)](assets/asset_7_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that extension increases as force ignore positive correlation
 > increases;
@@ -524,7 +605,10 @@ Diagram 2 shows the gate viewed from above. F 320 cm pivot 84 cm spring gate mec
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_7_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into moment = force × distance; ignore units
 > evaluation of moment to at least 3s.f.;
@@ -542,7 +626,10 @@ Diagram 2 shows the gate viewed from above. F 320 cm pivot 84 cm spring gate mec
 The force, F, is the minimum force needed to start opening the gate. Calculate the magnitude of force F. force F = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of principle of moments; implied by substitution or
 > written in words
@@ -566,7 +653,10 @@ The force, F, is the minimum force needed to start opening the gate. Calculate t
 The spring is removed for testing. Explain what will happen to the spring if the force applied to extend the spring is too large.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore idea of spring losing
 > elasticity / stop stretching

@@ -1,6 +1,6 @@
 # 4MB1/02R — 2021-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-01:4MB1/02R` · qp sha256 `7a76434de17d2bf6…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-01:4MB1/02R` · qp sha256 `7a76434de17d2bf6…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (9 marks)
 
@@ -17,7 +17,10 @@ Complete the Venn diagram for the sets ℰ, A, B and C List the elements of the 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_1_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct Venn 3 B3 all regions (including empty regions) correct
 > diagram B2 for at least three (non-empty) regions correct,
@@ -34,7 +37,10 @@ Complete the Venn diagram for the sets ℰ, A, B and C List the elements of the 
 A ∩ C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6, 12, 24 1 B1 correct or ft their Venn diagram – accept in any
 > brackets eg. {6,12,24}
@@ -46,7 +52,10 @@ A ∩ C
 (A ∪ B ∪ C)′ Find
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10, 14, 20, 22, 1 B1 correct or ft their Venn diagram – accept in any
 > 26, 28 brackets eg, {10, 14, 20, 22, 26, 28}
@@ -58,7 +67,10 @@ A ∩ C
 n ([A ∪ B]′)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 1 B1 correct or ft SC
 > their Venn diagram (d) 10,14,18,20,22,26,28,30
@@ -70,7 +82,10 @@ n ([A ∪ B]′)
 n ([A ∩ B] ∪ C) A number is selected at random from ℰ
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 1 B1 correct or ft (e) 6,8,12,18,24,30
 > their Venn diagram ft their Venn diagram scores B0B1
@@ -86,7 +101,10 @@ Find the probability that the number is in set B E A B C for a spare copy of the
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_1_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 where n is 13 or the number of elements in their ℰ,
 > their n may be seen in working
@@ -107,7 +125,10 @@ Each year the students at a college organise a music concert. In 2017, the total
 Calculate the total cost of organising the concert in 2018 The tickets sold each year were either adult tickets or student tickets. In 2019, the total number of tickets sold was 385 In 2019, the number of adult tickets sold and the number of student tickets sold were in the ratio number of adult tickets : number of student tickets = 19 : 16
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 675 ×1.2 or 675 + 0.2 × 675 M1 complete method to increase by 20%
 > (\$)810 2 A1
@@ -119,7 +140,10 @@ Calculate the total cost of organising the concert in 2018 The tickets sold each
 Calculate the number of adult tickets sold in 2019 In 2019, the price of each adult ticket sold was \$8.50 and the price of each student ticket sold was \$4.50
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 19 385
 > 385 M1 oe e.g. ×19
@@ -133,7 +157,10 @@ Calculate the number of adult tickets sold in 2019 In 2019, the price of each ad
 Calculate the total amount of money, in \$, received for all the tickets sold in 2019 In 2019, the total cost of organising the concert was double the total cost in 2017
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "209"× 8.50 + (385 − "209") × 4.50 M1
 > (\$)2568.50 2 A1 allow (\$)2568.5
@@ -145,7 +172,10 @@ Calculate the total amount of money, in \$, received for all the tickets sold in
 Calculate the percentage profit made in 2019 Give your answer to 1 decimal place.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "2568.50"− 2 × "675" M1 complete method to find % profit.
 > ×100 or
@@ -172,7 +202,10 @@ Complete the table of values for $y = -2x^3 + 6x + \frac{5}{x^2}$ Give your valu
 | $y$ | $5.25$ | $2.41$ |  | $0.55$ | $-0.36$ |  | $1$ |  | $4.04$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.36, −0.27, 2 B2 awrt. Penalise rounding to 1dp once only.
 > 2.23 (−1eeoo)
@@ -192,7 +225,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![grid — official paper figure (qp.pdf p.9)](assets/asset_3_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Plots 9 points with at least 6 correct ± 1 3 M1 Attempts to plot the 9 points with at least 6 correct
 > small square ±1 small square. (Allow if curve goes through the points)
@@ -215,7 +251,10 @@ Use your graph to find an estimate, to 2 decimal places, for the minimum value o
 ![grid — official paper figure (qp.pdf p.9) — shared with asset_3_b_grid](assets/asset_3_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −0.36 to − 0.55 1 B1ft (answer must be consistent with their graph)
 > Condone value given as a coordinate with an x ordinate of
@@ -234,7 +273,10 @@ Ramesh, Maya, Kalil, Chen and Andreia each have a bag containing an identical se
 Write down the probability that the number on the card Ramesh takes is a prime number. Maya takes at random from her bag two of the six cards in her bag.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1
 > B1 (oe e.g. ) Accept 0.33 or better
@@ -247,7 +289,10 @@ Write down the probability that the number on the card Ramesh takes is a prime n
 Find the probability that neither of the two cards has a number 4 on it. Kalil takes at random from his bag two of the six cards in his bag.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 3 2 M1
 > ×
@@ -261,7 +306,10 @@ Find the probability that neither of the two cards has a number 4 on it. Kalil t
 Find the probability that the total of the two numbers on the cards is 11 Chen takes at random one card at a time, without replacement, from her bag until she gets a card with a number 4 on it. She then stops taking cards from her bag.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛1 1⎞ ⎛2 1⎞ 2 M1
 > 2⎜ × ⎟ + 2⎜ × 6 5⎠ ⎝ 6 5⎠
@@ -276,7 +324,10 @@ Find the probability that the total of the two numbers on the cards is 11 Chen t
 Find the probability that Chen stops taking cards from her bag before she takes the fourth card. Andreia puts another card with a number on it into her bag so that she has seven cards in her bag. The mean of the numbers on the seven cards in Andreia’s bag is 8
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 ⎛4 2⎞ ⎛4 3 2⎞ 2 2 4 1 2 1
 > +⎜ × ⎟+⎜ × × ⎟ M1 Allow + + or 1 − − or 1 − for this mark
@@ -294,7 +345,10 @@ Find the probability that Chen stops taking cards from her bag before she takes 
 Find the value of the number on the card that Andreia put into her bag.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 + 4 + 4 + 7 + 9 + 10 + x 2 M1 (oe)
 > =8
@@ -313,7 +367,10 @@ D Diagram NOT accurately drawn 10.6 cm C E 34° 65° B A 9.2 cm Figure 1 In Figu
 Calculate the length, in cm to 3 significant figures, of BD.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $BD^2$ = $10.6^2$ + $9.2^2$ − 2 (10.6 )(9.2 ) cos 65 M1 Any correct method to find BD or $BD^2$ allow once a
 > correct equation in BD is formed
@@ -326,7 +383,10 @@ Calculate the length, in cm to 3 significant figures, of BD.
 Explain why ∠BCD = 115°
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Opposite 1 B1 (minimum reasoning shown in bold)
 > angles in a
@@ -341,7 +401,10 @@ Explain why ∠BCD = 115°
 Calculate the length, in cm to 3 significant figures, of BC. The point E is such that ΔBDE is isosceles, with DE = BE.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > BC "10.7" M1 Any correct method to find BC allow once a correct
 > = equation in BC is formed
@@ -355,7 +418,10 @@ Calculate the length, in cm to 3 significant figures, of BC. The point E is such
 Calculate the area, in cm² to 3 significant figures, of the quadrilateral BCDE. ⎡ ⎤ ⎢Cosine rule a = b + c − 2bc cos A⎥ 2 2 2 ⎢ a b c ⎥ ⎢ Sine rule = = ⎥ ⎢ sin A sin B sin C ⎥ ⎢ 1 ⎥ ⎢ Area of triangle = ab sin C ⎥ ⎣⎢ 2 ⎦⎥
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Area of M1 Any correct method to find area of ΔBDC
 > ΔBDC = × "10.7"× "6.08"sin 34(= 18.2)
@@ -387,7 +453,10 @@ The two functions, f and g, are defined for all values of x as f : x ↦ 3x + 1 
 Find (i) g (−3) (ii) fg (1)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -397,7 +466,10 @@ Find (i) g (−3) (ii) fg (1)
 Write down the range of g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > g ( x ) ≥ −2 1 B1 Accept y ≥ –2, g ≥ –2, [–2,∞) or [–2,∞[
 
@@ -408,7 +480,10 @@ Write down the range of g
 Express the composite function gf in the form gf : x ↦ … The function h is defined as 2x − 1 h:xα where x ≠ −3 x+3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 3x + 1) − 2
 > 2 1 B1 oe ISW if expanded
@@ -420,7 +495,10 @@ Express the composite function gf in the form gf : x ↦ … The function h is d
 Solve the equation h (x) = 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2x −1 = x + 3 M1 Correct equation with fraction removed
 > x=4 2 A1
@@ -432,7 +510,10 @@ Solve the equation h (x) = 1
 Express the inverse function h−1 in the form h−1 : x ↦ …
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y ( x + 3) = 2 x − 1 or x ( y + 3) = 2 y − 1 or M1 for removing fraction (oe)
 > 7
@@ -455,7 +536,10 @@ Express the inverse function h−1 in the form h−1 : x ↦ …
 Write down the value of x that must be excluded from the domain of h−1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 4 B1ft – follow through their inverse provided of
 > ax + b b
@@ -470,7 +554,10 @@ Write down the value of x that must be excluded from the domain of h−1
 Find the exact values of p for which 4gf ( p) = fh−1 (1) Show your working clearly. a± b Give your values in the form where a, b and c are integers. c ⎡ −b ± b 2 − 4ac ⎤ ⎢Solutions of ax 2 + bx + c = 0 are x = ⎥ ⎣ 2a ⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > fh −1 (1) = f ( 4 )( = 13) M1 for correct order of operations to find their
 > fh −1 (1) may be embedded within working
@@ -503,7 +590,10 @@ On the grid, draw and label triangle A. Triangle A is transformed to triangle B 
 ![grid — official paper figure (qp.pdf p.25)](assets/asset_7_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Triangle A drawn 1 B1 Don’t penalise missing labels in any part of
 > correctly this question.
@@ -519,7 +609,10 @@ On the grid, draw and label triangle B. Triangle B is transformed to triangle C 
 ![grid — official paper figure (qp.pdf p.24) — shared with asset_7_b_grid_stem](assets/asset_7_b_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛3 2 ⎞⎛ 2
 > 5 4 M1 for correct matrix multiplication with at
@@ -539,7 +632,10 @@ On the grid, draw and label triangle C. Triangle B is the image of triangle C un
 ![grid — official paper figure (qp.pdf p.24) — shared with asset_7_b_grid_stem](assets/asset_7_b_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 12 − 12 ⎞⎛ 7 16 11.5 ⎞ M1 ft for correct matrix multiplication with at
 > 1 1 least one correct coordinate or two correct
@@ -556,7 +652,10 @@ On the grid, draw and label triangle C. Triangle B is the image of triangle C un
 Find the matrix P Triangle A is transformed to triangle C under the transformation with matrix Q
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 ⎛ 12 12 ⎞ M1 for attempt at N −1 with either correct
 > or
@@ -566,7 +665,7 @@ Find the matrix P Triangle A is transformed to triangle C under the transformati
 > 5a + 2b = 7, 11a + 5b = 16 , 7.5a + 4b = 11.5
 > 5c + 2d = –3, 11c + 5d = –6 , 7.5c + 4d = –3.5
 > ⎛ 1 1⎞ 2 A1 oe do not ISW
->  −1 1 
+>  −1 1
 
 - **(2)** 1 ⎛ 12 12 ⎞ M1 for attempt at N −1 with either correct
 
@@ -581,7 +680,10 @@ Find the matrix Q.
 ![grid — official paper figure (qp.pdf p.25) — shared with asset_7_a_grid](assets/asset_7_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 1 − 1 ⎞⎛ 3
 > 2 
@@ -613,7 +715,10 @@ E B x cm F D A C 3x cm G K H J (x − 2) cm 2x cm Figure 2 Figure 2 shows a soli
 Show that x³ − 2x2 − 144 = 0 Given that f (x) = x³ − 2x2 − 144
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [Volume of ACDFGHJK = ] M1 correct expression for the volume of
 > 3x × 2 x × ( x − 2 ) ⎡⎣ = 6 x³ − 12 x 2 ⎤⎦ or ACDFGHJK or the area of ABC or half the
@@ -644,7 +749,10 @@ Show that x³ − 2x2 − 144 = 0 Given that f (x) = x³ − 2x2 − 144
 use the factor theorem to show that (x − 6) is a factor of f (x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 63 − 2 ( 6 ) − 144
 > 2 M1 (M0 if long division used)
@@ -658,7 +766,10 @@ use the factor theorem to show that (x − 6) is a factor of f (x)
 Find the value of p, the value of q and the value of r so that f (x) = (x − 6)( px2 + qx + r)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( x − 6 ) ( x 2 + 4 x + 24 ) 4 M1 Any two terms of the quadratic correct
 > ( x − 6 ) ( x 2 + 4 x + 24 ) p = 1, q = 4, r = 24 A1 Accept correct quadratic factor given
@@ -669,7 +780,10 @@ Find the value of p, the value of q and the value of r so that f (x) = (x − 6)
 Hence explain why the equation f (x) = 0 has only one solution. ⎡ −b ± b 2 − 4ac ⎤ ⎢Solutions of ax + bx + c = 0 are x = ⎥ ⎣ 2a ⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −4 ± 42 − 4 (1)( 24 ) M1 for correct first step for solving quadratic
 > ( x + 2 ) + 20 = 0 or ( x = )
@@ -699,7 +813,10 @@ The equation of a curve C is y = x (2x − 3)(x + 2) The point P lies on C The x
 The equation of a curve C is y = x (2x − 3)(x + 2) The point P lies on C The x coordinate of P is a Find the range of values of a for which the gradient of C at P is at least −2 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y = x ( 2 x 2 + x − 6 ) = 2 x³ + x 2 − 6 x M1 for attempt to expand (allow one error)
 > Attempt to differentiate M1 for at least two terms of their y
@@ -742,7 +859,10 @@ C F B Diagram NOT accurately drawn c X D O A a Figure 3 → → Figure 3 shows a
 CF in terms of a (ii) AD in terms of c The lines OD and AF intersect at the point X → → → → Given that OX = λOD and AX = μAF , where λ and μ are scalars …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1
 > a
@@ -754,7 +874,10 @@ CF in terms of a (ii) AD in terms of c The lines OD and AF intersect at the poin
 find the value of λ and the value of μ Given that OX : XD = n : 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (OX = ) λ a + " 52 c " M1 ft their AD
 > ( AX = ) μ c − 12 a 1 
@@ -784,7 +907,10 @@ find the value of λ and the value of μ Given that OX : XD = n : 1
 find the value of n Given also that | a | = 12 cm and | c | = 12.5 cm …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 5 1 B1ft using their value of λ
 > OX = OD
@@ -797,7 +923,10 @@ find the value of n Given also that | a | = 12 cm and | c | = 12.5 cm ………�
 find the area, in cm², of quadrilateral XDBF
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > c = 12.5 ⇒ AD = 5 B1
 > 1 M1 Correct method to find area of triangle
@@ -830,7 +959,10 @@ Diagram NOT accurately drawn Figure 4 Figure 4 shows six identical circles insid
 ![diagram — official paper figure (qp.pdf p.38) — shared with asset_11_q_diagram_stem](assets/asset_11_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [Length of rectangle = ]72 6 B1 (May be seen within working)
 > (

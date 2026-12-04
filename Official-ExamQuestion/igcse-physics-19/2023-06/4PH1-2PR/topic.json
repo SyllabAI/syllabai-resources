@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-26T21:36:46Z",
- "generator": "official_examq_extract.py v0.24.0 (ADR-039) series=2023-06 paper=2PR",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2023-06 paper=2PR + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:physics:4ph1:2023-06:4PH1/2PR",
  "source": {
   "qp_sha256": "8a5adf5370c0b002e7b0f54a879f92acf88dd254972a660d548d91c37f91adbd",
@@ -35,7 +35,7 @@
      "problem_md": "The boxes show some physical quantities and their units. Draw a straight line from each physical quantity to its correct unit. One has been done for you. Physical quantity Unit velocity metre per second squared (m / s²) force watt (W) power newton (N) moment metre per second (m / s) acceleration newton metre (N m)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ignore line drawn from\nforce as already given\n3 marks if all correct\n2 marks if 2 correct\n1 mark for any 1 correct\nignore line if more than\none physical quantity or\nunit are linked to each\nother",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-1-a-MP1",
@@ -66,7 +66,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "ignore line drawn from\nforce as already given\n3 marks if all correct\n2 marks if 2 correct\n1 mark for any 1 correct\nignore line if more than\none physical quantity or\nunit are linked to each\nother",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)(i)",
@@ -75,7 +84,7 @@
      "problem_md": "State the difference between a scalar quantity and a vector quantity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that vectors have a direction but scalars do allow idea that only\nnot; vectors have a direction",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-1-b-i-MP1",
@@ -94,7 +103,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that vectors have a direction but scalars do allow idea that only\nnot; vectors have a direction",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)(ii)",
@@ -103,7 +121,7 @@
      "problem_md": "Give an example of a scalar quantity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any correct scalar; e.g. speed, distance,\nlength, mass, time,\ntemperature, energy,\npower etc.\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-1-b-ii-MP1",
@@ -122,7 +140,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any correct scalar; e.g. speed, distance,\nlength, mass, time,\ntemperature, energy,\npower etc.\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -145,7 +172,7 @@
      "problem_md": "Natural gas can be burned to generate electricity. Name the energy store that decreases when natural gas is burned.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "chemical (energy store);",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-2-a-MP1",
@@ -164,7 +191,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "chemical (energy store);",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)",
@@ -173,7 +209,7 @@
      "problem_md": "Burning natural gas and the movement of water waves can both be used to generate electricity. Discuss the advantages and disadvantages of these two methods of generating electricity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ignore references to cost\nany one advantage of natural gas from:\nMP1. idea that electricity generated can change allow idea that startup time is\nto meet demand; (very) short\nMP2. idea that it is reliable; e.g. is always available, does\nnot depend on weather\nany one disadvantage of natural gas from:\nMP3. non-renewable / gas will eventually run\nout;\nMP4. burning gas produces CO2 / greenhouse allow causes air pollution,\ngases; contributes to global warming\nMP5. dependency on other countries to supply\ngas;\nany one advantage of wave power from:\nMP6. idea that it is renewable;\nMP7. produces no polluting gases;\nany one disadvantage of wave power from: ignore references to visual\npollution\nMP8. idea that waves might not always be allow waves are weather\npresent; dependent\nMP9. (may) cause harm to wildlife;\nMP10. possible storm damage to the generator;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-2-b-MP1",
@@ -192,7 +228,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "ignore references to cost\nany one advantage of natural gas from:\nMP1. idea that electricity generated can change allow idea that startup time is\nto meet demand; (very) short\nMP2. idea that it is reliable; e.g. is always available, does\nnot depend on weather\nany one disadvantage of natural gas from:\nMP3. non-renewable / gas will eventually run\nout;\nMP4. burning gas produces CO2 / greenhouse allow causes air pollution,\ngases; contributes to global warming\nMP5. dependency on other countries to supply\ngas;\nany one advantage of wave power from:\nMP6. idea that it is renewable;\nMP7. produces no polluting gases;\nany one disadvantage of wave power from: ignore references to visual\npollution\nMP8. idea that waves might not always be allow waves are weather\npresent; dependent\nMP9. (may) cause harm to wildlife;\nMP10. possible storm damage to the generator;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -211,7 +256,7 @@
      "problem_md": "Some parts of the car are made of metal and other parts are made of plastic. The metal parts of the car are earthed. Explain why the pad becomes charged when rubbing the plastic parts, but not when rubbing the metal parts.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any three from:\nMP1. idea that plastic is an insulator OR that metal allow plastic has no free\nis a conductor; electrons\nallow plastic does not\nconduct\nMP2. idea that charge/electrons are transferred allow electrons gained /\n(by rubbing/friction); lost\nMP3. charge/electrons remain/build up on plastic must be clearly linked\nparts; to plastic\nMP4. charge/electrons flow through the metal must be clearly linked\nparts/travel to earth; to metal",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-3-a-MP1",
@@ -231,7 +276,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any three from:\nMP1. idea that plastic is an insulator OR that metal allow plastic has no free\nis a conductor; electrons\nallow plastic does not\nconduct\nMP2. idea that charge/electrons are transferred allow electrons gained /\n(by rubbing/friction); lost\nMP3. charge/electrons remain/build up on plastic must be clearly linked\nparts; to plastic\nMP4. charge/electrons flow through the metal must be clearly linked\nparts/travel to earth; to metal",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)(i)",
@@ -240,7 +294,7 @@
      "problem_md": "The sponge pad stores 5.0 mJ of energy in its electrostatic store. The voltage between the sponge pad and the metal post is 6000 V. Calculate the charge transferred by the spark. charge transferred = C",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ignore unit conversions\nuntil evaluation\nsubstitution into energy = charge × voltage;\nrearrangement;\nevaluation; −1 for POT error\ne.g.\n(0.00)5 = charge × 6000\ncharge = (0.00)5 / 6000\n(charge =) 8.3 × 10⁻⁷ (C) allow 8 × 10⁻⁷,\n8.33… × 10⁻⁷ (C)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-3-b-i-MP1",
@@ -259,7 +313,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "ignore unit conversions\nuntil evaluation\nsubstitution into energy = charge × voltage;\nrearrangement;\nevaluation; −1 for POT error\ne.g.\n(0.00)5 = charge × 6000\ncharge = (0.00)5 / 6000\n(charge =) 8.3 × 10⁻⁷ (C) allow 8 × 10⁻⁷,\n8.33… × 10⁻⁷ (C)",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)(ii)",
@@ -268,7 +331,7 @@
      "problem_md": "The small spark between the sponge pad and the metal post demonstrates that the sponge pad is charged. Describe a different experiment that could demonstrate that the sponge pad is charged. You may draw a diagram to support your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea of bringing pad near another uncharged allow water from tap,\ninsulator; (small) pieces of paper,\nhair, balloon etc. as the\ninsulator\nallow gold leaf\nelectroscope\nattraction used to demonstrate charge on sponge; reject references to\nrepulsion unless linked\nto gold leaf\nelectroscope\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-3-b-ii-MP1",
@@ -287,7 +350,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea of bringing pad near another uncharged allow water from tap,\ninsulator; (small) pieces of paper,\nhair, balloon etc. as the\ninsulator\nallow gold leaf\nelectroscope\nattraction used to demonstrate charge on sponge; reject references to\nrepulsion unless linked\nto gold leaf\nelectroscope\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -310,7 +382,7 @@
      "problem_md": "State the formula linking momentum, mass and velocity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "momentum = mass × velocity; all standard symbols\nand rearrangements\ne.g. m = p / v\nignore m, M for\nmomentum",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-4-a-i-MP1",
@@ -329,7 +401,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "momentum = mass × velocity; all standard symbols\nand rearrangements\ne.g. m = p / v\nignore m, M for\nmomentum",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(a)(ii)",
@@ -338,7 +419,7 @@
      "problem_md": "Show that the mass of the dummy is approximately 80 kg.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution;\nrearrangement;\nevaluation to 2 or more s.f.;\nanswer of 78 (kg) gets 2\nmarks only\ne.g.\n1100 = mass × 14\nmass = 1100 / 14\n(mass =) 79 (kg) allow 78.6, 78.57…\ncondone 78.5",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-4-a-ii-MP1",
@@ -357,7 +438,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution;\nrearrangement;\nevaluation to 2 or more s.f.;\nanswer of 78 (kg) gets 2\nmarks only\ne.g.\n1100 = mass × 14\nmass = 1100 / 14\n(mass =) 79 (kg) allow 78.6, 78.57…\ncondone 78.5",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)",
@@ -366,7 +456,7 @@
      "problem_md": "The dummy is brought to rest during the collision by a mean force of 15 kN. Calculate the time taken for the dummy to be brought to rest in the collision. time taken = s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into F = ∆p / t; ignore not converting\nkN to N\nallow use of\n∆p = (80 × 14 =) 1120\nrearrangement;\nevaluation; −1 for POT error\ne.g. 15 000 = 1100 / t\n$t = 1100 / 15 000$\n(t =) 0.073 (s) allow 0.07, 0.0733…,\n0.075, 0.0746…",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-4-b-MP1",
@@ -385,7 +475,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into F = ∆p / t; ignore not converting\nkN to N\nallow use of\n∆p = (80 × 14 =) 1120\nrearrangement;\nevaluation; −1 for POT error\ne.g. 15 000 = 1100 / t\n$t = 1100 / 15 000$\n(t =) 0.073 (s) allow 0.07, 0.0733…,\n0.075, 0.0746…",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(c)",
@@ -394,7 +493,7 @@
      "problem_md": "The car being tested is fitted with airbags. Using ideas about momentum, explain how an airbag reduces the force experienced by the dummy in the collision.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that airbag increases the (collision) time;\nreduces the rate of change of momentum; condone slows down\nchange of momentum\nallow reduces\nacceleration\nallow use of equation\nAND statement that\nchange in momentum is\nconstant (which reduces\nthe force)\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-4-c-MP1",
@@ -413,7 +512,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that airbag increases the (collision) time;\nreduces the rate of change of momentum; condone slows down\nchange of momentum\nallow reduces\nacceleration\nallow use of equation\nAND statement that\nchange in momentum is\nconstant (which reduces\nthe force)\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -432,7 +540,7 @@
      "problem_md": "State what is meant by the term specific heat capacity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ignore equations\nenergy required; ignore heat for energy\nfor a unit mass / per gram (of mass) / per kilogram\n(of mass);\nto change per unit temperature / change by 1°(C) / allow other statements\nchange by 1 K; that imply changing e.g.\nincreasing, raising, heat\nup, decreasing etc.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-5-a-MP1",
@@ -451,7 +559,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "ignore equations\nenergy required; ignore heat for energy\nfor a unit mass / per gram (of mass) / per kilogram\n(of mass);\nto change per unit temperature / change by 1°(C) / allow other statements\nchange by 1 K; that imply changing e.g.\nincreasing, raising, heat\nup, decreasing etc.",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(b)(i)",
@@ -460,7 +577,7 @@
      "problem_md": "Using this data, show that the specific heat capacity of the solid stearic acid is approximately 4 J / g °C.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into ∆Q = mc∆T;\nrearrangement;\ncorrect evaluation to 2 or more s.f.;\nanswer of 2.9, 1.6, 1.0\ngets 1 mark for showing\nrearrangement\ne.g.\n3500 = 58 × c × [37−21]\n$c = 3500 / 58 \\times 16$\nc = 3.8 allow 3.77…",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-5-b-i-MP1",
@@ -479,7 +596,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into ∆Q = mc∆T;\nrearrangement;\ncorrect evaluation to 2 or more s.f.;\nanswer of 2.9, 1.6, 1.0\ngets 1 mark for showing\nrearrangement\ne.g.\n3500 = 58 × c × [37−21]\n$c = 3500 / 58 \\times 16$\nc = 3.8 allow 3.77…",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(b)(ii)",
@@ -488,7 +614,7 @@
      "problem_md": "The true value for the specific heat capacity of solid stearic acid is 2.3 J / g °C. Give a reason for the difference between the value in (i) and the true value.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any one from: ignore suggestions of\nhuman error\nMP1. energy also heating boiling tube; allow thermometer,\nsupport\nMP2. energy is being transferred/lost to/gained allow alternatives to\nfrom surroundings; surroundings e.g. air\nMP3. stearic acid may be impure;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-5-b-ii-MP1",
@@ -507,7 +633,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any one from: ignore suggestions of\nhuman error\nMP1. energy also heating boiling tube; allow thermometer,\nsupport\nMP2. energy is being transferred/lost to/gained allow alternatives to\nfrom surroundings; surroundings e.g. air\nMP3. stearic acid may be impure;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -530,7 +665,7 @@
      "problem_md": "Diagram 1 shows the magnetic field around a straight section of copper wire. copper wire Diagram 1 Explain why the copper wire has the magnetic field shown in the diagram.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that there must be a current in the wire; allow charge/electrons\nmoving in the wire\nreject references to\npositive electrons\nthis current must be to the right; allow electrons moving\nto the left",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-6-a-MP1",
@@ -561,7 +696,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that there must be a current in the wire; allow charge/electrons\nmoving in the wire\nreject references to\npositive electrons\nthis current must be to the right; allow electrons moving\nto the left",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)(i)",
@@ -570,7 +714,7 @@
      "problem_md": "Suggest a suitable safety precaution for the student’s investigation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any one of: ignore electric shocks,\nsafety glasses, gloves\nMP1. idea of avoiding fall objects from hitting allow idea of not\nhands/feet etc; standing underneath\nMP2. taking care of heating effect of current;\nMP3. idea of protecting floor from damage;",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-6-b-i-MP1",
@@ -587,7 +731,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any one of: ignore electric shocks,\nsafety glasses, gloves\nMP1. idea of avoiding fall objects from hitting allow idea of not\nhands/feet etc; standing underneath\nMP2. taking care of heating effect of current;\nMP3. idea of protecting floor from damage;",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)(ii)",
@@ -596,7 +749,7 @@
      "problem_md": "The table shows the student’s results. Current at which the load falls in A Mass of load in g 1 2 3 Mean 100 0.28 0.31 0.31 0.30 200 0.60 0.57 0.57 0.58 300 0.91 0.90 0.86 0.89 400 1.19 1.23 1.27 1.23 500 1.45 1.57 1.48 1.50 600 1.79 1.84 1.87 Calculate the mean current when the mass of the load was 600 g. Give your answer to a suitable number of significant figures. mean current = A",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "correct calculation of mean;\nanswer given to 3 significant figures; independent mark\ne.g.\n(mean current =) 1.833…(A)\n(mean current =) 1.83 (A)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-6-b-ii-MP1",
@@ -625,7 +778,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "correct calculation of mean;\nanswer given to 3 significant figures; independent mark\ne.g.\n(mean current =) 1.833…(A)\n(mean current =) 1.83 (A)",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)(iii)",
@@ -634,7 +796,7 @@
      "problem_md": "On the grid, plot a graph of the mean current against the mass of the load. The scale for the mass axis has been done for you.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "y-axis scale with a sensible, continuous scale such that reject if scale uses\nplotted data covers 50% of the grid; multiples of 0.3, 0.7 or\n0.9 or if discontinuous\ny-axis labelled with current/I AND amps/A;\nall data plotted correctly; allow ecf from (ii)\nreject if scale is\ndiscontinuous\ndata should be plotted\nto within half a small\nsquare",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-6-b-iii-MP1",
@@ -673,7 +835,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "y-axis scale with a sensible, continuous scale such that reject if scale uses\nplotted data covers 50% of the grid; multiples of 0.3, 0.7 or\n0.9 or if discontinuous\ny-axis labelled with current/I AND amps/A;\nall data plotted correctly; allow ecf from (ii)\nreject if scale is\ndiscontinuous\ndata should be plotted\nto within half a small\nsquare",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)(iv)",
@@ -682,7 +853,7 @@
      "problem_md": "Draw the line of best fit. 0 100 200 300 400 500 600 Mass in g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "straight line drawn with approximately equal allow ecf from incorrect\ndistribution of points either side; plotting/scale\nline does not need to\npass through origin",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-6-b-iv-MP1",
@@ -698,7 +869,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "straight line drawn with approximately equal allow ecf from incorrect\ndistribution of points either side; plotting/scale\nline does not need to\npass through origin",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)(v)",
@@ -707,7 +887,7 @@
      "problem_md": "The student predicts that a load of 1.0 kg will fall when the current in the electromagnet is 3.0 A. Comment on the student’s prediction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any three from:\nMP1. indication that 1.0 kg is 1000 g; can be inferred from\nworking\ne.g. 2×500g = 1kg\nMP2. use of data from table to show that ratio e.g. 500g gives 1.50A\nsupports 3.0 A current value; and 1000g is double\n500g, 100g gives 0.30A\nand 1000g is 10 times\n100g\nMP3. (because) current is (directly) proportional to\nmass;\nMP4. idea that 1.0 kg is (far) beyond range of\ncollected data/graph;\nMP5. idea that pattern may not continue outside range\nof data collected/graph;\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-6-b-v-MP1",
@@ -726,7 +906,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any three from:\nMP1. indication that 1.0 kg is 1000 g; can be inferred from\nworking\ne.g. 2×500g = 1kg\nMP2. use of data from table to show that ratio e.g. 500g gives 1.50A\nsupports 3.0 A current value; and 1000g is double\n500g, 100g gives 0.30A\nand 1000g is 10 times\n100g\nMP3. (because) current is (directly) proportional to\nmass;\nMP4. idea that 1.0 kg is (far) beyond range of\ncollected data/graph;\nMP5. idea that pattern may not continue outside range\nof data collected/graph;\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -749,7 +938,7 @@
      "problem_md": "The table gives the frequencies of some different sound waves. Place ticks (✓) in the table to show which sound waves can be heard by humans. Frequency Sound wave Can be heard by humans in Hz A 10 B 30 C 500 D 2000 E 10 000 F 25 000",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C and D ticked with A and F unticked = 1 mark;\nall of B, C, D and E ticked with A and F unticked = 2\nmarks;;\nif either A or F ticked then\naward 0 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-7-a-MP1",
@@ -780,7 +969,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "C and D ticked with A and F unticked = 1 mark;\nall of B, C, D and E ticked with A and F unticked = 2\nmarks;;\nif either A or F ticked then\naward 0 marks",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(b)",
@@ -789,7 +987,7 @@
      "problem_md": "The diagram shows the screen of an oscilloscope when a sound wave is detected. Add to the diagram by drawing the trace of another sound wave that has a lower pitch and is quieter than the sound wave shown.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "wave drawn with lower amplitude throughout; ignore vertical position of\nwave in the grid\npeak to peak should be\nless than 4 squares\nvertically throughout trace\nwave drawn with lower frequency throughout; should be less than 2½\nwaves in the trace",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-7-b-MP1",
@@ -820,7 +1018,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "wave drawn with lower amplitude throughout; ignore vertical position of\nwave in the grid\npeak to peak should be\nless than 4 squares\nvertically throughout trace\nwave drawn with lower frequency throughout; should be less than 2½\nwaves in the trace",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(c)(i)",
@@ -829,7 +1036,7 @@
      "problem_md": "Calculate the speed of sound when the air temperature is 46 °C. speed of sound = m / s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "conversion of temperature into kelvin; allow 319 seen anywhere\nin working\nsubstitution and evaluation; apply ecf if 46 used as\nkelvin temperature giving\n194, 193.9, 193.876 (m/s)\nfor 1 mark\ne.g.\ntemperature = 46 + 273 = 319 K\nspeed = (0.606 × 319) + 166 = 360 (m/s) allow 359, 359.3… (m/s)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-7-c-i-MP1",
@@ -848,7 +1055,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "conversion of temperature into kelvin; allow 319 seen anywhere\nin working\nsubstitution and evaluation; apply ecf if 46 used as\nkelvin temperature giving\n194, 193.9, 193.876 (m/s)\nfor 1 mark\ne.g.\ntemperature = 46 + 273 = 319 K\nspeed = (0.606 × 319) + 166 = 360 (m/s) allow 359, 359.3… (m/s)",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(c)(ii)",
@@ -857,7 +1073,7 @@
      "problem_md": "Calculate the wavelength of a sound wave with a frequency of 15 000 Hz when the air temperature is 46 °C. wavelength = m",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "substitution into speed = frequency × wavelength; allow ecf from (i)\nrearrangement;\nevaluation;\nuse of 194 (m/s) from (i)\ngives an answer of 0.013\n(m)\nanswer of 0.023 gets 2\nmarks only\ne.g.\n360 = 15 000 × wavelength\nwavelength = 360 / 15 000\n(wavelength =) 0.024 (m) allow 0.02, 0.0239… (m)\nAnswer Notes Marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-7-c-ii-MP1",
@@ -876,7 +1092,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "substitution into speed = frequency × wavelength; allow ecf from (i)\nrearrangement;\nevaluation;\nuse of 194 (m/s) from (i)\ngives an answer of 0.013\n(m)\nanswer of 0.023 gets 2\nmarks only\ne.g.\n360 = 15 000 × wavelength\nwavelength = 360 / 15 000\n(wavelength =) 0.024 (m) allow 0.02, 0.0239… (m)\nAnswer Notes Marks",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -899,7 +1124,7 @@
      "problem_md": "Star C is much more powerful than star A. Stars A and C appear to have the same brightness when viewed from Earth. Suggest how this is possible.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "idea that star A is closer (to Earth than star C); allow RA",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-8-a-i-MP1",
@@ -918,7 +1143,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "idea that star A is closer (to Earth than star C); allow RA",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(a)(ii)",
@@ -927,7 +1161,7 @@
      "problem_md": "Using information from the table, explain which star is in the supernova stage of its evolution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "star D;\n(because) it (is the only star that) has a mass dependent on 1st mark\n(much) larger than the mass of the Sun; being awarded\n(because) it has a much lower value of absolute dependent on 1st mark\nmagnitude; being awarded\nallow lowest value of\nabsolute magnitude\n2 marks max. if answer\nsuggests that\ncolour/temperature is\nrelevant",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-8-a-ii-MP1",
@@ -960,7 +1194,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "star D;\n(because) it (is the only star that) has a mass dependent on 1st mark\n(much) larger than the mass of the Sun; being awarded\n(because) it has a much lower value of absolute dependent on 1st mark\nmagnitude; being awarded\nallow lowest value of\nabsolute magnitude\n2 marks max. if answer\nsuggests that\ncolour/temperature is\nrelevant",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(b)",
@@ -969,7 +1212,7 @@
      "problem_md": "Explain how a main sequence star evolves into a supernova.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any three from:\nMP1. (hydrogen) fusion stops (in core); allow runs out of\nhydrogen\nMP2. core collapses; allow core contracts\nMP3. (which) restarts fusion (in core); allow idea that fusion of\nheavier elements starts\nMP4. star becomes red supergiant; allow super red giant\nMP5. fusion of heavier elements stops (in core);\nMP6. star explodes (as supernova); allow planetary nebula\nformed",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-8-b-MP1",
@@ -988,7 +1231,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "any three from:\nMP1. (hydrogen) fusion stops (in core); allow runs out of\nhydrogen\nMP2. core collapses; allow core contracts\nMP3. (which) restarts fusion (in core); allow idea that fusion of\nheavier elements starts\nMP4. star becomes red supergiant; allow super red giant\nMP5. fusion of heavier elements stops (in core);\nMP6. star explodes (as supernova); allow planetary nebula\nformed",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(c)(i)",
@@ -997,7 +1249,7 @@
      "problem_md": "Light emitted from a supernova at a wavelength of 7.774 × 10⁻⁷ m was detected at Earth with a wavelength of 7.780 × 10⁻⁷ m. Calculate the speed at which the galaxy containing this supernova was moving away from the Earth. [speed of light = 3.0 × 10⁸ m / s] speed = m / s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "evaluation of change of wavelength;\nsubstitution into ∆λ/λ = v/c; −1 if 7.780 × 10⁻⁷ used as\nλ\nrearrangement;\nevaluation of speed;\n2.314 × 10⁵ (m/s) gets 3\nmarks only\ne.g.\n∆λ = (7.780-7.774) = 6 × 10⁻¹⁰ (m)\n6 × 10⁻¹⁰ / 7.774 × 10⁻⁷ = v / 3.0 × 10⁸\nv = 6 × 10⁻¹⁰ / 7.774 × 10⁻⁷ × 3.0 × 10⁸\n(v =) 2.315 × 10⁵ (m/s) allow 2.3 × 10⁵",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-8-c-i-MP1",
@@ -1016,7 +1268,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "evaluation of change of wavelength;\nsubstitution into ∆λ/λ = v/c; −1 if 7.780 × 10⁻⁷ used as\nλ\nrearrangement;\nevaluation of speed;\n2.314 × 10⁵ (m/s) gets 3\nmarks only\ne.g.\n∆λ = (7.780-7.774) = 6 × 10⁻¹⁰ (m)\n6 × 10⁻¹⁰ / 7.774 × 10⁻⁷ = v / 3.0 × 10⁸\nv = 6 × 10⁻¹⁰ / 7.774 × 10⁻⁷ × 3.0 × 10⁸\n(v =) 2.315 × 10⁵ (m/s) allow 2.3 × 10⁵",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(c)(ii)",
@@ -1025,7 +1286,7 @@
      "problem_md": "The astronomers investigated supernovas that showed a red-shift in the wavelengths detected in different galaxies. The astronomers discovered that the red-shifted light detected from supernovas in nearby galaxies had shorter wavelengths than the red-shifted light detected from supernovas in galaxies further away. Explain how this discovery supports the Big Bang theory.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "MP1. nearby galaxies show smaller {red-shift / allow RA\nchange in wavelength};\nMP2. nearby galaxies are travelling slower than allow RA\nfurther galaxies;\nMP3. (all light red-shifted) suggests universe is allow (all) galaxies are\nexpanding; moving away from each\nother\nMP4. suggesting universe was once at a single\npoint;\nPearson Education Limited. Registered company number 872828\nwith its registered office at 80 Strand, London, WC2R 0RL, United Kingdom",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2023-06-8-c-ii-MP1",
@@ -1044,7 +1305,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "MP1. nearby galaxies show smaller {red-shift / allow RA\nchange in wavelength};\nMP2. nearby galaxies are travelling slower than allow RA\nfurther galaxies;\nMP3. (all light red-shifted) suggests universe is allow (all) galaxies are\nexpanding; moving away from each\nother\nMP4. suggesting universe was once at a single\npoint;\nPearson Education Limited. Registered company number 872828\nwith its registered office at 80 Strand, London, WC2R 0RL, United Kingdom",
+      "source_reference": "MS of record for 2023-06/2PR (sha256 a7e85ef5077be8eb… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {

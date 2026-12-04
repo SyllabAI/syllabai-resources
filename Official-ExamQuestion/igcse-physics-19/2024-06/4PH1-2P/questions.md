@@ -1,6 +1,6 @@
 # 4PH1/2P — 2024-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2024-06:4PH1/2P` · qp sha256 `e5920b0b4f8478d9…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2024-06:4PH1/2P` · qp sha256 `e5920b0b4f8478d9…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -15,7 +15,10 @@ Three regions in the HR diagram are labelled P, Q and R. The boxes show the thre
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct line; reject mark if more
 > than one line drawn
@@ -28,7 +31,10 @@ Three regions in the HR diagram are labelled P, Q and R. The boxes show the thre
 Define the term absolute magnitude.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (a measure of) brightness; allow power,
 > luminosity, intensity
@@ -56,7 +62,10 @@ A wrench is used to turn a nut. nut 28 N wrench 15 cm Diagram 1 (Source: https:/
 The force applied to the wrench is 28 N. Calculate the moment applied by the wrench on the nut. Give a suitable unit. moment = unit =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into moment = force × distance; accept dimensionally
 > correct substitution
@@ -73,7 +82,10 @@ The force applied to the wrench is 28 N. Calculate the moment applied by the wre
 State two changes that could be made to increase the size of the moment applied to the nut. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow pivot for nut
 > apply a larger force / eq;
@@ -88,7 +100,10 @@ State two changes that could be made to increase the size of the moment applied 
 The force is applied over a distance that is equal to a quarter of the circumference of a circle. The circle has a radius of 15 cm. Calculate the distance over which the force is applied. [circumference of circle = 2 ×π ×radius] distance = cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > circumference of circle calculated;
 > divided by 4 to find distance; answer evaluated as a
@@ -108,7 +123,10 @@ The force is applied over a distance that is equal to a quarter of the circumfer
 Calculate the work done by the force as the wrench is turned through a quarter of the circumference of the circle. work done = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of cm to m; allow ecf from (i)
 > seen explicitly or
@@ -141,7 +159,10 @@ A student investigates how much infrared radiation is absorbed by different surf
 The photograph shows some of the equipment available to the student. infrared heater black bottle silver bottle thermometers The student pours some water into each bottle. Describe a method the student could use to investigate how the colour of the bottle affects the amount of infrared radiation absorbed by the bottle. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any six from: allow marks from
 > suitable diagram
@@ -176,7 +197,10 @@ The student plots a graph to show how the temperature of the water in each bottl
 ![graph — official paper figure (qp.pdf p.10)](assets/asset_3_b_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reject whole response if
 > both lines show a
@@ -213,7 +237,10 @@ Which of these is the force that causes the rod and the cloth to become charged?
 - **(D)** tension
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (friction);
 > B is incorrect because gravity is not the
@@ -235,7 +262,10 @@ The polythene rod becomes negatively charged. Which of these statements explains
 - **(D)** the rod loses protons
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (the rod gains electrons);
 > B is incorrect because this would produce a
@@ -254,7 +284,10 @@ One of the readings for the polythene rod is anomalous. Circle the anomalous res
 ![table — official paper figure (qp.pdf p.12) — shared with asset_4_b_table_stem](assets/asset_4_b_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reading at −80 circled
 
@@ -265,7 +298,10 @@ One of the readings for the polythene rod is anomalous. Circle the anomalous res
 State how the student should deal with the anomalous result.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > repeat or check that test or that result / condone idea of
 > “repeat the whole
@@ -281,7 +317,10 @@ State how the student should deal with the anomalous result.
 Calculate the mean charge for the polythene rod. mean charge = nC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > mean calculated including anomaly giving
 > an answer that rounds to -67 = 1 mark max;
@@ -299,7 +338,10 @@ Calculate the mean charge for the polythene rod. mean charge = nC
 Describe how the student could use the rods to demonstrate that there are two different types of electric charge.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reject response with
 > references to
@@ -347,7 +389,10 @@ This question is about sound.
 State which wave property determines the pitch of a sound.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > frequency; ignore unit for
 > frequency
@@ -362,7 +407,10 @@ State which wave property determines the pitch of a sound.
 The bar chart shows the maximum frequency of sound heard by four animals and a human. Frequency in kHz A B C D E Explain which of the bars is most likely to show the results for a human.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C chosen; condone E chosen
 > condone ‘C and E’
@@ -380,7 +428,10 @@ The bar chart shows the maximum frequency of sound heard by four animals and a h
 Show that the time period of the sound wave is 2.0 ms.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > accept use of standard
 > form throughout
@@ -409,7 +460,10 @@ The diagram shows the screen of an oscilloscope. The timebase of the oscilloscop
 ![diagram — official paper figure (qp.pdf p.15)](assets/asset_5_c_ii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one or more complete wave(s) drawn with e.g. all half-cycles the
 > consistent period by eye; same number of
@@ -431,7 +485,10 @@ This question is about electromagnets.
 Describe the construction of a simple electromagnet that is producing a magnetic field. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all ideas may be
 > shown on diagram
@@ -462,7 +519,10 @@ Describe the construction of a simple electromagnet that is producing a magnetic
 Use the left-hand rule to determine the direction of the force acting on the proton.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of upwards/ towards top of page; may be shown on
 > diagram
@@ -477,7 +537,10 @@ Explain how the force on the proton changes as the proton moves through the magn
 ![diagram — official paper figure (qp.pdf p.18) — shared with asset_6_b_diagram_stem](assets/asset_6_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from:
 > force (always) at right angles (to velocity); may be shown on the
@@ -494,7 +557,10 @@ Explain how the force on the proton changes as the proton moves through the magn
 Suggest why the velocity of the proton changes.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (velocity changes because) the direction changes; ignore idea of speed
 > or magnitude of
@@ -515,7 +581,10 @@ A hydroelectric power (HEP) station generates electricity from renewable energy 
 State what is meant by the term renewable energy resource.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that source will not run out / can be ignore ‘recycled’ or ‘re-
 > replaced; used’
@@ -531,7 +600,10 @@ The diagram shows the design of a HEP station. upper lake tunnel transformer pyl
 ![diagram — official paper figure (qp.pdf p.20)](assets/asset_7_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: condone ‘turns into’,
 > ‘becomes’ etc for
@@ -564,7 +636,10 @@ The diagram shows the design of a HEP station. upper lake tunnel transformer pyl
 Give one advantage of generating electricity using the HEP station rather than the wind farm.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: ignore cost factors
 > ignore visual pollution
@@ -582,7 +657,10 @@ Give one advantage of generating electricity using the HEP station rather than t
 Give one disadvantage of generating electricity using the HEP station rather than the wind farm.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: ignore cost factors
 > ● large area of land needs to be flooded; ignore visual pollution
@@ -596,7 +674,10 @@ Give one disadvantage of generating electricity using the HEP station rather tha
 The HEP station has an electric pump that can pump water from the lower lake back to the upper lake. The pump can be powered using electricity generated by the wind farm. Explain how the HEP station and wind farm can be used together to maximise the effectiveness of generating electricity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from:
 > MP1 idea that wind farm cannot store energy;
@@ -632,7 +713,10 @@ The photograph shows a water bath that a technician uses to heat some water.
 The water bath is filled with water at an initial temperature of 15 °C. Calculate the initial temperature of the water in kelvin. initial temperature = K
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 288 (K); allow 288.15 (K)
 > allow 288.16 (K)
@@ -644,7 +728,10 @@ The water bath is filled with water at an initial temperature of 15 °C. Calcula
 Describe how the energy of the water molecules changes as the temperature of the water increases.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (energy of molecules) increases;
 > kinetic energy increases; scores both marks
@@ -660,7 +747,10 @@ The table shows some information about the heating element in the water bath and
 ![table — official paper figure (qp.pdf p.23)](assets/asset_8_b_ii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into E = V × I × t; independent mark i.e.
 > allow ×60 seen
@@ -684,7 +774,10 @@ The table shows some information about the heating element in the water bath and
 Calculate the mass of water being heated. Assume that all the energy is transferred to the thermal store of the water. [for water, specific heat capacity = 4200 J / kg °C] mass of water = kg
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into Q = m × c × ∆T; allow ecf from (ii)
 > rearrangement; allow in either order
@@ -709,7 +802,10 @@ Calculate the mass of water being heated. Assume that all the energy is transfer
 Describe the arrangement of particles in a gas.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > particles are arranged randomly; condone moving
 > randomly
@@ -725,7 +821,10 @@ Describe the arrangement of particles in a gas.
 Describe two differences between evaporation and boiling.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > boiling happens at a specific or fixed temperature needs comparison
 > or 100 oC but evaporation happens at any condone idea of a lower

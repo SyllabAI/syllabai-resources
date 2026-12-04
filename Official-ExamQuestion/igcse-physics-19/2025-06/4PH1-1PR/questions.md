@@ -1,6 +1,6 @@
 # 4PH1/1PR — 2025-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2025-06:4PH1/1PR` · qp sha256 `2709198bccff3906…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2025-06:4PH1/1PR` · qp sha256 `2709198bccff3906…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -15,7 +15,10 @@ The diagram shows the horizontal forces acting on the truck. Give the resultant 
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0 (kN);
 
@@ -26,7 +29,10 @@ The diagram shows the horizontal forces acting on the truck. Give the resultant 
 The thinking distance of the driver is 7 m. The braking distance of the truck is 20 m. Calculate the stopping distance of the truck. stopping distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (stopping distance = 7 + 20 =) 27 (m);
 
@@ -37,7 +43,10 @@ The thinking distance of the driver is 7 m. The braking distance of the truck is
 Give two factors that would affect the braking distance of the truck. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. speed of truck;
@@ -66,7 +75,10 @@ Which of these factors would decrease the driver’s thinking distance?
 - **(D)** the truck is travelling at a lower speed  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (the truck is travelling at a lower
 > speed);
@@ -94,7 +106,10 @@ Diagram 1 shows the poles of two strong bar magnets being held close together. D
 ![diagram — official paper figure (qp.pdf p.6)](assets/asset_2_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > opposite poles labels; ignore orientation
 > horizontal straight lines drawn joining ignore lines drawn outside
@@ -114,7 +129,10 @@ The iron block becomes magnetised when it is in the magnetic field of the strong
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_2_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > north (pole)/N drawn at the top and condone away from top
 > south (pole)/S drawn at the bottom; and bottom provided 'N' is
@@ -128,7 +146,10 @@ The iron block becomes magnetised when it is in the magnetic field of the strong
 A student takes the strong magnet away from the iron block. The student suggests they can permanently use the iron block to attract small pieces of iron. Explain whether the student’s suggestion is correct.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (will not work because) iron will lose its allow iron cannot be
 > magnetism; permanently magnetised
@@ -152,7 +173,10 @@ The table shows the circuit symbols for some electrical components. Complete the
 ![table — official paper figure (qp.pdf p.9)](assets/asset_3_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct tick;;; ignore names of
 > components
@@ -167,7 +191,10 @@ The table shows the circuit symbols for some electrical components. Complete the
 Give the name of component X.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (NTC) thermistor;
 
@@ -180,7 +207,10 @@ Using the graph, determine the resistance of component X when its temperature is
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_3_b_graph_stem](assets/asset_3_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 80 (Ω); allow 75-85 (Ω)
 
@@ -193,7 +223,10 @@ The cell in diagram 1 has a voltage of 9.0 V. Calculate the current in component
 ![diagram — official paper figure (qp.pdf p.10) — shared with asset_3_b_diagram_stem](assets/asset_3_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ecf from (ii)
 > rearrangement; allow in either order
@@ -214,7 +247,10 @@ The circuit in diagram 1 is modified by adding a second identical component X in
 ![diagram — official paper figure (qp.pdf p.10) — shared with asset_3_b_diagram_stem](assets/asset_3_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. resistance of component X is 160 (Ω); allow resistance
@@ -256,7 +292,10 @@ A student does an experiment to investigate energy transfer by conduction.
 Give three control variables in the student’s investigation. 1 2 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. (all bars same) length; condone 'size' for
@@ -276,7 +315,10 @@ Give three control variables in the student’s investigation. 1 2 3
 The student has this equipment. • beaker • hot water • stopclock • clamp and clamp stand Design a method the student could use to compare the effectiveness of the metals at transferring energy by conduction. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. support apparatus in (clamp)stand; may be shown in
@@ -302,7 +344,10 @@ The student has this equipment. • beaker • hot water • stopclock • clamp
 Plot a bar chart of the student’s results.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > linear scale that takes up ≥ 50% of the grid ignore orientation of
 > for time axis; axes
@@ -322,7 +367,10 @@ Plot a bar chart of the student’s results.
 Deduce which metal is the most effective at transferring energy by conduction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > copper (is most effective at transferring
 > energy by conduction);
@@ -342,7 +390,10 @@ The photograph shows a cloud chamber, used to observe alpha radiation produced b
 Describe the structure of an alpha particle.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (particle made from) contains protons
 > and neutrons;
@@ -360,7 +411,10 @@ The source used in the cloud chamber contains the isotope radium-226. The incomp
 ![boxes — official paper figure (qp.pdf p.16)](assets/asset_5_b_boxes.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 for proton number of alpha;
 > 4 for nucleon number of alpha;
@@ -375,7 +429,10 @@ The source used in the cloud chamber contains the isotope radium-226. The incomp
 The tracks in the cloud chamber can be seen through the glass viewing window. Explain why the radioactive source is not a hazard to the person viewing the cloud chamber.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. alpha source is outside body /
@@ -394,7 +451,10 @@ When radiation is emitted from the source a white line is produced in the cloud 
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_5_d_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any three from:
 > MP1. idea that all tracks are
@@ -423,7 +483,10 @@ The photograph shows a rocket being launched at Cape Canaveral in the United Sta
 Calculate the final velocity of the rocket after 5.0 seconds. Assume that the acceleration remains constant during this time. final velocity = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into a = v–u/t;
 > rearrangement; allow in either order
@@ -443,7 +506,10 @@ Calculate the final velocity of the rocket after 5.0 seconds. Assume that the ac
 Calculate the distance the rocket travels during the 5.0 seconds. Assume that the acceleration remains constant during this time. distance travelled = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into v² = u² + 2as; allow ecf from (a)
 > allow use of ‘s = ½ v t’
@@ -466,7 +532,10 @@ Sketch a velocity-time graph and a distance-time graph showing how the motion of
 ![graph — official paper figure (qp.pdf p.21)](assets/asset_6_c_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > for velocity-time graph
 > straight line drawn;
@@ -492,7 +561,10 @@ This question is about light.
 Light is an example of a transverse wave. Describe a transverse wave. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > mention of vibrations / oscillations; accept either noun or verb
 > (vibrations are) at right angles to allow wave travel or wave
@@ -513,7 +585,10 @@ The ray of light is incident at the boundary between the optical fibre and air. 
 ![diagram — official paper figure (qp.pdf p.22) — shared with asset_7_b_diagram_stem](assets/asset_7_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any reflecting ray drawn; condone lack of arrowhead
 > reject arrowhead in wrong
@@ -528,7 +603,10 @@ The ray of light is incident at the boundary between the optical fibre and air. 
 Explain why no light leaves the optical fibre when the light reflects at the boundary between the optical fibre and air.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that refractive index of air is less allow (optical) density for
 > than refractive index of optical fibre; refractive index
@@ -550,7 +628,10 @@ Diagram 2 shows a different ray of light, incident on the boundary between water
 ![diagram — official paper figure (qp.pdf p.23)](assets/asset_7_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > angle of incidence measured correctly; allow 48-52 seen anywhere
 > in working
@@ -595,7 +676,10 @@ This is a question about the Solar System.
 Give the name of the galaxy the Solar System is in.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Milky Way;
 
@@ -606,7 +690,10 @@ Give the name of the galaxy the Solar System is in.
 Triton is a moon that orbits the planet, Neptune. Draw a diagram to show the orbit of Neptune and the orbit of Triton in the Solar System.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Neptune orbits the Sun;
 > Triton orbits Neptune;
@@ -618,7 +705,10 @@ Triton is a moon that orbits the planet, Neptune. Draw a diagram to show the orb
 Neptune orbits in the Solar System at an orbital speed of 5.4 × 10³ m / s with an orbital radius of 4.5 × 10¹² m. Pluto is another object in the Solar System. Pluto orbits with a time period of 7.8 × 10⁹ s. Show that the ratio of the orbital time period of Neptune to the orbital time period of Pluto is 2 : 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into v = 2πr/T; data for Neptune seen
 > rearrangement; allow substitution and
@@ -661,7 +751,10 @@ Which energy store has increased for the spring in diagram 2 compared to the spr
 ![diagram — official paper figure (qp.pdf p.26)](assets/asset_9_a_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (elastic);
 > A is incorrect because there is no transfer from a
@@ -680,7 +773,10 @@ The spring is released from the position shown in diagram 3. Describe the energy
 ![diagram — official paper figure (qp.pdf p.26) — shared with 9(a)(i)](assets/asset_9_a_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any six from:
 > MP1. elastic energy (store) decreases (on way up);
@@ -722,7 +818,10 @@ Which of these statements best describes the advantage of this new type of shock
 - **(D)** it decreases the braking power of the motorcycle
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (it increases the efficiency of the motorcycle);
 > A is incorrect because it decreases the energy
@@ -738,7 +837,10 @@ Which of these statements best describes the advantage of this new type of shock
 Explain how this new type of shock absorber can generate electricity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > magnet(s) move through coil; allow RA
 > condone ‘magnet
@@ -763,7 +865,10 @@ Explain how this new type of shock absorber can generate electricity.
 Road X has a rough surface. Road Y has a smooth surface. (Source: © MikhailSh / Shutterstock) (Source: © BearFotos / Shutterstock) Road X Road Y A motorcycle travels at the same speed along road X and road Y. Explain why the new type of shock absorber will generate more electricity for this motorcycle on road X than on road Y.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > bigger or more (frequent) bumps; allow RA
 > allow idea of shorter
@@ -793,7 +898,10 @@ The photograph shows a ring made of gold. (Source: ©Michael Burrell / Alamy Sto
 Describe how the student should use laboratory equipment to accurately measure the mass of the ring.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of a balance; ignore scale
 > allow weighing scale
@@ -814,7 +922,10 @@ The table shows the student’s measurements of the mass of the ring. Mass in g 
 ![table — official paper figure (qp.pdf p.31)](assets/asset_10_a_ii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6.426 circled;
 
@@ -825,7 +936,10 @@ The table shows the student’s measurements of the mass of the ring. Mass in g 
 Calculate the mean mass of the gold ring. mean mass = g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of correct method of e.g. adding all five values
 > calculating mean; together and dividing by
@@ -851,7 +965,10 @@ The student is given a value for the density of gold. Which of these formulae sh
 - **(D)** volume = mass ÷ density³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (volume = mass ÷ density);
 > A is incorrect because this is the
@@ -868,7 +985,10 @@ The student is given a value for the density of gold. Which of these formulae sh
 The student does not know if the ring is made of pure gold. The student suggests that they could also measure the volume of the ring using a displacement method. Discuss which method (calculation method or displacement method) will give the most accurate volume measurement.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. idea that density will depend on
@@ -907,7 +1027,10 @@ A ball is moving through the air with a speed of 54.8 m / s. The ball has a mass
 Calculate the energy in the kinetic store of the ball. Give your answer to 3 significant figures. energy in kinetic store = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of units from g to kg; allow 0.159 seen anywhere in
 > working
@@ -928,7 +1051,10 @@ Calculate the energy in the kinetic store of the ball. Give your answer to 3 sig
 The change in frequency can be calculated using this formula. change of frequency speed of radio waves speed of ball = × source frequency 2 Show that the change in frequency of the radio waves is approximately 1.1 × 10⁴ Hz. [speed of radio waves = 3.00 × 10⁸ m / s]
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement; allow in either order
@@ -956,7 +1082,10 @@ The change in frequency can be calculated using this formula. change of frequenc
 The change in frequency of the radio waves happens because the ball acts as a new source of radio waves. The ball is moving away from the original source of radio waves. Explain the change in frequency of the radio waves when the radio waves reflect off the ball.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > frequency (of radio waves) decreases;
 > wavelength increases; condone 'waves stretch'

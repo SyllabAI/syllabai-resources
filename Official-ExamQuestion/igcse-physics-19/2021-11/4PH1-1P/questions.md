@@ -1,6 +1,6 @@
 # 4PH1/1P — 2021-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-11:4PH1/1P` · qp sha256 `c175625fc8031c4d…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-11:4PH1/1P` · qp sha256 `c175625fc8031c4d…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -15,7 +15,10 @@ The graphs, P, Q, R and S, show different types of motion. distance distance P Q
 ![table — official paper figure (qp.pdf p.4)](assets/asset_1_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct row;;;;
 > ✓
@@ -33,7 +36,10 @@ State the feature of a velocity‑time graph that can be used to determine the d
 ![graph — official paper figure (qp.pdf p.4) — shared with 1(a)](assets/asset_1_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > area (under the line) / eq;
 > Answer Notes Marks
@@ -52,7 +58,10 @@ This question is about electric current.
 State what is meant by the term electric current.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > the rate of flow of charge/electrons; allow amount of charge per
 > second, amount of charge per
@@ -65,7 +74,10 @@ State what is meant by the term electric current.
 Give the name of the particles that flow if there is an electric current in a wire.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > electron(s); ignore words written in
 > addition to electron(s)
@@ -77,7 +89,10 @@ Give the name of the particles that flow if there is an electric current in a wi
 State the formula linking power, current and voltage.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > power = current × voltage; allow standard symbols and
 > rearrangements
@@ -90,7 +105,10 @@ State the formula linking power, current and voltage.
 Calculate the current in the wires. current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -107,7 +125,10 @@ Calculate the current in the wires. current = A
 Explain why the current in the wires causes the temperature of the wires to increase.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea that wire has resistance; ignore friction
@@ -133,7 +154,10 @@ The diagram shows a torch that uses a rechargeable battery. The battery is recha
 Shaking the torch causes the magnet to move up and down inside the coil of wire. Explain why the movement of the magnet causes a current in the coil.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > magnet moves through / near coil of wire; allow idea that magnet
 > enters / leaves coil
@@ -148,7 +172,10 @@ Shaking the torch causes the magnet to move up and down inside the coil of wire.
 Using a stronger magnet could increase the current in the coil of wire. State two other factors that could increase the current in the coil. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. shaking torch harder / faster; allow moving coil/magnet
@@ -172,7 +199,10 @@ Cobalt‑60 is a radioactive isotope of cobalt. The table gives the activity of 
 Give a suitable unit for activity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > becquerel(s) / Bq; allow recognisable spellings
 > allow if written in table
@@ -184,7 +214,10 @@ Give a suitable unit for activity.
 Label both axes.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > vertical axis labelled “activity” AND horizontal ignore unit on vertical axis
 > axis labelled “time in years”;
@@ -196,7 +229,10 @@ Label both axes.
 Draw the curve of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > smooth curve of best fit drawn; curve should pass within 1
 > small square of each data point
@@ -212,7 +248,10 @@ Use the graph to determine the half‑life of cobalt‑60. half‑life = years
 ![graph — official paper figure (qp.pdf p.8) — shared with asset_4_b_graph_stem](assets/asset_4_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of working on graph or in working space; e.g. lines shown on graph or
 > evidence of halving 8000 etc.
@@ -225,7 +264,10 @@ Use the graph to determine the half‑life of cobalt‑60. half‑life = years
 Estimate the time taken for the activity to decrease to of its initial value. 8 time = years
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 half-lives;
 > (3 × 5.6 =) 16.8 (years); allow 16.2-17.4 (years)
@@ -238,7 +280,10 @@ Estimate the time taken for the activity to decrease to of its initial value. 8 
 Cobalt‑60 is produced when a neutron is absorbed by the nucleus of a stable atom of cobalt‑59. The nuclei of these two isotopes can be represented as 60 59 27 Co 27Co Describe a similarity and a difference for the nuclei of these two isotopes of cobalt.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > both have same number of protons;
 > cobalt-60 has one more neutron; allow RA
@@ -252,7 +297,10 @@ Cobalt‑60 is produced when a neutron is absorbed by the nucleus of a stable at
 Cobalt‑60 decays by beta emission. Describe what happens to the nucleus of a cobalt‑60 atom during beta decay.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > nucleus loses a neutron; “neutron becomes a proton”
 > nucleus gains a proton; scores both marks
@@ -266,7 +314,10 @@ Cobalt‑60 decays by beta emission. Describe what happens to the nucleus of a c
 Cobalt‑60 also emits gamma radiation. Cobalt‑60 is produced in a nuclear reactor. Discuss the hazards involved and the precautions taken when disposing of cobalt‑60.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > Hazards (max. 2 marks)
@@ -310,7 +361,10 @@ What is improved by adjusting the balance to give a reading of zero before the o
 - **(D)** validity of the measurement
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (accuracy of the measurement);
 > B is incorrect because removing a zero error does not allow the measurement to be
@@ -332,7 +386,10 @@ What is improved by repeating the measurement?
 - **(D)** validity of the measurement
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (reliability of the measurement);
 > A is incorrect because repeating a measurement does not make the measurement
@@ -351,7 +408,10 @@ Draw a circle around the anomalous reading in the table.
 ![table — official paper figure (qp.pdf p.13) — shared with asset_5_c_table_stem](assets/asset_5_c_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 19.34 reading circled;
 
@@ -362,7 +422,10 @@ Draw a circle around the anomalous reading in the table.
 Calculate the mean mass of the object. mean mass = g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > anomalous reading excluded from calculation; allow ecf from (i)
 > mean mass evaluated; allow ecf if anomalous
@@ -386,7 +449,10 @@ Calculate the mean mass of the object. mean mass = g
 State what other measurement the student would need to make to determine the density of the object.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > volume;
 > Answer Notes Marks
@@ -405,7 +471,10 @@ A student does an experiment to determine the refractive index of a glass block.
 The student places the glass block on a piece of paper and draws round the block with a pencil. Name two additional pieces of equipment the student will need for his experiment. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. ruler;
@@ -421,7 +490,10 @@ The student places the glass block on a piece of paper and draws round the block
 Draw the path of the ray of light when it leaves the glass block.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ray drawn bending in the correct direction;
 > ray drawn parallel to ray before it enters the block; judge by eye
@@ -433,7 +505,10 @@ Draw the path of the ray of light when it leaves the glass block.
 Draw the normal line at the point where the ray of light enters the glass block.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > normal drawn perpendicular to block’s surface judge by eye
 > where light ray enters; normal must be drawn in
@@ -446,7 +521,10 @@ Draw the normal line at the point where the ray of light enters the glass block.
 Determine the angle of incidence and the angle of refraction at the point where the ray of light enters the glass block. ° angle of incidence = ° angle of refraction =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > angle of incidence = 44 (degrees); allow 43-45
 > angle of refraction = 26 (degrees); allow 25-27
@@ -458,7 +536,10 @@ Determine the angle of incidence and the angle of refraction at the point where 
 State the formula linking refractive index, angle of incidence and angle of refraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > refractive index = sin (angle of incidence) ; allow standard symbols and
 > sin (angle of refraction) rearrangements
@@ -471,7 +552,10 @@ State the formula linking refractive index, angle of incidence and angle of refr
 Calculate the refractive index of the glass block. refractive index =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ecf from (iii)
 > evaluation;
@@ -488,7 +572,10 @@ A teacher suggests that a more accurate value for the refractive index can be fo
 > 🖼 crop required: graph (qp.pdf p.17)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that multiple angles (of incidence) measured;
 > graph of sin(i) against sin(r) plotted; can be gained from diagram
@@ -514,7 +601,10 @@ The diagram shows the construction of a simple loudspeaker. paper tube N magnet 
 ![diagram — official paper figure (qp.pdf p.17)](assets/asset_7_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from:
 > MP1. current in coil produces magnetic field; allow coil is magnetised /
@@ -544,7 +634,10 @@ The photograph shows Callisto, a moon of the planet Jupiter. (Source: © Elena11
 In the space below, draw a labelled diagram to show how Callisto orbits Jupiter.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Callisto drawn with a circular orbit around Jupiter; judge circular shape by eye
 > Jupiter positioned at the centre of the orbit;
@@ -556,7 +649,10 @@ In the space below, draw a labelled diagram to show how Callisto orbits Jupiter.
 Callisto orbits Jupiter at an orbital radius of 1 880 000 km and with an orbital period of 400 hours. Calculate the orbital speed of Callisto in km/s. Give your answer to 3 significant figures. orbital speed = km/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of time from hours to seconds; allow use of 1 440 000 seen
 > anywhere
@@ -577,7 +673,10 @@ Callisto orbits Jupiter at an orbital radius of 1 880 000 km and with an orbital
 Callisto has a larger mass than the Earth’s moon. Suggest why Callisto has a lower gravitational field strength than the Earth’s moon.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: allow RA
 > MP1. Callisto has a larger radius; allow Callisto is larger
@@ -593,7 +692,10 @@ Callisto has a larger mass than the Earth’s moon. Suggest why Callisto has a l
 An object has a weight of 59 N on the surface of the Earth’s moon. Calculate the weight of the same object if it were on the surface of Callisto. weight = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of weight = mass × g; seen anywhere in working
 > setting up ratio OR evaluation of mass of object;
@@ -620,7 +722,10 @@ This question is about gas pressure.
 State the formula linking pressure, force and area.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure = force / area; allow standard symbols and
 > rearrangements e.g. p = F / A
@@ -632,7 +737,10 @@ State the formula linking pressure, force and area.
 The cylinder has an internal surface area of 1.13 m². Calculate the force exerted on the walls of the cylinder by the propane gas. force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -649,7 +757,10 @@ The cylinder has an internal surface area of 1.13 m². Calculate the force exert
 Explain why the pressure exerted by the propane gas acts equally in all directions.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea that gas particles move randomly; allow move in all directions
@@ -667,7 +778,10 @@ Describe how the graph can be used to show that there is a minimum value of temp
 ![graph — official paper figure (qp.pdf p.21) — shared with asset_9_b_graph_stem](assets/asset_9_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of extrapolating line backwards; allow if seen on graph
 > absolute zero is the temperature when the pressure allow temperature when line
@@ -681,7 +795,10 @@ Describe how the graph can be used to show that there is a minimum value of temp
 Give the value of absolute zero in °C. absolute zero = °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −273 (°C); allow −273.15
 
@@ -694,7 +811,10 @@ Temperature can also be measured in kelvin. On the axes below, sketch a graph to
 ![graph — official paper figure (qp.pdf p.21) — shared with asset_9_b_graph_stem](assets/asset_9_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight line with positive gradient drawn; judge by eye
 > line passes through the origin;
@@ -714,7 +834,10 @@ A student uses this apparatus to investigate the stretching of a rubber band. cl
 Describe how the student could determine the extension of the rubber band.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > determine stretched/original length; set unstretched length to
 > zero (on) ruler
@@ -731,7 +854,10 @@ Explain how the graph shows that the rubber band does not obey Hooke’s Law.
 ![graph — official paper figure (qp.pdf p.24) — shared with asset_10_b_graph_stem](assets/asset_10_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line is not straight / line is curved; allow gradient is not constant
 > (therefore) weight/force and extension are not
@@ -746,7 +872,10 @@ The area under the curve on the graph is equal to the increase in the rubber ban
 ![graph — official paper figure (qp.pdf p.24) — shared with asset_10_b_graph_stem](assets/asset_10_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of using a reasonable method of e.g. counting squares,
 > estimating an area; splitting into rectangles,
@@ -776,7 +905,10 @@ The diagram shows a circuit that includes a battery, an ammeter, a voltmeter and
 Give the voltmeter reading. voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12 (V);
 
@@ -787,7 +919,10 @@ Give the voltmeter reading. voltage = V
 State the formula linking voltage, current and resistance.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltage = current × resistance; allow standard symbols and
 > rearrangements e.g. R = V / I
@@ -799,7 +934,10 @@ State the formula linking voltage, current and resistance.
 Calculate the resistance of resistor X. resistance = Ω
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ecf from (i)
 > rearrangement;
@@ -820,7 +958,10 @@ Calculate the resistance of resistor X. resistance = Ω
 Give the reason why the reading on the ammeter would be 16 mA.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that current is conserved at a junction in a e.g. current before and after
 > circuit; junction must be the same,
@@ -834,7 +975,10 @@ Give the reason why the reading on the ammeter would be 16 mA.
 Calculate the resistance of resistor Y. resistance = Ω
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of voltage = current × resistance; must be more than just
 > quoting the formula for the
@@ -861,7 +1005,10 @@ Calculate the resistance of resistor Y. resistance = Ω
 Resistor X and the voltmeter are removed from the circuit, leaving a break in this part of the circuit. Explain how the current in the battery changes when these components are removed.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > current decreases;
 > with any one from: DOP
@@ -887,7 +1034,10 @@ How is energy transferred to the external pipe from the Sun?
 - **(D)** radiation  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (by radiation);
 > A is incorrect because conduction cannot take
@@ -904,7 +1054,10 @@ How is energy transferred to the external pipe from the Sun?
 Explain why air moves upwards through the external pipe.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > air (inside external pipe) is heated;
 > air expands; allow particles move further
@@ -919,7 +1072,10 @@ Explain why air moves upwards through the external pipe.
 Warm air enters the tube at point X. Cool air leaves the tube at point Y. Explain how the air is cooled as it travels through the tube.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that air entering tube is hotter than the allow RA e.g. ground is
 > ground; cooler than air
@@ -934,7 +1090,10 @@ Warm air enters the tube at point X. Cool air leaves the tube at point Y. Explai
 The external pipe is painted to increase the air flow through the building. Explain what colour of paint would give the greatest increase in air flow.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > black / other dark colour;
 > (because) dark colours are better/good absorbers allow infrared / IR for

@@ -34,6 +34,7 @@ jobs:
             graph
             Official-ExamQuestion/*.json
             Official-ExamQuestion/benchmark
+            Official-ExamQuestion/census
             Official-ExamQuestion/igcse-chemistry-19
             Official-ExamQuestion/igcse-maths-b-16
             Official-ExamQuestion/igcse-physics-19
@@ -71,6 +72,8 @@ jobs:
         run: python3 scripts/official_examq_phys_backsync_tests.py
       - name: 4PH1 physics group-stem serving battery (F128/run-007 — the 421 served group-intro pins + the G-E7 physics accounting + grammar + char laws + negative control; zero network)
         run: python3 scripts/official_examq_phys_groupstem_tests.py
+      - name: solution-contract battery (T-OEQ-SOLUTION-CONTRACT-1 — S-L1..S-L6 module laws + corpus 0.3 shape + corpus-wide masquerade scan + mark_points sum law + coverage anchors + migration receipts + exporter masquerade mirror; zero network)
+        run: python3 scripts/official_examq_solution_contract_tests.py
 
   official-export-gates:
     runs-on: ubuntu-latest

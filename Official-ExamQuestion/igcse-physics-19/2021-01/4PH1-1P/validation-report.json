@@ -130,5 +130,29 @@
   "parts": 50,
   "pending_llm": 0,
   "no_spec_point": 0
+ },
+ "solution_contract_receipt": {
+  "schema": "syllabai.official-solution-contract-receipt/0.1",
+  "tool": "official_examq_solution_migrate.py",
+  "migrated_utc": "2026-11-13T17:14:34Z",
+  "file": "/home/z/my-project/work/syllabai-resources/Official-ExamQuestion/igcse-physics-19/2021-01/4PH1-1P/topic.json",
+  "schema_from": "syllabai.official-paper-questions/0.2",
+  "schema_to": "syllabai.official-paper-questions/0.3",
+  "before_sha256": "fbf2062e1f00a64c194f02d34587e0edac5cc2e748e7994a71203136fceface9",
+  "counts": {
+   "relocated": 49,
+   "authored": 0,
+   "preserved_pending": 1,
+   "missing": 0,
+   "already_absent": 0
+  },
+  "anomalies": [
+   {
+    "part": "5(d)(ii)",
+    "disposition": "preserved_pending_review",
+    "ms_overlap": 0.0
+   }
+  ],
+  "after_sha256": "7c57e5c9b0de362cb2611378a5e09babe569d7f3edbdfc103d770434bb2818ce"
  }
 }

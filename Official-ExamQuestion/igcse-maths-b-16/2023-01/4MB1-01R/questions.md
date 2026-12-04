@@ -1,6 +1,6 @@
 # 4MB1/01R — 2023-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-01:4MB1/01R` · qp sha256 `17b34550cf53432d…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-01:4MB1/01R` · qp sha256 `17b34550cf53432d…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Write 48 seconds as a fraction of 1 day. Give your answer in its simplest form.
 Write 48 seconds as a fraction of 1 day. Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [1 × ] 24 × 60 × 60 (=86400) 2
 > M1 or a ‘correct’ but unsimplified fraction eg or this could
@@ -38,7 +41,10 @@ Here are the numbers of items that the last 9 people who visited a shop bought. 
 Here are the numbers of items that the last 9 people who visited a shop bought. 6 1 13 20 2 4 14 11 20 Find the median of these numbers of items.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1, 2, 4, 6, 11, 13, 14, 20, 20 2 M1 for ordered list. Allow the first 5 terms or last 5 terms correct or
 > a list with only one error (either one value omitted, one value added
@@ -60,7 +66,10 @@ Write down a formula for the nth term of the sequence. 7 11 15 19 23
 Write down a formula for the nth term of the sequence. 7 11 15 19 23
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4n + 3 2 B2 for 4n + 3 oe eg 7+ 4(n – 1)
 > (B1 for 4n + c where c ≠ 3 or xn + 3 where x ≠ 4)
@@ -80,7 +89,10 @@ Simplify fully (125a ) 9 3
 Simplify fully (125a ) 9 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 25a 6 2 B2
 > (B1 for a product with 1 part correct and 2 parts in total)
@@ -102,7 +114,10 @@ Given that y = 21x 2 – x dy find dx dy = ……………dx
 Given that y = 21x 2 – x dy find dx dy = dx
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 2 B2 oe eg 42 x + 8 x −2
 > 42x +
@@ -123,7 +138,10 @@ A = 23 × 34 × 53 × 11 B = 22 × 33 × 54 Find the lowest common multiple (LCM
 A = 23 × 34 × 53 × 11 B = 22 × 33 × 54 Find the lowest common multiple (LCM) of 2A and 7B Give your answer as a product of prime factors.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 24 × 34 × 54 × 7 ×11 2 B2 oe (allow 62 370 000) isw if correct prime factors given
 > (B1 for 4 455 000 or 23 × 34 × 54 ×11 or
@@ -144,7 +162,10 @@ Without using a calculator, and showing all your working, evaluate 2 4 3 +2 3 5 
 Without using a calculator, and showing all your working, evaluate 2 4 3 +2 3 5 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 11 14 ⎡ 2 4 ⎤ 10 12 3 M1 for writing the fractions as improper fractions or for writing the
 > + or ⎢ + = ⎥ + fraction part of the values over a common denominator
@@ -175,7 +196,10 @@ A farmer keeps cows, pigs and sheep. The ratio of the number of cows he keeps to
 A farmer keeps cows, pigs and sheep. The ratio of the number of cows he keeps to the number of pigs he keeps is 2 : 3 The ratio of the number of pigs he keeps to the number of sheep he keeps is 7 : 11 The farmer keeps 42 cows. Work out the number of sheep the farmer keeps.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 14: 21 and 21 : 33 oe or 14 : 21 : 33 oe or 3 M1 for writing the ratios with a common figure for pigs
 > 3 or for writing a correct 3 part ratio or for finding the
@@ -202,7 +226,10 @@ Solve 3(2 – x)2 – 75 = 0 Show clear algebraic working. x = .................
 Solve 3(2 – x)² – 75 = 0 Show clear algebraic working. x = ……………Solve 3(2 – x)² – 75 = 0 Show clear algebraic working. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3x 2 − 12 x − 63 = 0 or 3 M1 For expanding and simplifying or for rearranging correctly to
 > x 2 − 4 x − 21 = 0 or get an equation in standard quadratic form or as
@@ -234,7 +261,10 @@ Simplify + − 4 x 3x 5 x Give your answer in its simplest form.
 Simplify + − 4 x 3x 5 x Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 105 + 160 − 24 ⎡ 7 8 ⎤ 53 3 M1 for method to write all fractions as equivalent fractions over
 > oe or ⎢ + ⎥ = or a correct common denominator with at least 2 correct (may be
@@ -272,7 +302,10 @@ A = y w = 21.7 to one decimal place x = 12 to the nearest whole number y = 20 to
 A = y w = 21.7 to one decimal place x = 12 to the nearest whole number y = 20 to the nearest ten Find the lower bound for the value of A Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 21.65 or 21.75 or 11.5 or 12.5 or 15 or 25 3 B1 at least for one correct bound seen
 > LBw − UBx ⎛ 21.65 − 12.5 ⎞ M1 where 21.65 ≤ LBw < 21.7, 12 < UBx ≤ 12.5, 20 < UBy ≤ 25
@@ -297,7 +330,10 @@ M varies inversely as the cube of p M = 0.8 when p = 25 Find a formula for M in 
 M varies inversely as the cube of p M = 0.8 when p = 25 Find a formula for M in terms of p
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > k 3 M1 oe eg Mp 3 = k
 > M=
@@ -327,7 +363,10 @@ Solve x + 3 2x − 1 + =5 7 4 Show clear algebraic working. x = ................
 Solve x + 3 2x − 1 + =5 7 4 Show clear algebraic working. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x+3 2x −1 3 M1 for clear intention to multiply all terms by 28 (or 7 × 4) or a
 > 28 × + 28 × = 28 × 5 or
@@ -363,7 +402,10 @@ The diagram shows a square piece of card from which two semicircles are cut out.
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_14_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 28
 > 7.5 A1oe must have gained the previous M mark.
@@ -389,7 +431,10 @@ Solve the simultaneous equations 9x + 7y = 3 5x – 4y = 6.4 Show clear algebrai
 Solve the simultaneous equations 9x + 7y = 3 5x – 4y = 6.4 Show clear algebraic working. x = y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ×15 [ = 225]
 > 205 A1 awrt 205
@@ -429,7 +474,10 @@ The diagram shows trapezium ABCD in which AB = 16 cm DC = 20 cm ∠BCD = 68° �
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_16_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AD 4 M1 correct expression containing AD, may be labelled as h or x
 > tan 68 =
@@ -455,7 +503,10 @@ The Venn diagram shows the sets D, E and F where the numbers represent numbers o
 Find n(D ∪ E)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 23 1 B1
 
@@ -466,7 +517,10 @@ Find n(D ∪ E)
 Find n(D ∩ E′)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 1 B1
 
@@ -477,7 +531,10 @@ Find n(D ∩ E′)
 Find n(F′)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 22 1 B1
 
@@ -488,7 +545,10 @@ Find n(F′)
 Find n([D ∪ F ] ∩ E′)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 19 1 B1
 > SC award B1B1B0B0 for answers of (a) 6, (b) 2, (c) 4, (d) 3
@@ -507,7 +567,10 @@ Make b the subject of a = b−d
 Make b the subject of a = b−d
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3b + 5 4 M1 for either squaring both sides to remove the square root or
 > a2 = or a b − d = 3b + 5
@@ -543,7 +606,10 @@ In the diagram, ABCD is a trapezium and EDF is an isosceles triangle with DE = D
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_19_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > DAB = 180 – 106 [=74] or 5 M1 award for angles marked on the diagram. Angle labels
 > ADC =106 or EDF = 106 or must be unambiguous (eg do not condone A = 74)
@@ -582,7 +648,10 @@ A B D C The diagram shows a quadrilateral ABCD
 Construct the locus of all points inside the quadrilateral that are 5 cm from D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct arc 1 B1 for an arc of a circle inside the trapezium that is 5 cm
 > from D Must at least reach AD and CD, condone a full
@@ -595,7 +664,10 @@ Construct the locus of all points inside the quadrilateral that are 5 cm from D
 Using ruler and compasses only and showing all your construction lines, construct the locus of all points inside the quadrilateral that are equidistant from AB and BC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 2 B2 for a correct bisector of angle ABC with all
 > bisector construction arcs shown
@@ -610,7 +682,10 @@ Using ruler and compasses only and showing all your construction lines, construc
 Construct the locus of all points inside the quadrilateral that are 3 cm from BC The region R consists of all the points inside the quadrilateral that are more than 5 cm from D, nearer to BC than to AB and more than 3 cm from BC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct line 1 B1 for a line inside the trapezium that is 3 cm from BC
 > Must at least reach AB and CD
@@ -622,7 +697,10 @@ Construct the locus of all points inside the quadrilateral that are 3 cm from BC
 Show, by shading, the region R Label the region R
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 1 B1 for correct region shown ft their diagram given
 > region At least B1 awarded for drawing a bisector in part (b)
@@ -645,7 +723,10 @@ Show, by shading, the region R Label the region R
 Use the factor theorem to show that k = 53
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 × (±2)³ + 31× (±2)² ± 2 × 53 + 30 = ... or 2 M1 substitution of x = ± 2 and k = 53 into expression
 > and attempt to evaluate or
@@ -666,7 +747,10 @@ Use the factor theorem to show that k = 53
 Factorise fully 6x 3 + 31x 2 + 53x + 30
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (6 x 2 ..............) 3 M1 for a start to find the quadratic factor
 > (allow (2x + a)(3x + b))
@@ -694,7 +778,10 @@ Factorise fully 6x 3 + 31x 2 + 53x + 30
 Find 4A – 2B Given the determinant of BC is 20
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛16 10 ⎞ 2 B2 for all correct values
 >  B1 2 × 2 matrix with at least 2 correct values
@@ -707,7 +794,10 @@ Find 4A – 2B Given the determinant of BC is 20
 find the value of x x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −14 + 6 −2 x + 12 ⎞ 4 M2 all correct in matrix BC, M1 for 2 or 3 elements
 >  oe or correct give bod for missing brackets or
@@ -737,7 +827,10 @@ find the value of x x =
 Simplify 7y 0 where y > 0 22 × 152 x × 35 x ( x − 3) × 3x + 3 × 4 x −1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7 1 B1
 
@@ -748,7 +841,10 @@ Simplify 7y 0 where y > 0 22 × 152 x × 35 x ( x − 3) × 3x + 3 × 4 x −1
 Solve 2x = 813 x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2x
 > 15 = (3 × 5) 2x 2x
@@ -791,7 +887,10 @@ The diagram shows a solid right square‑based pyramid ABCDE The volume of the p
 ![figure — official paper figure (qp.pdf p.17)](assets/asset_24_24.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 ×1000 5 M1 for a correct calculation for the height of the
 > eg h = [= 30]
@@ -826,7 +925,10 @@ B P Diagram NOT M accurately drawn 3a A a O c C The diagram shows a quadrilatera
 Find, in terms of a and c, simplifying your answer, the vector CM → CM =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > OB = c + 3a or BO = −3a − c 3 M1
 > 7 3 M1 ft their OB or BO , must be a vector in terms of a
@@ -844,7 +946,10 @@ Find, in terms of a and c, simplifying your answer, the vector CM → CM =
 Using a vector method, and showing your working clearly, find AP : PB in the form x : y where x and y are integers. Show your working clearly. AP : PB =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 21 3 ⎞ 4 M2 for 2 correct expressions for AP , BP , OP , CP or MP
 > AP = λ (2a + c) and AP = −a + c + μ " ⎜ a − c ⎟ " or
@@ -919,7 +1024,10 @@ None of the people travelled more than 60 km. Frequency density 0 10 20 30 40 50
 ![diagram — official paper figure (qp.pdf p.23) — shared with ?](assets/asset_26_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.5 ×10 + 10 × 7 + 20 × 5 + 27.5 × 6 + 35 ×12 4 M2 for correct calculation (need not be evaluated) If no
 > [ = 25 + 70 + 100 + 165 + 420 = 780] working shown then figures must be correct Give bod if
@@ -951,7 +1059,10 @@ Complete the histogram and the frequency table.
 ![diagram — official paper figure (qp.pdf p.23) — shared with ?](assets/asset_26_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > For a correct frequency density on the FD 4 M1 for use of area to work out frequency density,
 > axis – one 2cm square height = FD of 0.5 or implied by any correct aspect of the table or graph seen

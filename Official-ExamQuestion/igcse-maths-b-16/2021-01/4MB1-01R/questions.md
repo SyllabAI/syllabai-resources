@@ -1,6 +1,6 @@
 # 4MB1/01R — 2021-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-01:4MB1/01R` · qp sha256 `9a6abe74d2156361…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-01:4MB1/01R` · qp sha256 `9a6abe74d2156361…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ The nth term of a sequence is given by 9 − 4n Find the first 3 terms of this s
 The nth term of a sequence is given by 9 − 4n Find the first 3 terms of this sequence …………… , …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5, 1, -3 2 -1 for every error or omission
 > Total 2 marks
@@ -28,7 +31,10 @@ Find the highest common factor (HCF) of 60, 126 and 648 Show your working clearl
 Find the highest common factor (HCF) of 60, 126 and 648 Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 60 = 22 × 3 × 5 M1 for prime factors of two of 60, 126, 648 (or
 > 126 = 2 × 32 × 7 equivalent e.g. factor ladder/trees
@@ -52,7 +58,10 @@ Express 325 millilitres as a fraction of 3.7 litres. Give your answer in its sim
 Express 325 millilitres as a fraction of 3.7 litres. Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 325 0.325 M1 (any fraction that uses compatible units is
 > or oe
@@ -75,7 +84,10 @@ Without using a calculator and showing all your working, work out 1 2 3 ×2 4 3 
 Without using a calculator and showing all your working, work out 1 2 3 ×2 4 3 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 13 8 M1 or equivalent method for the intention of
 > 3 14 × 2 23 =
@@ -99,7 +111,10 @@ N = 254 × 583 Evaluate N, giving your answer
 to 3 significant figures …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.0129 1 B1
 
@@ -110,7 +125,10 @@ to 3 significant figures …………… , ……………
 to 6 decimal places.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.01288 1 B1 (If B0B0 then SC B1 for 0.0128852…)
 > Total 2 marks
@@ -129,7 +147,10 @@ Find the size of each interior angle of a regular 18-sided polygon.
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 180 (18 − 2 )
 > 180 − M1 (oe e.g. )
@@ -149,7 +170,10 @@ A straight line passes through the points with coordinates (12, −4) and (−2,
 A straight line passes through the points with coordinates (12, −4) and (−2, 3) Calculate the gradient of the line.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −4 − 3 M1
 > oe
@@ -175,7 +199,10 @@ The diagram shows a sector OAB of a circle centre O and radius 7 cm. Given that 
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_8_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > θ M1 correct use of formula for the area of a sector
 > × π ( 7 ) = 52 oe
@@ -192,7 +219,10 @@ The diagram shows a sector OAB of a circle centre O and radius 7 cm. Given that 
 Factorise completely 6xy − 3x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3x ( 2 y − 1) 1 B1 oe
 
@@ -203,7 +233,10 @@ Factorise completely 6xy − 3x
 Factorise completely 6ab − 2bc + 3ad − cd
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for either 2b ( 3a − c ) + d ( 3a − c ) or
 > 3a ( 2b + d ) − c ( 2b + d ) oe
@@ -222,7 +255,10 @@ Solve = 3 2 Show clear algebraic working. x = . . . . . . . . . . . . . . . . . 
 Solve = 3 2 Show clear algebraic working. x = ……………Solve = 3 2 Show clear algebraic working. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 ( 9 − 5x ) = 3 ( 5x + 1) M1 remove fractions and expand brackets
 > 5 5
@@ -247,7 +283,10 @@ A company makes two sizes of containers, small and large. Each small container i
 A company makes two sizes of containers, small and large. Each small container is similar to each large container. The volume of each small container is 225 cm³ The volume of each large container is 650 cm³ Given that the height of each large container is 18 cm, calculate the height, in cm to 3 significant figures, of each small container cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 650 1 1 225 M1 for a correct statement for ratio of lengths (may
 > eg lengths 3 (=1.424...) or 26 3 : 9 3 or 3 (= 0.702.. )
@@ -272,7 +311,10 @@ x is an integer such that 2(1 − 3x) > 25 − 2x Find the greatest possible val
 x is an integer such that 2(1 − 3x) > 25 − 2x Find the greatest possible value of x.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −6 x + 2 x > 25 − 2 or 2 − 25 > − 2 x + 6 x or 6 x − 2 x < 2 − 25 M1 for expanding and collecting like terms – could
 > be in an equation
@@ -294,7 +336,10 @@ A and B are two matrices such that the determinant of A is equal to the determin
 A and B are two matrices such that the determinant of A is equal to the determinant of B. ⎛ 3 2⎞ ⎛ 5 3⎞ Given that A = and B = 1 4 where a is a positive integer, ⎝ −1 a⎠ find the value of a. a =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > det A = 3 a + 2 M1 for correct determinant of either A or B
 > det B = 20 − 3(= 17)
@@ -314,7 +359,10 @@ The equation of the curve C is y = x3 − x2 The point A lies on C such that the
 The equation of the curve C is y = x³ − x² The point A lies on C such that the x coordinate of A is −1 Use differentiation to find the gradient of C at the point A.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dy 6 M1 for one term differentiated correctly
 > = 3x 2 + 3
@@ -343,7 +391,10 @@ The diagram shows △ABC and the straight line BMD such that M is the midpoint o
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_15_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > In AEM and CFM M2 for two correct reasons
 > AM = CM (as M is the midpoint of AC oe) (M1 for one correct reason)
@@ -370,10 +421,13 @@ A= B = 4 3 4 1 Find
 A − B 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 5 −7 ⎞ 2 B2 (-1 for eeoo)
->  0 −2 
+>  0 −2
 
 - **(2)** ⎛ 5 −7 ⎞ 2 B2 (-1 for eeoo)
 
@@ -382,10 +436,13 @@ A − B
 3A + 2B 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 5 4⎞ 2 B2 (-1 for eeoo)
->  20 9 
+>  20 9
 
 - **(2)** ⎛ 5 4⎞ 2 B2 (-1 for eeoo)
 
@@ -399,7 +456,10 @@ Show that ÷ 2 is equal to an integer. x + x − 12 3 x − 48 Show clear algebr
 Show that ÷ 2 is equal to an integer. x + x − 12 3 x − 48 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 x − 15 3 x 2 − 48 M1
 > × oe
@@ -427,16 +487,25 @@ y −2 −1 O 1 2 3 4 5 6 7 x −1 −2 −3
 
 x = 4
 
+
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
 ### 18(a)(ii) [?]
 
 2x + y = 8
+
+
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
 
 ### 18(a)(iii) [3]
 
 y = 3x − 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -448,7 +517,10 @@ On the grid, show by shading, the region R defined by the inequalities x ≤ 4 a
 ![grid — official paper figure (qp.pdf p.13)](assets/asset_18_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 correct region dep on correct lines in (a)
 > Total 4 marks
@@ -470,7 +542,10 @@ In the diagram, A, B and C are points on a circle with centre O and radius 5 cm.
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_19_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠ACB = 63 or ∠CAB = 27 B1 could be seen on diagram or implied by later
 > working
@@ -495,7 +570,10 @@ In the diagram, A, B and C are points on a circle with centre O and radius 5 cm.
 2− 2 (1 + 2 ) 20 2 can be written in the form a + b 2 where a and b are integers. Find the value of a and the value of b. Show your working clearly. a = b =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2− 2 2− 2 M1 for expanding denominator correctly (2, 3 or 4
 > = terms)
@@ -522,7 +600,10 @@ y varies inversely as the cube of x and y = 3a when x = 2a Find an expression fo
 y varies inversely as the cube of x and y = 3a when x = 2a Find an expression for y in terms of a when x = 4a2 Give your answer in its simplest form. y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > k M1
 > y=
@@ -556,7 +637,10 @@ The diagram shows a solid made by fixing a solid hemisphere of radius 4 cm on th
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_22_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Volume of cylinder π ( 4 ) h oe
 > 2 B1
@@ -582,7 +666,10 @@ a cm Diagram NOT accurately drawn R cm² h cm b cm The diagram shows a trapezium
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_23_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > bLB = 14.25, bUB = 14.75 B1 for one correct LB or UB stated
 > hLB = 3.95, hUB = 4.05
@@ -609,7 +696,10 @@ q = The vectors p and q are such that | p | = | p − 2q | Find the value of x. 
 q = The vectors p and q are such that | p | = | p − 2q | Find the value of x. Show clear algebraic working. x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡ p 2 ⎤ = 4 + ( 3 − 2x )² B1 for either correct p or p
 > ⎣ ⎦
@@ -637,7 +727,10 @@ There are 12 marbles in bag A and 15 marbles in bag B. In bag A, there are 7 yel
 ![figure — official paper figure (qp.pdf p.21)](assets/asset_25_25.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 5 ⎞ ⎛ 7 ⎞ ⎛ 10 ⎞ ⎛ 9 ⎞ M3 for three correct expressions, M2 for two correct
 >  × × × oe (red moved from A to expressions and M1 for one correct expression
@@ -688,7 +781,10 @@ h cm B C 4a cm A 2a cm D The diagram shows a cuboid ABCDEFGH in which AD = 2a cm
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_26_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B1 for stating or working out that h = AC
 > or AC = HC (may be seen in later working) [eg h = √(20a²)]
@@ -718,7 +814,10 @@ Amrit recorded the time, in minutes, that he took to complete each of his homewo
 Find the class interval that contains the median of these times.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 30 ≤ t < 40 1 B1
 
@@ -735,7 +834,10 @@ The diagram below is an incomplete histogram for the information in the table. F
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_27_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (17.5 ×12) + ( 22.5 ×10) + ( 27.5 × 8) M2 (condone one error only) if not M2 then award M1 for
 > multiplication of all midpoints by frequencies (without
@@ -760,7 +862,10 @@ Use the information in the table to complete the histogram.
 | $40 \le t < 50$ | 14 |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Remaining frequency densities are M2 for all correct bars in histogram (M1 for 3 bars correct
 > 2.0, 1.6, 2.8, 1.4 (where 2 cm = FD of 1) or stating a value on FD scale)
@@ -781,7 +886,10 @@ y Diagram NOT y = 4x + 8 accurately drawn B y = 2x2 + 3x − 2 A O x The diagram
 Find the length of AB, giving your answer in the form k 17 , where k is a rational number to be determined. Show your working clearly. ( ) The point C has coordinates (−5, 0)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A(–2, 0) or x = –2 B1 (either from quadratic or solving 4 x + 8 = 0) for x
 > coordinate of, A may be implied by further working
@@ -813,7 +921,10 @@ Calculate the size, to the nearest degree, of ∠CAB.
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ '4.5' ⎞ M1 for complete method to find required angle (oe using their
 > ⎛ '18' ⎞ −1 A and B)

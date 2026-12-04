@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:35:41Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2023-01 paper=2CR",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2023-01 paper=2CR + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2023-01:4CH1/2CR",
  "source": {
   "qp_sha256": "80c3e9bdcdb17297ae67cbd8de8e2a1e463cc6b88330e6e0e18be05f25ca6eb8",
@@ -34,7 +34,7 @@
      "problem_md": "Give the pH value of a neutral solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "7",
+     "solution_md": "**Answer: 7.** A neutral solution is neither acidic nor alkaline, and on the pH scale that point is exactly 7 — pure water is the everyday example. Values below 7 are acidic; values above 7 are alkaline.",
      "mark_points": [
       {
        "id": "2023-01-1-a-MP1",
@@ -53,6 +53,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "7",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:1-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -62,7 +84,7 @@
      "problem_md": "Give a pH value of a weakly acidic solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "any value ≥4 but <7",
+     "solution_md": "**Answer: any value in the range 4 to 7 that is below 7 — for example 5 or 6.** A weakly acidic solution contains only a small concentration of H⁺(aq) ions, because a weak acid is only partially ionised in water. Its pH value therefore sits in the upper part of the acidic half of the scale, close to the neutral point, rather than down at the strongly acidic end.",
      "mark_points": [
       {
        "id": "2023-01-1-b-MP1",
@@ -81,6 +103,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "any value ≥4 but <7",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -90,7 +134,7 @@
      "problem_md": "Give the number of the Group in the Periodic Table that contains the elements that do not readily react.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "0 ALLOW Group 8",
+     "solution_md": "**Answer: Group 0.** The elements that do not readily react are the noble gases — helium, neon, argon and the rest — placed in Group 0 of the Periodic Table (some versions of the table number this same group 8). Their outer electron shells are already complete, so they have no need to gain, lose or share electrons.",
      "mark_points": [
       {
        "id": "2023-01-1-c-MP1",
@@ -109,6 +153,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "0 ALLOW Group 8",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:1-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -118,7 +184,7 @@
      "problem_md": "Give the number of different elements present in glucose, C₆H₁₂O₆",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3",
+     "solution_md": "**Answer: 3.** Glucose, C₆H₁₂O₆, is built from three different elements: carbon, hydrogen and oxygen. The formula shows 6 carbon atoms, 12 hydrogen atoms and 6 oxygen atoms — but only three kinds of element in total.",
      "mark_points": [
       {
        "id": "2023-01-1-d-MP1",
@@ -137,6 +203,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "3",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:1-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -156,7 +244,7 @@
      "problem_md": "State one other factor that affects the solubility.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "temperature ALLOW volume/amount\nof solvent\nIGNORE concentration\nIGNORE stirring",
+     "solution_md": "**Answer: temperature.** Besides the solvent used, solubility depends on temperature: for most solid salts a warmer solvent dissolves more of the salt, so the same salt is more soluble in hot water than in cold water.",
      "mark_points": [
       {
        "id": "2023-01-2-a-MP1",
@@ -175,6 +263,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "temperature ALLOW volume/amount\nof solvent\nIGNORE concentration\nIGNORE stirring",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -184,7 +294,7 @@
      "problem_md": "The flowchart shows the correct order of some of the steps. Complete the flowchart by putting the remaining steps in the correct order. F B D E",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nM1 G in correct place\nM2 H C A in correct places",
+     "solution_md": "**Answer: F, G, B, D, H, C, A, E.** Step G goes in the correct place straight after F: add the salt to the water a little at a time, stirring until no more dissolves, so that a saturated solution exists before anything is filtered. The letters H, C and A then take the remaining places between D and E — pour the saturated solution into the evaporating basin (H), record the mass of the basin and solution (C), then gently heat to drive off all the water (A). The solution has to be weighed before it is dried, and the dry salt is what E finally weighs.",
      "mark_points": [
       {
        "id": "2023-01-2-b-i-MP1",
@@ -208,6 +318,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nM1 G in correct place\nM2 H C A in correct places",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:2-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -217,7 +349,7 @@
      "problem_md": "These are the student’s results. mass of empty evaporating basin = 60.5 g mass of evaporating basin and dry salt = 78.1 g Calculate the solubility of the salt in grams per 100 g of water. [1.00 cm³ of water has a mass of 1.00 g] solubility = grams per 100 g of water",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 mass of dry salt\n(= 78.1 − 60.5 =) 17.6 (g)\nM2 solubility = (17.6 × 2) = 35.2 (g per 100 g of ALLOW ECF from M1\nwater)\ncorrect answer with no working\nscores 2",
+     "solution_md": "**Answer: 35.2 g per 100 g of water.** *Step 1 — mass of dry salt:* mass = 78.1 − 60.5 = 17.6 g (mass of the basin and dry salt minus the mass of the empty basin). *Step 2 — mass of water used:* the saturated solution was made from 50.0 cm³ of water, and 1.00 cm³ of water has a mass of 1.00 g, so the water weighed 50.0 g. *Step 3 — scale up to 100 g of water:* 17.6 g of salt dissolved in 50.0 g of water, so doubling gives solubility = 17.6 × 2 = 35.2 g per 100 g of water.",
      "mark_points": [
       {
        "id": "2023-01-2-b-ii-MP1",
@@ -241,6 +373,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 mass of dry salt\n(= 78.1 − 60.5 =) 17.6 (g)\nM2 solubility = (17.6 × 2) = 35.2 (g per 100 g of ALLOW ECF from M1\nwater)\ncorrect answer with no working\nscores 2",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:2-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -264,7 +418,7 @@
      "problem_md": "Calculate the heat energy, in kJ/mol, produced by the fuel. You should assume that the fuel is pure carbon. Give your answer to three significant figures. [for carbon, Ar = 12] heat energy = kJ/mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 calculating heat energy in kJ/g\n= (3.28 × 10⁵ ÷ 10 000) OR 32.8\nM2 calculating heat energy in kJ/mol\n= (M1 × 12) OR 393.6\nM3 = 394 OR 3.94 × 10² kJ/mol IGNORE sign\nM3 subsumes M2\nOR\nM1 calculating amount of carbon\n= 10 000 ÷ 12 OR 833.3\nM2 calculating heat energy in kJ/mol\n= (3.28 × 10⁵ ÷ M1) OR 393.6\nM3 = 394 OR 3.94 × 10² kJ/mol IGNORE sign\nM3 subsumes M2\ncorrect answer with no working\nscores 3",
+     "solution_md": "**Answer: 394 kJ/mol (3.94 × 10² kJ/mol), to three significant figures.** *Step 1 — heat energy per gram:* the 10.0 kg of fuel is 10 000 g, so heat energy = 3.28 × 10⁵ ÷ 10 000 = 32.8 kJ/g. *Step 2 — heat energy per mole:* assuming the fuel is pure carbon, Ar = 12, so 32.8 × 12 = 393.6 kJ/mol. *Step 3 — round:* 393.6 ≈ 394 kJ/mol to 3 s.f. — the energy released per mole of carbon burned.",
      "mark_points": [
       {
        "id": "2023-01-3-a-MP1",
@@ -283,6 +437,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 calculating heat energy in kJ/g\n= (3.28 × 10⁵ ÷ 10 000) OR 32.8\nM2 calculating heat energy in kJ/mol\n= (M1 × 12) OR 393.6\nM3 = 394 OR 3.94 × 10² kJ/mol IGNORE sign\nM3 subsumes M2\nOR\nM1 calculating amount of carbon\n= 10 000 ÷ 12 OR 833.3\nM2 calculating heat energy in kJ/mol\n= (3.28 × 10⁵ ÷ M1) OR 393.6\nM3 = 394 OR 3.94 × 10² kJ/mol IGNORE sign\nM3 subsumes M2\ncorrect answer with no working\nscores 3",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:3-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -292,7 +468,7 @@
      "problem_md": "Calculate the percentage of sulfur in the fuel. percentage of sulfur = %",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 600 × 100\n20 000\nOR 0.6 × 100\nM2 = 3 (%) ALLOW ECF from incorrect\nconversion of units in M1\ncorrect answer with no working\nscores 2",
+     "solution_md": "**Answer: 3 %.** *Step 1 — masses in the same units:* the fuel mass is 20 kg, which is 20 000 g. *Step 2 — percentage by mass:* percentage of sulfur = 600 ÷ 20000 × 100 = 3, so 3 % of the fuel is sulfur (600 g of sulfur in every 20 000 g of fuel).",
      "mark_points": [
       {
        "id": "2023-01-3-b-i-MP1",
@@ -316,6 +492,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 600 × 100\n20 000\nOR 0.6 × 100\nM2 = 3 (%) ALLOW ECF from incorrect\nconversion of units in M1\ncorrect answer with no working\nscores 2",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:3-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -325,7 +523,7 @@
      "problem_md": "When the fuel burns, the 600 g of sulfur produces sulfur dioxide gas. S + O₂ → SO₂ Calculate the volume, in cm³, of sulfur dioxide gas that would be produced at room temperature and pressure (rtp) when the fuel burns. [for a gas, molar volume = 24 dm³ at rtp] volume of sulfur dioxide = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 mol of sulfur = 600 ÷ 32 OR 18.75\nM2 vol SO₂ = M1 × 24 OR 450 (dm³) ALLOW ECF from incorrect Ar in M1\nM3 = 450 000 OR 4.5 × 10⁵ (cm³) ALLOW ECF M2 (dm 3) × 1000\nM3 subsumes M2\ncorrect answer with no working\nscores 3",
+     "solution_md": "**Answer: 450 000 cm³ (4.5 × 10⁵ cm³) of sulfur dioxide.** *Step 1 — moles of sulfur:* mol of sulfur = 600 ÷ 32 = 18.75 mol. *Step 2 — moles of SO₂:* from S + O₂ → SO₂ the mole ratio is 1 : 1, so 18.75 mol of SO₂ forms. *Step 3 — volume at rtp:* volume = 18.75 × 24 = 450 dm³, and 450 × 1000 = 450 000 cm³.",
      "mark_points": [
       {
        "id": "2023-01-3-b-ii-MP1",
@@ -354,6 +552,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 mol of sulfur = 600 ÷ 32 OR 18.75\nM2 vol SO₂ = M1 × 24 OR 450 (dm³) ALLOW ECF from incorrect Ar in M1\nM3 = 450 000 OR 4.5 × 10⁵ (cm³) ALLOW ECF M2 (dm 3) × 1000\nM3 subsumes M2\ncorrect answer with no working\nscores 3",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:3-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -363,7 +583,7 @@
      "problem_md": "State the name of the environmental problem caused by sulfur dioxide in the atmosphere.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "acid rain IGNORE any effects",
+     "solution_md": "**Answer: acid rain.** Sulfur dioxide from burning the fuel dissolves in atmospheric moisture and is oxidised to acids, which fall in rain — damaging buildings and acidifying lakes and soils.",
      "mark_points": [
       {
        "id": "2023-01-3-b-iii-MP1",
@@ -382,6 +602,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "acid rain IGNORE any effects",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:3-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -426,7 +668,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "The correct answer is D a structural formula\nA is incorrect because CH₃CH₂OH is not a displayed\nformula\nB is incorrect because CH₃CH₂OH is not an\nempirical formula\nC is incorrect because CH₃CH₂OH is not a molecular\nformula",
+     "solution_md": "**Answer: D — a structural formula.** P is written as CH₃CH₂OH: all the atoms are shown in their bonded order, which is exactly what a structural formula gives. A is not right because a displayed formula would show every individual bond as a line (every C–H, C–C, C–O and O–H bond drawn out), and P does not do that. B is not right because an empirical formula gives only the simplest whole-number ratio of the atoms, not the bonded arrangement. C is not right because a molecular formula (C₂H₆O for this alcohol) simply counts the atoms without showing how they are joined.",
      "mark_points": [
       {
        "id": "2023-01-4-a-i-MP1",
@@ -445,6 +687,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The correct answer is D a structural formula\nA is incorrect because CH₃CH₂OH is not a displayed\nformula\nB is incorrect because CH₃CH₂OH is not an\nempirical formula\nC is incorrect because CH₃CH₂OH is not a molecular\nformula",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:4-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -454,7 +718,7 @@
      "problem_md": "Compounds P, Q and R are members of the same homologous series. Give two properties of a homologous series. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two from the following:\nM1 same general formula\nM2 each member differs from the next by CH₂\nM3 same functional group\nM4 similar chemical properties/reactions\nM5 trend/gradation in physical properties OWTTE ACCEPT named physical\nproperty eg boiling point",
+     "solution_md": "**Answer: same general formula; each member differs from the next by CH₂.** Members of a homologous series share one general formula and the same functional group, so they show similar chemical properties. Neighbouring members differ by a single CH₂ unit, and this steady change produces a gradual trend (gradation) in physical properties such as boiling point.",
      "mark_points": [
       {
        "id": "2023-01-4-a-ii-MP1",
@@ -473,6 +737,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two from the following:\nM1 same general formula\nM2 each member differs from the next by CH₂\nM3 same functional group\nM4 similar chemical properties/reactions\nM5 trend/gradation in physical properties OWTTE ACCEPT named physical\nproperty eg boiling point",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:4-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -482,7 +768,7 @@
      "problem_md": "Name the homologous series that contains compounds P, Q and R.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "alcohol(s)",
+     "solution_md": "**Answer: the alcohols.** Compounds P, Q and R all carry an –OH (hydroxyl) functional group bonded to a saturated carbon chain — the defining feature of the alcohol homologous series.",
      "mark_points": [
       {
        "id": "2023-01-4-a-iii-MP1",
@@ -501,6 +787,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "alcohol(s)",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:4-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -510,7 +818,7 @@
      "problem_md": "Give the name of compound Q.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "propan-1-ol ALLOW 1-propanol\nALLOW propanol",
+     "solution_md": "**Answer: propan-1-ol.** Q is fully displayed: a chain of three carbon atoms with the –OH group sitting on the end carbon (carbon 1), so it is propan-1-ol. (R, by contrast, has its –OH on the middle carbon, so R is propan-2-ol — a structural isomer.)",
      "mark_points": [
       {
        "id": "2023-01-4-a-iv-MP1",
@@ -529,6 +837,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "propan-1-ol ALLOW 1-propanol\nALLOW propanol",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:4-a-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -538,7 +868,7 @@
      "problem_md": "Explain the name given to the type of polymerisation that occurs in these reactions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation including\nM1 condensation (polymerisation)\nM2 because water also ALLOW small molecule\nproduced/eliminated/removed/lost also produced/\neliminated/removed/\nlost",
+     "solution_md": "**Answer: condensation polymerisation.** The name comes from what else forms: as the diol and the dicarboxylic acid monomers link together, a small molecule — water — is also produced (eliminated) each time an ester link forms, alongside the growing polymer chain.",
      "mark_points": [
       {
        "id": "2023-01-4-b-i-MP1",
@@ -562,6 +892,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation including\nM1 condensation (polymerisation)\nM2 because water also ALLOW small molecule\nproduced/eliminated/removed/lost also produced/\neliminated/removed/\nlost",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -571,7 +923,7 @@
      "problem_md": "Complete the equation for the polymerisation reaction by giving the displayed formula of the repeat unit of the polymer. ⎡ ⎤ ⎡ ⎤ ⎢ ⎥ ⎢ ⎥ ⎢ ⎥ ⎢ ⎥ H H H ⎢ ⎥ ⎢ ⎥ ⎢ ⎥ ⎢ ⎥ n H O C C C O H ⎢ ⎥ ⎢ ⎥ ⎢ ⎥ ⎢ ⎥ H H H ⎢ ⎥ ⎢ ⎥ ⎢ ⎥ ⎢ ⎥ ⎢ ⎥ ⎢ ⎥ ⎣ ⎦ ⎣ ⎦ n + + O O n H O C C O H 2n H₂O",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\nOR\nM1 correct ester linkage shown\nM2 rest of repeat unit fully correct M2 DEP M1",
+     "solution_md": "**Answer: the repeat unit is –O–CH₂CH₂CH₂–O–CO–CO–, with the ester linkages –COO– shown correctly between the residues.** Take the diol residue –O–CH₂CH₂CH₂– and the diacid residue –CO–CO–: they join where each acid C=O carbon bonds to an oxygen from the alcohol, forming an ester linkage –C(=O)–O–. The rest of the repeat unit keeps every atom of both monomers, and because two ester links form per repeat unit, 2n H₂O molecules are eliminated in total.",
      "mark_points": [
       {
        "id": "2023-01-4-b-ii-MP1",
@@ -610,6 +962,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\nOR\nM1 correct ester linkage shown\nM2 rest of repeat unit fully correct M2 DEP M1",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -636,7 +1010,7 @@
      "problem_md": "The atomic number of phosphorus is 15 Give the electronic configuration of an atom of phosphorus.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2.8.5",
+     "solution_md": "**Answer: 2.8.5.** An atom of phosphorus has 15 electrons (atomic number 15). Written 2.8.5: the first shell holds 2, the second shell is full, and the outermost shell holds the remaining 5 — three occupied shells in all.",
      "mark_points": [
       {
        "id": "2023-01-5-a-MP1",
@@ -655,6 +1029,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2.8.5",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:5-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -664,7 +1060,7 @@
      "problem_md": "Calcium phosphide is an ionic compound used in pest control. The formula of a calcium ion is Ca²⁺ Explain why the formula of calcium phosphide is Ca₃P₂",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 formula of phosphide ion is P³⁻ ALLOW P−3\nALLOW charge on\nphosphide ion is 3-/-3\nM2 charges on three calcium/Ca²⁺ ions balance / ALLOW reference to\ncancel out charges on two phosphide/P 3− ions three calcium atoms\nOWTTE\neach lost two electrons\n/(total of) six electrons\nwhich were gained by\ntwo phosphorus atoms\n(to attain full outer\nshells) OWTTE\nAny reference to sharing\nof electrons/covalent\nbonding scores 0",
+     "solution_md": "**Answer: because the charges of 3 Ca²⁺ ions balance the charges of 2 P³⁻ ions.** Each calcium atom loses 2 electrons to become Ca²⁺ (charge 2+); each phosphorus atom gains 3 electrons to become the phosphide ion, P³⁻ (charge 3−). The compound is neutral only when 3 calcium ions (total charge 6+) pair with 2 phosphide ions (total charge 6−), so the charges cancel exactly and the formula of the compound is Ca₃P₂.",
      "mark_points": [
       {
        "id": "2023-01-5-b-MP1",
@@ -688,6 +1084,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 formula of phosphide ion is P³⁻ ALLOW P−3\nALLOW charge on\nphosphide ion is 3-/-3\nM2 charges on three calcium/Ca²⁺ ions balance / ALLOW reference to\ncancel out charges on two phosphide/P 3− ions three calcium atoms\nOWTTE\neach lost two electrons\n/(total of) six electrons\nwhich were gained by\ntwo phosphorus atoms\n(to attain full outer\nshells) OWTTE\nAny reference to sharing\nof electrons/covalent\nbonding scores 0",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:5-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -697,7 +1115,7 @@
      "problem_md": "Complete the equation for the reaction. Ca₃(PO₄)₂ + C → Ca₃P₂ + CO",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Ca₃(PO₄)₂ + 8 C → Ca₃P₂ + 8 CO",
+     "solution_md": "**Answer: Ca₃(PO₄)₂ + 8C → Ca₃P₂ + 8CO.** Balancing check: the 8 oxygen atoms in Ca₃(PO₄)₂ all leave as CO, so 8 carbon atoms are needed — one for each CO. The 3 Ca and 2 P already match on both sides.",
      "mark_points": [
       {
        "id": "2023-01-5-c-i-MP1",
@@ -716,6 +1134,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Ca₃(PO₄)₂ + 8 C → Ca₃P₂ + 8 CO",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -725,7 +1165,7 @@
      "problem_md": "Explain the role of carbon in the reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation including\nM1 (carbon acts as a) reducing agent\nM2 (because) calcium phosphate/Ca₃(PO₄)₂ loses ALLOW (because) carbon\noxygen gains oxygen / is\noxidised\nALLOW carbon removes\noxygen from calcium\nphosphate/Ca₃(PO₄)₂\nIGNORE references to\nreactivity series /\ndisplacement reactions\nM2 DEP M1 correct or\nmissing",
+     "solution_md": "**Answer: carbon is the reducing agent.** It removes the oxygen from the calcium phosphate: the Ca₃(PO₄)₂ loses oxygen and is therefore reduced, while the carbon gains that oxygen (leaving as CO) and so is itself oxidised.",
      "mark_points": [
       {
        "id": "2023-01-5-c-ii-MP1",
@@ -749,6 +1189,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation including\nM1 (carbon acts as a) reducing agent\nM2 (because) calcium phosphate/Ca₃(PO₄)₂ loses ALLOW (because) carbon\noxygen gains oxygen / is\noxidised\nALLOW carbon removes\noxygen from calcium\nphosphate/Ca₃(PO₄)₂\nIGNORE references to\nreactivity series /\ndisplacement reactions\nM2 DEP M1 correct or\nmissing",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -758,7 +1220,7 @@
      "problem_md": "Calcium phosphide reacts with water to form calcium hydroxide and phosphine, PH₃ Give a chemical equation for this reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Ca₃P₂ + 6H₂O → 3Ca(OH)₂ + 2PH₃\nM1 all formulae correct\nM2 correct balancing M2 DEP M1\nALLOW multiples and\nfractions",
+     "solution_md": "**Answer: Ca₃P₂ + 6H₂O → 3Ca(OH)₂ + 2PH₃.** The formulae are all correct as given in the question (calcium hydroxide, Ca(OH)₂; phosphine, PH₃), so what is left is the balancing: 6 water molecules supply the 6 O atoms for 3 Ca(OH)₂, and the 12 H atoms then split between the hydroxide and 2PH₃ — 3 Ca, 2 P, 6 O and 12 H on each side.",
      "mark_points": [
       {
        "id": "2023-01-5-d-MP1",
@@ -782,6 +1244,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Ca₃P₂ + 6H₂O → 3Ca(OH)₂ + 2PH₃\nM1 all formulae correct\nM2 correct balancing M2 DEP M1\nALLOW multiples and\nfractions",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:5-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -791,7 +1275,7 @@
      "problem_md": "Explain why calcium phosphide has a high melting point. You should refer to structure and bonding in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation including\nM1 giant (ionic) structure ACCEPT giant (ionic)\nlattice\nM2 strong forces of attraction between ACCEPT between Ca²⁺\noppositely charged ions and P³⁻\nACCEPT between\npositive and negative\nions\nALLOW strong ionic\nbonds\nM3 which require a lot of (heat/thermal) energy IGNORE more energy\nto break/overcome\n0 marks if any mention\nof covalent bonds,\nintermolecular forces or\nmolecules",
+     "solution_md": "**Answer: calcium phosphide is a giant ionic lattice with strong bonding throughout.** It has a giant (ionic) structure: enormous numbers of Ca²⁺ and P³⁻ ions packed together in a lattice. Strong forces of attraction act between the oppositely charged ions in every direction, and these require a lot of thermal energy to break (overcome) — that is why the melting point is high.",
      "mark_points": [
       {
        "id": "2023-01-5-e-MP1",
@@ -820,6 +1304,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation including\nM1 giant (ionic) structure ACCEPT giant (ionic)\nlattice\nM2 strong forces of attraction between ACCEPT between Ca²⁺\noppositely charged ions and P³⁻\nACCEPT between\npositive and negative\nions\nALLOW strong ionic\nbonds\nM3 which require a lot of (heat/thermal) energy IGNORE more energy\nto break/overcome\n0 marks if any mention\nof covalent bonds,\nintermolecular forces or\nmolecules",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:5-e"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -843,7 +1349,7 @@
      "problem_md": "Explain, using the reactivity series, why carbon can be used to extract iron from iron(III) oxide.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation including\nM1 carbon above iron in reactivity series ALLOW carbon is more reactive than iron\nACCEPT reverse arguments\nM2 so carbon can remove oxygen from ALLOW carbon can reduce iron(III)oxide\niron(III) oxide\nALLOW carbon can displace iron (from\niron(III) oxide)",
+     "solution_md": "**Answer: carbon is above iron in the reactivity series.** Because carbon is more reactive than iron, it can take oxygen away from the iron(III) oxide: carbon removes the oxygen (so the oxide is reduced to iron) while the carbon itself is oxidised — which is exactly how iron is extracted in the blast furnace.",
      "mark_points": [
       {
        "id": "2023-01-6-a-i-MP1",
@@ -867,6 +1373,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation including\nM1 carbon above iron in reactivity series ALLOW carbon is more reactive than iron\nACCEPT reverse arguments\nM2 so carbon can remove oxygen from ALLOW carbon can reduce iron(III)oxide\niron(III) oxide\nALLOW carbon can displace iron (from\niron(III) oxide)",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:6-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -876,7 +1404,7 @@
      "problem_md": "Suggest why sodium was not discovered until 1807.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "electricity not been discovered OWTTE IGNORE electrolysis not discovered",
+     "solution_md": "**Answer: electricity had not been discovered (or put to use) yet.** Sodium is far too reactive to be extracted from its compounds with carbon, so it is produced by the electrolysis of molten sodium chloride — a process that only became possible once electricity could be generated. That is why sodium remained unknown until 1807.",
      "mark_points": [
       {
        "id": "2023-01-6-a-ii-MP1",
@@ -895,6 +1423,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "electricity not been discovered OWTTE IGNORE electrolysis not discovered",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:6-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -904,7 +1454,7 @@
      "problem_md": "Explain why the molten electrolyte conducts electricity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation including\nIf refs to electrons moving then scores 0\nM1 ions\nM2 can move M2 DEP M1",
+     "solution_md": "**Answer: because it is made of ions that can move.** Melting has freed the Na⁺ and Cl⁻ ions from their fixed lattice positions, so these charged ions are mobile and carry the electric charge through the electrolyte (it is the ions that move, not electrons).",
      "mark_points": [
       {
        "id": "2023-01-6-b-i-MP1",
@@ -928,6 +1478,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation including\nIf refs to electrons moving then scores 0\nM1 ions\nM2 can move M2 DEP M1",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:6-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -958,7 +1530,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "The correct answer is C Na+\nA is incorrect because H+ ions not present\nin molten sodium chloride\nB is incorrect because Cl− ion is not a cation\nD is incorrect because OH− ion not present\nin molten sodium chloride",
+     "solution_md": "**Answer: C — Na⁺, the sodium ion.** A cation is a positive ion, and the only positive ion present in molten sodium chloride is Na⁺. A is not right: H⁺ ions come from water, and there is no water in the dry molten salt. B is not right: Cl⁻ carries a negative charge, so it is the anion, not the cation. D is not right: OH⁻ ions exist only when water is present (they appear in aqueous electrolysis), so they are absent here.",
      "mark_points": [
       {
        "id": "2023-01-6-b-ii-MP1",
@@ -977,6 +1549,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The correct answer is C Na+\nA is incorrect because H+ ions not present\nin molten sodium chloride\nB is incorrect because Cl− ion is not a cation\nD is incorrect because OH− ion not present\nin molten sodium chloride",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:6-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -986,7 +1580,7 @@
      "problem_md": "During the production of sodium, small explosions can be heard. Explain why using sodium chloride that is not completely dry could cause these small explosions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation including\nM1 water/moisture reacts with sodium\nM2 to produce hydrogen (which\nignites/burns/reacts in oxygen/air causing\nthe small explosions)",
+     "solution_md": "**Answer: traces of water react with the sodium produced.** If the sodium chloride is not completely dry, moisture in the electrolyte reacts with the molten sodium, and this reaction produces hydrogen gas. The hydrogen then ignites — burning in the oxygen/air of the cell — and each little ignition is heard as one of the small explosions.",
      "mark_points": [
       {
        "id": "2023-01-6-b-iii-MP1",
@@ -1010,6 +1604,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation including\nM1 water/moisture reacts with sodium\nM2 to produce hydrogen (which\nignites/burns/reacts in oxygen/air causing\nthe small explosions)",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:6-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1019,7 +1635,7 @@
      "problem_md": "Give ionic half-equations for the reactions at the anode and cathode. anode cathode",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (anode) 2Cl⁻ → Cl₂ + 2e(−) ACCEPT 2Cl⁻ − 2e(−) → Cl₂\nM2 (cathode) (2)Na+ + (2)e(−) → (2)Na\nboth half-equations correct but order\nreversed scores 1",
+     "solution_md": "**Answer: anode: 2Cl⁻ → Cl₂ + 2e⁻ ; cathode: Na⁺ + e⁻ → Na.** At the anode two chloride ions each lose an electron (oxidation) to give one chlorine molecule and two electrons. At the cathode each sodium ion gains one electron (reduction) and becomes molten sodium metal.",
      "mark_points": [
       {
        "id": "2023-01-6-b-iv-MP1",
@@ -1043,6 +1659,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (anode) 2Cl⁻ → Cl₂ + 2e(−) ACCEPT 2Cl⁻ − 2e(−) → Cl₂\nM2 (cathode) (2)Na+ + (2)e(−) → (2)Na\nboth half-equations correct but order\nreversed scores 1",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:6-b-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1052,7 +1690,7 @@
      "problem_md": "Explain why the reactivity of metals in Group 1 increases from lithium to potassium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation including ALLOW reverse arguments\nM1 outer electron in potassium (atom) is further ALLOW potassium (atom) has\naway (from nucleus) more (electron) shells than\nlithium (atom)\nALLOW potassium (atom) larger\nthan lithium (atom)\nALLOW potassium has greater\natomic radius\nM2 outer electron in potassium (atom) less\nstrongly attracted by nucleus OWTTE\nM3 so (outer) electron more easily lost OWTTE",
+     "solution_md": "**Answer: the outer electron of potassium is further from its nucleus.** A potassium atom has one more (electron) shell than a lithium atom, so potassium's outer electron sits further away from the nucleus. That outer electron is therefore less strongly attracted by the nucleus (the inner shells shield it), so it is more easily lost — and the more easily the outer electron is lost, the more reactive the Group 1 metal is. Reactivity therefore increases from lithium to potassium down the group.",
      "mark_points": [
       {
        "id": "2023-01-6-c-MP1",
@@ -1081,6 +1719,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation including ALLOW reverse arguments\nM1 outer electron in potassium (atom) is further ALLOW potassium (atom) has\naway (from nucleus) more (electron) shells than\nlithium (atom)\nALLOW potassium (atom) larger\nthan lithium (atom)\nALLOW potassium has greater\natomic radius\nM2 outer electron in potassium (atom) less\nstrongly attracted by nucleus OWTTE\nM3 so (outer) electron more easily lost OWTTE",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:6-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1104,7 +1764,7 @@
      "problem_md": "Give the reason for using the white tile.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "to (more) easily/clearly see the colour change\n(at end point) OWTTE",
+     "solution_md": "**Answer: so the colour change is easy to see clearly.** The white tile under the conical flask gives a plain white background, which makes the indicator's colour change at the end point much easier to judge.",
      "mark_points": [
       {
        "id": "2023-01-7-a-MP1",
@@ -1123,6 +1783,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "to (more) easily/clearly see the colour change\n(at end point) OWTTE",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:7-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1132,7 +1814,7 @@
      "problem_md": "Universal indicator is not a suitable indicator to use in a titration. Complete the table to show the name of a suitable indicator and its final colour in this titration. Indicator Final colour in titration",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 litmus M2 DEP M1\nM2 blue ALLOW purple\nOR\nM1 methyl orange\nM2 yellow ALLOW orange\nOR\nM1 phenolphthalein\nM2 pink ALLOW any other suitable indicator\nand correct final colour",
+     "solution_md": "**Answer: litmus — final colour blue.** Universal indicator blends through a continuous range of shades, so it cannot pin down a sharp end point; a titration needs an indicator that changes colour abruptly. Here the alkali runs from the burette into the acid, so the flask is acidic first and litmus ends up blue in the slightly alkaline mixture at the end point (methyl orange would end yellow; phenolphthalein would end pink).",
      "mark_points": [
       {
        "id": "2023-01-7-b-MP1",
@@ -1164,6 +1846,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 litmus M2 DEP M1\nM2 blue ALLOW purple\nOR\nM1 methyl orange\nM2 yellow ALLOW orange\nOR\nM1 phenolphthalein\nM2 pink ALLOW any other suitable indicator\nand correct final colour",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:7-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1173,7 +1877,7 @@
      "problem_md": "The student wants to obtain an accurate value for the volume of sodium hydroxide solution needed to neutralise the 25.0 cm³ of nitric acid. Describe all the further steps the student should take.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Description including any five from the following\nM1 rinse/wash the conical flask (with REJECT if rinsed/washed using\ndistilled/deionised water) solution\nM2 (repeat titration/experiment) adding sodium IGNORE names of indicators and\nhydroxide (from burette) slowly/dropwise (near any colour changes\nend point)\nM3 swirling flask ALLOW shaking/stirring\nM4 record initial and final volume burette ALLOW reference to subtraction of\nreading (at end point) /record volume sodium initial and final readings\nhydroxide added (at end point)\nM5 repeat until obtain concordant results ALLOW results within 0.2 cm³ (or\nless)\nM6 find mean/average (of concordant results)",
+     "solution_md": "**Answer: rinse the flask, repeat drop by drop, and average the concordant runs.** First, rinse the conical flask with distilled (deionised) water before each run — never with any of the solutions, so the amount of acid is unchanged. Then repeat the titration: run the sodium hydroxide in from the burette, swirling the flask all the time, and add it slowly drop by drop near the end point. Record the initial and final burette readings at each end point and subtract them to find the volume added. Repeat the whole titration until two results agree within 0.2 cm³ of each other (or less) — these are concordant results — then find the mean of the concordant volumes and use it in the calculation.",
      "mark_points": [
       {
        "id": "2023-01-7-c-MP1",
@@ -1192,6 +1896,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Description including any five from the following\nM1 rinse/wash the conical flask (with REJECT if rinsed/washed using\ndistilled/deionised water) solution\nM2 (repeat titration/experiment) adding sodium IGNORE names of indicators and\nhydroxide (from burette) slowly/dropwise (near any colour changes\nend point)\nM3 swirling flask ALLOW shaking/stirring\nM4 record initial and final volume burette ALLOW reference to subtraction of\nreading (at end point) /record volume sodium initial and final readings\nhydroxide added (at end point)\nM5 repeat until obtain concordant results ALLOW results within 0.2 cm³ (or\nless)\nM6 find mean/average (of concordant results)",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:7-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1201,7 +1927,7 @@
      "problem_md": "Calculate the amount, in moles, of NaOH that reacts. amount of NaOH = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "moles of NaOH = (0.350 × 18.80) = 0.00658 ACCEPT 6.58 × 10⁻³\n(1000)",
+     "solution_md": "**Answer: 0.00658 mol.** moles of NaOH = concentration (mol/dm³) × volume (cm³) ÷ 1000, so moles = 0.350 × 18.80 ÷ 1000 = 0.00658 mol (6.58 × 10⁻³ mol), using the 0.350 mol/dm³ solution and the 18.80 cm³ needed for neutralisation.",
      "mark_points": [
       {
        "id": "2023-01-7-d-i-MP1",
@@ -1221,6 +1947,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "moles of NaOH = (0.350 × 18.80) = 0.00658 ACCEPT 6.58 × 10⁻³\n(1000)",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:7-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1230,7 +1978,7 @@
      "problem_md": "Determine the amount, in moles, of HNO₃ that reacts. amount of HNO₃ = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "amount of HNO₃ = 0.00658 ALLOW ECF from (i)",
+     "solution_md": "**Answer: 0.00658 mol.** The equation HNO₃ + NaOH → NaNO₃ + H₂O is a 1 : 1 mole ratio, so the amount of HNO₃ that reacts equals the amount of NaOH: 0.00658 mol (the same value as in the previous part, from 0.350 × 18.80 ÷ 1000 = 0.00658).",
      "mark_points": [
       {
        "id": "2023-01-7-d-ii-MP1",
@@ -1250,6 +1998,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "amount of HNO₃ = 0.00658 ALLOW ECF from (i)",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:7-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1259,7 +2029,7 @@
      "problem_md": "Calculate the concentration, in mol/dm³, of the HNO₃ concentration = mol/dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "conc. of HNO₃ = 0.00658 × 1000 = 0.263(2) ALLOW ECF from (ii)\n25.0\nIf not divided by 1000 in (i) do not\npenalise if not multiplied by 1000\nin (iii)\nALLOW 2, 3 or 4 sig figs throughout\nPenalise use of 1 sig fig once only",
+     "solution_md": "**Answer: 0.263 mol/dm³.** concentration of HNO₃ = moles ÷ volume (in dm³): 0.00658 × 1000 ÷ 25.0 = 0.2632 mol/dm³, which is 0.263 mol/dm³ to 3 s.f., using the 25.0 cm³ acid volume.",
      "mark_points": [
       {
        "id": "2023-01-7-d-iii-MP1",
@@ -1279,6 +2049,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "conc. of HNO₃ = 0.00658 × 1000 = 0.263(2) ALLOW ECF from (ii)\n25.0\nIf not divided by 1000 in (i) do not\npenalise if not multiplied by 1000\nin (iii)\nALLOW 2, 3 or 4 sig figs throughout\nPenalise use of 1 sig fig once only",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:7-d-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1302,7 +2094,7 @@
      "problem_md": "In a car engine, nitrogen reacts with oxygen to form nitrogen monoxide. The equation for the reaction is N₂ + O₂ → 2NO ΔH = +181 kJ Draw a labelled reaction profile diagram showing ΔH and the activation energy for the reaction. Energy",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "diagram including the following\nM1 horizontal lines showing energy levels\nlabelled N₂ + O₂ and 2NO\nM2 level of 2NO /products above level of N₂\n+ O₂ /reactants\nM3 ΔH correctly shown between reactants ALLOW vertical line with/without\nand products and labelled arrowheads\nIf single arrowhead must point from level\nof reactants to level of products\nM4 activation energy correctly shown and Must be from level of reactants to top of\nlabelled “hump”\nALLOW vertical line with/without\narrowheads\nIf single arrowhead must point from level\nof reactants to top of “hump”\nIGNORE any label on a horizontal axis\nIf diagram for exothermic reaction drawn\ncan score M1 M3 M4",
+     "solution_md": "**Answer: an endothermic profile with the product level above the reactant level.** Draw two horizontal lines for the energy levels and label the lower one N₂ + O₂ (the reactants) and the higher one 2NO (the products) — the product level must sit above the reactant level because ΔH is positive (+181 kJ, energy taken in). Show ΔH as a labelled vertical arrow spanning the reactant level to the product level. Then draw the curve rising from the reactant line over a hump, and label the vertical arrow from the reactants' level up to the top of the hump as the activation energy.",
      "mark_points": [
       {
        "id": "2023-01-8-a-MP1",
@@ -1350,6 +2142,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "diagram including the following\nM1 horizontal lines showing energy levels\nlabelled N₂ + O₂ and 2NO\nM2 level of 2NO /products above level of N₂\n+ O₂ /reactants\nM3 ΔH correctly shown between reactants ALLOW vertical line with/without\nand products and labelled arrowheads\nIf single arrowhead must point from level\nof reactants to level of products\nM4 activation energy correctly shown and Must be from level of reactants to top of\nlabelled “hump”\nALLOW vertical line with/without\narrowheads\nIf single arrowhead must point from level\nof reactants to top of “hump”\nIGNORE any label on a horizontal axis\nIf diagram for exothermic reaction drawn\ncan score M1 M3 M4",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:8-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1359,7 +2173,7 @@
      "problem_md": "Calculate the total amount of energy, in kJ, needed to break the bonds in the reactants. energy needed = kJ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "{944 + (3 × 436) =} 2252 IGNORE any sign",
+     "solution_md": "**Answer: 2252 kJ.** The reactants contain 1 N≡N bond (944 kJ/mol) and 3 H–H bonds (436 kJ/mol each): 3 × 436 = 1308, and 944 + 1308 = 2252 kJ needed to break all the bonds in the reactants.",
      "mark_points": [
       {
        "id": "2023-01-8-b-i-MP1",
@@ -1378,6 +2192,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "{944 + (3 × 436) =} 2252 IGNORE any sign",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:8-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1387,7 +2223,7 @@
      "problem_md": "Calculate the total amount of energy, in kJ, released in forming the bonds in the product. energy released = kJ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "{6 × 391 =} 2346 IGNORE any sign",
+     "solution_md": "**Answer: 2346 kJ.** Each NH₃ molecule has 3 N–H bonds, and 2 NH₃ are formed, so 6 N–H bonds are made: 6 × 391 = 2346 kJ released in forming the bonds in the product.",
      "mark_points": [
       {
        "id": "2023-01-8-b-ii-MP1",
@@ -1406,6 +2242,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "{6 × 391 =} 2346 IGNORE any sign",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:8-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1415,7 +2273,7 @@
      "problem_md": "Calculate the enthalpy change, ΔH , for the reaction. You should include a sign in your answer. ΔH = kJ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 difference between (i) and (ii) IGNORE any sign\nexpected value = 94\nM2 − 94 ALLOW ECF from (i) and (ii)\nIf (ii) > (i) sign should be −\nIf (i) > (ii) sign should be +",
+     "solution_md": "**Answer: ΔH = −94 kJ.** *Step 1 — difference:* the difference between the two totals is 2346 − 2252 = 94 kJ, with more energy released in forming bonds than is needed to break them. *Step 2 — sign:* because the reaction releases energy overall it is exothermic, so the enthalpy change is negative: ΔH = −94 kJ.",
      "mark_points": [
       {
        "id": "2023-01-8-b-iii-MP1",
@@ -1438,6 +2296,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 difference between (i) and (ii) IGNORE any sign\nexpected value = 94\nM2 − 94 ALLOW ECF from (i) and (ii)\nIf (ii) > (i) sign should be −\nIf (i) > (ii) sign should be +",
+      "source_reference": "MS of record for 2023-01/2CR (sha256 92710724ec5403f2… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2023-01/2CR QP (extracted part of record)",
+       "2023-01/2CR MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2023-01-2CR:8-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

@@ -1,6 +1,6 @@
 # 4MB1/02 — 2021-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-06:4MB1/02` · qp sha256 `4e0be36befa8b2ab…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-06:4MB1/02` · qp sha256 `4e0be36befa8b2ab…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -19,7 +19,10 @@ The table gives the area, in km², and the population of each of three countries
 Write 5.617 × 104 as an ordinary number.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 56170 1 B1
 
@@ -30,7 +33,10 @@ Write 5.617 × 104 as an ordinary number.
 Calculate by how many people the population of China in 2017 was greater than the population of Sri Lanka in 2017 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.368 ×109 − 2.144 ×107 or M1 for evidence of the correct subtraction (so M0 for
 > 1346560000 2.144 ×107 − 1.368 ×109 unless recovered later) or for a correct
@@ -46,7 +52,10 @@ Calculate by how many people the population of China in 2017 was greater than th
 Work out the number of people per km² for Greenland in 2017 Give your answer, to 3 significant figures, in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5.617 ×10⁴ M1 for evidence of division of the correct two values (condone for
 > or 0.02593…
@@ -70,7 +79,10 @@ The curve C has equation y = x3 + ax2 + bx + 8 where a and b are constants. The 
 The curve C has equation y = x³ + ax2 + bx + 8 where a and b are constants. The gradient of C at the point (2, 6) is 9.8 Find the value of a and the value of b. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > M1 (dependent on both previous M marks) for complete method for
@@ -94,12 +106,18 @@ The principal of a college wishes to introduce three new evening classes. The cl
 
 Show that 2x2 + 9x − 68 = 0
 
+
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
 ### 3(a)(ii) [4]
 
 Hence find the value of x. One of the people surveyed is selected at random. Given that this person would like to attend Photography …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -109,7 +127,10 @@ Hence find the value of x. One of the people surveyed is selected at random. Giv
 calculate the exact value of the probability that this person would also like to attend Cake decorating but not Needlework.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -124,7 +145,10 @@ C Diagram NOT accurately drawn B P 5b O 2a A Figure 1 → → In Figure 1, OACB 
 Find AB in terms of a and b P is the point on OC such that OP : PC = 1 : 4 → Given that BC = 6a + 5b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x 2 + 18 x + 24 = 160 oe
 > For reference (if fully un-simplified):
@@ -143,7 +167,10 @@ Find AB in terms of a and b P is the point on OC such that OP : PC = 1 : 4 → G
 prove that A, P and B are collinear …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > for reference: OP = ( 5b + 6a + 5b ) or for AC = −2a + 5b + 6a + 5b ( = 4a + 10b )
 > M1 for finding either AP or PB (need not be simplified) oe (e.g., PA or BP )
@@ -156,7 +183,10 @@ prove that A, P and B are collinear …………… , ……………
 find a value of m and a value of n such that AP : PB = m : n
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -171,7 +201,10 @@ Solve the simultaneous equations 2x2 = 11 − 3y 2 4x − y = 5 Show clear algeb
 Solve the simultaneous equations 2x2 = 11 − 3y 2 4x − y = 5 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎝5 ⎠⎣ 5 ⎦
 > or
@@ -201,7 +234,10 @@ Complete the table of values for $C$
 | $y$ |  |  |  | $-8.75$ |  | $7$ | $10$ | $25$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7, −2, −5, 9.25 2 B2 −1 each error or omission (to a maximum of 2 marks)
 
@@ -216,7 +252,10 @@ On the grid opposite, plot the points from your completed table. The curve has o
 | $y$ |  |  |  | $-8.75$ |  | $7$ | $10$ | $25$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 5 2 5
 > PB = − a + 3b = AB or oe, e.g., AB = AP or AP = PB or AB = BP or AB = − PB or
@@ -242,7 +281,10 @@ Use your points to draw the graph of y = x² + 2x + x≠0 x
 ![graph — official paper figure (qp.pdf p.13)](assets/asset_6_c_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Points joined with smooth B1 for joining their eight points (4 points on the positive side of the x-axis joined
 > curve except for x = −0.5 and and the other 4 points on the negative side of the x-axis joined) with a smooth
@@ -262,7 +304,10 @@ Using your graph, find an estimate, to one decimal place, for the solution of th
 ![graph — official paper figure (qp.pdf p.13) — shared with asset_6_c_graph](assets/asset_6_c_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −2.6 1 B1 ft where their graph crosses the x-axis, but their value of x must be to at least
 > one decimal place and, in the interval, −4 ≤ x ≤ −2 (For reference:
@@ -283,7 +328,10 @@ By drawing a suitable line on the grid estimate, to one decimal place, the solut
 ![grid — official paper figure (qp.pdf p.13) — shared with asset_6_c_graph](assets/asset_6_c_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Line drawn through (0, 1.5) M1 for straight line passing through (0, 1.5) with positive gradient – line need not
 > with positive gradient intersect their curve (and allow this mark if curve not attempted)
@@ -312,7 +360,10 @@ Lillian and Graham are co-owners of a small company. Lillian has invested \$55 0
 Show that this year Lillian receives, in total, 75% of the profit made by the company in 2020 In 2020, the company made a profit of \$2000 Lillian puts all the money that she receives from the profit made by the company in 2020 in an account that pays interest at a fixed rate of 4.8% per year.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.2 P + 0.8P × ... or
 > 25 M1 P may be any value e.g., 20 [ %] + 80 [ %] × ...
@@ -347,7 +398,10 @@ Graham goes to a travel agent to change his share of the profit from dollars (\$
 Graham has to decide whether to change his dollars into euros and then change the euros into pounds or change his dollars straight into pounds. He calculates that if he chooses to do (i) he will receive £20 more than if he chooses to do (ii)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > For M1 allow 1.048 × 2000
 > \$72 2 A1 (\$ sign not required)
@@ -360,7 +414,10 @@ Graham has to decide whether to change his dollars into euros and then change th
 Calculate the value of x.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > equation to find x)
 > "500"× 0.76 [ = 380] M1 for converting Graham’s share in dollars into pounds or for 2000 × 0.76
@@ -389,7 +446,10 @@ There are 45 young people in a youth club. The table below gives information abo
 Find the class interval that contains the median.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 155 < h ≤ 160 B1 (allow intention of this interval e.g. give benefit of doubt if interval is given
 > as 155 < h < 160)
@@ -405,7 +465,10 @@ Calculate an estimate of the mean height, in cm to one decimal place, of these y
 ![figure — official paper figure (qp.pdf p.20)](assets/asset_8_8-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (145 × 5) + (152.5 × 8 ) + M2 for at least 5 (of the 6) correct products added together
 > (157.5 ×11) + (162.5 × 6 ) + or M1 for the use of any value in interval (including end points) for at least 4 (of
@@ -426,7 +489,10 @@ Complete the probability tree diagram. Given that, for these young people, hair 
 ![figure — official paper figure (qp.pdf p.20)](assets/asset_8_8-c.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4
 > B1 all 3 correct (must be using fractions but allow exact equivalents, e.g., for
@@ -442,7 +508,10 @@ Complete the probability tree diagram. Given that, for these young people, hair 
 calculate the probability that the young person selected has fair hair and a height of more than 160 cm. Eye colour Hair colour 4 fair blue not fair 3 fair not blue not fair
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 21 1 4 21 2 3 M1 for calculating the probability that a person has a height of more than 160 cm
 > × × or × " "×
@@ -477,7 +546,10 @@ On the grid, draw and label triangle B. Triangle B is transformed to triangle C 
 ![grid — official paper figure (qp.pdf p.25)](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x = 1 drawn M1 this mark can be implied by correct triangle B or for a completely correct
 > reflection in the line y = 1, or for two of the three vertices correct
@@ -492,7 +564,10 @@ On the grid, draw and label triangle C. Triangle C is transformed to triangle D 
 ![grid — official paper figure (qp.pdf p.25) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( −2,1) , ( −1,3) , ( 2,1) B1ft moving their triangle B 7 units to the right.
 > Triangle C B1ft moving their triangle B 3 units down (if correct vertices of triangle C are at
@@ -507,7 +582,10 @@ On the grid, draw and label triangle D.
 ![grid — official paper figure (qp.pdf p.25) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 2 0 ⎞ ⎛ −2 2 −1⎞ M1 coordinates in second matrix may be in any order. Follow through the
 >  " " coordinates of their triangle C
@@ -528,7 +606,10 @@ Describe fully the single transformation that maps triangle A onto triangle D.
 ![grid — official paper figure (qp.pdf p.25) — shared with asset_9_a_grid](assets/asset_9_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Enlargement M1 (following marks cannot be awarded without ‘enlargement’) condone
 > SF – 2 ‘enlarge/enlarged’ – if not a single transformation then M0
@@ -627,7 +708,10 @@ F Diagram NOT accurately drawn D C E 51° 108° O A B Figure 2 Figure 2 shows th
 Giving your reasons, show that ∠ OBD = 18° Given that AE = 4.9 cm, EF = 3.5 cm and DF = 3.0 cm …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠BAD = 180° − 108° = 72°  (opposite angles of cyclic quadrilateral ABCD)
 > 
@@ -650,7 +734,10 @@ Giving your reasons, show that ∠ OBD = 18° Given that AE = 4.9 cm, EF = 3.5 c
 calculate the area, in cm² to 3 significant figures, of △ ABF. a b c Sine Rule sin A sin B sin C Area of triangle = 1 ab sin C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Method I: Using intersecting secants to find FB or BD
 > Note that lengths given in the question are not exact and so therefore there are a number of valid areas for triangle ABF
@@ -789,7 +876,10 @@ Calculate the total surface area, in cm² to 3 significant figures, of the prism
 ![diagram — official paper figure (qp.pdf p.32)](assets/asset_11_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for calculating AC or AB - note that use of cosine rule
 > 4 $AB^2$ = $AC^2$ + $8^2$ − 2 ( 8)( AC ) cos 35 with AB = AC must simplify to
@@ -837,7 +927,10 @@ Calculate the total surface area, in cm² to 3 significant figures, of the prism
 find the exact value of h. Show your working clearly and give your answer in the form a 27 where a is an integer. ⎡ 1 ⎤ ⎢ Area of triangle = 2 ab sin C ⎥ ⎢ ⎥ ⎣Curved surface area of cylinder = 2πrh ⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( ) ( )
 > 2π 3 3 + 2 + 2π 3 3 + 2 h = M1 setting up a correct equation. Allow with no π or
@@ -893,7 +986,10 @@ The function f is defined by f ( x) 4 x
 Write down the value of x that must be excluded from any domain of function f
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –3 1 B1 allow x = −3 or x ≠ −3
 
@@ -904,7 +1000,10 @@ Write down the value of x that must be excluded from any domain of function f
 Find f (−1) The function g is defined as g : x ↦ 2x2 + 4x − 1 where x ≥ −1 Given that fg–1(x) = 1.2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1
 > 1 B1 oe (e.g. 0.5)
@@ -916,7 +1015,10 @@ Find f (−1) The function g is defined as g : x ↦ 2x2 + 4x − 1 where x ≥ 
 find the value of x The function h is defined as h : x ↦ x + 2 for all values of x ≥ −3 Given that the function m is such that m(x) = gh(x) + 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 attempting to complete the square.
 > g(x) = 2( x + 1)² ± ...
@@ -989,7 +1091,10 @@ find the value of x The function h is defined as h : x ↦ x + 2 for all values 
 express m(x) in the form a (x + b)² where a and b are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 substitute x + 2 for x into 2 x 2 + 4 x − 1 or for working with h(x)
 > ( 2x + α ) ± β
@@ -1016,7 +1121,10 @@ express m(x) in the form a (x + b)² where a and b are integers.
 Find the domain of m−1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 allow 0 or any inequality with any letter with 0 (e.g., m < 0) for
 > x

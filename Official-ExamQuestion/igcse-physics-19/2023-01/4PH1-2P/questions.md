@@ -1,6 +1,6 @@
 # 4PH1/2P — 2023-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-01:4PH1/2P` · qp sha256 `e9c475e4df1ac8c4…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-01:4PH1/2P` · qp sha256 `e9c475e4df1ac8c4…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -11,7 +11,10 @@ The photograph shows a person using a roll of plastic wrapping to cover a plate 
 The photograph shows a person using a roll of plastic wrapping to cover a plate of food. The plastic wrapping sticks to the plate due to electrostatic charges. (Source: © goffkein.pro/Shutterstock) The passage explains why the plastic wrapping sticks to the plate. Use words from the box to complete the passage. Each word may be used once, more than once, or not at all. attract electrons negative neutral neutrons positive protons repel The person pulls a layer of plastic wrapping from the roll. Forces between the layers of wrapping transfer particles called from one layer to another layer. The layer gaining these particles acquires a charge. The layer losing these particles acquires a charge. The negatively charged layer of wrapping repels in the plate, leaving a positive charge in the plate where it touches the plastic wrapping. The wrapping and plate due to them having opposite charges.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > electrons;
 > negative;
@@ -34,7 +37,10 @@ The photograph shows an ice cube placed on a metal tile. The solid ice cube melt
 Compare the arrangement of particles in a solid with the arrangement of particles in a liquid. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > motion
@@ -51,7 +57,10 @@ Compare the arrangement of particles in a solid with the arrangement of particle
 Describe the difference in the movement of particles in a solid compared with the movement of particles in a liquid.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > particles vibrate (about fixed positions) in a solid;
 > idea that particles move around in a liquid/eq; e.g. “particles slide over
@@ -65,7 +74,10 @@ Describe the difference in the movement of particles in a solid compared with th
 After the ice cube has melted, the liquid water increases in temperature. The water has a mass of 16 g and a specific heat capacity of 4200 J/kg °C. Calculate the energy transferred to the liquid water as it increases in temperature from 3 °C to 21 °C. energy transferred = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of temperature change;
 > substitution into ∆Q = m × c × ∆T; allow ecf from incorrect
@@ -95,7 +107,10 @@ Kori Nuclear Power Plant in South Korea is one of the world’s largest nuclear 
 The reactors at Kori use nuclear fission to generate electricity. The products released during nuclear fission have high energy in their kinetic store. Give a product of nuclear fission.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > daughter nuclei / reject daughter cells
 > named nuclei e.g. krypton or barium/ condone nucleus
@@ -110,7 +125,10 @@ The reactors at Kori use nuclear fission to generate electricity. The products r
 Give two disadvantages of using nuclear fission to generate electricity. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. radioactive waste; allow radiation can cause
@@ -131,7 +149,10 @@ Give two disadvantages of using nuclear fission to generate electricity. 1 2
 State what is meant by the term power.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > rate of {energy transfer/doing work}; allow energy transferred
 > per {unit time / second}
@@ -146,7 +167,10 @@ State what is meant by the term power.
 Calculate the minimum time taken for Kori to transfer 6.47 × 10¹⁴ J of energy. minimum time = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into P = W / t;
 > rearrangement;
@@ -169,7 +193,10 @@ A squash ball is made of rubber and used to play a game called squash. (Source: 
 State the independent and dependent variables in the student’s investigation. independent variable dependent variable
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > IV = temperature (of ball); condone ‘T’
 > DV = height (of bounce); allow vertical distance
@@ -184,7 +211,10 @@ The diagram shows the ball at its maximum height after it bounces. Determine the
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_4_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > measurement from floor to bottom of ball; accept range 6.1-6.3 (cm)
 > correct use of scale; accept range 24.4-25.2 (cm)
@@ -203,7 +233,10 @@ Design a method that the student could use to investigate how the temperature of
 ![apparatus — official paper figure (qp.pdf p.8) — shared with 4(b)](assets/asset_4_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > six marks as distributed: marks can be awarded if clear
 > from diagram
@@ -251,7 +284,10 @@ Diagram 1 shows a wooden plank balanced horizontally on two supports, A and B. A
 State the formula linking moment, force and perpendicular distance from the pivot.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > moment = force × (perpendicular) distance; allow standard
 > symbols and
@@ -268,7 +304,10 @@ State the formula linking moment, force and perpendicular distance from the pivo
 By taking moments about support A, calculate force F. Assume the weight of the plank is negligible. force F = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct calculation of or substitution for moment of
 > block's weight;
@@ -287,7 +326,10 @@ By taking moments about support A, calculate force F. Assume the weight of the p
 Explain what will happen to the magnitude of force F if the block is moved towards support B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > force F increases;
 > with any two from:
@@ -307,7 +349,10 @@ The centre of gravity of the block is located at point X. Draw an arrow on diagr
 ![diagram — official paper figure (qp.pdf p.12) — shared with asset_5_b_diagram_stem](assets/asset_5_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one vertical downwards arrow drawn; ignore label
 > arrow starts at centre of gravity; DOP
@@ -319,7 +364,10 @@ The centre of gravity of the block is located at point X. Draw an arrow on diagr
 The block also experiences a force due to the tension in the cable. Explain why the block remains stationary when it is supported by this tension force.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. tension force is upwards;
@@ -335,7 +383,10 @@ The block also experiences a force due to the tension in the cable. Explain why 
 Explain why the forces acting on the block are not an example of Newton’s third law of motion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. forces are acting on the same body;
@@ -362,7 +413,10 @@ On diagram 1, draw the shape and direction of the magnetic field produced by the
 ![diagram — official paper figure (qp.pdf p.14) — shared with asset_6_a_diagram_stem](assets/asset_6_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > single circle centred on the wire and parallel to the allow gap where circle
 > plane of the card; crosses wire
@@ -381,7 +435,10 @@ On diagram 1, draw the shape and direction of the magnetic field produced by the
 Describe a method the student could use to show the shape of the magnetic field produced by the current in the wire.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > magnets, other current-
@@ -409,7 +466,10 @@ The student then removes the card and sets up a second wire next to the first wi
 ![diagram — official paper figure (qp.pdf p.15)](assets/asset_6_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: ignore references to poles
 > MP1. (both) wire(s) have magnetic fields around
@@ -444,7 +504,10 @@ A student uses this method to investigate the speed of sound in air. • set up 
 Give the name of the equipment that should be connected to the oscilloscope to detect the sound wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > microphone;
 
@@ -455,7 +518,10 @@ Give the name of the equipment that should be connected to the oscilloscope to d
 Determine the frequency of the sound wave. frequency = Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > determination of number of squares for 1 period by
 > finding average period from whole diagram;
@@ -483,7 +549,10 @@ Determine the frequency of the sound wave. frequency = Hz
 The wavelength of the sound wave is 27 cm. Calculate the speed of sound. speed of sound = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of speed = frequency × wavelength; seen or implied
 > dimensionally correct substitution; allow ecf from (b)(i)
@@ -500,7 +569,10 @@ The wavelength of the sound wave is 27 cm. Calculate the speed of sound. speed o
 Describe how the oscilloscope could be adjusted to show fewer wave cycles on the screen.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of adjusting timebase; however described
 > idea of decreasing timebase/eq; DOP
@@ -522,7 +594,10 @@ A binary star system has two nearby stars, which orbit each other in a circular 
 Suggest why the decreases in light intensity are not all the same.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that stars are not the same size / mass / brightness / ignore 'same intensity'
 > (absolute) magnitude/ luminosity /temperature /depends
@@ -537,7 +612,10 @@ Use the graph to determine the time period of the binary star system. time perio
 ![graph — official paper figure (qp.pdf p.18) — shared with asset_8_a_graph_stem](assets/asset_8_a_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any answer that rounds to 31 (years);
 
@@ -548,7 +626,10 @@ Use the graph to determine the time period of the binary star system. time perio
 One of the stars in this binary system has an orbital speed of 19 km/s. Calculate the orbital radius of this star. orbital radius = km
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion from years to seconds; allow conversion from
 > km/s to km/year
@@ -572,7 +653,10 @@ One of the stars in this binary system has an orbital speed of 19 km/s. Calculat
 A different binary star system is in a distant galaxy. When observed from the Earth, light from this galaxy has a longer wavelength than the wavelength of the light when it is emitted from the galaxy. Explain why this gives evidence for the Big Bang theory.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: ignore CMBR
 > ignore references to

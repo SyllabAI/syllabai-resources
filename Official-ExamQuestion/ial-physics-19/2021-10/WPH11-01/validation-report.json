@@ -1,0 +1,220 @@
+{
+ "schema": "syllabai.official-paper-questions.validation/0.2",
+ "generated_utc": "2026-11-26T10:05:35Z",
+ "series": "2021-10",
+ "paper": "01",
+ "gates": [
+  {
+   "gate": "G0-identity",
+   "status": "PASS",
+   "summary": "paper_id=pearson-edexcel:international-a-level:physics:wph11:2021-10:WPH11/01; series=2021-10; printed='October 2021; October 2021'; sha256 qp/ms match manifest: True; manifest variant '01' == requested '01': True",
+   "details": {
+    "qp_sha256": "94e8dd53f98e6162754780a83107d7feb9c56faf7c05702bd0d050ad08046207",
+    "ms_sha256": "373577fefb2709ff550ffd9a502efd1bfd4de58ff7ff5d29fda2019bbd80ed23",
+    "registry_paper_id": "pearson-edexcel:international-a-level:physics:wph11:2021-10:WPH11/01"
+   }
+  },
+  {
+   "gate": "G1-structure",
+   "status": "PASS",
+   "summary": "19 questions; Σ question totals=80/80; parts-sum == printed total for all questions: True",
+   "details": {
+    "mismatches": [],
+    "unattributed": [],
+    "inferred_totals": {},
+    "footer_gaps": [],
+    "image_only_pages": [],
+    "count_expected": null,
+    "blank_pages": [
+     15,
+     26,
+     27,
+     28
+    ]
+   }
+  },
+  {
+   "gate": "G2-D-disclosure",
+   "status": "PASS",
+   "summary": "provenance matches reality for all 36 parts (0 disclosed, 36 extracted at ≥0.95 5-gram): True",
+   "details": {
+    "violations": [],
+    "min_ratio": 1.0
+   }
+  },
+  {
+   "gate": "G3-mcq-integrity",
+   "status": "PASS",
+   "summary": "10 MCQ parts; all have printed A–D and MS-keyed answer: True; 0 drawing-option MCQ candidates (census, F94)",
+   "details": {
+    "issues": [],
+    "drawing_option_mcq_candidates": []
+   }
+  },
+  {
+   "gate": "G4-figure-resolution",
+   "status": "PASS",
+   "summary": "8 asset records cover every table/diagram/grid/apparatus mention: 7 cropped to assets/*.png (150 dpi), 1 remain crop-required; 2 parts without page anchor; 1 drawing-linearization gaps (census, F96)",
+   "details": {
+    "dangling": [],
+    "pages_unanchored": 2,
+    "crop_stats": {
+     "crops": 7,
+     "pending": 1,
+     "shared": 3
+    },
+    "drawing_gaps": [
+     {
+      "part": "6",
+      "probe": "N N N"
+     }
+    ]
+   }
+  },
+  {
+   "gate": "G5-answer-linkage",
+   "status": "PASS",
+   "summary": "MS linkage 33/36 (92%)",
+   "details": {
+    "unmatched": [
+     "13(b)(iii)",
+     "15",
+     "17(b)(iii)"
+    ]
+   }
+  },
+  {
+   "gate": "G6-registry-codes",
+   "status": "PASS",
+   "summary": "all emitted codes ∈ spec_point_resolution registry (151 codes) or documented gaps→review; 10 parts pending-llm tagging; 0 parts no-spec-point (terminal, documented per part)",
+   "details": {
+    "violations": [],
+    "allowed_gaps": []
+   }
+  },
+  {
+   "gate": "G7-solution-contract",
+   "status": "PASS",
+   "summary": "solution contract: solution_status explicit on 36/36 parts; authored_verified 36 with valid provenance 36/36; MS masquerade 0 (0 lawful); official_mark_scheme evidence present on 33/33 linked parts; mark_points sum == part marks everywhere: True; MS marks-column digit read for 33 parts, agrees with QP marks on 33; authored teaching coverage 36/33 linked parts (0 missing disclosed per part); 0 mark-point answer gaps (census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
+   "details": {
+    "missing_solution_status": [],
+    "bad_solution_status": [],
+    "provenance_violations": [],
+    "ms_masquerade": [],
+    "evidence_blocks": 33,
+    "authored_verified": 36,
+    "missing_sum": [],
+    "ms_marks_seen": 33,
+    "ms_marks_agree": 33,
+    "ms_marks_disagree": [],
+    "mp_answer_gap": []
+   }
+  }
+ ],
+ "negative_controls": [
+  {
+   "id": "N1-mark-bump",
+   "expected_gate": "G2-D/value-trace",
+   "detected": true
+  },
+  {
+   "id": "N2-paraphrase",
+   "expected_gate": "G2-D/edits[]",
+   "detected": true,
+   "target": "6"
+  },
+  {
+   "id": "N3-fake-spec-code",
+   "expected_gate": "G6",
+   "detected": true
+  },
+  {
+   "id": "N4-ms-verbatim-in-solution_md",
+   "expected_gate": "G7/masquerade",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N5-adapted-ms-in-solution_md",
+   "expected_gate": "G7/masquerade",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N6-authored-without-provenance",
+   "expected_gate": "G7/provenance",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N7-status-missing-cannot-pass",
+   "expected_gate": "G7/explicit-status",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N8-mark-point-sum-divergence",
+   "expected_gate": "G7/sum-law",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N9-wrong-part-linkage",
+   "expected_gate": "G7/provenance-identity",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "P1-authored-passes",
+   "expected_gate": "G7",
+   "positive": true,
+   "detected": true
+  },
+  {
+   "id": "P2-ms-evidence-accessible",
+   "expected_gate": "G7",
+   "positive": true,
+   "detected": true
+  },
+  {
+   "id": "P3-factual-overlap-allowed",
+   "expected_gate": "G7",
+   "positive": true,
+   "detected": true
+  }
+ ],
+ "review_queue": [
+  {
+   "part": "6",
+   "reason": "drawing-linearization in problem_md without figure asset (F96)"
+  },
+  {
+   "part": "13(a)",
+   "reason": "figure crop required (diagram, page 10)"
+  },
+  {
+   "part": "13(b)(iii)",
+   "reason": "answer not auto-linked to MS"
+  },
+  {
+   "part": "15",
+   "reason": "answer not auto-linked to MS"
+  },
+  {
+   "part": "17(b)(iii)",
+   "reason": "answer not auto-linked to MS"
+  }
+ ],
+ "ocr_pages": [],
+ "wave24": {
+  "choice_script_restored": 6
+ },
+ "mcq_keys_applied": [],
+ "ms_link_overrides_applied": [],
+ "spec_tagging": {
+  "tagged": 26,
+  "parts": 36,
+  "pending_llm": 10,
+  "no_spec_point": 0
+ }
+}

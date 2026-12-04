@@ -1,6 +1,6 @@
 # 4PH1/1P — 2025-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2025-06:4PH1/1P` · qp sha256 `04d05027f1178eb5…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2025-06:4PH1/1P` · qp sha256 `04d05027f1178eb5…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -15,7 +15,10 @@ Ice hockey is a team sport played on ice. Players try to hit a disc called a puc
 State the formula linking average speed, distance moved and time taken.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (average) speed = distance (travelled) / time allow standard symbols and
 > (taken); rearrangements e.g. s = vt
@@ -29,7 +32,10 @@ State the formula linking average speed, distance moved and time taken.
 The puck travels at a constant speed of 2.8 m/s. Calculate the distance moved by the puck in a time of 3.5 s. distance moved = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -48,7 +54,10 @@ Draw a labelled arrow on diagram 2 to show the force of friction acting on the p
 ![diagram — official paper figure (qp.pdf p.5) — shared with asset_1_b_diagram_stem](assets/asset_1_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > horizontal arrow drawn acting to the left; label not needed for the
 > mark but reject
@@ -63,7 +72,10 @@ Draw a labelled arrow on diagram 2 to show the force of friction acting on the p
 Explain how the force of friction changes the velocity of the puck.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > speed / velocity will decrease; allow puck slows down,
 > decelerates
@@ -93,7 +105,10 @@ Table 1 gives some possible names for object X and object Y. Complete the table 
 ![table — official paper figure (qp.pdf p.7)](assets/asset_2_a_i_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct row;;; reject mark for row if
 > more than one tick
@@ -111,7 +126,10 @@ Table 1 gives some possible names for object X and object Y. Complete the table 
 Give the name of the force that causes one object to orbit another object in space.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > gravity; allow gravitational
 > (force/pull/attraction)
@@ -131,7 +149,10 @@ Give the name of the galaxy that contains the Sun and the stars shown in table 2
 ![table — official paper figure (qp.pdf p.8)](assets/asset_2_b_i_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (the) Milky Way (galaxy);
 
@@ -144,7 +165,10 @@ Explain how the stars in table 2 can be classified according to their colour.
 ![table — official paper figure (qp.pdf p.8) — shared with 2(b)(i)](assets/asset_2_b_i_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that colour depends on temperature; allow idea that colour is
 > how hot/cold the star is
@@ -163,7 +187,10 @@ Explain how the stars in table 2 can be classified according to their colour.
 Describe the likely future evolution of Antares.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > supernova; −1 if order of stages is
 > incorrect or incorrect
@@ -181,7 +208,10 @@ Describe the likely future evolution of Antares.
 Describe what additional information is needed to predict the next evolutionary stage for Vega.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that evolution depends on mass; idea that it depends on
 > relative to the Sun; the solar mass(es) of
@@ -204,7 +234,10 @@ A student builds this electric circuit to measure the temperature of a room. 6.0
 Explain why the reading on the voltmeter is 2.1 V.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > components are connected in series; ignore voltmeter is in
 > parallel (with the
@@ -220,7 +253,10 @@ Explain why the reading on the voltmeter is 2.1 V.
 The resistor in the circuit has a resistance of 290 Ω. Calculate the current in the resistor. Use the formula voltage = current × resistance current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct substitution into V = I × R;
 > rearrangement; allow ecf from incorrect
@@ -242,7 +278,10 @@ The resistor in the circuit has a resistance of 290 Ω. Calculate the current in
 State the reading on the ammeter. ammeter reading = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > same answer as (ii); expect 0.0072 (A)
 > allow if rounded
@@ -256,7 +295,10 @@ State the reading on the ammeter. ammeter reading = A
 Calculate the resistance of the thermistor. resistance = Ω
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct substitution into V = I × R; allow ecf from current
 > in (ii) or (iii)
@@ -279,7 +321,10 @@ Calculate the resistance of the thermistor. resistance = Ω
 Explain this observation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > thermistor/circuit resistance decreases (as
 > temperature increases);
@@ -301,7 +346,10 @@ Explain this observation.
 The student wants to use the circuit as a temperature‑measuring device. They have this additional equipment • a large beaker • water at different temperatures • a thermometer Describe what measurements the student needs to take so that the circuit could be used as a temperature‑measuring device. Assume that the thermistor in the circuit is waterproof. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: ignore methods
 > involving adding bulbs
@@ -336,7 +384,10 @@ This question is about the process of controlled nuclear fission in a nuclear re
 In a nuclear reactor, uranium‑235 nuclei are split to produce daughter nuclei and neutrons. State what else is released in nuclear fission that makes the process useful in a nuclear reactor.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (kinetic/thermal/heat) energy; condone nuclear energy
 > condone energy as
@@ -355,7 +406,10 @@ What is the function of the control rods in a nuclear reactor?
 - **(D)** split neutrons
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (absorb excess neutrons);
 > B is incorrect because neutrons cannot be created
@@ -375,7 +429,10 @@ What is the function of the moderator in a nuclear reactor?
 - **(D)** speed up neutrons
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (slow down neutrons);
 > A is incorrect because this would not affect the
@@ -392,7 +449,10 @@ What is the function of the moderator in a nuclear reactor?
 State what is meant by the term ionising radiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea (that radiation can) remove electrons from condone idea (that
 > atoms/molecules; radiation) turns
@@ -411,7 +471,10 @@ State what is meant by the term ionising radiation.
 State what is meant by the term random process.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that it is not possible to know when nuclei will allow idea that decay is
 > decay; unpredictable / has no
@@ -427,7 +490,10 @@ The diagram shows some parts of a nuclear reactor. shielding coolant out reactor
 ![diagram — official paper figure (qp.pdf p.16)](assets/asset_4_d_iii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that radiation (emitted in the reactor) is allow named harmful
 > harmful; effect e.g. cell damage,
@@ -453,7 +519,10 @@ The diagram shows a simple direct current (d.c.) electric motor. coil magnet mag
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_5_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any six from:
 > MP1. current/coil has magnetic field; allow coil becomes an
@@ -497,7 +566,10 @@ Two students do an experiment to determine their power when running up a set of 
 Give a reason why the times recorded may not be accurate.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that reaction time is an issue / eq; allow student (A)
 > starts/stops stopwatch
@@ -515,7 +587,10 @@ Give a reason why the times recorded may not be accurate.
 Student B has a mass of 67 kg. Show that student B gains about 3000 J of energy in her gravitational store when she runs up the set of steps.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > selection of GPE = mgh; condone omitting factor
 > of 24 for this mark only
@@ -539,7 +614,10 @@ The table shows the times recorded for student B. Time in s 4.28 4.95 4.65 Calcu
 ![table — official paper figure (qp.pdf p.21)](assets/asset_6_b_ii_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of mean;
 > rounded to 3s.f.; independent mark
@@ -554,7 +632,10 @@ The table shows the times recorded for student B. Time in s 4.28 4.95 4.65 Calcu
 Calculate the mean power of student B transferring energy to her gravitational store as she runs up the steps. mean power = W
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into P = E/t; allow ecf from (i) and
 > (ii)
@@ -572,7 +653,10 @@ The students extend their investigation by calculating the power for students of
 ![graph — official paper figure (qp.pdf p.22)](assets/asset_6_c_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: ignore students are
 > correct / incorrect
@@ -615,7 +699,10 @@ The pressure of the water acts on these bubbles. The diagrams show the forces th
 ![diagram — official paper figure (qp.pdf p.23)](assets/asset_7_a_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1
 > D; ( )
@@ -635,7 +722,10 @@ The diagram shows the air bubbles rising to the surface of the water in a contai
 ![diagram — official paper figure (qp.pdf p.24)](assets/asset_7_a_ii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure decreases as bubbles get nearer to the allow RA
 > surface; allow less pressure at
@@ -662,7 +752,10 @@ The diagram shows the air bubbles rising to the surface of the water in a contai
 A teacher does a demonstration using an inflated balloon and a board with many sharp nails. balloon board with sharp nails The teacher pushes the balloon onto the board of nails. The balloon does not pop. The teacher then pops the balloon using a single nail. Explain why the balloon does not pop when pushed onto the board of nails.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that board of nails increases the area that
 > force is being applied;
@@ -690,7 +783,10 @@ A student uses a ripple tank to investigate water waves. Diagram 1 shows the rip
 The waves on the surface of the water are transverse. State what is meant by a transverse wave. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > oscillations / vibrations;
 > perpendicular to direction of wave/travel/energy; allow 90 degrees, right
@@ -705,7 +801,10 @@ The waves on the surface of the water are transverse. State what is meant by a t
 ![diagram — official paper figure (qp.pdf p.27) — shared with asset_8_b_diagram_stem](assets/asset_8_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > measurement of 0.9-1.1 cm;
 > use of scale factor to give 1.8-2.2 (cm); allow 2 (cm)
@@ -719,7 +818,10 @@ The waves on the surface of the water are transverse. State what is meant by a t
 The dipper moves up and down with a frequency of 15 Hz. Calculate the speed of the waves. wave speed = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of cm to m; allow ÷100 seen anywhere
 > substitution into v = f × λ; allow ecf from (i)
@@ -741,7 +843,10 @@ The student then makes the dipper move horizontally to the right at constant spe
 ![diagram — official paper figure (qp.pdf p.28)](assets/asset_8_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > frequency is greater (at point X);
 > {wavefronts / peaks / crests} closer together; allow wavefronts more
@@ -766,7 +871,10 @@ A protactinium generator is a device that can produce samples of an isotope call
 The teacher uses a radiation detector to detect the radiation emitted from the protactinium‑234m. Give the name of a suitable radiation detector.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Geiger-Muller tube; allow GM tube, Geiger-
 > Muller (detector), GM
@@ -780,7 +888,10 @@ The teacher uses a radiation detector to detect the radiation emitted from the p
 Give two safety precautions to minimise the risk of harm to the teacher from the radiation emitted by the protactinium generator. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. increase distance from source; allow stay 2m away,
@@ -802,7 +913,10 @@ Give two safety precautions to minimise the risk of harm to the teacher from the
 The initial count rate is 840 counts per second. Calculate the expected count rate after 140 seconds. count rate = counts per second
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > recognition that 140s is 2 half-lives;
 > correct final evaluation;
@@ -817,7 +931,10 @@ The initial count rate is 840 counts per second. Calculate the expected count ra
 The activity of an isotope is the total amount of radiation emitted each second. The teacher estimates that only 5% of the total radiation emitted is detected by the radiation detector. Estimate the activity of the isotope when the count rate is 840 counts per second. Give the unit. activity = unit =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct use of 5%;
 > evaluation; 1680, 168 scores this
@@ -844,7 +961,10 @@ A student investigates the magnetic force on a current‑carrying metal rod. The
 The student can increase the current in the metal rod up to a maximum of 5.0 A. Suggest why the student should only have the power supply switched on for short periods of time.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore comments
 > relating to electric
@@ -865,7 +985,10 @@ The student can increase the current in the metal rod up to a maximum of 5.0 A. 
 Before the power supply is switched on, the reading of the balance is 194.95 g. After the power supply is switched on, the reading of the balance is 193.80 g. Calculate the force exerted on the current‑carrying rod by the magnet. force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of change in mass;
 > conversion of g to kg;
@@ -891,7 +1014,10 @@ Plot the student’s results on the grid.
 ![grid — official paper figure (qp.pdf p.35)](assets/asset_10_c_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all points plotted correctly to within ½ small
 > square;
@@ -903,7 +1029,10 @@ Plot the student’s results on the grid.
 Draw the line of best fit. 196.00 195.75 195.50 195.25 Balance 195.00 reading in g 194.75 194.50 194.25 194.00 0.00 0.50 1.00 1.50 2.00 2.50 3.00 Current in A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > continuous straight line of best fit; allow ecf from incorrect
 > plotting in (i)
@@ -919,7 +1048,10 @@ The student changes the connections between the metal rod and the power supply t
 ![graph — official paper figure (qp.pdf p.35) — shared with asset_10_c_i_grid](assets/asset_10_c_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight line drawn of positive gradient;
 > line starts at same mass reading for zero current
@@ -945,7 +1077,10 @@ Fluorescent tube lamps can be used in schools and office buildings for lighting.
 State what is meant by the term voltage.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > energy (transferred) per unit charge (passed); allow V = E/Q only if all
 > terms defined
@@ -963,7 +1098,10 @@ State what is meant by the term voltage.
 The large voltage causes electrons to accelerate from the negative electrode towards the positive electrode. An electron gains 1.0 × 10⁻¹⁶ J of energy when it accelerates between the electrodes. Show that the voltage between the electrodes is about 600 V. [magnitude of electron charge = 1.6 × 10⁻¹⁹ C]
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into E = Q × V;
 > rearrangement;
@@ -980,7 +1118,10 @@ The large voltage causes electrons to accelerate from the negative electrode tow
 The electron gains 1.0 × 10⁻¹⁶ J of energy in its kinetic store when it accelerates from the negative electrode to the positive electrode. Calculate the speed of an electron when it reaches the positive electrode. Assume the electron is initially at rest. [electron mass = 9.1 × 10–31 kg] speed = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into KE = ½ × m × v²;
 > rearrangement for v2;
@@ -1003,7 +1144,10 @@ The electron gains 1.0 × 10⁻¹⁶ J of energy in its kinetic store when it ac
 Suggest why the tube must have a fluorescent coating for the lamp to operate effectively.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that humans can’t see ultraviolet;
 > fluorescent coating emits/produces visible light; allow idea that coating
@@ -1017,7 +1161,10 @@ Suggest why the tube must have a fluorescent coating for the lamp to operate eff
 Explain why the fluorescent tube lamp is dangerous if the fluorescent coating becomes damaged.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea that mercury/ultraviolet would escape

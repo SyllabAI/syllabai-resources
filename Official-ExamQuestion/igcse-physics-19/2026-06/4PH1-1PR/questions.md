@@ -1,6 +1,6 @@
 # 4PH1/1PR — 2026-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2026-06:4PH1/1PR` · qp sha256 `84e4226ba5f80cc7…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2026-06:4PH1/1PR` · qp sha256 `84e4226ba5f80cc7…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -11,7 +11,10 @@ The diagram shows the orbits of some of the objects in the solar system. D A Not
 Give the names of objects A, B, C and D. A B C D
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A = Sun; allow star
 > allow named star
@@ -29,7 +32,10 @@ Give the names of objects A, B, C and D. A B C D
 The Sun is a main sequence star. Describe the future evolution of the Sun after it leaves the main sequence.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Sun will become a red giant; reject ‘red supergiant’
 > reject ‘super red giant’
@@ -61,7 +67,10 @@ Identify the mistakes in the student’s diagram. You may draw on the diagram to
 ![diagram — official paper figure (qp.pdf p.6) — shared with asset_2_a_diagram_stem](assets/asset_2_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > central line should not be drawn / does not exist; allow if seen on
 > diagram
@@ -81,7 +90,10 @@ Identify the mistakes in the student’s diagram. You may draw on the diagram to
 Give the name of a piece of equipment that can be used to show the direction of a magnetic field.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (plotting) compass(es); allow use of (bar)
 > suspended magnet with
@@ -99,7 +111,10 @@ Which of these will not experience a magnetic force when at rest in a magnetic f
 - **(D)** iron bar
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (plastic rod);
 > B is incorrect because a bar magnet has its own
@@ -115,7 +130,10 @@ Which of these will not experience a magnetic force when at rest in a magnetic f
 A teacher demonstrates magnetism by placing a strong magnet above some small nails made from steel. The steel nails are attracted to the magnet and stick to it. The teacher removes the steel nails from the magnet and puts the magnet away. A student observes that the steel nails are attracted to each other and stick together, even though the magnet is no longer present. Explain this observation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > steel is a hard magnetic material / magnetically ignore hard magnet
 > hard;
@@ -136,7 +154,10 @@ Photograph 1 shows a water bath with its plastic lid. Water is placed in the wat
 The water bath is connected to mains electricity. Mains electricity provides alternating current (a.c.). Describe what is meant by the term alternating current (a.c.).
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that current changes direction; allow current in both
 > directions
@@ -154,7 +175,10 @@ The water bath is connected to mains electricity. Mains electricity provides alt
 720 000 J of energy is transferred to the heating element in the water bath in a time of 30 minutes. Calculate the power of the heating element. power = W
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion from minutes to seconds; allow 1800 seen
 > allow 30 × 60 seen
@@ -182,7 +206,10 @@ The water bath is connected to mains electricity. Mains electricity provides alt
 A technician switches on the water bath before a science lesson so that the water has enough time to reach a temperature of 60 °C. The technician also covers the water bath with the plastic lid, as shown in photograph 2. Photograph 2 Explain why the lid reduces the time taken for the water in the water bath to reach a temperature of 60 °C.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from: accept heat for thermal
 > energy throughout
@@ -221,7 +248,10 @@ Add a labelled arrow to diagram 1 to show the amplitude of the microwave.
 ![diagram — official paper figure (qp.pdf p.11) — shared with asset_4_a_diagram_stem](assets/asset_4_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > labelled arrow drawn between distance axis up to a
 > crest or down to a trough;
@@ -235,7 +265,10 @@ Add a labelled arrow to diagram 1 to show the wavelength of the microwave.
 ![diagram — official paper figure (qp.pdf p.11) — shared with asset_4_a_diagram_stem](assets/asset_4_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > labelled arrow drawn between two adjacent crests allow equivalent arrow
 > or two adjacent troughs; drawn between any two
@@ -250,7 +283,10 @@ Add a labelled arrow to diagram 1 to show the wavelength of the microwave.
 The transmitter emits microwaves that travel towards the receiver. State the number of complete waves received by the receiver in one second. number =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1(.0) × 10¹⁰; allow 10 000 000 000
 > allow 1010 by itself
@@ -263,7 +299,10 @@ The transmitter emits microwaves that travel towards the receiver. State the num
 The teacher positions the receiver so that the distance between the receiver and the transmitter is equal to 15 wavelengths. Calculate the distance between the receiver and the transmitter. distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into v = f × λ; allow re-arrangement
 > and substitution in
@@ -295,7 +334,10 @@ The teacher changes the position of the receiver and adds a metal sheet to the d
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_4_b_iii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > waves are reflected (by metal sheet);
 > reference to or drawing on diagram showing initial judge by eye
@@ -330,7 +372,10 @@ Which of these particles flow in an electric current in solid metallic conductor
 - **(D)** positively charged protons
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (negatively charged electrons);
 > B is incorrect because protons are positively charged
@@ -351,7 +396,10 @@ What is the definition of electric current?
 - **(D)** rate of flow of charge  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (rate of flow of charge);
 > A is incorrect because this is the definition of
@@ -367,7 +415,10 @@ What is the definition of electric current?
 Identify the independent variable, the dependent variable and a control variable in the student’s investigation. independent variable dependent variable control variable
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > independent variable = number of resistors; ignore resistance
 > dependent variable = current;
@@ -382,7 +433,10 @@ Identify the independent variable, the dependent variable and a control variable
 Give a reason why the student includes the switch in the circuit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that it prevents overheating (of the circuit or or allow idea that resistance
 > the wires or the battery); might change if circuit is
@@ -399,7 +453,10 @@ Draw a suitable circuit diagram showing how the components in the method should 
 ![diagram — official paper figure (qp.pdf p.15)](assets/asset_5_c_iii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all four components in a complete circuit with circuit must include two
 > battery; resistors, switch and
@@ -421,7 +478,10 @@ The table shows the student’s results. Number of resistors Current in A 1 0.50
 ![table — official paper figure (qp.pdf p.16)](assets/asset_5_c_iv_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that as number of resistors increases, the ignore negative
 > current decreases; correlation
@@ -439,7 +499,10 @@ Discuss whether a bar chart or a line graph is most appropriate for displaying t
 ![graph — official paper figure (qp.pdf p.15) — shared with 5(c)(iii)](assets/asset_5_c_iii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: allow discrete, not
 > continuous and categoric
@@ -473,7 +536,10 @@ In which of these does nuclear fusion take place naturally?
 - **(D)** in the human body
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (in stars);
 > A is incorrect because this is not a natural process
@@ -489,7 +555,10 @@ In which of these does nuclear fusion take place naturally?
 Describe the process of nuclear fusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reference to combining nuclei however expressed; allow hydrogen or protons
 > for nuclei
@@ -509,7 +578,10 @@ Describe the process of nuclear fusion.
 Explain the conditions required for nuclear fusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: allow particles for nuclei
 > condone atoms for nuclei
@@ -536,7 +608,10 @@ A student does an experiment to determine the density of air.
 The volume of water collected in the tray is equal to the volume of the inflated balloon. Describe how the student could accurately measure the volume of water collected in the tray.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > NB only allow marks from
 > one of the three alternate
@@ -564,7 +639,10 @@ The volume of water collected in the tray is equal to the volume of the inflated
 Give a reason why the measured volume of water in the tray may be different from the volume of the inflated balloon.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: ignore idea of balloon
 > having thickness
@@ -594,7 +672,10 @@ Give a reason why the measured volume of water in the tray may be different from
 The student removes the inflated balloon from the bucket and dries the balloon. The student places the inflated balloon on a sensitive balance and measures the mass of the inflated balloon. The student then bursts the balloon. Describe how the student should use the burst balloon to determine the mass of air that was inside the inflated balloon.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > measure mass of burst balloon;
 > subtract mass of burst balloon from mass of inflated accept ‘find the
@@ -612,7 +693,10 @@ The table shows the student’s results. Volume of water displaced by 4350 cm³ 
 ![table — official paper figure (qp.pdf p.19)](assets/asset_7_c_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into ρ = m/V;
 > evaluation; POT – 1
@@ -638,7 +722,10 @@ The table shows the student’s results. Volume of water displaced by 4350 cm³ 
 Give two ways of testing the reliability of the density value obtained from the student’s results. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. repeating the (whole) experiment again; unsupported “take
@@ -665,7 +752,10 @@ The graph shows how the average kinetic energy of a single gas molecule varies w
 ![graph — official paper figure (qp.pdf p.21)](assets/asset_8_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (at absolute zero) the particles in the gas stop
 > moving;
@@ -686,7 +776,10 @@ Diagram 1 shows a sample of gas in a syringe. gas molecules Diagram 1 The volume
 ![diagram — official paper figure (qp.pdf p.22)](assets/asset_8_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FOUR from:
 > correct reference to p₁V₁=p₂V₂;
@@ -707,7 +800,10 @@ Diagram 1 shows a sample of gas in a syringe. gas molecules Diagram 1 The volume
 Another sample of gas has a temperature of 100 °C and a pressure of 140 kPa. The gas is cooled and its temperature decreases by 65 °C. The volume of the gas does not change. Calculate the new pressure of the gas. new pressure = kPa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of new temperature in °C; allow 35 seen anywhere
 > in working
@@ -743,7 +839,10 @@ This question is about refraction.
 Use a protractor to determine the angle of incidence at the point where the ray of blue light enters the prism. angle of incidence = degrees
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 50 (degrees); allow 48-52 (degrees)
 
@@ -754,7 +853,10 @@ Use a protractor to determine the angle of incidence at the point where the ray 
 Show that the refractive index of the glass the prism is made from is about 1.5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into n = sin(i)/sin(r); allow ecf from (i)
 > evaluation to 3 or more s.f.; condone reverse
@@ -779,7 +881,10 @@ The refractive index of red light in glass is lower than the refractive index of
 ![diagram — official paper figure (qp.pdf p.25)](assets/asset_9_a_iii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ray drawn refracting with a larger angle of ray should be drawn
 > refraction but not greater than the angle of above dashed line and
@@ -799,7 +904,10 @@ Give a reason why the student does not start the scales on the graph at zero.
 ![graph — official paper figure (qp.pdf p.26) — shared with asset_9_b_graph_stem](assets/asset_9_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that plotted points would occupy a very small accept idea that
 > area of the grid; labelling axes too far
@@ -814,7 +922,10 @@ Give a reason why the student does not start the scales on the graph at zero.
 The student thinks one of the data points is anomalous. Draw a circle around the anomalous data point.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > data point at 5.3 × 10⁻⁷ m circled; allow any other clear
 > indication
@@ -828,7 +939,10 @@ Draw the curve of best fit on the graph.
 ![graph — official paper figure (qp.pdf p.26) — shared with asset_9_b_graph_stem](assets/asset_9_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > smooth curve of best fit drawn passing through all
 > data points except anomaly; allow curve passing
@@ -859,7 +973,10 @@ What is a beta particle?
 - **(D)** helium nucleus
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (high energy electron);
 > B is incorrect because this is neutron radiation
@@ -873,7 +990,10 @@ What is a beta particle?
 A beta particle can be produced during radioactive decay. When a neutron decays into a proton, a beta particle is produced. Complete the nuclear equation for this process. n → p + β
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > mass and atomic numbers correct for neutron;
 > mass and atomic numbers correct for proton;
@@ -890,7 +1010,10 @@ The table gives some statements about the sheet of aluminium after the beta part
 ![table — official paper figure (qp.pdf p.28)](assets/asset_10_c_i_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all three rows correct = 2 marks;; reject row if more than
 > one tick
@@ -904,7 +1027,10 @@ The table gives some statements about the sheet of aluminium after the beta part
 Just before travelling through the sheet of aluminium, the beta particle has a speed of 3.2 × 10⁷ m/s. Just after travelling through the sheet of aluminium, the beta particle has a speed of 2.5 × 10⁷ m/s. The sheet of aluminium has a thickness of 0.60 mm. Show that the magnitude of the acceleration of the beta particle as it travels through the sheet of aluminium is about 3 × 10¹⁷ m/s².
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of mm to m;
 > substitution into v² = u² + 2as; ignore POT on speeds until
@@ -933,7 +1059,10 @@ Just before travelling through the sheet of aluminium, the beta particle has a s
 The beta particle has a mass of 9.1 × 10–31 kg. Calculate the decrease in the kinetic energy of the beta particle as it travels through the sheet of aluminium. decrease in kinetic energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow alternative method
 > of using F = ma and W = Fd
@@ -976,7 +1105,10 @@ Sky diving is a sport that involves jumping out of an aeroplane high above the g
 The weight of the sky diver is 850 N. Calculate the mass of the sky diver. Use the formula weight = mass × gravitational field strength mass = kg
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution OR rearrangement; allow use of g = 9.8,
 > 9.81 N/kg
@@ -993,7 +1125,10 @@ The weight of the sky diver is 850 N. Calculate the mass of the sky diver. Use t
 After falling for a short period of time, an upward force of 250 N acts on the sky diver due to air resistance. Calculate the acceleration of the sky diver when the upward force is 250 N. acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of resultant force; allow 600 (N) seen
 > anywhere in working
@@ -1021,7 +1156,10 @@ Explain how the acceleration of the sky diver changes after the parachute opens.
 ![graph — official paper figure (qp.pdf p.32) — shared with asset_11_b_graph_stem](assets/asset_11_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: accept acceleration for
 > deceleration throughout
@@ -1054,7 +1192,10 @@ Use the graph to estimate the distance the sky diver falls in the first 4.0 s af
 ![graph — official paper figure (qp.pdf p.32) — shared with asset_11_b_graph_stem](assets/asset_11_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > distance = area under line; seen explicitly or
 > implied by working

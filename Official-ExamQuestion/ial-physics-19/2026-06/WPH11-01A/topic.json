@@ -1,0 +1,2070 @@
+{
+ "schema": "syllabai.official-paper-questions/0.3",
+ "generated_utc": "2026-11-26T10:11:20Z",
+ "generator": "official_examq_extract.py v0.38.0 (ADR-039) series=2026-06 paper=01A",
+ "paper_id": "pearson-edexcel:international-a-level:physics:wph11:2026-06:WPH11/01A",
+ "source": {
+  "qp_sha256": "11018e298458c7752394269a29d12af4aea7893865cf4a4a304cc78adcc12b7f",
+  "ms_sha256": "e981efe24586d6c5f2f0d5b253bd5c9894023384d3602ac916b5b70fcd295357",
+  "series": "2026-06",
+  "printed": "May 2026",
+  "archive": [
+   "Paperlords (paperlords.org archive CDN)",
+   "Paperlords (paperlords.org archive CDN)"
+  ]
+ },
+ "paper_info": {
+  "code": "WPH11/01A",
+  "session": "2026-06",
+  "total_marks": 80,
+  "course_id": "ial-physics-19"
+ },
+ "questions": [
+  {
+   "id": "WPH11-01A-01",
+   "question_number": 1,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "Which of the following is a vector quantity? A mass B momentum C temperature D time",
+   "parts": [
+    {
+     "part_number": "1",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "Which of the following is a vector quantity?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "mass",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "momentum",
+       "is_correct": true
+      },
+      {
+       "label": "C",
+       "text_md": "temperature",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "time",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: B.** Momentum is defined as mass multiplied by velocity, and velocity is a vector, so momentum inherits a direction: p = mv is a vector quantity. A is wrong because mass is a pure amount of matter with no direction — a scalar. C is wrong because temperature has no direction in space — a scalar measured in kelvin or degrees Celsius. D is wrong because time does not point anywhere in space — a scalar. Only momentum of the four carries both a magnitude and a direction through the velocity it contains.",
+     "mark_points": [
+      {
+       "id": "2026-06-1-MP1",
+       "marks": 1,
+       "text_md": "Answer B: momentum"
+      }
+     ],
+     "source_page": 2,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is B (momentum)\nA is not correct because mass is a scalar quantity\nC is not correct because temperature is a scalar quantity\nD is not correct because time is a scalar quantity",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:1"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-02",
+   "question_number": 2,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "Which of the following is a correct unit for acceleration? A kg m s−1 B kg m s−2 C N kg−1 D N m s−1",
+   "parts": [
+    {
+     "part_number": "2",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "Which of the following is a correct unit for acceleration?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "kg m s⁻¹",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "kg m s⁻²",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "N kg⁻¹",
+       "is_correct": true
+      },
+      {
+       "label": "D",
+       "text_md": "N m s⁻¹",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: C.** Acceleration is measured in m s−2, and Newton's second law F = ma fixes how the units combine: the newton is kg m s−2, so dividing both sides by the mass gives a = F ÷ m with the unit N kg−1 — the unit the formula sheet itself prints for gravitational field strength g. A is wrong because kg m s−1 is the unit of momentum (and of impulse). B is wrong because kg m s−2 is the unit of force, not of acceleration. D is wrong because N m s−1 assembles to units of power: a newton-metre is a joule, and a joule per second is a watt.",
+     "mark_points": [
+      {
+       "id": "2026-06-2-MP1",
+       "marks": 1,
+       "text_md": "Answer C: N kg−1"
+      }
+     ],
+     "source_page": 2,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is C (N kg-1)\nA is not correct because this is a unit for momentum\nB is not correct because this the unit for force\nD is not correct because this is a unit for power",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:2"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-03",
+   "question_number": 3,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A student determines a value for the acceleration due to gravity by dropping a steel ball from rest through the air. The student ignored air resistance. Which of the following are the only two quantities required? A diameter of the ball and viscosity of the air B distance the ball falls and time taken C final velocity of the ball and viscosity of the air D mass of the ball and the final velocity of the ball",
+   "parts": [
+    {
+     "part_number": "3",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A student determines a value for the acceleration due to gravity by dropping a steel ball from rest through the air. The student ignored air resistance. Which of the following are the only two quantities required?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "diameter of the ball and viscosity of the air",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "distance the ball falls and time taken",
+       "is_correct": true
+      },
+      {
+       "label": "C",
+       "text_md": "final velocity of the ball and viscosity of the air",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "mass of the ball and the final velocity of the ball",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: B.** With air resistance ignored the ball falls from rest with uniform acceleration g, and the uniform-acceleration equation for a fall from rest links exactly three quantities: the distance fallen, the time taken and the acceleration itself. Measuring the distance the ball falls and the time taken therefore fixes the acceleration due to gravity — and nothing else is needed. A is wrong because the diameter of the ball and the viscosity of the air belong to the Stokes'-law drag model, which the question excludes, and neither helps time the fall. C is wrong because the viscosity of the air again plays no role, and a final velocity without a distance or a time cannot pin the acceleration down. D is wrong because the mass cancels out of free-fall motion — all masses fall alike — so a mass and a final velocity still leave the acceleration undetermined.",
+     "mark_points": [
+      {
+       "id": "2026-06-3-MP1",
+       "marks": 1,
+       "text_md": "Answer B: distance the ball falls and time taken"
+      }
+     ],
+     "source_page": 2,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is B (Distance the ball falls and time taken)\nA is not correct because it would not be possible to determine acceleration due to\ngravity without further quantities\nC is not correct because it would not be possible to determine acceleration due to\ngravity without further quantities\nD is not correct because it would not be possible to determine acceleration due to\ngravity without further quantities",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:3"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-04",
+   "question_number": 4,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "The graph below shows the motion of a person of mass 80 kg walking a short distance. Velocity / m s–1 2 0 1 2 3 4 5 6 7 8 9 10 Time / s Which of the following is equal to the resultant force, in N, acting on the person between a time of 2 s and 7 s? A 80 g B 0 C 0.5 × (10 + 5) × 3 D 3",
+   "parts": [
+    {
+     "part_number": "4",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "The graph below shows the motion of a person of mass 80 kg walking a short distance. Velocity / m s–1 2 0 1 2 3 4 5 6 7 8 9 10 Time / s Which of the following is equal to the resultant force, in N, acting on the person between a time of 2 s and 7 s?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "80 g",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "0",
+       "is_correct": true
+      },
+      {
+       "label": "C",
+       "text_md": "0.5 × (10 + 5) × 3",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "3",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: B.** On the velocity-time graph of record the person walks at a steady 3 m s−1 from 2 s to 7 s — the line is horizontal there, so the gradient, which is the acceleration, is zero. Newton's second law then gives F = ma = 80 × 0 = 0 N: at constant velocity the weight and the normal contact force are balanced and the resultant force is zero. A is wrong because 80 g is the person's weight, a single force that is already balanced and contributes nothing to the resultant. C is wrong because 0.5 × (10 + 5) × 3 is the trapezium area under the whole graph — as plain chains, 10 + 5 = 15 and 0.5 × 15 × 3 = 22.5, the total distance of 22.5 m — not a force. D is wrong because 3 is just the magnitude of the walking velocity in m s−1, a quantity with the wrong units for a force.",
+     "mark_points": [
+      {
+       "id": "2026-06-4-MP1",
+       "marks": 1,
+       "text_md": "Answer B: 0"
+      }
+     ],
+     "source_page": 3,
+     "assets": [
+      {
+       "id": "asset_4_graph",
+       "kind": "crop",
+       "mention": "graph",
+       "source": "qp.pdf",
+       "page": 3,
+       "review": false,
+       "path": "assets/asset_4_q_graph_stem.png",
+       "render": "vector",
+       "text_coverage": 0.191,
+       "shared": true,
+       "ref_part": "asset_4_q_graph_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is B (0 N)\nA is not correct because this is their weight\nC is not correct because this is the distance travelled\nD is not correct because the magnitude of this number is the magnitude of their\nvelocity",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:4"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-05",
+   "question_number": 5,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "Which of the following gives the stiffness of the spring? A 5N × 4m 5N B 4m 4m C 5N D 0.5 × 5 N × 4 m",
+   "parts": [
+    {
+     "part_number": "5",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "Which of the following gives the stiffness of the spring? 5N 4m 4m 5N",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "5N × 4m",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "",
+       "is_correct": true
+      },
+      {
+       "label": "C",
+       "text_md": "",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "0.5 × 5 N × 4 m",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: B — the fraction 5 N ÷ 4 m.** Stiffness is defined as the force divided by the extension it produces. The graph of record is a straight line through the origin reaching 5 N at an extension of 4 m, so as a plain chain the stiffness is 5 ÷ 4 = 1.25 N per m — exactly the printed fraction of option B. A is wrong because 5 N × 4 m multiplies where the definition divides, giving N m — the unit of energy, not of stiffness. C is wrong because it inverts the ratio to 4 m ÷ 5 N, giving metres per newton. D is wrong because 0.5 × 5 N × 4 m = 10 J is the triangular area under the force-extension graph — the energy stored — not the stiffness.",
+     "mark_points": [
+      {
+       "id": "2026-06-5-MP1",
+       "marks": 1,
+       "text_md": "Answer B:"
+      }
+     ],
+     "source_page": 4,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is B (\n5N\n)\n4m\nA is not correct because stiffness = force / extension\nC is not correct because stiffness = force / extension\nD is not correct because stiffness = force / extension",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:5"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-06",
+   "question_number": 6,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A force of 5 N is applied to the spring. Which of the following gives the energy stored, in J, in the spring? A 5N × 4m 5N B 4m 4m C 5N D 0.5 × 5 N × 4 m",
+   "parts": [
+    {
+     "part_number": "6",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A force of 5 N is applied to the spring. Which of the following gives the energy stored, in J, in the spring? 5N 4m 4m 5N",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "5N × 4m",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "0.5 × 5 N × 4 m",
+       "is_correct": true
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: D.** The energy stored in a stretched spring is the area under its force-extension graph. The graph of record is a straight line from the origin to 5 N at 4 m, so the area is the triangle with base 4 m and height 5 N: the printed option D, 0.5 × 5 N × 4 m — as a plain chain, 0.5 × 5 × 4 = 10 J of stored energy. A is wrong because 5 N × 4 m = 20 J treats the area as a full rectangle, twice the stored energy, dropping the one-half that comes from the force growing linearly from zero. B is wrong because 5 N ÷ 4 m is the stiffness of the spring, not an energy. C is wrong because 4 m ÷ 5 N is the reciprocal stiffness with the wrong units altogether. Only the one-half-times-base-times-height form matches the area of the triangular graph.",
+     "mark_points": [
+      {
+       "id": "2026-06-6-MP1",
+       "marks": 1,
+       "text_md": "Answer D: 0.5 × 5 N × 4 m"
+      }
+     ],
+     "source_page": 4,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is D (0.5 × 5 N × 4 m)\nA is not correct because energy stored is the area under the graph\nB is not correct because energy stored is the area under the graph\nC is not correct because energy stored is the area under the graph",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:6"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-07",
+   "question_number": 7,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A ball of weight 8 N falls through the air. A horizontal wind exerts a force of 15 N on the ball. Which of the following is the magnitude of the resultant force on the ball? You should ignore air resistance. A 7N B 13 N C 17 N D 23 N",
+   "parts": [
+    {
+     "part_number": "7",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A ball of weight 8 N falls through the air. A horizontal wind exerts a force of 15 N on the ball. Which of the following is the magnitude of the resultant force on the ball? You should ignore air resistance.",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "7N",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "13 N",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "17 N",
+       "is_correct": true
+      },
+      {
+       "label": "D",
+       "text_md": "23 N",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: C.** The weight of 8 N acts vertically downwards and the wind force of 15 N acts horizontally, so the two forces are perpendicular. The resultant therefore follows from Pythagoras' theorem on the 8-15 right-angled triangle: as plain chains, 8 × 8 = 64 and 15 × 15 = 225, summing to 289, and the printed square root of record is 17 N. A is wrong because 7 N would be the resultant if the two forces acted along one line in opposite directions: 15 − 8 = 7. B is wrong because 13 N has no vector meaning here — perpendicular forces add in quadrature, not arithmetic. D is wrong because 23 N is the straight sum 15 + 8 = 23, which applies only when the two forces point the same way.",
+     "mark_points": [
+      {
+       "id": "2026-06-7-MP1",
+       "marks": 1,
+       "text_md": "Answer C: 17 N"
+      }
+     ],
+     "source_page": 5,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is C (17 N)\nA is not correct because the resultant force is given by Pythagoras\nB is not correct because the resultant force is given by Pythagoras\nC is not correct because the resultant force is given by Pythagoras",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:7"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-08",
+   "question_number": 8,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "In certain circumstances, Stokes’ law can be applied when an object is falling. Which of the following conditions is required for Stokes’ law to apply? A The object should not be spherical in shape. B The object must be falling through a liquid. C The object should be moving quickly. D The object should be in a laminar flow.",
+   "parts": [
+    {
+     "part_number": "8",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "In certain circumstances, Stokes’ law can be applied when an object is falling. Which of the following conditions is required for Stokes’ law to apply?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "The object should not be spherical in shape.",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "The object must be falling through a liquid.",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "The object should be moving quickly.",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "The object should be in a laminar flow.",
+       "is_correct": true
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: D.** Stokes' law is derived for a small sphere moving slowly through a fluid in laminar flow — the fluid layers slide smoothly past the object and the drag grows linearly with speed. The printed condition of record is that the falling object should be in laminar flow. A is wrong because the law requires the object to be spherical — the option says the opposite. B is wrong because Stokes' law applies in any fluid, gas or liquid alike; falling through a liquid is not the requirement. C is wrong because the object should be moving slowly: at high speed the flow around the sphere turns turbulent and the linear drag law breaks down.",
+     "mark_points": [
+      {
+       "id": "2026-06-8-MP1",
+       "marks": 1,
+       "text_md": "Answer D: The object should be in a laminar flow."
+      }
+     ],
+     "source_page": 5,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is D (The falling object should move with laminar flow)\nA is not correct because the object should be spherical\nB is not correct because Stokes’ law would apply in any fluid\nC is not correct because the object should be moving slowly",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:8"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-09",
+   "question_number": 9,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "Two springs each with stiffness k are arranged next to each other, as shown spring Which of the following is the stiffness of the combined system? A 2k B k k C D k2",
+   "parts": [
+    {
+     "part_number": "9",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "Two springs each with stiffness k are arranged next to each other, as shown spring Which of the following is the stiffness of the combined system? k",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "2k",
+       "is_correct": true
+      },
+      {
+       "label": "B",
+       "text_md": "k",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "k ²",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: A.** The diagram of record shows the two identical springs hung side by side from the same support to the same bar — the parallel arrangement. Under a load both springs stretch by the same extension x and each carries the same restoring force kx, so the combined restoring force is kx + kx = 2kx for the shared extension: the stiffnesses add, giving 2k — the printed answer of record. B is wrong because k is the stiffness of a single spring; the pair is stiffer than one. C is wrong because k ÷ 2 belongs to the series arrangement, where the same force passes through both springs one after another so the extensions add and the combined stiffness halves. D is wrong because the spring constants would add together, not multiply — stiffness is not squared by doubling the springs.",
+     "mark_points": [
+      {
+       "id": "2026-06-9-MP1",
+       "marks": 1,
+       "text_md": "Answer A: 2k"
+      }
+     ],
+     "source_page": 6,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is A (2k)\nB is not correct because springs in parallel are stiffer than by themselves\nC is not correct because springs in parallel are stiffer than by themselves\nD is not correct because the spring constants would add together not multiply",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:9"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-10",
+   "question_number": 10,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A car is travelling at a velocity v. The car brakes with a constant force and comes to rest after a distance x. The same car is now travelling at 2v. The car brakes with the same force and comes to rest. Which of the following is the distance the car now travels while braking? A 2x B 2x C 4x x D",
+   "parts": [
+    {
+     "part_number": "10",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A car is travelling at a velocity v. The car brakes with a constant force and comes to rest after a distance x. The same car is now travelling at 2v. The car brakes with the same force and comes to rest. Which of the following is the distance the car now travels while braking? x",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "2x",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "2x",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "4x",
+       "is_correct": true
+      },
+      {
+       "label": "D",
+       "text_md": "",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: C.** The same constant braking force gives the same deceleration a in both runs. From the motion equation v2 = 2ax (coming to rest from speed v over distance x), the braking distance is proportional to the square of the speed: doubling v quadruples v2, so the car now travels 4x — the printed answer of record. A prints √2x and B prints 2x: both scale the distance by less than the square of the speed ratio, as would fit a distance growing linearly with speed, which uniform braking does not give. D prints x ÷ √2, which would make the faster car stop in a shorter distance — backwards. Only the square-of-the-ratio form 4x matches the v-squared law of uniformly decelerated motion.",
+     "mark_points": [
+      {
+       "id": "2026-06-10-MP1",
+       "marks": 1,
+       "text_md": "Answer C: 4x"
+      }
+     ],
+     "source_page": 6,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The only correct answer is C (4x)\nA is not correct because x ∝ v2\nB is not correct because x ∝ v2\nC is not correct because x ∝ v2\nAnswer Mark",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:10"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-11",
+   "question_number": 11,
+   "total_marks": 2,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A man drives his car along a road at a constant speed. The road has many bends. Explain how the speed of the car can be constant but the velocity of the car changes.",
+   "parts": [
+    {
+     "part_number": "11",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "A man drives his car along a road at a constant speed. The road has many bends. Explain how the speed of the car can be constant but the velocity of the car changes.",
+     "choices": [],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: speed is a scalar but velocity is a vector.** Speed is specified by a magnitude alone, so the car's speed can hold one steady value along the whole journey. Velocity additionally specifies a direction, and the road has many bends, so the direction of travel is continually changing as the car steers through them. With the direction changing while the magnitude stays fixed, the velocity changes even though the speed is constant — velocity has magnitude and direction, but speed does not have direction.",
+     "mark_points": [
+      {
+       "id": "2026-06-11-MP1",
+       "marks": 2,
+       "text_md": "velocity is a vector (but speed is a scalar)\nOr\nvelocity has magnitude/speed and direction (but speed does\nnot have direction) (1)\nDirection is changing (so velocity changes) (1)\nTotal for question 11\nAnswer Mark"
+      }
+     ],
+     "source_page": 7,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "velocity is a vector (but speed is a scalar)\nOr\nvelocity has magnitude/speed and direction (but speed does\nnot have direction) (1)\nDirection is changing (so velocity changes) (1)\nTotal for question 11\nAnswer Mark",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:11"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-12",
+   "question_number": 12,
+   "total_marks": 3,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A painting is hung from a peg on a wall using two identical wires, as shown. peg wire wire T T 25° 25° painting Calculate the tension T in each of the wires. mass of the painting = 1.8 kg",
+   "parts": [
+    {
+     "part_number": "12",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "A painting is hung from a peg on a wall using two identical wires, as shown. peg wire wire T T 25° 25° painting Calculate the tension T in each of the wires. mass of the painting = 1.8 kg",
+     "choices": [],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: T ≈ 21 N (printed as 20.89 N).** The painting hangs in equilibrium, so the vertical components of the two identical tensions together carry the weight. As a plain chain, W = mg = 1.8 × 9.81 = 17.658 N, quoted as 17.66 N. Each wire makes 25° with the horizontal, so each contributes T × sin(25°) vertically (the trigonometry quoted), and the two wires give 2 × T × sin(25°) = 17.66 N. The printed working of record is T = 17.66 ÷ (2 × sin(25°)) = 20.89 N, which rounds to 21 N to two significant figures.",
+     "mark_points": [
+      {
+       "id": "2026-06-12-MP1",
+       "marks": 3,
+       "text_md": "Example of calculation\nUse of W = m g (1) W = 1.8 kg × 9.81 m s−2 = 17.66 N\nUse of trigonometry to calculate Tension from component (1) 17.66 N = 2 × 𝑇𝑇 × sin (25°)\nT =21 N (1) 𝑇𝑇 = 17.66 N\n= 20.89 N\n2×sin(25°)\nTotal for question 12\nAnswer Mark"
+      }
+     ],
+     "source_page": 7,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Example of calculation\nUse of W = m g (1) W = 1.8 kg × 9.81 m s−2 = 17.66 N\nUse of trigonometry to calculate Tension from component (1) 17.66 N = 2 × 𝑇𝑇 × sin (25°)\nT =21 N (1) 𝑇𝑇 = 17.66 N\n= 20.89 N\n2×sin(25°)\nTotal for question 12\nAnswer Mark",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:12"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-13",
+   "question_number": 13,
+   "total_marks": 10,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A ski lift takes skiers from the base of a mountain to its top, as shown. carriage The ski lift moves carriages through a vertical height of 200 m.",
+   "parts": [
+    {
+     "part_number": "13(a)(i)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "Show that the maximum work done lifting the 50 carriages through the vertical height of 200 m is about 4 × 107 J. mass of empty carriage = 120 kg",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: work done ≈ 4.1 × 107 J (printed as 4.12 × 107 J).** Each carriage lifts its maximum passenger load of 300 kg plus its own 120 kg: as plain chains, 300 + 120 = 420 kg per carriage and 50 × 420 = 21000 kg lifted in total. The work done against gravity is ∆W = mg∆h: as plain chains, 21000 × 9.81 = 206010 N and 206010 × 200 = 41202000 J — the printed 4.12 × 107 J, which rounds to 4.1 × 107 J and matches the show-that target of about 4 × 107 J.",
+     "mark_points": [
+      {
+       "id": "2026-06-13-a-i-MP1",
+       "marks": 3,
+       "text_md": "maximum mass of carriage(s) and passengers determined (1) Example of calculation\ntotal mass = 50 × (300+120) kg = 21000 kg\nUse of ∆𝑊𝑊 = 𝐹𝐹∆𝑠𝑠\nOr work done = 21000 kg × 9.81 m s-2 × 200 m\nUse of ∆𝐸𝐸𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 = 𝑚𝑚𝑚𝑚∆ℎ (1)\nwork done = 4.12 × 107 J\nMaximum work done = 4.1 × 107 (J) (to at least 2 sig. figs.) (1)"
+      }
+     ],
+     "source_page": 8,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "maximum mass of carriage(s) and passengers determined (1) Example of calculation\ntotal mass = 50 × (300+120) kg = 21000 kg\nUse of ∆𝑊𝑊 = 𝐹𝐹∆𝑠𝑠\nOr work done = 21000 kg × 9.81 m s-2 × 200 m\nUse of ∆𝐸𝐸𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 = 𝑚𝑚𝑚𝑚∆ℎ (1)\nwork done = 4.12 × 107 J\nMaximum work done = 4.1 × 107 (J) (to at least 2 sig. figs.) (1)",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:13-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "13(a)(ii)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "The ski lift engine has an output power of 135 kW. It takes 8 minutes for all 50 carriages to move through the vertical height of 200 m. Determine the work done against resistive forces. Ignore the descending carriages.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: about 2.4 × 107 J (printed as 2.36 × 107 J).** The engine's total input over the 8 minutes is E = Pt: as plain chains, 8 × 60 = 480 s and 135000 × 480 = 64800000 J — the printed 6.48 × 107 J. Energy conservation splits the input between the useful lifting work and the work done against resistive forces. The useful lifting work of (a)(i) is the printed 4.12 × 107 J, so the resistive part is the difference — as a mantissa chain, 6.48 − 4.12 = 2.36 — i.e. 2.36 × 107 J, quoted as 2.4 × 107 J. The descending carriages deliver no useful lift and are excluded from the ledger, as the question directs.",
+     "mark_points": [
+      {
+       "id": "2026-06-13-a-ii-MP1",
+       "marks": 3,
+       "text_md": "Use of P =E/t (1) Example of calculation\nTotal Energy input = 135000 W × 8 × 60 s = 6.48 × 107 J\nConserves energy (1)\nWork done against resistive forces = 6.48 × 107 J − 4.12 × 107 J\nWork done against resistive forces = 2.4 × 10 J\n(ecf from (a)(i)) = 2.36 × 107 J\nOr Work done against resistive forces = 5.3 × 107 J\n(1)"
+      }
+     ],
+     "source_page": 8,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of P =E/t (1) Example of calculation\nTotal Energy input = 135000 W × 8 × 60 s = 6.48 × 107 J\nConserves energy (1)\nWork done against resistive forces = 6.48 × 107 J − 4.12 × 107 J\nWork done against resistive forces = 2.4 × 10 J\n(ecf from (a)(i)) = 2.36 × 107 J\nOr Work done against resistive forces = 5.3 × 107 J\n(1)",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:13-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "13(a)(iii)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Calculate the efficiency of the ski lift.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: 0.64 (64%).** Efficiency is the useful energy output divided by the total energy input. The useful output is the printed 4.12 × 107 J from (a)(i) and the input is the printed 6.48 × 107 J from (a)(ii): as a plain mantissa chain, 4.12 ÷ 6.48 = 0.636 to three decimal places — the printed value of record — which rounds to 0.64, an efficiency of 64 percent. Consistently, the wasted share of the input is the resistive work found in (a)(ii) — the printed 2.36 × 107 J.",
+     "mark_points": [
+      {
+       "id": "2026-06-13-a-iii-MP1",
+       "marks": 2,
+       "text_md": "Use of efficiency =\nuseful energy output Example of calculation\ntotal energy input\nOr 4.12 × 107 J 4.12 × 107 J\nuseful power output efficiency = =\nUse of efficiency = (1) 135 × 103 W × 8 × 60 6.48 × 107 J\ntotal power input\nEfficiency = 0.64 (allow 64%) = 0.636\n(ecf from (a)(i) and (a)(ii))\nOr\n(if the carriages are all empty)\nEfficiency = 0.18 (allow 18%)\nOr\n(If useful energy output is treated as energy to lift people only\nup mountain)\nEfficiency = 0.45 (allow 45 %)\n(1)"
+      }
+     ],
+     "source_page": 8,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of efficiency =\nuseful energy output Example of calculation\ntotal energy input\nOr 4.12 × 107 J 4.12 × 107 J\nuseful power output efficiency = =\nUse of efficiency = (1) 135 × 103 W × 8 × 60 6.48 × 107 J\ntotal power input\nEfficiency = 0.64 (allow 64%) = 0.636\n(ecf from (a)(i) and (a)(ii))\nOr\n(if the carriages are all empty)\nEfficiency = 0.18 (allow 18%)\nOr\n(If useful energy output is treated as energy to lift people only\nup mountain)\nEfficiency = 0.45 (allow 45 %)\n(1)",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:13-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "13(b)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Explain how lubricating all the moving parts could improve the efficiency of the ski lift.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: lubrication cuts friction, so less of the engine's input is wasted.** Friction in the moving parts dissipates mechanical energy as thermal energy — work that does no lifting. Lubricating all the moving parts reduces the frictional forces, so the work done against friction decreases. With less input energy diverted into heating the machinery, a larger share of the 135 kW input reaches the useful work of raising the carriages, so the efficiency — useful output divided by total input — rises.",
+     "mark_points": [
+      {
+       "id": "2026-06-13-b-MP1",
+       "marks": 2,
+       "text_md": "friction decreases (1) allow resistive forces for friction throughout\nIgnore references to air resistance\nSo work done against friction decreases (1)\nTotal for question 13\nAnswer Mark"
+      }
+     ],
+     "source_page": 8,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "friction decreases (1) allow resistive forces for friction throughout\nIgnore references to air resistance\nSo work done against friction decreases (1)\nTotal for question 13\nAnswer Mark",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:13-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {
+    "a": {
+     "group_stem_md": "Each carriage has a maximum passenger capacity of 300 kg and there are 50 carriages moving upwards at any instant on the ski lift."
+    }
+   }
+  },
+  {
+   "id": "WPH11-01A-14",
+   "question_number": 14,
+   "total_marks": 10,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A ball is dropped from rest and falls towards the ground. It hits the ground and bounces three times before coming to rest. Assume air resistance is negligible throughout this question.",
+   "parts": [
+    {
+     "part_number": "14(a)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Explain why the height of each bounce is less than the height of the previous bounce.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: because energy is dissipated in each bounce.** Each collision with the ground is inelastic: during the deformation and recovery of the ball and the ground, part of the ball's kinetic energy is transferred to thermal energy (and to sound), so the kinetic energy decreases during the collision. After each bounce the ball therefore leaves the ground with less kinetic energy than it arrived with. On the way up that reduced kinetic energy is transferred to gravitational potential energy, and since the maximum height is set by the energy stored — the reduced kinetic energy transferred to gravitational potential energy — each bounce peaks lower than the one before, until the ball comes to rest.",
+     "mark_points": [
+      {
+       "id": "2026-06-14-a-MP1",
+       "marks": 2,
+       "text_md": "Energy is dissipated (during the collision / bounce) Allow kinetic energy decreases (during the collision / bounce)\nOr the collision (with the ground) is inelastic (1) Allow energy is transferred to thermal energy (during the collision /\nbounce )\nIgnore energy is transferred to the ground\nIgnore energy is wasted\nSo after the bounce the (maximum) gravitational potential\nenergy is less\nOr after the bounce, less kinetic energy is transferred to\ngravitational potential energy (1)"
+      }
+     ],
+     "source_page": 9,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Energy is dissipated (during the collision / bounce) Allow kinetic energy decreases (during the collision / bounce)\nOr the collision (with the ground) is inelastic (1) Allow energy is transferred to thermal energy (during the collision /\nbounce )\nIgnore energy is transferred to the ground\nIgnore energy is wasted\nSo after the bounce the (maximum) gravitational potential\nenergy is less\nOr after the bounce, less kinetic energy is transferred to\ngravitational potential energy (1)",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:14-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "14(b)(i)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Show that the velocity of the ball, as it hits the ground, is about 6 m s–1.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: about 6.3 m s−1 (printed as 6.26 m s−1).** The ball falls 2.0 m from rest with acceleration g. Using v2 = u2 + 2as with u = 0: as a plain chain, 2 × 9.81 × 2.0 = 39.2, so v2 = 39.2 m2 s−2 and the printed square root of record is v = 6.26 m s−1 — quoted as about 6.3 m s−1 to two significant figures, the show-that target of about 6 m s−1. The energy route of record reaches the same value from mgh converted into ½mv2.",
+     "mark_points": [
+      {
+       "id": "2026-06-14-b-i-MP1",
+       "marks": 2,
+       "text_md": "EITHER Example of calculation\nUse of v2 = u2 + 2as (1) 𝑣𝑣 2 = (02 ) + 2 × 9.81 m s −2 × 2.0 m = 39.2 m2 s −2\nvelocity = (−)6.3 (m s−1) (to at least 2 sig. figs.) (1) 𝑣𝑣 = √2 × 9.81 𝑚𝑚 𝑠𝑠 −2 × 2 𝑚𝑚 = (−)6.26 m s −1\nOR\nUse of E= mgh and E=1/2mv2 (1)\nvelocity = 6.3 (m s−1) (to at least 2 sig. figs.) (1)"
+      }
+     ],
+     "source_page": 9,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "EITHER Example of calculation\nUse of v2 = u2 + 2as (1) 𝑣𝑣 2 = (02 ) + 2 × 9.81 m s −2 × 2.0 m = 39.2 m2 s −2\nvelocity = (−)6.3 (m s−1) (to at least 2 sig. figs.) (1) 𝑣𝑣 = √2 × 9.81 𝑚𝑚 𝑠𝑠 −2 × 2 𝑚𝑚 = (−)6.26 m s −1\nOR\nUse of E= mgh and E=1/2mv2 (1)\nvelocity = 6.3 (m s−1) (to at least 2 sig. figs.) (1)",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:14-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "14(b)(ii)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Show that the time taken for the ball to fall to the ground is about 0.6 s.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: about 0.6 s (printed as 0.64 s).** With the impact speed from (b)(i) and the downward acceleration g, the printed working of record is v = u + at rearranged as t = 6.26 ÷ 9.81 = 0.639 s — the printed value of record — which rounds to 0.64 s, the show-that target of about 0.6 s. The fall is uniform because air resistance is negligible, so the time is set by the speed gained per second alone.",
+     "mark_points": [
+      {
+       "id": "2026-06-14-b-ii-MP1",
+       "marks": 2,
+       "text_md": "Use of appropriate equation of motion to determine t (1) Example of calculation\n−6.26 m s −1 = (0) − 9.81 m s −2 × 𝑡𝑡\nTime = 0.64 (s) (to at least 2 sig. figs.)\n(e.cf. from 14(b)(i)) (1) 𝑡𝑡 = 6.26 m s−1 = 0.639 s\n−2\n9.81 m s"
+      }
+     ],
+     "source_page": 9,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of appropriate equation of motion to determine t (1) Example of calculation\n−6.26 m s −1 = (0) − 9.81 m s −2 × 𝑡𝑡\nTime = 0.64 (s) (to at least 2 sig. figs.)\n(e.cf. from 14(b)(i)) (1) 𝑡𝑡 = 6.26 m s−1 = 0.639 s\n−2\n9.81 m s",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:14-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "14(b)(iii)",
+     "marks": 4,
+     "question_type": "structured",
+     "problem_md": "Sketch a velocity-time graph to show the motion of the ball from when it is dropped to when it comes to rest after bouncing three times. Sketch the graph using the grid provided in the Answer Book. You do not need to make further calculations.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: a saw-tooth of shrinking peak speeds on velocity-time axes.** The axes carry time t horizontally and velocity vertically, and the graph starts as a straight line from the origin — the uniform g-accelerated fall. Each of the three bounces prints as a vertical line: the velocity reverses direction instantaneously to a smaller magnitude, because the inelastic collision dissipates energy at every bounce. Between bounces the gradient is the same throughout — the same g acting all the way down — so the falling segments are parallel straight lines, each rebound reaching a smaller speed, until the ball finally rests at zero velocity.",
+     "mark_points": [
+      {
+       "id": "2026-06-14-b-iii-MP1",
+       "marks": 4,
+       "text_md": "y-axis labelled velocity / v Example graph\nand x-axis labelled time / t\nand Graph starts with a straight line from the origin (1)\nThree bounces shown with velocity reversed direction to a Velocity\nsmaller magnitude (1)\n(at least) 3 bounces shown as vertical lines to reversed\nvelocity\nOr (at least) 3 bounces shown as instantaneous changes to (1)\nreversed velocity.\nTime\nGradient between bounces is the same throughout\n(dependent on MP3) (1)\nTotal for question 14\nAnswer Mark"
+      }
+     ],
+     "source_page": 9,
+     "assets": [
+      {
+       "id": "asset_14_b_iii_graph",
+       "kind": "crop-required",
+       "mention": "graph",
+       "source": "qp.pdf",
+       "page": 9,
+       "review": true
+      },
+      {
+       "id": "asset_14_b_iii_grid",
+       "kind": "crop-required",
+       "mention": "grid",
+       "source": "qp.pdf",
+       "page": 9,
+       "review": true
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "y-axis labelled velocity / v Example graph\nand x-axis labelled time / t\nand Graph starts with a straight line from the origin (1)\nThree bounces shown with velocity reversed direction to a Velocity\nsmaller magnitude (1)\n(at least) 3 bounces shown as vertical lines to reversed\nvelocity\nOr (at least) 3 bounces shown as instantaneous changes to (1)\nreversed velocity.\nTime\nGradient between bounces is the same throughout\n(dependent on MP3) (1)\nTotal for question 14\nAnswer Mark",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:14-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {
+    "b": {
+     "group_stem_md": "The ball falls to the ground from a height of 2.0 m."
+    }
+   }
+  },
+  {
+   "id": "WPH11-01A-15",
+   "question_number": 15,
+   "total_marks": 12,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A food technician investigated the material properties of a biscuit bar and a toffee bar. He took some measurements for each bar and plotted the stress-strain graph shown. biscuit bar toffee bar Stress Strain",
+   "parts": [
+    {
+     "part_number": "15(a)",
+     "marks": 4,
+     "question_type": "structured",
+     "problem_md": "Compare and contrast the stress-strain graph for each bar.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: same initial stiffness, then the toffee gives way progressively while the biscuit breaks.** Both curves climb from the origin with the same initial gradient — at low strain the stress is similar for both bars, so the Young modulus is similar. As the strain increases the gradient of both graphs decreases, but the gradient of the toffee graph decreases more than that of the biscuit graph — for a given stress the toffee bar strains further. Both bars fail at about the same breaking stress (the same ultimate tensile stress), but the biscuit breaks at a lower strain than the toffee bar. Past its peak the toffee's stress decreases with strain — its gradient becomes negative — while the biscuit's stress only increases with strain until it snaps; the area under the toffee graph at breaking is greater, so the toffee absorbs more energy before failure.",
+     "mark_points": [
+      {
+       "id": "2026-06-15-a-MP1",
+       "marks": 4,
+       "text_md": "Any four from:\n• Initial gradient is the same for both graphs (1) Allow at low strain, stress is similar for both bars\nAllow the Young modulus is similar\n• As the strain increases, the gradient of both graphs (1)\ndecreases\n• As the strain increases the gradient of the toffee graph\ndecreases more than that of the biscuit graph\nOr As the strain increases, For a given stress, the\nstrain of the toffee bar is greater (1)\n• Both have the same/similar breaking stress (1) Allow ultimate tensile stress/strength for breaking stress\n• Biscuit breaks at a lower strain than toffee bar (1)\n• Toffee stress decreases with strain after a certain point Allow for the toffee bar, the gradient becomes negative after a certain\n(but biscuit stress only increases with strain.) (1) point / stress / strain\n• Area under the toffee bar graph (at breaking point) is\ngreater than the area under the biscuit bar graph (at\n(1)\nbreaking point)"
+      }
+     ],
+     "source_page": 10,
+     "assets": [
+      {
+       "id": "asset_15_a_graph",
+       "kind": "crop",
+       "mention": "graph",
+       "source": "qp.pdf",
+       "page": 10,
+       "review": false,
+       "path": "assets/asset_15_a_graph_stem.png",
+       "render": "vector",
+       "text_coverage": 0.04,
+       "shared": true,
+       "ref_part": "asset_15_a_graph_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any four from:\n• Initial gradient is the same for both graphs (1) Allow at low strain, stress is similar for both bars\nAllow the Young modulus is similar\n• As the strain increases, the gradient of both graphs (1)\ndecreases\n• As the strain increases the gradient of the toffee graph\ndecreases more than that of the biscuit graph\nOr As the strain increases, For a given stress, the\nstrain of the toffee bar is greater (1)\n• Both have the same/similar breaking stress (1) Allow ultimate tensile stress/strength for breaking stress\n• Biscuit breaks at a lower strain than toffee bar (1)\n• Toffee stress decreases with strain after a certain point Allow for the toffee bar, the gradient becomes negative after a certain\n(but biscuit stress only increases with strain.) (1) point / stress / strain\n• Area under the toffee bar graph (at breaking point) is\ngreater than the area under the biscuit bar graph (at\n(1)\nbreaking point)",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:15-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "15(b)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "State what is meant by elastic deformation.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the material returns to its original shape when the load is removed.** Elastic deformation is the behaviour in which the material returns to its original shape, size or length when the stress — the force or tension deforming it — is removed. While elastically deformed the strain is reversible: the atoms are displaced from their equilibrium positions but not permanently rearranged, so no permanent set remains once the stress is taken off. It is the opposite of plastic deformation, where the material keeps part of the stretch after unloading.",
+     "mark_points": [
+      {
+       "id": "2026-06-15-b-MP1",
+       "marks": 1,
+       "text_md": "Material returns to original shape/size/length when\nstress/force/tension removed (1)"
+      }
+     ],
+     "source_page": 10,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Material returns to original shape/size/length when\nstress/force/tension removed (1)",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:15-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "15(c)(i)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "Explain how the equipment shown should be used to determine the extension of the toffee bar for a range of masses. You should include the use of a suitable piece of measuring equipment. 10 P87903A",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: measure the bar's length before and after each load with a metre rule and subtract.** Clamp the toffee bar and record its initial length with a metre rule placed alongside it (a vernier or digital calliper would also serve). Add a mass to the hanger so the string over the pulley tensions the bar, let it settle, and measure the extended length with the same rule; repeat for a range of masses, taking one reading before and one after each added load. The extension for each mass is then the extended length minus the original length — calculating the difference between the two readings, not reading an extension scale directly.",
+     "mark_points": [
+      {
+       "id": "2026-06-15-c-i-MP1",
+       "marks": 3,
+       "text_md": "Use a metre rule (1) Allow use vernier/digital callipers\nOr Use a vernier scale\nAllow measure initial reading and reading with mass added\nmeasure initial length and extended length (with mass added) (1) Do not accept measure the extension\nAllow calculate the difference between the initial and extended\nsubtract the original length from the extended length (1) readings"
+      }
+     ],
+     "source_page": 10,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use a metre rule (1) Allow use vernier/digital callipers\nOr Use a vernier scale\nAllow measure initial reading and reading with mass added\nmeasure initial length and extended length (with mass added) (1) Do not accept measure the extension\nAllow calculate the difference between the initial and extended\nsubtract the original length from the extended length (1) readings",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:15-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "15(c)(ii)",
+     "marks": 4,
+     "question_type": "structured",
+     "problem_md": "The food technician plotted a force-extension graph for the toffee bar, as shown. 4.0 3.5 3.0 2.5 Force / N 2.0 1.5 1.0 0.5 0.0 0.00 0.02 0.04 0.06 0.08 0.10 Extension / m Determine the Young modulus of the toffee bar. cross-sectional area of toffee bar = 1.27 × 10–4 m2 initial length of toffee bar = 15.5 cm",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: about 4.9 × 104 Pa (printed as 48800 Pa).** Read a corresponding force-extension pair from the linear graph — the printed reading of record is 4.0 N at an extension of 0.10 m. Stress = F ÷ A: as a mantissa chain, 4.0 ÷ 1.27 = 3.15, carried through the 10−4 m2 area to the printed 31500 Pa. Strain = extension ÷ original length: as a plain chain, 0.10 ÷ 0.155 = 0.645 (the 15.5 cm length expressed as 0.155 m). Young modulus E = stress ÷ strain: as a plain chain, 31500 ÷ 0.645 = 48800 to the printed figures — the printed Young modulus of record, 48800 Pa, quoted as 4.9 × 104 Pa, inside the accepted reading range of about 4.7 × 104 Pa to 5.1 × 104 Pa.",
+     "mark_points": [
+      {
+       "id": "2026-06-15-c-ii-MP1",
+       "marks": 4,
+       "text_md": "Corresponding pair of values of force and extension from Example of calculation\ngraph (1) 4.0 N\n𝜎𝜎 = = 31 500 Pa\n1.27 × 10−4 m2\n𝐹𝐹 ∆𝑥𝑥\nUse of 𝜎𝜎 = and 𝜀𝜀 =\n𝐴𝐴 𝑥𝑥 0.10 m\nOr 𝜀𝜀 = = 0.645\nCalculates gradient 0.155 m\n(1)\n𝜎𝜎 31 500 Pa\nUse of 𝐸𝐸 = 𝐸𝐸 = = 48 800 Pa\n𝜀𝜀 (1) 0.645\nYoung modulus = 4.9 × 104 Pa\n(allow answers in the range 4.7 × 104 Pa to 5.1 × 104 ) (1)\nTotal for question 15\nAnswer Mark"
+      }
+     ],
+     "source_page": 11,
+     "assets": [
+      {
+       "id": "asset_15_c_ii_graph",
+       "kind": "crop",
+       "mention": "graph",
+       "source": "qp.pdf",
+       "page": 10,
+       "review": false,
+       "path": "assets/asset_15_a_graph_stem.png",
+       "render": "vector",
+       "text_coverage": 0.04,
+       "shared": true,
+       "ref_part": "asset_15_a_graph_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Corresponding pair of values of force and extension from Example of calculation\ngraph (1) 4.0 N\n𝜎𝜎 = = 31 500 Pa\n1.27 × 10−4 m2\n𝐹𝐹 ∆𝑥𝑥\nUse of 𝜎𝜎 = and 𝜀𝜀 =\n𝐴𝐴 𝑥𝑥 0.10 m\nOr 𝜀𝜀 = = 0.645\nCalculates gradient 0.155 m\n(1)\n𝜎𝜎 31 500 Pa\nUse of 𝐸𝐸 = 𝐸𝐸 = = 48 800 Pa\n𝜀𝜀 (1) 0.645\nYoung modulus = 4.9 × 104 Pa\n(allow answers in the range 4.7 × 104 Pa to 5.1 × 104 ) (1)\nTotal for question 15\nAnswer Mark",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:15-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {
+    "c": {
+     "group_stem_md": "The food technician determined the Young modulus of the toffee bar. He used the equipment shown. pulley toffee bar string clamp blocks masses bench"
+    }
+   }
+  },
+  {
+   "id": "WPH11-01A-16",
+   "question_number": 16,
+   "total_marks": 9,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A white ball, mass 2m, on a snooker table is moving with a velocity of 2.1 m s−1. This white ball collides with a stationary green ball of mass m. After the collision, both balls move in the same direction as the white ball was originally moving. After the collision, the white ball moves with a velocity of 0.6 m s−1.",
+   "parts": [
+    {
+     "part_number": "16(a)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "Calculate the velocity of the green ball after the collision.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: 3.0 m s−1.** Momentum is conserved: the total momentum before the collision equals the total after. Before, only the white ball moves, and p = mv gives 2m × 2.1 = 4.2m (as a plain chain). After, the white ball carries 2m × 0.6 = 1.2m (as a plain chain) and the green ball carries mv in the same direction. Setting 4.2m = 1.2m + mv and cancelling the mass terms: 4.2 − 1.2 = 3.0, so v = 3.0 m s−1 — the printed value of record.",
+     "mark_points": [
+      {
+       "id": "2026-06-16-a-MP1",
+       "marks": 3,
+       "text_md": "Use of 𝑝𝑝 = mv (1) Example of calculation\nUse of conservation of momentum (1) 𝑝𝑝𝑤𝑤ℎ𝑖𝑖𝑖𝑖𝑖𝑖 𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖 = 2𝑚𝑚 × 2.1 m s −1\nVelocity of green ball = 3.0 m s−1 (1) (2𝑚𝑚 × 2.1 m s −1 ) = (2𝑚𝑚 × 0.6 m s −1 ) + 𝑚𝑚𝑚𝑚\n𝑣𝑣 = 2 × (2.1 m s −1 − 0.6 m s −1 )\n= 3.0 m s −1\n*16(b) This question assesses a student’s ability to show a coherent and Indicative content\nlogically structured answer with linkages and fully-sustained IC1 Initially the white ball has momentum\nreasoning. Marks are awarded for indicative content and for how the IC2 The white ball applies a force to the green ball and the green\nanswer is structured and shows lines of reasoning. The following\nball exerts a force on the white ball.\ntable shows how the marks should be awarded for indicative content.\nIC3 By Newton’s third law, these forces are equal (in magnitude)\nand opposite (in direction)\nIC points IC mark Max linkage mark Max final mark IC4 So there is a resultant force on each ball (for the same time)\n6 4 2\nIC5 By Newton’s first / second law the white ball decelerates and\n5 3 2\nthe green ball accelerates\n4 3 1\nIC6 So the momentum of the white ball decreases and the\n3 2 1\nmomentum of the green ball increases (by the same amount)\n2 2 0\n1 1 0\n0 0 0\nFor IC6 ignore total momentum before = total momentum after\nThe following table shows how the marks should be awarded for\nstructure and lines of reasoning. collision\nFor IC6 ignore momentum is conserved\nNumber of marks awarded for\nstructure of answer and\nsustained line of reasoning\nAnswer shows a coherent and\nlogical structure with linkages\nand fully sustained lines of\nreasoning demonstrated\nthroughout\nAnswer is partially structured\nwith some linkages and lines\nof reasoning\nAnswer has no linkages\nbetween points and is\nunstructured\nTotal for question 16\nAnswer Mark"
+      }
+     ],
+     "source_page": 12,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of 𝑝𝑝 = mv (1) Example of calculation\nUse of conservation of momentum (1) 𝑝𝑝𝑤𝑤ℎ𝑖𝑖𝑖𝑖𝑖𝑖 𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖 = 2𝑚𝑚 × 2.1 m s −1\nVelocity of green ball = 3.0 m s−1 (1) (2𝑚𝑚 × 2.1 m s −1 ) = (2𝑚𝑚 × 0.6 m s −1 ) + 𝑚𝑚𝑚𝑚\n𝑣𝑣 = 2 × (2.1 m s −1 − 0.6 m s −1 )\n= 3.0 m s −1\n*16(b) This question assesses a student’s ability to show a coherent and Indicative content\nlogically structured answer with linkages and fully-sustained IC1 Initially the white ball has momentum\nreasoning. Marks are awarded for indicative content and for how the IC2 The white ball applies a force to the green ball and the green\nanswer is structured and shows lines of reasoning. The following\nball exerts a force on the white ball.\ntable shows how the marks should be awarded for indicative content.\nIC3 By Newton’s third law, these forces are equal (in magnitude)\nand opposite (in direction)\nIC points IC mark Max linkage mark Max final mark IC4 So there is a resultant force on each ball (for the same time)\n6 4 2\nIC5 By Newton’s first / second law the white ball decelerates and\n5 3 2\nthe green ball accelerates\n4 3 1\nIC6 So the momentum of the white ball decreases and the\n3 2 1\nmomentum of the green ball increases (by the same amount)\n2 2 0\n1 1 0\n0 0 0\nFor IC6 ignore total momentum before = total momentum after\nThe following table shows how the marks should be awarded for\nstructure and lines of reasoning. collision\nFor IC6 ignore momentum is conserved\nNumber of marks awarded for\nstructure of answer and\nsustained line of reasoning\nAnswer shows a coherent and\nlogical structure with linkages\nand fully sustained lines of\nreasoning demonstrated\nthroughout\nAnswer is partially structured\nwith some linkages and lines\nof reasoning\nAnswer has no linkages\nbetween points and is\nunstructured\nTotal for question 16\nAnswer Mark",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:16-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "16(b)",
+     "marks": 6,
+     "question_type": "structured",
+     "problem_md": "Discuss how momentum is conserved in this collision. You should refer to Newton’s laws of motion in your answer.",
+     "choices": [],
+     "answer_status": "unmatched",
+     "solution_md": "**Answer: momentum is conserved because the balls exchange equal and opposite forces.** Initially the white ball has all the momentum, mass 2m moving at 2.1 m s−1 while the green ball rests. During contact the white ball applies a force to the green ball and the green ball applies a force to the white ball. By Newton's third law these forces are equal in magnitude and opposite in direction, and they act for the same contact time. So there is a resultant force on each ball for that same time: by Newton's second law the white ball decelerates and the green ball accelerates. Equal forces for equal times mean equal and opposite changes of momentum, so the momentum of the white ball decreases by exactly the amount the momentum of the green ball increases — the total momentum of the two-ball system is unchanged by the collision, as (a) confirmed numerically: 4.2m before and 1.2m + 3.0m = 4.2m after.",
+     "source_page": 12,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": null,
+      "source_reference": null,
+      "source_page": null,
+      "extraction_method": null,
+      "transcription_status": null,
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:16-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-17",
+   "question_number": 17,
+   "total_marks": 8,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A cupboard is attached to a wall using a screw, as shown. screw cupboard 75 cm base of cupboard wall 60 cm",
+   "parts": [
+    {
+     "part_number": "17(a)(i)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "State the two conditions necessary for the cupboard to be in equilibrium.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: resultant force zero and resultant moment zero.** For the cupboard to be in equilibrium two independent conditions must both hold. First, the resultant force on it is zero — the screw's pull, the wall's push and the weights must cancel as vectors, so the cupboard has no linear acceleration. Second, the resultant moment about any point is zero — the clockwise turning effects balance the anticlockwise ones, so the cupboard has no rotational acceleration. Together the two conditions keep the cupboard fixed and upright.",
+     "mark_points": [
+      {
+       "id": "2026-06-17-a-i-MP1",
+       "marks": 2,
+       "text_md": "Resultant force = 0 (1)\nResultant moment = 0 (1)"
+      }
+     ],
+     "source_page": 13,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Resultant force = 0 (1)\nResultant moment = 0 (1)",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:17-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "17(a)(ii)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "State what is meant by the centre of gravity of an object.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the point through which the weight appears to act.** The centre of gravity of an object is the single point at which the whole weight of the object — here the cupboard — may be taken to act. However the object is oriented, the distributed pull of gravity on all its parts is equivalent to one force, its weight, applied at that point. For the uniform cupboard of part (b) the centre of gravity sits at mid-depth of the 60 cm base — half of the 0.60 m depth, the 0.30 m from the wall that part (b)'s moment balance takes for the cupboard's weight.",
+     "mark_points": [
+      {
+       "id": "2026-06-17-a-ii-MP1",
+       "marks": 1,
+       "text_md": "The point at / through which the weight of the object /\ncupboard appears to act (1)"
+      }
+     ],
+     "source_page": 13,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The point at / through which the weight of the object /\ncupboard appears to act (1)",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:17-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "17(b)",
+     "marks": 5,
+     "question_type": "structured",
+     "problem_md": "The maximum force the screw can withstand is 200 N. It is suggested that a box with a mass of 50 kg can be safely placed anywhere on the base of the cupboard. The weight of the cupboard is 80 N and the cupboard can be assumed to be uniform. Deduce whether this suggestion is correct.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the suggestion is not correct — the screw force reaches about 425 N, more than twice its 200 N limit.** As a plain chain, the box weight is W = mg = 50 × 9.81 = 490.5 N, quoted as 491 N, and the worst case is the box at the outer edge of the base, 0.60 m from the wall. Taking moments about the front edge of the base, the screw force 0.75 m above the base must balance the clockwise moments: as plain chains, 80 × 0.30 = 24 for the uniform cupboard's weight and 491 × 0.60 = 294.6 for the box, and 24 + 294.6 = 318.6 — the printed moment total of record, 319 N m. The screw force is 318.6 ÷ 0.75 = 424.8 N, the printed 425 N — greater than 200 N, so the screw would fail and the suggestion is incorrect.",
+     "mark_points": [
+      {
+       "id": "2026-06-17-b-MP1",
+       "marks": 5,
+       "text_md": "Use of 𝑊𝑊 = 𝑚𝑚𝑚𝑚 (1)\nUse of moment of force = Fx (1)\nUse of principle of moments (1) Allow a calculation of total clockwise moment caused by weight of\ncupboard and weight of box and a calculation of anticlockwise\nmoment caused by force of screw\nForce on screw = 430 N\nOr (if moments taken about centre of back of cupboard)\nForce on screw = 850 N (1)\n430 N > 200 N so suggestion is incorrect\nOr comparison of calculated value with 200 N and consistent\nconclusion (1)\nExample of calculation\n𝑊𝑊 = 50 kg × 9.81 N kg −1 = 491 N\n𝐹𝐹 × 0.75 m = 80 N × 0.30 m + 491 N × 0.60 m = 319 Nm\n319 Nm\n𝐹𝐹 = = 425 N\n0.75 m\n425 (N) > 200 (N) so not correct\nTotal for question 17\nAnswer Mark"
+      }
+     ],
+     "source_page": 13,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of 𝑊𝑊 = 𝑚𝑚𝑚𝑚 (1)\nUse of moment of force = Fx (1)\nUse of principle of moments (1) Allow a calculation of total clockwise moment caused by weight of\ncupboard and weight of box and a calculation of anticlockwise\nmoment caused by force of screw\nForce on screw = 430 N\nOr (if moments taken about centre of back of cupboard)\nForce on screw = 850 N (1)\n430 N > 200 N so suggestion is incorrect\nOr comparison of calculated value with 200 N and consistent\nconclusion (1)\nExample of calculation\n𝑊𝑊 = 50 kg × 9.81 N kg −1 = 491 N\n𝐹𝐹 × 0.75 m = 80 N × 0.30 m + 491 N × 0.60 m = 319 Nm\n319 Nm\n𝐹𝐹 = = 425 N\n0.75 m\n425 (N) > 200 (N) so not correct\nTotal for question 17\nAnswer Mark",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:17-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-18",
+   "question_number": 18,
+   "total_marks": 8,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A gardener sprays water on his plants using a hosepipe. The water leaves the hose at a velocity u at an angle of 35° to the horizontal, as shown. u hosepipe 35° path of water 1.6 m 1.2 m d The end of the hosepipe is 1.2 m above the ground and the maximum height the water reaches is 1.6 m above the ground. You should ignore the effects of air resistance in the following questions.",
+   "parts": [
+    {
+     "part_number": "18(a)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "Show that u is about 5 m s−1",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: about 4.9 m s−1 (printed as 4.88 m s−1).** At the highest point the water's vertical velocity is momentarily zero, and it has risen 1.6 − 1.2 = 0.4 m above the nozzle (as a plain chain). With the vertical launch component u sin(35°), the motion equation v2 = u2 + 2as gives, as a plain chain, 2 × 9.81 × 0.4 = 7.848, and the printed square root of record is u sin(35°) = 2.80 m s−1. The printed trigonometry of record is u = 2.80 ÷ sin(35°) = 4.88 m s−1 — about 5 m s−1, the show-that target.",
+     "mark_points": [
+      {
+       "id": "2026-06-18-a-MP1",
+       "marks": 3,
+       "text_md": "Use of v2 = u2 + 2as vertically using consistent sign convention (1) Example of calculation\nUse of appropriate trigonometry to determine u (1) 0 = (𝑢𝑢 × sin(35°))2 − 2 × 9.81 m s −2 × 0.4 m\nu = 4.9 (m s−1) (to at least 2 sig. Figs.) (1) 2 ×9.81 m s−2 ×0.4\n𝑢𝑢 = � (sin(35°))2\n= 4.88 m s −1"
+      }
+     ],
+     "source_page": 14,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of v2 = u2 + 2as vertically using consistent sign convention (1) Example of calculation\nUse of appropriate trigonometry to determine u (1) 0 = (𝑢𝑢 × sin(35°))2 − 2 × 9.81 m s −2 × 0.4 m\nu = 4.9 (m s−1) (to at least 2 sig. Figs.) (1) 2 ×9.81 m s−2 ×0.4\n𝑢𝑢 = � (sin(35°))2\n= 4.88 m s −1",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:18-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "18(b)",
+     "marks": 5,
+     "question_type": "structured",
+     "problem_md": "Determine the horizontal distance d.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: about 3.4 m (printed as 3.44 m).** Horizontally the water moves at constant velocity; vertically it accelerates down at g. The printed working of record: the vertical component is 4.88 × sin(35°) = 2.8 m s−1 (quoted), and solving the motion equation for the fall to the ground 1.2 m below — −1.2 = 2.8 × t − ½ × 9.81 × t2, quoted — gives the printed time t = 0.86 s. The horizontal component is the printed 4.88 × cos(35°) = 4.00 m s−1 (quoted), and with no horizontal acceleration the range is s = ut: as a plain chain, 4.00 × 0.86 = 3.44 m, quoted as d = 3.4 m.",
+     "mark_points": [
+      {
+       "id": "2026-06-18-b-MP1",
+       "marks": 5,
+       "text_md": "Use of appropriate equation(s) of motion with a = (−)9.81 m s-2 and (1) Example of calculation\nconsistent sign convention to determine time taken to reach floor\n𝑢𝑢vertical = 4.88 m s −1 × sin(35°) = 2.8 m s −1\n𝑡𝑡 = 0.86 (𝑠𝑠)\n(ecf from 18(a)) (1)\n−1.2 = 2.8 m s −1 × 𝑡𝑡 − × 9.81 m s −2 × 𝑡𝑡 2\nUse of appropriate trigonometry to determine horizontal component of (1)\nvelocity 𝑡𝑡 = 0.86 𝑠𝑠\nUse of 𝑠𝑠 = 𝑢𝑢𝑢𝑢 + 𝑎𝑎𝑡𝑡 2 with a = 0 (1) 𝑢𝑢horizontal = 4.88 m s −1 × cos(35°) = 4.00 m s −1\n𝑠𝑠 = 4.00 m s −1 × 0.86 𝑠𝑠 = 3.44 m\nd = 3.4 m\n(1)\n(ecf from 18(a))\nTotal for question 18\nAnswer Mark\nNumber\n19a Use of Σ𝐹𝐹 = 0 (i.e. upthrust = weight of iceberg) (1) Example of calculation\n𝑚𝑚\nUse of 𝜌𝜌 = (1) (At equilibrium,) upthrust = weight of iceberg\n𝑉𝑉\nUse of W = mg (1) weight of displaced seawater = weight of iceberg\nVolume of water displaced is 0.89 × volume of iceberg (1) 𝜌𝜌seawater × 𝑉𝑉displaed × 𝑔𝑔 = 𝜌𝜌ice × 𝑉𝑉ice × 𝑔𝑔\nComparison of calculated value with 70% and consistent conclusion (1) 𝑉𝑉displaed 𝜌𝜌ice 917 kg m−3\n= = = 0.89\n𝑉𝑉ice 𝜌𝜌seawater 1025 kg m−3\n89 % ≠ 70% so not true\n19b Weight of iceberg is constant Allow weight is constant\nOr Ignore mass (of iceberg) is constant\nWeight of seawater displaced is constant\nOr\nUpthrust is constant (1)\nWeight of iceberg = weight of seawater displaced\nOr\nUpthrust = weight of seawater displaced\nOr\nUpthrust ∝ volume of seawater displaced (1)\nThere is an increase in the volume (of the iceberg under the surface, Allow the volume of liquid displaced increases\nbecause density of seawater decreases) (Dependent on MP2) (1)"
+      }
+     ],
+     "source_page": 14,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Use of appropriate equation(s) of motion with a = (−)9.81 m s-2 and (1) Example of calculation\nconsistent sign convention to determine time taken to reach floor\n𝑢𝑢vertical = 4.88 m s −1 × sin(35°) = 2.8 m s −1\n𝑡𝑡 = 0.86 (𝑠𝑠)\n(ecf from 18(a)) (1)\n−1.2 = 2.8 m s −1 × 𝑡𝑡 − × 9.81 m s −2 × 𝑡𝑡 2\nUse of appropriate trigonometry to determine horizontal component of (1)\nvelocity 𝑡𝑡 = 0.86 𝑠𝑠\nUse of 𝑠𝑠 = 𝑢𝑢𝑢𝑢 + 𝑎𝑎𝑡𝑡 2 with a = 0 (1) 𝑢𝑢horizontal = 4.88 m s −1 × cos(35°) = 4.00 m s −1\n𝑠𝑠 = 4.00 m s −1 × 0.86 𝑠𝑠 = 3.44 m\nd = 3.4 m\n(1)\n(ecf from 18(a))\nTotal for question 18\nAnswer Mark\nNumber\n19a Use of Σ𝐹𝐹 = 0 (i.e. upthrust = weight of iceberg) (1) Example of calculation\n𝑚𝑚\nUse of 𝜌𝜌 = (1) (At equilibrium,) upthrust = weight of iceberg\n𝑉𝑉\nUse of W = mg (1) weight of displaced seawater = weight of iceberg\nVolume of water displaced is 0.89 × volume of iceberg (1) 𝜌𝜌seawater × 𝑉𝑉displaed × 𝑔𝑔 = 𝜌𝜌ice × 𝑉𝑉ice × 𝑔𝑔\nComparison of calculated value with 70% and consistent conclusion (1) 𝑉𝑉displaed 𝜌𝜌ice 917 kg m−3\n= = = 0.89\n𝑉𝑉ice 𝜌𝜌seawater 1025 kg m−3\n89 % ≠ 70% so not true\n19b Weight of iceberg is constant Allow weight is constant\nOr Ignore mass (of iceberg) is constant\nWeight of seawater displaced is constant\nOr\nUpthrust is constant (1)\nWeight of iceberg = weight of seawater displaced\nOr\nUpthrust = weight of seawater displaced\nOr\nUpthrust ∝ volume of seawater displaced (1)\nThere is an increase in the volume (of the iceberg under the surface, Allow the volume of liquid displaced increases\nbecause density of seawater decreases) (Dependent on MP2) (1)",
+      "source_reference": "MS of record for 2026-06/01A (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:18-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01A-19",
+   "question_number": 19,
+   "total_marks": 8,
+   "total_marks_source": "printed-footer",
+   "stem_md": "An iceberg is a large mass of ice that floats in seawater. Most of the volume of an iceberg is below the surface of the seawater.",
+   "parts": [
+    {
+     "part_number": "19(a)",
+     "marks": 5,
+     "question_type": "structured",
+     "problem_md": "A book about icebergs claims that 70% of the mass of an iceberg is below the surface of the seawater. Deduce whether this claim is correct. density of ice = 917 kg m−3 density of seawater = 1025 kg m−3",
+     "choices": [],
+     "answer_status": "unmatched",
+     "solution_md": "**Answer: the claim is not correct — about nine-tenths of the iceberg lies below the surface, far more than 70 percent.** The iceberg floats in equilibrium, so the resultant force on it is zero and the upthrust equals its weight: the weight of displaced seawater equals the weight of the iceberg. Writing each weight as ρ V g: ρ_seawater × V_displaced × g = ρ_ice × V_ice × g, the g cancels, and as a plain chain the displaced fraction is the density ratio 917 ÷ 1025 = 0.89 to two decimal places — the displaced fraction of record. Because the iceberg is uniform, the fraction of its mass below the surface equals the fraction of its volume below the surface: about nine-tenths, not the claimed 70 percent — the book's claim is not true.",
+     "source_page": 15,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": null,
+      "source_reference": null,
+      "source_page": null,
+      "extraction_method": null,
+      "transcription_status": null,
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:19-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "19(b)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "An iceberg is near the North Pole where it is very cold. The iceberg moves away from the North Pole and the temperature of the seawater increases slightly. The iceberg does not melt and the density of the surrounding seawater decreases. Explain what happens to the volume of the iceberg, under the surface of the seawater, as it moves away from the North Pole.",
+     "choices": [],
+     "answer_status": "unmatched",
+     "solution_md": "**Answer: the submerged volume increases.** The iceberg does not melt, so its weight is constant; it keeps floating, so the upthrust must remain equal to that constant weight — the weight of seawater displaced stays constant. Upthrust is proportional to the volume of seawater displaced, through ρ V g. As the seawater warms its density decreases, so to keep the same upthrust from a less dense fluid the volume of seawater displaced must increase — and with it the volume of the iceberg under the surface of the seawater.",
+     "source_page": 15,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": null,
+      "source_reference": null,
+      "source_page": null,
+      "extraction_method": null,
+      "transcription_status": null,
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2026-06/01A QP (extracted part of record)",
+       "2026-06/01A MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2026-06-01A:19-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  }
+ ]
+}

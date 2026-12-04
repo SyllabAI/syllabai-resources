@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:35:01Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2021-01 paper=2C",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2021-01 paper=2C + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2021-01:4CH1/2C",
  "source": {
   "qp_sha256": "99ef1fc89c8a3f2a9fe45ccce83a587957edb5f39565423ee789c15085fff202",
@@ -55,7 +55,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "D\nD is the correct answer because protons occur in\nthe nucleus and have a positive charge.\nA is not the correct answer since electrons occur\nin the energy levels.\nB is not the answer since ions do not occur in the\nnucleus.\nC is not the correct answer since neutrons have\nno charge.",
+     "solution_md": "**Answer: D.**\n\nThe particle labelled Y is a proton. Protons occur in the nucleus of an atom and have a positive charge, which matches the diagram showing Y with positive charges. Option A is incorrect because electrons occur in energy levels around the nucleus, not in the nucleus. Option B is incorrect because ions are charged atoms or molecules, not sub-atomic particles found in the nucleus. Option C is incorrect because neutrons have no charge, unlike Y which is shown with positive charges.",
      "mark_points": [
       {
        "id": "2021-01-1-a-i-MP1",
@@ -89,6 +89,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "D\nD is the correct answer because protons occur in\nthe nucleus and have a positive charge.\nA is not the correct answer since electrons occur\nin the energy levels.\nB is not the answer since ions do not occur in the\nnucleus.\nC is not the correct answer since neutrons have\nno charge.",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:1-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -98,7 +120,7 @@
      "problem_md": "Give the mass number of this atom.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "7",
+     "solution_md": "**Answer: 7.**\n\nThe mass number of an atom is the total number of protons and neutrons in its nucleus. From the diagram, we can count three protons (shown as ++ +) and four neutrons, giving a total of 7 sub-atomic particles in the nucleus. Therefore, the mass number is 7.",
      "mark_points": [
       {
        "id": "2021-01-1-a-ii-MP1",
@@ -117,6 +139,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "7",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:1-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -126,7 +170,7 @@
      "problem_md": "Name this element. Use the Periodic Table on page 2 to help you.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "lithium ALLOW Li",
+     "solution_md": "**Answer: lithium.**\n\nThe atom shown in the diagram has 3 protons (positive charges) in its nucleus. The number of protons determines the atomic number of an element. Looking at the Periodic Table, lithium is the element with atomic number 3, so this atom is lithium.",
      "mark_points": [
       {
        "id": "2021-01-1-a-iii-MP1",
@@ -145,6 +189,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "lithium ALLOW Li",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:1-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -154,7 +220,7 @@
      "problem_md": "There are two isotopes of this element. Give one way, in terms of sub-atomic particles, that these isotopes are the same and one way that they are different. same different",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 same number of protons ALLOW same number\nof electrons\nM2 different number of neutrons\nIGNORE references to\nmass number and\natomic number.",
+     "solution_md": "**Answer: same: same number of protons. different: different number of neutrons.**\n\nIsotopes of an element have the same number of protons, which is what defines the element. However, isotopes have different numbers of neutrons in their nuclei, which results in different mass numbers for the isotopes. The number of electrons may also differ in ions, but the question specifically asks about sub-atomic particles in terms of isotopes, so the key difference is the number of neutrons.",
      "mark_points": [
       {
        "id": "2021-01-1-b-MP1",
@@ -178,6 +244,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 same number of protons ALLOW same number\nof electrons\nM2 different number of neutrons\nIGNORE references to\nmass number and\natomic number.",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:1-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -197,7 +285,7 @@
      "problem_md": "Name the most abundant gas in the Earth’s atmosphere.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "nitrogen ALLOW N₂/N",
+     "solution_md": "**Answer: nitrogen.**\n\nNitrogen makes up around four-fifths of the air — far more than oxygen, which accounts for most of what is left. The other gases in the box are only minor components of the atmosphere: argon is a small trace gas, carbon dioxide is present in tiny amounts, and hydrogen is smaller still. So the most abundant gas in the Earth's atmosphere is nitrogen (N₂).",
      "mark_points": [
       {
        "id": "2021-01-2-a-i-MP1",
@@ -216,6 +304,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "nitrogen ALLOW N₂/N",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:2-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -225,7 +335,7 @@
      "problem_md": "Name the gas that is a compound.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "carbon dioxide ALLOW CO₂",
+     "solution_md": "**Answer: carbon dioxide.**\n\nCarbon dioxide is a compound because it is made up of two different elements (carbon and oxygen) chemically bonded together. The other gases listed are either elements (argon, hydrogen, nitrogen, oxygen) or not compounds.",
      "mark_points": [
       {
        "id": "2021-01-2-a-ii-MP1",
@@ -244,6 +354,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "carbon dioxide ALLOW CO₂",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:2-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -253,7 +385,7 @@
      "problem_md": "Name the least reactive of the gases.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "argon ALLOW Ar",
+     "solution_md": "**Answer: argon.**\n\nArgon is the least reactive of the gases listed because it is a noble gas (Group 0 element). Noble gases have a full outer shell of electrons, making them very stable and unreactive. The other gases (carbon dioxide, hydrogen, nitrogen, oxygen) are more reactive.",
      "mark_points": [
       {
        "id": "2021-01-2-a-iii-MP1",
@@ -272,6 +404,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "argon ALLOW Ar",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:2-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -281,7 +435,7 @@
      "problem_md": "Name the gas formed by the complete combustion of hydrocarbons.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "carbon dioxide ALLOW CO₂",
+     "solution_md": "**Answer: carbon dioxide.**\n\nCarbon dioxide is the gas formed by the complete combustion of hydrocarbons. When hydrocarbons burn completely in oxygen, they produce carbon dioxide and water. The other gases listed (argon, hydrogen, nitrogen, oxygen) are not products of hydrocarbon combustion.",
      "mark_points": [
       {
        "id": "2021-01-2-a-iv-MP1",
@@ -300,6 +454,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "carbon dioxide ALLOW CO₂",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:2-a-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -309,7 +485,7 @@
      "problem_md": "Describe the test for hydrogen gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "lighted splint (produces squeaky) pop",
+     "solution_md": "**Answer: lighted splint (produces squeaky) pop.**\n\nTo test for hydrogen gas, you bring a lighted splint to the gas. If it is hydrogen, it will burn with a characteristic 'squeaky pop' sound. This happens because hydrogen is highly flammable and reacts rapidly with oxygen in the air to produce water, releasing energy as heat and sound.",
      "mark_points": [
       {
        "id": "2021-01-2-b-MP1",
@@ -328,6 +504,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "lighted splint (produces squeaky) pop",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -351,7 +549,7 @@
      "problem_md": "All the carboxylic acids are of the same concentration. Give two other variables the student should control in his investigation. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two from:\nM1 volume of acid\nM2 temperature\nM3 mass / moles of magnesium\nM4 surface area / size of pieces of magnesium",
+     "solution_md": "**Answer: volume of acid and temperature.**\n\nTo ensure a fair test, the student should control the volume of carboxylic acid used in each experiment, as different volumes would contain different amounts of acid that could affect the rate of reaction. Temperature should also be controlled because reactions occur faster at higher temperatures, which could influence the time taken to produce 10 cm³ of hydrogen gas.",
      "mark_points": [
       {
        "id": "2021-01-3-a-i-MP1",
@@ -383,6 +581,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two from:\nM1 volume of acid\nM2 temperature\nM3 mass / moles of magnesium\nM4 surface area / size of pieces of magnesium",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -392,7 +612,7 @@
      "problem_md": "Give a reason why it is important to connect the gas syringe quickly.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "so as little gas as possible escapes ALLOW so no gas\nescapes\nIGNORE references to\naccuracy\nREJECT references to\ngas getting in",
+     "solution_md": "**Answer: To prevent hydrogen gas from escaping before the measurement begins.**\n\nIt's important to connect the gas syringe quickly to minimize the amount of hydrogen gas that escapes before the measurement starts. If gas escapes, the recorded time would be inaccurate as less gas would be collected in the syringe.",
      "mark_points": [
       {
        "id": "2021-01-3-a-ii-MP1",
@@ -409,6 +629,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "so as little gas as possible escapes ALLOW so no gas\nescapes\nIGNORE references to\naccuracy\nREJECT references to\ngas getting in",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -418,7 +660,7 @@
      "problem_md": "Calculate the mean (average) time for propanoic acid to produce 10 cm³ of hydrogen gas. mean time = s",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (69 + 70 + 71) ÷ 3 Answer of 70 with or\nwithout working scores\nM2 70s\nAnswer of 76 or 75.8 or\n75.75 with or without\nworking scores 1",
+     "solution_md": "**Answer: 70 s.**\n\n*Step 1:* Add the times from the three experiments: 69 + 70 + 71 = 210 s\n\n*Step 2:* Divide by the number of experiments: 210 ÷ 3 = 70 s",
      "mark_points": [
       {
        "id": "2021-01-3-b-i-MP1",
@@ -440,6 +682,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (69 + 70 + 71) ÷ 3 Answer of 70 with or\nwithout working scores\nM2 70s\nAnswer of 76 or 75.8 or\n75.75 with or without\nworking scores 1",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:3-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -449,7 +713,7 @@
      "problem_md": "Deduce the relationship between the number of carbon atoms in the molecule and the time taken to produce 10 cm³ of hydrogen gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "as the (number of) carbons increases the time (to\nproduce 10 cm³ of hydrogen) increases ORA",
+     "solution_md": "**Answer: As the number of carbon atoms increases, the time taken to produce 10 cm³ of hydrogen increases.**\n\nLooking at the results, methanoic acid (1 carbon atom) has the shortest mean time (49 s), while butanoic acid (4 carbon atoms) has the longest mean time (83 s). This shows a clear trend where increasing the number of carbon atoms in the carboxylic acid molecule results in a longer time to produce the same volume of hydrogen gas.",
      "mark_points": [
       {
        "id": "2021-01-3-b-ii-MP1",
@@ -466,6 +730,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "as the (number of) carbons increases the time (to\nproduce 10 cm³ of hydrogen) increases ORA",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:3-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -475,7 +761,7 @@
      "problem_md": "An ester is formed by adding ethanoic acid to ethanol in the presence of sulfuric acid. Give the displayed formula of the ester produced when ethanoic acid reacts with ethanol.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 ester linkage as a displayed\nstructure\nM2 rest of molecule correct as a fully displayed\nstructure",
+     "solution_md": "**Answer: the ester is ethyl ethanoate, drawn as CH₃−C(=O)−O−CH₂−CH₃ with every bond shown.**\n\n*The ester linkage:* in the middle sits the −COO− group — the ethanoate carbon carries a double bond C=O to one oxygen and a single bond C−O to the bridging oxygen, and that C−O−C(=O) arrangement is the ester linkage.\n\n*The rest of the molecule, fully displayed:* the ethanoate carbon is also bonded to a CH₃ group with its three C−H bonds drawn individually; the bridging oxygen bonds to the CH₂, and the chain ends in CH₃ — five hydrogens in total on the ethyl side, each joined to carbon by its own C−H bond. The water formed comes from the −OH of the acid and the −H of the alcohol.",
      "mark_points": [
       {
        "id": "2021-01-3-c-MP1",
@@ -499,6 +785,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 ester linkage as a displayed\nstructure\nM2 rest of molecule correct as a fully displayed\nstructure",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:3-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -522,7 +830,7 @@
      "problem_md": "Complete the chemical equation for the reaction of sodium with water. _____Na( ) + ______H2O(l) → _____NaOH( ) + H₂(g)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\n2 Na(s) + 2 H₂O(l) → 2 NaOH(aq) + H₂(g)\nM1 correct balancing numbers ALLOW multiples or\nfractions.\nM2 (s) and (aq) for state symbols",
+     "solution_md": "**Answer: 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)**\n\nThe equation must be balanced correctly. Sodium (Na) has a valency of 1, and water (H₂O) contains two hydrogen atoms. To balance the equation, we need two sodium atoms and two water molecules to produce two sodium hydroxide molecules and one hydrogen molecule. The state symbols are also required: sodium is solid (s), water is liquid (l), sodium hydroxide is aqueous (aq) as it dissolves in water, and hydrogen is gas (g).",
      "mark_points": [
       {
        "id": "2021-01-4-a-i-MP1",
@@ -547,6 +855,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2\n2 Na(s) + 2 H₂O(l) → 2 NaOH(aq) + H₂(g)\nM1 correct balancing numbers ALLOW multiples or\nfractions.\nM2 (s) and (aq) for state symbols",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:4-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -556,7 +886,7 @@
      "problem_md": "Identify the ion that causes the solution to become alkaline.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "hydroxide or OH- REJECT OH",
+     "solution_md": "**Answer: hydroxide or OH⁻**\n\nThe solution becomes alkaline due to the presence of hydroxide ions (OH⁻) produced when sodium hydroxide (NaOH) dissolves in water. NaOH dissociates into Na⁺ and OH⁻ ions, and it's the OH⁻ ions that make the solution alkaline.",
      "mark_points": [
       {
        "id": "2021-01-4-a-ii-MP1",
@@ -575,6 +905,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "hydroxide or OH- REJECT OH",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:4-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -584,7 +936,7 @@
      "problem_md": "Give three observations that would be made when sodium reacts with water. 1 2 3",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any three from:\nM1 the sodium moves (on the surface) ALLOW sodium floats\nM2 effervescence or bubbles (of gas) IGNORE gas or\nhydrogen produced\nM3 (indicator or phenolphthalein or water) turns IGNORE initial colour\npink of indicator\nALLOW the sodium\nM4 the sodium gets smaller disappears / (appears\nto) dissolve\nM5 the sodium melts or turns into a ball",
+     "solution_md": "**Answer: 1. The sodium moves on the surface of the water / sodium floats\n2. Effervescence or bubbles are seen\n3. The phenolphthalein indicator turns pink\n4. The sodium gets smaller / disappears\n5. The sodium melts and turns into a ball**\n\nWhen sodium reacts with water, several observations can be made. First, the sodium metal moves rapidly across the surface of the water because it's less dense than water. Second, effervescence (bubbles) is observed as hydrogen gas is produced in the reaction. Third, since phenolphthalein indicator is present and the solution becomes alkaline due to the formation of NaOH, the indicator turns pink. Fourth, the sodium metal gradually gets smaller as it reacts and appears to dissolve. Fifth, the heat produced by the reaction is enough to melt the sodium, which then often forms a ball as it moves across the water.",
      "mark_points": [
       {
        "id": "2021-01-4-a-iii-MP1",
@@ -603,6 +955,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any three from:\nM1 the sodium moves (on the surface) ALLOW sodium floats\nM2 effervescence or bubbles (of gas) IGNORE gas or\nhydrogen produced\nM3 (indicator or phenolphthalein or water) turns IGNORE initial colour\npink of indicator\nALLOW the sodium\nM4 the sodium gets smaller disappears / (appears\nto) dissolve\nM5 the sodium melts or turns into a ball",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:4-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -612,7 +986,7 @@
      "problem_md": "Explain why potassium is more reactive than sodium. Refer to the electronic configurations of the atoms in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 electron configuration of sodium is 2,8,1 and ALLOW the outer shell\nelectron configuration of potassium is 2,8,8,1 is further from the\nnucleus\nALLOW potassium has\nmore shells\nALLOW larger atom /\nlarger atomic radius\nM2 outer electron less attracted (to the nucleus of\npotassium)\nM3 therefore (outer shell electron) is more easily ALLOW reverse\nlost argument for sodium",
+     "solution_md": "**Answer: The electron configuration of sodium is 2,8,1 and potassium is 2,8,8,1. Potassium's outer electron is in the fourth shell, which is further from the nucleus than sodium's outer electron in the third shell. This increased distance means the outer electron in potassium is less attracted to the nucleus and is more easily lost, making potassium more reactive than sodium.**\n\nSodium has the electron configuration 2,8,1, meaning it has one electron in its outer shell (third shell). Potassium has the electron configuration 2,8,8,1, with its outer electron in the fourth shell. The outer electron in potassium is further from the nucleus than in sodium. As the distance from the nucleus increases, the attraction between the nucleus and the outer electron decreases. This weaker attraction means potassium's outer electron is more easily lost during chemical reactions compared to sodium's outer electron, making potassium more reactive.",
      "mark_points": [
       {
        "id": "2021-01-4-b-MP1",
@@ -641,6 +1015,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 electron configuration of sodium is 2,8,1 and ALLOW the outer shell\nelectron configuration of potassium is 2,8,8,1 is further from the\nnucleus\nALLOW potassium has\nmore shells\nALLOW larger atom /\nlarger atomic radius\nM2 outer electron less attracted (to the nucleus of\npotassium)\nM3 therefore (outer shell electron) is more easily ALLOW reverse\nlost argument for sodium",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:4-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -664,7 +1060,7 @@
      "problem_md": "Explain why aluminium is malleable.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 layers / rows (of atoms / ions)\nM2 can slide over one another M2 is dependent on\nmention of layers /\nrows in M1",
+     "solution_md": "**Answer:** Aluminium has layers/rows of ions that can slide over one another.\n\nIn metallic bonding, the positive ions are arranged in regular layers. These layers can slide past each other when a force is applied, which is why aluminium is malleable. The ability of these layers to move allows the metal to be shaped without breaking.",
      "mark_points": [
       {
        "id": "2021-01-5-a-i-MP1",
@@ -688,6 +1084,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 layers / rows (of atoms / ions)\nM2 can slide over one another M2 is dependent on\nmention of layers /\nrows in M1",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:5-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -697,7 +1115,7 @@
      "problem_md": "Explain why aluminium conducts electricity.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 delocalised electrons\nM2 can move / can flow / are free to move (throughout IGNORE references to\nthe structure) charge or current\nIGNORE free electrons\nM2 dependent on\nmention of electrons in\nM1",
+     "solution_md": "**Answer:** Aluminium conducts electricity due to delocalised electrons that can move throughout the structure.\n\nIn metallic bonding, the outer electrons of the aluminium atoms are delocalised and free to move. These mobile electrons carry the electric charge through the metal, allowing aluminium to conduct electricity efficiently.",
      "mark_points": [
       {
        "id": "2021-01-5-a-ii-MP1",
@@ -721,6 +1139,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 delocalised electrons\nM2 can move / can flow / are free to move (throughout IGNORE references to\nthe structure) charge or current\nIGNORE free electrons\nM2 dependent on\nmention of electrons in\nM1",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:5-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -730,7 +1170,7 @@
      "problem_md": "Aluminium cannot be extracted by heating a mixture of carbon and aluminium oxide. Give a reason why heating a mixture of aluminium oxide and carbon does not produce aluminium.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "aluminium is more reactive than carbon ALLOW references to\nposition in reactivity\nseries e.g. aluminium is\nhigher in reactivity\nseries than carbon.\nALLOW carbon is less\nreactive than\naluminium",
+     "solution_md": "**Answer:** Aluminium is more reactive than carbon.\n\nIn the reactivity series, aluminium is positioned above carbon. This means aluminium is more reactive and cannot be displaced from its oxide by carbon, unlike metals such as iron which can be extracted using carbon reduction.",
      "mark_points": [
       {
        "id": "2021-01-5-b-MP1",
@@ -749,6 +1189,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "aluminium is more reactive than carbon ALLOW references to\nposition in reactivity\nseries e.g. aluminium is\nhigher in reactivity\nseries than carbon.\nALLOW carbon is less\nreactive than\naluminium",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:5-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -758,7 +1220,7 @@
      "problem_md": "Explain how aluminium metal forms at the negative electrode.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 aluminium / Al³⁺ions are attracted to the negative\nelectrode / cathode (because they are positively\ncharged)\nALLOW Al³⁺ + 3e-→Al\nM2 where they gain electrons (forming aluminium) IGNORE references to\nreduction",
+     "solution_md": "**Answer:** Al³⁺ ions are attracted to the negative electrode and gain electrons to form aluminium metal.\n\nPositively charged aluminium ions (Al³⁺) are attracted to the negative electrode (cathode) in the electrolysis cell. At this electrode, the ions gain electrons (reduction) to form neutral aluminium atoms, which then collect as molten aluminium metal.",
      "mark_points": [
       {
        "id": "2021-01-5-c-i-MP1",
@@ -782,6 +1244,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 aluminium / Al³⁺ions are attracted to the negative\nelectrode / cathode (because they are positively\ncharged)\nALLOW Al³⁺ + 3e-→Al\nM2 where they gain electrons (forming aluminium) IGNORE references to\nreduction",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -791,7 +1275,7 @@
      "problem_md": "Write an ionic half-equation for the formation of oxygen gas at the positive electrode →",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2O²⁻ → O₂ + 4e- ALLOW 2O²⁻ - 4e- → O₂",
+     "solution_md": "**Answer:** 2O²⁻ → O₂ + 4e⁻\n\nAt the positive electrode, oxide ions (O²⁻) lose electrons to form oxygen gas. The balanced half-equation shows that two oxide ions each lose two electrons to form one molecule of oxygen gas (O₂) and four electrons are released.",
      "mark_points": [
       {
        "id": "2021-01-5-c-ii-MP1",
@@ -810,6 +1294,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2O²⁻ → O₂ + 4e- ALLOW 2O²⁻ - 4e- → O₂",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -819,7 +1325,7 @@
      "problem_md": "Suggest why carbon dioxide gas is also produced at the positive electrode.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 electrodes are made of carbon\nM2 which reacts with / burns in oxygen",
+     "solution_md": "**Answer:** The electrodes are made of carbon, which reacts with the oxygen produced.\n\nThe positive electrodes in the electrolysis cell are made of carbon (graphite). When oxygen gas is produced at this electrode, it reacts with the carbon electrode to form carbon dioxide gas, which is also observed as a product.",
      "mark_points": [
       {
        "id": "2021-01-5-c-iii-MP1",
@@ -841,6 +1347,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 electrodes are made of carbon\nM2 which reacts with / burns in oxygen",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:5-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -850,7 +1378,7 @@
      "problem_md": "State how the equation shows that iron(III) oxide is reduced.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "iron oxide loses oxygen IGNORE references to\nelectrons",
+     "solution_md": "**Answer:** Iron oxide loses oxygen in the reaction.\n\nReduction is defined as the gain of electrons or loss of oxygen. In the reaction 2Al + Fe₂O₃ → Al₂O₃ + 2Fe, the iron oxide (Fe₂O₃) loses oxygen to form iron (Fe), showing it has been reduced.",
      "mark_points": [
       {
        "id": "2021-01-5-d-i-MP1",
@@ -869,6 +1397,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "iron oxide loses oxygen IGNORE references to\nelectrons",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:5-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -878,7 +1428,7 @@
      "problem_md": "Draw an energy level diagram for the reaction between aluminium and iron(III) oxide. Energy",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "IGNORE horizontal axis\ndrawn\nIGNORE activation\nenergy if shown\nM1 right hand line below left hand line\nM2 correct name / formula of both reactants\nM3 correct name / formula of both products\nIf only use words\nreactants (on left) and\nproducts (on right)\naward 1 mark from M2\nand M3\nM2 and M3 can be\nscored from an\nendothermic diagram",
+     "solution_md": "**Answer: an exothermic energy level diagram — the products line drawn below the reactants line.**\n\n*How to draw it:* put energy on the vertical axis. Draw a horizontal line on the left and label it with the reactants, 2Al + Fe₂O₃. Draw a second horizontal line on the right and label it with the products, Al₂O₃ + 2Fe — this right-hand line sits below the left-hand line, because the reaction is exothermic and gives out energy to the surroundings. Join the two levels with a downward vertical arrow labelled ΔH (negative). Name or write the formulae correctly on both lines: aluminium + iron(III) oxide on the left, aluminium oxide + iron on the right.",
      "mark_points": [
       {
        "id": "2021-01-5-d-ii-MP1",
@@ -921,6 +1471,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "IGNORE horizontal axis\ndrawn\nIGNORE activation\nenergy if shown\nM1 right hand line below left hand line\nM2 correct name / formula of both reactants\nM3 correct name / formula of both products\nIf only use words\nreactants (on left) and\nproducts (on right)\naward 1 mark from M2\nand M3\nM2 and M3 can be\nscored from an\nendothermic diagram",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:5-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -950,7 +1522,7 @@
      "problem_md": "Describe how a student could prepare a pure, dry sample of silver chloride starting with copper(II) chloride solution and silver nitrate solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 mix / stir / add (silver nitrate and copper (II) IGNORE references\nchloride) to heating\nM2 filter (the silver chloride)\nM3 wash with (deionised / distilled) water\nM4 dry in a warm oven or dry with filter paper or\nleave / allow to dry (on a windowsill) or dry in a\ndesiccator\nIf evaporation is\nmentioned to form\ncrystals max = 1",
+     "solution_md": "**Answer:** Mix the copper(II) chloride solution and silver nitrate solution together, stirring to ensure the reaction occurs completely. Filter the mixture to separate the silver chloride precipitate from the solution. Wash the precipitate with deionised or distilled water to remove any impurities. Finally, dry the silver chloride in a warm oven, using filter paper, or by allowing it to dry on a windowsill or in a desiccator.",
      "mark_points": [
       {
        "id": "2021-01-6-a-MP1",
@@ -984,6 +1556,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 mix / stir / add (silver nitrate and copper (II) IGNORE references\nchloride) to heating\nM2 filter (the silver chloride)\nM3 wash with (deionised / distilled) water\nM4 dry in a warm oven or dry with filter paper or\nleave / allow to dry (on a windowsill) or dry in a\ndesiccator\nIf evaporation is\nmentioned to form\ncrystals max = 1",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:6-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -993,7 +1587,7 @@
      "problem_md": "Plot the student’s results.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 and M2 all points correctly plotted to ± half a Deduct 1 mark for\nsquare every incorrect point.",
+     "solution_md": "**Answer:** Plot the points with volume of silver nitrate added (cm³) on the x-axis and height of precipitate (cm) on the y-axis. The points should be plotted at (0.0, 0.0), (1.0, 0.5), (2.0, 1.0), (3.0, 1.2), (4.0, 2.0), (5.0, 2.5), (6.0, 3.0), (7.0, 3.0), and (8.0, 3.0).",
      "mark_points": [
       {
        "id": "2021-01-6-b-i-MP1",
@@ -1010,6 +1604,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 and M2 all points correctly plotted to ± half a Deduct 1 mark for\nsquare every incorrect point.",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:6-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1019,7 +1635,7 @@
      "problem_md": "Draw two straight lines of best fit, ignoring the anomalous result. Height of precipitate 2 in cm 0 1 2 3 4 5 6 7 8 Volume of silver nitrate added in cm",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M3 two straight lines of best fit which must meet\nat\n3 cm and 6 cm³",
+     "solution_md": "**Answer:** Draw two straight lines of best fit that meet at 3 cm³ and 6 cm³ on the x-axis. One line should connect the points from 0 cm³ to 3 cm³, and the other line should connect the points from 3 cm³ to 8 cm³, ignoring the anomalous result at 3.0 cm³.",
      "mark_points": [
       {
        "id": "2021-01-6-b-ii-MP1",
@@ -1036,6 +1652,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M3 two straight lines of best fit which must meet\nat\n3 cm and 6 cm³",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:6-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1045,7 +1683,7 @@
      "problem_md": "Suggest a mistake the student made to cause the anomalous result.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any one from:\nthe precipitate wasn’t left to settle (for long ALLOW measured\nenough) the height too early\nthe tube was on a slant\nnot enough / less than 3.0 cm³ of silver nitrate IGNORE references\nadded to human error\nunqualified",
+     "solution_md": "**Answer:** The student may have measured the height of the precipitate before it had fully settled, or the test tube may have been on a slant when measuring the height.",
      "mark_points": [
       {
        "id": "2021-01-6-b-iii-MP1",
@@ -1062,6 +1700,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any one from:\nthe precipitate wasn’t left to settle (for long ALLOW measured\nenough) the height too early\nthe tube was on a slant\nnot enough / less than 3.0 cm³ of silver nitrate IGNORE references\nadded to human error\nunqualified",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:6-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1071,7 +1731,7 @@
      "problem_md": "Give a reason why the last three heights are the same.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "all the copper [(II)] chloride has reacted ALLOW the silver\nnitrate is in excess /\nnot all the silver\nnitrate has reacted",
+     "solution_md": "**Answer:** The last three heights are the same because all the copper(II) chloride has reacted, and the silver nitrate is in excess.",
      "mark_points": [
       {
        "id": "2021-01-6-b-iv-MP1",
@@ -1090,6 +1750,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "all the copper [(II)] chloride has reacted ALLOW the silver\nnitrate is in excess /\nnot all the silver\nnitrate has reacted",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:6-b-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1099,7 +1781,7 @@
      "problem_md": "Name a piece of apparatus suitable for measuring 25.0 cm³ of copper(II) chloride solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any one from:\nburette ALLOW measuring\ncylinder\n(volumetric) pipette REJECT beaker",
+     "solution_md": "**Answer: a burette.**\n\nA burette is the standard piece of apparatus for measuring out an accurate volume like 25.0 cm³: it is long and finely graduated, so small differences in volume can be read precisely. A volumetric pipette or a measuring cylinder would also be suitable for 25.0 cm³. A beaker would not — its graduations are too widely spaced to measure 25.0 cm³ precisely.",
      "mark_points": [
       {
        "id": "2021-01-6-c-i-MP1",
@@ -1118,6 +1800,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any one from:\nburette ALLOW measuring\ncylinder\n(volumetric) pipette REJECT beaker",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:6-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1127,7 +1831,7 @@
      "problem_md": "Calculate the maximum mass, in grams, of silver chloride that could be produced. [Mr of AgCl = 143.5] maximum mass = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Example calculation\nM1 moles of coper chloride = (25 x 0.50) ÷ 1000 OR\n0.0125 moles\nM2 moles of silver chloride = 0.0250 ALLOW answer to M1\nx2\nM3 mass of silver chloride = 3.59 g ALLOW answer to M1\nor M2 × 143.5\nALLOW 2 or more\nsignificant figures\nCorrect answer of 3.59\ng scores 3 marks",
+     "solution_md": "**Answer:** 3.59 g\n\n*Step 1:* Calculate moles of copper(II) chloride: moles = (25.0 cm³ × 0.500 mol/dm³) ÷ 1000 = 0.0125 mol\n\n*Step 2:* From the equation CuCl₂(aq) + 2AgNO₃(aq) → 2AgCl(s) + Cu(NO₃)₂(aq), 1 mole of CuCl₂ produces 2 moles of AgCl. So moles of AgCl = 0.0125 × 2 = 0.0250 mol\n\n*Step 3:* Calculate mass of AgCl: mass = moles × Mr = 0.0250 × 143.5 = 3.59 g",
      "mark_points": [
       {
        "id": "2021-01-6-c-ii-MP1",
@@ -1156,6 +1860,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Example calculation\nM1 moles of coper chloride = (25 x 0.50) ÷ 1000 OR\n0.0125 moles\nM2 moles of silver chloride = 0.0250 ALLOW answer to M1\nx2\nM3 mass of silver chloride = 3.59 g ALLOW answer to M1\nor M2 × 143.5\nALLOW 2 or more\nsignificant figures\nCorrect answer of 3.59\ng scores 3 marks",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:6-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1165,7 +1891,7 @@
      "problem_md": "In an experiment using different solutions, the mass of silver chloride produced is 0.744 g. The maximum mass of silver chloride that could be produced is 0.850 g. Calculate the percentage yield. percentage yield = %",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (0.744 ÷ 0.850) × 100\nM2 87.5(%) ALLOW 2 or more\nsignificant figures",
+     "solution_md": "**Answer:** 87.5%\n\n*Step 1:* Calculate percentage yield: (actual yield ÷ theoretical yield) × 100 = (0.744 g ÷ 0.850 g) × 100\n\n*Step 2:* 0.744 ÷ 0.850 = 0.875\n\n*Step 3:* 0.875 × 100 = 87.5%",
      "mark_points": [
       {
        "id": "2021-01-6-c-iii-MP1",
@@ -1189,6 +1915,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (0.744 ÷ 0.850) × 100\nM2 87.5(%) ALLOW 2 or more\nsignificant figures",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:6-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1215,7 +1963,7 @@
      "problem_md": "The diagram shows a fractionating column. gasoline crude oil Describe how crude oil is separated into fractions in the fractionating column.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 crude oil is heated / vapourised ALLOW boiled\nM2 vapours / gases / compounds / hydrocarbons\nrise up the column\nM3 the column is hotter at the bottom than the ALLOW temperature\ntop gradient of the column\nALLOW vapours /\nM4 vapours / compounds / hydrocarbons compounds /\ncondense at their boiling point hydrocarbons /\ncondense at different\nheights\nALLOW the vapours /\ncompounds /\nhydrocarbons /\nfractions have different\nboiling points.",
+     "solution_md": "**Answer:** Crude oil is heated in a fractionating column, causing it to vaporize. The vapors rise up the column while the temperature decreases from bottom to top. As the vapors rise and cool, they condense at different heights depending on their boiling points, separating the crude oil into different fractions.\n\n*Step 1:* Crude oil is heated or vaporized, turning it into vapors. *Step 2:* These vapors rise up the fractionating column. *Step 3:* The column has a temperature gradient, being hotter at the bottom than at the top. *Step 4:* As the vapors rise and encounter cooler temperatures, they condense at their specific boiling points, with different fractions condensing at different heights in the column.",
      "mark_points": [
       {
        "id": "2021-01-7-a-MP1",
@@ -1261,6 +2009,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 crude oil is heated / vapourised ALLOW boiled\nM2 vapours / gases / compounds / hydrocarbons\nrise up the column\nM3 the column is hotter at the bottom than the ALLOW temperature\ntop gradient of the column\nALLOW vapours /\nM4 vapours / compounds / hydrocarbons compounds /\ncondense at their boiling point hydrocarbons /\ncondense at different\nheights\nALLOW the vapours /\ncompounds /\nhydrocarbons /\nfractions have different\nboiling points.",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:7-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1270,7 +2040,7 @@
      "problem_md": "Octane can also be produced by the process of cracking. Give the conditions for cracking.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 temperature of 600°C - 700°C\nM2 catalyst of silica / alumina ALLOW\naluminosilicates /\nzeolites / silicon\ndioxide / aluminium\noxide\nIGNORE references to\npressure",
+     "solution_md": "**Answer:** Cracking occurs at a temperature of 600°C-700°C and in the presence of a catalyst such as silica or alumina.\n\nThe process of cracking requires specific conditions to break down larger hydrocarbon molecules into smaller ones. The high temperature provides the energy needed to break the chemical bonds, while the catalyst speeds up the reaction without being consumed. Silica or alumina are commonly used catalysts in this process.",
      "mark_points": [
       {
        "id": "2021-01-7-b-MP1",
@@ -1294,6 +2064,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 temperature of 600°C - 700°C\nM2 catalyst of silica / alumina ALLOW\naluminosilicates /\nzeolites / silicon\ndioxide / aluminium\noxide\nIGNORE references to\npressure",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:7-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1303,7 +2095,7 @@
      "problem_md": "Explain how oxides of nitrogen form in a car engine.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 nitrogen (from the air) reacts / combines with REJECT any implication\noxygen (from the air) that oxygen or\nnitrogen come from\nthe fuel.\nM2 at high temperatures (in the car engine)",
+     "solution_md": "**Answer: nitrogen from the air combines with oxygen from the air at the high temperature inside the engine.**\n\nA car engine draws in air along with the fuel, and air is a mixture of nitrogen and oxygen. The burning fuel makes the cylinders extremely hot, and at these high temperatures the normally unreactive nitrogen reacts with the oxygen, forming oxides of nitrogen such as NO and NO₂, which then leave in the exhaust gases. Both elements come from the air — not from the fuel.",
      "mark_points": [
       {
        "id": "2021-01-7-c-i-MP1",
@@ -1327,6 +2119,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 nitrogen (from the air) reacts / combines with REJECT any implication\noxygen (from the air) that oxygen or\nnitrogen come from\nthe fuel.\nM2 at high temperatures (in the car engine)",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:7-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1336,7 +2150,7 @@
      "problem_md": "Give a reason why oxides of nitrogen should not be released into the atmosphere.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any one from:\nacid rain\nrespiratory problems",
+     "solution_md": "**Answer:** Acid rain or respiratory problems.\n\nOxides of nitrogen should not be released into the atmosphere because they contribute to the formation of acid rain, which can damage buildings, harm aquatic life, and damage forests. Additionally, these pollutants can cause respiratory problems when inhaled by humans, leading to health issues such as asthma and other breathing difficulties.",
      "mark_points": [
       {
        "id": "2021-01-7-c-ii-MP1",
@@ -1355,6 +2169,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any one from:\nacid rain\nrespiratory problems",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:7-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1364,7 +2200,7 @@
      "problem_md": "Show that the car produces less than 100 g of carbon dioxide per km. [molar volume of carbon dioxide at rtp = 24 000 cm³]",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Example calculation\nM1 volume of carbon dioxide = 206 000 cm³ /\n2.06× 10⁵ cm³ / 206 dm³\nM2 volume of carbon dioxide per km = 51 500 cm³/ Division by 4 can\n5.15× 10⁴ cm³ / 51.5 dm³ happen in M1, M2, M3\nor M5\nALLOW M1 ÷ 4\nM3 (51 500 ÷ 24 000) = 2.15 moles ALLOW M2 or\nM1 ÷ 24 000\nM4 Mr of carbon dioxide is 44\nM5 mass of carbon dioxide per Km = 94.4 g ALLOW 94 – 95 g\nALLOW ecf from\nincorrect Mr\nCorrect answer of 94 –\n95 g scores 5 marks.",
+     "solution_md": "**Answer:** The car produces 94.4 g of carbon dioxide per km, which is less than 100 g.\n\n*Step 1:* Calculate the volume of carbon dioxide produced:\nVolume of carbon dioxide = Total exhaust volume - Volume of remaining gases\nVolume of carbon dioxide = 5.02 × 10⁵ cm³ - 2.96 × 10⁵ cm³ = 2.06 × 10⁵ cm³\n\n*Step 2:* Calculate the volume of carbon dioxide per km:\nVolume of carbon dioxide per km = 2.06 × 10⁵ cm³ ÷ 4.00 km = 51 500 cm³/km\n\n*Step 3:* Calculate the number of moles of carbon dioxide:\nNumber of moles = Volume ÷ Molar volume\nNumber of moles = 51 500 cm³ ÷ 24 000 cm³/mol = 2.15 mol\n\n*Step 4:* Calculate the mass of carbon dioxide:\nMass = Number of moles × Relative molecular mass\nMass = 2.15 mol × 44 g/mol = 94.4 g",
      "mark_points": [
       {
        "id": "2021-01-7-c-iii-MP1",
@@ -1403,6 +2239,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Example calculation\nM1 volume of carbon dioxide = 206 000 cm³ /\n2.06× 10⁵ cm³ / 206 dm³\nM2 volume of carbon dioxide per km = 51 500 cm³/ Division by 4 can\n5.15× 10⁴ cm³ / 51.5 dm³ happen in M1, M2, M3\nor M5\nALLOW M1 ÷ 4\nM3 (51 500 ÷ 24 000) = 2.15 moles ALLOW M2 or\nM1 ÷ 24 000\nM4 Mr of carbon dioxide is 44\nM5 mass of carbon dioxide per Km = 94.4 g ALLOW 94 – 95 g\nALLOW ecf from\nincorrect Mr\nCorrect answer of 94 –\n95 g scores 5 marks.",
+      "source_reference": "MS of record for 2021-01/2C (sha256 b68bcd9611f6f317… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-01/2C QP (extracted part of record)",
+       "2021-01/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-01-2C:7-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

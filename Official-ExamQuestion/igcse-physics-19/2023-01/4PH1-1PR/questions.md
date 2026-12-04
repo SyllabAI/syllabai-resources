@@ -1,6 +1,6 @@
 # 4PH1/1PR — 2023-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-01:4PH1/1PR` · qp sha256 `d518d13b432b3b6c…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-01:4PH1/1PR` · qp sha256 `d518d13b432b3b6c…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -15,7 +15,10 @@ Which diagram shows a light ray correctly reflected from a mirror? mirror mirror
 ![diagram — official paper figure (qp.pdf p.4)](assets/asset_1_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C;
 > A cannot be correct as the angle of reflection is not
@@ -32,7 +35,10 @@ Name the equipment needed to measure the angle of incidence on a ray diagram.
 ![diagram — official paper figure (qp.pdf p.4) — shared with 1(a)](assets/asset_1_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > protractor;
 
@@ -43,7 +49,10 @@ Name the equipment needed to measure the angle of incidence on a ray diagram.
 Determine the time taken for the light to travel from the Earth to the Moon and back again. time taken = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > attempt at measuring the (time) difference
 > between the two peaks;
@@ -59,7 +68,10 @@ Determine the time taken for the light to travel from the Earth to the Moon and 
 The speed of light is 3.0 × 10⁵ km/s. Calculate the total distance travelled by the light from the laser. [average speed = distance moved ÷ time taken] total distance = km
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution and rearrangement into given eqn; ECF from (c)(i)
 > evaluation;
@@ -76,7 +88,10 @@ The speed of light is 3.0 × 10⁵ km/s. Calculate the total distance travelled 
 Calculate the distance from the Earth to the Moon. distance = km
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > division of candidate’s answer for (ii) by 2;
 > correct answer: 375 000 (km)
@@ -96,7 +111,10 @@ Draw the orbit of the Earth’s Moon on the diagram.
 ![diagram — official paper figure (qp.pdf p.6) — shared with asset_2_a_diagram_stem](assets/asset_2_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any orbit around Earth;
 > circular orbit centred on Earth;
@@ -110,7 +128,10 @@ Draw the orbit of a comet on the diagram.
 ![diagram — official paper figure (qp.pdf p.6) — shared with asset_2_a_diagram_stem](assets/asset_2_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any elliptical orbit around Sun; accept incomplete or
 > full orbit;
@@ -126,7 +147,10 @@ Draw the orbit of a comet on the diagram.
 Earth orbits the Sun in 365 days with an orbital radius of 150 000 000 km. Calculate the Earth’s orbital speed in km/s. orbital speed = km/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of correct conversion from days to seconds;
 > substitution into given formula;
@@ -150,7 +174,10 @@ Which force keeps the Earth in orbit around the Sun?
 - **(D)** nuclear
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B – gravitational;
 > A, C and D cannot be correct as only the gravitational
@@ -164,7 +191,10 @@ Which force keeps the Earth in orbit around the Sun?
 Describe the evolution of the Sun from the first stage of its evolution to the final stage of its evolution.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > starts as nebula/cloud (of gas);
 > reference to main sequence;
@@ -193,7 +223,10 @@ Use information from the graph to determine the terminal velocity of the balloon
 ![graph — official paper figure (qp.pdf p.8) — shared with asset_3_a_graph_stem](assets/asset_3_a_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8.2 (m/s) ;
 
@@ -204,7 +237,10 @@ Use information from the graph to determine the terminal velocity of the balloon
 Explain how the balloon reaches terminal velocity. You should use ideas about forces acting on the balloon in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from: ignore reference to upthrust
 > MP1. reference to weight and drag; accept water friction or
@@ -225,7 +261,10 @@ Explain how the balloon reaches terminal velocity. You should use ideas about fo
 State the formula linking pressure difference, height, density and gravitational field strength.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure difference = height × density × g ; accept depth for height
 > accept accepted symbols
@@ -242,7 +281,10 @@ State the formula linking pressure difference, height, density and gravitational
 Calculate the increase in pressure on the balloon when it has reached a depth of 25 m in the water. [for water, density = 1000 kg/m³] pressure increase = Pa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; accept use of 9.8(1) for
 > ‘g’ giving 245 000 (Pa)
@@ -260,7 +302,10 @@ Calculate the increase in pressure on the balloon when it has reached a depth of
 At the surface, the atmospheric pressure on the balloon is 1.0 × 10⁵ Pa. Show that the total pressure on the balloon at a depth of 25 m is 3.5 × 10⁵ Pa.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > addition of 1.0 × 10⁵ to candidate’s answer to accept answer not given in
 > (ii); standard form
@@ -273,7 +318,10 @@ At the surface, the atmospheric pressure on the balloon is 1.0 × 10⁵ Pa. Show
 At the surface, where the pressure is 1.0 × 10⁵ Pa, the balloon has a volume of 0.46 m³. Calculate the volume of the balloon at a depth of 25 m. volume = m³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation; subs and rearrange can be in
 > either order;
@@ -304,7 +352,10 @@ Draw a circuit diagram that the student could use for this investigation.
 > 🖼 crop required: diagram (qp.pdf p.11)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct symbols for all components;
 > components connected in a series circuit; ignore ammeter and
@@ -321,7 +372,10 @@ Plot the results on the grid.
 ![grid — official paper figure (qp.pdf p.12)](assets/asset_4_b_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all points plotted correctly; within half a small
 > square
@@ -333,7 +387,10 @@ Plot the results on the grid.
 Draw the curve of best fit. 1.0 0.8 0.6 Current in A 0.4 0.2 0.0 0.0 1.0 2.0 3.0 4.0 5.0 6.0 7.0 Voltage in V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > curve passes within half a small square of all points; by eye
 
@@ -344,7 +401,10 @@ Draw the curve of best fit. 1.0 0.8 0.6 Current in A 0.4 0.2 0.0 0.0 1.0 2.0 3.0
 Suggest how the student could improve their investigation to find out whether a straight line or curve is more appropriate.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of taking more data at different voltages;
 
@@ -355,7 +415,10 @@ Suggest how the student could improve their investigation to find out whether a 
 Explain why the student should not expect current to be proportional to voltage for this filament lamp.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from:
 > MP1. current (in filament) heats up the filament; allow idea that
@@ -389,7 +452,10 @@ The photograph shows the nuclear fusion reactor called ITER. (Source: © Efman/S
 Describe the difference between nuclear fusion and nuclear fission.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > fission is the splitting of a nucleus; allow “breaking down”,
 > “dividing” for splitting
@@ -405,7 +471,10 @@ Describe the difference between nuclear fusion and nuclear fission.
 Complete the nuclear equation for the fusion of hydrogen-3 and hydrogen-2. 1 H + H → He + 2 2 X
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > mass number = 1;
 > atomic number = 0;
@@ -417,7 +486,10 @@ Complete the nuclear equation for the fusion of hydrogen-3 and hydrogen-2. 1 H +
 Discuss potential safety advantages of a fusion reactor compared with a fission reactor. You should refer to the products of this fusion reaction and to the fission reaction of uranium.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from: accept RA
 > MP1. idea that reactants are not (as) hazardous
@@ -441,7 +513,10 @@ Discuss potential safety advantages of a fusion reactor compared with a fission 
 The half-life of a radioactive isotope is 12 years. The activity of a sample of this isotope is 120 kBq. Calculate the activity of this sample after 48 years. activity = kBq
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of activity halved;
 > evidence of activity halved four times only; allow reference to 4 half
@@ -466,7 +541,10 @@ The diagram shows a small computer in two difference cases, X and Y. The electro
 Explain the main method of heat transfer from the chip to the surroundings for case X.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from:
 > MP1. correct reference to convection;
@@ -489,7 +567,10 @@ Explain the main method of heat transfer from the chip to the surroundings for c
 Explain the main method of heat transfer from the chip to the surroundings for case Y.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from:
 > MP1. correct reference to conduction;
@@ -511,7 +592,10 @@ Explain the main method of heat transfer from the chip to the surroundings for c
 State the formula linking power, current and voltage.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > power = voltage × current; accept ‘P = IV’
 > accept any
@@ -525,7 +609,10 @@ State the formula linking power, current and voltage.
 The small computer operates at a voltage of 5.1 V with a current of 2.9 A. Calculate the power of the small computer. Give the unit. power = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -554,7 +641,10 @@ Measure the angle of incidence for the ray at point K. Which of these is the ang
 - **(D)** 55°
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C – 51°;
 > Angle should be measured and cannot be either A, B
@@ -567,7 +657,10 @@ Measure the angle of incidence for the ray at point K. Which of these is the ang
 State the formula linking refractive index, angle of incidence and angle of refraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > refractive index = sin (i)/sin (r); allow n, η for
 > refractive index
@@ -579,7 +672,10 @@ State the formula linking refractive index, angle of incidence and angle of refr
 The block has a refractive index of 1.52 Use the formula to show that the angle of refraction is about 30° for the ray at point K.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ECF from (i)
 > rearrangement;
@@ -601,7 +697,10 @@ The block has a refractive index of 1.52 Use the formula to show that the angle 
 The refractive index of the block is 1.52 Calculate the critical angle of the block.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of formula sin c = 1/n;
 > substitution;
@@ -619,7 +718,10 @@ The refractive index of the block is 1.52 Calculate the critical angle of the bl
 State what happens to the ray at point L.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > total internal reflection (TIR) /
 > angle of incidence is above the critical angle and so
@@ -642,7 +744,10 @@ Step 4 subtract the mass of the empty balloon from the mass of the full balloon.
 Name the equipment the student could use to measure the mass of the balloon.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > balance; condone scales
 > reject scale
@@ -654,7 +759,10 @@ Name the equipment the student could use to measure the mass of the balloon.
 Suggest how the student could improve the reliability of their data.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > take repeats and either
 > find mean, identify or remove anomalies;
@@ -668,7 +776,10 @@ The table shows the student’s results. Mass of empty balloon in g 15.00 Mass o
 ![table — official paper figure (qp.pdf p.20)](assets/asset_8_b_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > mass of air is 0.61 g;
 > correct use of formula: density = mass/volume;
@@ -691,7 +802,10 @@ The table shows the student’s results. Mass of empty balloon in g 15.00 Mass o
 Describe how the volume of the balloon full of air could be measured using a large beaker and some water. You may use a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from:
 > MP1. any reference to displacement method;
@@ -720,7 +834,10 @@ A teacher demonstrates the penetrating ability of alpha, beta and gamma radiatio
 State a precaution the teacher should take to make sure they are working safely with the radioactive sources.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any ONE from:
 > wear gloves;
@@ -742,7 +859,10 @@ State a precaution the teacher should take to make sure they are working safely 
 State the name of a detector the teacher could use to detect the radiation from each source.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Geiger-Muller tube (and counter); allow GM
 > tube/counter/detector
@@ -758,7 +878,10 @@ Draw crosses (× ) in the table to show which type of radiation cannot penetrate
 ![table — official paper figure (qp.pdf p.22)](assets/asset_9_b_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ;;; each correct row scores
 > 1 mark
@@ -770,7 +893,10 @@ Draw crosses (× ) in the table to show which type of radiation cannot penetrate
 Calculate the kinetic energy (KE) of the alpha particle. KE = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > recall of KE = ½ m v²;
 > substitution;
@@ -788,7 +914,10 @@ Calculate the kinetic energy (KE) of the alpha particle. KE = J
 State the work done on the alpha particle when its speed is reduced to 0 m/s by the sheet of paper. work done = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > candidate’s answer for (i)
 > e.g. 1.5 × 10⁻¹² (J)
@@ -800,7 +929,10 @@ State the work done on the alpha particle when its speed is reduced to 0 m/s by 
 State which energy store of the paper increases when the alpha particle is stopped.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > thermal;
 > Answer Notes Marks
@@ -817,7 +949,10 @@ The diagram shows the forces acting on a firework at take-off. thrust 28 N weigh
 Calculate the magnitude of the resultant force on the firework. magnitude of resultant force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 26(.4) (N) ;
 
@@ -828,7 +963,10 @@ Calculate the magnitude of the resultant force on the firework. magnitude of res
 State the formula linking resultant force, mass and acceleration.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (resultant) force = mass × acceleration; allow acceptable
 > symbols e.g. F, f,
@@ -843,7 +981,10 @@ State the formula linking resultant force, mass and acceleration.
 The mass of the firework is 160 g. Calculate the acceleration of the firework. acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > conversion of 160 g to 0.16 kg;
 > rearrangement or substitution; allow ECF for
@@ -863,7 +1004,10 @@ The mass of the firework is 160 g. Calculate the acceleration of the firework. a
 Explain how the acceleration of the firework changes between take‑off and running out of fuel. You can assume that the thrust force stays the same as the firework burns the fuel.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from: ignore references
 > to running out of
@@ -883,7 +1027,10 @@ Explain how the acceleration of the firework changes between take‑off and runn
 The firework makes a sound with constant frequency. As the firework moves upwards, people on the ground notice that the frequency of the sound they hear changes. This is called the Doppler effect. Explain how the Doppler effect causes the observed frequency of sound to change for the people on the ground.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FOUR from: ignore references
 > to region in front
@@ -912,7 +1059,10 @@ The diagrams show some equipment that the physicist Ørsted used in an investiga
 Explain why the compass needles turn when the current is switched on.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > current provides a magnetic field/eq;
 > magnets in a magnetic field experience a
@@ -927,7 +1077,10 @@ Using evidence from the compass needles in diagram 2, draw on diagram 2 the shap
 ![diagram — official paper figure (qp.pdf p.26) — shared with asset_11_a_diagram_stem](assets/asset_11_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (circular) field line through all of the compass allow any circle
 > needles; concentric with the
@@ -941,7 +1094,10 @@ Using evidence from the compass needles in diagram 2, draw on diagram 2 the shap
 Suggest what happens to the magnetic field when the current in the wire is reversed.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > changes direction / eq;
 
@@ -954,7 +1110,10 @@ The current in the wire is turned off. Diagram 3 shows the wire placed in a unif
 ![diagram — official paper figure (qp.pdf p.28)](assets/asset_11_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > vertical;
 > upwards;
@@ -966,7 +1125,10 @@ The current in the wire is turned off. Diagram 3 shows the wire placed in a unif
 When the wire is moved, a current is detected. Explain which direction the wire is moved in the magnetic field to produce a current in the wire.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > up / down; allow any inference of
 > up/down
@@ -979,7 +1141,10 @@ When the wire is moved, a current is detected. Explain which direction the wire 
 Explain why a current is produced in the wire when the wire is moved in the magnetic field.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > cutting field lines induces a voltage across the allow emf or potential
 > wire; difference or p.d. for

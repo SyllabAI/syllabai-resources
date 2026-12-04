@@ -1,6 +1,6 @@
 # 4MB1/01 — 2026-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2026-06:4MB1/01` · qp sha256 `b50e0ed4449543c4…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2026-06:4MB1/01` · qp sha256 `b50e0ed4449543c4…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Solve the inequality 6x < 20 − 2x
 Solve the inequality 6x < 20 − 2x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8x < 20
 > M1 for isolating the terms in x correctly
@@ -34,7 +37,10 @@ Factorise fully 8ab − 28a
 Factorise fully 8ab − 28a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 ( 2ab − 7a ) or a ( 8b − 28) or 2 M1 a correct partial factorisation or a common factor of 4a and one
 > correct term in the brackets or 2b − 7 in the brackets
@@ -56,7 +62,10 @@ Find the Lowest Common Multiple (LCM) of 60 and 84 Show all your working.
 Find the Lowest Common Multiple (LCM) of 60 and 84 Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 × 2 × 3 × 5 and 2 × 2 × 3 × 7 oe 2 M1 Both numbers expressed as a product of primes
 > For 2 × 2 × 3 × 5 allow 4 × 3 × 5 or 6 × 2 × 5 or 12 × 5
@@ -78,7 +87,10 @@ Find the Lowest Common Multiple (LCM) of 60 and 84 Show all your working.
 Write down the number from the list that is a natural number. −3 4 4.5 π
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 1 B1
 
@@ -89,7 +101,10 @@ Write down the number from the list that is a natural number. −3 4 4.5 π
 Write down an irrational number between 1 and 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg 2 or 1 B1 for any irrational number within the given range including
 > multiples of π or e
@@ -110,7 +125,10 @@ Show on the number line the inequality 2 x ≤ 3 −4 −3 −2 −1 0 1 2 3 4 x
 Show on the number line the inequality 2 x ≤ 3 −4 −3 −2 −1 0 1 2 3 4 x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Shown 2 B2 for a fully correct diagram. Must be a single line
 > (B1 for an open circle at −2 and a closed circle at 3
@@ -129,7 +147,10 @@ Each time Ishan plays a game, the probability that he wins is 0.64 Ishan plays t
 Each time Ishan plays a game, the probability that he wins is 0.64 Ishan plays the game 50 times. Calculate the expected number of games Ishan does not win.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 50 × 0.36 [ = 18] or 2 M1 correct method to find the expected number of games not won
 > or games won
@@ -154,7 +175,10 @@ In the diagram A, B, C and D are points on a circle. BCD 105 Find the size, in d
 ![diagram — official paper figure (qp.pdf p.3)](assets/asset_7_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 180 − 105 [ = 75] or 75 2 M1 a correct method to find the angle. Could be seen on the
 > diagram
@@ -175,7 +199,10 @@ The price of a yacht is reduced by 16% in a sale. Leda pays $15 700 of the sale 
 The price of a yacht is reduced by 16% in a sale. Leda pays \$15 700 of the sale price when she orders the yacht. She pays the remainder of the sale price in 10 equal payments of \$2000 Calculate the price of the yacht before the sale. \$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15700 + 10 × 2000 [ = 35700] 3 M1 Correct method to find total sale price. May be implied by
 > 35700 or 15700 + 20000
@@ -204,7 +231,10 @@ Write as a single fraction in its simplest form 4x 3 2x 3 2 Show clear algebraic
 Write as a single fraction in its simplest form 4x 3 2x 3 2 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 ( 4 x − 3) − 3 ( 2 x + 5 ) 3 M1 for a correct method to reduce to a single fraction. Allow any common
 > oe or denominator
@@ -248,7 +278,10 @@ She draws a histogram for the information in the table. In the histogram the bar
 Find the value of $w$ and the value of $h$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ w =] 3 3 B1
 > 2 M1 A correct method to calculate the area of the bar 2 „ t < 4 or correct
@@ -272,7 +305,10 @@ Rima sells green pens, red pens and blue pens only. On Saturday, a total of 200 
 Rima sells green pens, red pens and blue pens only. On Saturday, a total of 200 pens are sold by Rima. The ratio of the number of green pens sold to the number of red pens sold is 3 : 5 The ratio of the number of green pens sold to the number of blue pens sold is 2 : 3 Calculate the number of red pens sold by Rima on Saturday.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 :10 and 6 : 9 oe 3 M1 for writing the ratios with a common figure for green or for
 > or [G : R : B =] 6 :10 : 9 oe writing a correct 3 part ratio which can be in any order.
@@ -307,7 +343,10 @@ x 4 10 and y 3.2
 Calculate xy Give your answer in standard form. y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12.8 ×10 −41
 > 2 M1 allow a correct answer in any form
@@ -323,7 +362,10 @@ Calculate xy Give your answer in standard form. y
 Calculate x Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.8 ×10169 2 M1 allow a correct answer in any form
 > or 8 ×10 p or 0.8 ×1064−( −105)
@@ -343,7 +385,10 @@ x is directly proportional to $\sqrt{w}$ y is inversely proportional to w x = 2 
 x is directly proportional to $\sqrt{w}$ y is inversely proportional to w x = 2 when y = 16 Find a formula for y in terms of x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $x = k\sqrt{w}$ oe 4 M1 For a correct relationship for x in terms of w.
 > Allow any letter for k but not x. w or y
@@ -369,7 +414,10 @@ Quadrilateral A is transformed to quadrilateral B under a reflection in the y-ax
 Quadrilateral A is transformed to quadrilateral B under a reflection in the y-axis. Quadrilateral B is transformed to quadrilateral C under an enlargement with centre (0, 0) and scale factor 4 Quadrilateral C is the image of quadrilateral A under the matrix N Find the matrix N Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −1 0 ⎞ 4 M1 for a correct matrix for reflection in y-axis (may be seen written as an
 >  inverse matrix)
@@ -425,7 +473,10 @@ Make x the subject of 2 2 8 where x and y are positive integers. x x 4 y Give yo
 Make x the subject of 2 2 8 where x and y are positive integers. x x 4 y Give your answer in the form a + y+b where a and b are integers. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8x ( x + 4) 4 M1 for starting to eliminate the fraction
 > 2 ( x + 4) − 2x = by multiplying through by x ( x + 4 )
@@ -460,7 +511,10 @@ Diagram NOT accurately drawn x cm A cm² C° The diagram shows a rhombus of area
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_16_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Bounds for 4 B1 one correct bound
 > x are 8.35 or 8.45
@@ -498,7 +552,10 @@ The diagram shows a right triangular prism ABCDEF AB = 4 cm BC = 13 cm FB = 10 c
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_17_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $10^2$ − $4^2$ [ = 84] oe 4 M1 correct use of Pythagoras theorem to find $AF^2$
 > eg $10^2$ = $AF^2$ + $4^2$
@@ -535,7 +592,10 @@ The nth term of a sequence is given by 10 + 6n
 Find the sum of the 3rd term and the 7th term of this sequence. For a different sequence the first five terms are 7 11 15 19 23
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (10 + 6 × 3) or (10 + 6 × 7 ) 2 M1 A correct expression for either term.
 > Allow for 28 or 52 (need not be added)
@@ -548,7 +608,10 @@ Find the sum of the 3rd term and the 7th term of this sequence. For a different 
 Write down a formula for the nth term of this sequence. Ian says there are no numbers that are in both the sequence in part (a) and the sequence in part (b).
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4n + 3 2 B2 for fully correct formula
 > oe eg 7+ 4(n – 1)
@@ -561,7 +624,10 @@ Write down a formula for the nth term of this sequence. Ian says there are no nu
 Explain why Ian is correct.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Sequence (a) is even 1 B1 for realising that (a) is always an even number and (b) always an
 > and odd number
@@ -579,7 +645,10 @@ B A C The diagram shows triangle ABC
 Construct the locus of all points inside the triangle that are 7 cm from C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Arc, centre C 1 B1 for a correct arc (within guidelines)
 > radius 7cm NB The arc does not have to touch/cross AC and BC but must stay
@@ -592,7 +661,10 @@ Construct the locus of all points inside the triangle that are 7 cm from C
 Construct the locus of all points inside the triangle that are 3 cm from AC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a line parallel 1 B1 for a correct line (within guidelines)
 > to AC drawn NB the line does not have to touch/cross AB and BC but it must
@@ -605,7 +677,10 @@ Construct the locus of all points inside the triangle that are 3 cm from AC
 Using ruler and compasses only and showing all your construction lines, construct the locus of all points inside the triangle that are equidistant from AB and AC The region R consists of all the points inside the triangle that are less than 7 cm from C, nearer to AB than to AC and more than 3 cm from AC
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 2 B2 bisector drawn within guidelines with relevant construction
 > bisector with lines where arcs/lines intersect within the guidelines (if extended)
@@ -631,7 +706,10 @@ Using ruler and compasses only and showing all your construction lines, construc
 Show, by shading, the region R
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 1 B1 Allow any clear indication of the correct region eg labelled R
 > region shaded NB The region must be fully bounded so
@@ -648,7 +726,10 @@ Show, by shading, the region R
 Without using a calculator and showing your working clearly, express 700 − 343 in the form a where a is an integer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 7 − 7 7 2 M1 we must see 10 7 − 7 7 . Do not allow 3 7 on its own.
 > 63 A1 dep on M1. Allow a = 63
@@ -660,7 +741,10 @@ Without using a calculator and showing your working clearly, express 700 − 343
 Without using a calculator and showing your working clearly, express 3 5 in the form c + d where c and d are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3− 5 3− 5 3 M1 for multiplying the numerator and denominator by 3− 5
 > ×
@@ -688,7 +772,10 @@ A and B are two mathematically similar solids. The volume of A is 324 000 cm³ T
 A and B are two mathematically similar solids. The volume of A is 324 000 cm³ The volume of B is 12 000 cm³ The total surface area of A is $3^{x+6}$ cm² The total surface area of B is $9^x$ cm² Given that the height of B is $5^x$ cm find, in cm, the height of A Show all your working cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\sqrt[3]{\frac{324000}{12000}}$ or $\sqrt[3]{27}$ or 3, or
 > $\sqrt[3]{\frac{12000}{324000}}$ or $\sqrt[3]{\frac{1}{27}}$ or $\frac{1}{3}$, or
@@ -735,7 +822,10 @@ In the diagram B and C are points on a circle centre O The point D is such that 
 ![diagram — official paper figure (qp.pdf p.17)](assets/asset_22_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠DOC = 60° 5 M1 for correct angle. May be seen on diagram or used
 > when finding area of the sector.
@@ -767,7 +857,10 @@ In the diagram B and C are points on a circle centre O The point D is such that 
 Simplify $w^3 \times w^{-5}$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > w⁻²
 > 1
@@ -781,7 +874,10 @@ Simplify $w^3 \times w^{-5}$
 Simplify 5x⁰
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 1 B1
 
@@ -792,7 +888,10 @@ Simplify 5x⁰
 Simplify fully $(8a^3b^9)^{\frac{1}{3}}$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $mab^3$ or $2a^p b^3$ or $2ab^q$
 > 2 M1 For an expression in the correct form $ma^p b^q$ with 2 of m, p and q correct
@@ -805,7 +904,10 @@ Simplify fully $(8a^3b^9)^{\frac{1}{3}}$
 Simplify fully $\frac{(36c^4d^2)^{\frac{1}{2}}}{3c^{-5}d^3}$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $6c^2d$ or $2c^y d^z$ or $xc^y d^{-2}$ or $xc^7 d^z$
 > $2c^y d^z$ or $2c^y d^{-2}$ or $xc^7 d^{-2}$
@@ -832,7 +934,10 @@ Complete the probability tree diagram on the opposite page.
 ![figure — official paper figure (qp.pdf p.20)](assets/asset_24_24-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Diagram on next page 3 2 3 B3 fully correct
 > , B2 the first set of branches and at least
@@ -848,7 +953,10 @@ Complete the probability tree diagram on the opposite page.
 Calculate the probability that the two marbles are not the same colour. bag A bag B red red blue 5 purple red blue blue purple red yellow blue purple
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 5 2 ⎞ ⎛ 5 7 ⎞ ⎛ 5 9 ⎞ 3 M1 ft their tree diagram if working
 > Not both red ⎜ " "× " " ⎟ + ⎜ " "× " " ⎟ or ⎜ " "× " " ⎟ shown. For a start to finding the
@@ -888,7 +996,10 @@ A, X and Y are three points on horizontal ground. AB is a vertical mast with hei
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠YAX = 320 − 270 [ = 50] 6 M1 Correct method to find ∠YAX .
 > May be seen on diagram or used
@@ -935,7 +1046,10 @@ $3y - x = 4$
 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $x^2 = 2 - \left(\frac{4+x}{3}\right)^2$  $(3y-4)^2 = 2 - y^2$  6 M1 for substituting a correct expression for x or y into the
 > quadratic equation

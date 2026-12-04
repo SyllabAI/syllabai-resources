@@ -1,6 +1,6 @@
 # 4PH1/2PR — 2022-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-01:4PH1/2PR` · qp sha256 `f057e68f7452536f…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-01:4PH1/2PR` · qp sha256 `f057e68f7452536f…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 **(a)** The table lists four methods of generating electricity and four energy stores. Energy store Method of generating Gravitational Thermal Kinetic Chemical electricity potential geothermal power station hydroelectric power station petrol generator wind turbine The energy store of the initial energy resource decreases when electricity is being generated.
@@ -12,7 +12,10 @@ Complete the table by placing one tick (✓) in each row to show which energy st
 ![table — official paper figure (qp.pdf p.3) — shared with asset_1_a_table_stem](assets/asset_1_a_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > each tick correctly placed in each row;;;; more than one tick in
 > a row negates the
@@ -27,7 +30,10 @@ State which method of generating electricity in the table does not use a renewab
 ![table — official paper figure (qp.pdf p.3) — shared with asset_1_a_table_stem](assets/asset_1_a_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > petrol generator;
 
@@ -38,7 +44,10 @@ State which method of generating electricity in the table does not use a renewab
 State two disadvantages of using wind turbines to generate electricity. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore statements
 > relating to cost
@@ -67,7 +76,10 @@ Cricket is a sport played with bats and balls.
 A cricket player hits a ball with a bat. Before the ball is hit, it is moving to the left with a momentum of 4.2 kg m/s. The bat is in contact with the ball for 0.012 s. After the ball is hit, it moves to the right with a momentum of 6.7 kg m/s. Calculate the mean force the bat exerts on the ball and state the direction of the force. mean force = N direction
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into F = (mv – mu)/t;
 > evaluation; -1 if POT error
@@ -90,7 +102,10 @@ A cricket player hits a ball with a bat. Before the ball is hit, it is moving to
 State the magnitude and direction of the mean force the ball exerts on the bat. magnitude of mean force = N direction of force
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > same forces as in (a)(i) AND opposite direction; allow ECF from (a)(i) for
 > both points
@@ -108,7 +123,10 @@ State the magnitude and direction of the mean force the ball exerts on the bat. 
 The cricket player wears padded protective equipment. This protective equipment reduces the risk of injury to the player if they are struck by the cricket ball. Explain how this protective equipment reduces the risk of injury to the player. Use ideas about momentum in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. idea that there is a change of momentum
@@ -135,7 +153,10 @@ Two students do an experiment to measure the speed of sound in air. They use two
 Describe how the students should use their equipment to measure the speed of sound in air. You may draw a diagram to support your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from: allow alternative
 > approach using echoes
@@ -171,7 +192,10 @@ Calculate the mean time for the last row in the table. mean time = s
 ![table — official paper figure (qp.pdf p.7) — shared with asset_3_b_table_stem](assets/asset_3_b_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > mean calculated correctly;
 > expressed to 2 decimal places; DOP
@@ -186,7 +210,10 @@ Calculate the mean time for the last row in the table. mean time = s
 The students think that some of their time readings are anomalous. State how the students should deal with these anomalous readings.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of ignoring or repeating the anomaly; ignore ‘repeat the
 > experiment’
@@ -200,7 +227,10 @@ Explain which distance in the table is likely to give the most accurate value fo
 ![table — official paper figure (qp.pdf p.7) — shared with asset_3_b_table_stem](assets/asset_3_b_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 300m distance chosen; allow greatest distance
 > allow 200m only if
@@ -230,7 +260,10 @@ A racing car uses an engine and an electric motor to power its wheels. (Source: 
 The electric motor can only operate at maximum power for part of each lap of the race. The electric motor has a maximum power output of 1.2 × 10⁵ W. The electric motor transfers 4.0 × 10⁶ J of energy when it operates at maximum power. Calculate the amount of time the electric motor can operate at maximum power. time = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into P = E / t;
 > rearrangement;
@@ -247,7 +280,10 @@ The electric motor can only operate at maximum power for part of each lap of the
 State what is meant by the term direct current.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that current only passes (a point) in one allow does not change
 > direction; direction
@@ -259,7 +295,10 @@ State what is meant by the term direct current.
 Explain the purpose of the brushes and the commutator in the d.c. motor.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. provides a connection / current to the coil /
@@ -280,7 +319,10 @@ Explain the purpose of the brushes and the commutator in the d.c. motor.
 Name the energy store of the battery pack that increases when the battery pack is being charged.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > chemical; allow thermal / heat
 
@@ -291,7 +333,10 @@ Name the energy store of the battery pack that increases when the battery pack i
 Explain why the kinetic energy store of the car must decrease when the MGU charges the battery pack.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of conservation of energy; allow “energy can’t be
 > created or destroyed” / eq
@@ -316,7 +361,10 @@ This question is about nuclear fusion.
 Identify particle X in the nuclear equation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > neutron / n;
 
@@ -327,7 +375,10 @@ Identify particle X in the nuclear equation.
 Each fusion reaction releases approximately 3 × 10⁻¹² J of energy. Estimate how many reactions are needed to produce 1 J of energy. Give your answer to 1 significant figure. number of reactions =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct evaluation;
 > given to 1s.f.; independent mark
@@ -342,7 +393,10 @@ Each fusion reaction releases approximately 3 × 10⁻¹² J of energy. Estimate
 Explain why this fusion reaction will only happen at high temperature and high pressure.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: allow RA in terms of high
 > temperature/pressure
@@ -366,7 +420,10 @@ The diagram shows a positively charged hydrogen nucleus in a uniform magnetic fi
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_5_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > nucleus must be moving; allow travelling for moving
 > reject if implication that
@@ -381,7 +438,10 @@ The diagram shows a positively charged hydrogen nucleus in a uniform magnetic fi
 Suggest how engineers working on the tokamak could increase the force on the nucleus.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > increase magnetic field strength / increase speed of allow use stronger magnets
 > nucleus / increase temperature of reactor;
@@ -398,7 +458,10 @@ Suggest how engineers working on the tokamak could increase the force on the nuc
 State what is meant by the astronomical term galaxy.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a (large) collection of (billions of) stars; allow solar systems for
 > stars
@@ -415,7 +478,10 @@ Which of these is a large collection of billions of galaxies?
 - **(D)** the universe  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (the universe);
 > A is not the correct answer because a nebula is a gas cloud
@@ -429,7 +495,10 @@ Which of these is a large collection of billions of galaxies?
 Galaxy A and galaxy B are both moving relative to Earth. Compare the motions of galaxy A and galaxy B relative to Earth.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > galaxy A is moving towards Earth; allow 1 mark for galaxies
 > galaxy B is moving away from Earth; moving in opposite
@@ -446,7 +515,10 @@ Use data from the table to calculate the speed of galaxy B relative to Earth. [s
 ![table — official paper figure (qp.pdf p.14) — shared with asset_6_c_table_stem](assets/asset_6_c_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct evaluation of Δλ;
 > substitution into Δλ/λ = v/c; allow ECF from incorrect
@@ -481,7 +553,10 @@ The rate of cooling is represented by the gradient of the graph and is measured 
 ![graph — official paper figure (qp.pdf p.16) — shared with asset_7_a_graph_stem](assets/asset_7_a_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > attempt to draw tangent to the curve at 70°C;
 > attempt at finding gradient of tangent;
@@ -502,7 +577,10 @@ The student repeats the investigation with the same beaker wrapped in woollen in
 ![graph — official paper figure (qp.pdf p.16) — shared with asset_7_a_graph_stem](assets/asset_7_a_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > curve drawn of similar shape to original starting at
 > 82 °C;
@@ -525,7 +603,10 @@ Diagram 1 shows a machine used for demonstrating electrostatics. + + + + + + met
 In terms of electron movement, give a reason why the metal dome becomes positively charged.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that the dome loses electrons; however expressed
 > reject if idea that
@@ -539,7 +620,10 @@ In terms of electron movement, give a reason why the metal dome becomes positive
 When the handle is turned for 15 s the dome gains 0.50 J of energy in its electrostatic store as it becomes charged. The voltage between the dome and the earth is 120 kV. Calculate the mean charging current during this time. mean charging current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into E = V × I × t; ignore units
 > rearrangement;
@@ -557,7 +641,10 @@ When the handle is turned for 15 s the dome gains 0.50 J of energy in its electr
 When the handle is turned, the thin metal case moves upwards away from the dome. Explain why the thin metal case starts to move upwards.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. metal case loses electrons; allow metal case
@@ -574,7 +661,10 @@ When the handle is turned, the thin metal case moves upwards away from the dome.
 Explain why the metal case reaches a maximum height above the metal dome.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. repulsive force from dome decreases as

@@ -1,6 +1,6 @@
 # 4MB1/02R — 2018-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2018-06:4MB1/02R` · qp sha256 `4ad4b89c0fac7cc8…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2018-06:4MB1/02R` · qp sha256 `4ad4b89c0fac7cc8…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -13,7 +13,10 @@ Diagram NOT (2x + 3) cm accurately drawn x cm (2x – 2) cm (x + 3) cm (x + 1) c
 Write down an equation in x to represent the given information.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x + 2 x − 2 + x + 1 or 2(2 x + 3) + 2( x + 3) 2 M1oe correct expression for perimeter of either shape
 > 3( x + 2 x − 2 + x + 1)
@@ -27,7 +30,10 @@ Write down an equation in x to represent the given information.
 Solve your equation to find the value of x. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3(4x – 1) = 6x + 12 3 M1 for a fully correct equation with all terms expanded and
 > 12x – 3 = 6x + 12 or 4x – 1 = 2x + 4 simplified or shows division of 6x + 12 by 3
@@ -60,7 +66,10 @@ Complete the table of values for $y = -x^2 - 2x + 4$
 ![grid — official paper figure (qp.pdf p.5) — shared with ?](assets/asset_2_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1, 4, 4, −4 2 B2 all correct or B1 for 2 or 3 correct
 
@@ -80,7 +89,10 @@ On the grid, plot the points from your completed table and join them to form a s
 ![grid — official paper figure (qp.pdf p.5) — shared with ?](assets/asset_2_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct graph 2 B2 for completely correct graph. B1ft for at least 5 points correctly
 > plotted and joined.
@@ -94,7 +106,10 @@ Use the two curves on the grid to find estimates, to 1 decimal place, for the so
 ![grid — official paper figure (qp.pdf p.5) — shared with ?](assets/asset_2_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −1.4 & 1.9 2 B1B1 both points ±0.1 ft their graph
 > NB: coordinates gains B1 for both x values correct
@@ -112,7 +127,10 @@ Diagram NOT 2.5 m accurately drawn 1.6 m Figure 2 Figure 2 shows an empty tank i
 calculate, in hours and minutes to the nearest minute, the time taken by the water to flow into the tank. Adelih wants the time taken by the water to flow into the tank to be 3 hours.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > π ×2.5²×1.6 5 M1 or π ×250² ×160(=10 000 000 π )
 > (=10 π /31.415...)
@@ -129,7 +147,10 @@ calculate, in hours and minutes to the nearest minute, the time taken by the wat
 Calculate the value, to the nearest whole number, of R. ⎛ 1 m³ = 1000 litres Volume of cylinder = πr 2h ⎠
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10 000π 2 ' 288.219...'
 > M1 or ×109
@@ -149,7 +170,10 @@ The functions f and g are defined as f : x 6 3x + 4 g:x 6 x−3
 State the value of x that must be excluded from any domain of g.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 1 B1
 
@@ -160,7 +184,10 @@ State the value of x that must be excluded from any domain of g.
 Find f(5)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 19 1 B1
 
@@ -171,7 +198,10 @@ Find f(5)
 Find fg(2) The function h is defined as h : x 6 x 2 – 6x – 8 where x . 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > g(2) = −5 2 M1
 > −11 A1
@@ -183,7 +213,10 @@ Find fg(2) The function h is defined as h : x 6 x 2 – 6x – 8 where x . 3
 Express the inverse function h–1 in the form h–1 : x 6 ... ⎡The solutions of ax 2 + bx + c = 0 where a v 0 are given by⎤ ⎢ ⎥ ⎢ ⎥ ⎢ −b ± b 2 − 4ac ⎥ ⎢⎣ x= ⎥⎦ 2a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y − 6 y − (8 + x) = 0
 > 3 M1oe e.g. x = ( y − 3) 2 − 9 − 8
@@ -200,7 +233,10 @@ Express the inverse function h–1 in the form h–1 : x 6 ... ⎡The solutions 
 Solve the inequality 5(x + 1) < x Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5x + 5 < x, 5x – x < −5 oe 2 M1 for terms in x one side and number terms on the other side of a
 > correct equation or inequality or for x = −1.25 or x > −1.25
@@ -213,7 +249,10 @@ Solve the inequality 5(x + 1) < x Show clear algebraic working.
 Solve the simultaneous equations 3x 2 + y 2 – 7 = 0 y – 3x – 5 = 0 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 M1 for substitution e.g. 3x² + (3x + 5)² − 7 = 0
 > 3x² + 9x² + 15x + 15x + 25 – 7 (= 0) oe M1 for expansion of bracket after substitution (at least 3 terms
@@ -232,7 +271,10 @@ Solve the simultaneous equations 3x 2 + y 2 – 7 = 0 y – 3x – 5 = 0 Show cl
 Hence find the value of x for which 5(x + 1) < x and 3x 2 + y 2 – 7 = 0 and y – 3x – 5 = 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x = −1.5 1 B1 cao
 > Total 8 marks
@@ -249,7 +291,10 @@ The curve C has equation y = 2x 3 + 3x 2 – 12x + 1 The point P and the point Q
 The curve C has equation y = 2x 3 + 3x 2 – 12x + 1 The point P and the point Q are the turning points on C. Find an equation of the straight line that passes through P and Q.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6x² + 6x − 12 8 B2 fully correct
 > B1 for at least 2 of these 3 terms correct
@@ -283,7 +328,10 @@ Show all this information in the Venn diagram. E R P C
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_7_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 B3 completely correct
 > R P
@@ -301,7 +349,10 @@ Show all this information in the Venn diagram. E R P C
 Find the number of students in Year 9
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Adding all 8 entries oe ft 2 M1ft allow one omission
 > 90 A1 cao
@@ -313,7 +364,10 @@ Find the number of students in Year 9
 Find n([R ∪ P]a) One of the students in Year 9 is chosen at random.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12 1 B1ft their Venn diagram
 
@@ -324,7 +378,10 @@ Find n([R ∪ P]a) One of the students in Year 9 is chosen at random.
 Given that this student had a calculator, find the probability that this student had a ruler but not a protractor.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7 2 n
 > B2ft B1ft for (0 < n < 29) or for (m > 7)
@@ -349,7 +406,10 @@ On the grid in Figure 3, draw and label triangle B. y A –5 –4 –3 –2 –1
 ![grid — official paper figure (qp.pdf p.16)](assets/asset_8_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛2 −1 ⎞ ⎛ −3 0 −4 ⎞ 4 B1 for correct matrix from coordinates – any order
 >  −1 1 0 = M1 for a correctly calculated coordinate
@@ -367,7 +427,10 @@ On the grid in Figure 4, draw and label triangle C. Triangle C is the image of t
 ![grid — official paper figure (qp.pdf p.16) — shared with asset_8_b_grid_stem](assets/asset_8_b_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 0 ⎞ 3 M1ft a correctly calculated coordinate
 >  3 −4 −3 −4 −1 −2 −4 1 = A1ft for all correctly calculated coordinates
@@ -382,7 +445,10 @@ On the grid in Figure 4, draw and label triangle C. Triangle C is the image of t
 Describe fully this transformation. for a spare copy of Figure 3 and Figure 4 if you need to redraw your triangles. Only use these grids if you need to redraw your triangles. y A –5 –4 –3 –2 –1 O 1 2 3 x –1 –2 –3 Figure 3 y A –5 –4 –3 –2 –1 O 1 2 3 x –1 –2 –3 Figure 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Reflection in 2 B1 reflection
 > y = −x B1 y = −x oe
@@ -412,7 +478,10 @@ One Saturday, each of the 100 people who visited a library was asked how long th
 Calculate an estimate for the mean length of time, in minutes to 3 significant figures, these people were in the library. Two of the 100 people who visited the library that Saturday are picked at random.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 ×16 + 20 × 22 + 32.5 ×10 + 47.5 × 40 + 80 ×12 4 M2 for all correct products, M1 for at least 3 correct products
 > 5 ×16 + 20 × 22 + 32.5 ×10 + 47.5 × 40 + 80 ×12 M1 for dividing sum of products by 100 dep on
@@ -427,7 +496,10 @@ Calculate an estimate for the mean length of time, in minutes to 3 significant f
 both people were in the library for more than 30 minutes …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ×
 > 100 99
@@ -442,7 +514,10 @@ both people were in the library for more than 30 minutes …………… , …�
 one of the two people was in the library for more than 30 minutes and one was in the library for 30 minutes or less.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > × + × (allow M1 only for fully correct method with replacement)
 > 100 99 100 99
@@ -463,7 +538,10 @@ Zahur made 250 cakes to sell at a cake sale. Of the cakes made by Zahur, 28% wer
 Calculate the number of chocolate cakes made by Zahur. All the other cakes made by Zahur were either lemon cakes or vanilla cakes. The ratio of the number of lemon cakes to the number of vanilla cakes was 4 : 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.28 × 250 oe 2 M1oe
 > 70 A1
@@ -475,7 +553,10 @@ Calculate the number of chocolate cakes made by Zahur. All the other cakes made 
 Calculate the number of lemon cakes made by Zahur. Zahur put icing on each of the vanilla cakes he made. The icing for each vanilla cake needed 75 g of icing sugar.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (250 – ‘70’) ÷ 9 = 20 × 4 oe 2 M1oe
 > 80 A1
@@ -487,7 +568,10 @@ Calculate the number of lemon cakes made by Zahur. Zahur put icing on each of th
 Calculate the total amount, in kg, of icing sugar needed for all the vanilla cakes made by Zahur. At the start of the cake sale, the selling price of each of the cakes made by Zahur was \$4 and he sold 204 cakes at this price. Zahur then reduced the selling price of each cake by 30% and he sold all the remaining cakes.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (250 – ‘70’) ÷ 9 = 20 × 5 × 75 2 M1oe
 > (=7500) oe
@@ -500,7 +584,10 @@ Calculate the total amount, in kg, of icing sugar needed for all the vanilla cak
 Calculate the total amount of money, in \$, that Zahur received by selling all 250 cakes. When Zahur had subtracted the cost of all the ingredients he needed to make his cakes from the total amount of money he received by selling all the cakes, he found that he had made a profit of 60%
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.7 × 4 (=2.8) oe 3 M1
 > 4 × 204 + 2.8 × 46 M1
@@ -513,7 +600,10 @@ Calculate the total amount of money, in \$, that Zahur received by selling all 2
 Calculate, in \$, the cost of all the ingredients Zahur needed.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg 160% = 944.8 or 3 M1ft recognition that 944.8 is 160%
 > 1.6c = 944.8 or
@@ -536,7 +626,10 @@ K Diagram NOT F J accurately drawn O D C E G N H 6 cm 8 cm A M B Figure 5 Figure
 Find, in cm to 3 significant figures, the length of AO.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Recognition of an appropriate triangle 5 B1 may be seen on diagram or evident from further working
 > (AN² =) 3² +8² (=73) or 3 3 6sin 54
@@ -557,7 +650,10 @@ Find, in cm to 3 significant figures, the length of AO.
 Calculate the size, in degrees to 1 decimal place, of the angle between MK and MN.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 5 M1 for OK or other relevant partial height of pentagon.
 > OK = (5.10...) or
@@ -592,7 +688,10 @@ cm Figure 6 Figure 6 shows a triangle ABC and a circle PQR, centre O. The triang
 obtain an equation in x only and solve it to find the length, in cm, of BP.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2x + y + z = 26 or 2x = 26 – y – z oe 4 M1 or correct use in equation of AR = 14 – x or RC = 12 – x oe
 > y + z = 8 oe M1 or correct use in equation of AR = 14 – x and RC = 12 – x
@@ -608,7 +707,10 @@ obtain an equation in x only and solve it to find the length, in cm, of BP.
 Find, to 3 significant figures, the area of the circle as a percentage of the total area of triangle ABC. Cosine rule: $a^2$ = $b^2$ + $c^2$ − 2bc cos A 1 Area of triangle = ab sin C 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8² = 14² +12² − 2 × 12 × 14 × cosABC or 7 M1 For method to start to find ∠CAB, ∠ABC or ∠ACB
 > 14² = 8² +12² − 2 × 8 × 12 × cosACB or

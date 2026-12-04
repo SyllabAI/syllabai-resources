@@ -1,6 +1,6 @@
 # 4PH1/2P — 2026-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2026-06:4PH1/2P` · qp sha256 `60c15a9983355e19…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2026-06:4PH1/2P` · qp sha256 `60c15a9983355e19…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (8 marks)
 
@@ -15,7 +15,10 @@ Give two other pieces of apparatus the student needs for the investigation. 1 2
 ![apparatus — official paper figure (qp.pdf p.3) — shared with asset_1_a_apparatus_stem](assets/asset_1_a_apparatus_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > balance; accept (weighing)
 > scales, weighing
@@ -37,7 +40,10 @@ What is the temperature change 80 seconds after the start of the investigation?
 - **(D)** 72 °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (28 oC)
 > B cannot be the correct answer because it is the
@@ -60,7 +66,10 @@ What is the temperature change 80 seconds after the start of the investigation?
 The power supply provides a current of 3.9 A and a voltage of 12 V to the heater. Calculate the energy transferred to the material in the first 80 seconds. energy transferred = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1 substitution into given formula;
 > MP2 correct evaluation; correct answer
@@ -78,7 +87,10 @@ The power supply provides a current of 3.9 A and a voltage of 12 V to the heater
 The material has a mass of 0.29 kg. Calculate the specific heat capacity of the material. specific heat capacity = J/kg °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1 substitution of the material’s mass, the rearrangement and
 > candidate’s answer to (i) for the temperature substitution can be
@@ -118,7 +130,10 @@ This question is about moments.
 Calculate the moment of the 3200 N force. Give the unit. moment = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1 substitution in to given equation; accept standard form
 > throughout (a)
@@ -141,7 +156,10 @@ Calculate the moment of the 3200 N force. Give the unit. moment = unit
 State the magnitude and the direction of the moment provided by force F. magnitude = direction =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1 candidate’s answer to (a)(i); ignore unit
 > allow 15 000 regardless
@@ -167,7 +185,10 @@ The beam now rests on two supports. Diagram 2 shows the forces acting on the bea
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_2_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore movement of
 > beam
@@ -203,7 +224,10 @@ This question is about magnets.
 Describe the construction of an electromagnet. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all marks can be scored
 > from a suitably
@@ -224,7 +248,10 @@ Describe the construction of an electromagnet. You may draw a diagram to help yo
 Deduce which end of the metal bar is a north pole.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reject ‘charges’ for
 > ‘poles’
@@ -248,7 +275,10 @@ Draw four magnetic field lines on diagram 1 to show • the field around the ele
 ![diagram — official paper figure (qp.pdf p.9) — shared with asset_3_b_diagram_stem](assets/asset_3_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1 at least four field lines drawn with no field condone starting from
 > lines crossing; same point on bar or
@@ -278,7 +308,10 @@ The diagram shows a nuclear fission reactor. shielding control rod coolant out m
 The fission reactor is used in a power station to generate electricity on a large scale. Describe how energy transfers cause changes in the energy stores in a nuclear fission power station.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FOUR from allow ‘water’ for
 > ‘coolant’ throughout
@@ -320,7 +353,10 @@ The fission reactor is used in a power station to generate electricity on a larg
 In a nuclear power station, the reactor is shielded in concrete. Explain why a worker in a power station might still need to take safety precautions.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > alpha radiation or beta
@@ -346,7 +382,10 @@ In a nuclear power station, the reactor is shielded in concrete. Explain why a w
 State the formula linking efficiency, useful output energy and total output energy.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > efficiency = useful energy output / total energy output x 100%
 > accept missing 100%
@@ -362,7 +401,10 @@ In the power station, the fission of 1.0 kg of uranium-235 fuel gives a power ou
 > 🖼 crop required: grid (qp.pdf p.10)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1 substitution into or rearrangement of given allow value of energy
 > formula (P = W/t); seen as sufficient
@@ -396,7 +438,10 @@ Diagram 2 shows the two balloons after the student has rubbed them together and 
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_5_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1 idea of transfer of (negative) charge; reject reference to
 > transfer of positive
@@ -425,7 +470,10 @@ The student changes the distance between the two balloons and measures the force
 ![graph — official paper figure (qp.pdf p.14)](assets/asset_5_b_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore POT
 > MP1 x- and y-data from a point on curve selected;
@@ -460,7 +508,10 @@ What is the accepted range of human hearing?
 - **(D)** 200 Hz to 2000 Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (20 Hz to 20 000 Hz);
 > A is not the correct answer because the lower
@@ -477,7 +528,10 @@ What is the accepted range of human hearing?
 Describe how the student could use an oscilloscope and a microphone to measure the time period of a sound wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from:
 > MP1 adjust settings until a steady trace / eq; allow ‘take a photo’,
@@ -508,7 +562,10 @@ The diagram shows the oscilloscope trace. Oscilloscope settings: y-direction: 1 
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_6_b_ii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1 period represented by between 5.25 and 5.85 ignore use of timebase or
 > squares; use of y-scale for MP1
@@ -538,7 +595,10 @@ Plot a bar chart of the student’s results on the grid.
 ![grid — official paper figure (qp.pdf p.19)](assets/asset_6_c_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > accept swapped axes
 > throughout
@@ -576,7 +636,10 @@ Discuss why a bar chart is a more appropriate choice than a scatter graph for th
 ![graph — official paper figure (qp.pdf p.19) — shared with 6(c)(i)](assets/asset_6_c_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1 idea that data is categoric; allow ‘not continuous’,
 > ‘discontinuous’,‘discrete’
@@ -598,7 +661,10 @@ This question is about the spectrum produced by light from stars.
 Explain how the redshift of light from galaxies provides evidence for the Big Bang theory of the universe.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from: ignore references to
 > CMBR
@@ -623,7 +689,10 @@ The diagram shows the spectrum of light from a star and from a hydrogen lamp on 
 ![diagram — official paper figure (qp.pdf p.20)](assets/asset_7_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FOUR from:
 > MP1 change in wavelength for any line shown;
@@ -681,7 +750,10 @@ Which direction is the car travelling?
 - **(D)** towards the observer  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (towards the observer);
 > A cannot be correct as the pattern would be
@@ -698,7 +770,10 @@ Which direction is the car travelling?
 Explain why the frequency of the sound heard by the observer is higher than the frequency of the sound heard by the car driver.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > area behind the car
@@ -724,7 +799,10 @@ Diagram 2 shows a spacecraft directly below the International Space Station (ISS
 ![diagram — official paper figure (qp.pdf p.23)](assets/asset_8_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from:
 > MP1 ISS and spacecraft are not moving relative to condone ‘distance
@@ -744,7 +822,10 @@ Diagram 3 shows the spacecraft now moving upwards towards the ISS. ISS 0.18 m/s 
 ![diagram — official paper figure (qp.pdf p.24)](assets/asset_8_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MP1 correct momentum of spacecraft before 12000 × 0.18 or 2160
 > collision; (kg m/s) seen

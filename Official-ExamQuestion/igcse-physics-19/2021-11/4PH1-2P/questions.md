@@ -1,6 +1,6 @@
 # 4PH1/2P — 2021-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-11:4PH1/2P` · qp sha256 `dc1bed30a5484aec…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-11:4PH1/2P` · qp sha256 `dc1bed30a5484aec…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -13,7 +13,10 @@ The table lists some statements about the universe. Place ticks (✓) in the tab
 ![table — official paper figure (qp.pdf p.3)](assets/asset_1_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > 1 mark for each correct tick;
@@ -41,7 +44,10 @@ Which row correctly describes how the surface temperature and brightness of the 
 - **(D)** 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (decreases, increases);
 > A is incorrect because a red giant is more powerful
@@ -58,7 +64,10 @@ Which row correctly describes how the surface temperature and brightness of the 
 Astronomical objects can be classified by their absolute magnitude. State what is meant by the term absolute magnitude.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > the brightness/luminosity (of an object);
 > idea of a standard distance; allow 10 parsecs/32(.6)
@@ -83,7 +92,10 @@ The photograph shows the Three Gorges Dam in China, one of the largest hydroelec
 State two advantages of generating electricity using hydroelectric power stations. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. water is renewable/eq; allow “water is free”/eq
@@ -101,7 +113,10 @@ State two advantages of generating electricity using hydroelectric power station
 State which energy store of the water decreases as the water flows from the reservoir to the river.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > gravitational (potential energy);
 
@@ -117,7 +132,10 @@ How is energy transferred from the dam to homes and factories in China?
 - **(D)** mechanically
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (electrically);
 > A is incorrect because there is no temperature
@@ -134,7 +152,10 @@ How is energy transferred from the dam to homes and factories in China?
 State what is meant by the term power.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > rate of {energy transfer / doing work}; allow alternatives to rate
 > e.g. per second, per unit
@@ -147,7 +168,10 @@ State what is meant by the term power.
 The mean energy transferred by the dam each day is 9.7 × 10¹⁴ J. Calculate the mean output power of the dam. mean output power = W
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of number of seconds in a day; seen anywhere in working
 > substitution into P = W ÷ t;
@@ -177,7 +201,10 @@ The maximum output power is 22 500 MW. Which of these is the same as 22 500 MW?
 - **(D)** 22 500 000 000 J/s  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (22 500 000 000 J/s);
 > A is incorrect because joules is not the unit for
@@ -195,7 +222,10 @@ The maximum output power is 22 500 MW. Which of these is the same as 22 500 MW?
 Suggest why the Three Gorges Dam does not always operate at its maximum output power.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: ignore idea of efficiency
 > • idea that electricity demand varies;
@@ -218,7 +248,10 @@ This question is about solids, liquids and gases.
 Melting is the process that occurs when a solid changes into a liquid. Using ideas about particles, describe the process of melting.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > award either or both marks if
 > clear from diagram
@@ -236,7 +269,10 @@ Melting is the process that occurs when a solid changes into a liquid. Using ide
 Explain how heating the flask increases the temperature of the air inside the flask.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. energy is transferred to air/particles (by accept molecules for particles
@@ -252,7 +288,10 @@ Explain how heating the flask increases the temperature of the air inside the fl
 Explain why the pressure of the air increases as its temperature increases.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > particles hit (flask) walls more frequently;
 > particles hit (flask) walls with more force /
@@ -267,7 +306,10 @@ Using the graph, determine the pressure of the air when its temperature is 400 K
 ![graph — official paper figure (qp.pdf p.6) — shared with asset_3_b_graph_stem](assets/asset_3_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 136 (kPa); allow answers in the range
 > 135-137 (kPa)
@@ -279,7 +321,10 @@ Using the graph, determine the pressure of the air when its temperature is 400 K
 The air in the flask is now cooled to a temperature of 230 K. Calculate the new pressure of the air. pressure = kPa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ecf from (b)(iii)
 > rearrangement; e.g. 86 (kPa) for (iii) gives 79
@@ -317,7 +362,10 @@ Complete the nuclear equation by writing the numbers in the boxes.
 ![boxes — official paper figure (qp.pdf p.8)](assets/asset_4_a_i_boxes.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > mass number = 3;
 > atomic number = 1;
@@ -329,7 +377,10 @@ Complete the nuclear equation by writing the numbers in the boxes.
 Explain why this fission does not cause a chain reaction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that a (further) neutron is required (for further
 > fission reactions);
@@ -342,7 +393,10 @@ Explain why this fission does not cause a chain reaction.
 Explain the difference between nuclear fission and nuclear fusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > fission is the splitting of a nucleus; allow “breaking down”,
 > “dividing” for splitting
@@ -364,7 +418,10 @@ A student investigates how the support forces acting on a metre rule are affecte
 State the independent variable in the student’s investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > position of the mass hanger; allow distance of mass
 > hanger/eq
@@ -378,7 +435,10 @@ State the independent variable in the student’s investigation.
 State two control variables in the student’s investigation. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore “same
 > equipment”
@@ -393,7 +453,10 @@ State two control variables in the student’s investigation. 1 2
 Suggest how the student could improve the quality of his data.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > • take repeats and find mean;
@@ -409,7 +472,10 @@ Suggest how the student could improve the quality of his data.
 Plot the results for newton meter B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all data plotted to within half a small square;
 
@@ -420,7 +486,10 @@ Plot the results for newton meter B.
 Draw the line of best fit for newton meter B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight line passing through all points; allow straight line
 > with points evenly
@@ -436,7 +505,10 @@ Describe the relationships shown by the graph.
 ![graph — official paper figure (qp.pdf p.10) — shared with asset_5_b_graph_stem](assets/asset_5_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. as position of mass hanger increases, reading
@@ -459,7 +531,10 @@ Describe the relationships shown by the graph.
 Using ideas about moments, explain why the reading on newton meter A decreases as the mass hanger is moved towards newton meter B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. idea that clockwise moment equals anti- allow idea that
@@ -491,7 +566,10 @@ This question is about electromagnetism.
 Name a suitable metal for the core.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (soft) iron;
 
@@ -502,7 +580,10 @@ Name a suitable metal for the core.
 State what must be done to the coil of wire to produce a magnetic field.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pass a current in the coil / eq; condone reference to
 > ‘electricity’
@@ -514,7 +595,10 @@ State what must be done to the coil of wire to produce a magnetic field.
 State the formula linking the input (primary) voltage, output (secondary) voltage and the turns ratio for a transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Np/Ns = Vp/Vs; allow any correct
 > rearrangement
@@ -536,7 +620,10 @@ State the formula linking the input (primary) voltage, output (secondary) voltag
 The input voltage to the transformer is 115 V. Show that the output voltage is approximately 20 V.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -553,7 +640,10 @@ The input voltage to the transformer is 115 V. Show that the output voltage is a
 The input current to the transformer is 1.2 A. Calculate the output current. Assume that the transformer is 100% efficient. output current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of transformer power formula;
 > substitution OR rearrangement; allow use of 20, 21, 21.5
@@ -574,7 +664,10 @@ The input current to the transformer is 1.2 A. Calculate the output current. Ass
 State two factors that would increase the output current of the transformer. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. increase input voltage/current;
@@ -597,7 +690,10 @@ An electrostatic paint sprayer is used to paint an object. paint particles uncha
 The nozzle of the paint sprayer is positively charged. Explain the advantage of using a charged nozzle. .
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore statements
 > relating to paint as a
@@ -626,7 +722,10 @@ The nozzle of the paint sprayer is positively charged. Explain the advantage of 
 The object is an electrical conductor and is initially uncharged. Explain why the painting process would be more effective if the object were earthed. .
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. object becomes charged when paint particles
@@ -658,7 +757,10 @@ The photograph shows an oscilloscope. © dny3d/Shutterstock An oscilloscope can 
 Name the piece of equipment that should be used with an oscilloscope to detect a sound wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > microphone;
 
@@ -669,7 +771,10 @@ Name the piece of equipment that should be used with an oscilloscope to detect a
 Describe how an oscilloscope can be used to measure the time period of a sound wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > measure number of squares for a number of complete condone ‘find number
 > cycles / waves and find average number of squares for of squares for one
@@ -691,7 +796,10 @@ Describe how an oscilloscope can be used to measure the time period of a sound w
 Determine whether the sound can be heard by humans. Include a calculation of frequency in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of time period of wave; reject if candidate
 > uses y-axis
@@ -718,7 +826,10 @@ The oscilloscope settings are changed, as shown in Diagram 2. Oscilloscope setti
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_8_b_ii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > wave has amplitude of 4 squares;
 > wave has time period of 4 squares;

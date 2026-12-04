@@ -1,6 +1,6 @@
 # 4PH1/1P — 2023-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-01:4PH1/1P` · qp sha256 `894abfc6cd884f47…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-01:4PH1/1P` · qp sha256 `894abfc6cd884f47…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 
@@ -11,7 +11,10 @@ A material is stretched by applying an increasing load. The material shows elast
 Describe what is meant by elastic behaviour.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that material returns to its original shape /
 > length;
@@ -27,7 +30,10 @@ The material obeys Hooke’s law. Sketch a graph for this material to show that 
 ![graph — official paper figure (qp.pdf p.3)](assets/asset_1_b_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > axes labelled “extension” and “load”/”force”; ignore units
 > ignore orientation of
@@ -65,7 +71,10 @@ Add labels to diagram 1 to show the poles of the bar magnets.
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_2_a_diagram_stem](assets/asset_2_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > N on left pole and S on right pole; allow north for N and south
 > for S
@@ -80,7 +89,10 @@ Add labels to diagram 1 to show the poles of the bar magnets.
 The bar magnets are made from steel. Give one reason why steel is a good material for making bar magnets.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that steel is a hard magnetic material; allow steel keeps its
 > magnetism/magnetic field
@@ -96,7 +108,10 @@ Explain how diagram 1 shows a uniform magnetic field.
 ![diagram — official paper figure (qp.pdf p.5) — shared with asset_2_c_diagram_stem](assets/asset_2_c_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: allow equivalent
 > statements
@@ -111,7 +126,10 @@ Explain how diagram 1 shows a uniform magnetic field.
 Give a reason why a voltage is induced between the ends of the metal wire as it moves between the poles of the bar magnets.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that wire cuts magnetic field lines; allow wire passes through
 > field lines
@@ -125,7 +143,10 @@ Give a reason why a voltage is induced between the ends of the metal wire as it 
 State two changes that could be made to this arrangement that would increase the magnitude of the induced voltage. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. move wire faster;
@@ -151,7 +172,10 @@ A winch is used to pull a truck along a horizontal road. The winch is connected 
 State the formula linking work done, force and distance moved in the direction of the force.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > work (done) = force × distance (moved in direction of allow standard symbols and
 > force); rearrangements
@@ -165,7 +189,10 @@ State the formula linking work done, force and distance moved in the direction o
 Calculate the force that the rope exerts on the truck. force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; ignore units
 > rearrangement;
@@ -186,7 +213,10 @@ The winch has an efficiency of 25% when pulling the truck. Draw a Sankey diagram
 > 🖼 crop required: diagram (qp.pdf p.7)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > diagram showing one input and two outputs; arrows can be in any
 > orientation e.g. both useful
@@ -215,7 +245,10 @@ The winch can also be used to pull the truck uphill at a constant speed. The tab
 ![table — official paper figure (qp.pdf p.7) — shared with 3(b)(i)](assets/asset_3_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct row;;;; reject mark for that row if
 > more than one tick drawn
@@ -235,7 +268,10 @@ A teacher investigates the count rate detected from a radioactive source.
 State one source of background radiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (the) Sun / cosmic rays / rocks / radon (in the air) / reject CMBR
 > weapons testing / food / (named) nuclear disasters allow soil
@@ -248,7 +284,10 @@ State one source of background radiation.
 Describe how the teacher could measure the count rate from a radioactive source and correct the count rate for background radiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of GM tube (and counter, timer); allow radiation detector, Geiger
 > counter for GM tube
@@ -265,7 +304,10 @@ Describe how the teacher could measure the count rate from a radioactive source 
 Calculate the mean count rate when the thickness of lead is 6.0 mm. mean count rate = Bq
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correctly calculated mean;
 > correctly rounded to 0 decimal places; answer of 147
@@ -283,7 +325,10 @@ Plot a graph of mean count rate against thickness of lead.
 ![graph — official paper figure (qp.pdf p.11)](assets/asset_4_b_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scale chosen (>50% of grid used); ignore orientation
 > axes labelled with quantities and unit;
@@ -297,7 +342,10 @@ Plot a graph of mean count rate against thickness of lead.
 Draw the curve of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > acceptable curve of best fit drawn; i.e. smooth curve with points
 > distributed equally either side
@@ -314,7 +362,10 @@ When there is not a sheet of lead between the radioactive source and the radiati
 ![graph — official paper figure (qp.pdf p.11) — shared with asset_4_b_ii_graph](assets/asset_4_b_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > calculated value of 75% of initial count rate;
 > correct read-off from candidate’s graph; allow 1 mark max. for correctly
@@ -331,7 +382,10 @@ When there is not a sheet of lead between the radioactive source and the radiati
 The radioactive source emits only one type of radiation. Explain which type of radiation this radioactive source emits.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > gamma;
 > idea that all beta/alpha would be absorbed by lead
@@ -355,7 +409,10 @@ Which of these does not affect thinking distance?
 - **(D)** tiredness of the driver
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (condition of the road);
 > A is incorrect because consumption of alcohol increases reaction time
@@ -374,7 +431,10 @@ Which of these would increase the braking distance of the car?
 - **(D)** tyres with more grip
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (ice on the road);
 > A is incorrect because reaction time does not affect braking distance
@@ -388,7 +448,10 @@ Which of these would increase the braking distance of the car?
 Determine the stopping distance of the car when the speed of the car is 20 m / s. stopping distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that stopping distance = thinking distance + stated or implied
 > braking distance;
@@ -410,7 +473,10 @@ Determine the stopping distance of the car when the speed of the car is 20 m / s
 State the formula linking average speed, distance moved and time taken.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (average) speed = distance (moved) / time (taken); allow standard symbols
 > and rearrangements e.g.
@@ -425,7 +491,10 @@ State the formula linking average speed, distance moved and time taken.
 Determine the reaction time of the driver of the car. reaction time = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable pair of readings taken from graph; i.e. (30,15), (20,10),
 > (10,5) etc.
@@ -444,7 +513,10 @@ Determine the reaction time of the driver of the car. reaction time = s
 Calculate the mean braking acceleration of the car as it brakes to a stop from an initial speed of 30 m / s. acceleration = m / s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct braking distance reading from graph; allow 53 seen anywhere
 > in working
@@ -484,7 +556,10 @@ Optical fibres use light waves for communication. Which of these is a correct st
 - **(D)** waves transfer energy and information without transferring matter  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (waves transfer energy and information without transferring matter);
 > A is incorrect because waves do not transfer matter
@@ -500,7 +575,10 @@ Draw the path of the ray of light in air before it passed through the boundary. 
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_6_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ray drawn such that it shows correct change of arrow on ray is not
 > direction into the core i.e. bending towards normal; required
@@ -513,7 +591,10 @@ Draw the path of the ray of light in air before it passed through the boundary. 
 State the name of the wave behaviour responsible for the path of the ray of light as it passes from air into the optical fibre.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > refraction; allow recognisable
 > spelling
@@ -529,7 +610,10 @@ Diagram 2 shows the path of the ray of light as it travels through the optical f
 ![diagram — official paper figure (qp.pdf p.15)](assets/asset_6_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (total internal) reflection;
 > (because) core has higher refractive index than air; allow core is more
@@ -555,7 +639,10 @@ A student uses the circuit shown in diagram 1 to investigate how the current cha
 Give the name of component Y.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > variable resistor; allow rheostat
 
@@ -566,7 +653,10 @@ Give the name of component Y.
 Give a reason why component Y is included in the circuit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that it allows the current / voltage (across ignore references to
 > lamp) to be varied; changing resistance
@@ -578,7 +668,10 @@ Give a reason why component Y is included in the circuit.
 State the formula linking charge, current and time.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > charge = current × time; allow standard symbols
 > and rearrangements e.g.
@@ -593,7 +686,10 @@ State the formula linking charge, current and time.
 Determine the current in the lamp when the voltage across the lamp is 10 V. current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.48 (A);
 
@@ -604,7 +700,10 @@ Determine the current in the lamp when the voltage across the lamp is 10 V. curr
 Calculate the charge transferred through the lamp in 30 s when the voltage across the lamp is 10 V. Give the unit. charge = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ecf from (ii)
 > evaluation;
@@ -621,7 +720,10 @@ Calculate the charge transferred through the lamp in 30 s when the voltage acros
 Calculate the time for the lamp to transfer 250 J of energy when the voltage across the lamp is 10 V. time = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into E = V × I × t; allow ecf from (ii)
 > rearrangement;
@@ -644,7 +746,10 @@ The student disconnects the cell and reconnects it with its terminals reversed. 
 ![graph — official paper figure (qp.pdf p.18) — shared with asset_7_b_graph_stem](assets/asset_7_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > curve drawn of similar shape to existing but
 > through 180° rotation into negative quadrant of
@@ -660,7 +765,10 @@ The student replaces the filament lamp with a light emitting diode (LED) and rep
 ![diagram — official paper figure (qp.pdf p.20)](assets/asset_7_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: allow description of
 > electron movement for
@@ -683,7 +791,10 @@ The table gives information about four stars. Mass Star Colour in solar masses S
 Explain which of these stars has the highest surface temperature.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Rigel;
 > (because) idea that colour depends on surface ignore links between mass
@@ -696,7 +807,10 @@ Explain which of these stars has the highest surface temperature.
 Discuss the evolution of the stars Rigel and Sirius.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any six from:
 > for both stars:
@@ -735,7 +849,10 @@ This question is about waves.
 Determine the amplitude of the wave by measuring it with a ruler. amplitude = cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > amplitude in the range of 0.8 – 0.9 (cm);
 
@@ -746,7 +863,10 @@ Determine the amplitude of the wave by measuring it with a ruler. amplitude = cm
 Determine the wavelength of the wave by measuring it with a ruler. wavelength = cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > wavelength in the range 3.9 – 4.0 (cm);
 
@@ -757,7 +877,10 @@ Determine the wavelength of the wave by measuring it with a ruler. wavelength = 
 Name the part of the electromagnetic spectrum that has a lower frequency than microwaves.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > radio (waves); allow radio frequency
 > reject radioactive
@@ -771,7 +894,10 @@ Name the part of the electromagnetic spectrum that has a lower frequency than mi
 Microwaves travel at a speed of 3.0 × 10⁸ m / s in air. A microwave has a wavelength of 2.7 cm. Calculate the frequency of this microwave. [wave speed = frequency × wavelength] frequency = Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow wavelength
 > substitution in cm or m
@@ -789,7 +915,10 @@ Microwaves travel at a speed of 3.0 × 10⁸ m / s in air. A microwave has a wav
 Photograph 2 shows the analogue meter for one of the readings. Photograph 2 Give the reading on the analogue meter. reading = arbitrary units
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 68;
 
@@ -802,7 +931,10 @@ The graph shows the results of the student’s investigation. 100 Meter 60 readi
 ![graph — official paper figure (qp.pdf p.27)](assets/asset_9_c_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > relationship is not inversely proportional; allow conclusion is
 > incorrect
@@ -826,7 +958,10 @@ A student pours a known volume of hot water into a metal container. They place t
 On the axes, sketch how the temperature of the hot water and the temperature of the cold water vary with time. Temperature in °C 0 Time in minutes
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line decreases from 70;
 > other line increases from 5;
@@ -843,7 +978,10 @@ On the axes, sketch how the temperature of the hot water and the temperature of 
 Explain why the temperatures of the hot water and the cold water change. You should refer to different types of thermal energy transfer in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any 4 from:
 > MP1. hot water loses energy / cold water gains
@@ -867,7 +1005,10 @@ Explain why the temperatures of the hot water and the cold water change. You sho
 Explain how placing a lid on the plastic cup would affect the results.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (energy transfer by) convection/radiation allow reference to
 > decreases; evaporation
@@ -889,7 +1030,10 @@ Explain how placing a lid on the plastic cup would affect the results.
 Explain how the atoms exert a pressure on the walls of the container.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that atoms collide with (all) walls of the
 > container;
@@ -903,7 +1047,10 @@ Explain how the atoms exert a pressure on the walls of the container.
 Explain why the pressure of the gas in the container decreases as its temperature decreases. The volume of the container does not change.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. particles move slower; allow KE decreases / eq
@@ -921,7 +1068,10 @@ Diagram 2 shows a device called a magneto-optical trap (MOT). Physicists use the
 ![diagram — official paper figure (qp.pdf p.31)](assets/asset_11_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into KE = ½ × m × v²;
 > evaluation of KE;

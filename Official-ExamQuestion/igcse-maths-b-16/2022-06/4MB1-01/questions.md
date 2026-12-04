@@ -1,6 +1,6 @@
 # 4MB1/01 — 2022-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-06:4MB1/01` · qp sha256 `fcfb4dc8d374b901…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-06:4MB1/01` · qp sha256 `fcfb4dc8d374b901…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ The nth term of a sequence is given by 4n – 12 Write down the first 2 terms of
 The nth term of a sequence is given by 4n – 12 Write down the first 2 terms of the sequence. 1st term 2nd term
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –8 2 B1
 > –4 B1
@@ -29,7 +32,10 @@ Bronze is made from copper and tin in the ratio of 22 : 3 by weight. Calculate t
 Bronze is made from copper and tin in the ratio of 22 : 3 by weight. Calculate the weight of copper, in kg, needed to make 12.5 kg of bronze kg
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12.5 ⎛ 12.5 ⎞ 2 M1 a fully correct method that leads to the correct answer
 > × 22 oe eg 12.5 − ×3
@@ -51,7 +57,10 @@ A pattern on a white grid is made from 6 shaded squares. Shade exactly 2 more sq
 ![grid — official paper figure (qp.pdf p.2)](assets/asset_3_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 Both correct squares and no incorrect squares shaded.
 > (B1 one correct square and no more than one incorrect
@@ -72,7 +81,10 @@ Make u the subject of 1 2 s = ut + at
 Make u the subject of 1 2 s = ut + at
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 2 2 M1 for isolating ut or ‒ut or 2ut or ‒2ut or dividing
 > s – at2 = ut or −ut = at − s oe
@@ -106,7 +118,10 @@ Without using a calculator and showing all your working, evaluate 1 4 3 ×2 8 5 
 Without using a calculator and showing all your working, evaluate 1 4 3 ×2 8 5 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 25 14 2 M1 correct improper fractions or clear alternative method – this
 > × oe or
@@ -130,7 +145,10 @@ Factorise completely 2mc 2 + 6p2c 4
 Factorise completely 2mc 2 + 6p2c 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2c2 (m + 3p2c2) 2 B2
 > (B1 for a correct partial factorisation ie 2(mc2 + 3p2c4) or
@@ -153,7 +171,10 @@ Inzamam cycles 6.4 km from his home to school. He leaves home at 07 40 and arriv
 Inzamam cycles 6.4 km from his home to school. He leaves home at 07 40 and arrives at school at 08 20 Calculate his average speed, in km/h, for the journey km/h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6.4 6.4 2
 > oe eg × 60 M1 (allow 0.66 or better for in working)
@@ -174,7 +195,10 @@ Rohan asked each of the students in his school what colour paper they would pref
 Rohan asked each of the students in his school what colour paper they would prefer him to use for their worksheets. There are 150 students in Rohan’s school. Using his results, Rohan drew the following accurate pie chart. red orange blue green yellow Find how many of the 150 students preferred blue paper.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 48 (±2) seen 3 B1 may be seen in a calculation
 > "48" M1 a correct calculation for the number of students who preferred
@@ -197,7 +221,10 @@ Solve 2(x + 7) = 5x – 6 x = . . . . . . . . . . . . . . . . . . . . . .. . . .
 Solve 2(x + 7) = 5x – 6 x = ……………Solve 2(x + 7) = 5x – 6 x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2x + 14 = 5x – 6 or 3 M1 for correctly multiplying out bracket (need not be in an
 > 5x 6 equation) or for dividing each term by 2 in an equation.
@@ -226,7 +253,10 @@ E ℚ ℕ ℤ Above is a Venn diagram showing the sets ℕ, ℤ, ℚ and E ∞ i
 ![diagram — official paper figure (qp.pdf p.6) — shared with asset_10_q_diagram_stem](assets/asset_10_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ℰ 3 B3 All 4 in correct positions no repetition
 > ξ17 B2 3 in correct positions no repetition
@@ -249,7 +279,10 @@ The diagram shows a biased spinner with four colours blue, red, green and yellow
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_11_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 – 0.25 (= 0.75) oe or 3 M1 showing understanding that probabilities add to 1
 > (could be embedded – allow even if not correct
@@ -282,7 +315,10 @@ Here is a list of four numbers. 1.1 × 1015 2.1 × 1013 3.2 × 1014 3.7 × 1016 
 Here is a list of four numbers. 1.1 × 1015 2.1 × 1013 3.2 × 1014 3.7 × 1016 Find the median of these four numbers. Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.1 × 1013, 3.2 × 1014, 1.1 × 1015, 3.7 × 1016 3 M1 for correctly ordering the numbers
 > (ascending or descending order) or for
@@ -308,7 +344,10 @@ Given that x ≠ –4 x2 + 4 x simplify 2x + 8
 Given that x ≠ –4 x² + 4 x simplify 2x + 8
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x(x + 4) 3 M1 need not be seen as part of the fraction
 > 2(x + 4) M1 need not be seen as part of the fraction
@@ -334,7 +373,10 @@ Using the diagram above, prove that the sum of the angles of triangle ABC is the
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_14_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > angle CAB = ACD 3 B1 identifying the 2 pairs of alternate angles
 > and or
@@ -359,7 +401,10 @@ The numbers A, B, and C are given as products of their prime factors. A = 35 × 
 Find the Highest Common Factor (HCF) of A, B and C Exactly one of the three numbers is the square of an integer N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 35 × 7a or 3b × 74 or 35 × 74 × n 2 M1
 > (where n = 1039, 11, 112, 113, 114, 269, 2692 )
@@ -372,7 +417,10 @@ Find the Highest Common Factor (HCF) of A, B and C Exactly one of the three numb
 Calculate the value of N N =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 38 × 7 4 × 2692 oe eg 1.139900011×1012 or 2 M1
 > 6561× 2401× 72361 oe
@@ -393,7 +441,10 @@ A= −6 −1
 Calculate A + 2B 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛1 0⎞ 2 B2 ( B1 for a 2 × 2 matrix with 2 or 3 correct entries)
 >  0 1
@@ -405,10 +456,13 @@ Calculate A + 2B
 Calculate AB 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −9 1 ⎞ 2 B2 (B1 for a 2 × 2 matrix with 2 or 3 correct entries)
->  3 −7 
+>  3 −7
 
 - **(2)** ⎛ −9 1 ⎞ 2 B2 (B1 for a 2 × 2 matrix with 2 or 3 correct entries)
 
@@ -427,7 +481,10 @@ OABC is a sector of a circle, centre O, with ∠AOC = 100° The area of the sect
 ![diagram — official paper figure (qp.pdf p.11)](assets/asset_17_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 100 2 4 M1 a correct equation for the area of the sector
 > × π r = 27 oe
@@ -453,7 +510,10 @@ Given that p = show that =p–1 p Show your working clearly.
 Given that p = show that =p–1 p Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 −1 −1 + 5 3 Numerical approaches (use of p = 1.618)are not
 > p −1 = or acceptable
@@ -504,7 +564,10 @@ There are 1000 cm³ of orange juice in a carton. The total surface area of this 
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 133.1 4 B1 for a correct SF for the volume of the new
 > Volume scale factor 1.331 oe eg oe
@@ -545,7 +608,10 @@ Given that a = ⎜ ⎟ where ½ a½ = 5 ⎝ 2x ⎠ find the exact value of x x =
 Given that a = where ½ a½ = 5 ⎝ 2x ⎠ find the exact value of x x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( x − 2)² + ( 2 x ) 2 = 5 oe or 4 M1 a correct equation for the modulus of the vector (condone lack of
 > brackets if meaning is clear)
@@ -578,7 +644,10 @@ The diagram shows triangle ABC A C B The region R consists of all the points ins
 ![diagram — official paper figure (qp.pdf p.15)](assets/asset_21_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Construction lines and perpendicular bisector of BC 3 M1 (use overlay & make sure you can see all
 > the construction lines)
@@ -603,7 +672,10 @@ y y=x L 2 y=2 O 2 4 6 8 10 x The diagram above shows the line L, the line with e
 Find an equation of the line L
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > B2 for a correct equation for line L eg y = − x + 6 or 2y + x = 12 oe or
@@ -628,7 +700,10 @@ Write down the three inequalities that define the region shaded in the diagram.
 ![diagram — official paper figure (qp.pdf p.16)](assets/asset_22_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > NB: inequalities can be in any order y≥2 3 B1 condone strict inequalities eg. y > 2
 > for this part
@@ -655,7 +730,10 @@ ABCD is a kite so that the points A, B, C and D lie on a circle with radius 7.5 
 ![diagram — official paper figure (qp.pdf p.17)](assets/asset_23_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (CE =) 12 or (OE =) 4.5 (O is centre) 5 B1 shown on diagram, stated or clearly used
 > eg BE2 = "12" × 3 or 2BE2 + "12"2 + 32 = 152 or 7.52 = 4.52 + BE 2 M1 for a correct calculation to find BE/ED
@@ -685,7 +763,10 @@ In a triangle ABC AC = 6.5 cm BC = 12 cm ∠ABC = 30° Calculate, in cm² to 3 s
 …………… cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sin A sin 30 CN = 12sin 30 (= 6) where CN is 6 M1
 > = oe
@@ -744,7 +825,10 @@ There are 25 sweets in a bag. n of the sweets are orange. The rest of the sweets
 Write down the probability that both sweets taken by Chana are the same colour.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 1 B1 oe 0.667 or 66.7% or better
 
@@ -755,7 +839,10 @@ Write down the probability that both sweets taken by Chana are the same colour.
 Find the possible values of n Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > n 25 – n
 > 25 − n n 6 M1 may be seen as part of a sum (allow in sum even if with other
@@ -799,7 +886,10 @@ f(x) = 2x 3 + 9x 2 – 14x – 9
 Using the factor theorem, show that (2x – 1) is not a factor of f(x) f ( x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 × 0.53 + 9 × 0.52 − 14 × 0.5 − 9 2 M1
 > oe
@@ -814,7 +904,10 @@ Using the factor theorem, show that (2x – 1) is not a factor of f(x) f ( x)
 Express in the form (x + a)² + b 2x + 1 where a and b are integers to be found.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 terms of x + 4 x − 9 correct (out of no
 > 3 B1 for correctly getting 2 terms out of x², +4x, –9 (out of
@@ -834,7 +927,10 @@ Express in the form (x + a)² + b 2x + 1 where a and b are integers to be found.
 Hence find the exact solutions of f(x) = 0
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > B1 (x =) −
@@ -857,7 +953,10 @@ A particle P is moving along a straight line. At time t seconds, the displacemen
 Find the value of T T = As P moves from A back towards O, the greatest speed of P is V m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3t2 or – 36t or + 81 5 M1 2 terms correct
 > 3t2 – 36t + 81 A1 all correct.
@@ -874,7 +973,10 @@ Find the value of T T = As P moves from A back towards O, the greatest speed of 
 Find the value of V V =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6t – 36 (= 0) 4 M1 (or suitable sketch that shows t = 6 or showing a method to find
 > correct values for at least t = 5 , t = 6 and t = 7 )

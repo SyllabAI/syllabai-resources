@@ -1,6 +1,6 @@
 # 4MB1/01R — 2024-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2024-06:4MB1/01R` · qp sha256 `906bb2f5e8881b6a…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2024-06:4MB1/01R` · qp sha256 `906bb2f5e8881b6a…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Write 75 millimetres as a fraction of 3 metres. Give your answer in its simplest
 Write 75 millimetres as a fraction of 3 metres. Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 75 0.075 7.5 0.75 2 M1 a ‘correct’ but un-simplified fraction (condone decimals in the
 > or or or oe
@@ -31,7 +34,10 @@ Write 75 millimetres as a fraction of 3 metres. Give your answer in its simplest
 Write 5.142 557 to 3 decimal places.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5.143 1 B1
 
@@ -42,7 +48,10 @@ Write 5.142 557 to 3 decimal places.
 Write 6281 to 3 significant figures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6280 1 B1 allow 628 × 10 or 628 ×101 or 6.28 ×103 or 6.280 ×103 or
 > 62.8 ×102 62.80 ×102 Do not accept 6.2800 ×103
@@ -59,7 +68,10 @@ Simplify 2t 2v
 Simplify 2t 2v
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4t 5v 2 2 B2
 > (B1 for an expression in which 2 of the terms have been simplified
@@ -77,7 +89,10 @@ The nth term of a sequence is given by 7 n 2 + 100
 Find the 5th term of the sequence. Barney says that 37 is a term in the sequence. Barney is wrong.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 275 1 B1
 
@@ -88,7 +103,10 @@ Find the 5th term of the sequence. Barney says that 37 is a term in the sequence
 Explain why Barney is wrong.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg ‘it would mean n² = ‒9 1 B1 a correct reason (which needs to refer to a value other than 37)
 > which is not possible’ or ‘ eg
@@ -113,7 +131,10 @@ Evaluate 3 10 2 Give your answer in standard form.
 Evaluate 3 10 2 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 180 000 000 oe eg 6.18 ×109 or 2 M1 allow for a correct numerator in any form or
 > 61.8 ×108 or for a correct answer in any form or for 2.06 ×10n where n is an
@@ -136,7 +157,10 @@ Simplify (36a c ) 8 2 2
 Simplify (36a c ) 8 2 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6a 4 c or 46656a 24c6 or 363 a 24c 6 or 2 M1 for correctly applying the power of 3 or the power of a 0.5 to all
 > 66 a 24 c 6 3 terms or for an expression of 3 terms in the form ma p c q with 2 of
@@ -155,7 +179,10 @@ Without using a calculator and showing all your working, calculate 1 1 2 ÷2 4 7
 Without using a calculator and showing all your working, calculate 1 1 2 ÷2 4 7 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9 15 3 M1 for writing both mixed numbers as improper fractions. Do not
 > [ ÷] oe need the division sign. Implied by the 2nd M1
@@ -186,7 +213,10 @@ Given that y 12 x 3 x² dy find dx dy = ……………dx
 Given that y 12 x 3 x² dy find dx dy = dx
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 ×12 x ² or 36 x ² 3 M1 for differentiating the first term correctly
 > ⎡ 16 ⎤ −2 M1 for rewriting the second term as 16x −2 This can be seen
@@ -209,7 +239,10 @@ X c f a = 40 to the nearest whole number c = 2.2 to 1 decimal place f = 0.6 to 1
 X c f a = 40 to the nearest whole number c = 2.2 to 1 decimal place f = 0.6 to 1 decimal place Calculate the upper bound for the value of X Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 39.5, 40.5, 2.15, 2.25, 0.55, 0.65 3 • •
 > M1 one correct bound allow 40.49 for 40.5, 2.249 for 2.25,
@@ -241,7 +274,10 @@ y x + 2y = 8 R −3 −2 −1 O 1 2 3 4 5 6 7 8 9 10 x −1 −2 −3 The region
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_10_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y −1 4 B1 oe accept > for
 > x + 2y 8 x
@@ -264,7 +300,10 @@ The diagram shows the point A and the point B A B
 Construct the locus of all points that are 4 cm from A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a circle centre A with radius 1 B1 full circle. Radius 4cm (allow if closer to Y
 > 4 cm than to B)
@@ -276,7 +315,10 @@ Construct the locus of all points that are 4 cm from A
 Using ruler and compasses, and showing all your construction lines, construct the perpendicular bisector of AB The region R consists of all the points that are nearer to B than to A and that are less than 4 cm from A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a correct bisector with arcs 2 B2 for a correct bisector with 2 pairs of arcs
 > shown Allow if it is only one side of the line AB (use
@@ -294,7 +336,10 @@ Using ruler and compasses, and showing all your construction lines, construct th
 Show, by shading, the region R Label the region R
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct region indicated 1 B1 dep on at least B1 being awarded in (b) for
 > the bisector drawn. For the correct region between
@@ -324,7 +369,10 @@ The diagram shows isosceles triangle ABC where AB = AC ∠BAC = 90° BC = 12.6 c
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_12_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg $x^2$ + $x^2$ = $12.6^2$ or 4 M1 for a correct statement using Pythagoras
 > or trigonometry to find side AB/AC
@@ -371,7 +419,10 @@ The diagram shows shape PTRQ where PRQ is a triangle and PTR is a semicircle wit
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_13_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 8 QR 8 4 M1 for a correct method or expression to find QR
 > [QR =] or tan 40 = or tan 50 =
@@ -432,7 +483,10 @@ Solve the simultaneous equations 2 x 6 y 3 x 5 y Show clear algebraic working. x
 Solve the simultaneous equations 2 x 6 y 3 x 5 y Show clear algebraic working. x = y =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg 6x + 18y = 42_ or 10x + 30y = 70_ 4 M1 For balancing the equations (only condone
 > 6x + 10y = 20 18x + 30y = 60 one arithmetic error in multiplication).
@@ -473,7 +527,10 @@ Make y the subject of c y
 Make y the subject of c y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3y + 5
 > oe or c 8 − y = 3 y + 5 4 M1 for either squaring both sides to remove the square root
@@ -522,7 +579,10 @@ A, D, B and C are points on a circle centre O COD is a diameter of the circle. A
 ![diagram — official paper figure (qp.pdf p.10)](assets/asset_16_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 CP 8 x + ( x + 3) 4 M1 for forming a correct equation. Using the chord
 > eg 8 × 4.5 = 3CP or = or =
@@ -550,7 +610,10 @@ A, D, B and C are points on a circle centre O COD is a diameter of the circle. A
 Find the position vector of the point B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡ → ⎤ ⎛ 3⎞ ⎛ 5⎞ ⎛ 3 ⎞ ⎛ −5 ⎞ 2 →
 >  OB = − or + or M1 for a correct method to find OB or may be implied by
@@ -567,7 +630,10 @@ Find the position vector of the point B
 Calculate ½ ½, giving your answer as a surd. ½ ½=
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ("− 2") 2 + "7"2 [ = 7.28...] oe 2 M1 allow use of 2 rather than ‒2 and –7 rather than 7. May
 > be implied by a correct answer or awrt 7.28 Condone
@@ -602,7 +668,10 @@ The table gives information about the heights, in cm, of 80 plants in a garden.
 Find the class interval that contains the median height of these plants.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 30 < h 40 1 B1 condone for < and vice versa
 
@@ -613,7 +682,10 @@ Find the class interval that contains the median height of these plants.
 Calculate an estimate for the mean height, in cm, of these plants cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 × 2 + 15 × 26 + 25 × 10 + 35 × 24 + 45 × 18 4 M2 for at least 3 correct products using midpoints with
 > (= 2300) intention to add.
@@ -652,7 +724,10 @@ There are 32 students in class 7T There are 45 students in class 8Y More student
 ![table — official paper figure (qp.pdf p.14)](assets/asset_19_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 x + 3 + 5 x − 12 + 3x + 1 = 32 oe eg 10 x − 8 = 32 5 M1 for setting up an equation. Implied by x = 4
 > 32 + 8 M1 rearranging to find a correct expression for x or for 7T
@@ -680,7 +755,10 @@ There are 32 students in class 7T There are 45 students in class 8Y More student
 Solve 5 4y Show clear algebraic working. y = A 8 x 2w
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7 + 3 y = 2(4 y − 7 − 5) oe or 3 M1 for dealing with the fraction (of 0.5)
 > 7 + 3 y + 2 × 5 = 2(4 y − 7) oe or correctly. Condone missing brackets if they have
@@ -702,7 +780,10 @@ Solve 5 4y Show clear algebraic working. y = A 8 x 2w
 Work out the value of x when A 35 and w 4.5 x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A + 2w 2 M1 for a correct substitution into the given
 > −35 = 8 x − 2 × −4.5 oe or x = formula or for a correct rearrangement of the
@@ -730,7 +811,10 @@ O Diagram NOT accurately drawn The diagram shows a solid shape made by joining a
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_21_q_diagram_stem](assets/asset_21_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ✓
 > or ⎪⎩2π 2⎪
@@ -792,7 +876,10 @@ O Diagram NOT accurately drawn The diagram shows a solid shape made by joining a
 Express 50 + 242 in the form a a where a is an integer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 2 + 11 2 [= 16 2 ] or 2 M1 writing 50 and 242 in the form c 2
 > and adding or for 16 2 or for using
@@ -807,7 +894,10 @@ Express 50 + 242 in the form a a where a is an integer.
 Express in the form y x + y where x and y are integers. 5 −1 Show each stage of your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12 5 +1 12 − 5 −1 3 M1 multiply numerator and denominator by
 > × or ×
@@ -836,7 +926,10 @@ x 4 is a factor of 6 x 3 kx 2 26 x 24 , where k is a constant.
 Use the factor theorem to show that k = 19
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 × (−4)³ + k × (−4)² − 26 × −4 − 24 = 0 or 2 M1 correct substitution of x = − 4 into equation. Must
 > be equal to zero (or implied by later working) or if
@@ -857,7 +950,10 @@ Use the factor theorem to show that k = 19
 Hence solve 6 x 3 19 x 2 26 x Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (6 x 2 ..............) 4 M1 for a start to find the quadratic factor.
 > (6 x − 5 x − 6) M1 for a correct 3 term quadratic
@@ -891,7 +987,10 @@ There are only pink and yellow sweets in a bag containing N sweets. There are 25
 There are only pink and yellow sweets in a bag containing N sweets. There are 25 more pink sweets than yellow sweets. Stan takes at random 2 sweets from the bag. The probability that Stan takes 2 pink sweets from the bag is Find the probability that Stan takes 2 yellow sweets from the bag. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg
 > 0.5 N + 12.5 N + 25 p 25 + y
@@ -982,7 +1081,10 @@ for Question 25 C B Diagram NOT 115° accurately drawn 53° A D The diagram repr
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_25_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.5 × 8 ×11× sin115(= 39.877...) 5 M1 for a correct method to find the area of
 > triangle ABC
@@ -1028,7 +1130,10 @@ Show that can be written x 2 x 3 x2 1 p in the form where p and q are integers t
 Show that can be written x 2 x 3 x² 1 p in the form where p and q are integers to be found. x+q
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > eg
 > 6( x + 3) + 4( x − 2) 5 M1 writing the addition part as a correct fraction over a

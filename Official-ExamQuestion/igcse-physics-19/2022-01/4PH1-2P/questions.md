@@ -1,6 +1,6 @@
 # 4PH1/2P — 2022-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-01:4PH1/2P` · qp sha256 `d5eb57419f98e3c4…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-01:4PH1/2P` · qp sha256 `d5eb57419f98e3c4…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 **(b)** Airbags are safety devices used in cars to protect the driver if there is a crash.
@@ -15,7 +15,10 @@ Which of these is a device used to measure force?
 - **(D)** voltmeter
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A;
 > B cannot be correct as it measures distance
@@ -29,7 +32,10 @@ Which of these is a device used to measure force?
 State the formula linking momentum, mass and velocity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > momentum = mass × velocity; accept standard
 > symbols e.g. p for
@@ -44,7 +50,12 @@ State the formula linking momentum, mass and velocity.
 A person inside a car has a mass of 72 kg and a velocity of 13 m/s. Show that the momentum of the person is about 900 kg m/s.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+$72 \times 13 = 936$;
+
+
+**Official mark scheme (evidence of record)**
 
 > $72 \times 13 = 936$;
 
@@ -55,7 +66,10 @@ A person inside a car has a mass of 72 kg and a velocity of 13 m/s. Show that th
 The person experiences a crash and comes to rest in 0.29 s. Calculate the force on the person. force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation;
 > accept use of Δp of 900,
@@ -78,7 +92,10 @@ Which statement explains how airbags protect the driver?
 - **(D)** increase the momentum of the driver
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A cannot be correct as increasing the force does not
 > protect the driver
@@ -98,7 +115,10 @@ Which statement explains how airbags protect the driver?
 Describe the arrangement and motion of particles in a solid. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of regular pattern/tightly packed; allow diagram
 > particles vibrating; condone molecules or
@@ -114,7 +134,10 @@ Describe the arrangement and motion of particles in a solid. You may draw a diag
 A solid changes state by melting at a certain temperature. For phosphorus, this change of state occurs at 44 °C. Sketch how the temperature of a sample of phosphorus changes when it is heated at a constant rate from –40 °C to 80 °C. Temperature in °C 0 Time –20 –40
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > increases continuously from -40 to 44 oC ;
 > remains constant (at 44 oC);
@@ -150,7 +173,10 @@ Which is the best description of nuclear fusion?
 - **(D)** two smaller nuclei joining together to form a larger nucleus  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D;
 > A cannot be correct as this is a description of
@@ -167,7 +193,10 @@ Which is the best description of nuclear fusion?
 Two nuclei are close together and stationary. Explain why these nuclei will move apart.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (nuclei are) positively charged; reject idea of charged
 > atoms
@@ -180,7 +209,10 @@ Two nuclei are close together and stationary. Explain why these nuclei will move
 Describe the conditions needed for fusion to occur in the core of a star.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > high temperature;
 > high pressure;
@@ -203,7 +235,10 @@ The student uses a device called a Hall probe, which can be placed anywhere in t
 ![diagram — official paper figure (qp.pdf p.8) — shared with asset_4_a_diagram_stem](assets/asset_4_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any FIVE from: marks may be
 > awarded from a
@@ -233,7 +268,10 @@ The graph shows the results of the student’s investigation. Strength of magnet
 ![graph — official paper figure (qp.pdf p.10)](assets/asset_4_b_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any pair of readings from the graph;
 > correct substitution into formula and constant found;
@@ -267,7 +305,10 @@ The diagram shows a ball at the bottom of a ramp. The ball moves up the ramp wit
 State the formula linking gravitational potential energy (GPE), mass, gravitational field strength (g) and height.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > GPE = mass × gravitational field strength × height; Accept g for
 > gravitational field
@@ -284,7 +325,10 @@ State the formula linking gravitational potential energy (GPE), mass, gravitatio
 The ball has a mass of 14 g. Show that when the ball reaches a height of 29 cm above the bottom of the ramp, the GPE gained by the ball is about 4 × 10⁻² J.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow use of 9.8, 9.81
 > conversion of mass to kg and height to m;
@@ -308,7 +352,10 @@ The ball has a mass of 14 g. Show that when the ball reaches a height of 29 cm a
 At the bottom of the ramp, the 14 g ball has a kinetic energy (KE) of 5.1 × 10⁻² J. Calculate the speed of the ball at the bottom of the ramp. speed = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > recall of KE= 1/2 mv²;
 > substitution and rearrangement to v2 as subject;
@@ -328,7 +375,10 @@ At the bottom of the ramp, the 14 g ball has a kinetic energy (KE) of 5.1 × 10�
 The ball is stationary when it reaches the top of the ramp. There is a difference between the KE of the ball at the bottom of the ramp and the GPE of the ball at a height of 29 cm above the bottom of the ramp. Explain why the work done by friction between the ball and the ramp is equal to this difference.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of conservation of energy; accept idea that
 > without friction KE
@@ -355,7 +405,10 @@ Magnetic Resonance Imaging (MRI) machines can take scans of the inside of a pati
 There is an electromagnet inside the MRI machine. Describe the construction of an electromagnet. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reference to a coil or solenoid; all marks can be scored
 > by a labelled
@@ -374,7 +427,10 @@ There is an electromagnet inside the MRI machine. Describe the construction of a
 Determine the period of the sound wave. period = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > period given as 4 squares;
 > correct use of x scale;
@@ -393,7 +449,10 @@ Determine the period of the sound wave. period = s
 Calculate the frequency of the sound wave. frequency = Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation; allow ECF from (i)
 > -1 for POT error from
@@ -410,7 +469,10 @@ Calculate the frequency of the sound wave. frequency = Hz
 Deduce whether humans can hear the sound wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > statement of at least one frequency boundary of condone 25 Hz for lower
 > human hearing; boundary
@@ -424,7 +486,10 @@ Deduce whether humans can hear the sound wave.
 The current in the loudspeaker is alternating current (a.c.). Give the evidence from the oscilloscope trace to support this statement.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (trace) goes both positive and negative/eq;
 > frequently/continuously/eq;
@@ -436,7 +501,10 @@ The current in the loudspeaker is alternating current (a.c.). Give the evidence 
 Draw the circuit symbol for an a.c. power supply.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > symbol with two clear terminals and (sine) wave;
 > Total for question 6: 12 marks
@@ -454,7 +522,10 @@ The photographs show two large-scale electrical production methods • a hydroel
 Discuss the advantages and disadvantages of using hydroelectric power stations compared with wind farms for large-scale electricity production.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any FOUR from: accept RA where clear
 > Advantages:
@@ -481,7 +552,10 @@ Discuss the advantages and disadvantages of using hydroelectric power stations c
 Describe the energy transfers that are involved in generating electricity in a hydroelectric power station.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from:
 > MP1. reduction in GPE store of water;
@@ -509,7 +583,10 @@ Describe the energy transfers that are involved in generating electricity in a h
 A galaxy moves away from the Earth at a speed of 3.9 × 10⁴ km/s. The speed of light is 3.0 × 10⁵ km/s. Light from the galaxy is emitted with a wavelength of 6.2 × 10⁻⁷ m. Calculate the change in the wavelength of the light that is received by an observer on the Earth. change in wavelength = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation;
 > rearrangement;
@@ -529,7 +606,10 @@ A galaxy moves away from the Earth at a speed of 3.9 × 10⁴ km/s. The speed of
 Calculate the wavelength of light that is received by an observer on the Earth. wavelength = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > candidate’s answer to (i) + 6.2 × 10 -7 (m); ECF wavelength
 > change
@@ -542,7 +622,10 @@ Calculate the wavelength of light that is received by an observer on the Earth. 
 One of the pieces of evidence for the Big Bang theory is the red-shift of galaxies. Explain how the red-shift of galaxies supports the Big Bang theory.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any THREE from:
 > MP1: the further the galaxy is from Earth, condone “star” for
@@ -575,7 +658,10 @@ A student uses a small iron nail and a beaker of water to estimate the temperatu
 State a safety precaution the student should take.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > goggles/safety spectacles/tongs/gloves/hair tied back
 
@@ -586,7 +672,10 @@ State a safety precaution the student should take.
 Show that the energy gained by the water is approximately 3000 J.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution of ‘water’ data into given equation;
 > correct energy gain of water to more than 1sf;
@@ -600,7 +689,10 @@ Show that the energy gained by the water is approximately 3000 J.
 Calculate the temperature change of the nail. Temperature change = °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence that the energy loss by nail=energy gain by e.g.
 > water; 3000 = 0.048 x 450 x
@@ -622,7 +714,10 @@ Calculate the temperature change of the nail. Temperature change = °C
 Give a reason why the calculated temperature change of the nail is lower than the actual temperature change.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > {heat / energy} lost to surroundings (by water) accept {heat /
 > energy} lost by nail

@@ -1,6 +1,6 @@
 # 4MB1/02 — 2022-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-01:4MB1/02` · qp sha256 `269eb4a09a335c92…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2022-01:4MB1/02` · qp sha256 `269eb4a09a335c92…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 ### 1(a) [1]
@@ -8,7 +8,10 @@
 Write 248 000 000 in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.48 ×108 1 B1 cao
 
@@ -19,7 +22,10 @@ Write 248 000 000 in standard form.
 Write 2.56 × 10–4 as an ordinary number.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.000256 1 B1 cao
 
@@ -30,7 +36,10 @@ Write 2.56 × 10–4 as an ordinary number.
 Calculate, giving your answer in standard form 2.5 × 1060 − 1.3 × 1059 1.5 × 10 − 48
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Numerator of 2.37 ×10 or 23.7 ×10 oe
 > 60 107
@@ -53,7 +62,10 @@ The ages, in years, of 7 friends are 9 8 7 6 10 a 7 The mean age of the 7 friend
 Work out the value of a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9 + 8 + 7 + 6 + 10 + a + 7 a + 47 2 M1 Correct method to find the mean no errors.
 > = 8 or =8
@@ -67,7 +79,10 @@ Work out the value of a
 Find the median age of the 7 friends. There are 34 passengers on a bus. The mean age of these passengers is 49 years. 11 of these passengers are pensioners. The mean age of these pensioners is 72 years.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6, 7, 7, 8, 9, “9”, 10 2 M1 For ordering allow correct ordering using their
 > value for a. This is often seen in the text of the
@@ -87,7 +102,10 @@ Find the median age of the 7 friends. There are 34 passengers on a bus. The mean
 Calculate the mean age, in years, of the passengers on the bus who are not pensioners.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 34 × 49 − 11× 72 [ = 1666 − 792 = 874] 3 M1 A correct method to find the total age of the
 > passengers who are not pensioners.
@@ -115,7 +133,10 @@ On the grid below, draw and label triangle B. ⎛ −9⎞ Triangle A is transfor
 ![grid — official paper figure (qp.pdf p.4) — shared with asset_3_a_grid_stem](assets/asset_3_a_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y = − x drawn or 2 points correct 2 M1
 > Correct triangle A1 (–1, –4) (–5, –2) (–7, –8)
@@ -129,7 +150,10 @@ On the grid, draw and label triangle C.
 ![grid — official paper figure (qp.pdf p.4) — shared with asset_3_a_grid_stem](assets/asset_3_a_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 points correct or 3 x coordinates correct or 2 M1
 > Correct triangle A1 (–7, 3) (–5, –1) (–1, 5)
@@ -145,7 +169,10 @@ Describe fully the single transformation that maps triangle A onto triangle D.
 ![grid — official paper figure (qp.pdf p.4) — shared with asset_3_a_grid_stem](assets/asset_3_a_grid_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > enlargement 3 B1
 > SF – 0.5 B1
@@ -166,7 +193,10 @@ A curve C has equation x 2 + y 2 = 64 A straight line l has equation 4y + 3x = 4
 A curve C has equation x 2 + y 2 = 64 A straight line l has equation 4y + 3x = 40 Show that the line l intersects the curve C only once. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 40 − 3 x ⎞
 > ⎛ 40 − 4 y ⎞
@@ -225,7 +255,10 @@ A B E Diagram NOT accurately drawn C D O Figure 1 Figure 1 shows triangle OAB �
 find AB in terms of a and b The point C lies on OA such that OC : OA = 1 : 3 → 2→ The point D lies on OB such that OD = OB Given that the point E is such that ABE and CDE are straight lines, →
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > –a + b 1 B1
 
@@ -236,7 +269,10 @@ find AB in terms of a and b The point C lies on OA such that OC : OA = 1 : 3 →
 find and simplify an expression, in terms of a and b, for AE
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡ → ⎤ 6 M1 →
 > ⎢ AE = ⎥ ± k ("− a + b ") correct vector for AE or This may be seen
@@ -305,7 +341,10 @@ find and simplify an expression, in terms of a and b, for AE
 6 ⎛ −2 −3⎞ ⎛ 4 x −14⎞ A= 2 4 BA = x −1 Given that the determinant of B is 10 find B Show your working clearly. ⎡ ⎛ a b⎞ ⎤ ⎢ Determinant of matrix = ad − bc ⎥ ⎢ ⎝ c d⎠ ⎥ ⎢ ⎛ a b⎞ 1 ⎛ d − b⎞ ⎥ ⎢Inverse of matrix c d ad − bc −c a = ⎢⎣ ⎥⎦
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 ⎛ 4 3⎞ ⎡ 1⎛ 4 3 ⎞⎤ 7 M1 oe allow correct un-simplified
 > [A–1 =] − = − 
@@ -360,7 +399,10 @@ B C F 86° Diagram NOT accurately drawn O 38° D A G E Figure 2 In Figure 2, ABC
 Giving reasons, show that the radius of the circle is 1.5 cm.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠ODC = 90 – 38 [= 52] 6 M1 Correct method to find ∠ODC or correct angle
 > Or ∠CAD = 38 or ∠DBC = 38 for ∠CAD May be seen on diagram. If it is not
@@ -397,7 +439,10 @@ Giving reasons, show that the radius of the circle is 1.5 cm.
 Calculate the area, in cm² to 2 decimal places, of the circle ABCDG
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [Area =] π ×1.52 2 M1
 > 7.07 A1 Awrt 7.07
@@ -420,7 +465,10 @@ Show all this information on the Venn diagram, giving the number of students in 
 ![diagram — official paper figure (qp.pdf p.16)](assets/asset_8_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 3 B3 All 8 correct
 > B2 6 or 7 correct
@@ -436,7 +484,10 @@ Show all this information on the Venn diagram, giving the number of students in 
 n([A ∩ D¢] ∪ S)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "15" + "6" + "11" + "3" + "13" or 33 + "15" 48 B1 Correct answer or Ft their Venn diagram.
 
@@ -446,7 +497,10 @@ n([A ∩ D¢] ∪ S)
 n([A ∩ D ∩ S¢]¢) One of the students in the drama group is selected at random. Given that this student takes part in dancing …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 66 – "5" or "3"+"3"+"13"+"11"+"6"+"15"+"10" 61 B1 Correct answer or Ft their Venn diagram.
 
@@ -457,7 +511,10 @@ n([A ∩ D ∩ S¢]¢) One of the students in the drama group is selected at ran
 stage management …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0 1 B1 Mark the final answer, ignore working. We will
 > allow 0 or as the final answer
@@ -469,7 +526,10 @@ stage management …………… , ……………
 singing.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "11"+ "3" "11"+ "3" 2 M1 Correct answer or Ft their Venn diagram but the
 > or
@@ -494,7 +554,10 @@ Figure 3 Figure 3 shows three points A, B and C on horizontal ground. A vertical
 ![diagram — official paper figure (qp.pdf p.17)](assets/asset_9_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 30 30 
 > 2 8 M1 A correct method to find the length AB. Allow awrt 48
@@ -551,7 +614,10 @@ The production costs of building a Kimo boat are \$L for labour \$M for material
 Calculate the value of H in 2020 The production costs were different in 2021 from what they were in 2020 The labour costs had increased by 10% The cost of materials had increased by 5% The overheads had decreased by 4%
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 2 M1
 > ×120 000
@@ -565,7 +631,10 @@ Calculate the value of H in 2020 The production costs were different in 2021 fro
 Calculate the percentage increase, from 2020 to 2021, in the total of the production costs of building a Kimo boat. Gordon bought a Kimo boat and sold it a year later for \$360 000, making a loss of 25% on the price for which he bought the boat.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 ×1.1 + 3 ×1.05 + 2 × 0.96 [ = 5.5 + 3.15 + 1.92 = 10.57 ] or 3 M1 Allow any multiple.
 > 60 000 1.1 36 000 1.05 "24 000" 0.96 [= 66000
@@ -586,7 +655,10 @@ Calculate the percentage increase, from 2020 to 2021, in the total of the produc
 Calculate the price for which Gordon bought the boat. Gordon sold the boat to a friend living in Hungary. Gordon’s friend paid Gordon the \$360 000 in Hungarian forints. Using exchange rates of £1 = \$1.35 £1 = 388.50 Hungarian forints
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 000 360 000 2 M1
 > or ×4
@@ -606,7 +678,10 @@ Calculate the price for which Gordon bought the boat. Gordon sold the boat to a 
 change \$360 000 to Hungarian forints.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 360 000 3 M1 A correct first step for example
 > [ = 266 666.6.] 360 000 × 388.5 =[139 860 000]
@@ -636,12 +711,18 @@ change \$360 000 to Hungarian forints.
 
 4y – 3x = 6 –3 ≤ x ≤ 4
 
+
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
 ### 11(a)(ii) [4]
 
 3y + 2x = 15 –3 ≤ x ≤ 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -651,7 +732,10 @@ change \$360 000 to Hungarian forints.
 Using your straight lines, find an estimate, to one decimal place, of the solution of the simultaneous equations 4y – 3x = 6 3y + 2x = 15 6 + 3 x 15 − 2 x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > The two lines cross at **x ≈ 3.0, y ≈ 3.0**
 
@@ -662,7 +746,10 @@ Using your straight lines, find an estimate, to one decimal place, of the soluti
 Hence, or otherwise, solve the inequality < 4 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -676,7 +763,10 @@ Complete the table of values for $y = x^2 - 2x - 1$
 | $y$ |  |  | $-1$ |  |  | $2$ | $7$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Missing values: x = −2 → 7, x = 1 → −2, x = 2 → −1, x = 3 → 2
 
@@ -696,7 +786,10 @@ On the same grid on the opposite page, plot the points from your completed table
 ![grid — official paper figure (qp.pdf p.27) — shared with ?](assets/asset_11_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -711,7 +804,10 @@ Using part (a) and part (e), find an estimate, to one decimal place, for the ran
 ![grid — official paper figure (qp.pdf p.27) — shared with ?](assets/asset_11_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -728,7 +824,10 @@ The function g is defined for all values of x by g : x ↦ 5 – x²
 Find g(–4)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > – 11 1 B1
 
@@ -739,7 +838,10 @@ Find g(–4)
 Write down the range of the function g The function f is defined as 4 11 f:x ↦ x≠ 2 x − 11 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > g(x) 5 1 B1 Allow g or y. Allow (−∞,5] or [−∞,5] or
 > ]−∞,5] DO NOT allow x 5
@@ -751,7 +853,10 @@ Write down the range of the function g The function f is defined as 4 11 f:x ↦
 Find fg(2)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 2 M1
 > g(2) = 1 or f(1) or fg(x) = oe
@@ -766,7 +871,10 @@ Find fg(2)
 Express the inverse function f –1 in the form f –1 : x ↦ ...
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 xy − 11y = 4 or y ( 2 x − 11) = 4 3 M1 Different letters may be used.
 > 4 4 11 M1 Isolating term in x. Allow 1 sign error
@@ -783,7 +891,10 @@ Express the inverse function f –1 in the form f –1 : x ↦ ...
 State the value of x that must be excluded from any domain of f –1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0 1 B1 Allow x ≠ 0 but DO NOT allow x > 0 or x < 0
 
@@ -794,7 +905,10 @@ State the value of x that must be excluded from any domain of f –1
 Express ff(x) in terms of x giving your answer as a single fraction in its simplest form. The function h is defined for all values of x by h : x ↦ x(x + 1) The function m is defined for all values of x by m : x ↦ ax + b where a and b are constants such that a > 0 and b > 0 Given that hm(x) = 3(x + 1)(3x + 2) for all values of x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 3 M1
 > oe
@@ -815,7 +929,10 @@ Express ff(x) in terms of x giving your answer as a single fraction in its simpl
 find the value of a and the value of b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > hm( x) = ( 3x + 3)( 3x + 2 ) or ( ax + b )( ax + b + 1) 2 M1 Rewriting hm(x) in the form y ( y + 1) where y is
 > or a2 x² + 2abx + b2 + ax + b a function of x. ISW

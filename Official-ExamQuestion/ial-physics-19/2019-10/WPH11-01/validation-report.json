@@ -1,0 +1,914 @@
+{
+ "schema": "syllabai.official-paper-questions.validation/0.2",
+ "generated_utc": "2026-11-26T10:03:36Z",
+ "series": "2019-10",
+ "paper": "01",
+ "gates": [
+  {
+   "gate": "G0-identity",
+   "status": "PASS",
+   "summary": "paper_id=pearson-edexcel:international-a-level:physics:wph11:2019-10:WPH11/01; series=2019-10; printed='October 2019; October 2019'; sha256 qp/ms match manifest: True; manifest variant '01' == requested '01': True",
+   "details": {
+    "qp_sha256": "1b62f36f08f826cdf0b641309478f8bda4ee60f13c4046f64b6c4d0b6a8b5225",
+    "ms_sha256": "c32e7849854b7c6ef9ead09d70f786039106d02ea44cbce17cc0a61f23b3eea6",
+    "registry_paper_id": "pearson-edexcel:international-a-level:physics:wph11:2019-10:WPH11/01"
+   }
+  },
+  {
+   "gate": "G1-structure",
+   "status": "PASS",
+   "summary": "17 questions; Σ question totals=80/80; parts-sum == printed total for all questions: True",
+   "details": {
+    "mismatches": [],
+    "unattributed": [],
+    "inferred_totals": {},
+    "footer_gaps": [],
+    "image_only_pages": [],
+    "count_expected": null,
+    "blank_pages": [
+     8,
+     17,
+     27
+    ]
+   }
+  },
+  {
+   "gate": "G2-D-disclosure",
+   "status": "PASS",
+   "summary": "provenance matches reality for all 32 parts (0 disclosed, 32 extracted at ≥0.95 5-gram): True",
+   "details": {
+    "violations": [],
+    "min_ratio": 1.0
+   }
+  },
+  {
+   "gate": "G3-mcq-integrity",
+   "status": "PASS",
+   "summary": "10 MCQ parts; all have printed A–D and MS-keyed answer: True; 0 drawing-option MCQ candidates (census, F94)",
+   "details": {
+    "issues": [],
+    "drawing_option_mcq_candidates": []
+   }
+  },
+  {
+   "gate": "G4-figure-resolution",
+   "status": "PASS",
+   "summary": "9 asset records cover every table/diagram/grid/apparatus mention: 5 cropped to assets/*.png (150 dpi), 2 remain crop-required; 22 parts without page anchor; 0 drawing-linearization gaps (census, F96)",
+   "details": {
+    "dangling": [],
+    "pages_unanchored": 22,
+    "crop_stats": {
+     "crops": 5,
+     "pending": 2,
+     "shared": 5
+    },
+    "drawing_gaps": []
+   }
+  },
+  {
+   "gate": "G5-answer-linkage",
+   "status": "PASS",
+   "summary": "MS linkage 28/32 (88%)",
+   "details": {
+    "unmatched": [
+     "13(b)",
+     "14(a)(i)",
+     "15(b)(i)",
+     "17(a)(iii)"
+    ]
+   }
+  },
+  {
+   "gate": "G6-registry-codes",
+   "status": "PASS",
+   "summary": "all emitted codes ∈ spec_point_resolution registry (151 codes) or documented gaps→review; 32 parts pending-llm tagging; 0 parts no-spec-point (terminal, documented per part)",
+   "details": {
+    "violations": [],
+    "allowed_gaps": []
+   }
+  },
+  {
+   "gate": "G7-solution-contract",
+   "status": "PASS",
+   "summary": "solution contract: solution_status explicit on 32/32 parts; authored_verified 32 with valid provenance 32/32; MS masquerade 0 (0 lawful); official_mark_scheme evidence present on 28/28 linked parts; mark_points sum == part marks everywhere: True; MS marks-column digit read for 7 parts, agrees with QP marks on 1; authored teaching coverage 32/28 linked parts (0 missing disclosed per part); 0 mark-point answer gaps (census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
+   "details": {
+    "missing_solution_status": [],
+    "bad_solution_status": [],
+    "provenance_violations": [],
+    "ms_masquerade": [],
+    "evidence_blocks": 28,
+    "authored_verified": 32,
+    "missing_sum": [],
+    "ms_marks_seen": 7,
+    "ms_marks_agree": 1,
+    "ms_marks_disagree": [
+     "12(b) (ms=2 qp=4)",
+     "13(a) (ms=6 qp=5)",
+     "14(b)(ii) (ms=11 qp=2)",
+     "15(b)(ii) (ms=16 qp=4)",
+     "16(c)(ii) (ms=11 qp=2)",
+     "17(b)(ii) (ms=12 qp=3)"
+    ],
+    "mp_answer_gap": []
+   }
+  }
+ ],
+ "negative_controls": [
+  {
+   "id": "N1-mark-bump",
+   "expected_gate": "G2-D/value-trace",
+   "detected": true
+  },
+  {
+   "id": "N2-paraphrase",
+   "expected_gate": "G2-D/edits[]",
+   "detected": true,
+   "target": "8"
+  },
+  {
+   "id": "N3-fake-spec-code",
+   "expected_gate": "G6",
+   "detected": true
+  },
+  {
+   "id": "N4-ms-verbatim-in-solution_md",
+   "expected_gate": "G7/masquerade",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N5-adapted-ms-in-solution_md",
+   "expected_gate": "G7/masquerade",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N6-authored-without-provenance",
+   "expected_gate": "G7/provenance",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N7-status-missing-cannot-pass",
+   "expected_gate": "G7/explicit-status",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N8-mark-point-sum-divergence",
+   "expected_gate": "G7/sum-law",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N9-wrong-part-linkage",
+   "expected_gate": "G7/provenance-identity",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "P1-authored-passes",
+   "expected_gate": "G7",
+   "positive": true,
+   "detected": true
+  },
+  {
+   "id": "P2-ms-evidence-accessible",
+   "expected_gate": "G7",
+   "positive": true,
+   "detected": true
+  },
+  {
+   "id": "P3-factual-overlap-allowed",
+   "expected_gate": "G7",
+   "positive": true,
+   "detected": true
+  }
+ ],
+ "review_queue": [
+  {
+   "part": "1",
+   "reason": "figure crop emitted — human verify (assets/asset_1_table.png)"
+  },
+  {
+   "part": "7",
+   "reason": "figure crop required (table, page 5)"
+  },
+  {
+   "part": "12(a)",
+   "reason": "figure crop required (graph, page None)"
+  },
+  {
+   "part": "13(b)",
+   "reason": "answer not auto-linked to MS"
+  },
+  {
+   "part": "14(a)(i)",
+   "reason": "answer not auto-linked to MS"
+  },
+  {
+   "part": "15(b)(i)",
+   "reason": "answer not auto-linked to MS"
+  },
+  {
+   "part": "17(a)(iii)",
+   "reason": "answer not auto-linked to MS"
+  }
+ ],
+ "ocr_pages": [],
+ "text_repairs": {
+  "qp": {
+   "applied": 168,
+   "fffc_stripped": 0,
+   "table_sha256": "19a64c6364ffc927881040cf39a69f020d08b7037e1dda2e787270673053b2fe",
+   "rules": [
+    {
+     "line": 70,
+     "sha1_12": "b06f3e74287b"
+    },
+    {
+     "line": 71,
+     "sha1_12": "7470a95028a6"
+    },
+    {
+     "line": 72,
+     "sha1_12": "d9b8a71d5e1d"
+    },
+    {
+     "line": 73,
+     "sha1_12": "36b6e706388d"
+    },
+    {
+     "line": 74,
+     "sha1_12": "4da2fa16edcf"
+    },
+    {
+     "line": 75,
+     "sha1_12": "c2b87f1a9c20"
+    },
+    {
+     "line": 83,
+     "sha1_12": "d44e147c0340"
+    },
+    {
+     "line": 84,
+     "sha1_12": "4bcdafddea9b"
+    },
+    {
+     "line": 85,
+     "sha1_12": "444b0dc7b203"
+    },
+    {
+     "line": 86,
+     "sha1_12": "6e685b4c857b"
+    },
+    {
+     "line": 101,
+     "sha1_12": "1d87565bd58f"
+    },
+    {
+     "line": 104,
+     "sha1_12": "2bac596f2c96"
+    },
+    {
+     "line": 105,
+     "sha1_12": "48faeb294cde"
+    },
+    {
+     "line": 106,
+     "sha1_12": "a114ed0dfc1d"
+    },
+    {
+     "line": 107,
+     "sha1_12": "65d1ef7e3feb"
+    },
+    {
+     "line": 108,
+     "sha1_12": "349415c24dcf"
+    },
+    {
+     "line": 142,
+     "sha1_12": "85a70b9bb510"
+    },
+    {
+     "line": 143,
+     "sha1_12": "06fe1b2fc624"
+    },
+    {
+     "line": 146,
+     "sha1_12": "62d3272272d8"
+    },
+    {
+     "line": 148,
+     "sha1_12": "b297134027cd"
+    },
+    {
+     "line": 153,
+     "sha1_12": "fb148fdaf76d"
+    },
+    {
+     "line": 154,
+     "sha1_12": "50f2a96e11e7"
+    },
+    {
+     "line": 155,
+     "sha1_12": "c47d3591a3ad"
+    },
+    {
+     "line": 156,
+     "sha1_12": "7fece82ae37f"
+    },
+    {
+     "line": 192,
+     "sha1_12": "e014198e2881"
+    },
+    {
+     "line": 193,
+     "sha1_12": "59d16ac1601e"
+    },
+    {
+     "line": 205,
+     "sha1_12": "91c0721d6cad"
+    },
+    {
+     "line": 206,
+     "sha1_12": "414a13077043"
+    },
+    {
+     "line": 211,
+     "sha1_12": "ac2fdb446b06"
+    },
+    {
+     "line": 214,
+     "sha1_12": "1e763026e312"
+    },
+    {
+     "line": 222,
+     "sha1_12": "caa3820de0ba"
+    },
+    {
+     "line": 223,
+     "sha1_12": "b6f244dfe1ba"
+    },
+    {
+     "line": 225,
+     "sha1_12": "d435d8f57003"
+    },
+    {
+     "line": 226,
+     "sha1_12": "4a355a18cb03"
+    },
+    {
+     "line": 228,
+     "sha1_12": "b99f8a43d397"
+    },
+    {
+     "line": 229,
+     "sha1_12": "e736b4a78dcb"
+    },
+    {
+     "line": 230,
+     "sha1_12": "2995eb4ad78e"
+    },
+    {
+     "line": 231,
+     "sha1_12": "c5d53d7e7eb9"
+    },
+    {
+     "line": 233,
+     "sha1_12": "8578e42ad14f"
+    },
+    {
+     "line": 234,
+     "sha1_12": "4d8597d520a5"
+    },
+    {
+     "line": 235,
+     "sha1_12": "c5d53d7e7eb9"
+    },
+    {
+     "line": 252,
+     "sha1_12": "288309753cc8"
+    },
+    {
+     "line": 263,
+     "sha1_12": "b2243f3ddb86"
+    },
+    {
+     "line": 275,
+     "sha1_12": "31d454cfb3ec"
+    },
+    {
+     "line": 276,
+     "sha1_12": "91fd78c24016"
+    },
+    {
+     "line": 280,
+     "sha1_12": "fe9dc814bee9"
+    },
+    {
+     "line": 304,
+     "sha1_12": "def05851224f"
+    },
+    {
+     "line": 308,
+     "sha1_12": "2e58ebf37d0d"
+    },
+    {
+     "line": 312,
+     "sha1_12": "d78bee3994d9"
+    },
+    {
+     "line": 358,
+     "sha1_12": "8a65f550d60f"
+    },
+    {
+     "line": 398,
+     "sha1_12": "0ab2d82df157"
+    },
+    {
+     "line": 399,
+     "sha1_12": "9f631bfcc3db"
+    },
+    {
+     "line": 408,
+     "sha1_12": "c41f307f69b9"
+    },
+    {
+     "line": 414,
+     "sha1_12": "f02ea28147d7"
+    },
+    {
+     "line": 470,
+     "sha1_12": "39d0a51be70d"
+    },
+    {
+     "line": 471,
+     "sha1_12": "50696ffb07c0"
+    },
+    {
+     "line": 472,
+     "sha1_12": "3a768592a724"
+    },
+    {
+     "line": 475,
+     "sha1_12": "4b294be1c03b"
+    },
+    {
+     "line": 531,
+     "sha1_12": "3739ab4272f8"
+    },
+    {
+     "line": 621,
+     "sha1_12": "18ba9043ec33"
+    },
+    {
+     "line": 636,
+     "sha1_12": "31fac6e9b7fe"
+    },
+    {
+     "line": 659,
+     "sha1_12": "a963554b8316"
+    },
+    {
+     "line": 687,
+     "sha1_12": "aa7108bec4d1"
+    },
+    {
+     "line": 697,
+     "sha1_12": "99a3cc6fcc49"
+    },
+    {
+     "line": 699,
+     "sha1_12": "43a2e969d390"
+    },
+    {
+     "line": 743,
+     "sha1_12": "f3914fdf1ab4"
+    },
+    {
+     "line": 795,
+     "sha1_12": "39675b849046"
+    },
+    {
+     "line": 797,
+     "sha1_12": "2e6b9bcc8606"
+    },
+    {
+     "line": 849,
+     "sha1_12": "4efc6771107d"
+    },
+    {
+     "line": 889,
+     "sha1_12": "a66c0ae34ffd"
+    },
+    {
+     "line": 896,
+     "sha1_12": "9e2a0867c84f"
+    },
+    {
+     "line": 897,
+     "sha1_12": "d920edd7b774"
+    },
+    {
+     "line": 898,
+     "sha1_12": "f7a0f7a8a0eb"
+    },
+    {
+     "line": 899,
+     "sha1_12": "ef57f7dc8327"
+    },
+    {
+     "line": 900,
+     "sha1_12": "3b82b1f9e745"
+    },
+    {
+     "line": 931,
+     "sha1_12": "0e5414fab505"
+    },
+    {
+     "line": 941,
+     "sha1_12": "0ee32c97740f"
+    },
+    {
+     "line": 948,
+     "sha1_12": "0f36ab588ad8"
+    },
+    {
+     "line": 950,
+     "sha1_12": "f02d7d80300f"
+    },
+    {
+     "line": 952,
+     "sha1_12": "cf69bd37647c"
+    },
+    {
+     "line": 957,
+     "sha1_12": "9b47d24e7c3c"
+    },
+    {
+     "line": 959,
+     "sha1_12": "d6a90db17612"
+    },
+    {
+     "line": 960,
+     "sha1_12": "cc008b608679"
+    },
+    {
+     "line": 962,
+     "sha1_12": "0f45e635f425"
+    },
+    {
+     "line": 964,
+     "sha1_12": "56add566f470"
+    },
+    {
+     "line": 966,
+     "sha1_12": "0dd59cc8ac8a"
+    },
+    {
+     "line": 968,
+     "sha1_12": "90038e683db7"
+    },
+    {
+     "line": 1000,
+     "sha1_12": "9928a0cfa8c7"
+    },
+    {
+     "line": 1002,
+     "sha1_12": "41f77603968d"
+    },
+    {
+     "line": 1003,
+     "sha1_12": "07bdcece2470"
+    },
+    {
+     "line": 1007,
+     "sha1_12": "0759921afb6f"
+    },
+    {
+     "line": 1009,
+     "sha1_12": "85fa3f7e7730"
+    },
+    {
+     "line": 1011,
+     "sha1_12": "e1a0242d6846"
+    },
+    {
+     "line": 1016,
+     "sha1_12": "1f1caf8d3825"
+    },
+    {
+     "line": 1017,
+     "sha1_12": "9e325f5c3542"
+    },
+    {
+     "line": 1019,
+     "sha1_12": "2a0893590aa0"
+    },
+    {
+     "line": 1021,
+     "sha1_12": "3a970f6b2077"
+    },
+    {
+     "line": 1023,
+     "sha1_12": "3a699c9c2980"
+    },
+    {
+     "line": 1025,
+     "sha1_12": "92d5a10fd703"
+    },
+    {
+     "line": 1027,
+     "sha1_12": "99b26923a087"
+    },
+    {
+     "line": 1029,
+     "sha1_12": "2e31e81bda32"
+    },
+    {
+     "line": 1030,
+     "sha1_12": "32cd9252421b"
+    },
+    {
+     "line": 1068,
+     "sha1_12": "c598488c55ba"
+    },
+    {
+     "line": 1070,
+     "sha1_12": "27d0a6ee9da9"
+    },
+    {
+     "line": 1085,
+     "sha1_12": "ec164a8cad4e"
+    },
+    {
+     "line": 1125,
+     "sha1_12": "e38ffbd6781a"
+    },
+    {
+     "line": 1152,
+     "sha1_12": "7448ada3030b"
+    },
+    {
+     "line": 1154,
+     "sha1_12": "395b0902edaf"
+    },
+    {
+     "line": 1155,
+     "sha1_12": "625b4a0199c1"
+    },
+    {
+     "line": 1156,
+     "sha1_12": "e124c32904a6"
+    },
+    {
+     "line": 1158,
+     "sha1_12": "73fb99125b48"
+    },
+    {
+     "line": 1160,
+     "sha1_12": "ed52bfa865af"
+    },
+    {
+     "line": 1162,
+     "sha1_12": "ded6ef6207d6"
+    },
+    {
+     "line": 1163,
+     "sha1_12": "1f5c1928e7a8"
+    },
+    {
+     "line": 1168,
+     "sha1_12": "f48b2c24a91f"
+    },
+    {
+     "line": 1169,
+     "sha1_12": "6cdf0248ff14"
+    },
+    {
+     "line": 1172,
+     "sha1_12": "68202374307e"
+    },
+    {
+     "line": 1174,
+     "sha1_12": "a7c1fd28ba32"
+    },
+    {
+     "line": 1176,
+     "sha1_12": "7130a7f29399"
+    },
+    {
+     "line": 1178,
+     "sha1_12": "60e9d8357e2c"
+    },
+    {
+     "line": 1181,
+     "sha1_12": "f7b24e8a0102"
+    },
+    {
+     "line": 1184,
+     "sha1_12": "422ec1c53728"
+    },
+    {
+     "line": 1186,
+     "sha1_12": "562e2ce7a506"
+    },
+    {
+     "line": 1202,
+     "sha1_12": "9dbad2e3ce13"
+    },
+    {
+     "line": 1225,
+     "sha1_12": "1b674d77e49e"
+    },
+    {
+     "line": 1227,
+     "sha1_12": "182819b9cb4a"
+    },
+    {
+     "line": 1232,
+     "sha1_12": "0d75d4046652"
+    },
+    {
+     "line": 1260,
+     "sha1_12": "480478235ff4"
+    },
+    {
+     "line": 1262,
+     "sha1_12": "61b5429ed53e"
+    },
+    {
+     "line": 1264,
+     "sha1_12": "5a3e9816008b"
+    },
+    {
+     "line": 1267,
+     "sha1_12": "6861bc3ccc63"
+    },
+    {
+     "line": 1269,
+     "sha1_12": "b8eec5853ff1"
+    },
+    {
+     "line": 1271,
+     "sha1_12": "63a5c6f3671c"
+    },
+    {
+     "line": 1273,
+     "sha1_12": "9b96aedc5fce"
+    },
+    {
+     "line": 1274,
+     "sha1_12": "3e8723581217"
+    },
+    {
+     "line": 1275,
+     "sha1_12": "67e114d50dbe"
+    },
+    {
+     "line": 1308,
+     "sha1_12": "59ff2a49f632"
+    },
+    {
+     "line": 1351,
+     "sha1_12": "512cc01f6740"
+    },
+    {
+     "line": 1352,
+     "sha1_12": "9771a5ac0b44"
+    },
+    {
+     "line": 1353,
+     "sha1_12": "fa983c4912ae"
+    },
+    {
+     "line": 1354,
+     "sha1_12": "fc0c487e9c73"
+    },
+    {
+     "line": 1355,
+     "sha1_12": "9183d2f2b9b8"
+    },
+    {
+     "line": 1358,
+     "sha1_12": "f7d09f6cd9ce"
+    },
+    {
+     "line": 1360,
+     "sha1_12": "c6a84a5b8f52"
+    },
+    {
+     "line": 1362,
+     "sha1_12": "bf2859f08aa4"
+    },
+    {
+     "line": 1364,
+     "sha1_12": "7cec38944dcf"
+    },
+    {
+     "line": 1365,
+     "sha1_12": "71d74a4140c1"
+    },
+    {
+     "line": 1367,
+     "sha1_12": "af8cbd39aed0"
+    },
+    {
+     "line": 1369,
+     "sha1_12": "bcce3f90708b"
+    },
+    {
+     "line": 1370,
+     "sha1_12": "57e4574a241b"
+    },
+    {
+     "line": 1371,
+     "sha1_12": "720c9bf8bdfa"
+    },
+    {
+     "line": 1372,
+     "sha1_12": "d54e70974304"
+    },
+    {
+     "line": 1374,
+     "sha1_12": "9d1b315aeadb"
+    },
+    {
+     "line": 1376,
+     "sha1_12": "2f33fae4eb19"
+    },
+    {
+     "line": 1378,
+     "sha1_12": "6482f977a615"
+    },
+    {
+     "line": 1381,
+     "sha1_12": "22da59f23d5a"
+    },
+    {
+     "line": 1384,
+     "sha1_12": "d678ec32c106"
+    },
+    {
+     "line": 1385,
+     "sha1_12": "cd16a8849ab1"
+    },
+    {
+     "line": 1388,
+     "sha1_12": "6b0655793412"
+    },
+    {
+     "line": 1389,
+     "sha1_12": "cd16a8849ab1"
+    },
+    {
+     "line": 1391,
+     "sha1_12": "45b1e706e95a"
+    },
+    {
+     "line": 1393,
+     "sha1_12": "f33f94d58f68"
+    },
+    {
+     "line": 1395,
+     "sha1_12": "1894f988558a"
+    },
+    {
+     "line": 1396,
+     "sha1_12": "d7f20086bfbf"
+    },
+    {
+     "line": 1398,
+     "sha1_12": "8e278da3783f"
+    },
+    {
+     "line": 1401,
+     "sha1_12": "0287ae5e6127"
+    },
+    {
+     "line": 1404,
+     "sha1_12": "ded6cfdeeec1"
+    },
+    {
+     "line": 1407,
+     "sha1_12": "fdeeb3b8586a"
+    }
+   ]
+  },
+  "ms": {
+   "applied": 0,
+   "fffc_stripped": 0,
+   "table_sha256": "19a64c6364ffc927881040cf39a69f020d08b7037e1dda2e787270673053b2fe",
+   "rules": []
+  }
+ },
+ "mcq_keys_applied": [],
+ "ms_link_overrides_applied": [],
+ "spec_tagging": {
+  "tagged": 0,
+  "parts": 32,
+  "pending_llm": 32,
+  "no_spec_point": 0
+ }
+}

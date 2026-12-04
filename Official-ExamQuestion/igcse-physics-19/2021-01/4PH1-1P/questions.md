@@ -1,6 +1,6 @@
 # 4PH1/1P — 2021-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-01:4PH1/1P` · qp sha256 `7cae0df7d5f4dfb5…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-01:4PH1/1P` · qp sha256 `7cae0df7d5f4dfb5…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -11,7 +11,10 @@ The passage describes the evolution of a star with a mass that is much larger th
 The passage describes the evolution of a star with a mass that is much larger than the mass of the Sun. Use words or phrases from the box to complete the passage. Each word or phrase may be used once, more than once, or not at all. chemical contract expand gravitational kinetic main sequence neutron star nuclear protostar supernova vibrate white dwarf Hydrogen atoms in a nebula move towards each other due to the force of gravity. As the atoms move towards each other, their energy store increases, which increases the temperature. If the temperature becomes high enough, nuclear fusion of hydrogen will start and the star enters the stage of its evolution. When hydrogen fusion stops in the core of the star, the core of the star will start to This increases the temperature in a layer surrounding the core. Hydrogen fusion restarts in a layer surrounding the core. This causes the star to and its surface temperature decreases. The star is now a red super giant. Eventually nuclear fusion stops in the core of the star and the star explodes as a The core of the star collapses to form either a or a black hole.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > kinetic;
 > main sequence;
@@ -34,7 +37,10 @@ The passage describes the evolution of a star with a mass that is much larger th
 State the formula linking average speed, distance moved and time taken.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (average) speed = distance (moved) / time (taken); allow standard symbols and
 > rearrangements e.g. v = s / t
@@ -48,7 +54,10 @@ State the formula linking average speed, distance moved and time taken.
 In the time between the two photographs, the car travels a distance of 6.5 m. Calculate the average speed of the car. average speed = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -63,7 +72,10 @@ In the time between the two photographs, the car travels a distance of 6.5 m. Ca
 The speed limit of the road is 80 kilometres per hour. Determine whether the car is exceeding the speed limit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct conversion of EITHER m to km OR s to h; allow ECF from (ii)
 > full conversion from m/s to km/h AND consistent allow ECF from (ii)
@@ -82,7 +94,10 @@ Explain how the graph shows that the lorry has a constant acceleration.
 ![graph — official paper figure (qp.pdf p.5) — shared with asset_2_b_graph_stem](assets/asset_2_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > acceleration is the gradient (of the graph);
 > graph has a constant gradient; allow line on graph is
@@ -95,7 +110,10 @@ Explain how the graph shows that the lorry has a constant acceleration.
 State the formula linking acceleration, change in velocity and time taken.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > acceleration = change in velocity / time; allow standard symbols and
 > rearrangements e.g.
@@ -108,7 +126,10 @@ State the formula linking acceleration, change in velocity and time taken.
 Calculate the acceleration of the lorry. acceleration = m/s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct reading of either two velocity values or time allow attempt at gradient
 > interval taken from graph; calculation
@@ -133,7 +154,10 @@ The photograph shows a mains-operated, decorative lamp, X. bulb Lamp X has seven
 Give a disadvantage of connecting the bulbs in series.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that if one bulb fails all bulbs turn off; allow idea that bulbs cannot be
 > controlled individually
@@ -145,7 +169,10 @@ Give a disadvantage of connecting the bulbs in series.
 Suggest an advantage of connecting the bulbs in series.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > • less likely to overheat;
@@ -160,7 +187,10 @@ Suggest an advantage of connecting the bulbs in series.
 State the formula linking voltage, current and resistance.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltage = current × resistance; allow standard symbols and
 > rearrangements e.g. I = V / R
@@ -172,7 +202,10 @@ State the formula linking voltage, current and resistance.
 Calculate the current in each bulb. current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -190,7 +223,10 @@ Calculate the current in each bulb. current = A
 Calculate the energy transferred to lamp X when it is used for 2.5 hours. energy transferred = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dimensionally correct substitution into allow ECF from (ii)
 > $E = V \times I \times t$;
@@ -214,7 +250,10 @@ Calculate the energy transferred to lamp X when it is used for 2.5 hours. energy
 Another decorative lamp, Y, uses five of the same 390 Ω bulbs connected in series. Both lamps are mains operated. Explain how the brightness of a single bulb in lamp Y compares to the brightness of a single bulb in lamp X.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > brightness is greater in lamp Y; allow RA
 > with any two from:
@@ -239,7 +278,10 @@ The photograph shows a hair dryer plugged into the mains supply. The hair dryer 
 State which wire in the hair dryer should be in series with the fuse.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > live / L; allow red / brown wire
 
@@ -250,7 +292,10 @@ State which wire in the hair dryer should be in series with the fuse.
 The fuse is an electrical safety feature used in mains-operated domestic appliances. State two other electrical safety features that can be used in mains-operated domestic appliances. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. earth wire;
@@ -267,7 +312,10 @@ The fuse is an electrical safety feature used in mains-operated domestic applian
 State the formula linking power, current and voltage.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > power = current × voltage; allow standard symbols
 > e.g. P = I × V
@@ -280,7 +328,10 @@ State the formula linking power, current and voltage.
 Calculate the power of the hair dryer. Give the unit. power = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -298,7 +349,10 @@ Calculate the power of the hair dryer. Give the unit. power = unit
 The hair dryer contains a coil of wire which is used to heat air passing through the hair dryer. Explain why the coil of wire heats up when there is a current in it.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow wire for coil
 > throughout
@@ -315,7 +369,10 @@ The hair dryer contains a coil of wire which is used to heat air passing through
 Explain how a fuse protects a domestic appliance.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of excessive current; e.g. “current becomes too
 > high”
@@ -340,7 +397,10 @@ A teacher uses a radioactive source containing atoms of the isotope radium-226.
 Give a safety precaution that would reduce the teacher’s exposure to radiation when working with the radioactive source.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > • handling source with tongs/gloves;
@@ -365,7 +425,10 @@ Radium-226 can be represented using the symbol 226 88 Ra How many neutrons are i
 - **(D)** 314
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (138);
 > A is incorrect because this is the number of protons
@@ -379,7 +442,10 @@ Radium-226 can be represented using the symbol 226 88 Ra How many neutrons are i
 Give the name of a piece of apparatus that detects ionising radiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > photographic film / Geiger-Muller tube; allow GM tube, GM detector
 > condone Geiger counter
@@ -392,7 +458,10 @@ Give the name of a piece of apparatus that detects ionising radiation.
 The teacher finds that the radiation emitted from the radioactive source is not detected when the detector is more than 5 cm away from the source. State the type of radiation emitted by the radioactive source.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > alpha / α;
 
@@ -403,7 +472,10 @@ The teacher finds that the radiation emitted from the radioactive source is not 
 State what is meant by the term half-life.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > time taken; allow “how long it takes”
 > reject “half the time”
@@ -424,12 +496,17 @@ The radioactive source contains 2.66 × 10²¹ atoms of radium-226. Approximatel
 - **(D)** 2.66 × 10²¹
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> C (1.88 × 10²¹);
-> A is incorrect because this is the number of atoms after 3200 years
-> B is incorrect because this is the number of atoms after 1600 years
-> D is incorrect because this is the initial number of atoms
+C (1.88 × 10²¹);
+A is incorrect because this is the number of atoms after 3200 years
+B is incorrect because this is the number of atoms after 1600 years
+D is incorrect because this is the initial number of atoms
+
+
+**Official mark scheme (evidence of record)**
+
+> Answer C: 1.88 × 10²¹
 
 - **(1)** Answer C: 1.88 × 10²¹
 
@@ -443,7 +520,10 @@ When a rubber ball is dropped it hits the floor and bounces. Design an investiga
 When a rubber ball is dropped it hits the floor and bounces. Design an investigation to determine how the temperature of the rubber ball affects the maximum height the ball reaches after it bounces. In your answer, refer to • how to change the temperature of the ball • the variables that need to be controlled • how to obtain high-quality data You may draw a labelled diagram to support your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > max. 2 marks for details of varying any mark can be given from
 > temperature labelled diagram
@@ -482,7 +562,10 @@ Diagram 1 shows parts of two neodymium magnets, X and Y, when they are held clos
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_7_a_diagram_stem](assets/asset_7_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > north pole labelled on magnet Y;
 > lines drawn straight and vertical between ignore curved lines at the
@@ -497,7 +580,10 @@ Diagram 1 shows parts of two neodymium magnets, X and Y, when they are held clos
 Explain why the iron ball experiences an upward magnetic force.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. iron is (a) magnetic (material);
@@ -514,7 +600,10 @@ The iron ball experiences an upward resultant force at the instant shown in diag
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_7_a_diagram_stem](assets/asset_7_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > downward arrow drawn shorter than magnetic ignore starting point of
 > force arrow; arrow, judge length and
@@ -527,7 +616,10 @@ The iron ball experiences an upward resultant force at the instant shown in diag
 State the formula linking weight, mass and gravitational field strength.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > weight = mass × gravitational field strength; allow standard symbols and
 > rearrangements
@@ -542,7 +634,10 @@ At the instant shown in diagram 2, the resultant force acting on the iron ball i
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_7_a_diagram_stem](assets/asset_7_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > calculation of weight;
 > dimensionally correct substitution into weight ECF if incorrect weight or
@@ -568,7 +663,10 @@ At the instant shown in diagram 2, the resultant force acting on the iron ball i
 Explain why the resultant force acting on the iron ball increases as the iron ball moves towards the magnet.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. weight (of the iron ball) stays the same;
@@ -591,7 +689,10 @@ A student uses a computer simulation to investigate the motion of particles in a
 Give a reason why the student does not start the y-axis scale from zero on either of his graphs.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > • idea that there is no data at the value of 0;
@@ -607,7 +708,10 @@ Give a reason why the student does not start the y-axis scale from zero on eithe
 Describe the relationships shown by the graphs.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > for either graph:
 > MP1. as temperature increases, pressure/speed ignore positive correlation
@@ -628,7 +732,10 @@ Describe the relationships shown by the graphs.
 Explain why the value of temperature chosen in the simulation should not decrease below – 273 °C.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. this temperature is absolute zero;
@@ -647,7 +754,10 @@ Using the curve of best fit on graph 2, determine the mean speed of a gas partic
 ![graph — official paper figure (qp.pdf p.18) — shared with asset_8_d_graph_stem](assets/asset_8_d_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > answer in range 520-525 (m/s); ignore 515
 
@@ -658,7 +768,10 @@ Using the curve of best fit on graph 2, determine the mean speed of a gas partic
 The mass of a single gas particle is 5.3 × 10⁻²⁶ kg. Calculate the average kinetic energy of a gas particle when the temperature of the gas is 100 °C. kinetic energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > recall of KE formula; can be implied from working
 > substitution; ECF from (i)
@@ -675,7 +788,10 @@ The mass of a single gas particle is 5.3 × 10⁻²⁶ kg. Calculate the average
 Calculate the temperature of the gas in kelvin when its temperature is 100 °C. temperature = K
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 373 (K);
 
@@ -688,7 +804,10 @@ On the axes, sketch a graph of the average kinetic energy of the gas particles a
 ![graph — official paper figure (qp.pdf p.18) — shared with asset_8_d_graph_stem](assets/asset_8_d_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight line with positive gradient; judge straightness by eye
 > line passes through origin;
@@ -710,7 +829,10 @@ Some of the light is reflected from the surface of the block at point A. On diag
 ![diagram — official paper figure (qp.pdf p.22) — shared with asset_9_a_diagram_stem](assets/asset_9_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correctly reflected ray of light drawn at A; judge angle of reflection =
 > angle of incidence by eye
@@ -727,7 +849,10 @@ Use a protractor to determine the angle of incidence and the angle of refraction
 ![diagram — official paper figure (qp.pdf p.22) — shared with asset_9_a_diagram_stem](assets/asset_9_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > i = 60 (°); allow 59-61 inclusive
 > r = 31 (°); allow 30-32 inclusive
@@ -739,7 +864,10 @@ Use a protractor to determine the angle of incidence and the angle of refraction
 State the formula linking refractive index, angle of incidence and angle of refraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > n = sin(i) / sin(r); allow in words and
 > rearrangements
@@ -751,7 +879,10 @@ State the formula linking refractive index, angle of incidence and angle of refr
 Calculate the refractive index of the glass for red light. refractive index =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ECF from (ii)
 > evaluation;
@@ -766,7 +897,10 @@ Calculate the refractive index of the glass for red light. refractive index =
 Describe how the student could improve her investigation to obtain a more reliable value of the refractive index.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: ignore bald “repeat and
 > average”
@@ -786,7 +920,10 @@ The student replaces the red light with a blue light. Diagram 2 shows a ray of b
 ![diagram — official paper figure (qp.pdf p.24)](assets/asset_9_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ray drawn with smaller angle of refraction than red
 > light when it enters block;
@@ -807,7 +944,10 @@ The photograph shows a large hurdle on an athletics track. bar © Sony Ho/Shutte
 The bar of the hurdle is made of wood and is painted black and white. The temperature of the hurdle increases when the Sun shines on it. Explain which part of the bar reaches the highest temperature.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > black because it is a better/good absorber; ignore references to
 > emission
@@ -821,7 +961,10 @@ The bar of the hurdle is made of wood and is painted black and white. The temper
 The air near the bar receives energy by heating. Explain how a convection current is formed in the air near the bar.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. temperature of air increases; allow air particles gain KE
@@ -847,7 +990,10 @@ A student uses a bottle and a stopper to find the density of an unknown liquid. 
 This is the student’s method. • use a balance to find the mass of the bottle and stopper • completely fill the bottle with water • insert the stopper and dry the outside of the bottle • use the balance to find the mass of the full bottle and stopper These are the student’s results. mass of empty bottle and stopper = 63.4 g mass of full bottle and stopper = 112.9 g Use the student’s results to determine the volume of the water in the bottle. Give your answer to three significant figures. [density of water = 0.998 g/cm³] volume = cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > determination of mass of water;
 > substitution into / rearrangement of density allow ECF from incorrect
@@ -867,7 +1013,10 @@ This is the student’s method. • use a balance to find the mass of the bottle
 The student empties the bottle and then dries it. He refills the bottle with the unknown liquid. He measures the mass of the full bottle and stopper as 143.8 g. Calculate the density of the unknown liquid. density of unknown liquid = g/cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > determination of mass of liquid;
 > use of volume from (a); allow ECF from (a)
@@ -885,7 +1034,10 @@ The student empties the bottle and then dries it. He refills the bottle with the
 Another student uses a measuring cylinder to find the volume of the unknown liquid. Discuss the advantages and disadvantages of using each method to find the volume of the unknown liquid.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: allow RA throughout
 > MP1. with measuring cylinder can read volume to

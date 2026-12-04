@@ -1,12 +1,12 @@
 # 4CH1/2C — 2022-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2022-01:4CH1/2C` · qp sha256 `9e2169a9c8c40077…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2022-01:4CH1/2C` · qp sha256 `9e2169a9c8c40077…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
 This question is about the unsaturated hydrocarbon, ethene. The displayed formula of ethene is H H C C H H
 
-**(c)** Ethanol is produced industrially by the reaction between ethene and steam. The equation for the reaction is CH2CH2(g) + H2O(g) → CH3CH2OH(l)
+**(c)** Ethanol is produced industrially by the reaction between ethene and steam. The equation for the reaction is CH₂CH₂(g) + H₂O(g) → CH₃CH₂OH(l)
 
 ### 1(a)(i) [2]
 
@@ -15,7 +15,14 @@ State the meaning of the term hydrocarbon.
 ![displayed formula of ethene — official paper figure (qp.pdf p.4)](assets/asset_1_stem_ethene.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a hydrocarbon is a compound that contains carbon and hydrogen atoms only.**
+
+Ethene is the example here: C₂H₄ is built from carbon atoms and hydrogen atoms and no other kind of atom. The word 'only' carries the second half of the definition — an answer that comes near by naming carbon and hydrogen but leaves out the exclusion of every other element is only a near miss, so 'only' (or 'no other elements') must be part of what you write.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 a compound/substance/molecule containing no M1 if reference to
 > hydrogen/H and carbon/C (atoms) element containing C
@@ -32,7 +39,14 @@ State the meaning of the term hydrocarbon.
 Give the reason why ethene is described as unsaturated.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Ethene has a double bond.
+
+Ethene is described as unsaturated because its molecules contain a carbon-carbon double bond. This double bond means that the carbon atoms can still form additional bonds with other atoms, unlike saturated hydrocarbons which only have single bonds.
+
+
+**Official mark scheme (evidence of record)**
 
 > ethene has a double bond
 
@@ -48,7 +62,20 @@ Ethene is bubbled through bromine water until there is no further colour change.
 - **(D)** red
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** A colourless
+
+The correct answer is A (colourless) because ethene, being an alkene, reacts with bromine water in an addition reaction, forming a colourless solution. Bromine water is initially orange, but the orange color disappears as the reaction occurs.
+
+Option B is incorrect because bromine water is orange before it reacts with ethene, and the color disappears, not remains orange.
+
+Option C is incorrect because the solution produced is not purple; bromine water is orange, not purple.
+
+Option D is incorrect because the solution produced is not red; the orange color of bromine water disappears, leaving a colorless solution.
+
+
+**Official mark scheme (evidence of record)**
 
 > A colourless
 > A is the only correct answer because alkenes such
@@ -67,7 +94,14 @@ Ethene is bubbled through bromine water until there is no further colour change.
 State the temperature and pressure used in this reaction. temperature pressure
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** temperature = 300°C, pressure = 60-70 atmospheres
+
+The industrial production of ethanol from ethene and steam is carried out at elevated conditions. The temperature used is typically around 300°C, with acceptable values ranging from 250°C to 350°C. The reaction is also conducted under high pressure, specifically 60-70 atmospheres, with acceptable values ranging from 60 to 70 atm.
+
+
+**Official mark scheme (evidence of record)**
 
 > temperature = 300°C ACCEPT any value or
 > range of values
@@ -96,13 +130,20 @@ State the temperature and pressure used in this reaction. temperature pressure
 Give the molecular formula of ethanol.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> C2H6O IGNORE size of
+**Answer:** C₂H₆O
+
+The molecular formula of ethanol is C₂H₆O. This formula shows that each molecule of ethanol contains 2 carbon atoms, 6 hydrogen atoms, and 1 oxygen atom. Note that while C₂H₅OH is also a way to represent ethanol, the question specifically asks for the molecular formula, which requires listing the actual number of each type of atom.
+
+
+**Official mark scheme (evidence of record)**
+
+> C₂H₆O IGNORE size of
 > numbers
-> REJECT C2H5OH
+> REJECT C₂H₅OH
 
-- **(1)** C2H6O IGNORE size of
+- **(1)** C₂H₆O IGNORE size of
 
 
 ## Question 2 (8 marks)
@@ -125,7 +166,17 @@ Which of these is gas Z?
 ![pie chart of gases in air — official paper figure (qp.pdf p.6)](assets/asset_2_stem_pie-chart.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D — nitrogen.**
+
+Gas Z is the biggest sector of the pie chart: dry, unpolluted air is roughly four-fifths nitrogen, making nitrogen by far the most abundant gas in the atmosphere.
+A is wrong: hydrogen is present only in trace amounts in unpolluted air.
+B is wrong: methane is only a trace gas.
+C is wrong: neon, a noble gas, is also only a trace gas.
+
+
+**Official mark scheme (evidence of record)**
 
 > D nitrogen
 > D is the only correct answer as nitrogen is the most
@@ -149,7 +200,14 @@ Which of these is the approximate percentage of oxygen in dry, unpolluted air?
 - **(D)** 35%
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.**
+
+Oxygen makes up approximately 21% of dry, unpolluted air. Option A (0.04%) is approximately the percentage of carbon dioxide in the air, not oxygen. Option B (0.9%) is approximately the percentage of argon in the air, not oxygen. Option D (35%) is higher than the actual percentage of oxygen in the air.
+
+
+**Official mark scheme (evidence of record)**
 
 > C 21%
 > C is the only correct answer as the percentage of
@@ -170,7 +228,14 @@ Identify two reactions that produce carbon dioxide by placing a tick (✓) in tw
 ![boxes — official paper figure (qp.pdf p.7)](assets/asset_2_b_i_boxes.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Complete combustion of an alkane and thermal decomposition of copper(II) carbonate.**
+
+The complete combustion of an alkane produces carbon dioxide and water. For example, methane (CH₄) burns in oxygen to produce carbon dioxide: CH₄ + 2O₂ → CO₂ + 2H₂O. The thermal decomposition of copper(II) carbonate produces copper(II) oxide and carbon dioxide: CuCO₃ → CuO + CO₂. Cracking an alkane produces smaller alkanes and alkenes, not carbon dioxide. The reaction between magnesium and hydrochloric acid produces magnesium chloride and hydrogen gas, not carbon dioxide. Rusting of iron is an oxidation process that produces iron(III) oxide, not carbon dioxide.
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > cracking an alkane
@@ -191,7 +256,14 @@ Identify two reactions that produce carbon dioxide by placing a tick (✓) in tw
 Name an environmental problem that is caused by the percentage of carbon dioxide increasing in the atmosphere.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: global warming — an enhanced greenhouse effect, bringing climate change.**
+
+Carbon dioxide is a greenhouse gas: the larger its percentage in the atmosphere, the more infrared energy it traps near the surface, so the Earth's average temperature rises. The resulting climate change brings consequences such as melting polar ice caps, flooding and wildfires.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any one from: ALLOW greenhouse
 > effect
@@ -208,7 +280,14 @@ Name an environmental problem that is caused by the percentage of carbon dioxide
 Name the trace gas with the highest percentage in dry, unpolluted air.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Argon.**
+
+Argon is the trace gas with the highest percentage in dry, unpolluted air, making up approximately 0.9% of the atmosphere. Other trace gases include carbon dioxide (approximately 0.04%), neon, helium, methane, and krypton, but argon has the highest percentage among these trace gases.
+
+
+**Official mark scheme (evidence of record)**
 
 > argon
 
@@ -219,25 +298,39 @@ Name the trace gas with the highest percentage in dry, unpolluted air.
 Give the name of the acid that forms when nitrogen dioxide dissolves in water.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> nitric acid ALLOW HNO3/ nitrous
-> acid /HNO2
+**Answer: Nitric acid.**
 
-- **(1)** nitric acid ALLOW HNO3/ nitrous
+When nitrogen dioxide (NO₂) dissolves in water, it reacts to form nitric acid (HNO₃). The chemical equation for this reaction is: 3NO₂ + H₂O → 2HNO₃ + NO. Nitric acid is a strong acid that contributes to the acidity of acid rain.
+
+
+**Official mark scheme (evidence of record)**
+
+> nitric acid ALLOW HNO₃/ nitrous
+> acid /HNO₂
+
+- **(1)** nitric acid ALLOW HNO₃/ nitrous
 
 ### 2(c)(ii) [1]
 
 Name another pollutant gas that also forms acid rain.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> sulfur dioxide ALLOW SO2
+**Answer: Sulfur dioxide.**
+
+Sulfur dioxide (SO₂) is another pollutant gas that forms acid rain when it dissolves in water. The reaction produces sulfurous acid (H₂SO₃): SO₂ + H₂O → H₂SO₃. Sulfur dioxide is primarily released from the burning of fossil fuels that contain sulfur impurities, such as coal and oil. Other acceptable answers include other oxides of nitrogen, such as nitrogen monoxide (NO), which can also contribute to acid rain.
+
+
+**Official mark scheme (evidence of record)**
+
+> sulfur dioxide ALLOW SO₂
 > ALLOW other oxides of
 > nitrogen
 
-- **(1)** sulfur dioxide ALLOW SO2
+- **(1)** sulfur dioxide ALLOW SO₂
 
 
 ## Question 3 (9 marks)
@@ -255,7 +348,14 @@ Determine the temperature at which copper(II) chloride and sodium chloride have 
 ![graph — official paper figure (qp.pdf p.9) — shared with asset_3_a_graph_stem](assets/asset_3_a_graph_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 56 °C.**
+
+To find the temperature at which copper(II) chloride and sodium chloride have the same solubility, locate the point where the two curves on the graph intersect. Draw a vertical line down from this intersection point to the temperature axis. The temperature where the lines cross is 56 °C, which is the answer.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 working shown on graph
 > M2 56 (°C) ALLOW any value
@@ -270,7 +370,18 @@ Determine the temperature at which copper(II) chloride and sodium chloride have 
 A saturated solution of copper(II) chloride in 100 g of water is cooled from 40 °C to 10 °C. Determine the mass, in grams, of copper(II) chloride that crystallises. mass of copper(II) chloride = g
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 18 g.**
+
+*Step 1:* Find the solubility of copper(II) chloride at 40 °C from the graph. The solubility is approximately 31 g per 100 g of water.
+
+*Step 2:* Find the solubility of copper(II) chloride at 10 °C from the graph. The solubility is approximately 13 g per 100 g of water.
+
+*Step 3:* Calculate the difference in solubility: 31 g - 13 g = 18 g. This is the mass of copper(II) chloride that crystallises when the solution is cooled from 40 °C to 10 °C.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 31-13
 > M2 18 (g) ALLOW ecf if one
@@ -288,7 +399,16 @@ A saturated solution of copper(II) chloride in 100 g of water is cooled from 40 
 Calculate the mass of dry potassium chloride obtained. mass = g
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 5.1 g.**
+
+The mass of dry potassium chloride is found by subtracting the mass of the evaporating basin from the mass of the evaporating basin and dry potassium chloride:
+
+63.2 g - 58.1 g = 5.1 g
+
+
+**Official mark scheme (evidence of record)**
 
 > 5.1 (g)
 
@@ -299,7 +419,16 @@ Calculate the mass of dry potassium chloride obtained. mass = g
 Calculate the mass of water removed. mass = g
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 15 g.**
+
+The mass of water removed is found by subtracting the mass of the evaporating basin and dry potassium chloride from the mass of the evaporating basin and saturated potassium chloride solution:
+
+78.2 g - 63.2 g = 15 g
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 (g)
 
@@ -310,7 +439,17 @@ Calculate the mass of water removed. mass = g
 Calculate the solubility of potassium chloride in grams per 100 grams of water. solubility = g per 100 g of water
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 34 g per 100 g of water.**
+
+*Step 1:* Calculate the mass of potassium chloride dissolved in 15 g of water. From part (i), this is 5.1 g.
+
+*Step 2:* Calculate the solubility per 100 g of water by scaling up the result:
+(5.1 g ÷ 15 g) × 100 g = 34 g per 100 g of water
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 5.1÷15 OR 0.34 (g) OR answer to (i) ÷ answer to (ii)
 > M2 34 (g) OR answer to M1 × 100
@@ -326,7 +465,14 @@ Calculate the solubility of potassium chloride in grams per 100 grams of water. 
 Suggest why the student’s method is not suitable for determining the solubility of hydrated copper(II) sulfate.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Hydrated copper(II) sulfate would lose water of crystallization when heated.**
+
+The student's method involves heating the solution to remove the water. If hydrated copper(II) sulfate were used, heating would cause it to lose its water of crystallization, changing its chemical composition from the hydrated form to anhydrous copper(II) sulfate. This would result in an incorrect measurement of solubility because the mass obtained would not correspond to the original hydrated compound.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any one from
 > M1 (hydrated) copper(II) sulfate would become ALLOW the
@@ -341,7 +487,7 @@ Suggest why the student’s method is not suitable for determining the solubilit
 
 This question is about the reactions of Group 1 metals with water.
 
-**(a)** A teacher adds a piece of sodium to some water containing universal indicator. piece of sodium water containing universal indicator The equation for this reaction is 2Na(s) + 2H2O(l) → 2NaOH(aq) + H2(g) The sodium floats on the surface of the water and the universal indicator changes colour because an alkaline solution is formed.
+**(a)** A teacher adds a piece of sodium to some water containing universal indicator. piece of sodium water containing universal indicator The equation for this reaction is 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g) The sodium floats on the surface of the water and the universal indicator changes colour because an alkaline solution is formed.
 
 **(b)** The diagram represents an atom of lithium and an atom of sodium. lithium sodium
 
@@ -350,7 +496,14 @@ This question is about the reactions of Group 1 metals with water.
 Give two other observations. 1 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: sodium moves on the surface and effervescence (bubbles/fizzing) is seen.**
+
+When sodium reacts with water, several observations can be made. The sodium moves around on the surface of the water because it's less dense than water. Additionally, effervescence occurs, meaning bubbles of hydrogen gas are produced and rise to the surface. Other possible observations include the sodium melting into a sphere, getting smaller as it reacts, or leaving a white trail as it moves.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any two from:
 > M1 sodium moves (on the surface)
@@ -369,7 +522,14 @@ Give two other observations. 1 2
 Give the final colour of the universal indicator.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: blue or purple.**
+
+The universal indicator changes to blue or purple because the reaction produces sodium hydroxide (NaOH), which is a strong alkali. Universal indicator turns blue or purple in alkaline solutions, with blue indicating a lower pH and purple indicating a higher pH.
+
+
+**Official mark scheme (evidence of record)**
 
 > blue / purple IGNORE qualifiers
 > ALLOW violet/lilac
@@ -381,7 +541,14 @@ Give the final colour of the universal indicator.
 Give a reason why lithium and sodium have similar reactions with water.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: They have the same number of electrons in their outer shell (one valence electron).**
+
+Lithium and sodium have similar reactions with water because they both have one electron in their outer shell (valence electron). This means they both tend to lose this single electron to form positive ions, resulting in similar chemical behavior.
+
+
+**Official mark scheme (evidence of record)**
 
 > same number of electrons/one electron in the outer ALLOW same number of
 > shell. valence electrons/one
@@ -394,7 +561,14 @@ Give a reason why lithium and sodium have similar reactions with water.
 Explain why lithium is less reactive than sodium.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Lithium has a smaller atomic radius, so its outer electron is more strongly attracted to the nucleus and less easily lost.**
+
+Lithium is less reactive than sodium because it has a smaller atomic radius. This means the outer electron in lithium is closer to the nucleus. As a result, the electrostatic attraction between the positively charged nucleus and the negatively charged outer electron is stronger in lithium than in sodium. This stronger attraction makes it harder for lithium to lose its outer electron, making it less reactive than sodium.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 lithium (atom) has a smaller atomic radius ALLOW lithium is
 > smaller (atom)/lithium
@@ -415,10 +589,29 @@ Explain why lithium is less reactive than sodium.
 
 ### 4(c) [4]
 
-The teacher adds 0.150 g of lithium to an excess of water and collects the hydrogen gas produced. The equation for the reaction is 2Li(s) + 2H2O(l) → 2LiOH(aq) + H2(g) The teacher collects 254 cm3 of hydrogen gas at room temperature and pressure (rtp). Show by calculation that 1 mol of hydrogen gas has a volume of approximately 24 000 cm3 at rtp.
+The teacher adds 0.150 g of lithium to an excess of water and collects the hydrogen gas produced. The equation for the reaction is 2Li(s) + 2H₂O(l) → 2LiOH(aq) + H₂(g) The teacher collects 254 cm³ of hydrogen gas at room temperature and pressure (rtp). Show by calculation that 1 mol of hydrogen gas has a volume of approximately 24 000 cm³ at rtp.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 254 ÷ 0.0107 = 23,738 cm³ ≈ 24,000 cm³.**
+
+*Step 1:* Calculate the amount of lithium in moles:
+Amount of Li = mass ÷ molar mass = 0.150 g ÷ 7 g/mol = 0.0214 mol
+
+*Step 2:* Determine the amount of hydrogen gas produced using the stoichiometry of the reaction:
+From the equation 2Li + 2H₂O → 2LiOH + H₂, 2 moles of Li produce 1 mole of H₂.
+Amount of H₂ = (0.0214 mol ÷ 2) = 0.0107 mol
+
+*Step 3:* Calculate the volume of 1 mole of hydrogen gas at rtp:
+Volume of 1 mol H₂ = (total volume collected) ÷ (moles of H₂ produced)
+Volume of 1 mol H₂ = 254 cm³ ÷ 0.0107 mol = 23,738 cm³
+
+*Step 4:* Compare to the given value:
+The calculated volume of 23,738 cm³ is approximately 24,000 cm³, which matches the value we were asked to show.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 amount lithium = 0.150 ÷ 7 OR 0.0214 mol penalise 1 sig fig in M1
 > M2 amount hydrogen = 0.0107 mol ALLOW M1÷2
@@ -429,7 +622,7 @@ The teacher adds 0.150 g of lithium to an excess of water and collects the hydro
 > figs if all working shown
 > correct answers in the
 > range 23,707 to 24,910
-> cm3 to 3 or more
+> cm³ to 3 or more
 > significant figures,
 > without working scores
 
@@ -441,7 +634,7 @@ The teacher adds 0.150 g of lithium to an excess of water and collects the hydro
 
 ## Question 5 (8 marks)
 
-Hydrogen peroxide solution decomposes to give water and oxygen gas. The equation for this reaction is 2H2O2(aq) → 2H2O(l) + O2(g)
+Hydrogen peroxide solution decomposes to give water and oxygen gas. The equation for this reaction is 2H₂O₂(aq) → 2H₂O(l) + O₂(g)
 
 **(b)** The diagram shows the reaction profile for the decomposition of hydrogen peroxide without a catalyst. hydrogen peroxide Energy water + oxygen
 
@@ -454,7 +647,14 @@ Three different solids are catalysts for the decomposition of hydrogen peroxide 
 ![diagram — official paper figure (qp.pdf p.18) — shared with asset_5_a_apparatus_stem](assets/asset_5_a_apparatus_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Measure the volume of oxygen gas produced in a given time for each catalyst using the same mass of catalyst and volume of hydrogen peroxide. The most effective catalyst will produce the most oxygen gas in the same time.
+
+To find the most effective catalyst, the student should first add a measured volume of hydrogen peroxide solution to the conical flask. Then, add a measured mass of one of the solid catalysts to the flask and immediately start the timer. Measure the volume of oxygen gas collected in a fixed time interval, such as 1 minute. Record this volume. Repeat the experiment using the same mass of a different solid catalyst and the same volume of hydrogen peroxide. Continue this for all three catalysts. To ensure reliability, repeat each experiment at least twice and calculate an average volume of gas for each catalyst. The most effective catalyst will be the one that produces the largest volume of oxygen gas in the given time, indicating the fastest rate of reaction.
+
+
+**Official mark scheme (evidence of record)**
 
 > A description that refers to any five of the following
 > points
@@ -480,7 +680,14 @@ Label the diagram to show the activation energy (Ea ) and the enthalpy change (�
 ![diagram — official paper figure (qp.pdf p.18) — shared with asset_5_a_apparatus_stem](assets/asset_5_a_apparatus_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Activation energy (Ea) is the vertical line from the hydrogen peroxide level to the peak of the curve. Enthalpy change (ΔH) is the vertical line from the hydrogen peroxide level to the water and oxygen level.
+
+Activation energy (Ea) should be labeled on a vertical line drawn from the energy level of the reactants (hydrogen peroxide) up to the peak of the energy curve. This represents the minimum energy required for the reaction to occur. Enthalpy change (ΔH) should be labeled on a vertical line drawn from the energy level of the reactants (hydrogen peroxide) down to the energy level of the products (water and oxygen). This represents the difference in energy between the reactants and products, showing whether the reaction is exothermic or endothermic.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 a vertical line from the level of the hydrogen the line does not need
 > peroxide to the top of the curve labelled activation an arrow head
@@ -505,7 +712,14 @@ On the diagram, draw a curve to show the reaction profile for the same reaction 
 ![diagram — official paper figure (qp.pdf p.18) — shared with asset_5_a_apparatus_stem](assets/asset_5_a_apparatus_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** A curve starting at the hydrogen peroxide energy level, reaching a lower peak than the original curve, and ending at the water and oxygen energy level.
+
+When a catalyst is used, the reaction profile curve should start at the same energy level as the reactants (hydrogen peroxide) but reach a lower peak than the original uncatalyzed reaction. The curve should then end at the same energy level as the products (water and oxygen). This lower peak represents the reduced activation energy when a catalyst is present, which speeds up the reaction without being consumed.
+
+
+**Official mark scheme (evidence of record)**
 
 > curve starting from hydrogen peroxide level, below
 > the peak of the original curve, and ending at water
@@ -529,7 +743,14 @@ This question is about the electrolysis of copper(II) sulfate solution.
 Plot the student’s results.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** All points plotted correctly with coordinates (0,0.00), (1,0.15), (2,0.27), (3,0.34), (4,0.39), (5,0.41), (6,0.42), (7,0.42), (8,0.42) with a tolerance of ± half a square.
+
+To plot these results, place each point on the graph according to its time (x-axis) and mass increase (y-axis) values. Ensure each point is positioned within half a square of the exact coordinate to receive full marks.
+
+
+**Official mark scheme (evidence of record)**
 
 > all points plotted ± half a square
 
@@ -540,7 +761,14 @@ Plot the student’s results.
 Draw a curve of best fit. 0.50 0.40 0.30 Increase in mass in grams 0.20 0.10 0 1 2 3 4 5 6 7 8 Time in minutes
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** A curved line of best fit drawn through the plotted points.
+
+Draw a smooth curve that passes as close as possible to all the plotted points. The curve should show the general trend of the data, starting steep and then leveling off as time increases.
+
+
+**Official mark scheme (evidence of record)**
 
 > curved line of best fit
 
@@ -553,7 +781,14 @@ Explain the shape of the graph.
 ![graph — official paper figure (qp.pdf p.21)](assets/asset_6_a_iii_graph.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The graph shows increasing mass at the negative electrode because copper deposits onto it. The line becomes horizontal because all the copper(II) ions have been used up in the solution.
+
+Initially, the mass increases because copper ions from the solution gain electrons at the negative electrode and deposit as copper metal. After about 5 minutes, the line becomes horizontal because there are no more copper(II) ions left in the solution to be deposited, so no further increase in mass occurs.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links the following two points
 > M1 curve shows increasing mass (of negative
@@ -573,7 +808,14 @@ The student repeats the electrolysis using different apparatus. positive electro
 ![apparatus — official paper figure (qp.pdf p.20) — shared with asset_6_b_apparatus_stem](assets/asset_6_b_apparatus_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Fill a test tube with copper sulfate solution and place it over the positive electrode to collect the oxygen gas by displacement of solution.
+
+First, fill a test tube with copper sulfate solution. Then, invert this test tube and place it over the positive electrode where oxygen is being produced. The oxygen gas will bubble up and displace the solution in the test tube, allowing you to collect a pure sample of oxygen.
+
+
+**Official mark scheme (evidence of record)**
 
 > A description that refers to two of the following
 > points
@@ -591,24 +833,38 @@ The student repeats the electrolysis using different apparatus. positive electro
 Give an ionic half-equation for the formation of oxygen.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> 2H2O → O2 + 4H+ + 4e(-)
+**Answer:** 2H₂O → O₂ + 4H⁺ + 4e⁻
+
+The ionic half-equation for oxygen formation at the positive electrode shows water molecules being oxidized. Two water molecules lose four electrons to form one oxygen molecule, four hydrogen ions, and release oxygen gas. Alternatively, the equation 4OH⁻ → O₂ + 2H₂O + 4e⁻ is also correct if hydroxide ions are present.
+
+
+**Official mark scheme (evidence of record)**
+
+> 2H₂O → O₂ + 4H⁺ + 4e(-)
 > M1 all formulae correct
 > M2 correct balancing of correct formulae M2 dep on M1
 > OR
-> 4OH- → O2 + 2H2O + 4e(-)
+> 4OH⁻ → O₂ + 2H₂O + 4e(-)
 > M1 all formulae correct
 > M2 correct balancing of correct formulae M2 dep on M1
 
-- **(2)** 2H2O → O2 + 4H+ + 4e(-)
+- **(2)** 2H₂O → O₂ + 4H⁺ + 4e(-)
 
 ### 6(c)(i) [2]
 
 Metals that are malleable can also be stretched to form long, thin wires. Suggest why metals can be stretched to form wires.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Metals can be stretched to form wires because their layers of atoms can slide over one another.
+
+Metals consist of layers of positive ions arranged in a regular pattern. When a force is applied, these layers can slide past each other without breaking the metallic bonds between them, allowing the metal to be stretched into a thin wire.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 layers (of atoms or ions) ALLOW sheets/rows
 > M2 can slide over one another M2 dep on M1
@@ -623,7 +879,14 @@ Metals that are malleable can also be stretched to form long, thin wires. Sugges
 Explain why metals conduct electricity.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Metals conduct electricity because they have delocalized electrons that are free to move throughout the structure.
+
+In metals, the outer electrons are not bound to any particular atom but are delocalized and can move freely throughout the entire metal structure. When a voltage is applied, these delocalized electrons can drift in a particular direction, carrying an electric current through the metal.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 delocalised electrons IGNORE sea of electrons
 > /free electrons
@@ -646,8 +909,17 @@ This question is about esters. Ester A reacts with water to form ethanoic acid a
 
 Draw a ring around the functional group in ester A.
 
+![ms answer figure — official paper figure (qp.pdf p.10)](assets/asset_7_a_i_ms_answer.png)
 
-**Mark scheme answer**
+
+**Worked solution (SyllabAI-authored)**
+
+**Answer: ring the ester functional group — the carbonyl carbon together with its double-bond oxygen and the single-bond oxygen that links the two carbon chains: the –C(=O)–O– linkage.**
+
+In ester A this group sits between the CH₃–C(=O)– part and the –O–CH₂CH₃ part. Draw the ring tightly around those three atoms; if any other atom — a neighbouring carbon or hydrogen — is caught inside the ring, the ring is the wrong group and the point is lost.
+
+
+**Official mark scheme (evidence of record)**
 
 > REJECT any other atoms
 > in the ring.
@@ -659,7 +931,14 @@ Draw a ring around the functional group in ester A.
 Give the name of ester A.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** ethyl ethanoate
+
+Ester A is formed from ethanol (ethyl alcohol) and ethanoic acid. When naming esters, the alkyl part (from the alcohol) comes first, followed by the name of the acid with the '-ic' replaced by '-ate'. Therefore, ester A is ethyl ethanoate (also known as ethyl acetate).
+
+
+**Official mark scheme (evidence of record)**
 
 > ethyl ethanoate ALLOW ethylethanoate
 > ALLOW ethyl acetate
@@ -671,7 +950,20 @@ Give the name of ester A.
 Describe a chemical test, other than using an indicator, to show that the reaction mixture contains ethanoic acid.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Add a piece of magnesium ribbon to the reaction mixture and observe for effervescence (bubbles).
+
+*Step 1:* Add a metal such as magnesium, aluminium, zinc or iron to the reaction mixture. (Group 1 metals are rejected as they would react too vigorously.)
+
+*Step 2:* Observe for effervescence (bubbles). This indicates that hydrogen gas is being produced, which confirms the presence of ethanoic acid. Alternatively, you could test the gas with a lighted splint, which would pop, confirming it is hydrogen.
+
+Alternatively, you could:
+*Step 1:* Add a named carbonate (like sodium carbonate) to the reaction mixture.
+*Step 2:* Observe for effervescence. The gas produced would turn limewater cloudy, confirming it is carbon dioxide, which also indicates the presence of ethanoic acid.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 add a metal such as magnesium, aluminium, must be a named metal
 > zinc or iron REJECT Group 1 metals
@@ -696,7 +988,16 @@ Describe a chemical test, other than using an indicator, to show that the reacti
 Explain why the molar enthalpy change (ΔH) for the reaction between ester A and water is 0 kJ/mol. In your answer, refer to the bonds broken and the bonds formed.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The same bonds are broken as are formed, so the energy absorbed equals the energy released.
+
+*Step 1:* In the reaction between ester A and water, a C-O bond and one or two O-H bonds are broken in the reactants. At the same time, the same types of bonds (C-O and O-H) are formed in the products.
+
+*Step 2:* The same amount of energy is needed to break the bonds in the reactants as is given off when the bonds in the products are formed. Therefore, the overall energy change (ΔH) is 0 kJ/mol.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 C-O and one / two O-H bonds are broken and ALLOW the same bonds
 > formed are broken and formed
@@ -712,7 +1013,16 @@ Explain why the molar enthalpy change (ΔH) for the reaction between ester A and
 Describe what is meant by dynamic equilibrium.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** At dynamic equilibrium, the rate of the forward reaction equals the rate of the backward reaction, and the concentrations of reactants and products remain constant.
+
+*Step 1:* The rate of the forward reaction (ester + water → ethanoic acid + ethanol) is equal to the rate of the backward reaction (ethanoic acid + ethanol → ester + water).
+
+*Step 2:* Although the reactions are still happening, there is no overall change in the concentrations of the reactants and products because they are being formed and consumed at the same rate. The concentrations remain constant over time.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 the rate of the forward reaction equals the rate
 > of the backward reaction
@@ -728,7 +1038,16 @@ Describe what is meant by dynamic equilibrium.
 Explain why adding a catalyst does not change the position of equilibrium.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** A catalyst increases the rate of both the forward and backward reactions equally.
+
+*Step 1:* A catalyst works by providing an alternative reaction pathway with a lower activation energy.
+
+*Step 2:* This increases the rate of both the forward and backward reactions to the same extent. Since both rates increase equally, the ratio of the rates remains the same, and therefore the position of equilibrium does not change.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 a catalyst increases the rate of forward and
 > backward reactions
@@ -739,10 +1058,24 @@ Explain why adding a catalyst does not change the position of equilibrium.
 
 ### 7(d) [3]
 
-The ethanoic acid produced in the reaction is completely neutralised by 22.75 cm3 of 0.150 mol/dm3 barium hydroxide solution. The equation for the neutralisation reaction is 2CH3COOH + Ba(OH)2 → Ba(CH3COO)2 + 2H2O Calculate the amount, in moles, of ethanoic acid neutralised. Give your answer to 3 significant figures. amount = mol
+The ethanoic acid produced in the reaction is completely neutralised by 22.75 cm³ of 0.150 mol/dm³ barium hydroxide solution. The equation for the neutralisation reaction is 2CH₃COOH + Ba(OH)₂ → Ba(CH₃COO)₂ + 2H₂O Calculate the amount, in moles, of ethanoic acid neutralised. Give your answer to 3 significant figures. amount = mol
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** amount = 0.00683 mol
+
+*Step 1:* Calculate the moles of barium hydroxide used:
+Moles of Ba(OH)₂ = concentration × volume (in dm³) = 0.150 mol/dm³ × (22.75 cm³ ÷ 1000) = 0.0034125 mol
+
+*Step 2:* Use the stoichiometry of the reaction to find the moles of ethanoic acid. The equation shows that 2 moles of CH₃COOH react with 1 mole of Ba(OH)₂.
+Moles of CH₃COOH = 2 × moles of Ba(OH)₂ = 2 × 0.0034125 = 0.006825 mol
+
+*Step 3:* Give the answer to 3 significant figures:
+0.006825 mol = 0.00683 mol
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > example calculation
@@ -773,13 +1106,24 @@ The structures of two organic compounds are shown. These compounds react togethe
 ![structures of the two organic compounds (ethanedioic acid + ethane-1,2-diol) — official paper figure (qp.pdf p.26)](assets/asset_7_e_structures.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The repeat unit is -O-CH₂-CH₂-C(=O)-O-CH₂-CH₂-C(=O)-
+
+*Step 1:* Identify the two reacting compounds. One is a diol (with two -OH groups) and the other is a dicarboxylic acid (with two -COOH groups).
+
+*Step 2:* In the polymerization reaction, an -OH group from the acid and a -H atom from the alcohol are removed to form a molecule of water, creating an ester linkage (-COO-).
+
+*Step 3:* The repeat unit of the polymer is formed by the three carbon atoms from the dicarboxylic acid and the two carbon atoms from the diol, connected by the ester linkages. The structure shows the repeating pattern without the end groups or the water molecule that was eliminated.
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > correct answer scores 2 marks ALLOW structure
 > without extension bonds
 > IGNORE brackets and n
-> and + H2O
+> and + H₂O
 > M1 three carbons from the dicarboxylic acid and two
 > from the diol and the ester linkage
 > M2 -OH lost from the dicarboxylic acid and -H lost ALLOW -OH lost from

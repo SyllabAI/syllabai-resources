@@ -1,6 +1,6 @@
 # 4MB1/01R — 2026-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2026-06:4MB1/01R` · qp sha256 `b7fb2c14cc9d7555…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2026-06:4MB1/01R` · qp sha256 `b7fb2c14cc9d7555…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Noah travels 18 km on his bicycle. The journey time is 45 minutes. Work out Noah
 Noah travels 18 km on his bicycle. The journey time is 45 minutes. Work out Noah’s average speed, in km/h, for the journey km/h
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 18 45 2 M1 Speed in km/min or time in hours found.
 > [ = 0.4] oe or [ = 0.75] oe
@@ -34,7 +37,10 @@ Without using a calculator and showing all your working, work out 2 1 1 +2 3 4 G
 Without using a calculator and showing all your working, work out 2 1 1 +2 3 4 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 3 2 M1 Adding whole parts and expressing fractional parts with
 > 1 + 2 [= 3] and + oe or common denominator or
@@ -68,7 +74,10 @@ E = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10} A = {1, 3, 5, 7, 9} B = {3, 6, 9} Show all t
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_3_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 Fully correct
 > (B1 2 or 3 out of 4 correct regions)
@@ -88,7 +97,10 @@ A straight line L passes through the points with coordinates 6, 0 and 0, 8 Find 
 A straight line L passes through the points with coordinates 6, 0 and 0, 8 Find an equation of L Give your answer in the form y mx c
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 [ −0] ⎡ 8 4⎤ 2 M1 Correct method to find gradient or correct gradient
 > Gradient = ⎢ − = − ⎥ oe y = mx + 8 seen
@@ -117,7 +129,10 @@ Find the value of when a = 3 and b a2 b2
 Find the value of $\frac{a-b}{a^2+b^2}$ when a = 3 and b = −4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\frac{3-(-4)}{3^2+(-4)^2}$ 2 M1 Substitute into formula, must have correct signs, accept
 > $\frac{3+4}{3^2+4^2}$ or $\frac{3+4}{9+16}$ or $\frac{7}{n}$ or $\frac{m}{25}$ m, n are integers
@@ -142,7 +157,10 @@ x cm accurately drawn D C 5 cm A B 10 cm The diagram shows trapezium ABCD where 
 ![diagram — official paper figure (qp.pdf p.3)](assets/asset_6_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 3 M1 forming correct equation in x
 > × ( x + 10 ) × 5 = 45 oe Allow any correct equation where there is already a partial
@@ -179,7 +197,10 @@ Given that A + C = D
 (b) find the value of x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\begin{pmatrix} 4 & 2 \\ 2 & 1 \end{pmatrix}$ 2 B2 Fully correct
 > (B1 2 or 3 values correct)
@@ -191,7 +212,10 @@ Given that A + C = D
 find the value of $x$ x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 1 B1 cao
 > 3 only
@@ -206,7 +230,10 @@ find the value of $x$ x =
 Find the Highest Common Factor (HCF) of 24 and 54 Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 24 = 23 × 3 or 54 = 2 × 33 2 M1 correct attempt to split either 24 or 54 into prime factors
 > or 24 = 22 × 6 or 54 = 6 × 32 or prime factor tree (which may stop at last two factors)
@@ -238,7 +265,10 @@ Find the Highest Common Factor (HCF) of 24 and 54 Show all your working.
 Find the Lowest Common Multiple (LCM) of 24 and 54
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 216 1 B1 cao do not accept 23 × 33
 
@@ -251,7 +281,10 @@ Find the Lowest Common Multiple (LCM) of 24 and 54
 Solve the inequality 3 4 x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4x < 13 – 3 or 4x < 10 oe 2 M1 correctly isolates term in x
 > eg 2x < 5 eg 3 – 13 < – 4x
@@ -281,7 +314,10 @@ Solve the inequality 3 4 x
 On the number line below, represent the inequality y < 2 y −5 −4 −3 −2 −1 0 1 2 3 4 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 cao
 > Accept anything that has an open circle at 2, with an arrow
@@ -306,7 +342,10 @@ y y=x+3 R x=4 x+y=4 O x Write down three inequalities that define the shaded reg
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_10_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x„ 4 3 B3 All 3 correct
 > oe eg B2 Any 2 correct
@@ -335,7 +374,10 @@ OAB is a sector of a circle, centre O and radius 5 cm AOB 80° Calculate the per
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_11_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 80 ⎡ 20 ⎤ 3 M1 Correct method to find arc length
 > × 2 × π × 5 ⎢= π = 6.981...⎥ oe Watch for this done in parts.
@@ -378,7 +420,10 @@ Complete the table and the histogram.
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_12_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Frequency density of 3 M1 Method to find either a frequency for the table or height of a
 > 18 33 bar or correct frequency density.
@@ -419,7 +464,10 @@ The diagram shows a triangle. Diagram NOT accurately drawn x cm The vertical hei
 ![diagram — official paper figure (qp.pdf p.10) — shared with asset_13_q_diagram_stem](assets/asset_13_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1+ 7 ⎡ 1+ 7 2 + 2 7 ⎤ ⎡1 ⎤ 1+ 7 3 M1
 > [ x =] 1 ⎢= = ⎥ or ⎢ x = ⎥ oe Any correct expression shown oe
@@ -485,7 +533,10 @@ The value of an investment increases by 20% to \$1926
 Find the value of the investment before the increase. \$ Using an exchange rate of 1 euro = \$1.07
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1926 1926 1926 2 M1 Complete method to reverse percentage increase
 > or ×100 oe eg ×5 or a correct equation in x
@@ -503,7 +554,10 @@ Find the value of the investment before the increase. \$ Using an exchange rate 
 change \$1926 into euros euros
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1926 2 M1 Correct method to change \$1926 into euros
 > oe
@@ -519,7 +573,10 @@ change \$1926 into euros euros
 Calculate 9 10100 1.2 10101 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10.8 ×10201 or 1.08 ×10n or k ×10202 2 M1 n must be an integer and 1„ k < 10
 > cas 1.08 ×10 202
@@ -532,7 +589,10 @@ Calculate 9 10100 1.2 10101 Give your answer in standard form.
 Calculate 9 10100 1.2 10101 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.9 ×10 or 12 ×10
 > 101 100
@@ -558,7 +618,10 @@ Show that the volume of the cylinder is 432π cm³ Diagram NOT accurately drawn 
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_16_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > π × 62 ×12 [ = 432π ] or 1 B1 one of the correct expressions only
 > ⎛ 12 ⎞
@@ -573,7 +636,10 @@ Show that the volume of the cylinder is 432π cm³ Diagram NOT accurately drawn 
 calculate the diameter of the small cylinder cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > π r 2 × 2r = ( 432 − 416 ) π [ = 16 π ] oe 3 M1 correct equation involving r or d only
 > (r is radius d is diameter of small cylinder)
@@ -629,7 +695,10 @@ calculate the diameter of the small cylinder cm
 Simplify fully $\left(2x^2y^3\right)^3$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Examples for B1: $8x^6y^9$ 2 B2 For the correct term. Allow in any order eg $x^6 8y^9$
 > $2^3 x^6 y^9$ 8 must not be $2^3$
@@ -648,7 +717,10 @@ Simplify fully $\left(2x^2y^3\right)^3$
 Write $\left(\frac{125p^{11}q}{375p^{15}q^3}\right)^{-2}$ in the form $ap^mq^n$ where a, m and n are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Examples for B1: $9p^8q^4$ 2 B2 Allow in any order eg $p^8q^4$ 9
 > $3^2 p^8 q^4$ Condone a = 9, m = 8, n = 4
@@ -684,7 +756,10 @@ cm
 ![diagram — official paper figure (qp.pdf p.14)](assets/asset_18_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\frac{x}{x+1} = \sin 20 [= 0.342]$ 4 M1 Form correct equation in x using sin 20
 > oe eg $x = (x+1)\sin 20$ Allow also BC or a mix of BC and x
@@ -765,7 +840,10 @@ Express as a single fraction in its simplest terms x 2 3x 2 9 x
 Express as a single fraction in its simplest terms $\frac{x-5}{x-2}$ + $\frac{2x^2+9x+9}{3x^2+9x}$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $3x^2 + 9x = 3x(x+3)$ 4 M1 Correctly factorises $3x^2 + 9x$
 > or or
@@ -806,7 +884,10 @@ Given that f(x) = (x + 2)Q(x) where Q(x) is a quadratic expression in x
 (b) find Q(x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [ f (−2) =] eg 2 M1
 > If a full substitution is not seen, the minimum we will accept
@@ -828,7 +909,10 @@ Given that f(x) = (x + 2)Q(x) where Q(x) is a quadratic expression in x
 find $Q(x)$ $Q(x) =$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $x^2 + Ax + 7$ or $x^2 + 5x + B$  $A, B > 0$ 2 M1 Any 2 terms of the quadratic factor obtained –
 > this may be seen awarded for the correct quadratic factor
@@ -850,7 +934,10 @@ Shape A is transformed to shape B under the transformation with matrix M where 1
 Shape A is transformed to shape B under the transformation with matrix M where 1 1 M Shape B is transformed to shape C under the transformation with matrix N where N Shape C is transformed to shape A under the transformation with matrix P Find the matrix P P
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛15 19 ⎞ 4 M1 Attempt to find NM (at least 2 values in the matrix
 > [ NM =] correct)
@@ -951,7 +1038,10 @@ A bag contains only red buttons, green buttons, blue buttons and yellow buttons.
 Find the value of x x = There are 340 buttons in the bag.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 − 0.3 − 0.1 2 M1 Correct equivalent equation
 > 0.3 + 0.1 + 2 x + x = 1 or or
@@ -972,7 +1062,10 @@ Find the value of x x = There are 340 buttons in the bag.
 Find the number of red buttons in the bag. Roya takes at random two buttons from the bag without replacement. Given that the first button Roya takes is not green …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.3 × 340 oe 2 M1 award for 0.1× 340 or 0.2 × 340 or 0.3 × 340
 > or 0.4 × 340
@@ -986,7 +1079,10 @@ Find the number of red buttons in the bag. Roya takes at random two buttons from
 calculate the probability that both buttons Roya takes are red. Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.3 ⎡ 1 ⎤ 3 M1 Correct probability of red for first counter, given not
 > = oe
@@ -1020,7 +1116,10 @@ The curve with equation y = x³ − 15x + 5 has two stationary points.
 Find the exact coordinates of each of these stationary points.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $3x^2$ or −15 5 M1 one correct algebraic term correctly differentiated
 > $"3x^2 - 15"$ = 0 or M1 dep on previous method mark, their derivative = 0
@@ -1058,7 +1157,10 @@ Diagram NOT accurately drawn B O A P 12 cm C Q In the diagram, A, B and C are po
 Calculate the radius, in cm, of the circle cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (18 − 2r ) ×18 = $12^2$ oe or 3 M1 correctly form equation using intersecting chord
 > theorem
@@ -1087,7 +1189,10 @@ Calculate the radius, in cm, of the circle cm
 Calculate the length, in cm, of QB cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 18 2 M1 Correct use of similar triangles, ft their 5 from (a)
 > "5"× oe or (12 + x )² = $18^2$ + $x^2$ oe or correctly forms equation using Pythagoras
@@ -1124,7 +1229,10 @@ The points O, A, B and C are such that OB = 13 AB is parallel to OC Given that t
 The points O, A, B and C are such that OB = 13 AB is parallel to OC Given that the x coordinate of B is negative, find the exact coordinates of the point B ( …………… , …………… )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\left[\overrightarrow{OB}\right] = \begin{pmatrix} -8-5\lambda \\ 7+3\lambda \end{pmatrix}$ oe eg $\begin{pmatrix} -8 \\ 7 \end{pmatrix} + \begin{pmatrix} -5\lambda \\ 3\lambda \end{pmatrix}$ eg $\begin{pmatrix} -8 \\ 7 \end{pmatrix} + \begin{pmatrix} 5\lambda \\ -3\lambda \end{pmatrix}$ 5 M1 Find $\overrightarrow{OB}$ by adding $\overrightarrow{OA}$ and a multiple of $\overrightarrow{AB}$
 > or
@@ -1225,7 +1333,10 @@ The diagram shows a right pyramid ABCDE with horizontal rectangular base ABCD O 
 ![diagram — official paper figure (qp.pdf p.22)](assets/asset_26_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡⎣ MC ⎤⎦ = 24 + 64 [ = 4672]
 > 2 2 2 6 M1 correct full method to find MC 2 or MC
@@ -1285,7 +1396,10 @@ A regular polygon Q has x sides.
 The size of each exterior angle of polygon Q is 9° greater than the size of each exterior angle of polygon P
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\frac{360}{x+2}$ oe 1 B1 oe eg $180 - \frac{180x}{x+2}$
 
@@ -1296,7 +1410,10 @@ The size of each exterior angle of polygon Q is 9° greater than the size of eac
 Show that $x^2 + 2x - 80 = 0$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $\frac{360}{x} - 9 = "\frac{360}{x+2}"$ 3 M1 Form correct equation but ft their answer for part (a)
 > oe eg $"180 - \frac{180x}{x+2}" + 9 = 180 - \frac{180(x-2)}{x}$ Note from a correct expression in part (a) an equivalent
@@ -1322,7 +1439,10 @@ Show that $x^2 + 2x - 80 = 0$
 Calculate the value of x Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (x + 10)(x – 8) 2 M1 correct method to solve quadratic.
 > If factorising, allow brackets which when expanded give

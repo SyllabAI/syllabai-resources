@@ -1,6 +1,6 @@
 # 4PH1/1P — 2023-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-06:4PH1/1P` · qp sha256 `8a872d304ddb3eb0…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-06:4PH1/1P` · qp sha256 `8a872d304ddb3eb0…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (8 marks)
 
@@ -18,7 +18,10 @@ Which of these is the unit of activity?
 - **(D)** pascal
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (becquerel);
 > B is incorrect because it is the unit of mass
@@ -37,7 +40,10 @@ Which of these is the correct description of the term half-life?
 - **(D)** time taken for the mass of a substance to decay twice
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (time taken for the activity of a substance to
 > halve);
@@ -55,7 +61,10 @@ Which of these is the correct description of the term half-life?
 The box gives the names of different pieces of equipment. ruler stopwatch balance newton meter protractor GM tube voltmeter ammeter Complete the sentences using words from the box. The teacher measures time with a The teacher measures the count rate with a and a counter.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > stopwatch;
 > GM tube;
@@ -69,7 +78,10 @@ The graph shows the teacher’s results. Count rate in counts / s 0 10 20 30 40 
 ![graph — official paper figure (qp.pdf p.5)](assets/asset_1_c_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > point at t = 20s identified;
 
@@ -82,7 +94,10 @@ Use the graph to determine the half-life of the radioactive sample. half-life = 
 ![graph — official paper figure (qp.pdf p.5) — shared with 1(c)(ii)](assets/asset_1_c_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any indication of a halving in activity; e.g. 50→25
 > 40→20 etc. seen in
@@ -99,7 +114,10 @@ Use the graph to determine the half-life of the radioactive sample. half-life = 
 Give a reason why the teacher should not expect the data points to lie exactly on the curve of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any indication that decay is random; allow unpredictable
 > allow references to
@@ -123,7 +141,10 @@ Draw a circuit diagram the student could use in their investigation.
 ![diagram — official paper figure (qp.pdf p.6)](assets/asset_2_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct circuit symbols for all of; allow cell, battery or
 > • suitable power source power supply for power
@@ -152,7 +173,10 @@ Describe the relationship between current and voltage shown on the graph.
 ![graph — official paper figure (qp.pdf p.6) — shared with 2(a)](assets/asset_2_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > current increases as voltage increases; condone proportional
 > relationship for this mark
@@ -172,7 +196,10 @@ Describe the relationship between current and voltage shown on the graph.
 State the formula linking resistance, voltage and current.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > voltage = current × resistance; allow rearrangements
 > and standard symbols
@@ -190,7 +217,10 @@ Use the graph to determine the resistance of the filament lamp when the voltage 
 ![graph — official paper figure (qp.pdf p.6) — shared with 2(a)](assets/asset_2_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow current = 2.40-2.45
 > (A)
@@ -216,7 +246,10 @@ A family has a television set.
 The television set has a low power mode called standby. When on standby, the power rating of the television set is 0.27 W. Calculate the energy transferred to the television set on standby in 12 hours. energy transferred = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; ignore units
 > rearrangement; allow E = P × t
@@ -243,7 +276,10 @@ The television set has a low power mode called standby. When on standby, the pow
 Explain how a fuse works to protect the television set if there is a fault.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that current exceeds the fuse rating; allow when current is
 > too high, surge of
@@ -263,7 +299,10 @@ Explain how a fuse works to protect the television set if there is a fault.
 Explain why a 13 A fuse is not an appropriate choice of fuse to use in the plug of this television set.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea that fuse rating is much higher than allow fuse value is too
@@ -286,7 +325,10 @@ Ground-penetrating radar (GPR) uses radio waves to detect changes in material un
 State the formula linking the speed, frequency and wavelength of a wave.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > speed = frequency × wavelength; allow rearrangements
 > and standard symbols
@@ -300,7 +342,10 @@ State the formula linking the speed, frequency and wavelength of a wave.
 GPR radio waves have a frequency of 170 MHz. The speed of radio waves is 3.0 × 10⁸ m / s. Calculate the wavelength of the waves. wavelength = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; ignore units
 > rearrangement;
@@ -322,7 +367,10 @@ A radio wave passes through the ground and refracts at the boundary between soil
 ![diagram — official paper figure (qp.pdf p.10)](assets/asset_4_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reflected ray/wavefronts drawn to right of ‘normal’ normal does not need
 > and above rock; to be drawn
@@ -345,7 +393,10 @@ A radio wave passes through the ground and refracts at the boundary between soil
 Explain why the radio waves passing through the rock have a smaller wavelength than the radio waves passing through the soil.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. wavefronts closer together; ignore wavelength is
@@ -372,7 +423,10 @@ The drawing shows a camel and a person in a desert. (Source: © Hennadii H/Shutt
 Describe a method you could use to find the pressure a person exerts on the ground when standing on two feet.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. measurement of area of foot/feet;
@@ -393,7 +447,10 @@ Describe a method you could use to find the pressure a person exerts on the grou
 The total area of contact of the camel’s feet with the ground is 1300 cm². The mass of the camel is 660 kg. Calculate the pressure this camel exerts on the ground. pressure = N / cm²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > weight = 6600 (N); allow use of g = 9.8, 9.81
 > (N/kg) to get
@@ -429,7 +486,10 @@ The photograph shows an x-ray image of a person’s knee. The person has had par
 State another property that all electromagnetic waves have in common.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (travel at) {same speed/speed of light/in allow can be reflected /
 > vacuum}; refracted / diffracted
@@ -444,7 +504,10 @@ State another property that all electromagnetic waves have in common.
 State a harmful effect of excessive exposure to x-rays.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (excessive exposure may cause) cancer; allow cell mutations, cell
 > damage, DNA damage, DNA
@@ -457,7 +520,10 @@ State a harmful effect of excessive exposure to x-rays.
 Describe the difference between transverse waves and longitudinal waves. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all marks can be awarded from
 > clearly labelled diagram
@@ -480,7 +546,10 @@ The diagram shows a part of the knee called the patella. The patella has been re
 ![diagram — official paper figure (qp.pdf p.16)](assets/asset_6_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of relevant pieces of measuring apparatus e.g.
 > for mass AND volume; • balance
@@ -517,7 +586,10 @@ The diagram shows a part of the knee called the patella. The patella has been re
 A scientist finds the volume and mass of a patella. The mass of the patella is 17 g. The volume of the patella is 13 cm³. Calculate the density of the patella. Give your answer to 2 significant figures. density = g / cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct formula selected; seen or implied by working
 > substitution;
@@ -541,7 +613,10 @@ The circuit diagram shows a motor, power supply, switch and variable resistor co
 The switch is open and the motor is not moving. State how much energy is in the kinetic energy store of the motor. kinetic energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0 / none / zero (J);
 
@@ -552,7 +627,10 @@ The switch is open and the motor is not moving. State how much energy is in the 
 The switch is closed. The motor takes 0.42 seconds to reach its maximum speed of rotation. The mean current in the motor is 3.9 A. The voltage across the motor is 7.1 V. Show that the work done on the motor during the 0.42 seconds is about 12 J. work done = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula E = V × I × t; allow use of P = E/t and
 > P = VI
@@ -570,7 +648,10 @@ Complete the Sankey diagram for the electric motor during the 0.42 seconds by gi
 ![diagram — official paper figure (qp.pdf p.19)](assets/asset_7_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > energy transferred to motor electrically from allow electric,
 > battery 12 J; electrical
@@ -586,7 +667,10 @@ Use the Sankey diagram to calculate the efficiency of the process of bringing th
 ![diagram — official paper figure (qp.pdf p.18) — shared with asset_7_d_diagram_stem](assets/asset_7_d_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > useful and total energies correctly selected; allow ecf from (c)
 > substitution into efficiency formula;
@@ -611,7 +695,10 @@ In some countries, snow can fall and collect on the ground. Diagram 1 shows that
 Explain why the white snow will take a long time to melt, even though directly exposed to the Sun.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any reference to absorption or reflection (of infra-
 > red/heat);
@@ -627,7 +714,10 @@ Diagram 2 shows a different piece of ground that has a metal drain cover. If the
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_8_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea that ground / drain cover is warmer than allow RA
@@ -647,7 +737,10 @@ Diagram 2 shows a different piece of ground that has a metal drain cover. If the
 Explain how a convection current above the snow increases the time taken for the snow to melt.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. idea that warmer air rises; allow RA
@@ -673,7 +766,10 @@ A manometer is a device that can be used to measure the pressure difference betw
 The pressure difference is linked to the difference in height of the two surfaces of the liquid by the formula pressure difference = density × g × height difference The height difference between the two surfaces is 0.094 m. Calculate the pressure difference between the gas from the gas tap and the atmosphere. [for liquid, density = 14 000 kg / m³ ] pressure difference = Pa
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; allow use of g = 9.8,
 > 9.81 N/kg
@@ -696,7 +792,10 @@ Use the graph to show that the distance travelled by the surface of the liquid i
 ![graph — official paper figure (qp.pdf p.23) — shared with asset_9_b_graph_stem](assets/asset_9_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that distance is area under graph; expressed explicitly or
 > implied from working
@@ -714,7 +813,10 @@ Use the graph to show that the distance travelled by the surface of the liquid i
 Calculate the acceleration of the surface of the liquid. acceleration = cm / s²
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any viable attempt at a gradient; allow use of v²=u² + 2as
 > correct use of 47 and 0.20 in gradient calculation; allow other suitable
@@ -729,7 +831,10 @@ Calculate the acceleration of the surface of the liquid. acceleration = cm / s²
 Explain how the gas pressure changes if the temperature of the gas increases. You should use ideas about particles in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of (gas) particles speeding up; allow KE of particles
 > increases
@@ -755,7 +860,10 @@ Complete the table by placing a tick (ü) to show which variables are the indepe
 ![table — official paper figure (qp.pdf p.26)](assets/asset_10_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct row;;;; reject mark for row if more
 > than one tick
@@ -769,7 +877,10 @@ Plot the student’s data on the grid.
 ![grid — official paper figure (qp.pdf p.27)](assets/asset_10_b_i_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all points correct; within ½ small square
 
@@ -780,7 +891,10 @@ Plot the student’s data on the grid.
 Draw a best fit curve. Distance in cm 0 0.2 0.4 0.6 0.8 1.0 Time in s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > curve goes through all points; judge by eye
 > ignore curve before first data
@@ -793,7 +907,10 @@ Draw a best fit curve. Distance in cm 0 0.2 0.4 0.6 0.8 1.0 Time in s
 The student concludes that the results obey this relationship distance ÷ (time²) = constant Use the student’s data to deduce whether the student’s results support this conclusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > constant correctly calculated for one row of
 > table;
@@ -818,7 +935,10 @@ Diagram 1 shows a light-emitting diode (LED) and a resistor in series with a cel
 The voltage across the LED is 0.63 V. Calculate the current in the circuit. Give your answer in milliamps. current = mA
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that voltage across resistor is difference allow 0.87 seen or
 > between cell and diode voltage; 1.5−0.63 seen
@@ -845,7 +965,10 @@ Diagram 2 shows a second LED and an extra resistor connected in parallel with th
 ![diagram — official paper figure (qp.pdf p.29)](assets/asset_11_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. resistance (of circuit) decreased;
@@ -878,7 +1001,10 @@ A device called a metal detector can be used to find metal buried underground. t
 Suggest why there is a magnetic field around the transmitter coil.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of a current (in the coil); ignore references to
 > electromagnets
@@ -890,7 +1016,10 @@ Suggest why there is a magnetic field around the transmitter coil.
 Describe the difference between direct current (d.c.) and alternating current (a.c.).
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > d.c. travels in one direction only;
 > idea of a.c. continuously changing direction; allow keeps changing
@@ -907,7 +1036,10 @@ Alternating current is supplied to the transmitter coil. Diagram 2 shows a gold 
 ![diagram — official paper figure (qp.pdf p.31)](assets/asset_12_b_ii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of changing magnetic field (from transmitter
 > coil);
@@ -926,7 +1058,10 @@ Diagram 3 shows the circuit for the receiver coil. receiver coil loudspeaker Dia
 ![diagram — official paper figure (qp.pdf p.32)](assets/asset_12_c_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from:
 > MP1. alternating current in loudspeaker;

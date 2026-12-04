@@ -1,6 +1,6 @@
 # 4MB1/01 — 2023-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-06:4MB1/01` · qp sha256 `a9b33cd495d77136…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2023-06:4MB1/01` · qp sha256 `a9b33cd495d77136…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Write down two of the following six numbers that are irrational numbers. 36 0.2 
 Write down two of the following six numbers that are irrational numbers. 36 0.2 3 −1 18 …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3π 2 B2 both correct with no incorrect given do not allow misreads.
 > 2 and 18 B1 one correct with maximum of one extra incorrect one
@@ -32,7 +35,10 @@ The nth term of a sequence is given by 12 − 5n Find the sum of the 2nd term an
 The nth term of a sequence is given by 12 − 5n Find the sum of the 2nd term and the 6th term of the sequence.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (12 − 5 × 2 ) + (12 − 5 × 6 ) 2 M1 allow for both terms correct eg. 2 and – 18 but not added
 > or a correct method to find both terms (which may be
@@ -54,7 +60,10 @@ Find the value of k 2 − 5k when k = − 4
 Find the value of k 2 − 5k when k = − 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( −4 ) − 5 × −4
 > 2 M1 must have brackets around the −4 unless recovered later
@@ -77,7 +86,10 @@ Using ruler and compasses only and showing all your construction lines, construc
 Using ruler and compasses only and showing all your construction lines, construct the perpendicular bisector of AB A B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 2 B2 correct line with construction arcs shown ie 2 sets of 2
 > bisector with intersecting arcs or 1 pair of arcs intersecting twice. Condone
@@ -107,7 +119,10 @@ The diagram shows the triangle ABC D is a point on the line AC E is a point on t
 ![diagram — official paper figure (qp.pdf p.3)](assets/asset_5_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10.8 2 AB 4
 > [ AB =] 3.6 × oe M1 for a fully correct equation including AB eg = or a
@@ -129,7 +144,10 @@ Solve the inequality 4 x 3 6 x
 Solve the inequality 4 x 3 6 x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 x – 6 x < 5 + 3 or −3 − 5 < 6 x − 4 x oe 2 M1 for isolating terms in x allow any of <, > or = for this
 > mark. Allow simplified expressions eg − 2 x < 8 or −8 < 2x
@@ -150,7 +168,10 @@ The price of a cup of coffee is decreased by 8% The price of a cup of coffee aft
 The price of a cup of coffee is decreased by 8% The price of a cup of coffee after the price decrease is \$2.53 Calculate, in \$, the price of this cup of coffee before the decrease. \$
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.53 8 2 2.53
 > or 2.53 + 2.53 × oe M1 full correct method to find the original price condone
@@ -175,7 +196,10 @@ y 3x + 2y = −2 O R x The diagram shows the shaded finite region R which has th
 ![diagram — official paper figure (qp.pdf p.4)](assets/asset_8_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3x + 2 y − 2 oe 2 B1 3x + 2 y − 2 allow a 3x + 2 y − 2 where a 0 oe
 > x 0 3 2
@@ -198,7 +222,10 @@ Given that, for all values of x, x2 − 6x + 5 = (x − a)2 + b find the value o
 Given that, for all values of x, x² − 6x + 5 = (x − a)² + b find the value of a and the value of b a = b =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a=3 2 B1 for a = 3 on answer line, if answer line is blank or contains
 > b = −4 a = –3 award for ( x − 3) ± n where n is numerical in their
@@ -219,7 +246,10 @@ Without using a calculator and showing all your working, work out 3 5 2 +3 5 7 G
 Without using a calculator and showing all your working, work out 3 5 2 +3 5 7 Give your answer as a mixed number in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 13 26 3 M1 for writing the fractions as improper fractions (addition
 > + or
@@ -262,7 +292,10 @@ Make x the subject of y
 Make x the subject of y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3x 15 4y 3 M1 Fully expanded, equation with no brackets.
 > 4 y = 3x − 15 or y = − or = x −5
@@ -294,7 +327,10 @@ Calculate 2 10 180 4 10 182 Give your answer in standard form.
 Calculate 2 10 180 4 10 182 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 204 ×10−182 or 2.04 ×10−180 oe 3 M1 for a correct denominator Allow in any form
 > 0.125 ×10190 or 12.5 ×10188 or M1 Allow a correct answer in any form
@@ -312,7 +348,10 @@ Calculate 2 10 180 4 10 182 Give your answer in standard form.
 Factorise fully 8ab + 28b 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4b ( 2a + 7b ) 2 B2 fully correct
 > B1 for 4 ( 2ab + 7b2 ) or b ( 8a + 28b ) or
@@ -327,7 +366,10 @@ Factorise fully 8ab + 28b 2
 Factorise 5 y 2 9 y
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 5 y − 6 )( y + 3) 2 B2 fully correct
 > B1 for a factorisation that gives 2 correct
@@ -355,7 +397,10 @@ The diagram shows the trapezium ABCD E is the midpoint of AB and DEC is an equil
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_14_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ED = EC equilateral triangle or 3 M1 Only one of these needed for this mark. Must
 > AE = EB E midpoint of AB be explicitly stated, showing on the diagram is not
@@ -382,7 +427,10 @@ Without using a calculator and showing all your working express 3 180 − 2 245 
 Without using a calculator and showing all your working express 3 180 − 2 245 in the form a where a is an integer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 36 × 5 − 2 49 × 5 3 M1 Both surds written correctly. Allow
 > 3 4 × 9 × 5 − 2 49 × 5 or 3 × 6 5 − 2 × 7 5 or with
@@ -414,7 +462,10 @@ The position vector of A is The point B has coordinates ( 2, − 4) → Find ½ 
 The position vector of A is The point B has coordinates ( 2, − 4) → Find ½ AB ½ → ½ AB ½=
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 2 ⎞ ⎛ −3 ⎞ ⎛ −3 ⎞ ⎛ 2 ⎞ 3 ⎛ 5 − or − M1 oe accept (5, –12) or 5 horizontally and 12
 > ⎝ −4 ⎠ ⎝ 8 ⎠ ⎝ 8 ⎠ ⎝ −4 ⎠ ⎝ −12 ⎠
@@ -458,7 +509,10 @@ Use the information in the table to draw a histogram on the grid below. Frequenc
 ![grid — official paper figure (qp.pdf p.11)](assets/asset_17_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 25 22 3 M2 for correct methods to find all of the FD which may be
 > fd [ = 1.5] [ = 5] [ = 4.4] on graph
@@ -488,7 +542,10 @@ Here are eight numbers written in ascending order. −20 −15 3 5 x 77 85 90 Th
 Here are eight numbers written in ascending order. −20 −15 3 5 x 77 85 90 The mean of the eight numbers is 2 more than the median of the eight numbers. Find the value of x x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x+5 4 M1 for a correct expression for the median or for the mean
 > or
@@ -538,7 +595,10 @@ A biased dice has six faces numbered 2, 4, 6, 8, 10 and 12 The table below shows
 Calculate the probability that the number the dice lands on is less than 7 The dice is thrown 80 times.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0. 42 1
 > B1 accept or 42% oe Do not isw
@@ -550,7 +610,10 @@ Calculate the probability that the number the dice lands on is less than 7 The d
 Calculate the expected number of times the dice will land on 12
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a + 0.22 − a + 0.2 + 1.5a + a + 0.03 + 2a + 0.01 = 1 3 M1 Form a correct equation in a Using Σ p = 1
 > [⇒ 4.5a + 0.46 = 1 ⇒ a = 0.12] oe This may be seen in part (a) or by the table
@@ -572,7 +635,10 @@ y is directly proportional to w Given that y = 10 when w = 25
 find a formula for y in terms of w x is inversely proportional to t3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y = k1 w or k2 y = w or y = k3 w
 > M1 for k w oe allow other constants and use of ∝
@@ -596,7 +662,10 @@ find a formula for y in terms of w x is inversely proportional to t3
 Write down an expression for x in terms of t and c where c is a constant.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > c 1
 > x= 3 B1 allow x = ct −3 or x = 3 must be an equation (do
@@ -624,7 +693,10 @@ The curve C has equation y x 2 5 where b is a constant. x C has a stationary poi
 The curve C has equation y x 2 5 where b is a constant. x C has a stationary point when x = 1.5 Find the value of b b =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −1
 > y = ... − bx ... 4 b
@@ -661,7 +733,10 @@ solid cylinder with diameter x cm and height x cm is placed inside a hollow cube
 ![diagram — official paper figure (qp.pdf p.15)](assets/asset_22_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x 2 + x 2 + x 2 = 729 ⎡⎣⇒ x = 9 3 = 15.6 ⎤⎦ 5 729
 > M1 forming an equation to find x Allow x = or x = 243 or
@@ -702,7 +777,10 @@ Express 2 as a single fraction in its simplest form. y 3 3 y 6 y 7 y 20 Show cle
 Express 2 as a single fraction in its simplest form. y 3 3 y 6 y 7 y 20 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ( 3 y + 4 )( 2 y − 5) 5
 > M1 factorise 6 y − 7 y − 20 or their cubic if done later. Must
@@ -751,7 +829,10 @@ The diagram shows a horizontal garden ABCD in the shape of a trapezium with AB p
 ![diagram — official paper figure (qp.pdf p.17)](assets/asset_24_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 6 M1 Correct method to find area of trapezium
 > h ( 9.8 + 20.4 ) [ = 15.1h] or
@@ -798,7 +879,10 @@ A 1 4 Find
 A − B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −4 −1⎞ 2 B2 Fully correct
 >  (B1 for 2 or 3 terms correct)
@@ -811,13 +895,16 @@ A − B
 5A + 2B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −15 10 ⎞ ⎛ 2 6 ⎞ 2 M1 for correct two matrices added or allow for 2 or 3 terms correct
 >  + in final answer
 > ⎝ −5 20 ⎠ ⎝ −4 −8 ⎠
 > ⎛ −13 16 ⎞ A1 cao
->  −9 12 
+>  −9 12
 
 - **(2)** ⎛ −15 10 ⎞ ⎛ 2 6 ⎞ 2 M1 for correct two matrices added or allow for 2 or 3 terms correct
 
@@ -826,7 +913,10 @@ A − B
 B−1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Det = 1× ( −4 ) − 3 × ( −2 ) [ = 2] oe or 2 M1 correct method to find the determinant or correct matrix without
 > the determinant
@@ -854,7 +944,10 @@ Solve the simultaneous equations 3 x 4 y x 2 y 2 Show clear algebraic working.
 Solve the simultaneous equations 3 x 4 y x 2 y 2 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 ⎛ 3x − 25 ⎞
 > 2
@@ -917,7 +1010,10 @@ In the diagram B, C, E and F are points on a circle centre O ABOFGH is a regular
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_27_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠BOF = 120° 7 B1 May be seen on the diagram
 > "120" M1 Correct method to find angle BCF (must be
@@ -968,7 +1064,10 @@ for Question 28 C Diagram NOT accurately drawn E F B A D The diagram shows a tri
 ![diagram — official paper figure (qp.pdf p.23)](assets/asset_28_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > $10^2$ = $16^2$ + $20^2$ − 2 ×16 × 20cos CBA 6 M1 using cosine rule to find an angle
 > $16^2$ = $10^2$ + $20^2$ − 2 ×10 × 20cos CAB

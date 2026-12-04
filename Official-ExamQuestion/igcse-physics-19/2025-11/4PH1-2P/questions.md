@@ -1,6 +1,6 @@
 # 4PH1/2P — 2025-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2025-11:4PH1/2P` · qp sha256 `719e9bbe239fbc93…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2025-11:4PH1/2P` · qp sha256 `719e9bbe239fbc93…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -13,7 +13,10 @@ The diagram shows the apparatus used to investigate electric charge. The equipme
 State, in terms of charged particles, how the balls have become positively charged.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of loss of electrons; allow “negative charge” for
 > electrons
@@ -25,7 +28,10 @@ State, in terms of charged particles, how the balls have become positively charg
 State the value of the force exerted on ball 1 from ball 2. force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.57 (N); ignore sign
 
@@ -36,7 +42,10 @@ State the value of the force exerted on ball 1 from ball 2. force = N
 Calculate the moment on the rod from force F about point P. moment = N cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -56,7 +65,10 @@ Calculate the moment on the rod from force F about point P. moment = N cm
 State the magnitude of the moment about point P due to the force from the spring. magnitude of moment = N cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > candidate’s answer from (ii); allow rounded or unrounded
 > ignore sign
@@ -70,7 +82,10 @@ Draw an arrow on the diagram to show the direction of the force that the rod exe
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_1_b_diagram_stem](assets/asset_1_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > arrow going downwards; by eye
 > ignore length of arrow
@@ -94,7 +109,10 @@ The table shows gravitational field strengths at the surfaces of four different 
 ![table — official paper figure (qp.pdf p.6)](assets/asset_2_a_i_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that gravitational field strength and diameter are allow ‘the
 > both continuous variables; data’,’this
@@ -116,7 +134,10 @@ A student claims that the relationship between the gravitational field strength 
 ![table — official paper figure (qp.pdf p.6) — shared with 2(a)(i)](assets/asset_2_a_i_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > data from a single row selected;
 > constant calculated; allow values
@@ -146,7 +167,10 @@ The diameter of a planet affects the gravitational field strength at the surface
 - **(D)** specific heat capacity
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A does not affect gravitational field strength
 > B does not affect gravitational field strength
@@ -168,7 +192,10 @@ The diagram shows some of the parts of a hydroelectric power station. electricit
 State the formula linking momentum, mass and velocity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > momentum = mass × velocity; p=m×v
 
@@ -179,7 +206,10 @@ State the formula linking momentum, mass and velocity.
 A mass of 14 000 kg of water enters the turbine. Calculate the velocity of the water as it enters the turbine. velocity = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > correct evaluation; accept any answer
@@ -196,7 +226,10 @@ A mass of 14 000 kg of water enters the turbine. Calculate the velocity of the w
 The 14 000 kg of water leaves the turbine. This water has a momentum of 63 000 kg m/s after it leaves the turbine. The turbine exerts a force of 6100 N on the water. Calculate the time taken for the water to pass through the turbine. time = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > initial momentum – final momentum;
 > substitution into given formula;
@@ -221,7 +254,10 @@ The 14 000 kg of water leaves the turbine. This water has a momentum of 63 000 k
 As the water passes through the turbine, energy is lost from the water’s kinetic energy store. Explain what happens to the energy lost from the water’s kinetic energy store.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > electrical energy,
@@ -263,7 +299,10 @@ As the water passes through the turbine, energy is lost from the water’s kinet
 Hydroelectric power is an example of a renewable resource for the generation of electricity. Give two examples of non-renewable resources for the generation of electricity. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any two from: ignore power,
 > station, power
@@ -294,7 +333,10 @@ This question is about sound waves.
 Describe an investigation to measure the frequency of a sound wave with an oscilloscope. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow MPs from
 > (labelled) diagram
@@ -332,7 +374,10 @@ Describe an investigation to measure the frequency of a sound wave with an oscil
 Estimate the period, in ms, of the wave. period = ms
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > attempt at measuring average period;
 > one period = 5.6 squares; allow 5.4-5.8
@@ -346,7 +391,10 @@ Estimate the period, in ms, of the wave. period = ms
 Calculate the frequency of the wave. frequency = Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > candidate uses answer to (i), in seconds, in given accept correct rounded
 > formula and evaluated correctly; or unrounded figure
@@ -373,7 +421,10 @@ Draw one field line on the diagram to show the direction of the magnetic field.
 ![diagram — official paper figure (qp.pdf p.12) — shared with asset_5_a_diagram_stem](assets/asset_5_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (at least) one field line (which does not cross) and is e.g. see diagram
 > consistent with the correct field line pattern; for non-
@@ -396,7 +447,10 @@ Use the field line to determine which end of the solenoid is the north pole and 
 ![diagram — official paper figure (qp.pdf p.12) — shared with asset_5_a_diagram_stem](assets/asset_5_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > clear indication from the candidate which end is north however ressed
 > consistent with their field line and no further than two (but including
@@ -411,7 +465,10 @@ Use the field line to determine which end of the solenoid is the north pole and 
 State the formula linking input (primary) voltage, output (secondary) voltage and the turns ratio.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Np / Ns = Vp/Vs any correct
 > rearrangment.
@@ -434,7 +491,10 @@ State the formula linking input (primary) voltage, output (secondary) voltage an
 Calculate the input voltage of this transformer. input voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement; NB substitution
@@ -455,7 +515,10 @@ Calculate the input voltage of this transformer. input voltage = V
 Give the name of this type of transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > step up (transformer);
 
@@ -466,7 +529,10 @@ Give the name of this type of transformer.
 When the transformer is in use, there is a current in the primary coil and in the secondary coil. State the type of current in the coils of the transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > alternating (current)/a.c.;
 > Total for question 5: 9 marks
@@ -484,7 +550,10 @@ Galaxies A, B and C are different distances from the Earth. Galaxy A is moving a
 The reference wavelength for light arriving at the Earth from galaxy A is 506 nm. Calculate the observed wavelength for the light arriving from galaxy A. [speed of light = 3.0 × 10⁵ km/s] wavelength = nm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation; allow ∆λ for change in
 > wavelength
@@ -518,7 +587,10 @@ The reference wavelength for light arriving at the Earth from galaxy A is 506 nm
 Galaxy B is twice as far away from the Earth as galaxy A is from the Earth. Galaxy C is four times as far away from the Earth as galaxy A is from the Earth. Explain how the velocities of galaxies B and C are different.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any TWO from:
 > the universe is expanding / eq; i.e. galaxies are moving
@@ -543,7 +615,10 @@ Galaxy B is twice as far away from the Earth as galaxy A is from the Earth. Gala
 The universe started with an event called the Big Bang. Explain how evidence from cosmic microwave background radiation shows how the temperature of the universe has changed since the Big Bang.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any TWO from: accept RA
 > MP1 idea that wavelength of CMB has increased
@@ -567,7 +642,10 @@ A student investigates how the temperature of a metal block varies with time as 
 Give the name of a piece of equipment that the student could use to measure the time during the investigation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (stop)watch / (stop)clock / timer/chronometer; ignore ‘light gate’
 > apply list principle
@@ -584,7 +662,10 @@ Which of these is the dependent variable in this investigation?
 - **(D)** volume of block
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (temperature of block);
 > A and D cannot be correct as they are control
@@ -599,7 +680,10 @@ Which of these is the dependent variable in this investigation?
 The energy supplied to the block is 440 000 J. Calculate the mass of the metal block when the temperature of the block increases from 45 °C to its melting point of 450 °C. [for the metal, specific heat capacity = 910 J / kg °C] mass = kg
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > temperature change of 405 degrees; allow (450 – 45) seen
 > substitution into given formula or correct re- mark independently
@@ -632,7 +716,10 @@ The energy supplied to the block is 440 000 J. Calculate the mass of the metal b
 The metal block melts and then the liquid metal boils to become a gas. Describe the motion of the particles when the metal is a gas.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of high speed; ignore ’freely’
 > idea of randomness;
@@ -646,7 +733,10 @@ Suggest two changes to the graph if the student had used a different metal in th
 ![graph — official paper figure (qp.pdf p.16) — shared with asset_7_d_graph_stem](assets/asset_7_d_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > accept annotation of
 > graph for either mark
@@ -673,7 +763,10 @@ The photograph shows a nuclear power station. (Source: © Julius Fekete/Shutters
 Explain how the fission of U-235 can set up a chain reaction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any THREE from
 > MP1 neutron absorbed by (uranium) nucleus
@@ -692,7 +785,10 @@ Explain how the fission of U-235 can set up a chain reaction.
 Explain how nuclear fusion is different from radioactive decay.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > fusion: joining of nuclei/eq; condone ‘fusing’
 > radioactive decay: idea of (spontaneous) release accept any named
@@ -716,7 +812,10 @@ Explain how nuclear fusion is different from radioactive decay.
 An isotope of hydrogen is used as a fuel for nuclear fusion. The nuclear equation shows how this isotope of hydrogen can be manufactured. Complete the equation by giving the missing information. n + Li → 2α 1 6 4 H + 3 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0; (for the neutron)
 > 3; (for the hydrogen)
@@ -728,7 +827,10 @@ An isotope of hydrogen is used as a fuel for nuclear fusion. The nuclear equatio
 Explain why nuclear fusion can only happen at high temperatures and pressures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any TWO from:
 > nuclei are both positive so (electrostatically)
@@ -754,7 +856,10 @@ Which of these is the time taken for the number of undecayed nuclei in a radioac
 - **(D)** proton number
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (half-life)
 > A is not the half-life
@@ -768,7 +873,10 @@ Which of these is the time taken for the number of undecayed nuclei in a radioac
 This isotope of hydrogen is radioactive and has a half‑life of 12 years. A sample of the isotope has an activity of 72 kBq. Calculate the activity of the isotope in the sample after 60 years. activity = kBq
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > original activity halved at least once;
 > however ressed

@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-27T20:26:54Z",
- "generator": "official_examq_extract.py v0.29.0 (ADR-039) series=2021-06 paper=2C",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2021-06 paper=2C + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2021-06:4CH1/2C",
  "source": {
   "qp_sha256": "eaf09d7f7aca30db3048250e526c0464f80e2cbdc0b61b1b0633f5e5806f4a0a",
@@ -34,7 +34,7 @@
      "problem_md": "Name the element with atomic number 14",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "silicon ALLOW Si",
+     "solution_md": "**Answer: silicon.**\n\nThe element with atomic number 14 is silicon. This can be found by looking at the atomic numbers in the Periodic Table provided.",
      "mark_points": [
       {
        "id": "2021-06-1-a-i-MP1",
@@ -53,6 +53,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "silicon ALLOW Si",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:1-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -62,7 +84,7 @@
      "problem_md": "Name the element with a relative atomic mass of 11",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "boron ALLOW B",
+     "solution_md": "**Answer: boron.**\n\nThe element with a relative atomic mass of 11 is boron. This can be found by looking at the relative atomic masses in the Periodic Table provided.",
      "mark_points": [
       {
        "id": "2021-06-1-a-ii-MP1",
@@ -81,6 +103,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "boron ALLOW B",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:1-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -90,7 +134,7 @@
      "problem_md": "Name the element in Group 2 and Period 3",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "magnesium ALLOW Mg",
+     "solution_md": "**Answer: magnesium.**\n\nThe element in Group 2 and Period 3 is magnesium. Group 2 contains the alkaline earth metals, and Period 3 runs horizontally across the table, with magnesium being the element at their intersection.",
      "mark_points": [
       {
        "id": "2021-06-1-a-iii-MP1",
@@ -109,6 +153,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "magnesium ALLOW Mg",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:1-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -118,7 +184,7 @@
      "problem_md": "Determine the number of neutrons in a phosphorus atom with mass number 31",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "16 / sixteen",
+     "solution_md": "**Answer: 16.**\n\nThe number of neutrons in an atom is calculated by subtracting the atomic number from the mass number. For phosphorus with mass number 31 and atomic number 15: 31 - 15 = 16 neutrons.",
      "mark_points": [
       {
        "id": "2021-06-1-b-i-MP1",
@@ -137,6 +203,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "16 / sixteen",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:1-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -146,7 +234,7 @@
      "problem_md": "State the electronic configuration of an aluminium atom.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2.8.3 / 2,8,3 ACCEPT diagram\nshowing correct\nelectron configuration\nALLOW correct electron\nconfiguration using s\nand p notation",
+     "solution_md": "**Answer: 2.8.3.**\n\nThe electronic configuration of an aluminium atom is 2.8.3. This means it has 2 electrons in the first shell, 8 electrons in the second shell, and 3 electrons in the third shell.",
      "mark_points": [
       {
        "id": "2021-06-1-b-ii-MP1",
@@ -165,6 +253,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2.8.3 / 2,8,3 ACCEPT diagram\nshowing correct\nelectron configuration\nALLOW correct electron\nconfiguration using s\nand p notation",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:1-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -174,7 +284,7 @@
      "problem_md": "State why neon is unreactive.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "does not (easily) gain/lose/share electrons ALLOW full outer\nshell/energy level\nALLOW 8 electrons in\nouter shell/energy level",
+     "solution_md": "**Answer: It has a full outer shell of electrons.**\n\nNeon is unreactive because it has a full outer shell of electrons (8 electrons in its outer shell). This stable configuration means it does not easily gain, lose, or share electrons with other atoms.",
      "mark_points": [
       {
        "id": "2021-06-1-b-iii-MP1",
@@ -193,6 +303,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "does not (easily) gain/lose/share electrons ALLOW full outer\nshell/energy level\nALLOW 8 electrons in\nouter shell/energy level",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:1-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -212,7 +344,7 @@
      "problem_md": "Predict the appearance of the iron nail after several days.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "red-brown (coating on nail) ACCEPT orange-brown /\nbrown\nALLOW orange\nIGNORE rust colour\nIGNORE red alone",
+     "solution_md": "**Answer: red-brown coating on the nail.**\n\nAfter several days, the iron nail will develop a red-brown coating. This is the characteristic color of rust (hydrated iron(III) oxide) that forms on iron when it undergoes oxidation in the presence of water and oxygen.",
      "mark_points": [
       {
        "id": "2021-06-2-a-i-MP1",
@@ -231,6 +363,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "red-brown (coating on nail) ACCEPT orange-brown /\nbrown\nALLOW orange\nIGNORE rust colour\nIGNORE red alone",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:2-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -240,7 +394,7 @@
      "problem_md": "Name the main compound in rust.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(hydrated) iron(III) oxide/ferric oxide ACCEPT (hydrated) iron\noxide\nREJECT iron oxide with\nincorrect oxidation state",
+     "solution_md": "**Answer: (hydrated) iron(III) oxide.**\n\nThe main compound in rust is (hydrated) iron(III) oxide, which is also known as ferric oxide. This compound forms when iron reacts with oxygen and water in the process of rusting.",
      "mark_points": [
       {
        "id": "2021-06-2-a-ii-MP1",
@@ -259,6 +413,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(hydrated) iron(III) oxide/ferric oxide ACCEPT (hydrated) iron\noxide\nREJECT iron oxide with\nincorrect oxidation state",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:2-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -268,7 +444,7 @@
      "problem_md": "The student then sets up two more test tubes containing iron nails. drying agent oil boiled air water tube 1 tube 2 Explain why the iron nail in tube 1 and the iron nail in tube 2 do not rust. tube 1 tube 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links 4 of the following 5 points\ntube 1\nM1 air/oxygen is needed for rusting\nM2 boiled water does not contain air/oxygen ALLOW 1 mark for no\nair/oxygen present as an\nalternative to M1 and M2\nM3 oil keeps air/oxygen out\ntube 2\nM4 water/moisture is needed for rusting\nM5 drying agent keeps water/moisture out ALLOW 1 mark for no\nwater/moisture present\nas an alternative to M4\nand M5",
+     "solution_md": "**Answer: Tube 1: Boiled water removes dissolved oxygen, and oil prevents oxygen from the air from dissolving in the water. Tube 2: The drying agent absorbs moisture, preventing water from being present for rusting.**\n\nTube 1: Air or oxygen is needed for rusting to occur. The water in tube 1 has been boiled, which removes dissolved air/oxygen. Additionally, the oil layer on top of the water prevents oxygen from the air from dissolving in the water, so the nail is not exposed to oxygen.\n\nTube 2: Water or moisture is needed for rusting to occur. The drying agent in tube 2 absorbs moisture from the air, preventing water from being present around the nail. Without water, the rusting reaction cannot occur, so the nail does not rust.",
      "mark_points": [
       {
        "id": "2021-06-2-b-MP1",
@@ -287,6 +463,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links 4 of the following 5 points\ntube 1\nM1 air/oxygen is needed for rusting\nM2 boiled water does not contain air/oxygen ALLOW 1 mark for no\nair/oxygen present as an\nalternative to M1 and M2\nM3 oil keeps air/oxygen out\ntube 2\nM4 water/moisture is needed for rusting\nM5 drying agent keeps water/moisture out ALLOW 1 mark for no\nwater/moisture present\nas an alternative to M4\nand M5",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -310,7 +508,7 @@
      "problem_md": "Give the name of the industrial equipment.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "fractionating column/ fractionating tower ALLOW fraction(al) column\n/fraction(al) tower\nIGNORE fractional\ndistillation",
+     "solution_md": "**Answer: fractionating column**\n\nThe industrial equipment shown in the diagram is used to separate crude oil into different fractions based on their boiling points. This equipment is specifically called a fractionating column or fractionating tower.",
      "mark_points": [
       {
        "id": "2021-06-3-a-i-MP1",
@@ -344,6 +542,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "fractionating column/ fractionating tower ALLOW fraction(al) column\n/fraction(al) tower\nIGNORE fractional\ndistillation",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -353,7 +573,7 @@
      "problem_md": "Give one use of the fuel oil fraction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "fuel for ships/fuel for power stations",
+     "solution_md": "**Answer: fuel for ships**\n\nThe fuel oil fraction is a heavy fraction of crude oil that can be used as a fuel for ships or as a fuel for power stations to generate electricity.",
      "mark_points": [
       {
        "id": "2021-06-3-a-ii-MP1",
@@ -372,6 +592,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "fuel for ships/fuel for power stations",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -381,7 +623,7 @@
      "problem_md": "Give the names of fraction A and fraction F. fraction A fraction F",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 fraction A refinery gases\nM2 fraction F bitumen",
+     "solution_md": "**Answer: fraction A = refinery gases, fraction F = bitumen**\n\nFraction A, which is collected at the top of the fractionating column, contains the gases with the lowest boiling points, which are known as refinery gases. Fraction F, which is collected at the bottom, contains the heaviest fraction with the highest boiling point, which is bitumen.",
      "mark_points": [
       {
        "id": "2021-06-3-a-iii-MP1",
@@ -405,6 +647,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 fraction A refinery gases\nM2 fraction F bitumen",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:3-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -414,7 +678,7 @@
      "problem_md": "Give the general formula for the alkanes.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "CnH2n + 2 ALLOW x or N in place of n",
+     "solution_md": "**Answer: CnH2n+2**\n\nThe general formula for alkanes is CnH2n+2, where 'n' represents the number of carbon atoms in the molecule. This formula shows that alkanes are saturated hydrocarbons with single bonds between carbon atoms.",
      "mark_points": [
       {
        "id": "2021-06-3-b-i-MP1",
@@ -433,6 +697,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "CnH2n + 2 ALLOW x or N in place of n",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:3-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -442,7 +728,7 @@
      "problem_md": "Explain, in terms of their structures, why C₁₂H₂₆ has a higher boiling point than C₈H₁₈",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links the following 3 points\nM1 C₁₂H₂₆ has larger molecules/longer chain/ORA\nM2 C₁₂H₂₆ has stronger intermolecular forces/ORA ACCEPT forces between\nmolecules for\nintermolecular forces\nALLOW intermolecular\nbonds /bonds between\nmolecules\nM3 more energy is needed to separate the no M2 or M3 if implied that\nmolecules/ overcome the forces in C₁₂H₂₆ /ORA covalent bonds break",
+     "solution_md": "**Answer: C₁₂H₂₆ has larger molecules with a longer carbon chain than C₈H₁₈. This results in stronger intermolecular forces between the molecules of C₁₂H₂₆. More energy is therefore needed to separate these molecules and overcome these forces, giving C₁₂H₂₆ a higher boiling point than C₈H₁₈.**\n\n*Step 1:* C₁₂H₂₆ has larger molecules/longer carbon chain than C₈H₁₈.\n*Step 2:* The larger molecules in C₁₂H₂₆ have stronger intermolecular forces between them.\n*Step 3:* More energy is needed to separate these molecules and overcome the stronger intermolecular forces in C₁₂H₂₆, resulting in a higher boiling point.",
      "mark_points": [
       {
        "id": "2021-06-3-b-ii-MP1",
@@ -471,6 +757,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links the following 3 points\nM1 C₁₂H₂₆ has larger molecules/longer chain/ORA\nM2 C₁₂H₂₆ has stronger intermolecular forces/ORA ACCEPT forces between\nmolecules for\nintermolecular forces\nALLOW intermolecular\nbonds /bonds between\nmolecules\nM3 more energy is needed to separate the no M2 or M3 if implied that\nmolecules/ overcome the forces in C₁₂H₂₆ /ORA covalent bonds break",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:3-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -480,7 +788,7 @@
      "problem_md": "Give the name of the catalyst used for catalytic cracking.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "silica/alumina ACCEPT silicon dioxide\n/aluminium oxide\n/SiO₂/Al₂O₃\n/aluminosilicates /zeolite",
+     "solution_md": "**Answer: silica/alumina**\n\nCatalytic cracking uses a catalyst to speed up the breaking down of larger hydrocarbon molecules into smaller, more useful ones. The catalysts commonly used for this process are silica (silicon dioxide), alumina (aluminium oxide), or aluminosilicates (zeolite).",
      "mark_points": [
       {
        "id": "2021-06-3-c-i-MP1",
@@ -499,6 +807,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "silica/alumina ACCEPT silicon dioxide\n/aluminium oxide\n/SiO₂/Al₂O₃\n/aluminosilicates /zeolite",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:3-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -508,7 +838,7 @@
      "problem_md": "Complete the equation for this cracking reaction. C₁₂H₂₆ → C₉H₂₀ +",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C₁₂H₂₆ → C₉H₂₀ + C₃H₆",
+     "solution_md": "**Answer: C₃H₆**\n\nThe cracking reaction breaks down the larger dodecane molecule (C₁₂H₂₆) into a smaller alkane (C₉H₂₀) and an alkene (C₃H₆). To balance the equation, the number of carbon and hydrogen atoms must be equal on both sides. C₁₂H₂₆ has 12 carbon atoms and 26 hydrogen atoms. C₉H₂₀ has 9 carbon atoms and 20 hydrogen atoms. Therefore, the missing product must have 3 carbon atoms (12-9) and 6 hydrogen atoms (26-20), which gives C₃H₆.",
      "mark_points": [
       {
        "id": "2021-06-3-c-ii-MP1",
@@ -527,6 +857,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C₁₂H₂₆ → C₉H₂₀ + C₃H₆",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:3-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -553,7 +905,7 @@
      "problem_md": "Plot the results on the grid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "all points plotted correctly to the nearest grid line",
+     "solution_md": "**Answer:** All points plotted correctly to the nearest grid line.\n\nPlot each temperature (10°C, 20°C, 30°C, 40°C, 50°C, 60°C, 70°C) on the x-axis against its corresponding mass of potassium nitrate (8.0g, 10.0g, 12.5g, 16.0g, 17.5g, 26.5g, 34.0g) on the y-axis. Ensure each point is placed accurately to the nearest grid line on the graph paper.",
      "mark_points": [
       {
        "id": "2021-06-4-a-i-MP1",
@@ -584,6 +936,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "all points plotted correctly to the nearest grid line",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:4-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -593,7 +967,7 @@
      "problem_md": "Draw a circle around the anomalous result.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "point at 50 oC and 17.5 g circled on grid/in table ALLOW ECF from\nincorrect plotting",
+     "solution_md": "**Answer:** Point at 50°C and 17.5g circled on grid/in table.\n\nThe anomalous result is the point that doesn't follow the general trend of the other results. Looking at the data, at 50°C, the mass of potassium nitrate is 17.5g, which is significantly lower than expected compared to the surrounding data points (16.0g at 40°C and 26.5g at 60°C). Therefore, you should circle this point on your graph.",
      "mark_points": [
       {
        "id": "2021-06-4-a-ii-MP1",
@@ -612,6 +986,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "point at 50 oC and 17.5 g circled on grid/in table ALLOW ECF from\nincorrect plotting",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:4-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -621,7 +1017,7 @@
      "problem_md": "Ignoring the anomalous result, draw a curve of best fit. Mass of potassium nitrate in g 10 20 30 40 50 60 70 80 Temperature in oC",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "smooth curve of best fit",
+     "solution_md": "**Answer:** Smooth curve of best fit.\n\nAfter identifying and ignoring the anomalous result (50°C, 17.5g), draw a smooth curve that passes as close as possible to the remaining data points. The curve should show the general trend of increasing solubility with increasing temperature, without any sharp turns or corners, and should not pass through the anomalous point.",
      "mark_points": [
       {
        "id": "2021-06-4-a-iii-MP1",
@@ -640,6 +1036,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "smooth curve of best fit",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:4-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -649,7 +1067,7 @@
      "problem_md": "Suggest two possible mistakes that could have caused the anomalous result. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two from\nM1 less than 25 cm³ of water was used ALLOW ECF from\nincorrect plotting and\nM2 the temperature was less than 50 oC incorrect point circled\nfor M1 and M2 only\nM3 not enough potassium nitrate was added\nM4 the solution was not stirred",
+     "solution_md": "**Answer:** 1. Less than 25 cm³ of water was used. 2. The temperature was less than 50°C.\n\nThere are several possible mistakes that could have caused the anomalous result:\n\n1. Less than 25 cm³ of water was used. If the student accidentally used less water than the specified volume, less potassium nitrate would dissolve, leading to a lower mass reading.\n\n2. The temperature was less than 50°C. If the actual temperature during the experiment was lower than recorded, less potassium nitrate would dissolve, resulting in a lower mass than expected.\n\n3. Not enough potassium nitrate was added. If the student didn't add enough potassium nitrate to reach saturation, the mass dissolved would be less than expected.\n\n4. The solution was not stirred. Insufficient stirring could lead to incomplete dissolution of the potassium nitrate, resulting in a lower mass reading than should have dissolved at that temperature.",
      "mark_points": [
       {
        "id": "2021-06-4-b-MP1",
@@ -668,6 +1086,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two from\nM1 less than 25 cm³ of water was used ALLOW ECF from\nincorrect plotting and\nM2 the temperature was less than 50 oC incorrect point circled\nfor M1 and M2 only\nM3 not enough potassium nitrate was added\nM4 the solution was not stirred",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:4-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -677,7 +1117,7 @@
      "problem_md": "Use your graph to find the maximum mass of potassium nitrate that dissolves in 25 cm³ of water at 75 oC. Show on your graph how you obtained your answer. mass = g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 curve extended to 75 oC\nM2 correct mass read from graph to the nearest grid expected answer around\nline 39 to 40 g\n0 marks if curve not\nextended",
+     "solution_md": "**Answer:** mass = 39 g\n\n*Step 1:* Extend your curve of best fit from your graph to reach 75°C on the x-axis.\n\n*Step 2:* From the point where your curve reaches 75°C, read vertically up to the curve, then horizontally across to the y-axis to find the corresponding mass of potassium nitrate.\n\nThe value should be approximately 39 g (expected answer around line 39 to 40 g).",
      "mark_points": [
       {
        "id": "2021-06-4-c-MP1",
@@ -715,6 +1155,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 curve extended to 75 oC\nM2 correct mass read from graph to the nearest grid expected answer around\nline 39 to 40 g\n0 marks if curve not\nextended",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:4-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -724,7 +1186,7 @@
      "problem_md": "Use your graph to calculate the solubility of potassium nitrate in g per 100 g of water at 25 oC. [1.0 cm³ of water has a mass of 1.0 g] solubility = g per 100 g of water",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 mass at 25 oC read from graph to nearest grid line\nM2 mass from graph multiplied by 4 expected answer around\n44 g\nALLOW ECF from\nincorrect plotting",
+     "solution_md": "**Answer:** solubility = 44 g per 100 g of water\n\n*Step 1:* Use your graph to find the mass of potassium nitrate that dissolves at 25°C. Read up from 25°C on the x-axis to your curve of best fit, then across to the y-axis to find the mass.\n\n*Step 2:* Convert this mass to solubility in g per 100 g of water. Since 25 cm³ of water has a mass of 25 g (given that 1.0 cm³ of water has a mass of 1.0 g), you need to multiply your result by 4 to get the solubility per 100 g of water.\n\nMass at 25°C × 4 = solubility in g per 100 g of water\n\nExpected answer around 44 g (if the mass at 25°C is approximately 11 g).",
      "mark_points": [
       {
        "id": "2021-06-4-d-MP1",
@@ -763,6 +1225,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 mass at 25 oC read from graph to nearest grid line\nM2 mass from graph multiplied by 4 expected answer around\n44 g\nALLOW ECF from\nincorrect plotting",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:4-d"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -782,7 +1266,7 @@
      "problem_md": "Give two characteristics of a homologous series. 1 2",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Any two from:\nM1 same general formula\nM2 each member differs from the next by CH₂\nM3 same functional group\nM4 similar chemical properties/reactions ALLOW same chemical\nproperties/reactions\nM5 trend/steady increase in physical properties ACCEPT named physical\nproperties e.g. trend in\nboiling points",
+     "solution_md": "**Answer: same general formula, each member differs from the next by CH₂.**\n\nA homologous series is a group of organic compounds with the same functional group and similar chemical properties. Two key characteristics are that they share the same general formula and each successive member differs from the previous one by a CH₂ group. This structural difference leads to a steady trend in physical properties such as boiling points.",
      "mark_points": [
       {
        "id": "2021-06-5-a-MP1",
@@ -801,6 +1285,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Any two from:\nM1 same general formula\nM2 each member differs from the next by CH₂\nM3 same functional group\nM4 similar chemical properties/reactions ALLOW same chemical\nproperties/reactions\nM5 trend/steady increase in physical properties ACCEPT named physical\nproperties e.g. trend in\nboiling points",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:5-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -810,7 +1316,7 @@
      "problem_md": "Give the formula of the other reagent.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "H₂SO₄ If name and formula\ngiven, name must be\ncorrect.",
+     "solution_md": "**Answer: H₂SO₄.**\n\nWhen ethanol is oxidized to ethanoic acid using potassium dichromate(VI), sulfuric acid (H₂SO₄) is typically added as a catalyst to facilitate the reaction. The acid provides the necessary conditions for the oxidation to occur efficiently.",
      "mark_points": [
       {
        "id": "2021-06-5-b-i-MP1",
@@ -829,6 +1335,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "H₂SO₄ If name and formula\ngiven, name must be\ncorrect.",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:5-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -838,7 +1366,7 @@
      "problem_md": "State the colour change that occurs during this oxidation reaction. from to",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 from orange colours must be in the\ncorrect order\nM2 to green",
+     "solution_md": "**Answer: from orange to green.**\n\nDuring the oxidation of ethanol to ethanoic acid using potassium dichromate(VI), the oxidizing agent undergoes a color change. Potassium dichromate(VI) solution is initially orange, but as it oxidizes the ethanol, it is reduced to chromium(III) ions, which give the solution a green color.",
      "mark_points": [
       {
        "id": "2021-06-5-b-ii-MP1",
@@ -862,6 +1390,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 from orange colours must be in the\ncorrect order\nM2 to green",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:5-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -871,7 +1421,7 @@
      "problem_md": "Draw the displayed formulae for ethanol and ethanoic acid in the boxes. ethanol ethanoic acid",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 Penalise no bond\nbetween O and H once\nonly\nM2",
+     "solution_md": "**Answer: ethanol: CH₃CH₂OH, ethanoic acid: CH₃COOH.**\n\nFor ethanol, the displayed formula shows a two-carbon chain with an OH group attached to the second carbon (CH₃CH₂OH). For ethanoic acid, the displayed formula shows a two-carbon chain with a COOH group attached to the first carbon (CH₃COOH). It's important to show the correct bonds between atoms, including the bond between oxygen and hydrogen in the OH and COOH groups.",
      "mark_points": [
       {
        "id": "2021-06-5-b-iii-MP1",
@@ -903,6 +1453,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 Penalise no bond\nbetween O and H once\nonly\nM2",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:5-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -912,7 +1484,7 @@
      "problem_md": "Discuss the advantages and disadvantages of these two methods, using information from the table.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "A discussion which refers to any six of the following\npoints:\nAdvantages of fermentation/disadvantages of\nhydration\nM1 sugar cane can be re-grown/is renewable\nM2 crude oil is finite/cannot be replaced/is non-\nrenewable\nM3 fermentation uses lower temperatures so energy\ncosts are lower/ hydration uses higher\ntemperatures, so energy costs are higher\nM4 fermentation uses lower pressure so energy costs\nare lower/ hydration uses higher pressure, so energy\ncosts are higher\nM5 yeast is a natural substance and not harmful/\nphosphoric acid is corrosive\nAdvantages of hydration/disadvantages of\nfermentation\nM6 hydration is a faster process/ fermentation is a\nslower process\nM7 hydration gives pure ethanol/ fermentation gives\nimpure ethanol\nM8 growing sugar cane takes up land which could be\nused for growing food/rearing livestock\nM9 hydration is a continuous process/fermentation\nis a batch process",
+     "solution_md": "**Answer: Fermentation uses renewable sugar cane while hydration uses non-renewable crude oil; fermentation operates at lower temperatures and pressures, reducing energy costs; fermentation uses natural yeast which is not harmful, while hydration uses corrosive phosphoric acid; however, hydration is faster and produces purer ethanol than fermentation.**\n\nThe fermentation method has several advantages over hydration. First, it uses sugar cane as a raw material, which is renewable and can be regrown, unlike crude oil which is finite and non-renewable. Second, fermentation operates at much lower temperatures (30°C) and pressures (1 atmosphere) compared to hydration (300°C and 60-70 atmospheres), significantly reducing energy costs. Third, yeast is a natural substance that is not harmful, whereas phosphoric acid used in hydration is corrosive and requires careful handling.\n\nHowever, hydration has some advantages over fermentation. The hydration process is much faster than fermentation, which is a slow biological process. Additionally, hydration produces pure ethanol, while fermentation yields impure ethanol that requires further purification. Another consideration is that growing sugar cane for fermentation requires land that could otherwise be used for food production or livestock, whereas the hydration process doesn't have this limitation. Finally, hydration is a continuous process that can be operated constantly, while fermentation is typically a batch process that requires periodic setup and completion.",
      "mark_points": [
       {
        "id": "2021-06-5-c-i-MP1",
@@ -946,6 +1518,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A discussion which refers to any six of the following\npoints:\nAdvantages of fermentation/disadvantages of\nhydration\nM1 sugar cane can be re-grown/is renewable\nM2 crude oil is finite/cannot be replaced/is non-\nrenewable\nM3 fermentation uses lower temperatures so energy\ncosts are lower/ hydration uses higher\ntemperatures, so energy costs are higher\nM4 fermentation uses lower pressure so energy costs\nare lower/ hydration uses higher pressure, so energy\ncosts are higher\nM5 yeast is a natural substance and not harmful/\nphosphoric acid is corrosive\nAdvantages of hydration/disadvantages of\nfermentation\nM6 hydration is a faster process/ fermentation is a\nslower process\nM7 hydration gives pure ethanol/ fermentation gives\nimpure ethanol\nM8 growing sugar cane takes up land which could be\nused for growing food/rearing livestock\nM9 hydration is a continuous process/fermentation\nis a batch process",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -955,7 +1549,7 @@
      "problem_md": "The word equation for the fermentation process is glucose → ethanol + carbon dioxide Complete the chemical equation for this reaction. C₆H₁₂O₆ → +",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ ALLOW 2C₂H₆O for\nethanol\nALLOW multiples and\nfractions",
+     "solution_md": "**Answer: 2C₂H₅OH + 2CO₂.**\n\nThe balanced chemical equation for the fermentation of glucose to ethanol and carbon dioxide is C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. This shows that one molecule of glucose produces two molecules of ethanol and two molecules of carbon dioxide. The equation is balanced with equal numbers of carbon, hydrogen, and oxygen atoms on both sides.",
      "mark_points": [
       {
        "id": "2021-06-5-c-ii-MP1",
@@ -975,6 +1569,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ ALLOW 2C₂H₆O for\nethanol\nALLOW multiples and\nfractions",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1001,7 +1617,7 @@
      "problem_md": "Give a test for hydrogen gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(squeaky) pop with lighted splint",
+     "solution_md": "**Answer: (squeaky) pop with lighted splint.**\n\nHydrogen gas produces a characteristic 'squeaky pop' sound when a lighted splint is introduced to it. This test confirms the presence of hydrogen gas.",
      "mark_points": [
       {
        "id": "2021-06-6-a-i-MP1",
@@ -1035,6 +1651,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(squeaky) pop with lighted splint",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:6-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1044,7 +1682,7 @@
      "problem_md": "Give a test for chlorine gas.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (damp) litmus paper/ universal indicator\nM2 bleached ACCEPT turns white OR\ndecolourised\nACCEPT (damp) blue\nlitmus turns red and is\nbleached scores M1 and\nM2",
+     "solution_md": "**Answer: (damp) litmus paper turns red and is bleached.**\n\n*Step 1:* Use (damp) litmus paper or universal indicator to test the gas. Chlorine gas will turn blue litmus paper red.\n\n*Step 2:* The chlorine gas will then bleach the litmus paper, causing it to lose its color (turn white or become decolorized). This bleaching effect confirms the presence of chlorine gas.",
      "mark_points": [
       {
        "id": "2021-06-6-a-ii-MP1",
@@ -1068,6 +1706,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (damp) litmus paper/ universal indicator\nM2 bleached ACCEPT turns white OR\ndecolourised\nACCEPT (damp) blue\nlitmus turns red and is\nbleached scores M1 and\nM2",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:6-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1077,7 +1737,7 @@
      "problem_md": "State why this reaction is an oxidation reaction.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "chloride ions/Cl − lose electrons /electrons are lost ALLOW oxidation state\nof chlorine increases\n/changes from -1 to 0\nREJECT chlorine loses\nelectrons\nREJECT reference to\ngain of oxygen",
+     "solution_md": "**Answer: because the chloride ions lose electrons.**\n\nIn the half-equation 2Cl⁻ → Cl₂ + 2e⁻, each chloride ion gives up one electron to the positive electrode, and loss of electrons is exactly what oxidation means. In oxidation-number terms, each chlorine goes from −1 in the chloride ion to 0 in the chlorine molecule — an increase. Take care to name the chloride ions as the particles losing the electrons, not the chlorine molecules.",
      "mark_points": [
       {
        "id": "2021-06-6-b-i-MP1",
@@ -1096,6 +1756,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "chloride ions/Cl − lose electrons /electrons are lost ALLOW oxidation state\nof chlorine increases\n/changes from -1 to 0\nREJECT chlorine loses\nelectrons\nREJECT reference to\ngain of oxygen",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:6-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1105,7 +1787,7 @@
      "problem_md": "Give the ionic half-equation for the formation of hydrogen at the negative electrode.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2H⁺ + 2e(−) → H₂",
+     "solution_md": "**Answer: 2H⁺ + 2e⁻ → H₂.**\n\nAt the negative electrode (cathode), hydrogen ions (H⁺) from the water in the solution gain electrons to form hydrogen gas (H₂). The ionic half-equation shows two hydrogen ions each gaining one electron to form one molecule of hydrogen gas.",
      "mark_points": [
       {
        "id": "2021-06-6-b-ii-MP1",
@@ -1124,6 +1806,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2H⁺ + 2e(−) → H₂",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:6-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1133,7 +1837,7 @@
      "problem_md": "State why it is safer to do this electrolysis in a fume cupboard.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "chlorine is toxic/poisonous",
+     "solution_md": "**Answer: Chlorine is toxic/poisonous.**\n\nIt is safer to do this electrolysis in a fume cupboard because chlorine gas is toxic and poisonous. If inhaled, it can cause serious health problems or even death, so proper ventilation is essential to protect the person conducting the experiment.",
      "mark_points": [
       {
        "id": "2021-06-6-b-iii-MP1",
@@ -1150,6 +1854,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "chlorine is toxic/poisonous",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:6-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1159,7 +1885,7 @@
      "problem_md": "Suggest why the volume of chlorine collected during this electrolysis is less than the volume of hydrogen collected.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(some) chlorine dissolves (in the solution) ALLOW chlorine\ndissolves in water",
+     "solution_md": "**Answer: (some) chlorine dissolves (in the solution).**\n\nThe volume of chlorine collected is less than the volume of hydrogen because some of the chlorine gas produced dissolves in the concentrated sodium chloride solution. This dissolved chlorine is not collected in the gas collection apparatus, resulting in a smaller volume of chlorine gas being collected compared to hydrogen.",
      "mark_points": [
       {
        "id": "2021-06-6-b-iv-MP1",
@@ -1176,6 +1902,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(some) chlorine dissolves (in the solution) ALLOW chlorine\ndissolves in water",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:6-b-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1185,7 +1933,7 @@
      "problem_md": "Explain why sodium chloride needs to be molten rather than solid for electrolysis to occur.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "An explanation that links two of the following points\nM1 in solid sodium chloride the ions are not free to\nmove/are in fixed positions\nM2 in molten sodium chloride the ions are mobile\nM3 ions/charged particles need to move for current\n(to flow) / to conduct electricity\nNo marks if reference to\nmobile electrons",
+     "solution_md": "**Answer: In solid sodium chloride, ions are not free to move; in molten sodium chloride, ions are mobile and can conduct electricity.**\n\nFor electrolysis to occur, the ions must be free to move so they can migrate to the electrodes. In solid sodium chloride, the ions are held in fixed positions in a crystal lattice and cannot move. When sodium chloride is molten, the lattice breaks down and the ions become mobile, allowing them to carry electric current and participate in the electrolysis reaction.",
      "mark_points": [
       {
        "id": "2021-06-6-c-i-MP1",
@@ -1204,6 +1952,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "An explanation that links two of the following points\nM1 in solid sodium chloride the ions are not free to\nmove/are in fixed positions\nM2 in molten sodium chloride the ions are mobile\nM3 ions/charged particles need to move for current\n(to flow) / to conduct electricity\nNo marks if reference to\nmobile electrons",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:6-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1213,7 +1983,7 @@
      "problem_md": "Calculate the maximum volume, in dm³, of chlorine gas at rtp that can be obtained from 23.4 tonnes of molten sodium chloride. [1 tonne = 106 g] [Mr of NaCl = 58.5] [molar volume of chlorine at rtp = 24 dm³] Give your answer in standard form. volume = dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "• calculate the amount, in moles, of NaCl\n• determine the amount, in moles, of Cl₂\n• calculate the volume of Cl₂\n• give the final answer in standard form\nExample calculation\nM1 23 400 000 OR 400 000\n58.5\nM2 400 000 OR 200 000 OR answer to M1\n2\nM3 200 000 x 24 OR 4 800 000 (dm³) OR answer to M2 x 24\nM4 4.8 x 106 (dm³) OR answer to M3 in\nstandard form\ncorrect answer in\nstandard form without\nworking scores 4\n4 800 000 without working\nscores 3\n9.6 x 106 and 1.92 x 107\nscore 3\n9 600 000 and 19 200 000\nscore 2\nM4 can be awarded for an\nanswer in standard form\nas long as some working\nis shown",
+     "solution_md": "**Answer: 4.8 × 10⁶ dm³.**\n\n*Step 1:* Calculate the amount of NaCl in moles:\nMass of NaCl = 23.4 tonnes = 23.4 × 10⁶ g\nMoles of NaCl = (23.4 × 10⁶) ÷ 58.5 = 400,000 moles\n\n*Step 2:* Determine the amount of Cl₂ produced:\nFrom the equation 2NaCl → 2Na + Cl₂, 2 moles of NaCl produce 1 mole of Cl₂\nMoles of Cl₂ = 400,000 ÷ 2 = 200,000 moles\n\n*Step 3:* Calculate the volume of Cl₂ at rtp:\nVolume = moles × molar volume = 200,000 × 24 = 4,800,000 dm³\n\n*Step 4:* Give the answer in standard form:\n4,800,000 dm³ = 4.8 × 10⁶ dm³",
      "mark_points": [
       {
        "id": "2021-06-6-c-ii-MP1",
@@ -1247,6 +2017,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• calculate the amount, in moles, of NaCl\n• determine the amount, in moles, of Cl₂\n• calculate the volume of Cl₂\n• give the final answer in standard form\nExample calculation\nM1 23 400 000 OR 400 000\n58.5\nM2 400 000 OR 200 000 OR answer to M1\n2\nM3 200 000 x 24 OR 4 800 000 (dm³) OR answer to M2 x 24\nM4 4.8 x 106 (dm³) OR answer to M3 in\nstandard form\ncorrect answer in\nstandard form without\nworking scores 4\n4 800 000 without working\nscores 3\n9.6 x 106 and 1.92 x 107\nscore 3\n9 600 000 and 19 200 000\nscore 2\nM4 can be awarded for an\nanswer in standard form\nas long as some working\nis shown",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:6-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1273,7 +2065,7 @@
      "problem_md": "Give the names of X, Y and Z. X Y Z",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 X conical flask\nM2 Y pipette\nM3 Z burette",
+     "solution_md": "**Answer: X conical flask, Y pipette, Z burette.**\n\nX is a conical flask, which is used to hold the phosphoric acid solution during the titration. Y is a pipette, which is used to measure out the precise volume of phosphoric acid (25.0 cm³) that is being titrated. Z is a burette, which is used to deliver the sodium hydroxide solution in a controlled manner during the titration.",
      "mark_points": [
       {
        "id": "2021-06-7-a-MP1",
@@ -1301,6 +2093,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 X conical flask\nM2 Y pipette\nM3 Z burette",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:7-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1331,7 +2145,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B colourless\nA is not correct as the colour of phenolphthalein in\nphosphoric acid is not blue\nC is not correct as phenolphthalein is pink in alkali\nnot in acid\nD is not correct as the colour of phenolphthalein in\nphosphoric acid is not red",
+     "solution_md": "**Answer: B: colourless.**\n\nPhenolphthalein is an indicator that is colorless in acidic solutions and pink in alkaline solutions. Since phosphoric acid is an acid, phenolphthalein will be colorless in it. Option A is incorrect because phenolphthalein doesn't turn blue in acids. Option C is incorrect because phenolphthalein is pink in alkalis, not in acids. Option D is incorrect because phenolphthalein doesn't turn red in phosphoric acid.",
      "mark_points": [
       {
        "id": "2021-06-7-b-MP1",
@@ -1350,6 +2164,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B colourless\nA is not correct as the colour of phenolphthalein in\nphosphoric acid is not blue\nC is not correct as phenolphthalein is pink in alkali\nnot in acid\nD is not correct as the colour of phenolphthalein in\nphosphoric acid is not red",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:7-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1359,7 +2195,7 @@
      "problem_md": "Add ticks (✓) to table 1 to show the concordant results.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ticks in boxes 1, 2 and 4",
+     "solution_md": "**Answer: the ticks go in the boxes for titrations 1, 2 and 4 (30.35, 30.25 and 30.30 cm³).**\n\nConcordant results lie within 0.20 cm³ of one another. Titrations 1, 2 and 4 span only 30.35 − 30.25 = 0.10 cm³, and 30.30 sits between them, so all three agree with each other. Titration 3 fails the test: 30.25 − 30.00 = 0.25 cm³ and 30.35 − 30.00 = 0.35 cm³, both greater than 0.20 cm³, so it is the rough titre and gets no tick.",
      "mark_points": [
       {
        "id": "2021-06-7-c-i-MP1",
@@ -1392,6 +2228,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "ticks in boxes 1, 2 and 4",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:7-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1401,7 +2259,7 @@
      "problem_md": "Use your ticked results to calculate the mean (average) volume of NaOH added. mean volume = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 30.35 + 30.25 + 30.30\n)\nM2 30.30 30.30 without working scores 2\n30.3 without working scores 1\nIf no results ticked then only use of 2 or\n3 concordant titres can score both\nmarks in (ii)\nIf only one result ticked then M2 can be\nscored for averaging two or more titre\nvalues correctly\nM1 CQ on results ticked\nM2 CQ on correct calculation from M1\nAnswer to M2 must be correct to 2dp",
+     "solution_md": "**Answer: 30.30 cm³.**\n\nAverage only the ticked, concordant titres: 30.35 + 30.25 + 30.30 = 90.90, then 90.90 ÷ 3 = 30.30 cm³. Quote the mean to two decimal places, matching the precision of the burette readings. Show the working: it also shows why titration 3 is left out — folding the rough titre of 30.00 into the average would drag the mean away from the concordant group.",
      "mark_points": [
       {
        "id": "2021-06-7-c-ii-MP1",
@@ -1425,6 +2283,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 30.35 + 30.25 + 30.30\n)\nM2 30.30 30.30 without working scores 2\n30.3 without working scores 1\nIf no results ticked then only use of 2 or\n3 concordant titres can score both\nmarks in (ii)\nIf only one result ticked then M2 can be\nscored for averaging two or more titre\nvalues correctly\nM1 CQ on results ticked\nM2 CQ on correct calculation from M1\nAnswer to M2 must be correct to 2dp",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:7-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1434,7 +2314,7 @@
      "problem_md": "Calculate the amount, in moles, of NaOH in 30.40 cm³ of sodium hydroxide solution. amount = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 30.40 x 0.525 If no division by 1000 giving an answer\n1000 of 15.96 award 1 mark\nM2 0.01596 (mol) correct answer without working scores 2",
+     "solution_md": "**Answer: 0.01596 mol.**\n\n*Step 1 — moles = concentration × volume.* Table 2 gives the sodium hydroxide as 0.525 mol/dm³ and the mean titre as 30.40 cm³: 0.525 × 30.40 = 15.96, giving 15.96 ÷ 1000 = 0.01596 mol.\n\nThe division by 1000 converts the volume from cm³ into dm³ before (or after) multiplying. Missing that division would leave 15.96 — a value a thousand times too big — so always check the volume unit first.",
      "mark_points": [
       {
        "id": "2021-06-7-d-i-MP1",
@@ -1458,6 +2338,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 30.40 x 0.525 If no division by 1000 giving an answer\n1000 of 15.96 award 1 mark\nM2 0.01596 (mol) correct answer without working scores 2",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:7-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1467,7 +2369,7 @@
      "problem_md": "Calculate the amount, in moles, of H₃PO₄ in 25.0 cm³ of phosphoric acid. amount = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(0.01596 ÷ 3) = 0.00532 (mol) OR answer to (i) ÷ 3",
+     "solution_md": "**Answer: 0.00532 mol.**\n\nFrom the balanced equation 3NaOH + H₃PO₄ → Na₃PO₄ + 3H₂O, the mole ratio of NaOH to H₃PO₄ is 3:1. Therefore, the amount of H₃PO₄ is one-third the amount of NaOH.\n\namount of H₃PO₄ = amount of NaOH ÷ 3\namount of H₃PO₄ = 0.01596 mol ÷ 3 = 0.00532 mol",
      "mark_points": [
       {
        "id": "2021-06-7-d-ii-MP1",
@@ -1486,6 +2388,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(0.01596 ÷ 3) = 0.00532 (mol) OR answer to (i) ÷ 3",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:7-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1495,7 +2419,7 @@
      "problem_md": "Calculate the concentration, in mol/dm³, of the phosphoric acid. concentration = mol/dm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 0.00532 x 1000 OR answer to (ii) x 1000\n25.0 25.0\nM2 0.2128 (mol/dm³) OR answer to M1 evaluated correctly\ncorrect answer without working scores 2\nACCEPT answers to any number of sig\nfigs except 1 throughout (d)\nIf no division by 1000 in (i) and no\nmultiplication by 1000 in (iii) do not\npenalise twice",
+     "solution_md": "**Answer: 0.2128 mol/dm³.**\n\n*Step 1 — moles of acid.* The equation 3NaOH + H₃PO₄ → Na₃PO₄ + 3H₂O shows three moles of NaOH reacting with every one mole of H₃PO₄, so from (d)(i): 0.01596 ÷ 3 = 0.00532 mol of phosphoric acid in the 25.0 cm³ sample.\n\n*Step 2 — concentration.* 0.00532 × 1000 = 5.32 mol per 1000 cm³, and 5.32 ÷ 25.0 = 0.2128 mol/dm³.\n\nThe × 1000 scales the moles in 25.0 cm³ up to a whole dm³; dividing by 25.0 does the same job in a single step.",
      "mark_points": [
       {
        "id": "2021-06-7-d-iii-MP1",
@@ -1519,6 +2443,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 0.00532 x 1000 OR answer to (ii) x 1000\n25.0 25.0\nM2 0.2128 (mol/dm³) OR answer to M1 evaluated correctly\ncorrect answer without working scores 2\nACCEPT answers to any number of sig\nfigs except 1 throughout (d)\nIf no division by 1000 in (i) and no\nmultiplication by 1000 in (iii) do not\npenalise twice",
+      "source_reference": "MS of record for 2021-06/2C (sha256 5557653055cef594… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2021-06/2C QP (extracted part of record)",
+       "2021-06/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2021-06-2C:7-d-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

@@ -1,6 +1,6 @@
 # 4PH1/2P — 2025-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2025-06:4PH1/2P` · qp sha256 `d90d0a7c49c9478e…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2025-06:4PH1/2P` · qp sha256 `d90d0a7c49c9478e…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -13,7 +13,10 @@ A student plays a game using a single dice. The student decides to determine the
 Describe how the student could accurately measure the mass of the dice.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of a balance; ignore scale
 > allow weighing scale
@@ -39,7 +42,10 @@ The measuring cylinder gives volume in units of cm³. Using the diagram, determi
 ![diagram — official paper figure (qp.pdf p.5) — shared with asset_1_b_diagram_stem](assets/asset_1_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > either reading correctly measured; allow 30 or 37 seen in
 > working
@@ -53,7 +59,10 @@ The measuring cylinder gives volume in units of cm³. Using the diagram, determi
 The dice has a mass of 9.2 g. Calculate the density of the dice using the formula mass density = volume Give a suitable unit. density = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ecf from (i)
 > evaluation; allow any value which
@@ -90,7 +99,10 @@ Which range of frequencies of sound waves can be heard by humans?
 - **(D)** 20 Hz to 200 000 Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (20 Hz to 20 000 Hz);
 > A is incorrect because the lower range is too low
@@ -107,7 +119,10 @@ The table gives some statements about sound waves. Complete the table by placing
 ![table — official paper figure (qp.pdf p.6)](assets/asset_2_b_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 mark for each correctly ticked row;; if more than two ticks
 > then -1 for each
@@ -128,7 +143,10 @@ The table gives some statements about sound waves. Complete the table by placing
 Give the name of the variable that is measured on the x‑axis of the oscilloscope screen.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > time; ignore any unit given
 > reject time base
@@ -145,7 +163,10 @@ The diagram shows the trace on an oscilloscope screen when a sound wave is detec
 ![diagram — official paper figure (qp.pdf p.7)](assets/asset_2_c_ii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > trace has lower amplitude throughout;
 > trace has larger time period throughout;
@@ -164,7 +185,10 @@ The photograph shows a camper van with a solar panel on its roof. The solar pane
 Describe how energy is transferred from the Sun’s energy store to the battery’s energy store.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. idea of reduction of nuclear store of Sun;
@@ -196,7 +220,10 @@ Describe how energy is transferred from the Sun’s energy store to the battery�
 The petrol engine can also be used to charge the battery of the camper van. Give an advantage of using the solar panel instead of the petrol engine to charge the battery. Do not refer to cost in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > • solar power is renewable; allow it won’t run out etc.
@@ -211,7 +238,10 @@ The petrol engine can also be used to charge the battery of the camper van. Give
 The surface of the solar panel is black. Explain why black is a suitable colour for the solar panel.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > black is a good absorber;
 > of radiation; allow light
@@ -228,7 +258,10 @@ The surface of the solar panel is black. Explain why black is a suitable colour 
 The solar panel can charge the battery in the camper van with a maximum current of 15 A. Calculate the minimum time to transfer 360 000 C of charge through the battery. Use the formula charge transferred = current × time minimum time = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -253,7 +286,10 @@ The photograph shows a mechanism that can be used to open a gate. (Source: © Ph
 Show that the force from the spring produces a moment of approximately 1 Nm.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of moment = force × distance; may be implied by
 > substitution
@@ -276,7 +312,10 @@ Show that the force from the spring produces a moment of approximately 1 Nm.
 State what is meant by the term principle of moments.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that (sum of) clockwise moment(s) = (sum of)
 > anti-clockwise moment(s);
@@ -288,7 +327,10 @@ State what is meant by the term principle of moments.
 Force F acts on the handle to keep the handle stationary so that the gate can be opened. Force F acts at a vertical distance of 70 cm from the pivot point of the handle. Calculate the magnitude of force F. magnitude of force F = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into principle of moments; allow ECF from (i)
 > ignore units
@@ -310,7 +352,10 @@ Force F acts on the handle to keep the handle stationary so that the gate can be
 Give two changes to this gate mechanism that would make it easier to open the gate. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: ignore changes to force
 > applied
@@ -340,7 +385,10 @@ A student uses this apparatus to investigate static electricity. The positively 
 The ball is made of a material that is a good electrical conductor. Name a material that is a good electrical conductor.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > metal; allow any named
 > conductor e.g.,
@@ -354,7 +402,10 @@ The ball is made of a material that is a good electrical conductor. Name a mater
 Explain, in terms of the movement of charged particles, how the ball has become positively charged.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of transfer of electrons or transfer of negative reject whole response
 > charge; motion of protons or
@@ -369,7 +420,10 @@ Explain, in terms of the movement of charged particles, how the ball has become 
 Explain how the movement of the ball shows that the charge on the polythene rod is negative.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ball moves towards rod; allow rod and ball
 > attract
@@ -386,7 +440,10 @@ In diagram 3, the string lines up with the 7.2 cm mark on the scale. The student
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_5_c_diagram_stem](assets/asset_5_c_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any value greater than 5.0 and less than 7.2 (cm); i.e.
 > reject 5.0 (cm)
@@ -399,7 +456,10 @@ In diagram 3, the string lines up with the 7.2 cm mark on the scale. The student
 The student extends the investigation by measuring the reading on the scale for rods made from different materials. As a control variable, the student charges each rod by rubbing it with a cloth the same number of times. Give two other control variables for the student’s investigation. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. distance between rod and ball;
@@ -418,7 +478,10 @@ The student extends the investigation by measuring the reading on the scale for 
 Justify the use of a bar chart to present the student’s results.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that material is a categoric variable; allow not continuous,
 > discontinuous
@@ -431,7 +494,10 @@ Justify the use of a bar chart to present the student’s results.
 Deduce what can be concluded about the charge on each of the rods used in the investigation. Use information from the bar chart to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. wood has no charge;
@@ -465,7 +531,10 @@ Which of these statements is correct for gamma radiation?
 - **(D)** gamma radiation is less ionising than alpha radiation  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (gamma radiation is less ionising than
 > alpha radiation);
@@ -483,7 +552,10 @@ Which of these statements is correct for gamma radiation?
 Give a reason why the student takes repeat readings.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > • to calculate a mean; allow ‘average’ for
@@ -502,7 +574,10 @@ The graph shows the student’s results. 14 000 12 000 10 000 8000 Mean count 60
 ![graph — official paper figure (qp.pdf p.22)](assets/asset_6_b_ii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > calculation of one constant from a point on the roughly, the constant
 > curve; for any count-distance
@@ -539,7 +614,10 @@ This question is about transformers.
 State the formula linking input (primary) voltage, output (secondary) voltage and the turns ratio for a transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > input (primary) voltage / output (secondary) allow recognisable symbols
 > voltage = primary turns / secondary turns; and rearrangements
@@ -558,7 +636,10 @@ Use data from the table to calculate the output (secondary) voltage of the trans
 ![table — official paper figure (qp.pdf p.24) — shared with asset_7_a_table_stem](assets/asset_7_a_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement; accept in either order
@@ -578,7 +659,10 @@ Use data from the table to calculate the output (secondary) voltage of the trans
 This transformer is not 100% efficient. The efficiency of a transformer can be calculated using the formula useful output power efficiency = × 100% total input power Calculate the efficiency of the transformer. efficiency = %
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of power = current × voltage; e.g. a correct substitution
 > evaluation of input power;
@@ -601,7 +685,10 @@ This transformer is not 100% efficient. The efficiency of a transformer can be c
 Explain how transformers are used in the efficient, large‑scale transmission of electrical energy. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from: allow ideas seen/expressed in
 > a diagram
@@ -629,7 +716,10 @@ This question is about cosmology.
 Give two pieces of evidence that support the Big Bang theory. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > cosmic microwave background radiation; allow CMBR
 > condone one missing
@@ -648,7 +738,10 @@ Give two pieces of evidence that support the Big Bang theory. 1 2
 The galaxy NGC 300 is moving away from the Earth at a speed of 1.44 × 10⁵ m/s. Hydrogen atoms in NGC 300 emit light with a reference wavelength of 4.3405 × 10⁻⁷ m. Calculate the wavelength of this light when it is detected at Earth. Give your answer to five significant figures. [speed of light in a vacuum, c = 3.00 × 10⁸ m/s] wavelength = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into
 > 𝜆𝜆−𝜆𝜆0 𝑣𝑣
@@ -680,7 +773,10 @@ The galaxy NGC 300 is moving away from the Earth at a speed of 1.44 × 10⁵ m/s
 Another galaxy, Centaurus A, is much further away from the Earth than NGC 300. Explain how the wavelength of light detected from hydrogen atoms in Centaurus A is different from the wavelength of light detected from hydrogen atoms in NGC 300.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow idea of “further
 > galaxies” for

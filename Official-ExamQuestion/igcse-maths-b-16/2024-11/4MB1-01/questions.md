@@ -1,6 +1,6 @@
 # 4MB1/01 — 2024-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2024-11:4MB1/01` · qp sha256 `185192fd7f5df315…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2024-11:4MB1/01` · qp sha256 `185192fd7f5df315…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -11,7 +11,10 @@ Factorise fully 28ab + 21b
 Factorise fully 28ab + 21b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7b(4a + 3) 2 B2 cao Do not ISW Condone a missing RH bracket
 > (B1 for correct partial factorisation, eg 7(4ab + 3b) or b(28a + 21)
@@ -31,7 +34,10 @@ A pattern is made with white squares and shaded squares.
 Shade one more square to make a pattern with rotational symmetry of order 2 Here is a different pattern made from white squares and shaded squares.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 for correct square and no incorrect squares shaded
 > Allow any other clear indication that the correct square has been
@@ -44,7 +50,10 @@ Shade one more square to make a pattern with rotational symmetry of order 2 Here
 Shade one more square to make a pattern with exactly one line of symmetry.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 for correct square and no incorrect squares shaded
 > Allow any other clear indication that the correct square has been
@@ -63,7 +72,10 @@ Using ruler and compasses only and showing all your construction lines, construc
 Using ruler and compasses only and showing all your construction lines, construct the perpendicular bisector of AB B A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Overlay Correct 2 B2 for a correct bisector with 2 pairs of arcs (use overlay) must
 > bisector cross/touch AB. This needs to be within the tram lines if required to
@@ -86,7 +98,10 @@ The bearing of Port A from Port B is 276° Find the bearing of Port B from Port 
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 276 − 180 or 90 + (276 − 270) or 2 M1 for a complete correct method to find the bearing e.g. 90 + 6
 > 180 − (360 − 276) Do not ISW e.g. 276 – 180 = 96 180 – 96 = 84 scores M0
@@ -104,7 +119,10 @@ Solve x x 7 7 x = ......................... . . . . . . . . . . . . . . . . . . 
 Solve x x 7 7 x = ……………Solve x x 7 7 x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 2 M1 for a correct equation in the form ax = b e.g. 3x = 126
 > x = 18 oe
@@ -127,7 +145,10 @@ A 2 x 7 4 B 2 2 7 y Given that x > 2 and y > 4 find the highest common factor (H
 A 2 x 7 4 B 2 2 7 y Given that x > 2 and y > 4 find the highest common factor (HCF) of A and B
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 22 × 32 × 7 4 or 22 × 32 × 50 × 74 2 M1 for 2 correct terms written in a product e.g. 22 × 32 ignore any
 > other terms. Do not accept 2 x × 32 × 7 4 as this is A which is given in
@@ -152,7 +173,10 @@ A biased dice has six faces numbered 1, 2, 3, 4, 5 and 6 The table below shows i
  The dice is thrown 300 times. Calculate the expected number of times the dice will land on a number greater than 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.03 + 0.32 + 0.07[= 0.42] oe or p × 300 2 M1for a correct method to find P(>3) e.g. (1 − (0.1 + 0.3 + 0.18) )
 > 21 126
@@ -174,7 +198,10 @@ A biased dice has six faces numbered 1, 2, 3, 4, 5 and 6 The table below shows i
 8 3 kg of onions cost £1.71 2 kg of onions and 5 kg of potatoes cost £5.34 Calculate the total cost, in £, of 3 kg of onions and 4 kg of potatoes. £
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 3 M1 for a correct first step to find the cost of 1 kg of onions, or to
 > 171 ÷ 3[ = 0.57 ] or 1.71× [= 1.14] find the cost of 2 kg of onions. May be implied by 0.57 or 1.14
@@ -202,7 +229,10 @@ The diagram shows a solid cuboid ABCDEFGH EH = 12 cm GH = 5.5 cm BG = 6 cm Calcu
 ![diagram — official paper figure (qp.pdf p.5)](assets/asset_9_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 12 × 5.5[= 66] 3 M1 for a correct method to find at least 2 different areas
 > 12 × 6[ = 72] May be embedded in an attempt to find the total surface area
@@ -227,7 +257,10 @@ y −5 −4 −3 −2 −1 O 1 2 3 4 5 x −1 −2 −3 L1 −4 −5 The straigh
 ![grid — official paper figure (qp.pdf p.6)](assets/asset_10_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > change in y −6 3 M1 for a correct method to find the gradient of L1, eg −6 oe
 > Gradient = eg [= −2]
@@ -254,7 +287,10 @@ Calculate 2.3 10114 4.6 10117 Give your answer in standard form.
 Calculate 2.3 10114 4.6 10117 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > for 0.0005 or 5 ×10n n < 0 or 2 M1 Allow any correct answer not in standard form e.g. 0.5 ×10−3 oe
 > m ×10−4 1 ⩽ m < 10
@@ -272,7 +308,10 @@ A, B, C and D are numbers such that A: B = 2:5 A: D = 3:8 B : C = 9 : 11 Find C 
 A, B, C and D are numbers such that A: B = 2:5 A: D = 3:8 B : C = 9 : 11 Find C : D Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B : D = 15 : 16 oe or A : C = 18 : 55 oe 3 M1 for a correct ratio
 > May be implied by C : D = 55 : 48 oe Allow D = 16 or C = 55
@@ -312,7 +351,10 @@ The diagram shows quadrilateral ABCD where B and C are on horizontal ground and 
 ![diagram — official paper figure (qp.pdf p.8)](assets/asset_13_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > height 3 M1 for a correct trig statement or a fully correct method to find the
 > tan ( 32 ) = [⇒ height = 7.62...] or height. May be implied by awrt 7.6 oe awrt 8.1 (calc set in rads) or
@@ -343,7 +385,10 @@ Write as a single fraction in its simplest form x 1 2 x 5 7 4
 Write as a single fraction in its simplest form x 1 2 x 5 7 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 20 x − 20 − 28 x + 70 3 M2 for a fully correct expression
 > or (M1 for 20 x − 20 − 28 x + 70 or 10 x − 10 − 14 x + 35 (Allow 1 sign
@@ -371,7 +416,10 @@ A team takes part in a sports league. After 12 games its mean score per game is 
 A team takes part in a sports league. After 12 games its mean score per game is 96 After 14 games its mean score per game is 98 The ratio of its score in game 13 to its score in game 14 is 2 : 3 Calculate its score in game 14
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 96 ×12[= 1152] or 98 ×14[= 1372] or 4 M1 for a correct method to find the total points after 12 games or
 > 98 × 2[= 196] or 12 × 2[= 24] after 14 games or for finding the total points for the 2 extra games or
@@ -399,7 +447,10 @@ In the diagram, BGE is an isosceles triangle with EG = BG ABC, DEF and EGH are s
 ![diagram — official paper figure (qp.pdf p.10)](assets/asset_16_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠BEF = ∠ABE [ = 180 − 113] = 67 4 M1 for finding ∠BEF / ∠ABE / ∠EBG / ∠GBE / ∠CBE
 > 180 − (180 − 86)
@@ -437,7 +488,10 @@ At the start of 2012, Fatima bought a car for $15 500 From the start of 2012 to 
 At the start of 2012, Fatima bought a car for \$15 500 From the start of 2012 to the start of 2014, the value of the car decreased by 8% From the start of 2014 to the start of 2016, the value of the car decreased by 2.2% From the start of 2016 to the start of 2018, the value of the car decreased by x% At the start of 2018, the value of the car was \$13 137.40 Calculate, to 2 significant figures, the value of x x =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 100 − 8 ⎞ 4 M1 for a correct method to find the value in 2014
 > 15500 × [ = 14260] or May be implied by 14260 or 13946.28 (allow 13946.3 or 13946)
@@ -473,7 +527,10 @@ Make t the subject of r 3t
 Make t the subject of r 3t
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5t − 7 4
 > ⎛ 5t − 7 ⎞
@@ -507,7 +564,10 @@ A B 4 3 0 2
 Find AB 3 2 C 5 6
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ ( 2 × 3 + 1× 0 ) ( 2 × ( −3) + 1× 2 ) ⎞ ⎛ 6 −4 ⎞ 2 B2 cao
 >  (B1 for 2 terms correct)
@@ -521,7 +581,10 @@ Find AB 3 2 C 5 6
 Find C −1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 ⎛ 6 −2 ⎞ 2 M1 for a correct determinant or matrix element of the inverse
 >  6 −2 
@@ -550,7 +613,10 @@ In the diagram A, B, C and E are points on a circle with centre O DEF is the tan
 ![diagram — official paper figure (qp.pdf p.13)](assets/asset_20_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ∠AEF = 63 or ∠ACE = 63 or 4 B1 May be seen on the diagram
 > ∠OCE = ∠OEC = 29 or May be seen embedded in a correct calculation for another angle
@@ -594,7 +660,10 @@ v 2 u 2 2as v = 25.4 to 1 decimal place u = 9.512 to 4 significant figures s = 1
 v 2 u 2 2as v = 25.4 to 1 decimal place u = 9.512 to 4 significant figures s = 15 to the nearest 5 Calculate the upper bound, to 3 significant figures, of a Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > vUB = 25.45 vLB = 25.35 4 M1 for one correct bound
 > uUB = 9.5125 u LB = 9.5115
@@ -632,7 +701,10 @@ v 2 u 2 2as v = 25.4 to 1 decimal place u = 9.512 to 4 significant figures s = 1
 On the number line, represent the inequality 5 y ≤ 3 y −6 −5 −4 −3 −2 −1 0 1 2 3 4 5 6
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Shown 2 B2 for a fully correct diagram. Must be a single line
 > (B1 for an open circle at −5 and a closed circle at 3 or a single line
@@ -645,7 +717,10 @@ On the number line, represent the inequality 5 y ≤ 3 y −6 −5 −4 −3 −
 Solve the inequality 4 x + 2 ≥ 3 7 2 x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 x + 2 ≥ 21 − 6x 3 M1 for a correct expression after expanding the bracket
 > (accept use of = or > or < or ⩽ for ≥)
@@ -664,7 +739,10 @@ Solve the inequality 4 x + 2 ≥ 3 7 2 x
 Use the factor theorem to show that x 5 is a factor of 2 x 3 9 x 2 11x
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 × ( −5) + 9 × ( −5) − 11× ( −5) − 30 2 M1 for correct substitution of x = –5 into the given expression
 > 3
@@ -678,7 +756,10 @@ Use the factor theorem to show that x 5 is a factor of 2 x 3 9 x 2 11x
 Hence, factorise completely 2 x 3 9 x 2 11x Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 4 M1 for a start to find the quadratic factor. This may be seen in part
 > 2 x ...
@@ -706,7 +787,10 @@ Complete the tree diagram for this information. Monday Tuesday bus bus 0.32 not 
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_24_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 B2 for a completely correct tree diagram
 > (B1 for at least two probabilities correctly placed)
@@ -718,7 +802,10 @@ Complete the tree diagram for this information. Monday Tuesday bus bus 0.32 not 
 Find which of the events, E or F, has the greater probability. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.32 × "0.47"[= 0.1504] or 3 M1 for one correct product, (ft their tree diagram, provided these are
 > 0.32 × "0.53"[= 0.1696] or probabilities)May be implied by
@@ -762,7 +849,10 @@ y Diagram NOT C P accurately drawn Q O R x L The diagram shows part of the curve
 ![diagram — official paper figure (qp.pdf p.19)](assets/asset_25_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5.5 x + 55 = 3x 2 + 16 x − 35 or 7 M1 for correct substitution of the linear equation 2 y − 11x = 110 into the
 > ⎛2 ⎞
@@ -817,7 +907,10 @@ B Diagram NOT C accurately drawn E D A The diagram shows a solid pyramid P with 
 Calculate, in cm to 3 significant figures, the length of ED cm The solid pyramid T is mathematically similar to P The area of the triangular base of T is 64.9 cm² Given that vertex B is vertically above point E and EBD
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 2 M1 for a complete correct method to find ED
 > EC = × 15.5[= 6.2]
@@ -841,7 +934,10 @@ calculate, in cm³ to 3 significant figures, the volume of T
 …………… cm³
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 1 1 7 M1 for a complete correct method to find the base area of P If
 > × 15.5 × "5.37"[= 41.6175] or × 9.3 × "5.37 "+ × 6.2 × "5.37 "[ = 41.6175]
@@ -896,7 +992,10 @@ A curve with equation y 9 x 2 16 x 5 is drawn on a grid where 1 unit = 1 cm on e
 ![figure — official paper figure (qp.pdf p.21)](assets/asset_27_27.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎡ dy ⎤ 6 M1 Attempt to differentiate ie x n → x n−1 for at least one non zero
 > ⎢⎣ dx = ⎥⎦ 18 x − 16 term correct

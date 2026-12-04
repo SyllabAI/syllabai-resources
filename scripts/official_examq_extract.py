@@ -45,9 +45,20 @@ UPLOAD = Path(os.environ.get("EXAMQ_UPLOAD_DIR", "/home/z/my-project/upload"))
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 from official_examq_text_repairs import repair_source_text
+from official_examq_solution_contract import (
+    SOLUTION_STATUSES, SERVING_ALLOWED_REVIEW,
+    masquerade as _sc_masquerade, provenance_ok as _sc_provenance_ok,
+    part_ident as _sc_part_ident, mark_points_sum_ok as _sc_mp_sum_ok,
+)
 
-SCHEMA = "syllabai.official-paper-questions/0.2"
-CONVERTER_VERSION = "0.33.0"  # see Official-ExamQuestion/CHANGELOG.md + LEDGER.md
+SCHEMA = "syllabai.official-paper-questions/0.3"
+# 0.3 (T-OEQ-SOLUTION-CONTRACT-1): the canonical solution contract —
+# solution_md is the SyllabAI-authored teaching explanation (explicit
+# provenance, review-backed); the verbatim MS block relocates to
+# official_mark_scheme.text_md (evidence of record, never deleted);
+# solution_status is the explicit authorship/serving state. Additive and
+# backward-compatible; the laws live in Official-ExamQuestion/SOLUTION-CONTRACT.md.
+CONVERTER_VERSION = "0.38.0"  # see Official-ExamQuestion/CHANGELOG.md + LEDGER.md
 # v0.21.0 (F85, the QP-side wave): two 4PH1-gated QP parser fixes — (1) the
 # repeat-first-label print-defect completion in parse_mcq_block, (2) the
 # marks-law structural disqualification in finalize_part. Chemistry/4MB1
@@ -241,6 +252,87 @@ SPECS = {
         "\uf033": "3",         # SymbolMT digit 3 (2020-01 02R decode) - maths evidence wins here
     },
 ),
+# --- T-OEQ-IAL-PHYSICS-1 (Wave D, RUN-004): the Edexcel IAL Physics lane ---
+# --- WPH11 (2018 spec, Unit 1 Mechanics and Materials), pilot slice 2019-06 ---
+# --- landed in the RUN-001 wave of record; this SPECS entry is the wave-D ---
+# --- re-derivation (the run-001 converter state was lost in the 2026-11-14 ---
+# --- environment recycle; see the RUN-002/003/004 receipts for the rebuild ---
+# --- disclosure). Governance unchanged: ADR-039, G0-G9, sha1-guarded text ---
+# --- repairs (F52), F48 render evidence, author-does-not-self-merge. ---
+"wph11": dict(
+    lane="ial-physics-19",
+    spec_code="WPH11",
+    # WPH11/01 is an 80-mark paper across the era (printed 'The total mark for
+    # this paper is 80', cover-verified per slice by G1); 01A is the Answer-Book
+    # variant of the same total (its staged text layer carries a DOUBLED page
+    # census — see the wave-D per-slice matrix for its honest gate outcome).
+    paper_totals={"01": 80, "01A": 80},
+    # footers print '(Total for Question N = 1 mark)' singular on 1-mark
+    # questions across the era — the 4MB1 'marks?' law applies
+    footer_re=r"\(Total for Question (\d{1,2}) = (\d{1,2}) marks?\)",
+    # counts filled per slice only after the footer census is measured and
+    # verified; unknown series run with the count gate skipped (the 4PH1 law)
+    expect_questions={},
+    seeds={},                        # no spec-point registry joined in this wave
+    seeds_paper="01",
+    allowed_gaps=set(),
+    course_id="ial-physics-19",
+    # IAL SME spec-point registry joined (Wave AH, F-IAL-5 posture correction):
+    # the registry of record is the repo's own tracked tree
+    # (SME-ExamQuestion/ial-physics-19/spec_point_resolution.json, blob
+    # 56b3c64e) with the F15 staged fallback upload/spc-resolution.json —
+    # G6 NON-vacuous: the 151-code closed vocabulary guards every emitted
+    # code, out-of-registry fail-closed to registry-gap-review. The lane
+    # emits ZERO codes until the spec-labels wave (no seeds, no staged
+    # wph11 spec-labels) — all parts honest pending-llm, never invented codes.
+    spec_resolution=True,
+    nc_fake_code="4PH1-9.99",        # N-family fake-code parity with the physics lane
+    default_paper="01",
+    crop_review_legacy=False,
+    labels_prefixed=True,
+    # the IAL MS is a row table (Question Number | Answer | Mark) with
+    # 'The only correct answer is X' MCQ rows — parse_ms, chemistry shape
+    ms_layout="row",
+    keep_bare_numerals=True,
+    # T-OEQ-IAL-PHYSICS-1 staging law: the staged text layers and manifests
+    # carry the spec prefix (official-WPH11-<paper>-<series>-{qp,ms}.txt /
+    # manifest-WPH11-<series>-<paper>.yaml — the F52 repair-table keys); the
+    # generic archive names remain the fallback for series staged before the
+    # prefix law (byte-identical copies, sha-verified in the wave receipts).
+    staging_txt_prefixed=True,
+    staging_manifest_prefixed=True,
+    # Wave E (RUN-005): the specimen slice's staged file name literalizes the
+    # archive's missing series as 'None' (official-WPH11-01-None-qp.txt — the
+    # F52 repair-table key of record, unchanged); the OUTPUT lane directory
+    # resolves from the manifest identity instead (paper_id
+    # ...wph11:specimen:WPH11/01, series.type: specimen) — the manifest is the
+    # G0 identity source, the staged name is only the repair-table key.
+    dir_series_override={"None": "specimen"},
+    # Section A MCQs (questions 1-10) print single-part questions with no
+    # (a)/(b) markers — the 4MB1 implicit-single-part law applies
+    implicit_single_part=True,
+    # lane-scoped PUA overrides (F48 render evidence of record):
+    #   F072: the pilot MS p18 prints 'Use of ρ = m/V and W = mg' — the
+    #         chemistry/Wingdings3 Delta evidence does not apply on this lane;
+    #   F073: SymbolMT sigma — 'Use of σ = F/A and ε = ...' + '(may be
+    #         explained in terms of E, σ and ε)' (pilot MS pp14-15);
+    #   F098/F0BF/F0C0/F0C2/F0EE: cover furniture — the candidate-number box
+    #         marks and the paper-reference corner circles (2022-01 p1 render
+    #         eyeballed; the F0EE maths curly-hook evidence is 4MB1-scoped).
+    pua_overrides={
+        "\uf072": "\u03c1",
+        "\uf073": "\u03c3",
+        # F0CD: SymbolMT multiply — 2021-01 MS p9-10 apposition of record
+        # 'mass × speed = 300 kg <F0CD> 37.1 m s−1' (the row NAMES the operation
+        # in words before the equation); 25 instances, all operator contexts
+        "\uf0cd": "\u00d7",
+        "\uf098": "",
+        "\uf0bf": "",
+        "\uf0c0": "",
+        "\uf0c2": "",
+        "\uf0ee": "",
+    },
+),
 }
 
 
@@ -269,20 +361,39 @@ def paths_for(series: str, paper: str, cfg: dict) -> dict:
     # extraction names were NOT paper-suffixed before v0.8 (a 1C/2C staging
     # collision); fall back to the legacy bare name so pre-0.8 staging areas
     # keep working for the default paper.
+    # T-OEQ-IAL-PHYSICS-1: the WPH11 lane's staging law prefers the spec-
+    # prefixed txt/manifest names (official-WPH11-<paper>-<series>-*.txt /
+    # manifest-WPH11-<series>-<paper>.yaml — the F52 repair-table keys of
+    # record); the generic archive names remain the fallback.
     qp_txt = UPLOAD / f"official-{series}-{paper}-qp.txt"
     ms_txt = UPLOAD / f"official-{series}-{paper}-ms.txt"
     legacy_qp_txt = UPLOAD / f"official-{series}-qp.txt"
     legacy_ms_txt = UPLOAD / f"official-{series}-ms.txt"
+    if cfg.get("staging_txt_prefixed"):
+        # per-layer independence: the pilot wave prefixed BOTH layers; later
+        # slices carry the prefixed QP with the generic-name MS (byte-identical
+        # archive copies) — a missing prefixed layer must fall back, not fail
+        p_qp_txt = UPLOAD / f"official-{cfg['spec_code']}-{paper}-{series}-qp.txt"
+        p_ms_txt = UPLOAD / f"official-{cfg['spec_code']}-{paper}-{series}-ms.txt"
+        if p_qp_txt.exists():
+            qp_txt = p_qp_txt
+        if p_ms_txt.exists():
+            ms_txt = p_ms_txt
     outroot = RES_DIR / "Official-ExamQuestion" / cfg["lane"]   # ALWAYS inside the checkout
+    manifest = UPLOAD / f"manifest-{series}-{paper}.yaml"
+    if cfg.get("staging_manifest_prefixed"):
+        p_manifest = UPLOAD / f"manifest-{cfg['spec_code']}-{series}-{paper}.yaml"
+        if p_manifest.exists():
+            manifest = p_manifest
     return {
         "qp_pdf": UPLOAD / f"official-{cfg['spec_code']}-{paper}-{series}-qp.pdf",
         "ms_pdf": UPLOAD / f"official-{cfg['spec_code']}-{paper}-{series}-ms.pdf",
         "qp_txt": qp_txt if (qp_txt.exists() or not legacy_qp_txt.exists()) else legacy_qp_txt,
         "ms_txt": ms_txt if (ms_txt.exists() or not legacy_ms_txt.exists()) else legacy_ms_txt,
-        "manifest": UPLOAD / f"manifest-{series}-{paper}.yaml",
+        "manifest": manifest,
         # v0.10 (F41): optional OCR source layer for image-only pages
         "ocr_index": UPLOAD / "ocr" / f"{series}-{paper}" / "ocr-pages.json",
-        "out": outroot / series / f"{cfg['spec_code']}-{paper}",
+        "out": outroot / (cfg.get("dir_series_override") or {}).get(series, series) / f"{cfg['spec_code']}-{paper}",
     }
 
 # ---------------------------------------------------------------- utilities
@@ -557,7 +668,7 @@ ACTIVE_SPEC_CODE = "4ch1"
 ACTIVE_FOOTER_RE = None   # per-run lane footer, set in main() (clean_lines anchor)
 
 
-def normalize_pua(s: str) -> str:
+def normalize_pua(s: str, page_level: bool = False) -> str:
     """F48: map every known PUA char to its real Unicode form; REFUSE unknown
     PUA (fail-closed — a new symbol font must earn an evidenced mapping entry
     above, it must not silently leak into served content).
@@ -578,6 +689,23 @@ def normalize_pua(s: str) -> str:
     # run-004 union: lane-scoped to 4mb1 — the branch census ran on maths-B
     # texts; chemistry carries ZERO C0 controls of record and physics/chemistry
     # must keep v0.19.0 behavior byte-exactly.
+    if (ACTIVE_SPEC_CODE == "WPH11"
+            and any((ord(c) < 0x20 and c not in "\t\n\r\x0c") for c in s)):
+        # T-OEQ-IAL-PHYSICS-1: the STAGED-STREAM path (clean_lines) FAILS
+        # CLOSED on surviving C0 bytes — the sha1-guarded repair table (F52)
+        # covers every broken line of the staged layers of record; a surviving
+        # control byte means the staged layer drifted off the adjudicated
+        # table and the run must not serve. The PAGE-LEVEL path (figure
+        # anchoring: pg.get_text()) reads the PDF's own stream, which carries
+        # the same shift class un-repaired by construction — decode there
+        # (raw+0x1D, the evidenced ARITH law) instead of failing.
+        if page_level:
+            s = "".join(chr(ord(c) + 0x1D) if (ord(c) < 0x20 and c not in "\t\n\r\x0c") else c
+                        for c in s)
+        else:
+            raise ValueError(
+                "WPH11 C0 control byte survived the repair table (fail-closed) — "
+                f"staged layer drifted off the F52 table of record: {s[:80]!r}")
     if (ACTIVE_SPEC_CODE == "4MB1"
             and any((ord(c) < 0x20 and c not in "\t\n\r\x0c") for c in s)):
         s = "".join((_ctl_note(hex(ord(c))) or " ") if (ord(c) < 0x20 and c not in "\t\n\r\x0c") else c
@@ -915,9 +1043,9 @@ def clean_lines(raw: str, keep_bare_numerals: bool = False):
 # module constant below is kept only as the chemistry-of-record reference.
 FOOTER_RE = re.compile(r"\(Total for Question (\d{1,2}) = (\d{1,2}) marks\)")
 QSTART_RE = re.compile(r"^\s*(\d{1,2})\s+([A-Za-z(].*)$")   # remainder must start alpha/'(' (indent-tolerant)
-L1_RE = re.compile(r"^\s*\(([a-h])\s*\)\s*(.*)$")
+L1_RE = re.compile(r"^\s*\*?\s*\(\s*([a-h])\s*\)\s*(.*)$")   # WPH11: the QoWC asterisk prefixes the marker (2019-06 16(c)); v0.37.0 (Wave F RUN-006): inner marker-cell padding tolerated — '*(  b )' (2019-10 13(b): the rulegen's positional reconstruction puts the staged layout spaces inside the parens; the QoWC star is the PDF-side recovery; same stray-padding class acknowledged MS-side via pdftotext '(a )' shapes)
 L2_RE = re.compile(r"^\s*\((i{1,3}|iv|v|vi{1,3})\s*\)\s+(.*)$")   # romans i..viii
-L2_INLINE_RE = re.compile(r"^\(([Ii]{1,3}|[Ii][Vv]|[Vv]|[Vv][Ii]{1,3})\s*\)\s+(.*)$")
+L2_INLINE_RE = re.compile(r"^\*?\s*\(([Ii]{1,3}|[Ii][Vv]|[Vv]|[Vv][Ii]{1,3})\s*\)\s+(.*)$")
 MARK_RE = re.compile(r"^\s*\((\d{1,2})\)\s*$")
 OPT_RE = re.compile(r"^\s*([A-E])\s+(\S.*?)\s*$")
 ROMAN = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii"]
@@ -936,11 +1064,95 @@ def strip_leading_command(text):
 
 
 def parse_mcq_block(lines):
-    """Return (choices, consumed_idx_set) for a consecutive A,B,C,... option run."""
+    """Return (choices, consumed_idx_set) for a consecutive A,B,C,... option run.
+
+    T-OEQ-IAL-PHYSICS-1 (Wave C, F-IAL-4 calibration, WPH11-gated): the IAL
+    Section A stems routinely OPEN with the article 'A' ('A sphere of weight
+    2.5 N floats...', 'A ball rolls off a table...', 'A student walked 12 km...')
+    — OPT_RE reads that stem line as a label-A option row, the run then breaks
+    on the second 'A' stem line (expect==1), and the part serves structured
+    with no choices: exactly the F-IAL-4 missed-MCQ class (2019-06 Q3-Q10).
+    The WPH11 law therefore selects the LAST complete A..D/E run in the part —
+    options print after the stem — instead of the first. Other lanes keep the
+    v0.15.0 first-run behavior byte-identically (chemistry parity law)."""
+    if ACTIVE_SPEC_CODE == "WPH11":
+        _bare_re = re.compile(r"^\s*([A-D])\s*$")
+        # the whole-label-strip row: 'A     B     C     D' — diagram/graph
+        # option rows print ALL labels on ONE line (2019-06 Q8/Q9 render)
+        _strip_re = re.compile(r"^\s*([A-E])(?:\s{2,}[A-E])+\s*$")
+        starts = [i for i, ln in enumerate(lines)
+                  if OPT_RE.match(ln) or _bare_re.match(ln) or _strip_re.match(ln)]
+        best = None
+        for si in starts:
+            run, consumed, expect = [], set(), 0
+            for j, ln in enumerate(lines):
+                if j < si:
+                    continue
+                m = OPT_RE.match(ln)
+                ms_ = _strip_re.match(ln)
+                mb = None if (m or ms_) else _bare_re.match(ln)
+                if ms_:
+                    labels = ms_.group(0).split()
+                    if (ord(labels[0]) - 65 == expect
+                            and all(ord(lab) - 65 == expect + k for k, lab in enumerate(labels))):
+                        # T-OEQ-IAL-PHYSICS-1: STRICT expected sequence — an
+                        # option-content letter riding the row (2022-10 Q8
+                        # 'A     E' where E is the elastic-energy SYMBOL of the
+                        # fraction option) must never masquerade as a label run
+                        for k, lab in enumerate(labels):
+                            run.append({"label": lab, "text_md": ""})
+                            consumed.add(j)
+                            expect += 1
+                        continue
+                if m and ord(m.group(1)) - 65 == expect:
+                    run.append({"label": m.group(1), "text_md": m.group(2).strip()})
+                    consumed.add(j)
+                    expect += 1
+                elif (mb and ord(mb.group(1)) - 65 == expect):
+                    # WPH11 bare-label option row (graph-curve / diagram options,
+                    # 2019-06 Q6/Q9 render) — the figure rides problem_md verbatim
+                    run.append({"label": mb.group(1), "text_md": ""})
+                    consumed.add(j)
+                    expect += 1
+                elif (m and len(run) == 3 and expect == 3
+                      and m.group(1) == run[0]["label"]):
+                    # repeat-first-label print-defect completion (F85 shape)
+                    run.append({"label": chr(65 + expect), "text_md": m.group(2).strip(),
+                                "_relabel": m.group(1)})
+                    consumed.add(j)
+                    expect += 1
+                elif run and expect < 4:
+                    # WPH11: stacked-fraction options interleave content rows
+                    # with the label rows (2019-06 Q7: numerator / 'A' /
+                    # denominator / 'B' ...); the label sequence continues
+                    # across content rows, which ride problem_md verbatim
+                    continue
+                elif run:
+                    break
+            if len(run) >= 3:
+                best = (run, consumed)   # keep scanning: the LAST complete run wins
+        if best is not None:
+            return best
+        return [], set()
     choices, consumed = [], set()
     expect = 0  # index into A,B,C,D,E
     for i, ln in enumerate(lines):
         m = OPT_RE.match(ln)
+        # T-OEQ-IAL-PHYSICS-1 (Wave C, F-IAL-4 calibration): the WPH11 Section
+        # A prints BARE-LABEL option rows when the options are graph curves or
+        # diagrams (2019-06 Q6/Q9 render: 'A'/'B'/'C'/'D' alone under the
+        # figure). OPT_RE demands text; without the bare acceptance the run is
+        # refused and the question served structured with no choices — the
+        # F-IAL-4 missed-MCQ class. The label row carries no text_md (the
+        # figure mention rides problem_md verbatim).
+        if (m is None and ACTIVE_SPEC_CODE == "WPH11"
+                and re.match(r"^\s*([A-D])\s*$", ln)):
+            lab = re.match(r"^\s*([A-D])\s*$", ln).group(1)
+            if ord(lab) - 65 == expect:
+                choices.append({"label": lab, "text_md": ""})
+                consumed.add(i)
+                expect += 1
+                continue
         if m and ord(m.group(1)) - 65 == expect:
             choices.append({"label": m.group(1), "text_md": m.group(2).strip()})
             consumed.add(i)
@@ -2695,6 +2907,12 @@ def main():
                     help="paper series folder, e.g. 2020-11 (baseline), 2019-06, 2020-01, 2021-06, 2022-06, 2024-06")
     ap.add_argument("--paper", default=None,
                     help="paper variant code (F34); defaults to the spec's default paper")
+    ap.add_argument("--enrichment", default=None,
+                    help="SOLUTION-ENRICH.json overlay path (v0.34.0 solution contract); "
+                         "default: the Official-ExamQuestion ledger of record when present")
+    ap.add_argument("--no-enrichment", action="store_true",
+                    help="disable the authored-solution overlay (proving-honest-missing mode; "
+                         "every part lands solution_status missing)")
     args = ap.parse_args()
     cfg = SPECS[args.spec]
     series = args.series
@@ -2708,6 +2926,18 @@ def main():
     ACTIVE_PUA_OVERRIDES = cfg.get("pua_overrides", {})
     ACTIVE_SPEC_CODE = cfg["spec_code"]
     ACTIVE_FOOTER_RE = re.compile(cfg["footer_re"])
+    # v0.34.0 solution contract: the authored-solution overlay of record.
+    global SOLUTION_ENRICH
+    SOLUTION_ENRICH = None
+    if not args.no_enrichment:
+        _enrich_path = (Path(args.enrichment) if args.enrichment
+                        else SCRIPTS_DIR.parent / "Official-ExamQuestion" / "SOLUTION-ENRICH.json")
+        if _enrich_path.exists():
+            SOLUTION_ENRICH = json.loads(_enrich_path.read_text()).get("entries", {})
+        elif args.enrichment:
+            raise SystemExit(f"--enrichment path does not exist: {_enrich_path}")
+        # absent default ledger -> no overlay; every part lands solution_status
+        # "missing" (honest, disclosed) — the contract never fabricates content.
     QP_PDF, MS_PDF = P["qp_pdf"], P["ms_pdf"]
     QP_TXT, MS_TXT = P["qp_txt"], P["ms_txt"]
     MANIFEST, OUT = P["manifest"], P["out"]
@@ -2747,9 +2977,18 @@ def main():
         doc_type_issue = "ms.pdf cover does not print a mark-scheme marker (archive mislabel suspected)"
     identity_ok = sha_ok and variant_ok and doc_type_issue is None
     paper_id = manifest["paper_id"]
+    # Wave E (RUN-005): manifest schema v1 (the specimen slice) omits
+    # series.normalized — the manifest's own series.type is the series of
+    # record then, disclosed in the G0 summary (the paper_id already carries
+    # it: wph11:specimen:WPH11/01).
+    series_norm = (manifest["series"].get("normalized")
+                   or manifest["series"].get("type")
+                   or "unknown-series")
+    series_norm_note = ("" if manifest["series"].get("normalized")
+                        else f"; manifest schema v1 omits series.normalized — series.type {series_norm!r} is the series of record (Wave E fallback law)")
     report["gates"].append({
         "gate": "G0-identity", "status": "PASS" if identity_ok else "FAIL",
-        "summary": f"paper_id={paper_id}; series={manifest['series']['normalized']}; "
+        "summary": f"paper_id={paper_id}; series={series_norm}{series_norm_note}; "
                    f"printed={manifest['series'].get('printed', 'n/a (manifest schema v2 omits it)')!r}; sha256 qp/ms match manifest: {sha_ok}; "
                    f"manifest variant {manifest_variant!r} == requested {paper!r}: {variant_ok}"
                    + (f"; G0-D: {doc_type_issue}" if doc_type_issue else ""),
@@ -2802,6 +3041,80 @@ def main():
     footers = [(i, int(m.group(1)), int(m.group(2)))
                for i, ln in enumerate(qp_lines) if (m := footer_re.search(ln))]
 
+    # ---- Wave E (RUN-005): the 01A Answer-Book apparatus law ----------------
+    # The WPH11/01A Answer-Book prints every question's '(Total for Question
+    # N = X mark)' footer TWICE: once on the question page of record, and once
+    # inside the answer-recording apparatus (pages 18+: the Section A answer
+    # grid — bare question number, empty checkbox rows A–D, the same footer —
+    # and the Section B write-in blocks). pdftotext serves both passes, which
+    # doubled the question census (38 questions, Σ 160/80). The render of
+    # record (evidence/wave-e/2025-10-01A_p19_answer-grid.png) shows the
+    # apparatus is the candidate's answer-recording chrome, not question
+    # content. Law: the FIRST footer occurrence per question number is the
+    # question of record; every subsequent occurrence is apparatus — its
+    # block (the lines from the previous footer up to and including the
+    # apparatus footer — for the first occurrence this spans the printed
+    # formula-sheet pages, a post-assembly tail that is never served) is
+    # blanked out of the assembly layer so it cannot pollute the real
+    # question regions (the interleaved apparatus pages sit BETWEEN real
+    # questions in Section B), and its marks are not recounted. Disclosed in
+    # the report whenever it bites.
+    _apparatus_skipped = []
+    _seen_footer_q = set()
+    _deduped_footers = []
+    _prev_fi = -1
+    _apparatus_ranges = []
+    for _fi, _fq, _fmk in footers:
+        if _fq in _seen_footer_q:
+            _apparatus_skipped.append(_fq)
+            _apparatus_ranges.append((_prev_fi + 1, _fi))
+        else:
+            _seen_footer_q.add(_fq)
+            _deduped_footers.append((_fi, _fq, _fmk))
+        _prev_fi = _fi
+    if _apparatus_skipped:
+        _lines_blanked = 0
+        for _lo, _hi in _apparatus_ranges:
+            for _k in range(_lo, min(_hi + 1, len(qp_lines))):
+                if qp_lines[_k].strip():
+                    qp_lines[_k] = ""
+                    _lines_blanked += 1
+        footers = _deduped_footers
+        report["answer_book_apparatus"] = {
+            "class": "01A Answer-Book answer-recording apparatus (Wave E RUN-005)",
+            "evidence": "evidence/wave-e/2025-10-01A_p19_answer-grid.png (empty checkbox grid rows + repeated footers; render-adjudicated)",
+            "footer_occurrences_skipped": len(_apparatus_skipped),
+            "apparatus_regions_blanked": len(_apparatus_ranges),
+            "lines_blanked": _lines_blanked,
+            "question_numbers": sorted(set(_apparatus_skipped)),
+        }
+
+    # ---- Wave E (RUN-005): the 01A part-marker law ---------------------------
+    # The 01A Answer-Book repeats the question number inside every part
+    # marker: the question pages print '13 (a) (i) Show that…' for the part
+    # '(a)(i)' (and '13 (a)(iii) …' without the inner space). The part parser
+    # matches bare '(a)'/'(i)' markers (L1_RE/L2_INLINE_RE), so the repeated-
+    # number shape left the Section B parts unparsed (parts_sum 3/10 …).
+    # Normalize in place: strip the leading question number and keep the
+    # marker groups ('13 (a) (i) Show' -> '(a) (i) Show'). The staged pages
+    # are the render of record (the repeated numbering is printed).
+    if paper == "01A" and ACTIVE_SPEC_CODE == "WPH11":
+        # the QoWC asterisk prefixes the whole marker row ('*16 (b) Discuss…'
+        # — 2026-06:01A 16(b)); keep it attached to the normalized marker.
+        # The staged marker rows carry leading layout indent ('  16 (a) …').
+        _am_re = re.compile(r"^\s*(\*?)(\d{1,2}) (\(\w+\)(?: ?\(\w+\))*)(\s.*)$")
+        _am_norm = 0
+        for _k, _ln in enumerate(qp_lines):
+            _am = _am_re.match(_ln)
+            if _am:
+                qp_lines[_k] = _am.group(1) + _am.group(3) + _am.group(4)
+                _am_norm += 1
+        if _am_norm:
+            report["answer_book_part_markers"] = {
+                "class": "01A repeated-number part markers (Wave E RUN-005)",
+                "lines_normalized": _am_norm,
+            }
+
     # ---- extraction --------------------------------------------------------
     # footer census: printed totals must exist for 1..N; a missing footer (seen in
     # 2019-06 Q7 — absent from the PDF text layer itself) splits the following
@@ -2834,7 +3147,7 @@ def main():
         seg = segment_question(qnum, [l for l in region if l.strip()])
         stem_md = re.sub(r"\s{2,}", " ", " ".join(seg["stem_lines"])).strip()
         questions_parts = []
-        if (cfg["spec_code"] == "4MB1"  # run-004 union: lane-guarded (physics sole parts keep the v0.19.0 path)
+        if (cfg.get("implicit_single_part")  # run-004 union (4MB1) + T-OEQ-IAL-PHYSICS-1 (WPH11 Section A): lane-flagged
                 and not seg["group_order"] and printed_total):
             # F65 (v0.16.0, igcse-maths-b-16 tranche-1): the maths-B QP prints
             # single-part questions with NO (a)/(b) markers — the marks appear
@@ -3272,7 +3585,14 @@ def main():
                     # and stay subject to the single-distinct-positive rule.
                     pos_sent = re.search(
                         r"(?<![A-Za-z])(?:the\s+)?(?:only\s+)?correct\s+answer\s+is\s+([A-E])\b(?!\s+not\b)", s)
-                    chosen = (pos or pos_sent)
+                    # T-OEQ-IAL-PHYSICS-1 (Wave C calibration, 2022-01 MS law):
+                    # the INVERTED sentence form '<L> is the only correct
+                    # answer' — letter-prefixed, authoritative, same standing
+                    # as the F36 sentence positive (the row asserts THIS
+                    # option; stray elimination-row letters cannot outrank it)
+                    pos_inv = re.match(
+                        r"^\s*([A-E])\s+is\s+(?:the\s+)?only\s+correct\b", s)
+                    chosen = (pos_inv or pos or pos_sent)
                     if chosen and chosen.group(1) in labels:
                         positives.append(chosen.group(1))
                     hit = m or g
@@ -3429,7 +3749,7 @@ def main():
     # both dropped to source_page None + crop-required downgrade before this
     # mirror). Same pattern as the F70 BEL-strip mirror.
     _tick_sub = re.compile(r"(?<=\bticks\s\()ü(?=\))")
-    page_norm = [norm(_tick_sub.sub("✓", normalize_pua(pg.get_text())).replace("\x07", "")) for pg in pdf]
+    page_norm = [norm(_tick_sub.sub("✓", normalize_pua(pg.get_text(), page_level=True)).replace("\x07", "")) for pg in pdf]
     # v0.10 (F41): OCR-covered pages contribute their prepared text to the
     # page-normalized index, so mentions on recovered pages anchor with real
     # page attribution.
@@ -3439,8 +3759,18 @@ def main():
             page_norm[e["page"] - 1] = norm(t.replace("\x07", ""))   # F70 parity
     # source-defect census: rasterized pages carry no text layer (seen in 2019-06:
     # 8 image-only pages; Q7 lost entirely, Q1/Q11/Q12/Q13/Q15 partly)
+    # v0.37.0 (Wave F RUN-006): PRINTED BLANK PAGES are a distinct class — the
+    # archive PDFs print their own blank filler pages ('BLANK PAGE' + page
+    # furniture, 2019-10 pp8/17/27); they carry no lost content and must not
+    # wear the F41 image-only label (the Wave-D/E 2019-10 G1 label
+    # 'image-only pages 8+27' was this misclassification — the real defect was
+    # the 13(b) marker padding, fixed by the L1_RE law). Blank pages are
+    # disclosed here and excluded from defect attribution.
     IMG_ONLY_CHARS = 40
-    image_only_pages = [i + 1 for i, pg in enumerate(pdf) if len(pg.get_text().strip()) < IMG_ONLY_CHARS]
+    _pg_texts = [pg.get_text() for pg in pdf]
+    blank_pages = [i + 1 for i, t in enumerate(_pg_texts) if "BLANK PAGE" in t.upper()]
+    image_only_pages = [i + 1 for i, t in enumerate(_pg_texts)
+                        if (i + 1) not in blank_pages and len(t.strip()) < IMG_ONLY_CHARS]
     ocr_covered = {e["page"] for e in ocr_pages}   # F41: recovered, not lost
     footer_page = {}
     for i, pg in enumerate(pdf):
@@ -4721,6 +5051,71 @@ def main():
                     f"A–D run required the next letter; completed per the "
                     f"canonical printed run — MS of record corroborates; F85)")
 
+    # ---- solution contract assembly (v0.34.0, T-OEQ-SOLUTION-CONTRACT-1) -----
+    # SOLUTION-CONTRACT.md S-L1..S-L6: the verbatim MS block relocates to
+    # official_mark_scheme.text_md (evidence of record, never deleted);
+    # solution_md becomes the SyllabAI-authored teaching explanation only —
+    # from the reviewed enrichment overlay when one exists, else honestly
+    # missing (never MS text, never fabricated). Provenance is explicit;
+    # authorship is never inferred from edit_status or placement.
+    def _part_slug(pn):
+        return pn.replace("(", "-").replace(")", "")
+
+    def _solution_provenance(entry):
+        return {
+            "authorship": "syllabai",
+            "creation_method": "authored",
+            "source_references": [
+                f"{series}/{paper} QP (extracted part of record)",
+                f"{series}/{paper} MS (marking evidence: official_mark_scheme.text_md)",
+                f"SOLUTION-ENRICH.json#{entry['_ledger_key']}",
+            ],
+            "review_status": entry.get("review"),
+            "reviewed_by": ("official_examq_enrich_verify.py V1–V7 fail-closed "
+                            "build-time verification + evidence packs "
+                            "(run_all 'enrich-verify' leg)"),
+            "reviewed_at": None,  # review of record is the battery receipt, not a per-entry timestamp
+            "validation_version": "enrich-verify/0.1",
+        }
+
+    for _q in doc_questions:
+        for _p in _q["parts"]:
+            _sol_old = (_p.get("solution_md") or "").strip() or None
+            _corr = []
+            for _e in (_p.get("edits") or []):
+                if isinstance(_e, dict) and "solution_md" in (_e.get("field") or ""):
+                    _corr.append({"tool": _e.get("tool"), "kind": _e.get("kind"),
+                                  "evidence_ref": _e.get("evidence_ref")})
+            _vt_sol = (_p.get("value_trace") or {}).get("solution")
+            if _vt_sol:
+                _corr.append({"tool": "value_trace.solution (F47 ledger transcription)",
+                              "kind": "ledger-transcription", "evidence_ref": _vt_sol})
+            _p["official_mark_scheme"] = {
+                "text_md": _sol_old,
+                "source_reference": (f"MS of record for {series}/{paper} "
+                                     f"(sha256 verified at G0 against manifest.yaml)") if _sol_old else None,
+                "source_page": None,  # block-level linkage of record; page granularity is a filed follow-up
+                "extraction_method": "pdf-text" if _sol_old else None,
+                "transcription_status": "verbatim" if _sol_old else None,
+                "correction_history": _corr,
+            }
+            _entry = None
+            if SOLUTION_ENRICH:
+                _entry = SOLUTION_ENRICH.get(
+                    f"{series}-{paper}:{_part_slug(_p['part_number'])}")
+                if _entry:
+                    _entry = dict(_entry)
+                    _entry["_ledger_key"] = f"{series}-{paper}:{_part_slug(_p['part_number'])}"
+            if (_entry and _entry.get("review") in SERVING_ALLOWED_REVIEW
+                    and (_entry.get("solutionMd") or "").strip()):
+                _p["solution_md"] = _entry["solutionMd"]
+                _p["solution_status"] = "authored_verified"
+                _p["solution_provenance"] = _solution_provenance(_entry)
+            else:
+                _p["solution_md"] = None
+                _p["solution_status"] = "missing"
+                _p.pop("solution_provenance", None)
+
     # ---- gates ---------------------------------------------------------------
     def gate(name, ok, summary, details=None):
         report["gates"].append({"gate": name, "status": "PASS" if ok else "FAIL",
@@ -4780,6 +5175,8 @@ def main():
     _g1_details = {"mismatches": g1_bad, "unattributed": unattributed_bad,
                    "inferred_totals": inferred_totals, "footer_gaps": footer_gaps,
                    "image_only_pages": content_img_pages, "count_expected": expect_q}
+    if blank_pages:
+        _g1_details["blank_pages"] = blank_pages   # v0.37.0 (Wave F RUN-006): the printed-blank-page census
     if sole_part_inferred:
         _g1_details["sole_part_marks_inferred"] = sole_part_inferred   # v0.17.0 disclosure
     report["gates"].append({
@@ -4847,6 +5244,29 @@ def main():
          {"violations": g2d_bad, "min_ratio": min(g2_ratios.values()) if g2_ratios else None})
 
     # G3 MCQ integrity
+    # Wave E (RUN-005): the WPH11 MCQ law — an MCQ part prints exactly A–D.
+    # A part typed multiple_choice whose parsed labels are a PARTIAL run is
+    # the table-rows class (2026-06 16(b): the three-row beam table
+    # 'A 0.40 / B 0.60 / C 1.40' under a 'Beam | Weight / N' header with a
+    # 'Deduce which beam' command and 5 marks of M1–M5 MS points): demote to
+    # the structured shape (disclosed through edits[] + the review queue) and
+    # let the census count only true printed-A–D parts.
+    _demoted = []
+    for q in doc_questions:
+        for p in q["parts"]:
+            if p.get("question_type") == "multiple_choice" and \
+                    [c["label"] for c in p.get("choices") or []] != ["A", "B", "C", "D"]:
+                _demoted.append(p["part_number"])
+                p["question_type"] = "structured"
+                p.setdefault("edits", []).append({
+                    "field": "question_type", "kind": "classification-correction",
+                    "tool": f"official_examq_extract.py v{CONVERTER_VERSION} (Wave E MCQ law)",
+                    "evidence_ref": (f"labels={[c['label'] for c in p.get('choices') or []]} — the WPH11 "
+                                     "MCQ law requires printed A–D; partial runs are the table-rows class "
+                                     "(the staged layer is the extraction of record)")})
+    for pn in _demoted:
+        report["review_queue"].append({"part": pn,
+                                       "reason": "partial option run demoted to structured (table-rows class, Wave E MCQ law)"})
     mcq = [p for q in doc_questions for p in q["parts"] if p["question_type"] == "multiple_choice"]
     g3_issues = []
     for p in mcq:
@@ -4949,10 +5369,26 @@ def main():
          f"{n_nospec} parts no-spec-point (terminal, documented per part)",
          {"violations": g6_bad, "allowed_gaps": sorted(cfg["allowed_gaps"])})
 
-    # G7 solution emission (v0.5): every linked part carries the verbatim MS
-    # block, and every mark_points split sums exactly to the part's marks.
+    # G7 solution contract (v0.34.0, T-OEQ-SOLUTION-CONTRACT-1): statuses
+    # explicit, authored content provenance-backed, no MS masquerade, official
+    # MS evidence preserved, mark_points sum law unchanged. G7 PASS = the
+    # solution CONTRACT is satisfied and every state is explicit — it does NOT
+    # mean the corpus is teaching-complete: missing solutions are disclosed
+    # per part in the coverage census + review queue (G8 owns readiness).
+    # The detectors are the shared module laws (official_examq_solution_contract.py).
+    def _prov_ok(p):
+        return _sc_provenance_ok(p, _sc_part_ident(series, paper, p["part_number"]))
+
     sol_parts = [p for p in parts_all if p.get("answer_status") == "linked"]
-    no_sol = [p["part_number"] for p in sol_parts if not p.get("solution_md")]
+    st_absent = [p["part_number"] for p in parts_all if p.get("solution_status") is None]
+    st_bad = [p["part_number"] for p in parts_all
+              if p.get("solution_status") is not None
+              and p["solution_status"] not in SOLUTION_STATUSES]
+    auth_parts = [p for p in parts_all if p.get("solution_status") == "authored_verified"]
+    prov_bad = [p["part_number"] for p in auth_parts if not _prov_ok(p)]
+    masq = [p["part_number"] for p in parts_all if _sc_masquerade(p)]
+    ev_seen = sum(1 for p in sol_parts
+                  if ((p.get("official_mark_scheme") or {}).get("text_md") or "").strip())
     sum_bad = []
     for p in parts_all:
         mp = p.get("mark_points")
@@ -4985,12 +5421,31 @@ def main():
                            "mp_texts": [ (m.get("text_md") or "")[:40] for m in mp ]})
             report["review_queue"].append({"part": p["part_number"],
                                            "reason": "mark-point answer gap: MPs are margin-note fragments / marks digit (MS answer is a printed drawing)"})
-    gate("G7-solution-emission", not no_sol and not sum_bad,
-         f"solution_md on {len(sol_parts) - len(no_sol)}/{len(sol_parts)} linked parts; "
-         f"mark_points sum == part marks everywhere: {not sum_bad}; "
-         f"MS marks-column digit read for {ms_seen} parts, agrees with QP marks on {ms_agree}; "
-         f"{len(mp_gap)} mark-point answer gaps (census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
-         {"missing_solution": no_sol, "sum_mismatches": sum_bad,
+    # the honest-coverage census: every linked part without an authored,
+    # serving-allowed teaching solution is disclosed on the record.
+    n_unauthored = len(sol_parts) - len([p for p in sol_parts
+                                         if p.get("solution_status") == "authored_verified"])
+    for p in sol_parts:
+        if p.get("solution_status") != "authored_verified":
+            report["review_queue"].append({
+                "part": p["part_number"],
+                "reason": f"solution contract: teaching solution {p.get('solution_status')} of record "
+                          f"(no serving-allowed authored explanation; official MS evidence preserved in official_mark_scheme)"})
+    gate("G7-solution-contract", (not st_absent and not st_bad and not prov_bad
+                                  and not masq and not sum_bad),
+         f"solution contract: solution_status explicit on "
+         f"{len(parts_all) - len(st_absent)}/{len(parts_all)} parts; authored_verified "
+         f"{len(auth_parts)} with valid provenance {len(auth_parts) - len(prov_bad)}/{len(auth_parts)}; "
+         f"MS masquerade {len(masq)} (0 lawful); official_mark_scheme evidence present on "
+         f"{ev_seen}/{len(sol_parts)} linked parts; mark_points sum == part marks everywhere: "
+         f"{not sum_bad}; MS marks-column digit read for {ms_seen} parts, agrees with QP marks "
+         f"on {ms_agree}; authored teaching coverage {len(auth_parts)}/{len(sol_parts)} linked parts "
+         f"({n_unauthored} missing disclosed per part); {len(mp_gap)} mark-point answer gaps "
+         f"(census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
+         {"missing_solution_status": st_absent, "bad_solution_status": st_bad,
+          "provenance_violations": prov_bad, "ms_masquerade": masq,
+          "evidence_blocks": ev_seen, "authored_verified": len(auth_parts),
+          "missing_sum": sum_bad,
           "ms_marks_seen": ms_seen, "ms_marks_agree": ms_agree,
           "ms_marks_disagree": ms_disagree, "mp_answer_gap": mp_gap})
 
@@ -5000,11 +5455,11 @@ def main():
         "generator": f"official_examq_extract.py v{CONVERTER_VERSION} (ADR-039) series={series} paper={paper}",
         "paper_id": paper_id,
         "source": {"qp_sha256": qp_sha, "ms_sha256": ms_sha,
-                   "series": manifest["series"]["normalized"],
+                   "series": series_norm,
                    "printed": manifest["series"].get("printed"),
                    "archive": [m["source"]["archive"] for m in manifest["materials"]]},
         "paper_info": {"code": manifest["paper"]["official_reference"],
-                       "session": manifest["series"]["normalized"],
+                       "session": series_norm,
                        "total_marks": total,
                        "course_id": cfg["course_id"]},
         "questions": [{
@@ -5095,6 +5550,154 @@ def main():
         next(p for q in nc3["questions"] for p in q["parts"])["spec_point_codes"] = [cfg["nc_fake_code"]]
         g6_nc = any(c not in registry for q in nc3["questions"] for p in q["parts"] for c in p["spec_point_codes"])
         nc_results.append({"id": "N3-fake-spec-code", "expected_gate": "G6", "detected": g6_nc})
+
+    # ---- solution-contract controls (v0.34.0, T-OEQ-SOLUTION-CONTRACT-1) -----
+    # Deterministic detectors = the shared module laws
+    # (official_examq_solution_contract.py), applied to synthetic mutations of
+    # the topic of record. A control counts only when its target exists; an
+    # inapplicable control reports applicable=False (never a silent vacuous
+    # PASS — the F104 law).
+    def _nc_prov_ok(p):
+        return _sc_provenance_ok(p, _sc_part_ident(series, paper, p["part_number"]))
+
+    _nc_linked = [p for p in flat_parts if p.get("answer_status") == "linked"]
+    # N4: a verbatim MS block placed in solution_md must be DETECTED.
+    # T-OEQ-IAL-PHYSICS-1: the N5 paraphrase-resistance test (one-word swap)
+    # only preserves the ≥0.95 5-gram containment signature on blocks of
+    # ≥104 words (0.05·n ≥ 5.2 destroyed grams) — on shorter blocks the swap
+    # legitimately drops BELOW the masquerade threshold and the control would
+    # report a false MISS. Target selection therefore takes the LONGEST MS-
+    # evidence block (the law under test bites where its signature survives);
+    # a corpus whose longest block is still <104 words reports the control
+    # honestly inapplicable (the F104 law), never a vacuous pass.
+    _nc_ev_parts = [p for p in _nc_linked
+                    if ((p.get("official_mark_scheme") or {}).get("text_md") or "").strip()]
+    _n4_tgt = (max(_nc_ev_parts,
+                   key=lambda p: len(((p.get("official_mark_scheme") or {}).get("text_md") or "").split()))
+               if _nc_ev_parts else None)
+    if _n4_tgt is not None and len(((_n4_tgt.get("official_mark_scheme") or {}).get("text_md") or "").split()) < 104:
+        _n4_tgt = None   # the N5 leg cannot stress the containment signature here
+    if _n4_tgt is not None:
+        nc4 = copy.deepcopy(topic)
+        _t4 = next(pp for q in nc4["questions"] for pp in q["parts"] if pp["part_number"] == _n4_tgt["part_number"])
+        _t4["solution_md"] = _t4["official_mark_scheme"]["text_md"]
+        _t4["solution_status"] = "authored_verified"
+        _t4["solution_provenance"] = {"authorship": "syllabai", "creation_method": "authored",
+                                      "source_references": [_sc_part_ident(series, paper, _t4["part_number"])],
+                                      "review_status": "authored-r0", "reviewed_by": "negative-control"}
+        nc_results.append({"id": "N4-ms-verbatim-in-solution_md",
+                           "expected_gate": "G7/masquerade", "applicable": True,
+                           "detected": _sc_masquerade(_t4)})
+    else:
+        nc_results.append({"id": "N4-ms-verbatim-in-solution_md",
+                           "expected_gate": "G7/masquerade", "applicable": False, "detected": None})
+    # N5: a lightly adapted MS block (one-word substitution) in solution_md
+    # must still be DETECTED (the paraphrase-resistant containment law).
+    if _n4_tgt is not None:
+        nc5 = copy.deepcopy(topic)
+        _t5 = None
+        for _q5 in nc5["questions"]:
+            for _pp5 in _q5["parts"]:
+                if _pp5["part_number"] == _n4_tgt["part_number"]:
+                    _t5 = _pp5
+                    break
+            if _t5 is not None:
+                break
+        _words = _t5["official_mark_scheme"]["text_md"].split()
+        _i = next((j for j in range(len(_words)) if len(_words[j]) > 4 and _words[j].isalpha()), None)
+        if _i is not None:
+            _words[_i] = "qxqqx"
+            _t5["solution_md"] = " ".join(_words)
+            _t5["solution_status"] = "authored_verified"
+            _t5["solution_provenance"] = {"authorship": "syllabai", "creation_method": "authored",
+                                          "source_references": [_sc_part_ident(series, paper, _t5["part_number"])],
+                                          "review_status": "authored-r0", "reviewed_by": "negative-control"}
+            nc_results.append({"id": "N5-adapted-ms-in-solution_md",
+                               "expected_gate": "G7/masquerade", "applicable": True,
+                               "detected": _sc_masquerade(_t5)})
+        else:
+            nc_results.append({"id": "N5-adapted-ms-in-solution_md",
+                               "expected_gate": "G7/masquerade", "applicable": False, "detected": None})
+    # N6: authored_verified with no review provenance must FAIL the provenance law.
+    if _nc_linked:
+        nc6 = copy.deepcopy(topic)
+        _t6 = next(pp for q in nc6["questions"] for pp in q["parts"] if pp["part_number"] == _nc_linked[0]["part_number"])
+        _t6["solution_status"] = "authored_verified"
+        _t6["solution_provenance"] = {}
+        nc_results.append({"id": "N6-authored-without-provenance",
+                           "expected_gate": "G7/provenance", "applicable": True,
+                           "detected": not _nc_prov_ok(_t6)})
+    # N7: a part with NO solution_status must FAIL the explicit-status law.
+    if _nc_linked:
+        nc7 = copy.deepcopy(topic)
+        _t7 = next(pp for q in nc7["questions"] for pp in q["parts"] if pp["part_number"] == _nc_linked[0]["part_number"])
+        _t7.pop("solution_status", None)
+        nc_results.append({"id": "N7-status-missing-cannot-pass",
+                           "expected_gate": "G7/explicit-status", "applicable": True,
+                           "detected": _t7.get("solution_status") is None})
+    # N8: a mark_points total that diverges from the part marks must FAIL the sum law.
+    # Wave E (RUN-005): the control targets only REAL point dicts. A part whose
+    # mark_points is a list carrying a non-dict entry (the parse yielded no
+    # point) is disclosed to the review queue, never used as a control target.
+    _mp_defects = [p["part_number"] for p in parts_all
+                   if isinstance(p.get("mark_points"), list) and p["mark_points"]
+                   and not isinstance(p["mark_points"][0], dict)]
+    for _pn in _mp_defects:
+        report["review_queue"].append({
+            "part": _pn,
+            "reason": "mark_points parse produced no point dict (the linked MS block yielded no parseable point) — disclosed, not fabricated"})
+    _mp_pool = [pp for q in topic["questions"] for pp in q["parts"]
+                if isinstance(pp.get("mark_points"), list) and pp["mark_points"]
+                and isinstance(pp["mark_points"][0], dict)
+                and pp.get("marks") is not None] if (_nc_linked and any(p.get("mark_points") for p in _nc_linked)) else []
+    if _mp_pool:
+        nc8 = copy.deepcopy(topic)
+        _t8 = next(pp for q in nc8["questions"] for pp in q["parts"]
+                   if isinstance(pp.get("mark_points"), list) and pp["mark_points"]
+                   and isinstance(pp["mark_points"][0], dict)
+                   and pp.get("marks") is not None)
+        _t8["mark_points"][0]["marks"] = (_t8["mark_points"][0]["marks"] or 0) + 1
+        _sum_bad = sum(x["marks"] for x in _t8["mark_points"]) != _t8["marks"]
+        nc_results.append({"id": "N8-mark-point-sum-divergence",
+                           "expected_gate": "G7/sum-law", "applicable": True,
+                           "detected": _sum_bad})
+    # N9: provenance citing ANOTHER part's identity must FAIL the identity law.
+    if _nc_linked:
+        nc9 = copy.deepcopy(topic)
+        _t9 = next(pp for q in nc9["questions"] for pp in q["parts"] if pp["part_number"] == _nc_linked[0]["part_number"])
+        _t9["solution_status"] = "authored_verified"
+        _t9["solution_provenance"] = {"authorship": "syllabai", "creation_method": "authored",
+                                      "source_references": [f"{series}-{paper}:WRONG-PART"],
+                                      "review_status": "authored-r0", "reviewed_by": "negative-control"}
+        nc_results.append({"id": "N9-wrong-part-linkage",
+                           "expected_gate": "G7/provenance-identity", "applicable": True,
+                           "detected": not _nc_prov_ok(_t9)})
+    # P1/P2/P3 (positive controls): a genuine authored part passes provenance +
+    # masquerade laws; the MS evidence stays accessible; factual overlap with
+    # the MS (same answer tokens) is NOT itself a violation.
+    _auth_real = [p for p in flat_parts if p.get("solution_status") == "authored_verified"]
+    if _auth_real:
+        _p1 = _auth_real[0]
+        _shares_answer = False
+        _sol_toks = set(re.sub(r"[^a-z0-9\s]", " ", (_p1.get("solution_md") or "").lower()).split())
+        _ev_toks = set(re.sub(r"[^a-z0-9\s]", " ", (((_p1.get("official_mark_scheme") or {}).get("text_md")) or "").lower()).split())
+        if _ev_toks:
+            _common = _sol_toks & _ev_toks
+            _shares_answer = any(len(t) >= 3 for t in _common)
+        nc_results.append({"id": "P1-authored-passes", "expected_gate": "G7", "positive": True,
+                           "detected": _nc_prov_ok(_p1) and not _sc_masquerade(_p1)})
+        nc_results.append({"id": "P2-ms-evidence-accessible", "expected_gate": "G7", "positive": True,
+                           "detected": bool(((_p1.get("official_mark_scheme") or {}).get("text_md") or "").strip()
+                                            or _p1.get("answer_status") != "linked")})
+        nc_results.append({"id": "P3-factual-overlap-allowed", "expected_gate": "G7", "positive": True,
+                           "detected": _shares_answer and not _sc_masquerade(_p1)})
+    else:
+        nc_results.append({"id": "P1-authored-passes", "expected_gate": "G7", "positive": True,
+                           "applicable": False, "detected": None})
+        nc_results.append({"id": "P2-ms-evidence-accessible", "expected_gate": "G7", "positive": True,
+                           "applicable": False, "detected": None})
+        nc_results.append({"id": "P3-factual-overlap-allowed", "expected_gate": "G7", "positive": True,
+                           "applicable": False, "detected": None})
     report["negative_controls"] = nc_results
     report["mcq_keys_applied"] = mcq_keys_applied
     report["ms_link_overrides_applied"] = ms_link_applied
@@ -5119,6 +5722,34 @@ def main():
                        "probable SymbolMT private-use operators (×/÷ class) between numeric terms; "
                        "font-trace + page-render adjudication owed before these serve as operators")})
     OUT.mkdir(parents=True, exist_ok=True)
+    # Wave E (RUN-005): the post-control corpus integrity re-check (fail-closed).
+    # The N-family controls must only ever touch deep copies; a control that
+    # mutates the served topic would poison topic.json/questions.md AFTER the
+    # gates evaluated (the Wave-D defect of record: the N8 selector's
+    # free-variable target bumped the last part's mark_points by +1 in the
+    # served corpus of every landed slice while G7 had already passed).
+    _post_sum_bad = []
+    for q in topic["questions"]:
+        for p in q["parts"]:
+            mp = p.get("mark_points")
+            if mp and p.get("marks") is not None:
+                try:
+                    _s = sum(x["marks"] for x in mp)
+                except TypeError:
+                    _post_sum_bad.append({"part": p["part_number"], "issue": "mark_points carry a non-numeric marks entry"})
+                    continue
+                if _s != p["marks"]:
+                    _post_sum_bad.append({"part": p["part_number"], "mp_sum": _s, "marks": p["marks"]})
+    if _post_sum_bad:
+        report["gates"].append({
+            "gate": "G7-solution-contract", "status": "FAIL",
+            "summary": "post-control sum-law re-check FAILED: the served corpus diverged after the "
+                       "negative controls ran (the controls must never mutate the served topic) — "
+                       "aborting before the corpus dump (fail-closed)",
+            "details": {"violations": _post_sum_bad}})
+        print("POST-CONTROL SUM-LAW FAIL — aborting before dump (fail-closed, Wave E law)")
+        json.dump(report, sys.stdout, indent=1)
+        return 1
     (OUT / "topic.json").write_text(json.dumps(topic, indent=1, ensure_ascii=False))
     (OUT / "validation-report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False))
     write_questions_md(topic, OUT / "questions.md")
@@ -5180,8 +5811,16 @@ def write_questions_md(topic, path):
                 else:
                     out += [f"> 🖼 crop required: {a['mention']} (qp.pdf p.{a['page']})", ""]
             if p.get("solution_md"):
-                out += ["", "**Mark scheme answer**", ""]
-                out += ["> " + ln for ln in p["solution_md"].splitlines()]
+                out += ["", "**Worked solution (SyllabAI-authored)**", ""]
+                out += [ln for ln in p["solution_md"].splitlines()]
+                out += [""]
+            elif p.get("solution_status"):
+                out += ["", f"*Worked solution: `{p['solution_status']}` of record — no serving-allowed "
+                            f"authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official "
+                            f"mark scheme below is grading evidence, not the teaching solution).*", ""]
+            if ((p.get("official_mark_scheme") or {}).get("text_md") or "").strip():
+                out += ["", "**Official mark scheme (evidence of record)**", ""]
+                out += ["> " + ln for ln in p["official_mark_scheme"]["text_md"].splitlines()]
                 out += [""]
                 for pt in p.get("mark_points") or []:
                     out += [f"- **({pt['marks']})** {pt['text_md'].splitlines()[0]}"]

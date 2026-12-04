@@ -1,6 +1,6 @@
 # 4CH1/1C — 2023-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2023-01:4CH1/1C` · qp sha256 `f25bac612af935d7…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2023-01:4CH1/1C` · qp sha256 `f25bac612af935d7…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -15,7 +15,14 @@ Complete the diagram to show how particles are arranged in the liquid state.
 ![diagram — official paper figure (qp.pdf p.3) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Particles should be close together, touching in a random arrangement, and filling the box from the bottom.
+
+For the liquid state, particles should be drawn close together with most particles touching. They should fill the box from the bottom in a random arrangement with at least two rows of particles. The particles should not be in a regular pattern as they are in a solid, and they should occupy the entire volume of the container, unlike in a gas where particles are spread out.
+
+
+**Official mark scheme (evidence of record)**
 
 > particles should be close together and should fill ALLOW particles filling
 > from the bottom of the box, most particles should the whole box
@@ -32,7 +39,14 @@ Complete the diagram to show how particles are arranged in the liquid state.
 Identify the state of matter that contains particles with the least energy.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Solid.
+
+The solid state contains particles with the least energy. In a solid, particles are tightly packed in a fixed arrangement and can only vibrate in place. As energy increases, particles move more freely, transitioning to liquid and then gas states where they have greater freedom of movement and higher energy.
+
+
+**Official mark scheme (evidence of record)**
 
 > solid
 
@@ -45,7 +59,14 @@ The table shows two changes of state. Complete the table by giving the name of e
 ![table — official paper figure (qp.pdf p.3)](assets/asset_1_b_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** solid to liquid = melting; solid to gas = sublimation.
+
+When a substance changes from solid to liquid, the process is called melting. When a substance changes directly from solid to gas without passing through the liquid phase, the process is called sublimation.
+
+
+**Official mark scheme (evidence of record)**
 
 > solid to liquid melting
 > solid to gas sublimation ALLOW subliming
@@ -57,7 +78,14 @@ The table shows two changes of state. Complete the table by giving the name of e
 Explain why hot water evaporates more quickly than cold water.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Hot water evaporates more quickly than cold water because the particles in hot water have more kinetic energy and can more easily overcome the intermolecular forces between them.
+
+Hot water particles have more kinetic energy than cold water particles, causing them to move faster. This increased energy allows the particles to break the intermolecular forces holding them together in the liquid state and escape into the gas phase more easily, resulting in faster evaporation.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links the two points.
 > M1 (particles / molecules have) more (kinetic) ALLOW hot water has
@@ -98,15 +126,22 @@ Which of these is the formula of a molecule of an element?
 - **(D)** H₂O
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> B (Cl2)
+**Answer: B.**
+
+Cl₂ is the formula of a molecule of an element because chlorine is an element that exists as diatomic molecules (two chlorine atoms bonded together). Option A is incorrect because O represents individual oxygen atoms, not molecules. Option C is incorrect because HCl is a compound made of hydrogen and chlorine. Option D is incorrect because H₂O is a compound made of hydrogen and oxygen.
+
+
+**Official mark scheme (evidence of record)**
+
+> B (Cl₂)
 > A is not the correct answer as the symbol O is for
 > atoms of oxygen not molecules
 > C is not the correct answer as HCl is a compound
-> D is not the correct answer as H2O is a compound
+> D is not the correct answer as H₂O is a compound
 
-- **(1)** Answer B: Cl2
+- **(1)** Answer B: Cl₂
 
 ### 2(b) [1]
 
@@ -118,7 +153,14 @@ Which method can be used to separate an insoluble solid from a liquid?
 - **(D)** simple distillation
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.**
+
+Filtration is the method used to separate an insoluble solid from a liquid because it uses a filter to trap the solid while allowing the liquid to pass through. Option A is incorrect because crystallization is used to separate a dissolved solid from a solution, not an insoluble solid. Option B is incorrect because evaporation would leave the solid behind but doesn't effectively separate it in the same way filtration does. Option D is incorrect because simple distillation is used to separate a liquid from a dissolved solid or to separate liquids with different boiling points.
+
+
+**Official mark scheme (evidence of record)**
 
 > C (filtration)
 > A is not the correct answer as crystallisation is not
@@ -135,7 +177,13 @@ Which method can be used to separate an insoluble solid from a liquid?
 Give the name of a method used to separate a mixture of liquids with different boiling points.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: fractional distillation.**
+The liquids have different boiling points, so heat the mixture in a fractionating column: the vapour of the lower-boiling liquid rises up the column, condenses and is collected separately from the liquid left behind. Simple distillation without the column only separates a solvent from a solution, not two mixed liquids.
+
+
+**Official mark scheme (evidence of record)**
 
 > fractional distillation REJECT distillation
 > REJECT simple distillation
@@ -152,7 +200,14 @@ Which equation gives the correct state symbols for a process that occurs in the 
 - **(D)** X(s)                               → X(aq)  ✔
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D — X(s) → X(aq).**
+The crystal of X begins as the solid X(s). After a day it has dissolved in the water, so its particles are spread throughout the liquid as an aqueous solution, X(aq) — exactly what the state symbol (aq) means.
+Why the others fail: A ends at X(l), but the solid does not melt — it never becomes a pure liquid sample of X. B ends at X(g), but nothing turns into a gas in the beaker. C runs X(aq) → X(s), the reverse of what happens — that would show X crystallising back out of its solution.
+
+
+**Official mark scheme (evidence of record)**
 
 > D (X(s) → X(aq))
 > A is not the correct answer as (l) is not the correct
@@ -174,7 +229,14 @@ Which other process occurs in the beaker?
 - **(D)** sublimation
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C.**
+
+Diffusion occurs in the beaker as the particles of substance X spread out and mix with the water molecules. Option A is incorrect because boiling does not occur as there is no indication of rapid vaporization. Option B is incorrect because condensation does not occur as there is no indication of vapor turning back to liquid. Option D is incorrect because sublimation does not occur as the solid is not turning directly into a gas.
+
+
+**Official mark scheme (evidence of record)**
 
 > C (diffusion)
 > A is not the correct answer as boiling does not
@@ -193,17 +255,24 @@ After one day the student does two tests on the liquid in the beaker. The table 
 ![table — official paper figure (qp.pdf p.5)](assets/asset_2_d_iii_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: potassium sulfate / K₂SO₄.**
+
+The lilac flame in the flame test indicates the presence of potassium ions (K⁺). The white precipitate when acidified barium chloride is added indicates the presence of sulfate ions (SO₄²⁻). Therefore, substance X must be potassium sulfate (K₂SO₄).
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 potassium / K+ potassium sulfate scores 2
-> M2 sulfate / SO42- K2SO4 scores 2
+> M2 sulfate / SO₄²⁻ K₂SO₄ scores 2
 > KSO4 alone scores 1
 > ALLOW in either order
 > If name correct ignore
 > incorrect formula
 
 - **(1)** potassium / K+ potassium sulfate scores 2
-- **(1)** sulfate / SO42- K2SO4 scores 2
+- **(1)** sulfate / SO₄²⁻ K₂SO₄ scores 2
 
 
 ## Question 3 (6 marks)
@@ -217,7 +286,14 @@ This question is about gases.
 Name the gas that is about 1% of dry air by volume.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: argon / Ar.**
+
+The gas that makes up about 1% of dry air by volume is argon. This is a noble gas (Group 0) and is the third most abundant gas in Earth's atmosphere after nitrogen and oxygen.
+
+
+**Official mark scheme (evidence of record)**
 
 > argon / Ar
 
@@ -233,7 +309,13 @@ Which is the most abundant gas in dry air by volume?
 - **(D)** oxygen
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C — nitrogen.**
+Nitrogen is the most abundant gas in dry air, making up nearly four-fifths of it by volume; oxygen comes second and everything else is only a trace gas. A (carbon dioxide) and B (methane) are present in tiny amounts, and D (oxygen), though second highest, is still far less abundant than nitrogen.
+
+
+**Official mark scheme (evidence of record)**
 
 > C (nitrogen)
 > A is not correct because nitrogen is more abundant
@@ -250,11 +332,18 @@ Which is the most abundant gas in dry air by volume?
 Some of the iron wool rusts. Give the chemical name for rust.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: (hydrated) iron (III) oxide.**
+
+Rust is the chemical name for hydrated iron(III) oxide. It forms when iron reacts with oxygen and water in the presence of air. The chemical formula is Fe₂O₃, though it often contains water molecules as well, which is why it's called hydrated iron(III) oxide.
+
+
+**Official mark scheme (evidence of record)**
 
 > (hydrated) iron (III) oxide REJECT other oxidation
 > states
-> ALLOW Fe2O3
+> ALLOW Fe₂O₃
 > IGNORE iron oxide
 
 - **(1)** (hydrated) iron (III) oxide REJECT other oxidation
@@ -264,7 +353,14 @@ Some of the iron wool rusts. Give the chemical name for rust.
 Give a reason why neon does not react with the iron wool.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Neon has a full outer shell of electrons.**
+
+Neon is a noble gas (Group 0 element) and has a complete outer shell of eight electrons. This stable electron configuration means neon does not lose, gain, or share electrons easily, making it unreactive and therefore unable to react with the iron wool.
+
+
+**Official mark scheme (evidence of record)**
 
 > (neon) has a full outer shell (of electrons) ALLOW (neon) is
 > unreactive / inert /has 8
@@ -283,7 +379,18 @@ The table shows the student’s results. initial length of column of gas 75 mm f
 ![table — official paper figure (qp.pdf p.7)](assets/asset_3_b_iii_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: percentage of oxygen = 60%.**
+
+*Step 1:* Calculate the change in length of the gas column, which represents the volume of oxygen that reacted with the iron wool:
+75 mm - 30 mm = 45 mm
+
+*Step 2:* Calculate the percentage of oxygen in the original mixture by dividing the change in length by the initial length and multiplying by 100:
+(45 ÷ 75) × 100 = 60%
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 75 − 30 OR 45 (mm)
 > M2 (45 ÷ 75 × 100) = 60(%) ALLOW ecf from M1
@@ -309,7 +416,16 @@ Explain two mistakes that the student makes when setting up the apparatus. 1 2
 ![apparatus — official paper figure (qp.pdf p.8) — shared with asset_4_a_apparatus_stem](assets/asset_4_a_apparatus_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: The baseline has been drawn in ink, and the water level is above the food colouring A.**
+
+1. The baseline has been drawn in ink, which will interfere with or contaminate the results. This is because the ink is soluble and will move up the paper, potentially producing other colors or getting mixed up with the dye A, affecting the results.
+
+2. The water level is above the food colouring A, which means A will mix with or dissolve in the water. This will wash off the paper and prevent proper separation of the dyes during chromatography.
+
+
+**Official mark scheme (evidence of record)**
 
 > 4
 > M1 baseline has been drawn in ink ALLOW baseline is not
@@ -338,7 +454,18 @@ Explain two mistakes that the student makes when setting up the apparatus. 1 2
 Complete the chromatogram for food colouring A by adding and labelling the dyes. A
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: A spot about ¼ of the way up the paper labelled 'yellow' and a spot about ½ of the way up the paper labelled 'blue'.**
+
+*Step 1:* Draw one spot approximately ¼ of the way between the baseline and the solvent front (top of the paper).
+
+*Step 2:* Draw another spot approximately ½ of the way between the baseline and the solvent front.
+
+*Step 3:* Label the lower spot (closer to the baseline) as 'yellow' and the higher spot (further from the baseline) as 'blue', corresponding to their Rf values of 0.25 and 0.50 respectively.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 one spot about ¼ of the way between the ALLOW answers that
 > baseline and the top of the paper / solvent front show solvent front
@@ -354,7 +481,14 @@ Complete the chromatogram for food colouring A by adding and labelling the dyes.
 Give a reason why the blue dye has a larger R f value than the yellow dye.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: The blue dye is more soluble in water than the yellow dye.**
+
+The blue dye has a larger Rf value (0.50) compared to the yellow dye (0.25) because the blue dye is more soluble in the water solvent. In chromatography, more soluble components travel further up the paper, resulting in a higher Rf value.
+
+
+**Official mark scheme (evidence of record)**
 
 > the blue food colouring/it is more soluble (in water)
 > ORA as long as yellow food colouring is referred to IGNORE blue colour/it
@@ -377,10 +511,16 @@ A student investigates the reactivities of four metals, aluminium, magnesium, co
 Name the substance that causes the brown coating on the magnesium.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: copper.**
+The brown coating is copper metal, Cu. Magnesium is the more reactive metal, so magnesium atoms give electrons to Cu²⁺ ions from the copper(II) sulfate solution; those ions become neutral copper atoms, which build up as the brown coating on the ribbon. The coating is the neutral metal, not the ions.
+
+
+**Official mark scheme (evidence of record)**
 
 > copper ALLOW Cu
-> REJECT copper(II) /Cu2+
+> REJECT copper(II) /Cu²⁺
 
 - **(1)** copper ALLOW Cu
 
@@ -389,12 +529,19 @@ Name the substance that causes the brown coating on the magnesium.
 State why there is no change with magnesium sulfate solution.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: magnesium cannot displace itself from the solution.**
+
+There is no change with magnesium sulfate solution because magnesium cannot displace magnesium ions from a solution containing its own ions. A metal can only displace another metal from a compound if it is more reactive than that metal. Since magnesium is reacting with its own ions, no reaction occurs.
+
+
+**Official mark scheme (evidence of record)**
 
 > magnesium cannot displace itself ALLOW magnesium does
 > not react with
 > magnesium sulfate
-> /magnesium ions /Mg2+
+> /magnesium ions /Mg²⁺
 > IGNORE magnesium
 > does not react with
 > magnesium /itself
@@ -406,7 +553,18 @@ State why there is no change with magnesium sulfate solution.
 Use the information from both tables to deduce the order of reactivity of aluminium, magnesium, copper and metal X. most reactive least reactive
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: magnesium, aluminium/metal X, copper**
+
+*Step 1:* From Table 1, magnesium displaces both aluminium and copper from their sulfate solutions (forming grey and brown coatings respectively), but does not displace metal X (no coating mentioned). This indicates magnesium is more reactive than aluminium and copper.
+
+*Step 2:* From Table 2, metal X displaces copper from copper(II) sulfate (forming a brown coating) but does not displace aluminium or magnesium from their sulfate solutions. This indicates metal X is more reactive than copper but less reactive than aluminium and magnesium.
+
+*Step 3:* Combining these observations, the order of reactivity from most reactive to least reactive is: magnesium, aluminium/metal X, copper.
+
+
+**Official mark scheme (evidence of record)**
 
 > magnesium /Mg ALLOW 1 mark if
 > aluminium /Al aluminium and X are
@@ -422,7 +580,14 @@ Use the information from both tables to deduce the order of reactivity of alumin
 Give a possible identity for metal X.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: zinc / iron**
+
+Metal X must be less reactive than magnesium and aluminium but more reactive than copper. Both zinc and iron fit this reactivity order, as they are above copper in the reactivity series but below aluminium and magnesium.
+
+
+**Official mark scheme (evidence of record)**
 
 > zinc / iron ALLOW all other valid
 > answers
@@ -431,21 +596,30 @@ Give a possible identity for metal X.
 
 ### 5(c) [2]
 
-This ionic equation represents the reaction between magnesium and aluminium nitrate. 3Mg(s) + 2Al3+(aq) → 3Mg2+(aq) + 2Al(s) Explain, in terms of electrons, which species acts as a reducing agent in this reaction.
+This ionic equation represents the reaction between magnesium and aluminium nitrate. 3Mg(s) + 2Al³⁺(aq) → 3Mg²⁺(aq) + 2Al(s) Explain, in terms of electrons, which species acts as a reducing agent in this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: magnesium acts as the reducing agent as it donates electrons to the aluminium ions.**
+
+*Step 1:* In the reaction 3Mg(s) + 2Al³⁺(aq) → 3Mg²⁺(aq) + 2Al(s), magnesium metal (Mg) loses electrons to form magnesium ions (Mg²⁺), while aluminium ions (Al³⁺) gain electrons to form aluminium metal (Al).
+
+*Step 2:* A reducing agent is a species that donates electrons to another species. Since magnesium donates electrons to the aluminium ions, causing them to be reduced, magnesium acts as the reducing agent in this reaction.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links the two points
 > M1 magnesium /Mg (is the reducing agent)
 > M2 magnesium /Mg donates electrons (causing Al 3+ ALLOW magnesium / Mg
 > ions to be reduced) gives (away) / loses
-> electrons (causing Al3+
-> to be reduced) /Al3+
+> electrons (causing Al³⁺
+> to be reduced) /Al³⁺
 > gains electrons
 > No M2 if reference to
 > aluminium/Al instead of
-> aluminium ions/Al3+
+> aluminium ions/Al³⁺
 > IGNORE Mg is oxidised
 > M2 dep on M1
 
@@ -469,7 +643,16 @@ This is the structure of a monomer. What is the name of this monomer?
 ![structure of the monomer (chloroethene) — official paper figure (qp.pdf p.12)](assets/asset_6_a_monomer.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B.**
+
+Chloroethene is the correct name for the monomer shown. The structure has two carbon atoms with a double bond between them and one chlorine atom attached, which matches the formula H₂C=CHCl, commonly known as chloroethene.
+
+Option A (chloroethane) is incorrect because chloroethane has the formula CH₃CH₂Cl and contains no double bond. Option C (chloropropane) is incorrect because it would have three carbon atoms, while this monomer only has two. Option D (chloropropene) is incorrect because it would have three carbon atoms, not two as shown in the structure.
+
+
+**Official mark scheme (evidence of record)**
 
 > B (chloroethene)
 > A is not correct as the monomer has a double bond
@@ -485,7 +668,14 @@ Complete the equation to show the repeat unit of the polymer that forms from thi
 ![equation to complete: n chloroethene -> repeat-unit bracket — official paper figure (qp.pdf p.12)](assets/asset_6_b_equation.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: -[CH₂-CHCl]-**
+
+The polymer forms through addition polymerization of chloroethene monomers. The repeat unit of the polymer is shown by connecting the monomer units through their double bonds, resulting in the structure -[CH₂-CHCl]-. The extension bonds (represented by the dashes) connect to adjacent monomer units in the polymer chain.
+
+
+**Official mark scheme (evidence of record)**
 
 > 1
 > Extension bonds do not
@@ -499,7 +689,20 @@ Complete the equation to show the repeat unit of the polymer that forms from thi
 A typical molecule of the polymer has a relative molecular mass (Mr ) of 2 490 000 Show that the number of monomer molecules needed to make this typical molecule is about 40 000 [for C, Ar = 12 for Cl, Ar = 35.5]
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 39 840 ≈ 40 000**
+
+*Step 1:* Calculate the relative molecular mass (Mr) of chloroethene (C₂H₃Cl):
+Mr = (2 × 12) + (3 × 1) + 35.5 = 24 + 3 + 35.5 = 62.5
+
+*Step 2:* Divide the Mr of the polymer by the Mr of the monomer:
+2490000 ÷ 62.5 = 39 840
+
+This value is approximately 40 000, as required.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (Mr of chloroethene) = 62.5
 > M2 2490000 ÷ 62.5 = 39 840
@@ -512,7 +715,16 @@ A typical molecule of the polymer has a relative molecular mass (Mr ) of 2 490 0
 These are two methods used to dispose of the polymer. • burying in landfill sites • burning Discuss the environmental problems caused by these two methods of disposal.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+
+Burying polymers in landfill sites causes environmental problems because polymers are inert and do not biodegrade, meaning they remain in the environment indefinitely. This leads to a buildup of plastic waste and can result in running out of available landfill space. Additionally, as plastics break down into microplastics, they can contaminate soil and water systems, potentially harming wildlife.
+
+Burning polymers also creates significant environmental issues. The combustion process produces greenhouse gases such as carbon dioxide, which contributes to climate change and global warming. Furthermore, burning polymers containing chlorine can release toxic gases like hydrogen chloride and potentially carbon monoxide, which are harmful to both the environment and human health.
+
+
+**Official mark scheme (evidence of record)**
 
 > A discussion which refers to any 4 of the following
 > points
@@ -521,7 +733,7 @@ These are two methods used to dispose of the polymer. • burying in landfill si
 > sites OWTTE
 > M2 (as they) are inert /unreactive/do not
 > biodegrade/do not decompose
-> M3 burning produces greenhouse gases / CO2
+> M3 burning produces greenhouse gases / CO₂
 > M4 reference to climate change /global warming
 > M5 burning produces toxic gases ALLOW carbon
 > monoxide /CO
@@ -536,17 +748,31 @@ These are two methods used to dispose of the polymer. • burying in landfill si
 A different polymer molecule contains 10 600 atoms of carbon, 10 600 atoms of hydrogen and 31 800 atoms of chlorine. Determine the empirical formula of this polymer. empirical formula =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: CHCl₃**
+
+*Step 1:* Find the ratio of carbon to hydrogen to chlorine atoms:
+Carbon : Hydrogen : Chloronine = 10 600 : 10 600 : 31 800
+
+*Step 2:* Simplify the ratio by dividing all values by the smallest number (10 600):
+Carbon : Hydrogen : Chloronine = 10 600 ÷ 10 600 : 10 600 ÷ 10 600 : 31 800 ÷ 10 600
+Carbon : Hydrogen : Chloronine = 1 : 1 : 3
+
+The empirical formula is therefore CHCl₃.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 1:1:3 / 31 800 ÷ 10 600 ALLOW other evidence
 > of working
-> M2 CHCl3 ALLOW the atoms in any
+> M2 CHCl₃ ALLOW the atoms in any
 > order
-> Answer of CHCl3 without
+> Answer of CHCl₃ without
 > working scores 2
 
 - **(1)** 1:1:3 / 31 800 ÷ 10 600 ALLOW other evidence
-- **(1)** CHCl3 ALLOW the atoms in any
+- **(1)** CHCl₃ ALLOW the atoms in any
 
 
 ## Question 7 (12 marks)
@@ -560,7 +786,14 @@ The table shows the displayed formulae of some organic compounds. V W H H H H H 
 Give a reason why compound X is not a hydrocarbon.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** X contains oxygen atoms.
+
+Hydrocarbons are compounds that contain only hydrogen and carbon atoms. Compound X contains oxygen atoms in addition to hydrogen and carbon, which means it cannot be classified as a hydrocarbon.
+
+
+**Official mark scheme (evidence of record)**
 
 > X contains oxygen /OH ALLOW hydrocarbons
 > only contain hydrogen
@@ -573,10 +806,17 @@ Give a reason why compound X is not a hydrocarbon.
 
 ### 7(b) [1]
 
-Give the letter of the compound that is a saturated hydrocarbon with the empirical formula CH2
+Give the letter of the compound that is a saturated hydrocarbon with the empirical formula CH₂
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: W.**
+W is the saturated hydrocarbon with equal numbers of carbon and hydrogen atoms: cyclobutane, C₄H₈ — a ring of four carbon atoms, each carrying two hydrogens, joined only by single bonds. The ratio 4:8 simplifies to 1:2, so the empirical formula is CH₂.
+Why not the rest: V is C₈H₁₈, whose empirical formula is C₄H₉; X contains oxygen, so it is not a hydrocarbon at all; Y has a C=C double bond, so it is unsaturated; Z is C₄H₁₀, with empirical formula C₂H₅.
+
+
+**Official mark scheme (evidence of record)**
 
 > W
 
@@ -587,7 +827,14 @@ Give the letter of the compound that is a saturated hydrocarbon with the empiric
 Give the letter of the compound that produces nine moles of water when one mole undergoes complete combustion.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: V.**
+V is C₈H₁₈ (octane). Complete combustion turns every hydrogen atom into water, and each H₂O needs two hydrogens: 18 ÷ 2 = 9, so one mole of V produces 9 moles of water.
+The rest fall short: Z (C₄H₁₀) and X (C₄H₁₀O, the alcohol) each give 5 H₂O, and W and Y (both C₄H₈) give 4 H₂O.
+
+
+**Official mark scheme (evidence of record)**
 
 > V
 
@@ -598,18 +845,34 @@ Give the letter of the compound that produces nine moles of water when one mole 
 Give the structural formula of compound Y.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> CH2=CHCH2CH3 ALLOW CH2CHCH2CH3
+**Answer:** CH₂=CHCH₂CH₃
 
-- **(1)** CH2=CHCH2CH3 ALLOW CH2CHCH2CH3
+Compound Y has the molecular formula C₄H₈. The structural formula shows a double bond between the first two carbon atoms and single bonds elsewhere, making it 1-butene or CH₂=CHCH₂CH₃.
+
+
+**Official mark scheme (evidence of record)**
+
+> CH₂=CHCH2CH3 ALLOW CH₂CHCH₂CH₃
+
+- **(1)** CH₂=CHCH2CH3 ALLOW CH₂CHCH₂CH₃
 
 ### 7(e) [2]
 
 Explain why compounds W and Y are isomers.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** W and Y have the same molecular formula but different structural arrangements.
+
+*Step 1:* Both compounds W and Y have the same molecular formula, C₈H₁₈ and C₄H₈ respectively, meaning they have the same number of carbon and hydrogen atoms.
+
+*Step 2:* They have different structural formulae. Compound W has only single bonds and a straight-chain structure, while compound Y has a double bond and a different arrangement of atoms, making them isomers.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 same molecular formula ALLOW same numbers
 > of C and H atoms
@@ -624,13 +887,22 @@ Explain why compounds W and Y are isomers.
 Write a chemical equation for this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> C4H10 + Br2 → C4H9Br + HBr
-> M1 C4H9Br as product ALLOW polysubstitution
+**Answer:** C₄H₁₀ + Br₂ → C₄H₉Br + HBr
+
+*Step 1:* Identify the reactants. Compound Z is an alkane with the molecular formula C₄H₁₀, and it reacts with bromine (Br₂).
+
+*Step 2:* Write the products. In this substitution reaction, one hydrogen atom is replaced by a bromine atom, forming C₄H₉Br and HBr as products.
+
+
+**Official mark scheme (evidence of record)**
+
+> C₄H₁₀ + Br₂ → C₄H₉Br + HBr
+> M1 C₄H₉Br as product ALLOW polysubstitution
 > M2 rest of the equation correct M2 dep on M1
 
-- **(1)** C4H9Br as product ALLOW polysubstitution
+- **(1)** C₄H₉Br as product ALLOW polysubstitution
 - **(1)** rest of the equation correct M2 dep on M1
 
 ### 7(f)(ii) [1]
@@ -643,7 +915,13 @@ What is the name for this type of reaction?
 - **(D)** thermal decomposition
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C — substitution.**
+Z is butane, C₄H₁₀, and in bromine (Br₂) with ultraviolet radiation the equation is C₄H₁₀ + Br₂ → C₄H₉Br + HBr: a bromine atom takes the place of a hydrogen atom, which is substitution. A (addition) is wrong because alkanes are saturated and do not undergo addition reactions. B (combustion) is wrong because nothing is burned — no oxygen is involved. D (thermal decomposition) is wrong because the molecule is not simply split apart by heat; bromine becomes part of the product.
+
+
+**Official mark scheme (evidence of record)**
 
 > C (substitution)
 > A is not the correct answer because alkanes do not
@@ -660,7 +938,20 @@ What is the name for this type of reaction?
 Describe how the combustion of sulfur-free petrol in a car engine produces gases that can cause acid rain. Do not refer to carbon dioxide in your answer.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Nitrogen and oxygen from the air react at high temperatures in a car engine to form oxides of nitrogen. These oxides then react with water in the atmosphere to form nitric acid, which contributes to acid rain.
+
+*Step 1:* Nitrogen and oxygen from the air are present in the car engine's environment.
+
+*Step 2:* At the high temperatures found in a car engine, nitrogen and oxygen react to form oxides of nitrogen.
+
+*Step 3:* These oxides of nitrogen dissolve in water vapor in the atmosphere to form nitric acid (HNO₃).
+
+*Step 4:* The nitric acid then falls to the ground as acid rain, which can damage ecosystems and buildings.
+
+
+**Official mark scheme (evidence of record)**
 
 > A description that refers to any 3 from
 > M1 nitrogen and oxygen (from air) REJECT mention of
@@ -671,7 +962,7 @@ Describe how the combustion of sulfur-free petrol in a car engine produces gases
 > M3 forming oxides of nitrogen ALLOW NOx or named
 > oxides of nitrogen
 > M4 which react with/dissolve in water forming M4 dep on M3
-> nitric acid /HNO3 /acid rain
+> nitric acid /HNO₃ /acid rain
 
 - **(3)** A description that refers to any 3 from
 
@@ -680,7 +971,7 @@ Describe how the combustion of sulfur-free petrol in a car engine produces gases
 
 This question is about ionic compounds.
 
-**(a)** The table gives the formulae of some positive and negative ions, and the formulae of some compounds containing these ions. Na+ Mg2+ Cl– O2– Na2O MgO N3– Na3N
+**(a)** The table gives the formulae of some positive and negative ions, and the formulae of some compounds containing these ions. Na+ Mg²⁺ Cl– O²⁻ Na₂O MgO N³⁻ Na₃N
 
 **(b)** The diagram shows the arrangement of electrons in atoms of lithium and in an atom of oxygen. lithium atom lithium atom oxygen atom
 
@@ -691,26 +982,42 @@ Complete the table by giving the missing formulae.
 ![table — official paper figure (qp.pdf p.16) — shared with asset_8_a_table_stem](assets/asset_8_a_table_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: NaCl, MgCl₂ and Mg₃N₂.**
+Balance the charges: the charge on each ion becomes the subscript of the other ion.
+NaCl — sodium is Na⁺ and chloride is Cl⁻, an equal ratio that cancels to neutral.
+MgCl₂ — magnesium is Mg²⁺, so two Cl⁻ ions (2− in total) are needed to balance the 2+ charge.
+Mg₃N₂ — nitride is N³⁻, so three Mg²⁺ ions give a total of 6+, which two N³⁻ ions (6− in total) exactly balance.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 NaCl Penalise once only for
 > incorrect case or
-> M2 MgCl2 superscript numbers
-> M3 Mg3N2 ALLOW symbols
+> M2 MgCl₂ superscript numbers
+> M3 Mg₃N₂ ALLOW symbols
 > reversed e.g. N2Mg3
 > ALLOW correct charges
-> on ions e.g Mg2+(Cl-)2
+> on ions e.g Mg²⁺(Cl-)₂
 
 - **(1)** NaCl Penalise once only for
-- **(1)** MgCl2 superscript numbers
-- **(1)** Mg3N2 ALLOW symbols
+- **(1)** MgCl₂ superscript numbers
+- **(1)** Mg₃N₂ ALLOW symbols
 
 ### 8(a)(ii) [1]
 
 Give the name of the compound with the formula MgO
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: magnesium oxide**
+
+The compound with the formula MgO is formed from magnesium and oxygen. According to IUPAC naming conventions for ionic compounds, the metal (magnesium) is named first, followed by the non-metal with its ending changed to -ide. Therefore, MgO is called magnesium oxide. Note that spelling must be correct to earn the mark.
+
+
+**Official mark scheme (evidence of record)**
 
 > magnesium oxide Spelling must be
 > correct
@@ -719,10 +1026,16 @@ Give the name of the compound with the formula MgO
 
 ### 8(a)(iii) [1]
 
-Calculate the relative formula mass (Mr ) of Na3N [for Na, Ar = 23 for N, Ar = 14] Mr =
+Calculate the relative formula mass (Mr ) of Na₃N [for Na, Ar = 23 for N, Ar = 14] Mr =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 83.**
+Mr of Na₃N = 3 × 23 = 69 for the three sodium atoms, then 69 + 14 = 83 with the nitrogen. Relative formula mass is a ratio, so it has no units.
+
+
+**Official mark scheme (evidence of record)**
 
 > 83 IGNORE units
 
@@ -730,10 +1043,16 @@ Calculate the relative formula mass (Mr ) of Na3N [for Na, Ar = 23 for N, Ar = 1
 
 ### 8(b)(i) [2]
 
-Describe the changes in the electron configurations of lithium and oxygen when these atoms form lithium oxide, Li2O
+Describe the changes in the electron configurations of lithium and oxygen when these atoms form lithium oxide, Li₂O
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+Lithium atoms change from an electron configuration of 2.1 to 2.0, meaning each lithium atom loses one electron to form a lithium ion (Li⁺). Oxygen changes from an electron configuration of 2.6 to 2.8, meaning the oxygen atom gains two electrons to form an oxide ion (O²⁻). No marks are awarded if sharing of electrons is mentioned, as this is ionic bonding, not covalent.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 lithium changes (from 2.1) to 2 ALLOW (two) lithium
 > (atoms) lose one
@@ -751,7 +1070,13 @@ Describe the changes in the electron configurations of lithium and oxygen when t
 Lithium oxide has a giant ionic structure. Explain why lithium oxide has a high melting point.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:**
+Lithium oxide has a high melting point because of the strong electrostatic forces of attraction between the oppositely charged lithium ions (Li⁺) and oxide ions (O²⁻) in its giant ionic structure. These forces require a large amount of energy to overcome, which is why a high temperature is needed to melt the compound. No marks are awarded if covalent bonds, intermolecular forces, or molecules are mentioned.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links the three points
 > M1 strong (electrostatic) forces of attraction ALLOW strong ionic
@@ -779,7 +1104,14 @@ The diagram represents a molecule of oxygen. + + Describe the forces of attracti
 ![diagram — official paper figure (qp.pdf p.18)](assets/asset_9_a_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The forces of attraction in a covalent bond are the electrostatic attractions between the nuclei and the shared pair(s) of electrons.
+
+In a covalent bond, atoms are held together by forces of attraction. Specifically, there are electrostatic attractions between the positively charged nuclei of the atoms and the negatively charged shared pair(s) of electrons that orbit between them. These forces are what make the covalent bond strong.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (electrostatic) attraction between nuclei must be plural
 > M2 and shared pair(s) of electrons
@@ -797,7 +1129,14 @@ The table shows the boiling points of three Group 7 elements. Boiling point in �
 ![table — official paper figure (qp.pdf p.18)](assets/asset_9_b_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** The boiling points increase from fluorine to bromine because the intermolecular forces get stronger as the molecular mass increases.
+
+The boiling points of the Group 7 elements increase from fluorine (-188°C) to chlorine (-34°C) to bromine (59°C). This trend occurs because the intermolecular forces between the molecules get stronger as we go down the group. The strength of these intermolecular forces increases because the molecules become larger and heavier (molecular mass increases), meaning they have more electrons and are more polarizable. As a result, more energy is required to overcome these forces and separate the molecules, leading to higher boiling points.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links any 3 from
 > M1 the boiling points increase (down the
@@ -817,7 +1156,14 @@ The table shows the boiling points of three Group 7 elements. Boiling point in �
 Graphite is a naturally-occurring form of carbon. Explain why graphite is soft and conducts electricity. Refer to structure and bonding in your answer.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** Graphite is soft because its layers can slide over one another due to weak forces between them, and it conducts electricity because it has delocalized electrons that can move freely.
+
+Graphite has a layered structure where each carbon atom is bonded to three other carbon atoms in a plane, forming strong covalent bonds within each layer. However, the forces between these layers are weak, allowing the layers to slide over each other, which makes graphite soft. Each carbon atom in graphite has one delocalized electron that is not involved in bonding. These delocalized electrons are free to move throughout the structure, allowing graphite to conduct electricity.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links any five from
 > M1 the structure is in layers ALLOW sheets /rows
@@ -835,18 +1181,25 @@ Graphite is a naturally-occurring form of carbon. Explain why graphite is soft a
 
 ## Question 10 (9 marks)
 
-A student uses this apparatus to record the maximum temperature in the reaction between solutions of hydrochloric acid and sodium hydroxide. This is the student’s method. • add 25 cm3 of hydrochloric acid to the beaker • add 25 cm3 of sodium hydroxide solution to the beaker • stir the mixture • record the maximum temperature reached
+A student uses this apparatus to record the maximum temperature in the reaction between solutions of hydrochloric acid and sodium hydroxide. This is the student’s method. • add 25 cm³ of hydrochloric acid to the beaker • add 25 cm³ of sodium hydroxide solution to the beaker • stir the mixture • record the maximum temperature reached
 
 **(b)** Before the reaction, both solutions have a temperature of 21.0 °C. The heat energy change, Q, for the reaction is 2880 J.
 
 ### 10(a) [1]
 
-Name a suitable piece of apparatus to add 25 cm3 of solution to the beaker.
+Name a suitable piece of apparatus to add 25 cm³ of solution to the beaker.
 
 ![beaker of solution with thermometer — official paper figure (qp.pdf p.20)](assets/asset_10_stem_thermometer-beaker.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: measuring cylinder.**
+
+A measuring cylinder is a suitable piece of apparatus for adding 25 cm³ of solution to the beaker. Other acceptable answers include a burette, pipette, or syringe. A gas syringe is not suitable as it is designed for measuring and collecting gases, not for transferring liquid solutions.
+
+
+**Official mark scheme (evidence of record)**
 
 > measuring cylinder ALLOW burette /
 > pipette /syringe
@@ -859,7 +1212,15 @@ Name a suitable piece of apparatus to add 25 cm3 of solution to the beaker.
 Calculate the theoretical maximum temperature reached by the mixture, which has a mass of 50 g. [specific heat capacity of mixture, c = 4.2 J / g / °C] temperature = °C
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 34.7 °C.**
+*Step 1 — the equation:* Q = m × c × ΔT, rearranged to ΔT = Q ÷ m ÷ c.
+*Step 2 — temperature rise:* ΔT = 2880 ÷ 50 ÷ 4.2 = 13.7 °C. The 50 g of mixture absorbs 2880 J and its specific heat capacity is 4.2 J/g/°C.
+*Step 3 — maximum temperature:* the mixture started at 21.0 °C, so maximum temperature = 13.7 + 21.0 = 34.7 °C. This theoretical maximum assumes no heat escapes to the surroundings.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Q = m × c × ΔT
 > M2 ΔT = 2880 ÷ (50 × 4.2) M2 subsumes M1
@@ -881,7 +1242,14 @@ Calculate the theoretical maximum temperature reached by the mixture, which has 
 Give a reason why the maximum temperature recorded by the student is lower than the theoretical maximum temperature calculated.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: thermal energy/heat lost to the atmosphere.**
+
+The maximum temperature recorded by the student is lower than the theoretical maximum because some thermal energy is lost to the surroundings (such as the atmosphere and the beaker) during the experiment. This means not all the heat energy from the reaction is used to raise the temperature of the mixture.
+
+
+**Official mark scheme (evidence of record)**
 
 > thermal energy/heat lost (to the atmosphere / IGNORE energy lost
 > surroundings)
@@ -893,7 +1261,16 @@ Give a reason why the maximum temperature recorded by the student is lower than 
 In the reaction, 0.0500 mol of hydrochloric acid completely react. Calculate the molar enthalpy change, ΔH , in kilojoules per mole of hydrochloric acid. Include a sign in your answer. ΔH = kJ / mol
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: ΔH = -57.6 kJ/mol.**
+
+*Step 1:* Convert the heat energy change from joules to kilojoules: 2880 J ÷ 1000 = 2.880 kJ
+*Step 2:* Calculate the molar enthalpy change by dividing the heat energy by the number of moles of hydrochloric acid: 2.880 kJ ÷ 0.0500 mol = 57.6 kJ/mol
+*Step 3:* The reaction is exothermic (heat is released), so the sign is negative: ΔH = -57.6 kJ/mol
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 2880 ÷ 1000 OR 2.880 kJ
 > M2 2.880 ÷ 0.05(00) ALLOW ecf from M1
@@ -914,14 +1291,21 @@ In the reaction, 0.0500 mol of hydrochloric acid completely react. Calculate the
 
 This question is about the reaction between magnesium and dilute nitric acid.
 
-**(a)** A student reacts dilute nitric acid with an excess of magnesium powder as a first step in the preparation of dry crystals of hydrated magnesium nitrate. This is the equation for the reaction. Mg(s) + 2HNO3(aq) → Mg(NO3)2(aq) + H2(g)
+**(a)** A student reacts dilute nitric acid with an excess of magnesium powder as a first step in the preparation of dry crystals of hydrated magnesium nitrate. This is the equation for the reaction. Mg(s) + 2HNO₃(aq) → Mg(NO₃)₂(aq) + H₂(g)
 
 ### 11(a)(i) [2]
 
 Explain why it is important that magnesium is in excess.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** To ensure all the nitric acid reacts completely and is neutralized.
+
+If magnesium is in excess, it means there will be no unreacted nitric acid left in the solution after the reaction. This is important because if any acid remained, it would contaminate the magnesium nitrate crystals during the crystallization process. By having excess magnesium, the solution will only contain magnesium nitrate and unreacted magnesium, which can be easily removed by filtration, leaving pure magnesium nitrate for crystallization.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 so all the nitric acid reacts/is neutralised
 > AND
@@ -939,7 +1323,18 @@ Explain why it is important that magnesium is in excess.
 The student adds 0.75 g of magnesium to 0.025 mol of nitric acid. Calculate the mass of magnesium, in grams, that remains at the end of the reaction. [for magnesium, Ar = 24] mass of magnesium = g
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer:** 0.45 g
+
+*Step 1:* Calculate the moles of magnesium that reacted. From the balanced equation (Mg + 2HNO₃ → Mg(NO₃)₂ + H₂), 1 mole of Mg reacts with 2 moles of HNO₃. Therefore, moles of Mg that reacted = 0.0250 ÷ 2 = 0.0125 mol
+
+*Step 2:* Calculate the mass of magnesium that reacted. mass = moles × Ar = 0.0125 × 24 = 0.3 g
+
+*Step 3:* Calculate the mass of magnesium remaining. mass remaining = initial mass - mass reacted = 0.75 - 0.3 = 0.45 g
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 moles of Mg that reacts = 0.0250 ÷ 2 OR 0.0125
 > M2 mass of Mg that reacts = 0.0125 x 24 OR 0.3 (g) ALLOW M1 × 24
@@ -960,7 +1355,17 @@ The student adds 0.75 g of magnesium to 0.025 mol of nitric acid. Calculate the 
 Describe how the student can obtain dry crystals of hydrated magnesium nitrate from the mixture at the end of the reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: filter off the excess magnesium first, then heat the solution until crystals just start to form, cool it so more crystals grow, filter or decant the crystals from the leftover liquid, and dry them gently.**
+The magnesium was added in excess, so some solid magnesium is certain to be left over; filtering removes it and leaves magnesium nitrate solution.
+*Step 1 —* heat the solution in an evaporating basin to evaporate some of the water, stopping as soon as crystals first start to form (dip a glass rod in: crystals forming on the rod shows the solution is saturated). Do not heat to dryness — hydrated crystals must keep their water of crystallisation.
+*Step 2 —* leave the concentrated solution to cool. More crystals form as it cools.
+*Step 3 —* pour the mixture through a filter (or decant the liquid away) to separate the crystals from the remaining solution.
+*Step 4 —* leave the crystals to dry between filter papers, in a warm oven or in a desiccator — any gentle method that avoids strong heat.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 filter off the excess magnesium
 > M2 heat the solution until crystals first start to form ALLOW heat until the
@@ -990,31 +1395,39 @@ Describe how the student can obtain dry crystals of hydrated magnesium nitrate f
 
 ### 11(b) [3]
 
-The student repeats the experiment and records the volume of hydrogen gas collected. The graph shows the student’s results. 300 250 200 Volume of hydrogen in cm3 150 100 0 10 20 30 40 50 60 70 80 90 100 110 120 Time in s Use the graph to calculate the rate of reaction, in cm3/ s, at t = 40 s. Show your working on the graph. rate of reaction = cm3/ s
+The student repeats the experiment and records the volume of hydrogen gas collected. The graph shows the student’s results. 300 250 200 Volume of hydrogen in cm³ 150 100 0 10 20 30 40 50 60 70 80 90 100 110 120 Time in s Use the graph to calculate the rate of reaction, in cm³/ s, at t = 40 s. Show your working on the graph. rate of reaction = cm³/ s
 
 ![graph — official paper figure (qp.pdf p.24)](assets/asset_11_b_graph.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 3 cm³/s (a correct tangent gives any value between 2.75 and 3.75 cm³/s).**
+*Step 1 —* draw a tangent to the curve at t = 40 s; the curve passes through 240 cm³ there.
+*Step 2 —* extend the tangent until it meets the 300 cm³ gridline, at t = 60 s.
+*Step 3 —* rate = change in volume of hydrogen ÷ change in time. Rise = 300 − 240 = 60 cm³; run = 60 − 40 = 20 s; rate = 60 ÷ 20 = 3 cm³/s. Dividing 240 by 40 instead gives 6 cm³/s, but that is only the average rate since the start — the tangent gives the rate at that instant, when the reaction has slowed.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 tangent drawn (at 40 s)
 > M2 change in volume of hydrogen ÷ change in time
-> M3 correct answer between 2.75 and 3.75 (cm3/s)
+> M3 correct answer between 2.75 and 3.75 (cm³/s)
 > inclusive
 > If no tangent drawn allow
 > 1 mark for
-> 240 ÷ 40 = 6 (cm3/s)
+> 240 ÷ 40 = 6 (cm³/s)
 
 - **(1)** tangent drawn (at 40 s)
 - **(1)** change in volume of hydrogen ÷ change in time
-- **(1)** correct answer between 2.75 and 3.75 (cm3/s)
+- **(1)** correct answer between 2.75 and 3.75 (cm³/s)
 
 
 ## Question 12 (13 marks)
 
-This question is about hydrated compounds. Crystals of hydrated barium chloride (BaCl2 . xH2O) contain water of crystallisation. A student uses this apparatus to remove and collect the water from some crystals. barium chloride tube A crystals tube B heat water ice and salt mixture at –10 °C This is the student’s method. Step 1	record mass of tube A when empty Step 2	place a sample of hydrated barium chloride crystals in tube A and record new mass Step 3	heat tube A Step 4	allow tube A to cool and record mass Repeat steps 3 and 4 until the mass recorded in step 4 is constant. These are the student’s results. mass of tube A = 10.55 g mass of tube A and BaCl2 . xH2O = 16.65 g final mass of tube A and BaCl2 = 15.75 g
+This question is about hydrated compounds. Crystals of hydrated barium chloride (BaCl₂ . xH₂O) contain water of crystallisation. A student uses this apparatus to remove and collect the water from some crystals. barium chloride tube A crystals tube B heat water ice and salt mixture at –10 °C This is the student’s method. Step 1	record mass of tube A when empty Step 2	place a sample of hydrated barium chloride crystals in tube A and record new mass Step 3	heat tube A Step 4	allow tube A to cool and record mass Repeat steps 3 and 4 until the mass recorded in step 4 is constant. These are the student’s results. mass of tube A = 10.55 g mass of tube A and BaCl₂ . xH₂O = 16.65 g final mass of tube A and BaCl₂ = 15.75 g
 
-**(c)** A sample containing 0.02 mol of hydrated copper(II) sulfate is heated using the same apparatus. The products of the reaction are anhydrous copper(II) sulfate and water. This is the equation for the reaction. CuSO4 . 5H2O(s) ⇌ CuSO4(s) + 5H2O(l)
+**(c)** A sample containing 0.02 mol of hydrated copper(II) sulfate is heated using the same apparatus. The products of the reaction are anhydrous copper(II) sulfate and water. This is the equation for the reaction. CuSO₄ . 5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(l)
 
 ### 12(a)(i) [1]
 
@@ -1023,7 +1436,14 @@ Give a reason why the student repeats steps 3 and 4 until the mass is constant.
 ![heating tube apparatus — official paper figure (qp.pdf p.26)](assets/asset_12_stem_apparatus.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: To make sure all the water is given off/evaporates.**
+
+The student repeats steps 3 and 4 until the mass is constant to ensure that all the water of crystallisation has been removed from the hydrated barium chloride. If the mass stopped decreasing, it would indicate that no more water is being driven off, confirming that the dehydration process is complete.
+
+
+**Official mark scheme (evidence of record)**
 
 > to make sure all the water is given off/evaporates ALLOW to make sure
 > the reaction is
@@ -1033,10 +1453,18 @@ Give a reason why the student repeats steps 3 and 4 until the mass is constant.
 
 ### 12(a)(ii) [1]
 
-Calculate the mass of BaCl2 that forms in tube A.
+Calculate the mass of BaCl₂ that forms in tube A.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 5.20 g.**
+
+*Step 1:* The mass of BaCl₂ is found by subtracting the mass of the empty tube from the final mass of the tube and BaCl₂:
+Mass of BaCl₂ = 15.75 g - 10.55 g = 5.20 g
+
+
+**Official mark scheme (evidence of record)**
 
 > 5.2(0 g)
 
@@ -1047,7 +1475,15 @@ Calculate the mass of BaCl2 that forms in tube A.
 Calculate the mass of water lost.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 0.90 g.**
+
+*Step 1:* The mass of water lost is found by subtracting the final mass of the tube and BaCl₂ from the initial mass of the tube and hydrated BaCl₂:
+Mass of water lost = 16.65 g - 15.75 g = 0.90 g
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.9(0 g)
 
@@ -1055,21 +1491,35 @@ Calculate the mass of water lost.
 
 ### 12(a)(iv) [3]
 
-Determine the value of x in BaCl2 . xH2O Show your working. [for BaCl2 , Mr = 208 for H2O, Mr = 18] x =
+Determine the value of x in BaCl₂ . xH₂O Show your working. [for BaCl₂ , Mr = 208 for H₂O, Mr = 18] x =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 moles of BaCl2= 5.2 ÷ 208 OR 0.025 ALLOW ecf from (ii)
-> M2 moles of H2O = 0.9 ÷ 18 OR 0.05(0) ALLOW ecf from (iii)
+**Answer: x = 2.**
+
+*Step 1:* Calculate the moles of BaCl₂ using its mass and relative molecular mass (Mr = 208):
+Moles of BaCl₂ = 5.20 g ÷ 208 g/mol = 0.025 mol
+
+*Step 2:* Calculate the moles of water using its mass and relative molecular mass (Mr = 18):
+Moles of H₂O = 0.90 g ÷ 18 g/mol = 0.050 mol
+
+*Step 3:* Determine the value of x by finding the ratio of moles of water to moles of BaCl₂:
+x = moles of H₂O ÷ moles of BaCl₂ = 0.050 ÷ 0.025 = 2
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 moles of BaCl₂= 5.2 ÷ 208 OR 0.025 ALLOW ecf from (ii)
+> M2 moles of H₂O = 0.9 ÷ 18 OR 0.05(0) ALLOW ecf from (iii)
 > M3 0.05(0) ÷ 0.025 = 2 ALLOW ecf from M1 and
 > M2 as long as the
 > answer is an integer
 > Correct answer without
 > working scores 3
 
-- **(1)** moles of BaCl2= 5.2 ÷ 208 OR 0.025 ALLOW ecf from (ii)
-- **(1)** moles of H2O = 0.9 ÷ 18 OR 0.05(0) ALLOW ecf from (iii)
+- **(1)** moles of BaCl₂= 5.2 ÷ 208 OR 0.025 ALLOW ecf from (ii)
+- **(1)** moles of H₂O = 0.9 ÷ 18 OR 0.05(0) ALLOW ecf from (iii)
 - **(1)** 0.05(0) ÷ 0.025 = 2 ALLOW ecf from M1 and
 
 ### 12(b) [2]
@@ -1077,7 +1527,14 @@ Determine the value of x in BaCl2 . xH2O Show your working. [for BaCl2 , Mr = 20
 Describe a physical test to show that the water in tube B is pure.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Measure the boiling point of the water in tube B. If it boils at 100°C, it is pure.**
+
+Pure water has a characteristic boiling point of 100°C at standard atmospheric pressure. By measuring the boiling point of the collected water and confirming it is 100°C, we can show that the water is pure. (Measuring the freezing point at 0°C is also an acceptable test.)
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (measure the) boiling point ALLOW freezing point
 > M2 100°C ALLOW 0°C for freezing
@@ -1091,7 +1548,14 @@ Describe a physical test to show that the water in tube B is pure.
 Give the meaning of the symbol ⇌
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Reversible.**
+
+The symbol ⇌ indicates that the reaction is reversible, meaning the reaction can proceed in both the forward and reverse directions. The hydrated copper(II) sulfate can lose water to form anhydrous copper(II) sulfate, and the anhydrous copper(II) sulfate can also reabsorb water to reform the hydrated compound.
+
+
+**Official mark scheme (evidence of record)**
 
 > reversible ALLOW the reaction
 > goes in both directions
@@ -1104,7 +1568,14 @@ Give the meaning of the symbol ⇌
 Describe how the reaction can be used to show that a liquid contains water.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Add the liquid to anhydrous copper(II) sulfate. If the liquid contains water, the white anhydrous copper(II) sulfate will turn blue.**
+
+Anhydrous copper(II) sulfate is white in color. When it comes into contact with water, it undergoes a hydration reaction to form hydrated copper(II) sulfate, which has a distinctive blue color. Therefore, if a liquid causes white anhydrous copper(II) sulfate to turn blue, it indicates the presence of water in that liquid.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 add water to anhydrous copper sulfate ALLOW white copper
 > sulfate
@@ -1122,7 +1593,18 @@ Describe how the reaction can be used to show that a liquid contains water.
 Calculate the maximum number of water molecules in tube B after the sample of hydrated copper(II) sulfate has completely reacted. One mole of any substance contains 6 × 10²³ particles. maximum number of molecules =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 6 × 10²² molecules.**
+
+*Step 1:* From the equation, 1 mole of CuSO₄·5H₂O produces 5 moles of H₂O. For 0.02 mol of hydrated copper(II) sulfate:
+Moles of H₂O = 0.02 mol × 5 = 0.10 mol
+
+*Step 2:* Calculate the number of water molecules using Avogadro's constant (6 × 10²³ molecules per mole):
+Number of molecules = 0.10 mol × 6 × 10²³ molecules/mol = 6 × 10²² molecules
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 moles of water = 0.02 x 5 OR 0.1
 > M2 molecules of water = 6 × 10²² ALLOW ecf from M1

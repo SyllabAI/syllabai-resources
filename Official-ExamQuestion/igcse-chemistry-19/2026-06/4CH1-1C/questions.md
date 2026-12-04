@@ -1,6 +1,6 @@
 # 4CH1/1C — 2026-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2026-06:4CH1/1C` · qp sha256 `231c05743b0853aa…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2026-06:4CH1/1C` · qp sha256 `231c05743b0853aa…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (10 marks)
 
@@ -18,10 +18,17 @@ What is the formula of the ammonium ion?
 - **(D)** NH₄⁺  ✔
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: D — NH₄⁺.**
+
+The ammonium ion is one nitrogen atom joined to four hydrogen atoms and carries a single positive charge, so its formula is NH₄⁺. A is not right because the ammonium ion should have only a 1+ charge — the charge shown there is larger than the ion actually carries. B is wrong because NH₃⁺ has only three hydrogen atoms instead of four. C is wrong because NH₄ has no charge written at all, and the ion must show its 1+ charge.
+
+
+**Official mark scheme (evidence of record)**
 
 > 1
-> D (NH4+)
+> D (NH₄⁺)
 > A is not the formula for the ammonium ion as it
 > should only have a 1+ charge
 > B is not the formula for the ammonium ion as it
@@ -29,7 +36,7 @@ What is the formula of the ammonium ion?
 > C is not the formula for the ammonium ion as it
 > should only have a 1+ charge
 
-- **(1)** Answer D: NH4+
+- **(1)** Answer D: NH₄⁺
 
 ### 1(b) [1]
 
@@ -41,9 +48,16 @@ What is the formula of the carbonate ion?
 - **(D)** C⁴⁻
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> B (CO32-)
+**Answer: B — CO₃²⁻.**
+
+The carbonate ion is one carbon atom bonded to three oxygen atoms with an overall 2− charge, CO₃²⁻. A shows CO₂³⁻, which has only two oxygen atoms and a 3− charge instead of the three oxygens and the 2− charge that carbonate has. C (C⁴⁺) and D (C⁴⁻) are bare carbon ions with no oxygen atoms attached at all, and neither carries the 2− charge the carbonate ion needs.
+
+
+**Official mark scheme (evidence of record)**
+
+> B (CO₃²⁻)
 > A is not the formula for the carbonate ion as it has
 > three oxygen atoms
 > C is not the formula for the carbonate ion as it has
@@ -51,14 +65,21 @@ What is the formula of the carbonate ion?
 > D is not the formula for the carbonate ion as it has
 > three oxygen atoms and a 2- charge
 
-- **(1)** Answer B: CO32–
+- **(1)** Answer B: CO₃²⁻
 
 ### 1(c) [2]
 
 Explain why ammonium carbonate is a compound.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: because ammonium carbonate contains four different elements chemically bonded together.**
+
+A compound is made from two or more different elements whose atoms are chemically joined to one another. Ammonium carbonate contains nitrogen, hydrogen, carbon and oxygen — four different types of atom — all held together by chemical bonds. Because those different elements are chemically combined (not just mixed), ammonium carbonate is a compound.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 2 or more/4 (different) elements ALLOW (four) different
 > types of atoms
@@ -74,7 +95,14 @@ Explain why ammonium carbonate is a compound.
 Describe a test for carbon dioxide.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: bubble the gas through limewater — carbon dioxide turns limewater cloudy (milky).**
+
+Pass the gas into limewater, a clear solution of calcium hydroxide. If the gas is carbon dioxide, the limewater turns cloudy or milky because a white precipitate forms. Nothing else is added: the test is simply bubbling the gas through the limewater and watching for the cloudiness.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 bubble/pass/add carbon dioxide/gas into IGNORE ‘limewater
 > limewater test’ for M1
@@ -93,7 +121,14 @@ Describe a test for carbon dioxide.
 Calculate the relative molecular mass (Mr) of ammonia. Mr =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: Mr = 17.**
+
+Ammonia is NH₃, so add the mass of the nitrogen atom to the combined mass of the three hydrogen atoms: 14 + 3 = 17. The relative molecular mass of ammonia is therefore 17.
+
+
+**Official mark scheme (evidence of record)**
 
 > 17/seventeen
 
@@ -104,7 +139,14 @@ Calculate the relative molecular mass (Mr) of ammonia. Mr =
 Using the relative molecular mass, determine the percentage by mass of nitrogen in ammonia. percentage = %
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 82.35% by mass is nitrogen.**
+
+Take the mass of nitrogen in one molecule as a fraction of the whole relative molecular mass, then convert to a percentage: 14 ÷ 17 = 0.8235, and then 0.8235 × 100 = 82.35%. So a little over four-fifths of the mass of a molecule of ammonia comes from its single nitrogen atom.
+
+
+**Official mark scheme (evidence of record)**
 
 > (14 ÷ 17) x 100 = 82(.35)% Allow ecf from (ii)
 
@@ -115,7 +157,14 @@ Using the relative molecular mass, determine the percentage by mass of nitrogen 
 Explain why aqueous ammonia is an alkali and a base.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: aqueous ammonia is an alkali because it forms hydroxide (OH⁻) ions in water, and a base because it takes up protons (H⁺ ions).**
+
+When ammonia dissolves in water, its molecules react with the water to produce OH⁻ ions — a soluble base that is a source of hydroxide ions in water is exactly what an alkali is, so the solution is alkaline. The same ammonia molecule is also a base in the proton sense: it can take up a proton (an H⁺ ion) from an acid, and by gaining H⁺ ions it neutralises acids.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (ammonia is an alkali as it) forms/source of ALLOW (an alkali) is a
 > hydroxide/OH- ions soluble base
@@ -141,7 +190,14 @@ This question is about some Group 1 elements and their compounds.
 Give two observations made when sodium reacts with water. 1 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the sodium fizzes (effervesces) as bubbles of gas form, and it floats on the water while darting about on the surface.**
+
+Two solid observations to quote: first, effervescence — the vigorous fizzing as hydrogen bubbles stream off the metal; second, the piece of sodium floats on the water surface and moves around, because it is less dense than water and the escaping hydrogen pushes it along. Other correct observations include the sodium melting into a shiny sphere/ball, leaving a white trail behind it, and gradually disappearing (getting smaller) until it is all used up.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any 2 from:
 > M1 effervescence/bubbles/fizzing moves on surface scores
@@ -162,7 +218,14 @@ Give two observations made when sodium reacts with water. 1 2
 Give the word equation for this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: sodium + water → sodium hydroxide + hydrogen.**
+
+The reactants are sodium and water; the products are sodium hydroxide (the alkali that dissolves in the trough) and hydrogen gas (the bubbles seen fizzing off the metal). In symbols the same reaction is 2Na + 2H₂O → 2NaOH + H₂.
+
+
+**Official mark scheme (evidence of record)**
 
 > sodium + water → sodium hydroxide + hydrogen ACCEPT correct equation
 > using formulae scores 2
@@ -177,7 +240,18 @@ Give the word equation for this reaction.
 Calculate the amount, in moles, of 0.25 g of sodium. Give your answer to two significant figures. amount = mol
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 0.011 mol of sodium.**
+
+*Step 1 — formula:* amount = mass ÷ Mr, and sodium's relative atomic mass is 23.
+
+*Step 2 — substitute:* n(Na) = 0.25 ÷ 23 = 0.0108696 mol.
+
+*Step 3 — round to two significant figures:* 0.011 mol.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 0.25 ÷ 23 (= 0.0108696)
 > M2 0.011 (mol) ecf 0.023 (mol) scores 1
@@ -190,7 +264,14 @@ Calculate the amount, in moles, of 0.25 g of sodium. Give your answer to two sig
 The teacher adds a piece of potassium of mass 0.25 g to a different trough of water. Explain whether the volume of hydrogen produced in the reaction with potassium would be more than, less than or the same as the volume of hydrogen produced in the reaction with sodium.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: less hydrogen would be produced with the potassium.**
+
+Potassium has a greater relative atomic mass than sodium (39 against 23), so a 0.25 g piece contains fewer moles of metal: 0.25 ÷ 39 = 0.0064 mol, compared with 0.25 ÷ 23 = 0.011 mol for the sodium. Potassium and sodium react in exactly the same pattern with water — each mole of metal releases the same number of moles of hydrogen — so with fewer moles of potassium reacting, the volume of hydrogen collected is smaller than in the sodium experiment.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 fewer moles of potassium reacted/fewer moles IGNORE greater Ar
 > of potassium in 0.25 g/correct calculation (0.25 ÷ 39 /atomic mass but can
@@ -202,12 +283,19 @@ The teacher adds a piece of potassium of mass 0.25 g to a different trough of wa
 
 ### 2(b)(i) [2]
 
-Complete the equation for the reaction. Include state symbols Na ( ) + O2 ( ) → Na2O ( )
+Complete the equation for the reaction. Include state symbols Na ( ) + O₂ ( ) → Na₂O ( )
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> 4Na(s) + (1)O2(g) → 2Na2O(s) ACCEPT correct multiples
+**Answer: 4Na(s) + O₂(g) → 2Na₂O(s).**
+
+State symbols: sodium is a solid, Na(s); oxygen is a gas, O₂(g); sodium oxide is the white solid product, Na₂O(s). Balancing: sodium oxide needs two Na per formula unit, so put 4 in front of Na and 2 in front of Na₂O — then 4 Na atoms and 2 O atoms appear on each side and the equation balances.
+
+
+**Official mark scheme (evidence of record)**
+
+> 4Na(s) + (1)O₂(g) → 2Na₂O(s) ACCEPT correct multiples
 > or fractions
 > M1 correct state symbols
 > M2 correct balancing
@@ -220,7 +308,14 @@ Complete the equation for the reaction. Include state symbols Na ( ) + O2 ( ) �
 This passage is about the reaction between sodium and oxygen. Use words from the box to complete the passage. acidic basic complete covalent endothermic exothermic ionic maximum minimum molecular Sodium reacts with oxygen to form sodium oxide. To start the reaction, the sodium needs to be heated to overcome the activation energy. Activation energy is the energy needed to start the reaction. The enthalpy change for the reaction is negative, which means that the reaction is Sodium oxide contains bonding. It is a metal oxide that has properties.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: minimum, exothermic, ionic, basic.**
+
+Activation energy is the *minimum* energy needed to start the reaction — not the maximum, which is why that box word is wrong here. A negative enthalpy change means energy leaves the reaction to the surroundings, so the reaction is *exothermic* (endothermic reactions take energy in and have positive enthalpy changes). Sodium is a metal and oxygen a non-metal, so electrons transfer and sodium oxide contains *ionic* bonding rather than covalent or molecular bonding. Metal oxides like sodium oxide are *basic* — they react with acids and give alkaline solutions; it is the oxides of non-metals that are acidic.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 minimum
 > M2 exothermic
@@ -235,18 +330,25 @@ This passage is about the reaction between sodium and oxygen. Use words from the
 
 ## Question 3 (12 marks)
 
-A student does an experiment to investigate the decomposition of hydrogen peroxide in the presence of a catalyst. This is the equation for the decomposition. 2H2O2 → 2H2O + O2 The student collects the oxygen produced from the decomposition. They record the volume of oxygen every 20 seconds until 100 cm3 of oxygen has been produced. The student does the experiment twice, first with catalyst A and then with catalyst B.
+A student does an experiment to investigate the decomposition of hydrogen peroxide in the presence of a catalyst. This is the equation for the decomposition. 2H₂O₂ → 2H₂O + O₂ The student collects the oxygen produced from the decomposition. They record the volume of oxygen every 20 seconds until 100 cm³ of oxygen has been produced. The student does the experiment twice, first with catalyst A and then with catalyst B.
 
-**(e)** The table shows the student’s results for catalyst A. Time in s 0 20 40 60 80 100 Volume of oxygen collected 0 54 79 91 96 100 in cm3
+**(e)** The table shows the student’s results for catalyst A. Time in s 0 20 40 60 80 100 Volume of oxygen collected 0 54 79 91 96 100 in cm³
 
-**(f)** The student repeats the experiment using catalyst B. Grid 2 shows the results for catalyst B. 120 100 Volume of oxygen 60 in cm3 0 20 40 60 80 100 120 Time in s Grid 2
+**(f)** The student repeats the experiment using catalyst B. Grid 2 shows the results for catalyst B. 120 100 Volume of oxygen 60 in cm³ 0 20 40 60 80 100 120 Time in s Grid 2
 
 ### 3(a) [1]
 
 Name a suitable piece of apparatus to measure the volume of oxygen collected.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a gas syringe.**
+
+A gas syringe attached to the reaction vessel measures the volume of oxygen collected directly on its graduated scale. Collecting the gas over water and reading the volume in a measuring cylinder (or a graduated gas jar) would be equally suitable — a conical flask or beaker would not measure a gas volume at all.
+
+
+**Official mark scheme (evidence of record)**
 
 > gas syringe ALLOW collection over
 > water using measuring
@@ -260,7 +362,14 @@ Name a suitable piece of apparatus to measure the volume of oxygen collected.
 Give two variables that the student must control to obtain valid results. 1 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: control the temperature of the reaction mixture and the concentration of the hydrogen peroxide solution.**
+
+For a fair comparison between catalyst A and catalyst B, everything that affects the rate must be the same in both experiments except the catalyst itself. Keeping the temperature the same matters because warmer particles collide more often and more energetically; keeping the concentration of the hydrogen peroxide the same matters because more concentrated solutions decompose faster. The mass (or volume and concentration, or surface area) of the catalyst used must also be matched — only the type of catalyst changes between the two runs.
+
+
+**Official mark scheme (evidence of record)**
 
 > Any TWO of the following: ACCEPT amount of
 > hydrogen peroxide for
@@ -280,7 +389,14 @@ Give two variables that the student must control to obtain valid results. 1 2
 Give the test for oxygen gas.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a glowing splint relights in oxygen.**
+
+Collect a sample of the gas, insert a splint that is glowing (still embers, not flaming), and if it bursts back into flame the gas is oxygen. Do not confuse this with the hydrogen squeaky-pop test, which uses a lit splint.
+
+
+**Official mark scheme (evidence of record)**
 
 > relights a glowing splint
 
@@ -291,7 +407,14 @@ Give the test for oxygen gas.
 Explain what is meant by the term catalyst.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a catalyst is a substance that speeds up the rate of a reaction while remaining chemically unchanged at the end.**
+
+It increases the rate of reaction — the decomposition of hydrogen peroxide is far faster with catalyst A or B than without one — but it is not used up: its mass and its chemistry are exactly the same after the reaction as before, so it can be recovered and reused.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (a catalyst) speeds up the reaction/increases the IGNORE changes rate
 > rate (of reaction)
@@ -310,7 +433,14 @@ Plot the student’s results on grid 1.
 ![grid — official paper figure (qp.pdf p.10)](assets/asset_3_e_i_grid.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: plot the six points (0, 0), (20, 54), (40, 79), (60, 91), (80, 96) and (100, 100).**
+
+Put time in s on the horizontal axis and volume of oxygen in cm³ on the vertical axis, then mark each result as a neat cross: 54 cm³ at 20 s, 79 cm³ at 40 s, 91 cm³ at 60 s, 96 cm³ at 80 s and 100 cm³ at 100 s, with the origin at (0, 0). Each cross must be placed to within half a small square of its true position, so count the squares carefully before marking.
+
+
+**Official mark scheme (evidence of record)**
 
 > All points plotted correctly to the nearest + or – half a
 > small square
@@ -319,12 +449,19 @@ Plot the student’s results on grid 1.
 
 ### 3(e)(ii) [1]
 
-Draw a curve of best fit. 120 100 Volume of oxygen 60 in cm3 0 20 40 60 80 100 120 Time in s Grid 1
+Draw a curve of best fit. 120 100 Volume of oxygen 60 in cm³ 0 20 40 60 80 100 120 Time in s Grid 1
 
 ![grid — official paper figure (qp.pdf p.11) — shared with asset_3_e_grid_stem](assets/asset_3_e_grid_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: draw a single smooth curve of best fit through the plotted points.**
+
+The points rise steeply at first and then level off towards 100 cm³, so the curve of best fit is a smooth line that starts at the origin, bends through the middle points and flattens out as the reaction finishes. Draw it free-hand in one confident sweep (or with a flexicurve) so it passes as close as possible to all the crosses with the misses balanced either side — never join the crosses dot-to-dot with a ruler.
+
+
+**Official mark scheme (evidence of record)**
 
 > smooth curve of best fit
 
@@ -337,7 +474,14 @@ On grid 2, draw a tangent to the curve for catalyst B at 60 s.
 ![grid — official paper figure (qp.pdf p.11) — shared with asset_3_e_grid_stem](assets/asset_3_e_grid_stem.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: draw a straight line that touches the catalyst B curve exactly at 60 s and follows the slope of the curve at that point.**
+
+Rest a ruler on the curve at 60 s so the curve is cut into equal top and bottom halves at that instant, then rule the tangent long enough to span a good width of the grid — a long tangent between two well-separated points makes the gradient in the next part far more accurate. It must touch the curve only at 60 s, not cut across it like a secant or sit wholly on one side.
+
+
+**Official mark scheme (evidence of record)**
 
 > tangent drawn at 60 seconds
 
@@ -348,14 +492,25 @@ On grid 2, draw a tangent to the curve for catalyst B at 60 s.
 Use the tangent to determine the rate of reaction at 60 s. Include the units for the rate of reaction. rate of reaction = unit
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: rate = 0.5 cm³/s (your own tangent readings may give any value in the expected 0.5 to 0.7 cm³/s band).**
+
+*Step 1 — read two coordinates from your tangent:* the tangent drawn at 60 s passes through 40 s at 60 cm³ and 120 s at 100 cm³ on my grid.
+
+*Step 2 — gradient:* rise = 100 − 60 = 40 cm³ and run = 120 − 40 = 80 s, and then rate = 40 ÷ 80 = 0.5 cm³/s.
+
+*Step 3 — units:* volume in cm³ divided by time in s gives cm³/s (equivalently cm³s⁻¹). A rate without these units does not answer the question — always divide the axis units to name the unit of a gradient.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 suitable values taken from the graph for two If no tangent drawn
 > coordinates using their tangent then only M3 can be
 > awarded.
 > M2 gradient calculated (expected value approx. 0.5-
-> 0.7 cm3/s)
-> ALLOW cm3/second
+> 0.7 cm³/s)
+> ALLOW cm³/second
 > 3
 > M3 correct units of cm /s ALLOW cm3s-1
 
@@ -368,7 +523,7 @@ Use the tangent to determine the rate of reaction at 60 s. Include the units for
 
 Diagram 1 shows the displayed formula of isoprene. H H C H H H C C C C H H H Diagram 1
 
-**(e)** Diagram 2 shows one of the reactions of isoprene with chlorine to give product X. H H H C H H C H Cl Cl H H H C C C C + Cl2 C C C C H H H H H H H Product X Diagram 2
+**(e)** Diagram 2 shows one of the reactions of isoprene with chlorine to give product X. H H H C H H C H Cl Cl H H H C C C C + Cl₂ C C C C H H H H H H H Product X Diagram 2
 
 ### 4(a) [2]
 
@@ -377,7 +532,14 @@ Explain why isoprene is a hydrocarbon.
 ![displayed formula of isoprene (Diagram 1) — official paper figure (qp.pdf p.12)](assets/asset_4_stem_isoprene.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: because isoprene is a molecule made of hydrogen and carbon atoms only.**
+
+The displayed formula in Diagram 1 contains just two kinds of atom: carbon (C) and hydrogen (H), joined by covalent bonds. A hydrocarbon is a compound whose molecules are built from hydrogen and carbon only, and isoprene fits that definition exactly. When you explain this, always mention that only those two elements are present — no oxygen, chlorine or any other element appears in the diagram.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (a molecule/compound/substance) made of REJECT ‘carbon/hydrogen
 > hydrogen and carbon molecules/ions’ for M1
@@ -390,15 +552,26 @@ Explain why isoprene is a hydrocarbon.
 
 ### 4(b) [3]
 
-Isoprene has this percentage composition by mass. C = 88.2 % H = 11.8 % Show by calculation that the empirical formula of isoprene is C5H8
+Isoprene has this percentage composition by mass. C = 88.2 % H = 11.8 % Show by calculation that the empirical formula of isoprene is C₅H₈
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the calculation gives the simplest ratio 5 : 8, so the empirical formula is C₅H₈.**
+
+*Step 1 — moles of each element in 100 g of isoprene:* amount of C = 88.2 ÷ 12 = 7.35 mol; amount of H = 11.8 ÷ 1 = 11.8 mol.
+
+*Step 2 — simplest ratio:* divide both by the smaller, 7.35: 7.35 ÷ 7.35 = 1 and 11.8 ÷ 7.35 = 1.6, so C : H = 1 : 1.6.
+
+*Step 3 — whole numbers:* ratio 1 : 1.6 is not all whole atoms, so multiply both parts by 5: (1 × 5) : (1.6 × 5) = 5 : 8. The empirical formula is therefore C₅H₈, as stated.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 amount of C = 88.2 ÷ 12 = 7.35 (mol) Calculation must be
 > M2 amount of H = 11.8 ÷ 1 = 11.8 (mol) shown to score marks.
 > M3 show the simplest ratio is 1:1.6 which gives
-> 5:8 C5H8 alone scores 0
+> 5:8 C₅H₈ alone scores 0
 
 - **(1)** amount of C = 88.2 ÷ 12 = 7.35 (mol) Calculation must be
 - **(1)** amount of H = 11.8 ÷ 1 = 11.8 (mol) shown to score marks.
@@ -409,7 +582,14 @@ Isoprene has this percentage composition by mass. C = 88.2 % H = 11.8 % Show by 
 Explain why isoprene does not have the same general formula as propene.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: because propene is an alkene with the general formula CnH₂n (one double bond), while isoprene has more than one double bond, so it cannot fit that general formula.**
+
+Every alkene contains exactly one C=C double bond, which is why its members follow CnH₂n — substituting n = 5 (2 × 5 = 10) would give C₅H₁₀ for a five-carbon alkene. Isoprene is C₅H₈: it has two C=C double bonds, so it has four fewer hydrogens than the alkene general formula allows and belongs to a different series (a diene), not the same one as propene.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 general formula for propene is CnH2n ALLOW general formula
 > for isoprene
@@ -421,27 +601,45 @@ Explain why isoprene does not have the same general formula as propene.
 
 ### 4(d) [3]
 
-This is the equation for the complete combustion of isoprene. C5H8 + 7O2 → 5CO2 + 4H2O Calculate the amount, in moles, of carbon dioxide produced when 50 g of isoprene undergoes complete combustion. amount = mol
+This is the equation for the complete combustion of isoprene. C₅H₈ + 7O₂ → 5CO₂ + 4H₂O Calculate the amount, in moles, of carbon dioxide produced when 50 g of isoprene undergoes complete combustion. amount = mol
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 3.7 mol of carbon dioxide (3.675 mol before rounding).**
+
+*Step 1 — Mr of isoprene:* C₅H₈ has Mr = (5 × 12) + (8 × 1) = 60 + 8 = 68.
+
+*Step 2 — moles of isoprene burned:* n = mass ÷ Mr = 50 ÷ 68 = 0.735 mol.
+
+*Step 3 — moles of carbon dioxide:* the equation C₅H₈ + 7O₂ → 5CO₂ + 4H₂O shows 1 mol of isoprene makes 5 mol of CO₂, so n(CO₂) = 0.735 × 5 = 3.675 mol ≈ 3.7 mol.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 Mr of isoprene = 68
 > M2 amount of isoprene = 50 ÷ 68 = 0.735 mol ecf for M2
-> M3 amount of CO2 = 0.735 x 5 = 3.7 mol ecf for M3
+> M3 amount of CO₂ = 0.735 x 5 = 3.7 mol ecf for M3
 > ALLOW any number of SF
 > except 1
 
 - **(1)** Mr of isoprene = 68
 - **(1)** amount of isoprene = 50 ÷ 68 = 0.735 mol ecf for M2
-- **(1)** amount of CO2 = 0.735 x 5 = 3.7 mol ecf for M3
+- **(1)** amount of CO₂ = 0.735 x 5 = 3.7 mol ecf for M3
 
 ### 4(e)(i) [1]
 
 Name the type of reaction that occurs between isoprene and chlorine.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: an addition reaction.**
+
+Isoprene's C=C double bonds open up and each chlorine atom from Cl₂ joins onto a carbon of the former double bond, so the two reactants add together to form the single product X with no other substance made.
+
+
+**Official mark scheme (evidence of record)**
 
 > addition (reaction) IGNORE synthesis
 
@@ -452,7 +650,18 @@ Name the type of reaction that occurs between isoprene and chlorine.
 0.0500 mol of isoprene reacts with chlorine. 0.212 g of product X is produced. Calculate the percentage yield of product X. Give your answer to two decimal places. [for Product X Mr = 139] percentage yield =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: percentage yield = 3.05%.**
+
+*Step 1 — theoretical mass of X:* from 0.0500 mol of isoprene reacting 1 : 1 to form X, maximum moles of X = 0.0500 mol, so maximum mass = 0.0500 × 139 = 6.95 g (using the printed Mr of product X, 139).
+
+*Step 2 — percentage yield:* % yield = actual mass ÷ theoretical mass × 100: 0.212 ÷ 6.95 = 0.0305, and then 0.0305 × 100 = 3.05%.
+
+*Step 3 — to two decimal places:* 3.05%.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 mass of X = 0.050 x 139 = 6.95 g Correct answer 3.05%
 > M2 % yield = (0.212 ÷ 6.95) x 100 scores 3
@@ -475,7 +684,16 @@ Crude oil is a mixture of hydrocarbons.
 Describe how useful hydrocarbons can be obtained from crude oil. Refer to fractional distillation and cracking in your answer.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: crude oil is separated by fractional distillation into fractions, and some of the long-chain fractions are then cracked to make the smaller hydrocarbons that are in high demand.**
+
+*Fractional distillation:* crude oil is heated so most of it evaporates, and the vaporised mixture enters a tall fractionating column with a temperature gradient — it is hottest at the bottom and coolest at the top. The hydrocarbons in crude oil have different boiling points, so as the vapours rise, each fraction condenses at the temperature where its boiling point is reached: long-chain hydrocarbons with high boiling points condense low down where it is hot, and shorter-chain alkanes with low boiling points keep rising and condense higher up where it is cooler. In this way the mixture is separated into useful fractions.
+
+*Why cracking is needed:* fractional distillation produces far more long-chain hydrocarbons than can be sold, while short-chain alkanes are in much greater demand than the fractions supply — so the excess long-chain fraction is cracked. Cracking is done by heating the hydrocarbon vapours to about 600–700 °C over a catalyst such as silica, alumina or zeolite. It splits large alkane molecules into shorter-chain alkanes, which are more flammable and make better fuels, and into alkenes, which are valuable reactive starting materials used to make polymers (plastics).
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (fractional distillation) separates the mixture Must make reference to a
 > based on boiling points / fractions condense at temperature linked to
@@ -507,7 +725,14 @@ Describe how useful hydrocarbons can be obtained from crude oil. Refer to fracti
 State what is meant by the term fuel.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a fuel is a substance that, when it burns, releases heat (thermal) energy.**
+
+The burning — combustion — is deliberately useful: fuels such as methane, petrol or coal are burned to release the energy stored in their bonds, and that released heat is then put to work in boilers, engines and power stations.
+
+
+**Official mark scheme (evidence of record)**
 
 > (a substance that) when burned releases heat ALLOW burns /combusts
 > (energy)/thermal energy /catches fire
@@ -519,28 +744,35 @@ State what is meant by the term fuel.
 Explain how the combustion of an impurity in some hydrocarbon fuels causes an environmental problem.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 (a common impurity in fuels is) sulfur IGNORE C/CO/CO2
+**Answer: sulfur impurities in fuels burn to make sulfur dioxide, which dissolves in rain to form acid rain.**
+
+Many hydrocarbon fuels contain sulfur as an impurity. When the fuel burns, the sulfur burns too — it reacts with oxygen in the air to form sulfur dioxide, SO₂: S + O₂ → SO₂. This acidic gas escapes up the chimney with the rest of the exhaust. In the atmosphere the sulfur dioxide dissolves in rain clouds (it reacts with water in the air), so the rain that falls is acidic — acid rain — which damages buildings, plants, lakes and wildlife far from where the fuel was actually burned.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 (a common impurity in fuels is) sulfur IGNORE C/CO/CO₂
 > REJECT nitrogen for M1
 > M2 (sulfur) burns/combusts/reacts in (air/oxygen) Accept correct equation
-> to form sulfur dioxide/SO2 for M2
+> to form sulfur dioxide/SO₂ for M2
 > IGNORE sulfur oxide/sulfur
 > trioxide for M2.
-> M3 sulfur dioxide/SO2 dissolves in/reacts with IGNORE mixes
+> M3 sulfur dioxide/SO₂ dissolves in/reacts with IGNORE mixes
 > rain/water Accept correct equation
 > for M3
 > M4 (to form) acid rain
 
-- **(1)** (a common impurity in fuels is) sulfur IGNORE C/CO/CO2
+- **(1)** (a common impurity in fuels is) sulfur IGNORE C/CO/CO₂
 - **(1)** (sulfur) burns/combusts/reacts in (air/oxygen) Accept correct equation
-- **(1)** sulfur dioxide/SO2 dissolves in/reacts with IGNORE mixes
+- **(1)** sulfur dioxide/SO₂ dissolves in/reacts with IGNORE mixes
 - **(1)** (to form) acid rain
 
 
 ## Question 6 (13 marks)
 
-This question is about ethane, C2H6
+This question is about ethane, C₂H₆
 
 **(e)** Ethane can react with bromine.
 
@@ -549,7 +781,14 @@ This question is about ethane, C2H6
 Explain a problem caused by a product of the incomplete combustion of ethane.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: incomplete combustion of ethane can produce carbon monoxide, a poisonous gas that reduces the capacity of the blood to transport oxygen.**
+
+When oxygen is limited, ethane burns without enough air to form CO rather than CO₂. Once breathed in, carbon monoxide attaches to the haemoglobin in red blood cells in place of oxygen, so the blood carries less oxygen round the body — which is why the gas is toxic. A second incomplete-combustion product, soot (carbon), is also a problem: released into the air it causes breathing difficulties such as asthma and other respiratory problems.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 carbon monoxide/CO
 > M2 reduces the capacity of blood to transport ACCEPT correct references
@@ -570,7 +809,14 @@ Draw a dot‑and‑cross diagram to show the outer shell electrons in a molecule
 > 🖼 crop required: diagram (qp.pdf p.18)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: ethane's dot-and-cross diagram shows every bond as one shared pair of electrons, with a shared pair (2 electrons) between the two carbon atoms.**
+
+Use dots for carbon's outer-shell electrons and crosses for hydrogen's. Draw the two carbon atoms side by side with exactly 2 electrons (one dot and one cross, or one dot and one dot) in the overlap between them — that is the C–C single bond. Then draw the rest of the molecule correct as well: give each carbon three hydrogen neighbours, where every C–H bond is another shared pair drawn in the overlap between a carbon and a hydrogen. Each hydrogen ends up with 2 electrons in its outer shell and each carbon with eight — a full outer shell — counting shared electrons as belonging to both atoms.
+
+
+**Official mark scheme (evidence of record)**
 
 > IGNORE inner shell on
 > carbon atoms
@@ -588,7 +834,14 @@ Draw a dot‑and‑cross diagram to show the outer shell electrons in a molecule
 Ethane has a boiling point of –89°C. Describe the arrangement and movement of particles of ethane at 25°C.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: at 25 °C ethane is a gas, so its particles are randomly arranged, widely spaced, and moving quickly in random directions.**
+
+Ethane boils at −89 °C, and 25 °C is 114 degrees hotter than that (25 − (−89) = 114), so at room temperature the molecules are well beyond their boiling point and no liquid can remain. In the gas the molecules have an irregular, random arrangement with large gaps between them, and they fly about at high speed with high kinetic energy, moving randomly in all directions, colliding with each other and the container walls.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 irregular/random arrangement of particles ALLOW particles are far
 > apart/widely spaced
@@ -606,7 +859,14 @@ Ethane has a boiling point of –89°C. Describe the arrangement and movement of
 Explain why ethane has a lower boiling point than octane.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: ethane has weaker intermolecular forces between its molecules than octane does, so less energy is needed to overcome them.**
+
+Ethane is a small molecule with only two carbon atoms, while octane's long chain of eight carbons gives far more contact between neighbouring molecules and hence stronger intermolecular forces. Boiling means separating the molecules from one another — the covalent bonds inside the molecules are never broken — so the weaker the forces between the molecules, the less energy (and the lower the temperature) needed to pull them apart into a gas. That is why ethane boils far below octane.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 ethane has weaker intermolecular forces ORA ACCEPT forces between
 > molecules
@@ -624,7 +884,14 @@ Explain why ethane has a lower boiling point than octane.
 State the condition needed for ethane to react with bromine.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: ultraviolet radiation (UV light).**
+
+Ethane and bromine do not react in the dark; in sunlight the ultraviolet component supplies the energy that splits Br₂ molecules into reactive bromine atoms, which is what starts the substitution reaction.
+
+
+**Official mark scheme (evidence of record)**
 
 > ultraviolet radiation ALLOW UV light
 > ALLOW ‘UV’
@@ -636,7 +903,14 @@ State the condition needed for ethane to react with bromine.
 Give the displayed formula of each product. product 1 product 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: product 1 is bromoethane, drawn as a displayed formula with every bond shown; product 2 is hydrogen bromide, drawn as H–Br.**
+
+A substitution swaps one H of ethane for a Br, so product 1's displayed formula shows two carbon atoms joined by a single bond, one carbon carrying three hydrogen atoms and the other carrying two hydrogen atoms plus one bromine atom, with each single bond drawn as a line — writing just C₂H₅Br would not be a displayed formula. Product 2 is the hydrogen displaced in that substitution, combined with bromine: draw the bond between them as H–Br (a line joining H and Br), not the molecular formula written as plain letters.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 H-Br/Br-H REJECT HBr as bond must
 > be shown
@@ -656,7 +930,14 @@ Give the displayed formula of each product. product 1 product 2
 Explain why ethane does not have any isomers.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: because ethane has only one possible structure — isomers are molecules with the same molecular formula but different structural (displayed) formulae, and no alternative arrangement of C₂H₆ exists.**
+
+Isomers arise when the same atoms can be connected in more than one way, for example as a straight chain or a branched chain. With just two carbon atoms and six hydrogens, ethane cannot be branched or rearranged into any other structure, so there is no second displayed formula to match its molecular formula — only one arrangement, therefore no isomers.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (ethane has) only one possible structure/no ALLOW (ethane) cannot be
 > other way of being displayed/ cannot be rearranged branched
@@ -675,16 +956,25 @@ Explain why ethane does not have any isomers.
 
 
 ## Question 7 (13 marks)
-**(a)** Anhydrous copper(II) sulfate reacts with water to produce hydrated copper(II) sulfate. This is the equation for the reaction. CuSO4 + xH2O ⇌ CuSO4.xH2O
+**(a)** Anhydrous copper(II) sulfate reacts with water to produce hydrated copper(II) sulfate. This is the equation for the reaction. CuSO₄ + xH₂O ⇌ CuSO₄.xH₂O
 
 **(b)** Hydrated copper(II) sulfate crystals can also be made by reacting copper(II) oxide with dilute sulfuric acid.
 
 ### 7(a)(i) [1]
 
-A student does an experiment and determines that 1.75 mol of CuSO4 reacts with 5.25 mol of H2O Calculate the student’s value of x in the formula of hydrated copper(II) sulfate. x =
+A student does an experiment and determines that 1.75 mol of CuSO₄ reacts with 5.25 mol of H₂O Calculate the student’s value of x in the formula of hydrated copper(II) sulfate. x =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: x = 3.**
+
+*Step 1 — mole ratio:* the student found 1.75 mol of CuSO₄ reacting with 5.25 mol of H₂O. In CuSO₄·xH₂O the value of x is the ratio of water to salt, so x = 5.25 ÷ 1.75 = 3.
+
+*Step 2 — meaning:* every mole of copper(II) sulfate is joined by 3 moles of water of crystallisation, giving the formula CuSO₄·3H₂O. The ratio comes out as a simple whole number because water of crystallisation is incorporated in fixed whole-number amounts.
+
+
+**Official mark scheme (evidence of record)**
 
 > x = (5.25 ÷ 1.75) = 3
 
@@ -695,7 +985,14 @@ A student does an experiment and determines that 1.75 mol of CuSO4 reacts with 5
 State what the ⇌ symbol shows about this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the ⇌ symbol shows that the reaction is reversible.**
+
+A reversible reaction goes both ways: anhydrous copper(II) sulfate can take water in to form the hydrated blue crystals, and the hydrated crystals can lose that water again to give back the white anhydrous powder. Both the forward and the backward change keep happening, so neither direction runs to completion on its own.
+
+
+**Official mark scheme (evidence of record)**
 
 > (the reaction is) reversible ACCEPT reaction that
 > goes both ways/both
@@ -715,11 +1012,22 @@ State what the ⇌ symbol shows about this reaction.
 Describe two experiments to show that the ⇌ symbol is correct for this reaction. Include any relevant observations.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: run the reaction forwards and backwards — add water to anhydrous copper(II) sulfate, then heat hydrated copper(II) sulfate — and use the colour changes as the observations.**
+
+Experiment 1 (forwards): put a little anhydrous copper(II) sulfate in a dry boiling tube and add a few drops of water. The white powder turns blue as hydrated copper(II) sulfate forms, and the tube feels warm because the change is exothermic.
+
+Experiment 2 (backwards): put some blue hydrated copper(II) sulfate crystals in an evaporating basin (a suitable vessel — a boiling tube works too) and heat them to dryness with a gentle flame. The crystals turn from blue back to white as the water is driven off, and a colourless liquid appears near the cool mouth of the tube — water vapour escaping as steam and condensing to drops.
+
+White to blue on adding water, blue to white on heating: the reaction clearly runs in both directions, so the ⇌ symbol is justified.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 – add water to anhydrous copper(II) sulfate ALLOW steps in reverse
 > starting from hydrated
-> M2 – turns (from white to) blue CuSO4
+> M2 – turns (from white to) blue CuSO₄
 > M3 – heat the hydrated copper(II) sulfate (to dryness) REJECT ‘evaporate’ in a
 > context that would form
 > M4 – turns (from blue to) white/turns back to white hydrated crystals for M3
@@ -741,7 +1049,14 @@ What is the colour of copper(II) oxide?
 - **(D)** white
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: A — black.**
+
+Copper(II) oxide is a black solid. B (blue) is wrong because blue is the colour of hydrated copper(II) sulfate and of copper(II) sulfate solution, not of the oxide; C (green) is wrong because nothing in this reaction is green — the oxide itself is black; D (white) is wrong because white is the colour of the anhydrous sulfate, while the oxide stays black.
+
+
+**Official mark scheme (evidence of record)**
 
 > A (black)
 > B blue is not correct as copper(II) oxide is black
@@ -755,9 +1070,16 @@ What is the colour of copper(II) oxide?
 Give the chemical equation for the reaction between copper(II) oxide and sulfuric acid.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> CuO + H2SO4 → CuSO4 + H2O
+**Answer: CuO + H₂SO₄ → CuSO₄ + H₂O.**
+
+Copper(II) oxide is a metal oxide (a base), so it neutralises dilute sulfuric acid: the products are the salt copper(II) sulfate and water. Write the correct reactant formulae — CuO and H₂SO₄ — then the products CuSO₄ and H₂O, and check the atom balance: one Cu, one S, two H and five O on each side, so the chemical equation is balanced with one of everything.
+
+
+**Official mark scheme (evidence of record)**
+
+> CuO + H₂SO₄ → CuSO₄ + H₂O
 > M1 – correct formula for reactants
 > M2 – correct balanced chemical equation
 
@@ -769,7 +1091,14 @@ Give the chemical equation for the reaction between copper(II) oxide and sulfuri
 When making copper(II) sulfate using this method, excess copper(II) oxide is used. Explain why the copper(II) oxide is chosen as the reagent in excess.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: excess copper(II) oxide is chosen because the leftover solid is easy to remove and it guarantees all the acid is used up.**
+
+CuO is insoluble in water, so once the acid has all reacted, the unreacted black solid can simply be filtered off at the end — and because it is a visible solid you can see when some is left over and the reaction has stopped. That leaves a clean copper(II) sulfate solution with no solid contaminant. The excess also makes sure every trace of acid is used up (neutralised), so no acid can contaminate the crystals when the solution is evaporated to give the product.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (copper(II) oxide) can be easily removed by ALLOW (copper(II)oxide
 > filtration (at the end)/is insoluble can be observed when in
@@ -786,7 +1115,14 @@ When making copper(II) sulfate using this method, excess copper(II) oxide is use
 Give a reason why copper metal cannot be used in this reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: copper is below hydrogen in the reactivity series, so it will not react with the dilute acid.**
+
+A metal only displaces hydrogen from a dilute acid if it is more reactive than hydrogen. Copper is unreactive — it sits at the bottom of the reactivity series — so copper metal plus dilute sulfuric acid gives no reaction at all: no hydrogen is released and no copper(II) sulfate forms.
+
+
+**Official mark scheme (evidence of record)**
 
 > copper will not react (with a dilute acid)/copper is
 > unreactive/copper is at the bottom of the reactivity
@@ -799,7 +1135,7 @@ Give a reason why copper metal cannot be used in this reaction.
 
 Fluorine is an element found in Group 7 of the Periodic Table.
 
-**(b)** Fluorine gas exists as the molecule F2
+**(b)** Fluorine gas exists as the molecule F₂
 
 **(c)** Fluorine forms fluoride ions when reacted with a metal.
 
@@ -808,7 +1144,14 @@ Fluorine is an element found in Group 7 of the Periodic Table.
 Give the electronic configuration of an atom of fluorine.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 2,7.**
+
+Fluorine is in Group 7, so a fluorine atom has seven electrons in its outermost shell, with one complete inner shell of two electrons before that. Written in order the shells hold 2 then 7 — the atom is a single electron short of a full outer shell, which is what makes fluorine so reactive.
+
+
+**Official mark scheme (evidence of record)**
 
 > 2,7
 
@@ -824,7 +1167,14 @@ Which period does fluorine belong to?
 - **(D)** Period 7
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: B — Period 2.**
+
+Periods are the horizontal rows of the Periodic Table, numbered by how many shells the atoms fill. Fluorine fills two shells (2,7), so it belongs to Period 2. A (Period 1) is wrong because Period 1 elements use only a single shell; C (Period 3) is wrong because Period 3 atoms occupy three shells; D (Period 7) is wrong because it confuses the period with the group number — fluorine is in Group 7 but sits in Period 2.
+
+
+**Official mark scheme (evidence of record)**
 
 > B (Period 2)
 > A is not correct as fluorine is in Period 2 not Period 1
@@ -838,7 +1188,14 @@ Which period does fluorine belong to?
 Describe how two fluorine atoms combine to form a fluorine molecule.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the two fluorine atoms share a pair of electrons — a single covalent bond.**
+
+Each fluorine atom has seven outer electrons, one short of a full outer shell. As the atoms combine, each contributes one electron to a shared pair that sits between the two nuclei; the electrostatic attraction between that shared pair of electrons and both nuclei is the covalent bond itself. Because the shared pair counts towards both atoms, each fluorine now has a full outer shell, giving the F₂ molecule.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 the two (fluorine) atoms in a molecule share a pair ALLOW covalent
 > of electrons bonding for M1
@@ -856,16 +1213,27 @@ Describe how two fluorine atoms combine to form a fluorine molecule.
 One mole of fluorine gas contains 6.0 × 10²³ molecules. Calculate the number of molecules in 100 g of fluorine. Give your answer in standard form. number of molecules =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 Mr of F2 = 38 ecf for M2 and M3
-> M2 amount of F2 = 100 ÷ 38 = 2.63 (mol) Answers must be more
+**Answer: 1.6 × 10²⁴ molecules.**
+
+*Step 1 — amount of F₂:* the Mr of F₂ is 38, so amount = mass ÷ Mr = 100 g ÷ 38 g per mol = 2.63 mol.
+
+*Step 2 — molecules:* one mole of fluorine contains 6.0 × 10²³ molecules, so the number of molecules = 2.63 × 6.0 × 10²³, which is approximately 1.6 × 10²⁴ molecules.
+
+*Step 3 — standard form check:* 1.6 × 10²⁴ has a single digit before the decimal point, exactly as standard form requires — keep it in this shape rather than writing it out in full.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 Mr of F₂ = 38 ecf for M2 and M3
+> M2 amount of F₂ = 100 ÷ 38 = 2.63 (mol) Answers must be more
 > than 1sf
 > M3 no. of molecules = M2 x (6.0 x 1023) = 1.6 x 1024
 > 3.2 x 1024 scores 2
 
-- **(1)** Mr of F2 = 38 ecf for M2 and M3
-- **(1)** amount of F2 = 100 ÷ 38 = 2.63 (mol) Answers must be more
+- **(1)** Mr of F₂ = 38 ecf for M2 and M3
+- **(1)** amount of F₂ = 100 ÷ 38 = 2.63 (mol) Answers must be more
 - **(1)** no. of molecules = M2 x (6.0 x 1023) = 1.6 x 1024
 
 ### 8(c)(i) [2]
@@ -873,7 +1241,14 @@ One mole of fluorine gas contains 6.0 × 10²³ molecules. Calculate the number 
 Describe the changes in the electronic configurations of a lithium atom and a fluorine atom when they form lithium fluoride. fluorine lithium
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: fluorine changes from 2.7 to 2.8 — it gains one electron; lithium changes from 2.1 to 2 — it loses one electron.**
+
+Lithium (configuration 2.1) hands its single outer electron over to a fluorine atom. Losing that electron leaves lithium with just the complete first shell, so its arrangement drops from 2.1 to 2 and the atom becomes a Li⁺ ion. Fluorine takes that electron into its outer shell, so its arrangement rises from 2.7 to 2.8, forming a fluoride ion. Both ions finish with full outer shells, which is what drives the transfer.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 fluorine changes (from 2.7) to 2.8 ALLOW fluorine gains
 > one electron
@@ -891,7 +1266,14 @@ Describe the changes in the electronic configurations of a lithium atom and a fl
 Lithium fluoride has a giant ionic structure. Explain why lithium fluoride has a high melting point.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: strong electrostatic attraction between oppositely charged ions takes a lot of heat energy to break, so lithium fluoride has a high melting point.**
+
+LiF is a giant ionic lattice built from Li⁺ and F⁻ ions. Every ion is pulled on by all of its oppositely charged neighbours through strong electrostatic forces of attraction, and those forces act throughout the whole giant structure. To melt the solid you have to overcome that attraction everywhere at once, which requires a very large amount of energy — hence the high melting point. Keep the explanation about ions: it is nothing to do with weak forces between molecules, and there are no covalent bonds in the lattice.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links the three points IGNORE giant ionic
 > structure
@@ -912,7 +1294,7 @@ Lithium fluoride has a giant ionic structure. Explain why lithium fluoride has a
 
 ## Question 9 (11 marks)
 
-A student does an experiment to investigate the reactivity of metals. The diagram shows the set‑up for the experiment. Zn(s) Fe(s) FeSO4(aq) ZnSO4(aq) beaker 1 beaker 2
+A student does an experiment to investigate the reactivity of metals. The diagram shows the set‑up for the experiment. Zn(s) Fe(s) FeSO₄(aq) ZnSO₄(aq) beaker 1 beaker 2
 
 **(c)** The student wants to confirm that both beakers contain sulfate ions. Before testing for sulfate ions, the student acidifies the solutions in the beakers.
 
@@ -928,7 +1310,14 @@ What type of reaction occurs in beaker 1?
 ![two-beaker electrochemical cell — official paper figure (qp.pdf p.24)](assets/asset_9_stem_cell.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C — displacement.**
+
+Beaker 1 has zinc metal standing in iron(II) sulfate solution. Zinc is above iron in the reactivity series, so zinc pushes the iron out of the solution and takes its place — that is a displacement reaction. A (addition) is wrong because two substances are not combining into a single product; B (combustion) is wrong because nothing is burning in oxygen; D (neutralisation) is wrong because there is no acid and base here — both solutions are salts.
+
+
+**Official mark scheme (evidence of record)**
 
 > C (displacement)
 > A is not correct as the reaction is not an addition
@@ -945,14 +1334,21 @@ What type of reaction occurs in beaker 1?
 Give the chemical equation for the reaction that occurs in beaker 1.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> FeSO4 + Zn → ZnSO4 + Fe IGNORE state symbols
+**Answer: FeSO₄ + Zn → ZnSO₄ + Fe.**
+
+Reactants first: iron(II) sulfate, FeSO₄, and zinc, Zn. In the displacement the zinc takes the place of the iron, so write the correct formulae of the products: zinc sulfate, ZnSO₄, and iron metal, Fe. One zinc atom swaps with one iron ion, so counting atoms gives the same numbers of Fe, S, O and Zn on both sides — the chemical equation is balanced as written.
+
+
+**Official mark scheme (evidence of record)**
+
+> FeSO₄ + Zn → ZnSO₄ + Fe IGNORE state symbols
 > M1 correct formulae of products Penalise use of
 > incorrect letter cases
 > only once
 > M2 fully correct balanced equation
-> FeSO4 + Zn → ZnSO4 + Fe
+> FeSO₄ + Zn → ZnSO₄ + Fe
 
 - **(1)** correct formulae of products Penalise use of
 - **(1)** fully correct balanced equation
@@ -962,9 +1358,16 @@ Give the chemical equation for the reaction that occurs in beaker 1.
 Explain which species is the oxidising agent in beaker 1.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> M1 Fe2+ (is the species in the oxidising agent) ACCEPT FeSO4/iron(II)
+**Answer: the oxidising agent is the iron(II) ion, Fe²⁺, in the FeSO₄ solution.**
+
+An oxidising agent is the species that takes electrons in a reaction. In beaker 1 the zinc atoms lose electrons (Zn → Zn²⁺ + 2e⁻) and those electrons are accepted by the Fe²⁺ ions, which turn into iron atoms. Because the Fe²⁺ ion gains electrons, it causes the zinc to be oxidised — and the species that oxidises another substance by accepting its electrons is the oxidising agent. Name Fe²⁺ rather than iron metal: the metal appearing is the product of the reduction, not the agent doing the oxidising.
+
+
+**Official mark scheme (evidence of record)**
+
+> M1 Fe²⁺ (is the species in the oxidising agent) ACCEPT FeSO₄/iron(II)
 > sulfate /iron sulfate (is
 > the oxidising agent)
 > REJECT iron/Fe for M1
@@ -975,7 +1378,7 @@ Explain which species is the oxidising agent in beaker 1.
 > to loss/gain of oxygen
 > M2 dep on M1
 
-- **(1)** Fe2+ (is the species in the oxidising agent) ACCEPT FeSO4/iron(II)
+- **(1)** Fe²⁺ (is the species in the oxidising agent) ACCEPT FeSO₄/iron(II)
 - **(1)** accepts/gains electrons (from zinc) OWTTE ALLOW causes zinc to
 
 ### 9(b) [2]
@@ -983,7 +1386,14 @@ Explain which species is the oxidising agent in beaker 1.
 Explain why no changes are observed in beaker 2.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: nothing happens in beaker 2 because iron is less reactive than zinc, so it cannot displace zinc from zinc sulfate.**
+
+A displacement reaction needs the added metal to be the more reactive one. Iron sits below zinc in the reactivity series, so no displacement reaction takes place: the iron rod cannot push zinc out of its sulfate solution. With no reaction, the iron stays unchanged and the solution keeps its colour — exactly what the student observes.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 no (displacement) reaction takes place/iron
 > cannot displace zinc ORA
@@ -1001,10 +1411,17 @@ Explain why no changes are observed in beaker 2.
 Describe a test to show that the solutions in the beakers contain sulfate ions.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: add barium chloride solution (or barium nitrate solution) — a white precipitate confirms sulfate ions.**
+
+Acidify a sample from each beaker first, then add a few drops of barium chloride solution. Sulfate ions combine with the barium ions to make barium sulfate, which is insoluble and shows up as a white precipitate. A white precipitate with both samples proves that both solutions contain sulfate ions. Use a non-sulfate acid such as dilute hydrochloric acid for the acidifying — sulfuric acid would introduce sulfate ions of its own and ruin the test.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 add barium chloride/barium nitrate IGNORE reference to
-> (solution)/BaCl2/Ba(NO3)2 addition of an acid
+> (solution)/BaCl₂/Ba(NO₃)₂ addition of an acid
 > unless sulfuric acid is
 > added which scores 0
 > Apply list principle to
@@ -1020,7 +1437,14 @@ Describe a test to show that the solutions in the beakers contain sulfate ions.
 Explain why the student acidifies the solutions in the beakers before testing for sulfate ions.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: acidifying removes other ions that would otherwise react with the barium ions and spoil the result.**
+
+Some negative ions — carbonate ions, for example — also form a white precipitate with barium ions, because barium carbonate is white and insoluble. The acid destroys those interfering ions first: carbonates are reacted away, fizzing carbon dioxide off. With them gone, the only white precipitate that can form is barium sulfate, so the test gives no false white precipitates and the sulfate result can be trusted.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 removes other ions that would react (with the ALLOW removes
 > barium ions) impurities

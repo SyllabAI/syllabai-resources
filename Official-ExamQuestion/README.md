@@ -39,7 +39,8 @@
 | G2-D disclosure | `edit_status` matches reality: `extracted` parts 5-gram-overlap ≥0.95 with their own source lines; `corrected`/`enriched` parts carry a complete `edits[]` (field, kind, tool, evidence_ref) and a consistent `value_trace` — undisclosed edits fail loudly; disclosed edits are lawful |
 | G3 MCQ integrity | options match the printed set (Edexcel A–D) or carry a disclosed, evidenced correction; exactly one MS-keyed answer; unresolved → review, never silently auto-keyed |
 | G4 figures | every mention resolves to a page-anchored asset record; the crop pass renders croppable figures to assets/*.png (126/158 at v0.5) |
-| G7 solutions | every MS-linked part carries solution_md + mark_points summing to the part marks |
+| G7 solutions | **the solution contract** (`SOLUTION-CONTRACT.md`): every linked part declares `solution_status`; `authored_verified` parts carry non-empty SyllabAI-authored `solution_md` + complete `solution_provenance` (authorship `syllabai`, serving-allowed review record, part-identity source references); NO masquerade (5-gram overlap of `solution_md` vs `official_mark_scheme.text_md` < 0.95 for 0.3 corpora); MS evidence present wherever linked; `mark_points[]` sum law unchanged. G7 PASS = contract structurally satisfied with every state explicit — NOT teaching-completeness (missing solutions are disclosed, never fabricated) |
+| G8 solution coverage & readiness | corpus-level authored-coverage audit per lane/series/paper (`scripts/official_examq_g8_solution_audit.py` → `G8-SOLUTION-AUDIT.{json,md}`); serving-ready only at 100% authored coverage or explicit blocked dispositions |
 | G5 answers | positional linkage into the official MS; coverage reported; unmatched → review |
 | G6 registry | spec codes must exist in the SME spec-point resolution registry or be documented gaps → review; nothing fabricated |
 | G9 learner-surface | the question works in the REAL syllabai-v2 renderer (rendered-question benchmark; `benchmark/README.md`) | any rendered/interaction/solution check FAIL; NOT_RUN never counts as a pass |
@@ -50,7 +51,6 @@ as a missing `edits[]` entry, and a fake spec code is still refused by G6 — al
 MUST be DETECTED, else the run is void.
 
 ## Per-course handover (SME EQ → Official EQ on Past Papers)
-
 On the hub, a course's Past Papers "Interactive" buttons are served by the SME
 Exam-Questions sets (their parsed `sourcePaper` provenance) until this pipeline
 completes for that course. The handover to the Official sets is then a mandatory

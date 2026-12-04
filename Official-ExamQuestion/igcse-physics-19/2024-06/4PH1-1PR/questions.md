@@ -1,6 +1,6 @@
 # 4PH1/1PR — 2024-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2024-06:4PH1/1PR` · qp sha256 `bbb72ad3f05db8a7…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2024-06:4PH1/1PR` · qp sha256 `bbb72ad3f05db8a7…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (4 marks)
 
@@ -11,7 +11,10 @@ The table shows an incomplete electromagnetic spectrum. radio visible gamma micr
 Name the part labelled A.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > infrared; allow IR
 
@@ -22,7 +25,10 @@ Name the part labelled A.
 Name the part labelled B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ultraviolet; allow UV
 
@@ -33,7 +39,10 @@ Name the part labelled B.
 Give a use of microwaves.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > heating food / eq;
 > communication;
@@ -46,7 +55,10 @@ Give a use of microwaves.
 Give a use of gamma rays.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > sterilising (equipment or food); ignore cleaning
 > (equipment)
@@ -69,7 +81,10 @@ The photograph shows an electric heater connected to the mains electricity suppl
 Give an advantage of using a circuit breaker instead of using a fuse.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any of:
 > ● idea that circuit breaker can easily be reset; allow ‘does not need to
@@ -84,7 +99,10 @@ Give an advantage of using a circuit breaker instead of using a fuse.
 State the formula linking power, current and voltage.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > power = current × voltage; allow standard symbols
 > and rearrangements
@@ -98,7 +116,10 @@ State the formula linking power, current and voltage.
 The normal operating current of the heater is 11 A. Calculate the input power to the heater for this current. Give your answer in kW. power = kW
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation in W;
@@ -118,7 +139,10 @@ The normal operating current of the heater is 11 A. Calculate the input power to
 The circuit breaker has a rating of 16 A. Suggest a reason why the heater may switch off before it reaches its normal operating current.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any of: ignore reference to an
 > electric fault in the
@@ -145,7 +169,10 @@ In 1947, the Railton Mobil Special was the first ground vehicle to achieve a spe
 Calculate a speed of 403 miles per hour in metres per second (m / s). [1 mile = 1600 m] speed = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > × 1600 seen in working OR ÷ 3600 seen in working; allow ÷ 602
 > speed = 179 (m/s); allow any answer that
@@ -160,7 +187,10 @@ Calculate a speed of 403 miles per hour in metres per second (m / s). [1 mile = 
 During the test, the vehicle travelled past two markers. The markers were placed a known distance apart. Describe how these markers could be used to determine the speed of the vehicle.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of measuring time taken (to travel between
 > markers);
@@ -178,7 +208,10 @@ The diagram shows the vehicle travelling at a constant speed. direction of trave
 ![diagram — official paper figure (qp.pdf p.9)](assets/asset_3_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore vertical arrows
 > length of arrow equal to given arrow; judge by eye
@@ -203,7 +236,10 @@ The table shows the different stages in the evolution of stars of different mass
 ![table — official paper figure (qp.pdf p.10)](assets/asset_4_a_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct tick;;;;
 > if 5 or more ticks given
@@ -217,7 +253,10 @@ The table shows the different stages in the evolution of stars of different mass
 When viewed from Earth, the surface of the Sun is yellow in colour. The surface of another star, Betelgeuse, is red in colour. Explain the difference between the Sun and Betelgeuse, based on the different colours of their surfaces.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of the temperatures being different;
 > Sun is hotter than Betelgeuse; also scores first mark
@@ -230,7 +269,10 @@ When viewed from Earth, the surface of the Sun is yellow in colour. The surface 
 Give a reason why energy is not transferred from the Sun to the Earth by conduction or convection.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that there are no particles in space (between allow space is a vacuum
 > Sun and Earth);
@@ -242,7 +284,10 @@ Give a reason why energy is not transferred from the Sun to the Earth by conduct
 A satellite orbiting the Earth contains sensitive equipment that can be damaged if it gets too hot. Explain which colour would be most appropriate for the outer surface of the satellite to protect the equipment.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > shiny / white / silver;
 > poor absorber of (IR) radiation; accept good reflector of
@@ -271,7 +316,10 @@ A student needs to determine the density of some small rocks that appear to all 
 The student decides to measure the mass and the volume of each rock. Describe a method the student could use to accurately determine the mass and the volume of each rock. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > marks can be awarded
 > from candidate’s
@@ -305,7 +353,10 @@ The student decides to measure the mass and the volume of each rock. Describe a 
 State the formula linking density, mass and volume.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > density = mass / volume; allow standard symbols
 > and rearrangements
@@ -321,7 +372,10 @@ After looking at the data, the student concludes that one of the rocks may be ma
 ![table — official paper figure (qp.pdf p.13) — shared with asset_5_b_table_stem](assets/asset_5_b_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that different materials have different
 > densities;
@@ -345,7 +399,10 @@ The diagram shows two rays of green light entering a semicircular glass block. n
 Measure the angle of incidence and the angle of refraction for ray A as it enters the glass block. angle of incidence = degrees angle of refraction = degrees
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > angle of incidence = 40 (o); allow 38-42
 > angle of refraction = 23 (o); allow 21-25
@@ -357,7 +414,10 @@ Measure the angle of incidence and the angle of refraction for ray A as it enter
 State the formula linking refractive index, angle of incidence and angle of refraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > n = sin(i)/sin(r); allow rearrangements
 > reject n = i/r
@@ -369,7 +429,10 @@ State the formula linking refractive index, angle of incidence and angle of refr
 Calculate the refractive index of the glass. refractive index =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution of candidate’s values into formula; allow ecf from (i)
 > evidence of sines of angles; i.e 0.642... for sin(40),
@@ -393,7 +456,10 @@ Calculate the refractive index of the glass. refractive index =
 Complete the path of ray A until it crosses ray B. Label the point where the rays cross with the letter F.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > single ray emerges and extended to horizontal ray;
 > ray bends away from normal by eye;
@@ -405,7 +471,10 @@ Complete the path of ray A until it crosses ray B. Label the point where the ray
 The refractive index of glass for red light is lower than for green light. Explain what would happen to point F if red light were used instead of green light. You may draw a diagram to help your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that F moves away from the prism; i.e. the crossing point is
 > further away or moves
@@ -442,7 +511,10 @@ The student is given this equipment to investigate component X. • battery • 
 ![diagram — official paper figure (qp.pdf p.16)](assets/asset_7_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > circuit symbols for variable resistor, ammeter and allow variable power
 > voltmeter drawn correctly; supply
@@ -460,7 +532,10 @@ Draw a line of best fit on the graph.
 ![graph — official paper figure (qp.pdf p.17) — shared with asset_7_b_graph_stem](assets/asset_7_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > straight line of best fit drawn with points ignore extrapolation
 > distributed equally either side; below V = 1.5V
@@ -472,7 +547,10 @@ Draw a line of best fit on the graph.
 Calculate the resistance of component X when the voltage is 4.2 V. Give the unit. resistance = unit
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of voltage = current × resistance; seen in words or
 > symbols or implied by
@@ -504,7 +582,10 @@ Which of these is equivalent to 4.2 V?
 - **(D)** 4.2 joules per coulomb (J / C)  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (4.2 joules per coulomb);
 > A is incorrect because this is the unit for current
@@ -519,7 +600,10 @@ Which of these is equivalent to 4.2 V?
 The student concludes that component X is a filament lamp. Comment on the student’s conclusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > graph for lamp should be a curve; allow line is straight
 > (because) a lamp does not obey Ohm’s Law/ lamp allow reference to
@@ -554,7 +638,10 @@ How many neutrons are in the nucleus of an atom of iodine-131?
 - **(D)** 184
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (78);
 > A is incorrect because this is the number of protons
@@ -570,7 +657,10 @@ How many neutrons are in the nucleus of an atom of iodine-131?
 Iodine-131 is radioactive and decays with a half-life of 8 days. State what is meant by the term half-life.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > time taken; allow “how long it
 > takes”
@@ -590,7 +680,10 @@ The cross (×) on the graph shows the initial number of atoms in a sample of iod
 ![graph — official paper figure (qp.pdf p.21)](assets/asset_8_a_iii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > one mark for each correct cross drawn curve from (iv) can be
 > used to infer correct
@@ -608,7 +701,10 @@ Use a curve of best fit on the graph to estimate the time taken for the number o
 ![graph — official paper figure (qp.pdf p.21) — shared with 8(a)(iii)](assets/asset_8_a_iii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > smooth curve of best fit drawn; can be used to infer
 > points in (iii)
@@ -625,7 +721,10 @@ Use a curve of best fit on the graph to estimate the time taken for the number o
 State the name of a piece of equipment that can detect the radiation emitted by iodine-131.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Geiger(-muller) tube/ GM tube / photographic film allow detector or
 > / scintillator; counter for tube
@@ -639,7 +738,10 @@ State the name of a piece of equipment that can detect the radiation emitted by 
 Give a reason why gamma radiation is more likely to be detected outside the body than beta radiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that gamma is more penetrating than beta; RA
 > allow gamma less
@@ -655,7 +757,10 @@ Technetium-99m is another radioactive isotope. Iodine-131 and technetium-99m are
 ![table — official paper figure (qp.pdf p.23)](assets/asset_8_c_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: RA
 > MP1. gamma is less ionising than beta;
@@ -686,7 +791,10 @@ A student stretches a rubber band.
 State which energy store increases in the rubber band after it has been stretched.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > elastic (potential) / EPE;
 
@@ -697,7 +805,10 @@ State which energy store increases in the rubber band after it has been stretche
 State the main method of energy transfer when the rubber band is stretched.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > mechanically/mechanical (working);
 
@@ -708,7 +819,10 @@ State the main method of energy transfer when the rubber band is stretched.
 State the source of the energy transferred to the rubber band.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > the person/the hand/the fingers; allow chemical (energy
 > of the student)
@@ -722,7 +836,10 @@ State how the graph shows that the rubber band does not obey Hooke’s law.
 ![graph — official paper figure (qp.pdf p.25) — shared with asset_9_b_graph_stem](assets/asset_9_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > curve/variable gradient/not linear; accept ‘unloading and
 > loading are different’
@@ -738,7 +855,10 @@ Explain how the graph shows that the rubber band is elastic.
 ![graph — official paper figure (qp.pdf p.25) — shared with asset_9_b_graph_stem](assets/asset_9_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line returns to {origin/start/(0,0)/no extension}; ignore reference to
 > shape
@@ -754,7 +874,10 @@ Explain how the graph shows that the rubber band is elastic.
 The band travels with an initial speed of 13 m / s. When the band reaches its maximum height above the student’s hand, the band has a speed of 0 m / s. Calculate the maximum height that the band reaches. Give your answer to 2 significant figures. [ acceleration due to gravity = −10 m / s² ] maximum height = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation “v² = u² + 2as”; ignore sign
 > accept mgh = ½ m v²
@@ -774,7 +897,10 @@ The band travels with an initial speed of 13 m / s. When the band reaches its ma
 The band reaches its maximum height. Explain the motion of the band as it falls from its maximum height to the ground. Refer to forces in your answer. You may assume • the band does not rotate • the band does not reach terminal velocity
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any five from:
 > MP1. band has weight; allow ‘has gravitational
@@ -805,7 +931,10 @@ Diagram 1 shows a generator inside a small wind turbine. The generator is connec
 When the coil rotates in the direction of the arrow, the ammeter displays a small current. Explain how the generator produces a current.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (coil rotates) through magnetic field / cutting allow idea of coil
 > field lines; experiencing a changing
@@ -822,7 +951,10 @@ When the coil rotates in the direction of the arrow, the ammeter displays a smal
 Direct current (d.c.) is needed to charge the battery. Explain why there is a diode in the circuit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that d.c. is current in one direction only;
 > diode allows current flow in one direction
@@ -835,7 +967,10 @@ Direct current (d.c.) is needed to charge the battery. Explain why there is a di
 Explain how the current in the battery will change if the wind speed increases.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > energy
@@ -856,7 +991,10 @@ Explain how the current in the battery will change if the wind speed increases.
 The mean voltage across the battery is 7.2 V. The battery gains 14 kJ of energy in 8400 seconds. Calculate the mean current in the battery. mean current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation ‘E = IVt’;
 > rearrangement;
@@ -883,7 +1021,10 @@ Diagram 1 shows some of the molecules of a gas in a sealed container. Diagram 1 
 ![diagram — official paper figure (qp.pdf p.32)](assets/asset_11_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow atoms or particles
 > for ‘molecules’
@@ -907,7 +1048,10 @@ The width of the container is slowly decreased so that the volume of the contain
 ![diagram — official paper figure (qp.pdf p.33)](assets/asset_11_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of new volume;
 > substitution into p₁V₁ = p₂V₂; ecf different yet
@@ -933,7 +1077,10 @@ Air is trapped in a boiling tube by sealing the boiling tube with a rubber bung.
 Energy is transferred from the thermal store of the water to the thermal store of the air in the boiling tube with an efficiency of 16%. The air in the boiling tube gains 1800 J of energy during this process. This is defined as the useful energy transfer. Calculate the amount of energy wasted during this process. energy wasted = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation,
 > efficiency = useful output energy (x 100%)
@@ -963,7 +1110,10 @@ Give two ways that the apparatus could be modified to improve the efficiency of 
 ![apparatus — official paper figure (qp.pdf p.34)](assets/asset_12_b_apparatus.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. wrap beaker in insulation; allow use a plastic

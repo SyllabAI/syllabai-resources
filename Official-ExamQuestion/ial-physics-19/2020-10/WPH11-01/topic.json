@@ -1,0 +1,2461 @@
+{
+ "schema": "syllabai.official-paper-questions/0.3",
+ "generated_utc": "2026-11-26T10:04:35Z",
+ "generator": "official_examq_extract.py v0.38.0 (ADR-039) series=2020-10 paper=01",
+ "paper_id": "pearson-edexcel:international-a-level:physics:wph11:2020-10:WPH11/01",
+ "source": {
+  "qp_sha256": "ae827d8c0e2d2e4ae539d3953347eaa8c8872019ae12f0130428062d6bd8db85",
+  "ms_sha256": "4d2964098a68eeb55ab2441cb0e5965e383ae7a57f8564fcb8498262cf9ad1ca",
+  "series": "2020-10",
+  "printed": "October 2020; October 2020",
+  "archive": [
+   "PhysicsAndMathsTutor.com",
+   "PhysicsAndMathsTutor.com",
+   "Pearson Qualifications (qualifications.pearson.com CDN)"
+  ]
+ },
+ "paper_info": {
+  "code": "WPH11/01",
+  "session": "2020-10",
+  "total_marks": 80,
+  "course_id": "ial-physics-19"
+ },
+ "questions": [
+  {
+   "id": "WPH11-01-01",
+   "question_number": 1,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "Which of the following units is only used with vector quantities? A J B m C N D W",
+   "parts": [
+    {
+     "part_number": "1",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "Which of the following units is only used with vector quantities?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "J",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "m",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "N",
+       "is_correct": true
+      },
+      {
+       "label": "D",
+       "text_md": "W",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: C.** Force is the only quantity in this list that is defined and used exclusively as a vector: a force names both a size and the direction of the push or pull, forces add by vector construction, and equilibrium statements about forces are statements about a vector sum. That is why the newton, option C, belongs only to vector quantities. A is wrong because the joule counts energy or work done — a scalar with no direction attached. B is wrong because the metre reports distance, which carries no sense of orientation the way displacement does. D is wrong because the watt measures how quickly energy is transferred, and a rate of energy transfer is itself a scalar.",
+     "mark_points": [
+      {
+       "id": "2020-10-1-MP1",
+       "marks": 1,
+       "text_md": "Answer C: N"
+      }
+     ],
+     "source_page": 2,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C is the correct answer (1)\nA is not the correct answer as joules are used for energy, a scalar\nB is not the correct answer as metres are used for distance, a scalar\nD is not the correct answer as watts are used for power, a scalar",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:1"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-02",
+   "question_number": 2,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A box was placed at the top of a ramp and released. The free-body force diagram for the box as it moved down the ramp at a constant velocity is shown. R F D D = air resistance F = frictional force R = normal contact force W = weight of the box W Which two forces acting on the box have, according to Newton’s third law, corresponding forces acting on the ramp? A F and D B F and R C W and D D W and R",
+   "parts": [
+    {
+     "part_number": "2",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A box was placed at the top of a ramp and released. The free-body force diagram for the box as it moved down the ramp at a constant velocity is shown. R F D D = air resistance F = frictional force R = normal contact force W = weight of the box W Which two forces acting on the box have, according to Newton’s third law, corresponding forces acting on the ramp?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "F and D",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "F and R",
+       "is_correct": true
+      },
+      {
+       "label": "C",
+       "text_md": "W and D",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "W and R",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: B.** A third-law pair always consists of the two sides of a single interaction, acting on two different bodies. The friction F is the ramp's grip on the box, so the matching force is the box's grip on the ramp — that partner acts on the ramp. The normal contact force R is the ramp's outward push on the box, and its matching force is the box bearing down on the ramp — again acting on the ramp. Both partners named in option B therefore act on the ramp, which is what the question asks for. A is wrong because the air resistance D is the box's interaction with the air, so its partner pushes on the air, not the ramp. C is wrong because W pairs with a force on the Earth and D pairs with a force on the air. D is wrong because W's partner acts on the Earth alone.",
+     "mark_points": [
+      {
+       "id": "2020-10-2-MP1",
+       "marks": 1,
+       "text_md": "Answer B: F and R"
+      }
+     ],
+     "source_page": 2,
+     "assets": [
+      {
+       "id": "asset_2_diagram",
+       "kind": "crop",
+       "mention": "diagram",
+       "source": "qp.pdf",
+       "page": 2,
+       "review": false,
+       "path": "assets/asset_2_q_diagram_stem.png",
+       "render": "vector",
+       "text_coverage": 0.202,
+       "shared": true,
+       "ref_part": "asset_2_q_diagram_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B is the correct answer (1)\nA is not the correct answer as D has corresponding force on the air\nC is not the correct answer as W has corresponding force on the planet and D\nhas corresponding force on the air\nD is not the correct answer as W has corresponding force on the planet",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:2"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-03",
+   "question_number": 3,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "The diagram shows a roller coaster. A roller coaster car stops momentarily at P before descending towards Q. P 75 m Q 30 m Which of the following expressions could be used to determine the velocity of the roller coaster car at Q? A √75 g − √30 g B √150 g − √60 g C √45 g D √90 g",
+   "parts": [
+    {
+     "part_number": "3",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "The diagram shows a roller coaster. A roller coaster car stops momentarily at P before descending towards Q. P 75 m Q 30 m Which of the following expressions could be used to determine the velocity of the roller coaster car at Q?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "√75 g − √30 g",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "√150 g − √60 g",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "√45 g",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "√90 g",
+       "is_correct": true
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: D.** From P to Q the car descends through a height difference of 75 − 30 = 45 m, and all of that lost potential energy becomes kinetic energy. For a fall through height h the energy equation gives v² = 2 g h, so with h = 45 m the squared speed is 2 × 45 = 90 times g, and the speed at Q is √90 g — option D. A is wrong because it builds two independent free-fall speeds from rest, one from 75 m and one from 30 m, and subtracts them; the √2 factor buried in each term makes that combination meaningless. B is wrong because it doubles both heights before subtracting, which still describes two separate falls rather than the single 45 m descent the car actually makes. C is wrong because it takes the correct 45 m drop but forgets the factor of 2 that connects v² to the height fallen.",
+     "mark_points": [
+      {
+       "id": "2020-10-3-MP1",
+       "marks": 1,
+       "text_md": "Answer D: √90 g"
+      }
+     ],
+     "source_page": 3,
+     "assets": [
+      {
+       "id": "asset_3_diagram",
+       "kind": "crop",
+       "mention": "diagram",
+       "source": "qp.pdf",
+       "page": 3,
+       "review": false,
+       "path": "assets/asset_3_diagram.png",
+       "render": "vector",
+       "text_coverage": 0.075
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "D is the correct answer (1)\nA is not the correct answer as would be difference in velocities of cars\ndescending to ground from standing starts at P and Q and is out by factor of √2\nB is not the correct answer as would be difference in velocities of cars\ndescending to ground from standing starts at P and Q\nC is not the correct answer as is out by a factor of √2",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:3"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-04",
+   "question_number": 4,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A car travels north with a velocity of +50 m s−1. While still travelling north, the car slows to a velocity of +20 m s−1. Which of the following is the change of velocity of the car? A +30 m s−1 B −30 m s−1 C +70 m s−1 D −70 m s−1",
+   "parts": [
+    {
+     "part_number": "4",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A car travels north with a velocity of +50 m s−1. While still travelling north, the car slows to a velocity of +20 m s−1. Which of the following is the change of velocity of the car?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "+30 m s⁻¹",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "−30 m s⁻¹",
+       "is_correct": true
+      },
+      {
+       "label": "C",
+       "text_md": "+70 m s⁻¹",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "−70 m s⁻¹",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: B.** Velocity change is defined as the final velocity minus the initial velocity, signs included. The car runs north throughout, slowing from +50 to +20, so the change is 20 − 50 = −30 m s⁻¹. The negative sign carries the physics: the acceleration acts southward, against the motion, even though the car never reverses. The magnitude alone is 50 − 20 = 30. A is wrong because +30 m s⁻¹ would describe speeding up to 80 m s⁻¹ northwards. C is wrong because +70 m s⁻¹ is what appears if the two speeds are simply added, which would mean a final velocity of 120 m s⁻¹. D is wrong because −70 m s⁻¹ describes a car that ends up travelling south at 20 m s⁻¹ — a reversal that never happened here.",
+     "mark_points": [
+      {
+       "id": "2020-10-4-MP1",
+       "marks": 1,
+       "text_md": "Answer B: −30 m s−1"
+      }
+     ],
+     "source_page": 3,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B is the correct answer (1)\nA is not the correct answer as this would give a final velocity of 80 m s-1 N\nC is not the correct answer as this would give a final velocity of 120 m s-1 N\nD is not the correct answer as this would give a final velocity of 20 m s-1 S",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:4"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-05",
+   "question_number": 5,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "Two forces P and Q act on an object as shown. P Q Which of the following is a correctly drawn, scaled, vector diagram for the resultant R of forces P and Q? P P R R Q Q A B P P R R Q Q C D A B C D",
+   "parts": [
+    {
+     "part_number": "5",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "Two forces P and Q act on an object as shown. P Q Which of the following is a correctly drawn, scaled, vector diagram for the resultant R of forces P and Q? P P R R Q Q A B P P R R Q Q C D",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "",
+       "is_correct": true
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: D.** The tip-to-tail construction is the rule for a scaled vector sum: redraw Q so that its tail sits on the tip of P, keeping its length and direction unchanged, and the resultant R is the single arrow drawn from the tail of P to the tip of Q. Only drawing D satisfies that rule with both the correct length and the correct direction for R. A is wrong because the arrow it labels R points the wrong way to be the closing arrow of the triangle. B is wrong for the same reason — its R is reversed in direction. C is wrong because R is drawn along the wrong diagonal: joining the wrong pair of corners of the parallelogram produces the difference of the forces, not their sum.",
+     "mark_points": [
+      {
+       "id": "2020-10-5-MP1",
+       "marks": 1,
+       "text_md": "Answer D:"
+      }
+     ],
+     "source_page": 4,
+     "assets": [
+      {
+       "id": "asset_5_diagram",
+       "kind": "crop",
+       "mention": "diagram",
+       "source": "qp.pdf",
+       "page": 4,
+       "review": false,
+       "path": "assets/asset_5_q_diagram_stem.png",
+       "render": "vector",
+       "text_coverage": 0.014,
+       "shared": true,
+       "ref_part": "asset_5_q_diagram_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "D is the correct answer (1)\nA is not the correct answer as R has the wrong direction\nB is not the correct answer as R has the wrong direction\nC is not the correct answer as R is along the wrong diagonal",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:5"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-06",
+   "question_number": 6,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A lamp with an efficiency of 0.68 usefully transfers 120 J of energy. Which of the following can be used to determine E, the energy supplied to the lamp? A E = 0.68 × 120 × 100 B E = 0.68 × 120 120 C E = × 100 0.68 120 D E = 0.68",
+   "parts": [
+    {
+     "part_number": "6",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A lamp with an efficiency of 0.68 usefully transfers 120 J of energy. Which of the following can be used to determine E, the energy supplied to the lamp? 120 0.68 120 0.68",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "E = 0.68 × 120 × 100",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "E = 0.68 × 120",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "E =             × 100",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "E =",
+       "is_correct": true
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: D.** Efficiency is useful output over total input, so rearranging gives the input as the output divided by the efficiency: E = 120 ÷ 0.68 = 176.5 J. Because the lamp wastes some of what it receives, the supplied energy must exceed the 120 J that arrives as useful light — a factor of about one and three-quarters. A is wrong because it multiplies by 0.68 rather than dividing, and then tacks on a needless 100. B is wrong because 0.68 × 120 would make the supplied energy smaller than the useful output, which cannot happen. C is wrong because although it divides correctly by 0.68, the extra factor of 100 is spurious — the efficiency is already given as the fraction 0.68, not as a percentage to be converted.",
+     "mark_points": [
+      {
+       "id": "2020-10-6-MP1",
+       "marks": 1,
+       "text_md": "Answer D: E ="
+      }
+     ],
+     "source_page": 5,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "D is the correct answer (1)\nA is not the correct answer as spurious factor of 100 and 0.68 multiplies\nB is not the correct answer as this gives a lower input than output\nC is not the correct answer as there is a spurious factor of 100",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:6"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-07",
+   "question_number": 7,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A student used a falling sphere to determine the acceleration of free-fall g. The sphere was released from rest. Which two quantities would require the fewest measurements to be taken in order to determine g? A displacement and initial velocity B displacement and time C final velocity and displacement D final velocity and time",
+   "parts": [
+    {
+     "part_number": "7",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A student used a falling sphere to determine the acceleration of free-fall g. The sphere was released from rest. Which two quantities would require the fewest measurements to be taken in order to determine g?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "displacement and initial velocity",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "displacement and time",
+       "is_correct": true
+      },
+      {
+       "label": "C",
+       "text_md": "final velocity and displacement",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "final velocity and time",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: B.** A sphere released from rest falls with the constant-acceleration relation that ties the drop distance to the fall time through g alone — no other measured quantity enters. So the two cheapest readings, one displacement from a rule and one time from a timer, are exactly enough to determine g, which is option B. A is wrong because an initial velocity is not a single direct reading: obtaining any velocity value requires additional measurements of the motion. C is wrong because the final velocity suffers the same problem — it must itself be measured or derived before it can be paired with the displacement, adding readings. D is wrong for the same reason: pairing time with a final velocity still leaves an extra quantity that cannot be read off directly.",
+     "mark_points": [
+      {
+       "id": "2020-10-7-MP1",
+       "marks": 1,
+       "text_md": "Answer B: displacement and time"
+      }
+     ],
+     "source_page": 5,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B is the correct answer (1)\nA is not the correct answer as a velocity requires two measurements\nC is not the correct answer as a velocity requires two measurements\nD is not the correct answer as a velocity requires two measurements",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:7"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-08",
+   "question_number": 8,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A stress σ is applied across the ends of a wire of cross-sectional area A. Work W is done to extend the wire by ∆x. Which of the following could be used to determine W ? 1 σ A W = × × ∆x 2 A 1 σ B W = × × ∆x2 2 A C W = × σ × A × ∆x D W = × σ × A × ∆x2",
+   "parts": [
+    {
+     "part_number": "8",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "A stress σ is applied across the ends of a wire of cross-sectional area A. Work W is done to extend the wire by ∆x. Which of the following could be used to determine W ? 1 σ 2 A 1 σ 2 A",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "W =          × × ∆x",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "W =           × × ∆x2",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "W =           × σ × A × ∆x",
+       "is_correct": true
+      },
+      {
+       "label": "D",
+       "text_md": "W =           × σ × A × ∆x2",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: C.** Stretching the wire means working against a force that grows steadily from zero to its final size σA (stress times cross-sectional area). The work done is the average force times the extension, and the average of a force growing linearly from zero to σA is half of it, so W = ½ σ A Δx — option C. A is wrong because σ divided by A does not produce a force; stress already has area divided into it, so dividing again is dimensionally meaningless. B is wrong both because σ ÷ A is used and because the extension is squared, Δx², which no work equation for a linear stretch supports. D is wrong because it squares Δx: only the force is averaged to a half; the extension enters once, as the distance moved.",
+     "mark_points": [
+      {
+       "id": "2020-10-8-MP1",
+       "marks": 1,
+       "text_md": "Answer C: W =           × σ × A × ∆x"
+      }
+     ],
+     "source_page": 5,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C is the correct answer (1)\nA is not the correct answer as σ ÷ A does not give force\nB is not the correct answer as σ ÷ A does not give force Δx squared\nD is not the correct answer as Δx squared",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:8"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-09",
+   "question_number": 9,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "Which of the following correctly describes the motion of the ball? A The ball is dropped and rebounds to its original position. B The ball is dropped and rebounds to a lower position. C The ball is thrown upwards and is caught at its original position. D The ball is thrown upwards and is caught at a higher position.",
+   "parts": [
+    {
+     "part_number": "9",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "Which of the following correctly describes the motion of the ball?",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "The ball is dropped and rebounds to its original position.",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "The ball is dropped and rebounds to a lower position.",
+       "is_correct": true
+      },
+      {
+       "label": "C",
+       "text_md": "The ball is thrown upwards and is caught at its original position.",
+       "is_correct": false
+      },
+      {
+       "label": "D",
+       "text_md": "The ball is thrown upwards and is caught at a higher position.",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: B.** The graph begins at zero velocity, which identifies a ball released from rest — a dropped ball, not a thrown one, so C and D fail immediately since both describe an upward throw to start. During the descent the speed grows at a steady rate, then at the bounce the velocity flips sign sharply and decays back to zero as the ball rises. The two areas under the graph are the two displacements: the area above the time axis (the fall) is clearly the larger, and the area below it (the rebound) is smaller, so the ball comes back to a lower position — option B. A is wrong because returning to the original position would need the two areas to be equal, and the graph plainly shows more area on the falling side.",
+     "mark_points": [
+      {
+       "id": "2020-10-9-MP1",
+       "marks": 1,
+       "text_md": "Answer B: The ball is dropped and rebounds to a lower position."
+      }
+     ],
+     "source_page": 6,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B is the correct answer (1)\nA is not the correct answer as areas above and below time axis not equal\nC is not the correct answer as graph starts from zero\nD is not the correct answer as graph starts from zero",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:9"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-10",
+   "question_number": 10,
+   "total_marks": 1,
+   "total_marks_source": "printed-footer",
+   "stem_md": "Which of the following graphs of displacement against time could represent the motion of the ball? displacement displacement time time A B displacement displacement time time C D A B C D",
+   "parts": [
+    {
+     "part_number": "10",
+     "marks": 1,
+     "question_type": "multiple_choice",
+     "problem_md": "Which of the following graphs of displacement against time could represent the motion of the ball? displacement displacement time time A B displacement displacement time time C D",
+     "choices": [
+      {
+       "label": "A",
+       "text_md": "",
+       "is_correct": false
+      },
+      {
+       "label": "B",
+       "text_md": "",
+       "is_correct": false
+      },
+      {
+       "label": "C",
+       "text_md": "",
+       "is_correct": true
+      },
+      {
+       "label": "D",
+       "text_md": "",
+       "is_correct": false
+      }
+     ],
+     "implicit_single_part": true,
+     "answer_status": "linked",
+     "solution_md": "**Answer: C.** The gradient of a displacement-time graph is the velocity, and this ball's velocity never stays constant: it grows through the fall, reverses at the floor, and shrinks through the rise. The correct curve must therefore bend smoothly through both stages — getting steeper as the ball gains speed and shallower as it loses it — which is what drawing C shows. B is wrong because straight segments would encode a constant velocity through each stage, contradicting the continuous acceleration under gravity. D is wrong for the same reason: its straight lines cannot picture a velocity that is changing the whole time. A is wrong because it shows the displacement leaping almost instantly, which would demand a velocity far beyond anything in this motion.",
+     "mark_points": [
+      {
+       "id": "2020-10-10-MP1",
+       "marks": 1,
+       "text_md": "Answer C:"
+      }
+     ],
+     "source_page": 6,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "ms-positional",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "C is the correct answer (1)\nA is not the correct answer as no indication in Q9 of extremely high velocity\nrequired to change displacement apparently instantly\nB is not the correct answer as lines straight, indicating no change in velocity\nD is not the correct answer as lines straight, indicating no change in velocity\nQuestion Answer Mark\nNumber\nenergy",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:10"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-11",
+   "question_number": 11,
+   "total_marks": 7,
+   "total_marks_source": "printed-footer",
+   "stem_md": "Every litre of fuel used in a car engine releases 32 MJ of energy. During one journey the car used 65 litres of fuel. The car journey lasted 8 hours.",
+   "parts": [
+    {
+     "part_number": "11(a)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Show that the average power input to the engine was about 70 kW.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: 65 litres of fuel at 32 MJ per litre supply 32 × 65 = 2080 MJ to the engine over the journey. The journey takes 8 hours, and 8 × 3600 = 28 800 s. Power input is the energy supplied divided by the time taken, so dividing 2080 MJ by 28 800 s gives the average power input of 72.2 kW — which sits just above the guide value of about 70 kW.** This is the rate at which fuel energy is fed to the engine, and the guide value is consistent with it once rounded.",
+     "mark_points": [
+      {
+       "id": "2020-10-11-a-MP1",
+       "marks": 2,
+       "text_md": "• Use of Power = time (1)\n• P = 72 (kW) (1)\nExample of calculation\n32 × 106 J l−1 × 65 l\nP= = 72.2 kW\n8 h ×3600 s"
+      }
+     ],
+     "source_page": 7,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Use of Power = time (1)\n• P = 72 (kW) (1)\nExample of calculation\n32 × 106 J l−1 × 65 l\nP= = 72.2 kW\n8 h ×3600 s",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:11-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "11(b)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "The car travelled a total distance of 730 km during the journey. The average force of the engine was 2.1 kN. Show that the average power output of the engine was about 50 kW.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the engine's average force of 2.1 kN acting across the 730 km journey delivers a total of 1.53 × 10⁶ kJ of useful work. The journey time is 8 × 3600 = 28 800 s, and power output is delivered work divided by time, which gives the average power output of 53.2 kW — the guide value of about 50 kW.** The force-times-distance product accounts for every joule the engine hands to the car over the trip, and dividing by the journey time converts that energy into the power the engine sustains on average.",
+     "mark_points": [
+      {
+       "id": "2020-10-11-b-MP1",
+       "marks": 3,
+       "text_md": "• Use of ∆W = F∆s (1)\nenergy\n• Use of power = (1)\ntime\n• Average power output of engine = 53 (kW) (1)\nExample of calculation\nW = 2.1 × 103 N × 730 × 103 m = 1.53 × 106 J\n2100 N × 730 ×103 m\nP= = 53.2 kW\n8 h ×3600 s\nuseful power output (1)"
+      }
+     ],
+     "source_page": 7,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Use of ∆W = F∆s (1)\nenergy\n• Use of power = (1)\ntime\n• Average power output of engine = 53 (kW) (1)\nExample of calculation\nW = 2.1 × 103 N × 730 × 103 m = 1.53 × 106 J\n2100 N × 730 ×103 m\nP= = 53.2 kW\n8 h ×3600 s\nuseful power output (1)",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:11-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "11(c)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Determine the efficiency of the engine. Efficiency of engine =",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: efficiency is the useful power output over the total power input: 53.2 ÷ 72.2 = 0.74, so the engine runs at 74 percent efficiency.** Out of the 72.2 kW that the burning fuel delivers to the engine, only 53.2 kW reaches the wheels as useful mechanical power; the remaining quarter or so leaves as heat in the exhaust, the cooling system and frictional noise. The ratio of the two powers, 0.74, is the efficiency of the engine as a fraction, and as a percentage it is 74 — the two-figure answer the input and output values justify.",
+     "mark_points": [
+      {
+       "id": "2020-10-11-c-MP1",
+       "marks": 2,
+       "text_md": "• Use of efficiency = total power input\n• Efficiency = 0.74 or 74 % (ECF from (a) and (b)) (1)\nExample of calculation\n53.2 ×103 W\nE= = 0.74\n72.2 ×103 W\nTotal for question 11\nQuestion Answer Mark"
+      }
+     ],
+     "source_page": 7,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Use of efficiency = total power input\n• Efficiency = 0.74 or 74 % (ECF from (a) and (b)) (1)\nExample of calculation\n53.2 ×103 W\nE= = 0.74\n72.2 ×103 W\nTotal for question 11\nQuestion Answer Mark",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:11-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-12",
+   "question_number": 12,
+   "total_marks": 5,
+   "total_marks_source": "printed-footer",
+   "stem_md": "The photograph shows a person riding a unicycle. The unicycle moves at a constant speed on a horizontal surface. The vertical forces R and W act as shown. W R © Martin Charles Hatch/Shutterstock The magnitude of each force is represented by the length of the arrow on the photograph.",
+   "parts": [
+    {
+     "part_number": "12(a)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "Assess whether forces R and W are a Newton’s third law pair of forces.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: no — R and W fail the tests for a Newton's third law pair.** W is the gravitational pull of the whole Earth on the rider and unicycle — a field force needing no contact. R is the contact push of the ground on the unicycle's wheel. Third-law partners must be the same kind of force, equal in magnitude, acting on opposite bodies. R and W are different kinds of force, and they both act on the same body — the rider-plus-unicycle — so they cannot be the two halves of one interaction. The real partners exist elsewhere: the rider-unicycle's gravitational pull on the Earth matches W, and the wheel's push on the ground matches R. What R and W form is an equilibrium pair — equal and opposite on one body — which is a different idea from a third-law pair.",
+     "mark_points": [
+      {
+       "id": "2020-10-12-a-MP1",
+       "marks": 3,
+       "text_md": "• States that W is the weight of the rider (and unicycle) and R (1)\nis the push/reaction force (from the ground)\n• R and W are different types of force (1)\nOr\nR and W act on the same object\nOr\nR and W are not equal.\n(1)\n• They are not a N3 pair of forces\nMP3 conditional on MP2"
+      }
+     ],
+     "source_page": 8,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• States that W is the weight of the rider (and unicycle) and R (1)\nis the push/reaction force (from the ground)\n• R and W are different types of force (1)\nOr\nR and W act on the same object\nOr\nR and W are not equal.\n(1)\n• They are not a N3 pair of forces\nMP3 conditional on MP2",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:12-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "12(b)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Explain the motion of the unicycle. Your answer should make reference to all of the forces acting on the unicycle.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the unicycle travels in a straight line at constant speed because every direction has zero resultant force.** Vertically the upward push R and the downward weight W cancel exactly, so there is no vertical acceleration and the height above the ground never changes. Horizontally the forward push of friction from the ground on the tyre is cancelled by the backward drag of the air (together with any rolling resistance), so the horizontal resultant is zero as well. With no resultant in either direction, Newton's first law takes over: the unicycle neither speeds up, slows down, nor turns — it continues at its constant forward speed in a straight line.",
+     "mark_points": [
+      {
+       "id": "2020-10-12-b-MP1",
+       "marks": 2,
+       "text_md": "• The resultant force acting in the vertical direction is zero so the\nunicycle will remain at that height (1)\nOr\nThe resultant force acting in the vertical direction is zero so\nzero acceleration in the vertical direction (1)\n• The unicycle moves at a constant (forward) speed because the\nresultant horizontal force is zero or horizontal forces are\nbalanced (because forward frictional force balances backward\ndrag forces)\nTotal for question 12\nQuestion Answer Mark"
+      }
+     ],
+     "source_page": 8,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• The resultant force acting in the vertical direction is zero so the\nunicycle will remain at that height (1)\nOr\nThe resultant force acting in the vertical direction is zero so\nzero acceleration in the vertical direction (1)\n• The unicycle moves at a constant (forward) speed because the\nresultant horizontal force is zero or horizontal forces are\nbalanced (because forward frictional force balances backward\ndrag forces)\nTotal for question 12\nQuestion Answer Mark",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:12-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-13",
+   "question_number": 13,
+   "total_marks": 6,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A uniform, horizontal flagpole is connected by a hinge to a wall at position O. An aluminium wire connects the pole to the wall at A, as shown. wall Diagram not to scale A aluminium wire O B flagpole",
+   "parts": [
+    {
+     "part_number": "13(a)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "A free-body force diagram for the flagpole is shown below. Identify the forces X, Y and Z. Y X Z X Y Z",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: X is the tension exerted by the aluminium wire on the flagpole, pulling it up toward the wall; Y is the contact force of the hinge, pushing on the flagpole at O; Z is the weight of the flagpole, acting vertically down through its centre of gravity.** A free-body diagram contains only the forces applied to the body by things outside it. A wire can only pull along its own length, so X is a tension. A hinge holds the pole at a fixed point and can push in whatever direction the loading demands, so Y is the hinge's reaction. Z is the Earth's gravitational pull — the one non-contact force on the diagram — drawn downward from the pole's centre of gravity. Together these three arrows are the complete external force set on the flagpole.",
+     "mark_points": [
+      {
+       "id": "2020-10-13-a-MP1",
+       "marks": 3,
+       "text_md": "• X is the force (or pull or tension) of the wire (on the flagpole) (1)\n(accept tension in the wire)\n• Y is force (or reaction or push, ignore \"normal\") of the hinge (or wall) (on (1)\nthe flagpole).\n(1)\n• Z is weight or force of gravity (of/on the flagpole)"
+      }
+     ],
+     "source_page": 10,
+     "assets": [
+      {
+       "id": "asset_13_a_diagram",
+       "kind": "crop",
+       "mention": "diagram",
+       "source": "qp.pdf",
+       "page": 10,
+       "review": true,
+       "path": "assets/asset_13_a_diagram.png",
+       "render": "vector",
+       "text_coverage": 0.007
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• X is the force (or pull or tension) of the wire (on the flagpole) (1)\n(accept tension in the wire)\n• Y is force (or reaction or push, ignore \"normal\") of the hinge (or wall) (on (1)\nthe flagpole).\n(1)\n• Z is weight or force of gravity (of/on the flagpole)",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:13-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "13(b)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "The aluminium wire will break if the tension in the wire exceeds 350 N. The wire is attached to the flagpole at B, 0.8 m from the wall. The wire is at an angle of 20° to the flagpole. Assess whether the wire will break. You should use the principle of moments, taking moments about O. length of flagpole = 1.2 m mass of flagpole and flag = 15 kg",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the wire will not break — it needs to supply a moment of only 88.29 N m about the hinge, while at the 350 N breaking tension it could supply up to 350 × 0.2736 = 95.77 N m.** Taking moments about the hinge O by the principle of moments: the weight, 15 kg × 9.81 = 147.15 N, hangs at the middle of the 1.2 m pole, 0.6 m from O, so its clockwise moment is 15 × 9.81 × 0.6 = 88.29 N m. The wire is fixed 0.8 m along the pole at 20° to it, so its perpendicular lever arm is 0.8 × sin 20° = 0.2736 m. Equating the moments, the tension is 88.29 ÷ 0.2736 = 322.7 N, under the 350 N limit — the same conclusion reached either through the tension or through the moment comparison.",
+     "mark_points": [
+      {
+       "id": "2020-10-13-b-MP1",
+       "marks": 3,
+       "text_md": "(1)\n• Use of moment of a force = Fx\n(1)\n• Use of the principle of moments\n(1)\n• T = 323 (N) < 350 (N) so wire will not break\nOr\nMoment of weight about hinge = 88.3 (Nm) < 95.8 (Nm), max poss from\nwire\nOr\nCorrect conclusion based on comparison of student's value with 350 N\nor 95.8 Nm\nMP3 depends on MP1 and MP2 being seen\nExample of calculation\n(15 kg × 9.81 N kg −1 × 0.6 m) − (T sin 20° × ⅔ × 1.2 m) = 0\nT = (15 kg × 9.81 N kg −1 × 0.6 m) ÷ (0.8 m × sin 20°)\n= 88.29 Nm ÷ 0.2736\nT = 322.7 N\nmax available moment = 350 N × 0.8 m × sin 20° = 95.77 Nm > 88.29 Nm\nTotal for question 13\nQuestion Answer Mark\nNumber\n*14 This question assesses a student’s ability to show a coherent and logically structured\nanswer with linkages and fully-sustained reasoning.\nMarks are awarded for indicative content and for how the answer is structured and\nshows lines of reasoning.\nThe following table shows how the marks should be awarded for indicative content.\nNumber of Number of marks Linkage marks\nindicative marking awarded for available\npoints seen in indicative marking\nanswer points\n6 4\n5 3\n4 3\n3 2\n2 2\n1 1\n0 0\nThe following table shows how the marks should be awarded for structure and lines of\nreasoning.\nNumber of marks awarded for\nstructure of answer and sustained\nline of reasoning\nAnswer shows a coherent and logical structure\nwith linkages and fully sustained lines of\nreasoning demonstrated throughout\nAnswer is partially structured with some\nlinkages and lines of reasoning\nAnswer has no linkages between points and is\nunstructured\nTotal marks awarded is the sum of marks for indicative content and the marks for\nstructure and lines of reasoning\nIndicative content\n• Acceleration is maximum (or acceleration = g) initially\n• As velocity increases the air resistance increases\n• Resultant force decreases until it becomes zero and diver reaches terminal velocity\nOr\n(Eventually) forces balance and the diver reaches terminal velocity\n• At t1 the air resistance increases or is greater then the weight\n• Skydiver decelerates or the resultant force is now upwards/negative\n• Second terminal velocity is lower because air resistance = weight at a lower velocity.\nIgnore mention of upthrust.\nTotal for question 14\nQuestion Answer Mark"
+      }
+     ],
+     "source_page": 11,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(1)\n• Use of moment of a force = Fx\n(1)\n• Use of the principle of moments\n(1)\n• T = 323 (N) < 350 (N) so wire will not break\nOr\nMoment of weight about hinge = 88.3 (Nm) < 95.8 (Nm), max poss from\nwire\nOr\nCorrect conclusion based on comparison of student's value with 350 N\nor 95.8 Nm\nMP3 depends on MP1 and MP2 being seen\nExample of calculation\n(15 kg × 9.81 N kg −1 × 0.6 m) − (T sin 20° × ⅔ × 1.2 m) = 0\nT = (15 kg × 9.81 N kg −1 × 0.6 m) ÷ (0.8 m × sin 20°)\n= 88.29 Nm ÷ 0.2736\nT = 322.7 N\nmax available moment = 350 N × 0.8 m × sin 20° = 95.77 Nm > 88.29 Nm\nTotal for question 13\nQuestion Answer Mark\nNumber\n*14 This question assesses a student’s ability to show a coherent and logically structured\nanswer with linkages and fully-sustained reasoning.\nMarks are awarded for indicative content and for how the answer is structured and\nshows lines of reasoning.\nThe following table shows how the marks should be awarded for indicative content.\nNumber of Number of marks Linkage marks\nindicative marking awarded for available\npoints seen in indicative marking\nanswer points\n6 4\n5 3\n4 3\n3 2\n2 2\n1 1\n0 0\nThe following table shows how the marks should be awarded for structure and lines of\nreasoning.\nNumber of marks awarded for\nstructure of answer and sustained\nline of reasoning\nAnswer shows a coherent and logical structure\nwith linkages and fully sustained lines of\nreasoning demonstrated throughout\nAnswer is partially structured with some\nlinkages and lines of reasoning\nAnswer has no linkages between points and is\nunstructured\nTotal marks awarded is the sum of marks for indicative content and the marks for\nstructure and lines of reasoning\nIndicative content\n• Acceleration is maximum (or acceleration = g) initially\n• As velocity increases the air resistance increases\n• Resultant force decreases until it becomes zero and diver reaches terminal velocity\nOr\n(Eventually) forces balance and the diver reaches terminal velocity\n• At t1 the air resistance increases or is greater then the weight\n• Skydiver decelerates or the resultant force is now upwards/negative\n• Second terminal velocity is lower because air resistance = weight at a lower velocity.\nIgnore mention of upthrust.\nTotal for question 14\nQuestion Answer Mark",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:13-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-14",
+   "question_number": 14,
+   "total_marks": 6,
+   "total_marks_source": "printed-footer",
+   "stem_md": "*14 A skydiver jumps from an aeroplane and accelerates until she reaches terminal velocity. At a time t1, she opens a parachute and a second, lower terminal velocity is reached before landing safely at time t2. The acceleration-time graph for the motion of the skydiver is shown. acceleration 0 t1 time t2 Explain the shape of the graph. You should refer to the forces acting on the skydiver. (6)",
+   "parts": [
+    {
+     "part_number": "14",
+     "marks": 6,
+     "question_type": "structured",
+     "problem_md": "*14 A skydiver jumps from an aeroplane and accelerates until she reaches terminal velocity. At a time t1, she opens a parachute and a second, lower terminal velocity is reached before landing safely at time t2. The acceleration-time graph for the motion of the skydiver is shown. acceleration 0 t1 time t2 Explain the shape of the graph. You should refer to the forces acting on the skydiver.",
+     "choices": [],
+     "implicit_single_part": true,
+     "answer_status": "unmatched",
+     "solution_md": "**Answer: the acceleration starts at g because only the weight acts on the skydiver at exit; it decays toward zero as drag builds; it spikes downward (deceleration) when the parachute opens at t1; and it settles back to zero at the slower second terminal velocity before the landing at t2.** Straight after the jump her speed is zero, so the drag is zero and the full weight is the resultant: the downward acceleration is at its greatest. As she gains speed the air resistance grows with it, the downward resultant shrinks, and the acceleration eases toward zero — the first terminal velocity, reached when drag equals weight. At t1 the parachute opens and the drag suddenly exceeds the weight, so the resultant reverses to point upward: the acceleration goes negative and she slows. Slowing shrinks the drag again until it once more balances the weight — at a lower speed this time, which is why the second terminal velocity is lower — and the acceleration stays at zero through the steady drop to the landing at t2.",
+     "source_page": 12,
+     "assets": [
+      {
+       "id": "asset_14_graph",
+       "kind": "crop",
+       "mention": "graph",
+       "source": "qp.pdf",
+       "page": 12,
+       "review": false,
+       "path": "assets/asset_14_q_graph_stem.png",
+       "render": "vector",
+       "text_coverage": 0.241,
+       "shared": true,
+       "ref_part": "asset_14_q_graph_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": null,
+      "source_reference": null,
+      "source_page": null,
+      "extraction_method": null,
+      "transcription_status": null,
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:14"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-15",
+   "question_number": 15,
+   "total_marks": 8,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A student carried out an experiment to determine the viscosity of a sample of oil contained in a large measuring cylinder. A small solid sphere was released just above the surface of the oil and the terminal velocity of the sphere was determined. measuring cylinder solid sphere rubber bands oil",
+   "parts": [
+    {
+     "part_number": "15(a)(i)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Explain why the top rubber band should be placed a short distance below the surface of the oil.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: so that the sphere has finished accelerating and is falling at its terminal velocity by the time it passes the top band.** Drag exists only while the sphere moves through the oil, so a sphere released at the surface begins its fall with no viscous force opposing the weight and therefore accelerates. It takes a certain distance of travel for that drag to build up to the point where it balances the weight and the fall becomes uniform. Timing from the surface would fold that early accelerating stretch into the measurement, so the recorded time would not describe steady motion. Placing the top band a short distance down leaves the transient above the timed section, so the timing captures only the constant terminal velocity that the viscosity calculation needs.",
+     "mark_points": [
+      {
+       "id": "2020-10-15-a-i-MP1",
+       "marks": 2,
+       "text_md": "(1)\n• The sphere will be accelerating (in the oil) initially\nOr\nSphere needs time/distance to accelerate\n(1)\n• The sphere falls a distance (through the oil) before reaching constant/terminal\nvelocity\nOr\nSphere needs to reach terminal velocity before timing begins"
+      }
+     ],
+     "source_page": 14,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(1)\n• The sphere will be accelerating (in the oil) initially\nOr\nSphere needs time/distance to accelerate\n(1)\n• The sphere falls a distance (through the oil) before reaching constant/terminal\nvelocity\nOr\nSphere needs to reach terminal velocity before timing begins",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:15-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "15(a)(ii)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Another student suggested using an additional rubber band halfway between the top and bottom rubber bands. Discuss the benefit of adding the third rubber band.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the third band turns the timing into a test of its own assumption: two separate distances can be timed, their velocities compared, and an average taken.** With three bands the fall is timed over more than one distance, so a mean value for the time — and hence the speed — can be calculated rather than relying on a single reading. More valuable still, if the sphere truly moves at terminal velocity the two sections must give the same velocity; any disagreement reveals that the sphere is still accelerating, which would invalidate the constant-velocity assumption behind the whole experiment. So the extra band earns its place either as a precision improvement through averaging or as a consistency check on whether terminal velocity has actually been achieved.",
+     "mark_points": [
+      {
+       "id": "2020-10-15-a-ii-MP1",
+       "marks": 2,
+       "text_md": "Either\n• Adding a rubber band enables more than one distance to be timed (for the\nsphere to fall) (1)\n• An average/mean value for the time/speed can then be calculated (1)\nOr\n• Can compare times/velocities for more than one distance (1)\n• To detemine whether terminal velocity achieved (1)"
+      }
+     ],
+     "source_page": 14,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Either\n• Adding a rubber band enables more than one distance to be timed (for the\nsphere to fall) (1)\n• An average/mean value for the time/speed can then be calculated (1)\nOr\n• Can compare times/velocities for more than one distance (1)\n• To detemine whether terminal velocity achieved (1)",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:15-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "15(b)(i)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "Which quantity is represented by πr ρs g? 3 4 3",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the weight of the solid sphere.** The sphere's volume is 4πr³/3; multiplying by the density ρs of the material of which the sphere is made gives its mass, and multiplying the mass by g converts it into the gravitational force on it — its weight. Each factor tells the same story: the cubed radius constructs the volume, the sphere's own density turns volume into mass, and g turns mass into weight. This is the downward force in the equilibrium the experiment arranges at terminal velocity.",
+     "mark_points": [
+      {
+       "id": "2020-10-15-b-i-MP1",
+       "marks": 1,
+       "text_md": "Weight of (solid) sphere (1)"
+      }
+     ],
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Weight of (solid) sphere (1)",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:15-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "15(b)(ii)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "Which quantity is represented by πr ρo g? 3",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the upthrust — the weight of the oil that the sphere displaces.** The identical spherical volume, this time multiplied by the oil's density ρo, is the mass of oil pushed aside by the submerged sphere, and multiplying by g gives the weight of that displaced oil. By Archimedes' principle, that is exactly the upward force the oil exerts on the submerged sphere. The expression is therefore the upward member of the force balance, opposing the sphere's weight alongside the viscous drag.",
+     "mark_points": [
+      {
+       "id": "2020-10-15-b-ii-MP1",
+       "marks": 1,
+       "text_md": "Weight of oil displaced (by the sphere ) Or upthrust (1)"
+      }
+     ],
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Weight of oil displaced (by the sphere ) Or upthrust (1)",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:15-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "15(b)(iii)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "Which quantity is represented by 6πrηv?",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the viscous drag — the resistive force with which the oil opposes the sphere's motion through it.** The expression is Stokes' law for a sphere: 6πrηv, the drag on a sphere of radius r moving at speed v through a fluid of viscosity η. The drag increases with the sphere's size, with how viscous the oil is, and with the speed of the fall. In this experiment it is the force that, together with the upthrust, grows to balance the sphere's weight and so produces the constant terminal velocity.",
+     "mark_points": [
+      {
+       "id": "2020-10-15-b-iii-MP1",
+       "marks": 1,
+       "text_md": "Viscous drag or viscous force (1)"
+      }
+     ],
+     "source_page": 15,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Viscous drag or viscous force (1)",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:15-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "15(b)(iv)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "The accepted value for the viscosity of the oil used in this experiment is 41 mPa s at 24 °C. The student obtained a value of 36 mPa s. Suggest a possible reason for the student obtaining a lower value for the viscosity than the accepted value.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the strongest candidate is that the oil was warmer than the stated 24 °C during the student's measurements.** Liquid viscosity drops quickly as temperature rises: warmer oil flows more freely and drags less on the sphere, so the sphere's terminal velocity would have been faster than it should be and the viscosity computed from it would fall below the accepted 41 mPa s. Measurement-side causes would act the same way: a diameter measured smaller than the true diameter, a time measured shorter than the true time, or a band separation measured larger than the true separation each drag the calculated viscosity downward.",
+     "mark_points": [
+      {
+       "id": "2020-10-15-b-iv-MP1",
+       "marks": 1,
+       "text_md": "The temperature (of the oil) was greater than 24 °C/had increased - do not\naccept temperature of the room.\nOr the measured diameter of the sphere was less than true value\nOr the time measured (to determine the terminal velocity) was less than true\n(1)\nvalue\nOr the meaured distance between bands was greater than true value\nDo not accept sphere too close to the edge of cylinder or the flow around the\nsphere is turbulent or densities used were incorrect\nTotal for question 15\nQuestion Answer Mark\nNumber\n16(a)(i) • Point K is the limit of proportionality\nOr beyond K, the force is no longer proportional to the extension Or Hooke's\nLaw no longer obeyed (1)\nOr before K the force is proportional to the extension Or Hooke's Law\nobeyed"
+      }
+     ],
+     "source_page": 15,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The temperature (of the oil) was greater than 24 °C/had increased - do not\naccept temperature of the room.\nOr the measured diameter of the sphere was less than true value\nOr the time measured (to determine the terminal velocity) was less than true\n(1)\nvalue\nOr the meaured distance between bands was greater than true value\nDo not accept sphere too close to the edge of cylinder or the flow around the\nsphere is turbulent or densities used were incorrect\nTotal for question 15\nQuestion Answer Mark\nNumber\n16(a)(i) • Point K is the limit of proportionality\nOr beyond K, the force is no longer proportional to the extension Or Hooke's\nLaw no longer obeyed (1)\nOr before K the force is proportional to the extension Or Hooke's Law\nobeyed",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:15-b-iv"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {
+    "a": {
+     "group_stem_md": "Two rubber bands were placed around the cylinder as shown. When the sphere passed the top band a timer was started. The timer was stopped when the sphere passed the bottom band."
+    },
+    "b": {
+     "group_stem_md": "The student used the following equation to determine the viscosity η of the oil. 4 3 4 πr ρs g = πr3ρo g + 6πrηv 3 3 Where ρs = density of the solid sphere ρo = density of the oil r = radius of the sphere v = terminal velocity of the sphere 4 3"
+    }
+   }
+  },
+  {
+   "id": "WPH11-01-16",
+   "question_number": 16,
+   "total_marks": 9,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A student used the equipment shown to investigate the behaviour of a spring. metre rule spring masses The student recorded the position of the spring on the metre rule for increasing loads. He plotted the graph shown for the loading and unloading of the spring. 6 L K force / N Loading 3 Unloading 0 2 4 6 8 10 12 extension / cm",
+   "parts": [
+    {
+     "part_number": "16(a)(i)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "State the significance of point K.",
+     "choices": [],
+     "answer_status": "unmatched",
+     "solution_md": "**Answer: point K marks the limit of proportionality.** Below K the graph is a straight line through the origin, meaning force and extension grow in strict proportion — Hooke's law holds. At K the curve first departs from that straight line, so beyond it equal extra forces no longer produce equal extra extensions. K is therefore the end of the linear region, not the end of elasticity itself — the spring still recovers from loads a bit past K, and the point where that stops is the later point L.",
+     "source_page": 16,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": null,
+      "source_reference": null,
+      "source_page": null,
+      "extraction_method": null,
+      "transcription_status": null,
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:16-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "16(a)(ii)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Explain the significance of point L.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: point L is the elastic limit.** Loading past L changes the spring's behaviour permanently: once the deforming force is removed, the spring does not return to its original length — it keeps a permanent stretch, having been plastically deformed. Up to L the behaviour is still elastic: remove the load and all of the extension disappears as the spring recovers. L is thus the boundary between the reversible region and the irreversible region of the spring's behaviour, and any load beyond L damages the spring's usefulness as a calibrated device.",
+     "mark_points": [
+      {
+       "id": "2020-10-16-a-ii-MP1",
+       "marks": 2,
+       "text_md": "• Beyond point L the spring will behave plastically\n(1)\n• Beyond L, the spring will no longer return to its original length (once the\ndeforming force is removed)/spring will be permanently deformed\nOr below L, the spring will return to its original length (once the deforming (1)\nforce is removed)"
+      }
+     ],
+     "source_page": 17,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Beyond point L the spring will behave plastically\n(1)\n• Beyond L, the spring will no longer return to its original length (once the\ndeforming force is removed)/spring will be permanently deformed\nOr below L, the spring will return to its original length (once the deforming (1)\nforce is removed)",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:16-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "16(a)(iii)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "The graph for the unloading of the spring is also shown on the axes. Suggest why the unloading graph has a different gradient to the loading graph.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: because the spring has been altered — its spring constant is smaller when unloading than it was when loading.** The gradient of a force-extension graph is the spring constant, so a changed gradient is a changed stiffness. The first loading took the spring beyond its elastic limit, plastically deforming it: the coils and the material's internal structure no longer recover, leaving a spring that stretches further for each unit of force. It is the spring constant that has changed, not the Young modulus — the material-level stiffness measure is not what a whole-spring graph reads — and the smaller unloading gradient records the permanently altered state.",
+     "mark_points": [
+      {
+       "id": "2020-10-16-a-iii-MP1",
+       "marks": 1,
+       "text_md": "• The spring constant/stiffness (not Young modulus) is smaller or has changed (1)\n(do not allow greater stiffness)"
+      }
+     ],
+     "source_page": 17,
+     "assets": [
+      {
+       "id": "asset_16_a_iii_graph",
+       "kind": "crop",
+       "mention": "graph",
+       "source": "qp.pdf",
+       "page": 16,
+       "review": false,
+       "path": "assets/asset_16_a_graph_stem.png",
+       "render": "vector",
+       "text_coverage": 0.227,
+       "shared": true,
+       "ref_part": "asset_16_a_graph_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• The spring constant/stiffness (not Young modulus) is smaller or has changed (1)\n(do not allow greater stiffness)",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:16-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "16(b)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "A second student repeated the investigation but forgot to subtract the original length of the spring from his measurements. Sketch, on the axes below, the shape of the graph he would obtain for the loading of the spring. force extension",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the graph keeps its shape and gradient but starts from a positive extension where the force is zero.** Omitting the subtraction adds the same constant — the original length — to every extension reading, so each plotted point carries the offset. The relation between force and change of extension is untouched, so the plotted line is as straight and as steep as the correct one. The difference is purely a shift along the extension axis: at zero force the plotted extension equals the original length rather than zero, so the whole line sits to the right of where it belongs.",
+     "mark_points": [
+      {
+       "id": "2020-10-16-b-MP1",
+       "marks": 1,
+       "text_md": "• Same shape graph but starting from an extension > 0 (1)\nforce\nextension"
+      }
+     ],
+     "source_page": 17,
+     "assets": [
+      {
+       "id": "asset_16_b_graph",
+       "kind": "crop",
+       "mention": "graph",
+       "source": "qp.pdf",
+       "page": 16,
+       "review": false,
+       "path": "assets/asset_16_a_graph_stem.png",
+       "render": "vector",
+       "text_coverage": 0.227,
+       "shared": true,
+       "ref_part": "asset_16_a_graph_stem"
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Same shape graph but starting from an extension > 0 (1)\nforce\nextension",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:16-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "16(c)",
+     "marks": 4,
+     "question_type": "structured",
+     "problem_md": "A third student repeated the investigation using two new springs connected in series as shown. The springs were identical to the spring used in the original investigation. Explain why the spring constant for this arrangement of the springs would be half that for one spring.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: in series, one force stretches two identical springs, so each extends as much as a single spring would and the total extension doubles — halving the effective stiffness.** The tension is the same at every point of the chain, so the same force acts through both springs, and identical springs under identical force extend identically. The combined arrangement therefore stretches twice as far as one spring under the same load. Since the spring constant is defined through F = kΔx, doubling the extension produced by a given force is exactly saying the combination's k is half of a single spring's — equivalently, only half the force would achieve a given total extension.",
+     "mark_points": [
+      {
+       "id": "2020-10-16-c-MP1",
+       "marks": 4,
+       "text_md": "• Same force acts through both springs\n(1)\n• Both springs have the same extension\n(1)\n• In this combination the (total) extension will be doubled (1)\nOr Force required for same (total) extension is halved\n• Reference to F = k∆x e.g. k is proportional to 1/∆x so k is halved (1)\nTotal for question 16\nQuestion Answer Mark"
+      }
+     ],
+     "source_page": 18,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Same force acts through both springs\n(1)\n• Both springs have the same extension\n(1)\n• In this combination the (total) extension will be doubled (1)\nOr Force required for same (total) extension is halved\n• Reference to F = k∆x e.g. k is proportional to 1/∆x so k is halved (1)\nTotal for question 16\nQuestion Answer Mark",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:16-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {
+    "a": {
+     "group_stem_md": "The student continued to increase the load until the spring exceeded the elastic limit at point L."
+    }
+   }
+  },
+  {
+   "id": "WPH11-01-17",
+   "question_number": 17,
+   "total_marks": 9,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A distress flare may be launched from a boat, to signal for help.",
+   "parts": [
+    {
+     "part_number": "17(a)(i)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "The flare was launched to the right from the launch position marked × on the boat in the diagram below. Complete the diagram to show the path taken by the flare before it hit the sea. sea",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the flare climbs away from the launch position at an initial angle of roughly 30° to the horizontal and follows a parabolic shape to a single peak before falling to the sea.** That is the signature of projectile motion: horizontally the flare keeps a constant velocity, while vertically gravity steadily bends the motion — first slowing the climb to nothing at the top, then accelerating the descent. Steady horizontal motion compounded with uniformly changing vertical motion traces exactly a parabola. The sketch should leave the × launch position rising at about 30°, peak once, and steepen on the way down, symmetric about the highest point.",
+     "mark_points": [
+      {
+       "id": "2020-10-17-a-i-MP1",
+       "marks": 1,
+       "text_md": "• Initial angle at approximately 30° (by eye) with approximately parabolic shape. (1)\n×"
+      }
+     ],
+     "source_page": 20,
+     "assets": [
+      {
+       "id": "asset_17_a_i_diagram",
+       "kind": "crop",
+       "mention": "diagram",
+       "source": "qp.pdf",
+       "page": 20,
+       "review": true,
+       "path": "assets/asset_17_a_i_diagram.png",
+       "render": "vector",
+       "text_coverage": 0.007
+      }
+     ],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Initial angle at approximately 30° (by eye) with approximately parabolic shape. (1)\n×",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:17-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "17(a)(ii)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "The maximum height of the flare above the launch position was 42 m. Show that the flare was launched at a speed of about 60 m s−1.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: only the vertical part of the launch velocity fights gravity, and at the top of the flight it is zero. Taking upward as positive, the vertical equation of motion gives (u sin 30°)² = 2 × 9.81 × 42 = 824.04, so the vertical component is u sin 30° = 28.7 m s⁻¹.** The full launch speed follows on dividing by sin 30°: u = 57.4 m s⁻¹, which rounds to the guide value of about 60 m s⁻¹. The 42 m maximum height is reached entirely by the vertical component u sin 30°; the horizontal component costs nothing against gravity and plays no role in reaching the peak.",
+     "mark_points": [
+      {
+       "id": "2020-10-17-a-ii-MP1",
+       "marks": 3,
+       "text_md": "• Use of v2 = u2 + 2as (with u and v the correct way around) (1)\nOr\nLoss of KE = gain of GPE (i.e. uV2 = 2gh)\n• See u sin 30° for initial vertical component of velocity uV (1)\n• u = 57 (m s−1) (1)\nExample of calculation\n02 = (u sin 30°)2 + (2× − 9.81 N kg−1 × 42 m)\nuV = u sin 30° = 28.7 m s−1\nu = 57.4 m s−1\n17(a)(iii) • Use of trig to determine the horizontal component of the initial (1)\nvelocity (1)\nMETHOD 1\n(1)\n• Use of suitable equation(s) of motion to determine the time of flight\n(1)\n• Use of v = s/t to determine the horizontal distance travelled by the\nflare\n• Comparison of distance to boat to distance flare travelled with conclusion\nconsistent with student's value\ne.g. 7.9 km is less than 8.0 km so the flare can be seen.\nExample of calculation\n0 = (57.4 m s−1× sin 30° × t) − (0.5× 9.81 N kg−1× t2)\nt = 5.85 s\ns = (57.4 m s−1× cos 30° × 5.85 s) = 49.7 m s−1 × 5.85 s = 291 m\nMETHOD 2\n• Use of v = s/t to determine the time to reach 200 m\n• Use of s = ut + ½at2 to find height reached after 200 m travel\n• Explains conclusion consistent with student's value\ne.g. flare above the sea and in range so visible"
+      }
+     ],
+     "source_page": 20,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Use of v2 = u2 + 2as (with u and v the correct way around) (1)\nOr\nLoss of KE = gain of GPE (i.e. uV2 = 2gh)\n• See u sin 30° for initial vertical component of velocity uV (1)\n• u = 57 (m s−1) (1)\nExample of calculation\n02 = (u sin 30°)2 + (2× − 9.81 N kg−1 × 42 m)\nuV = u sin 30° = 28.7 m s−1\nu = 57.4 m s−1\n17(a)(iii) • Use of trig to determine the horizontal component of the initial (1)\nvelocity (1)\nMETHOD 1\n(1)\n• Use of suitable equation(s) of motion to determine the time of flight\n(1)\n• Use of v = s/t to determine the horizontal distance travelled by the\nflare\n• Comparison of distance to boat to distance flare travelled with conclusion\nconsistent with student's value\ne.g. 7.9 km is less than 8.0 km so the flare can be seen.\nExample of calculation\n0 = (57.4 m s−1× sin 30° × t) − (0.5× 9.81 N kg−1× t2)\nt = 5.85 s\ns = (57.4 m s−1× cos 30° × 5.85 s) = 49.7 m s−1 × 5.85 s = 291 m\nMETHOD 2\n• Use of v = s/t to determine the time to reach 200 m\n• Use of s = ut + ½at2 to find height reached after 200 m travel\n• Explains conclusion consistent with student's value\ne.g. flare above the sea and in range so visible",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:17-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "17(a)(iii)",
+     "marks": 4,
+     "question_type": "structured",
+     "problem_md": "The flare was visible from a maximum distance of 8 km. A rescue boat was 8.2 km from the boat in distress. Determine whether the flare travelled a sufficient distance to be visible from the rescue boat. You should assume that the flare was launched in the direction of the rescue boat.",
+     "choices": [],
+     "answer_status": "unmatched",
+     "solution_md": "**Answer: yes — the flare is still within range of the rescue boat when it splashes down.** The horizontal velocity component is constant at 57.4 × cos 30° = 49.7 m s⁻¹. The vertical motion fixes the flight time: solving 0 = 28.7 × t − 0.5 × 9.81 × t² gives t = 5.85 s. The flare therefore travels 49.7 × 5.85 = 291 m horizontally before hitting the sea. The rescue boat is 8.2 km from the distressed boat, so once the flare has covered its 291 m it is still about 7.9 km short of the rescue boat — inside the 8.0 km visibility limit, so the flare can be seen from the rescue boat.",
+     "source_page": 21,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": null,
+      "source_reference": null,
+      "source_page": null,
+      "extraction_method": null,
+      "transcription_status": null,
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:17-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "17(b)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "State one assumption you made in (a)(iii).",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: that air resistance can be neglected for the flare.** Every step of the (a)(iii) calculation treats the flare as a pure projectile: the vertical motion carries the constant acceleration g downward, and the horizontal motion keeps its velocity fixed because no horizontal force is modelled. Real drag would bleed speed from the flare both vertically and horizontally, shortening the range and the flight time, so the visible-range conclusion depends on the drag being small enough to ignore over the 291 m flight. Naming that assumption — air resistance ignored or negligible — is what makes the projectile model legitimate here.",
+     "mark_points": [
+      {
+       "id": "2020-10-17-b-MP1",
+       "marks": 1,
+       "text_md": "• Air resistance/drag is ignored Or air resistance/drag is (presumed to be) (1)\nnegligible\nTotal for question 17\nQuestion Answer Mark"
+      }
+     ],
+     "source_page": 21,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Air resistance/drag is ignored Or air resistance/drag is (presumed to be) (1)\nnegligible\nTotal for question 17\nQuestion Answer Mark",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:17-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {
+    "a": {
+     "group_stem_md": "A flare was launched from a stationary boat at an angle of 30° to the horizontal."
+    }
+   }
+  },
+  {
+   "id": "WPH11-01-18",
+   "question_number": 18,
+   "total_marks": 9,
+   "total_marks_source": "printed-footer",
+   "stem_md": "A game is played where each player must use a ‘mallet’ to hit a disc across a table into the opponent’s goal. One player accidentally lets go of a mallet. The mallet travels at a speed of 1.6 m s−1 and collides with a stationary disc. After the collision, the mallet continues in the same direction at a lower speed of 0.3 m s−1. The disc moves in the same direction as the mallet with a velocity v, as shown. mallet mallet 1.6 m s–1 disc 0.3 m s–1 disc v before collision after collision",
+   "parts": [
+    {
+     "part_number": "18(a)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "Calculate a value for v. Assume that frictional forces are negligible. mass of disc = 0.035 kg mass of mallet = 0.17 kg v =",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: momentum conservation decides the disc's speed.** The mallet arrives with 0.17 × 1.6 = 0.272 kg m s⁻¹ of momentum and leaves with 0.17 × 0.3 = 0.051 kg m s⁻¹, so the disc has carried off the difference: 0.272 − 0.051 = 0.221 kg m s⁻¹. With the disc's mass at 0.035 kg, its speed is 0.221 ÷ 0.035 = 6.3 m s⁻¹, directed forward.** The mallet's loss is exactly the disc's gain over the brief contact, during which frictional forces are too small to matter; the much lighter disc takes the same momentum at the higher speed.",
+     "mark_points": [
+      {
+       "id": "2020-10-18-a-MP1",
+       "marks": 3,
+       "text_md": "• Use of p = mv (1)\n• Use of conservation of momentum (1)\n• v = 6.3 m s−1 (1)\nExample of calculation\nBefore: pmallet= 0.17 kg × 1.6 m s−1 = 0.272 kg m s−1\nAfter: pmallet= 0.17 kg × 0.3 m s−1 = 0.051 kg m s−1\n0.272 kg m s−1= 0.051 kg m s−1 + (0.035 kg × v)\nv = 6.3 m s−1"
+      }
+     ],
+     "source_page": 22,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Use of p = mv (1)\n• Use of conservation of momentum (1)\n• v = 6.3 m s−1 (1)\nExample of calculation\nBefore: pmallet= 0.17 kg × 1.6 m s−1 = 0.272 kg m s−1\nAfter: pmallet= 0.17 kg × 0.3 m s−1 = 0.051 kg m s−1\n0.272 kg m s−1= 0.051 kg m s−1 + (0.035 kg × v)\nv = 6.3 m s−1",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:18-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "18(b)",
+     "marks": 6,
+     "question_type": "structured",
+     "problem_md": "To reach the goal, the disc must move up a ramp which is at an angle of 30° to the horizontal. goal disc 30° The velocity of the disc at the bottom of the ramp is 5.0 m s−1. The disc moves up the ramp and work is done by the disc against the frictional force. The disc moves a distance of 6.5 cm up the ramp before moving back down. Determine the frictional force acting on the disc. Frictional force =",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the frictional force is about 6.6 N.** The disc starts up the ramp with kinetic energy ½ × 0.035 × 5.0 × 5.0, which works out at 0.44 J. Climbing 6.5 cm along a 30° ramp lifts it 0.065 ÷ 2 = 0.0325 m vertically, and that height stores 0.035 × 9.81 × 0.0325 = 0.0112 J of gravitational potential energy. The remainder of the initial energy is dissipated against friction along the 6.5 cm path: 0.44 − 0.0112 = 0.43 J of work done against friction, so the frictional force is 0.43 ÷ 0.065 = 6.6 N.** The energy audit is the whole argument: what the motion starts with turns either into height or into heat against friction, and the friction share over the distance travelled fixes the force.",
+     "mark_points": [
+      {
+       "id": "2020-10-18-b-MP1",
+       "marks": 6,
+       "text_md": "METHOD 1 (1)\n• Use of Ek = ½mv2\n• Use of sin 30° to determine vertical height moved by disc (1)\n(1)\n• Use of Egrav = mgh\n(1)\n• Use of W = Fd\n(1)\n• Use of conservation of energy e.g. Ek = Egrav + W\n(1)\n• FF = 6.6 N\nExample of calculation\nEk = ½ × 0.035 kg × (5.0 m s−1)2 = 0.44 J\nEgrav = 0.035 kg × 9.81 N kg−1× 0.065 m × sin 30° = 1.12 × 10−2 J\n0.44 J = 1.12 × 10−2 J + (FF × 0.065 m)\n0.44 J - 0.0112 J = 0.43 J\nFF = 6.56 N\nMETHOD 2\n• Use of v2 = u2 + 2as to determine deceleration along ramp\n• v = 0 and a negative\n• Use of sin 30° to determine component of weight of disc down slope\n• Use of ΣF = m a to determine resultant force along ramp\n• Subtraction of weight component from resultant force.\n• FF = 6.6 N\nTotal for question 18\nQuestion Answer Mark"
+      }
+     ],
+     "source_page": 22,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "METHOD 1 (1)\n• Use of Ek = ½mv2\n• Use of sin 30° to determine vertical height moved by disc (1)\n(1)\n• Use of Egrav = mgh\n(1)\n• Use of W = Fd\n(1)\n• Use of conservation of energy e.g. Ek = Egrav + W\n(1)\n• FF = 6.6 N\nExample of calculation\nEk = ½ × 0.035 kg × (5.0 m s−1)2 = 0.44 J\nEgrav = 0.035 kg × 9.81 N kg−1× 0.065 m × sin 30° = 1.12 × 10−2 J\n0.44 J = 1.12 × 10−2 J + (FF × 0.065 m)\n0.44 J - 0.0112 J = 0.43 J\nFF = 6.56 N\nMETHOD 2\n• Use of v2 = u2 + 2as to determine deceleration along ramp\n• v = 0 and a negative\n• Use of sin 30° to determine component of weight of disc down slope\n• Use of ΣF = m a to determine resultant force along ramp\n• Subtraction of weight component from resultant force.\n• FF = 6.6 N\nTotal for question 18\nQuestion Answer Mark",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:18-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {}
+  },
+  {
+   "id": "WPH11-01-19",
+   "question_number": 19,
+   "total_marks": 11,
+   "total_marks_source": "printed-footer",
+   "stem_md": "The transmission of electricity over long distances requires a conducting cable that is suitable to hang from supporting towers called pylons. The vertical distance from the line of support to the lowest point on the wire is called the sag. Due to the high voltages involved, the cable must maintain a minimum distance from the ground. θ sag pylon pylon",
+   "parts": [
+    {
+     "part_number": "19(a)(i)",
+     "marks": 1,
+     "question_type": "structured",
+     "problem_md": "Suggest one further factor that may increase the sag of a cable.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: a longer unsupported span — a greater distance between the pylons.** With the towers set further apart, the same cable hangs as a longer span between fewer supports, and it must dip further before the tension at its ends can hold the greater span up. Anything that loads the cable more heavily between the same two pylons acts the same way: a greater weight, mass or density per metre of the cable means more downward pull for the two support tensions to carry, and the sag deepens to give those tensions more vertical leverage. A longer span or a heavier cable each deepen the sag.",
+     "mark_points": [
+      {
+       "id": "2020-10-19-a-i-MP1",
+       "marks": 1,
+       "text_md": "The distance between pylons Or length of cable Or the (1)\nweight/mass/density of the cable/material"
+      }
+     ],
+     "source_page": 24,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "The distance between pylons Or length of cable Or the (1)\nweight/mass/density of the cable/material",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:19-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "19(a)(ii)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "A cable of mass M is at an angle θ to the horizontal. Explain why the tension in the cable decreases as the sag increases.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the weight is carried by the vertical components of the two end tensions: Mg = 2T sin θ, with θ the angle at the pylons. A deeper sag means a larger θ, hence a larger sin θ, so a smaller T suffices.** The cable's weight does not change, so the product T sin θ must keep matching the same Mg. As the sag deepens the cable's ends steepen, θ grows, and sin θ grows with it; for the product to stay fixed, T must fall. A taut cable has a small θ and must pay for its flatness with a very large tension; a slack cable buys vertical support through direction rather than size. That trade is why the tension decreases as the sag increases.",
+     "mark_points": [
+      {
+       "id": "2020-10-19-a-ii-MP1",
+       "marks": 3,
+       "text_md": "(1)\n• See Mg = 2T sin θ Or weight (or W or Mg) is proportional\nto T sin θ (1)\n• as the sag increases, θ (or sin θ) increases (for a constant\nweight) (1)\n• (as the sag increases) sinθ increases hence T decreases"
+      }
+     ],
+     "source_page": 24,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(1)\n• See Mg = 2T sin θ Or weight (or W or Mg) is proportional\nto T sin θ (1)\n• as the sag increases, θ (or sin θ) increases (for a constant\nweight) (1)\n• (as the sag increases) sinθ increases hence T decreases",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:19-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "19(b)(i)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "Show that the Young modulus of steel is about 2 × 1011 Pa.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the Young modulus is the gradient of the linear portion of the stress-strain graph — the region running from 0 to 300 MPa.** Taking stress and strain readings along that straight region and dividing gives E steel between 1.5 × 10¹¹ Pa and 1.8 × 10¹¹ Pa, the spread reflecting where on the line the readings are taken; a tangent drawn from the origin returns the same value. The guide value of about 2 × 10¹¹ Pa is that same stiffness quoted to a single significant figure.",
+     "mark_points": [
+      {
+       "id": "2020-10-19-b-i-MP1",
+       "marks": 2,
+       "text_md": "• Use of region of graph 0 to 300 MPa to determine the (1)\ngradient Or tangent from origin\n(1)\n• Esteel = 1.5 × 1011 (Pa) to 1.8 × 1011 (Pa)\nExample of calculation\n𝟐𝟐𝟐𝟐𝟐𝟐 ×𝟏𝟏𝟏𝟏𝟔𝟔 𝑷𝑷𝑷𝑷\nEsteel = 𝟎𝟎.𝟎𝟎𝟎𝟎𝟎𝟎𝟎𝟎\n= 1.53 × 1011 Pa"
+      }
+     ],
+     "source_page": 25,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Use of region of graph 0 to 300 MPa to determine the (1)\ngradient Or tangent from origin\n(1)\n• Esteel = 1.5 × 1011 (Pa) to 1.8 × 1011 (Pa)\nExample of calculation\n𝟐𝟐𝟐𝟐𝟐𝟐 ×𝟏𝟏𝟏𝟏𝟔𝟔 𝑷𝑷𝑷𝑷\nEsteel = 𝟎𝟎.𝟎𝟎𝟎𝟎𝟎𝟎𝟎𝟎\n= 1.53 × 1011 Pa",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:19-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "19(b)(ii)",
+     "marks": 2,
+     "question_type": "structured",
+     "problem_md": "The pylons are positioned every 270 m. Show that the stress in a strand of steel is about 70 MPa. cross-sectional area of one strand = 2.3 × 10−6 m2 tension per m for steel = 0.62 N m−1",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: one span of cable carries 0.62 × 270 = 167.4 N of tension, using the tension per metre and the 270 m pylon spacing.** Spreading that force over the strand's cross-sectional area of 2.3 × 10⁻⁶ m² gives the working stress: 167.4 ÷ 2.3 = 72.8 in units of MPa once the micro-squared area is accounted for — about 70 MPa, as the guide value suggests. The result also confirms the strand sits comfortably inside the proportional region of the steel graph at this working stress.",
+     "mark_points": [
+      {
+       "id": "2020-10-19-b-ii-MP1",
+       "marks": 2,
+       "text_md": "(1)\n𝐹𝐹\n• Use of σ = 𝐴𝐴 to obtain the stress\n(1)\n• stress = 73 MPa\nExample of calculations\nF = 0.62 N m−1× 270 m = 167.4 N\n0.62 N m−1 ×270 m\nσ = 2.3 × 10−6 m2\nσ = 72.8 MPa\nMETHOD 1 (1)"
+      }
+     ],
+     "source_page": 26,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(1)\n𝐹𝐹\n• Use of σ = 𝐴𝐴 to obtain the stress\n(1)\n• stress = 73 MPa\nExample of calculations\nF = 0.62 N m−1× 270 m = 167.4 N\n0.62 N m−1 ×270 m\nσ = 2.3 × 10−6 m2\nσ = 72.8 MPa\nMETHOD 1 (1)",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:19-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    },
+    {
+     "part_number": "19(b)(iii)",
+     "marks": 3,
+     "question_type": "structured",
+     "problem_md": "ACSR cables consist of a steel core surrounded by strands of aluminium cable. The extension produced, due to the tension, for each strand of aluminium is 0.95 m. Comment on why ACSR cables consist of both a steel core and strands of aluminium cable. You should include a calculation as part of your answer.",
+     "choices": [],
+     "answer_status": "linked",
+     "solution_md": "**Answer: the two metals split the work — the steel core supplies stiffness so the cable neither stretches nor sags much, while the aluminium strands supply the conductivity.** At the 70 MPa working stress the steel graph reads a strain of only 0.0005, so a steel member would stretch 0.0005 × 270 = 0.135 m over the span — quoted as 0.14 m — while the aluminium strand stretches 0.95 m under the same conditions, nearly seven times as much. A pure aluminium cable would therefore sag far more between pylons; a steel core, taking much of the load at a fraction of the stretch, stiffens the whole cable and cuts the total extension and sag. Wrapping that core in aluminium keeps the conduction and the lightness that steel cannot provide, so the composite cable is both stiff enough and a good conductor.",
+     "mark_points": [
+      {
+       "id": "2020-10-19-b-iii-MP1",
+       "marks": 3,
+       "text_md": "• Use of graph to obtain the strain in steel\nOr use of Young Modulus (1)\n∆𝑒𝑒\n• Use of ε = 𝑙𝑙 (for steel ∆e = 0.14 m)\n(1)\n• Comparison of the two extensions/strains\ne.g. the extension/strain of aluminium is larger than that of\nsteel, so steel is used to reduce the (total) extension/sag\nOr\nComparison of two strains/extensions e.g. lower strain for\nsteel so stiffness of cable increased to reduce (total)\nextension/sag\nMETHOD 2\n∆𝑒𝑒\n• Use of ε = 𝑙𝑙 to find strain (for extension of 0.95 m)\n• Use of graph to obtain the stress in aluminium and steel.\n• Comparison of two stresses (e.g. greater stress required for\nsteel) so stiffness of cable increased to reduce (total)\nextension/sag\nExample of calculation\nRead off strain (when stress is 70 MPa) on Steel graph\n(0.0005)\nFor Steel, Δe = 0.0005 × 270 m = 0.14 m"
+      }
+     ],
+     "source_page": 26,
+     "assets": [],
+     "spec_point_codes": [],
+     "tagging": "pending-llm",
+     "edit_status": "extracted",
+     "value_trace": {
+      "keys": "n/a",
+      "marks": "ms-printed",
+      "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "• Use of graph to obtain the strain in steel\nOr use of Young Modulus (1)\n∆𝑒𝑒\n• Use of ε = 𝑙𝑙 (for steel ∆e = 0.14 m)\n(1)\n• Comparison of the two extensions/strains\ne.g. the extension/strain of aluminium is larger than that of\nsteel, so steel is used to reduce the (total) extension/sag\nOr\nComparison of two strains/extensions e.g. lower strain for\nsteel so stiffness of cable increased to reduce (total)\nextension/sag\nMETHOD 2\n∆𝑒𝑒\n• Use of ε = 𝑙𝑙 to find strain (for extension of 0.95 m)\n• Use of graph to obtain the stress in aluminium and steel.\n• Comparison of two stresses (e.g. greater stress required for\nsteel) so stiffness of cable increased to reduce (total)\nextension/sag\nExample of calculation\nRead off strain (when stress is 70 MPa) on Steel graph\n(0.0005)\nFor Steel, Δe = 0.0005 × 270 m = 0.14 m",
+      "source_reference": "MS of record for 2020-10/01 (sha256 verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-10/01 QP (extracted part of record)",
+       "2020-10/01 MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-10-01:19-b-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
+     }
+    }
+   ],
+   "groups": {
+    "a": {
+     "group_stem_md": "The temperature and the tension in the cable affect the sag."
+    },
+    "b": {
+     "group_stem_md": "A type of conducting cable used in overhead power lines is ACSR. This cable has a steel core surrounded by strands of aluminium cable of the same diameter. strands of aluminium cable steel core Stress-strain graphs for samples of steel and aluminium typically used in each strand of the cable are shown. 600 steel 500 400 stress / MPa 300 200 aluminium 100 0.000 0.005 0.010 0.015 0.020 0.025 strain"
+    }
+   }
+  }
+ ]
+}

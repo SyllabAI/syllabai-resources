@@ -1,6 +1,6 @@
 # 4MB1/02 — 2021-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-11:4MB1/02` · qp sha256 `9d50d32d83e1122c…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-11:4MB1/02` · qp sha256 `9d50d32d83e1122c…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (5 marks)
 ### 1(a) [3]
@@ -10,7 +10,10 @@ By drawing suitable straight lines on the grid below, show, by shading, the regi
 ![grid — official paper figure (qp.pdf p.2)](assets/asset_1_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 for line x + y = 8 correct (between x = 4 and x = 6 at least)
 > Condone dashed line
@@ -28,7 +31,10 @@ By drawing suitable straight lines on the grid below, show, by shading, the regi
 write down the coordinates of all possible points P.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for line 2y – x = 2 drawn (between x = 2 and x = 4 at least) or
 > for one correct pair of coordinates if all the given co-ordinates
@@ -53,7 +59,10 @@ E Diagram NOT accurately drawn 12 cm D C M 10 cm A 8 cm B Figure 1 Figure 1 show
 Calculate the total surface area, in cm² to 3 significant figures, of the pyramid. The point P is the midpoint of AB and the point Q is the midpoint of BC.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > 12 − 5 [= 119 =10.9] or 4 M1 for correct method to find height of a triangular side or angle
@@ -88,7 +97,10 @@ Calculate the total surface area, in cm² to 3 significant figures, of the pyram
 Calculate the size, in degrees to one decimal place, of ∠PEQ. Cosine rule: a 2 b 2 c 2 2bc cos A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [PQ = ] 42 + 52 [= 41 ] 4 M1 a correct method to find PQ Allow 41 or awrt 6.40 seen -
 > ignore labelling
@@ -120,7 +132,10 @@ The table below gives information about the lengths of time, in minutes, that 20
 Find the class interval that contains the median time.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (200 + 1) ÷ 2 (=100.5) or 100th 2 M1 Allow 101 May be implied by correct answer
 > 5<t 15 A1 Condone ≤ for < and vice versa
@@ -132,7 +147,10 @@ Find the class interval that contains the median time.
 Calculate an estimate for the mean time, in minutes, that these 200 people waited for the train.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.5×28 + 10×74 + 25×42 + 42.5×36 4 M2 for at least 3 correct products added (need not be evaluated)
 > + 62.5×20 (M1 for consistent use of a value within interval (incl end
@@ -163,7 +181,10 @@ On the grid opposite, draw a histogram for the information in the table. Frequen
 ![grid — official paper figure (qp.pdf p.7)](assets/asset_3_c_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > FDs: 28÷5 (=5.6), 74÷10 (=7.4), 3 M2 for correct methods to find at least 4 of the FD which may be
 > 42÷20 (=2.1), 36÷15 (=2.4), on graph (M1 for at least 2 FDs which may be on graph)
@@ -186,7 +207,10 @@ Ella sells jars of jam, jars of honey and jars of chutney from her market stall.
 Calculate the number of jars of chutney that Ella sold on Thursday. On Friday, Ella sold 99 jars of strawberry jam. This was of the total number of jars of jam that she sold on Friday. The number of jars of jam that Ella sold increased from Thursday to Friday. Given that this increase = × the number of jars of jam that Ella sold on Thursday, n
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.55 × 320 (=176) or 0.45 × 320 (=144) 4 M1 Correct method to find the number of jars of jam or (honey +
 > oe chutney) sold. Allow 176 or 144 seen
@@ -205,7 +229,10 @@ Calculate the number of jars of chutney that Ella sold on Thursday. On Friday, E
 find the value of n. Ella increases the price of a jar of jam from 3.20 euros to 3.50 euros.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 20 3 M1 A correct method to find the total number of jars of jam sold on
 > 99 × (= 220) oe Friday
@@ -221,7 +248,10 @@ find the value of n. Ella increases the price of a jar of jam from 3.20 euros to
 Calculate the percentage increase in the price of a jar of jam. Ella increases the price of a jar of honey by 6.25% The price of a jar of honey after the price increase is 5.10 euros.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3.50 − 3.20 2 3.50 3.50
 > ×100 oe M1 allow [=1.09… ] or ×100 allow 9.4% Allow awrt
@@ -236,7 +266,10 @@ Calculate the percentage increase in the price of a jar of jam. Ella increases t
 Calculate the price of a jar of honey before the price increase.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5.10 ÷ 1.0625 3 M2 for 5.10 ÷ 1.0625 oe Allow x + 0.0625 x = 5.10
 > (M1 for 106.25% = 5.10 oe Allow x + 6.25% x = 5.10 )
@@ -256,7 +289,10 @@ On the grid opposite, trapezium B is the image of trapezium A under a single tra
 Describe fully the single transformation. Trapezium C is the image of trapezium A under a reflection in the line with equation x = −1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Enlargement 3 B1 Allow enlarge(d)
 > Scale factor 2 B1 allow alternatives eg Allow 2 times larger but not 2 times smaller
@@ -271,7 +307,10 @@ On the grid opposite, draw and label trapezium C. Trapezium A is transformed to 
 ![grid — official paper figure (qp.pdf p.11)](assets/asset_5_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 2 B2 for a fully correct reflection. (B1 for a reflection in any vertical
 > reflection line)
@@ -285,7 +324,10 @@ On the grid opposite, draw and label trapezium D. Trapezium D is transformed to 
 ![grid — official paper figure (qp.pdf p.11) — shared with asset_5_b_grid](assets/asset_5_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −2 0 ⎞⎛ 1 1 2 2 ⎞ 3 M1 for setting up correct matrix and for intention to multiply matrices
 >  oe in the correct order with at least 2 correct entries in answer.
@@ -310,7 +352,10 @@ Find matrix N.
 ![grid — official paper figure (qp.pdf p.11) — shared with asset_5_b_grid](assets/asset_5_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 ⎛ −1 0 ⎞ 3 M1 for the inverse of matrix M or for one correct row or column in
 >  or the answer
@@ -325,7 +370,7 @@ Find matrix N.
 > −4a − 3b = 4 −4c − 3d = 6
 > −4a − b = 4 −4c − d = 2
 > ⎛ −1 0 ⎞ A1 fully correct
->  0 −2 
+>  0 −2
 
 - **(3)** 1 ⎛ −1 0 ⎞ 3 M1 for the inverse of matrix M or for one correct row or column in
 
@@ -339,7 +384,10 @@ The point A has coordinates (5, 4) and the point B has coordinates (−7, −1) 
 Find the coordinates of the point C. The point D is such that ABCD is a parallelogram with diagonals AC and BD. The length of BC is 5 cm.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (−4, 3) 2 ⎛ −4 ⎞
 > B2 (B1 for one correct coordinate or for (3, −4)or for )
@@ -353,7 +401,10 @@ Find the coordinates of the point C. The point D is such that ABCD is a parallel
 Find the area, in cm², of the parallelogram ABCD. Cosine rule : a 2 b 2 c 2 2bc cos A Area of triangle 1 ab sin C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > [AB/CD =] 5 M2 for 2 of these oe Correct method seen (ft through their
 > 2 2 2
@@ -446,7 +497,10 @@ Complete the table of values for $y = x^3 - 3x - 1$, giving your values of $y$ t
 | $y$ |  | $0.13$ |  | $0.38$ |  |  | $-3$ | $-2.13$ | $1$ |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −3, 1, −1, −2.38 (allow −2.375) 3 B3 for all 4 correct values, B2 for 3 correct, B1 for 2 correct
 
@@ -465,7 +519,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![grid — official paper figure (qp.pdf p.17)](assets/asset_7_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct curve 3 M1 Attempts to plot at least 7 of their points with at least 5
 > drawn correct ±1 small square. (Allow if curve goes through the points)
@@ -487,7 +544,10 @@ Use your graph to estimate, to one decimal place, the solutions in the interval 
 ![graph — official paper figure (qp.pdf p.17) — shared with asset_7_b_grid](assets/asset_7_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for drawing line or showing marks on graph only at y = 0.5
 > −1.4, −0.6, 1.9 A1cao dep on M1 no incorrect extras given.
@@ -503,7 +563,10 @@ By drawing a suitable straight line on the grid, find an estimate, to one signif
 ![grid — official paper figure (qp.pdf p.17) — shared with asset_7_b_grid](assets/asset_7_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for a tangent drawn at x = 0.5
 > −2 A1 dep on M1
@@ -527,7 +590,10 @@ Use all the given information to complete the Venn diagram on the opposite page,
 ![figure — official paper figure (qp.pdf p.20)](assets/asset_8_8-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4 B4 fully correct for all 7 correct.
 > (NB: x given in middle overlap so is not included as a correct
@@ -549,7 +615,10 @@ Use all the given information to complete the Venn diagram on the opposite page,
 find the total number of college students that were asked. One of these college students is to be chosen at random. Given that the college student studies Chemistry …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 24 − x + x + 25 – x + 8 = 40 oe 4 M1 a correct equation for number of elements in set C
 > ft their Venn diagram, if there are no blanks, providing working
@@ -570,7 +639,10 @@ find the total number of college students that were asked. One of these college 
 find the probability that this student also studies Physics. E M P x C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 25 2 B2 oe Allow 0.625
 > 40 n
@@ -595,7 +667,10 @@ Figure 2 Figure 2 shows a circle ABCDE with centre O. ∠BAO = 18° ∠AOD = 120
 ![diagram — official paper figure (qp.pdf p.21)](assets/asset_9_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 120 6 M1 correct equation for perimeter of sector AOD Allow 30.7 or
 > 2r + × 2π r = 5(3 + π ) better for 5(3 + π )
@@ -630,7 +705,10 @@ P A O Diagram NOT accurately drawn C Q B T Figure 3 → → Figure 3 shows the t
 Find and simplify an expression for OC in terms of a and b. The point T is such that ABT is a straight line and AC = CT. → 3→ The point P is such that OP = OA Q is the point on OB such that the points P, Q and T are collinear. Given that OQ : QB = n : 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > AB = 6b − 4a oe or 3 M1 correct vector for AB or BA May be embedded in an
 > BA = 4a − 6b oe expression for OC
@@ -648,7 +726,10 @@ Find and simplify an expression for OC in terms of a and b. The point T is such 
 find the value of n.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 4 9 −5
 > PT = a + ("6b − 4a")(= −5a + 9b) M1 Implied by =ft their AB
@@ -682,7 +763,10 @@ The three functions, f, g and h, are defined as f : x ↦ 4x3 + 4x2 − 5x − 3
 Write down the value of x that must be excluded from any domain of g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1.5 1 B1 oe
 
@@ -693,7 +777,10 @@ Write down the value of x that must be excluded from any domain of g
 Find g(2)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 1 B1
 
@@ -704,7 +791,10 @@ Find g(2)
 Express the inverse function g−1 in the form g−1(x) = …
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x−7 y−7 3 3x + 7 3 y + 7
 > y= and x= and M1 implied by or oe
@@ -725,7 +815,10 @@ Express the inverse function g−1 in the form g−1(x) = …
 Solve the equation g(x) = h(x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x – 7 = (3 – 2x)(2x + 1) oe 4 M1 for equating functions and removing denominator
 > 4x² − 3x – 10 (= 0) oe M1 correct 3 term quadratic equation
@@ -741,7 +834,10 @@ Solve the equation g(x) = h(x)
 Use the factor theorem to show that (2x + 3) is a factor of f (x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > 4 × (−1.5) + 4 × (−1.5) − 5 × −1.5 − 3 oe 2 M1
@@ -754,7 +850,10 @@ Use the factor theorem to show that (2x + 3) is a factor of f (x)
 Hence solve the equation f (x) = 0 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > The first 3 marks may be awarded for working seen in part(i)
 > Division by (2x + 3) giving a first term of 2x² 4 M1 for (2x + 3)(2x².......) or synthetic division

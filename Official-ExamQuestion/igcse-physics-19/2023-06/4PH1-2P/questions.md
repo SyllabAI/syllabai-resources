@@ -1,6 +1,6 @@
 # 4PH1/2P — 2023-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-06:4PH1/2P` · qp sha256 `5f46e82134287b4a…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2023-06:4PH1/2P` · qp sha256 `5f46e82134287b4a…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -18,7 +18,10 @@ What is the mass of the pencil?
 - **(D)** 1600 g
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B – 16 g;
 > A cannot be correct as g on Earth is not 100
@@ -32,7 +35,10 @@ What is the mass of the pencil?
 The weight of the pencil is 0.16 N. Calculate the moment of the weight of the pencil about the pivot. Use the formula moment = force × perpendicular distance from the pivot moment = N cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; ignore units here
 > correct evaluation; accept 0.00592 Nm (i.e.
@@ -54,7 +60,10 @@ The weight of the pencil is 0.16 N. Calculate the moment of the weight of the pe
 State the moment of the force F. moment = N cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.59(2) (N cm); ECF candidate’s answer
 > from (i)
@@ -66,7 +75,10 @@ State the moment of the force F. moment = N cm
 Show that force F is 0.080 N.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; ECF candidate’s answer
 > from (ii) for substitution
@@ -97,7 +109,10 @@ A solid bar of chocolate is taken from a refrigerator. (Source: © MarySan/Shutt
 The temperature of the chocolate bar is 5 °C. Describe the arrangement and motion of the particles inside the chocolate bar.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > arrangement:
 > fixed (position) / eq; condone ideas of
@@ -112,7 +127,10 @@ The temperature of the chocolate bar is 5 °C. Describe the arrangement and moti
 Describe the motion of the particles in the chocolate when the chocolate is at a temperature of 45 °C.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > bonds, spacing or
@@ -136,7 +154,10 @@ Which of these is used to measure the temperature of the chocolate?
 - **(D)** thermometer  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D - thermometer;
 > A cannot be the answer as a balance measures
@@ -155,7 +176,10 @@ Use the axes to sketch a graph of how the temperature of the chocolate changes w
 ![graph — official paper figure (qp.pdf p.7)](assets/asset_2_b_iii_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > temperature increases from 5 oC to 45 oC;
 > temperature remains constant at some stage
@@ -185,7 +209,10 @@ Explain, in terms of the movement of particles, how the grid has become positive
 > 🖼 crop required: grid (qp.pdf p.9)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reject reference to
 > positive electrons
@@ -202,7 +229,10 @@ Explain, in terms of the movement of particles, how the grid has become positive
 State the formula linking kinetic energy, mass and speed.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > KE = ½ m v² accept word equation
 > accept velocity for
@@ -216,7 +246,10 @@ State the formula linking kinetic energy, mass and speed.
 Calculate the speed of an electron when it has 1.3 × 10 –15 J of kinetic energy. The mass of an electron is 9.1 × 10 –31 kg. speed = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution in correct formula;
 > re-arrangement;
@@ -248,7 +281,10 @@ Calculate the speed of an electron when it has 1.3 × 10 –15 J of kinetic ener
 The stream of electrons spreads out as it travels towards the screen. Explain why the electrons in the stream move apart from each other.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that electrons are (all) negatively charged/like reject idea of positive
 > charged; electrons for this MP
@@ -267,7 +303,10 @@ The stream of electrons spreads out as it travels towards the screen. Explain wh
 Use the scale to determine the radius of the circle. radius = cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.5 (cm); allow 2.4 - 2.6 (cm)
 
@@ -278,7 +317,10 @@ Use the scale to determine the radius of the circle. radius = cm
 The time taken for the electrons to complete one orbit of the circle is 24 ms. Calculate the orbital speed of the electrons. Use the formula 2π × orbital radius orbital speed = time period orbital speed = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; ECF candidate’s answer
 > to (c)(i)
@@ -309,7 +351,10 @@ The diagram shows two birds, just before bird X catches the smaller bird Y. Both
 Show that the momentum of bird X is about 5 kg m / s.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.41 × 13;
 > 5.3(3);
@@ -321,7 +366,10 @@ Show that the momentum of bird X is about 5 kg m / s.
 The momentum of bird Y just before it is caught is 0.15 kg m / s. Calculate the total momentum of the birds just before bird X catches bird Y. momentum = kg m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5.15 / 5.45 / 5.48 / 5.5; allow ecf from (a)
 
@@ -332,7 +380,10 @@ The momentum of bird Y just before it is caught is 0.15 kg m / s. Calculate the 
 State the total momentum of the birds just after bird X has caught bird Y. momentum = kg m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > same as candidate’s answer to (b)
 > i.e. 5.48 (kg m/s);
@@ -344,7 +395,10 @@ State the total momentum of the birds just after bird X has caught bird Y. momen
 Bird Y has a mass of 0.17 kg. Calculate the velocity of the birds just after bird X has caught bird Y. velocity = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > total mass = 0.58 (kg);
 > substitution of candidate’s answer to part (c); accept re-calculation of
@@ -375,7 +429,10 @@ The diagram shows some of the components of a nuclear fission reactor. control r
 Describe how a chain reaction occurs in a nuclear fission reactor.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > (uranium) initial nucleus absorbs a neutron /eq ; ignore
@@ -395,7 +452,10 @@ Describe how a chain reaction occurs in a nuclear fission reactor.
 Describe the role of the control rods in a nuclear fission reactor.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from: ignore named material
 > absorb neutron(s); e.g. boron
@@ -412,7 +472,10 @@ Describe the role of the control rods in a nuclear fission reactor.
 Describe how the process of nuclear fission is different from the process of nuclear fusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > fission is the splitting of a nucleus; allow reasonable
 > alternative for split
@@ -436,7 +499,10 @@ Which of these is the name of the nuclear process that is the main energy source
 - **(D)** gamma decay
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C – fusion;
 > A cannot be correct as there are very few nuclei
@@ -453,7 +519,10 @@ Which of these is the name of the nuclear process that is the main energy source
 Give a reason why the nuclear process in stars does not happen at low temperatures and pressures.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of (electrostatic) repulsion of nuclei or protons
 > (prevents fusion);
@@ -476,7 +545,10 @@ Explain why a step-up transformer is used to supply the National Grid.
 > 🖼 crop required: grid (qp.pdf p.16)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (stepping up voltage) reduces current;
 > reducing current reduces heating in the wire; allow idea of less
@@ -492,7 +564,10 @@ Explain why a step-up transformer is used to supply the National Grid.
 This is the label on the step-up transformer. input voltage = 15 kV output voltage = 340 kV number of turns on primary coil = 1400 State the formula linking input voltage, output voltage and turns ratio for a transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (Np ÷ Ns) = (Vp ÷ Vs) input (primary) voltage
 > ÷ output (secondary)
@@ -513,7 +588,10 @@ This is the label on the step-up transformer. input voltage = 15 kV output volta
 Calculate the number of turns on the secondary coil of the step‑up transformer. number of turns =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > re-arrangement;
@@ -533,7 +611,10 @@ Calculate the number of turns on the secondary coil of the step‑up transformer
 Solar panels produce constant direct current (d.c.). Explain why a transformer will not work when connected to constant direct current.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > a.c.
@@ -561,7 +642,10 @@ Solar panels produce constant direct current (d.c.). Explain why a transformer w
 State the name of the piece of equipment used to measure angles.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > protractor;
 
@@ -572,7 +656,10 @@ State the name of the piece of equipment used to measure angles.
 Measure the angle of incidence and the angle of refraction for the light entering the prism. angle of incidence = degrees angle of refraction = degrees
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > angle of incidence between 42 and 46 degrees;
 > angle of refraction between 26 and 30 degrees;
@@ -584,7 +671,10 @@ Measure the angle of incidence and the angle of refraction for the light enterin
 State the formula linking refractive index, angle of incidence and angle of refraction.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > refractive index = sin(angle of incidence) ÷ sin(angle of allow standard
 > refraction) symbols i.e.
@@ -599,7 +689,10 @@ State the formula linking refractive index, angle of incidence and angle of refr
 Calculate the refractive index of the glass. refractive index =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; Allow ecf from (ii)
 > correct evaluation;
@@ -623,7 +716,10 @@ Calculate the refractive index of the glass. refractive index =
 Calculate the difference between the astronomer’s value for the wavelength and the reference wavelength of red light. difference in wavelength = nm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 15 (nm);
 
@@ -634,7 +730,10 @@ Calculate the difference between the astronomer’s value for the wavelength and
 The change in wavelength happens because galaxy A is moving away from the Earth. Calculate the speed of galaxy A. [speed of light = 3.0 × 10⁸ m / s] speed = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given formula; ecf from (i)
 > re-arrangement; allow in either order
@@ -657,7 +756,10 @@ The change in wavelength happens because galaxy A is moving away from the Earth.
 Light from galaxy B has twice the redshift as light from galaxy A. Galaxy B is twice as far away from Earth as galaxy A. Explain how these observations support the Big Bang theory of the origin of the Universe.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > single
@@ -697,7 +799,10 @@ A scientist wants to determine the specific heat capacity of concrete. The diagr
 ![diagram — official paper figure (qp.pdf p.22)](assets/asset_8_a_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any FIVE from:
 > MP1 mass found on balance; condone scales
@@ -735,7 +840,10 @@ A scientist wants to determine the specific heat capacity of concrete. The diagr
 Explain the advantage of the concrete having a high specific heat capacity when it is used to heat water in the heating system.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > concrete can store/absorb/release a lot of energy allow idea of large
 > (because of high SHC); energy store per unit

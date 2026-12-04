@@ -1,6 +1,6 @@
 # 4MB1/01R — 2019-01 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-01:4MB1/01R` · qp sha256 `46d9fc614ed41b1c…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-01:4MB1/01R` · qp sha256 `46d9fc614ed41b1c…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (2 marks)
 
@@ -13,7 +13,10 @@ Express 15 centimetres as a percentage of 3 metres.
 …………… %
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > × 100 oe
 > 300
@@ -32,7 +35,10 @@ A B The diagram shows shape A and shape B. Write down …………… , ……�
 the number of lines of symmetry of shape A …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 1 B1
 
@@ -43,7 +49,10 @@ the number of lines of symmetry of shape A …………… , ……………
 the order of rotational symmetry of shape B.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 1 B1
 
@@ -61,7 +70,10 @@ The bearing of ship P from ship Q is 057° Find the bearing of ship Q from ship 
 …………… °
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 180 + 57 or 360 – (180 – 57 ) oe M1
 > 237 2 A1
@@ -79,9 +91,12 @@ A= ⎜ ⎟ B = ⎜ ⎝ −3 5⎠ ⎝ 3 −3⎟⎠ Calculate 3A + 2B ⎛ ⎞ ⎜ 
 A= B = −3 5⎠ ⎝ 3 −3 Calculate 3A + 2B 
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
 
->  entries.
+
+**Official mark scheme (evidence of record)**
+
+> entries.
 > ⎝ −3 9 ⎠
 > 9 8 27 32 M1 for correct improper fractions with intention
 
@@ -97,7 +112,10 @@ Without using a calculator and showing all your working, evaluate 1 2 2 ×2 4 3 
 Without using a calculator and showing all your working, evaluate 1 2 2 ×2 4 3 Give your answer in its simplest form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > × oe e.g. ×
 > 4 3 12 12 to multiply
@@ -117,7 +135,10 @@ Given that y = 7x2 − x dy find dx dy = dx
 Given that y = 7x2 − x dy find dx dy = dx
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 14x + 3x−2 2 B2 oe B1 for 14x or + 3x−2 oe
 > 16, −4 2 B1, B1 accept 24, −22
@@ -160,7 +181,10 @@ Here are the first 4 terms of a sequence. 4096 −1024 256 −64
 4096 −1024 256 −64 (i) Write down the next 2 terms of the sequence. , (ii) Explain how you found your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Next two terms: **16** and **−4**
 > 
@@ -180,7 +204,10 @@ Ying has 4 black counters and 3 white counters. There is a number on each counte
 Ying has 4 black counters and 3 white counters. There is a number on each counter. The mean of the numbers on the black counters is 11.5 The mean of the numbers on the white counters is 9 Calculate the mean, to 3 significant figures, of the numbers on all 7 counters.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Total of black counters: 4 × 11.5 = 46
 > 
@@ -202,7 +229,10 @@ Find the largest integer value of x such that 17 − 2x ≥ 4(x – 5) Show clea
 Find the largest integer value of x such that 17 − 2x ≥ 4(x – 5) Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 17 − 2x ≥ 4x − 20
 > 
@@ -226,7 +256,10 @@ A regular polygon has n sides. Each interior angle of the regular polygon is 135
 A regular polygon has n sides. Each interior angle of the regular polygon is 135° greater than each exterior angle of the polygon. Find the value of n. n=
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Interior + exterior = 180°, and interior = exterior + 135°
 > 
@@ -248,7 +281,10 @@ A piece of ribbon 9 metres long is cut into 3 parts in the ratios 3 : 5 : 7 by l
 A piece of ribbon 9 metres long is cut into 3 parts in the ratios 3 : 5 : 7 by length. Calculate the length, in metres, of the longest piece. m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Total parts = 3 + 5 + 7 = 15
 > 
@@ -267,7 +303,10 @@ A piece of ribbon 9 metres long is cut into 3 parts in the ratios 3 : 5 : 7 by l
 Write 9.6 × 10−7 as an ordinary number. 2.4 × 10199
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.000 000 96 1 B1
 
@@ -278,7 +317,10 @@ Write 9.6 × 10−7 as an ordinary number. 2.4 × 10199
 Calculate 9.6 × 10 −7 Give your answer in standard form.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for 0.25 × 10206 or 2.5 × 10n where n ≠ 205
 > 2.5 × 10205 2 A1
@@ -295,7 +337,10 @@ Without using a calculator and showing all your working, express 605 − 80 in t
 Without using a calculator and showing all your working, express 605 − 80 in the form n where n is an integer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1
 > 121 × 5 − 16 × 5 or
@@ -317,7 +362,10 @@ Solve the equation 5x2 = 7 − 9x Give your solutions to 3 significant figures. 
 Solve the equation 5x2 = 7 − 9x Give your solutions to 3 significant figures. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5x² + 9x – 7 (=0) M1 for correctly rearranging
 > −9 ± 9 2 − 4 × 5 × −7 B1 NB: this is an independent B mark and can
@@ -340,7 +388,10 @@ A D B C The diagram shows quadrilateral ABCD. The point P lies inside the quadri
 ![diagram — official paper figure (qp.pdf p.9) — shared with asset_15_q_diagram_stem](assets/asset_15_q_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > arc of circle centred on C, radius 5.5 cm M1
 > Arcs on AD and AB equal distance from A and M1
@@ -365,7 +416,10 @@ t varies inversely as the square of a where a > 0 t = 14 when a = 5 Calculate th
 t varies inversely as the square of a where a > 0 t = 14 when a = 5 Calculate the value of a when t = 224 a=
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > k M1
 > t=
@@ -394,7 +448,10 @@ The diagram shows two similar jugs. The height of jug A is 20 cm and the height 
 ![figure — official paper figure (qp.pdf p.19)](assets/asset_17_17.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 10³ : 3³ (1000 : 27) or M1 correct ratio for volume
 > 20³ : 6³ (8000 : 216) oe
@@ -421,7 +478,10 @@ E = {positive integers from 1 to 15 inclusive} A = {multiples of 3} B = {even nu
 Find A ∪ B A∪B={ }
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2,3,4,6,8,9,10, 1 B1 – no repeated values
 > 12,14,15
@@ -433,7 +493,10 @@ Find A ∪ B A∪B={ }
 Find A ∩ B A∩B={ }
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6,12 1 B1
 
@@ -444,7 +507,10 @@ Find A ∩ B A∩B={ }
 Find n([A ∩ B]ʹ) n([A ∩ B]ʹ) = The set C has 8 elements and B ∩ C = ∅
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 13 1 B1ft from (b)(i)
 
@@ -455,7 +521,10 @@ Find n([A ∩ B]ʹ) n([A ∩ B]ʹ) = The set C has 8 elements and B ∩ C = ∅
 Write down the elements of set C. C={ }
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1,3,5,7,9,11, 1 B1
 > 13,15
@@ -472,7 +541,10 @@ Solve the simultaneous equations 10x + 2y = 17 15x − 3y = 39 x= ,y=
 Solve the simultaneous equations 10x + 2y = 17 15x − 3y = 39 x= ,y=
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > e.g. 30x +6y = 51 30x + 6y = 51 M1 first stage of method to eliminate one variable
 > (+)30x− 6y = 78 (−)30x − 6y = 78 – allow one error only in multiplication – with
@@ -494,7 +566,10 @@ The coordinates of point A are (7, 2) and the coordinates of point B are (−5, 
 The coordinates of point A are (7, 2) and the coordinates of point B are (−5, y). → The modulus of the vector AB is 13 Calculate the possible values of y. y=
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⃗⃗⃗⃗⃗⃗⃗ −12 M1 oe eg 13 − (7 − −5) 2
 > 𝐴𝐵 = ( ) ⇔ 169 = (𝑦 − 2)² + 144
@@ -516,7 +591,10 @@ The straight line joining the points with coordinates (−a, −22) and (3a, 38)
 The straight line joining the points with coordinates (−a, −22) and (3a, 38) has equation y = mx + a Calculate the value of a and the value of m. a= m=
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 38 − − 22 60 15 M1 correct substitution for M2 for
 > m= (= = )
@@ -546,7 +624,10 @@ In the diagram ACE and BCD are straight lines such that the point C is the midpo
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_22_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 BC = DC (given C is midpoint of BD)
 > M1 ACB = ECD (opposite angle) or BAC = CED
@@ -569,7 +650,10 @@ A right circular cone has a curved surface area of 136 π cm2 The radius of the 
 A right circular cone has a curved surface area of 136 π cm² The radius of the base of the cone is 8 cm The volume of the cone is k π cm³ Find the value of k. k=
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > slant height = 136 ÷ 8 (=17) M1
 > height = 17 2 − 8 2 (=15) M1 dependent on first M mark
@@ -591,7 +675,10 @@ Solve 3 − − =1 2x + 9x − 5 x+5 Show clear algebraic working. x=
 Solve 3 − − =1 2x + 9x − 5 x+5 Show clear algebraic working. x=
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x +1 (2 x − 1) 2 M1 for use of a correct common denominator (no
 > 3− − = 1 oe need to collect terms)
@@ -614,7 +701,10 @@ There are 20 counters in a bag. There are 7 red counters. The rest of the counte
 There are 20 counters in a bag. There are 7 red counters. The rest of the counters are green or white. Bernard takes at random 2 counters from the bag. The probability that Bernard will take 2 white counters is Calculate the probability that Bernard will take 1 green counter and 1 white counter.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > w w −1 1 M1
 > × = oe
@@ -649,7 +739,10 @@ The table below gives information about the lengths of time that 50 people have 
 Find the modal class.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 20 < m ≤ 25 1 B1
 
@@ -660,7 +753,10 @@ Find the modal class.
 Find the class interval that contains the median waiting time.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for 25.5 or between 25th and 26th
 > 15 < m ≤ 20 2 A1
@@ -672,7 +768,10 @@ Find the class interval that contains the median waiting time.
 Calculate an estimate for the mean waiting time. minutes
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 for xf calculated for at least 4 class intervals
 > where x is a consistent number in the range for at
@@ -698,7 +797,10 @@ B Diagram NOT accurately drawn (2x − 5) cm 30° (x + 5) cm A C The diagram sho
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_27_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.5(2x – 5)(x + 5) × sin30° = 15.75 M1
 > 2x² + 5x – 88 = 0 M1
@@ -717,7 +819,10 @@ B Diagram NOT accurately drawn (2x − 5) cm 30° (x + 5) cm A C The diagram sho
 Factorise fully 15x3 y − 20x2 y² (27 x ) 6 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2
 > 5 x y (3 x − 4 y ) 2 B2 B1 for 2 of 5, x² or y factorised with correct
@@ -732,7 +837,10 @@ Factorise fully 15x3 y − 20x2 y² (27 x ) 6 3
 Simplify fully 18 x 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 9x4 M1 for correct numerator
 > x 3 A2 fully correct, A1 for numerator of x or
@@ -746,7 +854,10 @@ Simplify fully 18 x 3
 Given that (x − 2) is a factor of 2x3 + 3x2 + kx − 6 find the value of k. k=
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 × 2³ + 3 × 2² + k × 2 – 6 (=0) M1
 > −11 2 A1

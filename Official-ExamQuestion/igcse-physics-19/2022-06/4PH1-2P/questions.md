@@ -1,6 +1,6 @@
 # 4PH1/2P — 2022-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-06:4PH1/2P` · qp sha256 `210d97236e5ff757…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-06:4PH1/2P` · qp sha256 `210d97236e5ff757…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -13,7 +13,10 @@ A student uses a watt-meter to measure the power of electrically‑operated appl
 State what is meant by the term power.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > rate of doing work / rate of energy transfer; condone “amount of
 > energy transferred each
@@ -38,7 +41,10 @@ The student measures the mean power output (in watts) for six different applianc
 > 🖼 crop required: table (qp.pdf p.5)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > results table constructed with appliance column allow alternative
 > and power column; orientation with two rows
@@ -56,7 +62,10 @@ The student measures the mean power output (in watts) for six different applianc
 The student identifies an anomalous result in their data. Draw a circle around the anomalous result.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 213 W identified;
 
@@ -67,7 +76,10 @@ The student identifies an anomalous result in their data. Draw a circle around t
 Calculate the mean power output for this appliance. Give your answer to three significant figures. mean power output = W
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > omission of anomalous result; allow ECF from (c)(i)
 > mean calculated;
@@ -100,7 +112,10 @@ Which of these is the correct unit for momentum?
 - **(D)** kg m / s  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (kg m/s);
 > A is incorrect because this would be from mass / velocity
@@ -114,7 +129,10 @@ Which of these is the correct unit for momentum?
 State what is meant by the principle of conservation of momentum.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that (total) momentum before (collision) allow references to
 > = (total) momentum after (collision) (in the explosion/event, rather than
@@ -129,7 +147,10 @@ State what is meant by the principle of conservation of momentum.
 Calculate the magnitude of the velocity of part P after the explosion. velocity = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > setting up equation using conservation of using either substitution of
 > momentum; correct values or
@@ -154,7 +175,10 @@ Calculate the magnitude of the velocity of part P after the explosion. velocity 
 A child drops an egg from a height of 10 cm and the egg lands on the floor. Explain why the egg is less likely to break if the floor is covered with a thick carpet than if the floor were covered in hard tiles.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > hard/soft floors
@@ -185,7 +209,10 @@ Mobile phone charger X contains a transformer and is used to charge the phone’
 The power of the charger can be calculated using the formula power = current × voltage Calculate the output power of charger X. output power = W
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > evaluation;
@@ -200,7 +227,10 @@ The power of the charger can be calculated using the formula power = current × 
 Calculate the input current to charger X. Assume that charger X is 100% efficient. input current = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution using same power as (a)(ii); allow ECF from (a)(i)
 > rearrangement;
@@ -217,7 +247,10 @@ Calculate the input current to charger X. Assume that charger X is 100% efficien
 State the formula linking charge, current and time.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > charge = current × time; allow rearrangements
 > and standard symbols
@@ -232,7 +265,10 @@ State the formula linking charge, current and time.
 Calculate the time in minutes to transfer a charge of 10 500 C to the battery. time = minutes
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution of 1.2 A for current;
 > correct evaluation in seconds; -1 POT error
@@ -258,7 +294,10 @@ Charger Y can also be used to charge the mobile phone battery. Diagram 2 shows t
 ![diagram — official paper figure (qp.pdf p.11)](assets/asset_3_b_iii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > time will be less / eq;
 > (because) current is greater; allow numerical
@@ -276,7 +315,10 @@ Both chargers contain step-down transformers. Explain how a step-down transforme
 ![diagram — official paper figure (qp.pdf p.10) — shared with asset_3_c_diagram_stem](assets/asset_3_c_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any four from: accept input/output for
 > primary/secondary
@@ -320,7 +362,10 @@ Sound waves with a frequency above the range of human hearing are known as ultra
 State the frequency range for human hearing.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > units (if given) must be
 > consistent with data
@@ -337,7 +382,10 @@ State the frequency range for human hearing.
 Give the name of the piece of apparatus that could be connected to the oscilloscope to detect the ultrasound waves.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > microphone; ignore sound sensor,
 > ultrasound detector
@@ -349,7 +397,10 @@ Give the name of the piece of apparatus that could be connected to the oscillosc
 The time period of the ultrasound waves must be measured to determine their frequency. Describe how the oscilloscope is used to measure the time period of the ultrasound waves.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. idea of adjusting oscilloscope to obtain steady e.g. “freeze the
@@ -370,7 +421,10 @@ The time period of the ultrasound waves must be measured to determine their freq
 Determine the time period of the ultrasound waves. time period = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > number of squares for full cycle;
 > correct evaluation of time period from candidate’s reject answer that
@@ -387,7 +441,10 @@ Determine the time period of the ultrasound waves. time period = s
 Calculate the frequency of the ultrasound waves. frequency = Hz
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into f = 1/T; allow ECF from (c)(i)
 > evaluation;
@@ -412,7 +469,10 @@ The table gives some statements about different parts of a nuclear reactor. Plac
 ![table — official paper figure (qp.pdf p.16) — shared with 5(a)](assets/asset_5_a_boxes.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > all ticks correct = 3 marks
 > 3-4 ticks correct = 2 marks
@@ -425,7 +485,10 @@ The table gives some statements about different parts of a nuclear reactor. Plac
 Describe the role of shielding around a nuclear reactor.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore references to
 > structural integrity of reactor
@@ -444,7 +507,10 @@ Describe the role of shielding around a nuclear reactor.
 Calculate the number of uranium‑235 atoms in the fuel pellet. number of uranium‑235 atoms =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evaluation of total mass of U-235;
 > evaluation of number of U-235 atoms; -1 for POT error
@@ -461,7 +527,10 @@ Calculate the number of uranium‑235 atoms in the fuel pellet. number of uraniu
 Calculate the energy released when the nucleus of a single atom of uranium‑235 undergoes fission. energy released = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of energy ratio; allow ECF from (c)(i) giving
 > 9.6 × 10⁻¹³
@@ -484,7 +553,10 @@ The universe began with an event known as the Big Bang.
 Describe how the size and temperature of the universe have changed since the Big Bang.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that universe is expanding / getting larger;
 > idea that universe is cooling;
@@ -496,7 +568,10 @@ Describe how the size and temperature of the universe have changed since the Big
 Discuss two pieces of evidence that support the Big Bang theory.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > MAX four from:
 > MP1. identification of cosmic (microwave)
@@ -544,7 +619,10 @@ This question is about specific heat capacity.
 State what is meant by the term specific heat capacity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > energy to change temperature by 1°C; accept 1 K
 > per kilogram of mass; DOP
@@ -556,7 +634,10 @@ State what is meant by the term specific heat capacity.
 A student uses this method to measure the specific heat capacity of water. • place an aluminium block of known mass in an oven at a temperature of 220 °C • place water of known mass in a container at a temperature of 20 °C • leave the aluminium block in the oven for 10 minutes • remove the aluminium block from the oven and place the block in the water • measure the maximum temperature of the water after it has been heated by the aluminium block The student uses their data to calculate the specific heat capacity of water. Give two ways that they could improve their method to increase the accuracy of their value of specific heat capacity. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. leave block in oven for longer / check it is
@@ -577,7 +658,10 @@ A student uses this method to measure the specific heat capacity of water. • p
 When the water reaches its maximum temperature, the water and aluminium block are in thermal equilibrium. State the temperature of the aluminium block as it reaches thermal equilibrium with the water. temperature of aluminium = °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 38 (°C);
 
@@ -588,7 +672,10 @@ When the water reaches its maximum temperature, the water and aluminium block ar
 Calculate the temperature change of the water when it has been heated to its maximum temperature. temperature change of water = °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (38 – 20 =) 18 °C;
 
@@ -599,7 +686,10 @@ Calculate the temperature change of the water when it has been heated to its max
 The water gains 190 000 J of energy in its thermal store as it is heated to its maximum temperature. Calculate the specific heat capacity of water. specific heat capacity of water = J / kg °C
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ECF from (c)(ii)
 > rearrangement of ΔQ = m × c × ΔT; -1 for POT
@@ -619,7 +709,10 @@ After finishing the experiment, the student removes the aluminium block and plac
 ![graph — official paper figure (qp.pdf p.21)](assets/asset_7_d_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore where lines 4 exp
 > intersect the time axis

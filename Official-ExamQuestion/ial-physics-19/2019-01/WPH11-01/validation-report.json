@@ -1,0 +1,292 @@
+{
+ "schema": "syllabai.official-paper-questions.validation/0.2",
+ "generated_utc": "2026-11-26T10:02:58Z",
+ "series": "2019-01",
+ "paper": "01",
+ "gates": [
+  {
+   "gate": "G0-identity",
+   "status": "PASS",
+   "summary": "paper_id=pearson-edexcel:international-a-level:physics:wph11:2019-01:WPH11/01; series=2019-01; printed='January 2019; January 2019'; sha256 qp/ms match manifest: True; manifest variant '01' == requested '01': True",
+   "details": {
+    "qp_sha256": "9e57a7c2ee2284a87b3f4e2677310a0d06b3e6ec4d29cab06cf00f67b0be0990",
+    "ms_sha256": "e1f60467520b9ea68fcf7ac79027e0feb0fb03c8370228b062290b58f31a5d1c",
+    "registry_paper_id": "pearson-edexcel:international-a-level:physics:wph11:2019-01:WPH11/01"
+   }
+  },
+  {
+   "gate": "G1-structure",
+   "status": "PASS",
+   "summary": "18 questions; Σ question totals=80/80; parts-sum == printed total for all questions: True",
+   "details": {
+    "mismatches": [],
+    "unattributed": [],
+    "inferred_totals": {},
+    "footer_gaps": [],
+    "image_only_pages": [],
+    "count_expected": null,
+    "blank_pages": [
+     19,
+     25,
+     26,
+     27
+    ]
+   }
+  },
+  {
+   "gate": "G2-D-disclosure",
+   "status": "PASS",
+   "summary": "provenance matches reality for all 32 parts (0 disclosed, 32 extracted at ≥0.95 5-gram): True",
+   "details": {
+    "violations": [],
+    "min_ratio": 1.0
+   }
+  },
+  {
+   "gate": "G3-mcq-integrity",
+   "status": "PASS",
+   "summary": "10 MCQ parts; all have printed A–D and MS-keyed answer: True; 0 drawing-option MCQ candidates (census, F94)",
+   "details": {
+    "issues": [],
+    "drawing_option_mcq_candidates": []
+   }
+  },
+  {
+   "gate": "G4-figure-resolution",
+   "status": "PASS",
+   "summary": "6 asset records cover every table/diagram/grid/apparatus mention: 5 cropped to assets/*.png (150 dpi), 1 remain crop-required; 0 parts without page anchor; 0 drawing-linearization gaps (census, F96)",
+   "details": {
+    "dangling": [],
+    "pages_unanchored": 0,
+    "crop_stats": {
+     "crops": 5,
+     "pending": 1,
+     "shared": 2
+    },
+    "drawing_gaps": []
+   }
+  },
+  {
+   "gate": "G5-answer-linkage",
+   "status": "PASS",
+   "summary": "MS linkage 31/32 (97%)",
+   "details": {
+    "unmatched": [
+     "14"
+    ]
+   }
+  },
+  {
+   "gate": "G6-registry-codes",
+   "status": "PASS",
+   "summary": "all emitted codes ∈ spec_point_resolution registry (151 codes) or documented gaps→review; 32 parts pending-llm tagging; 0 parts no-spec-point (terminal, documented per part)",
+   "details": {
+    "violations": [],
+    "allowed_gaps": []
+   }
+  },
+  {
+   "gate": "G7-solution-contract",
+   "status": "PASS",
+   "summary": "solution contract: solution_status explicit on 32/32 parts; authored_verified 32 with valid provenance 32/32; MS masquerade 0 (0 lawful); official_mark_scheme evidence present on 31/31 linked parts; mark_points sum == part marks everywhere: True; MS marks-column digit read for 20 parts, agrees with QP marks on 20; authored teaching coverage 32/31 linked parts (0 missing disclosed per part); 0 mark-point answer gaps (census, F95; the printed-drawing subclass serves via the F113 MS-answer-figure crops)",
+   "details": {
+    "missing_solution_status": [],
+    "bad_solution_status": [],
+    "provenance_violations": [],
+    "ms_masquerade": [],
+    "evidence_blocks": 31,
+    "authored_verified": 32,
+    "missing_sum": [],
+    "ms_marks_seen": 20,
+    "ms_marks_agree": 20,
+    "ms_marks_disagree": [],
+    "mp_answer_gap": []
+   }
+  }
+ ],
+ "negative_controls": [
+  {
+   "id": "N1-mark-bump",
+   "expected_gate": "G2-D/value-trace",
+   "detected": true
+  },
+  {
+   "id": "N2-paraphrase",
+   "expected_gate": "G2-D/edits[]",
+   "detected": true,
+   "target": "17(b)"
+  },
+  {
+   "id": "N3-fake-spec-code",
+   "expected_gate": "G6",
+   "detected": true
+  },
+  {
+   "id": "N4-ms-verbatim-in-solution_md",
+   "expected_gate": "G7/masquerade",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N5-adapted-ms-in-solution_md",
+   "expected_gate": "G7/masquerade",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N6-authored-without-provenance",
+   "expected_gate": "G7/provenance",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N7-status-missing-cannot-pass",
+   "expected_gate": "G7/explicit-status",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N8-mark-point-sum-divergence",
+   "expected_gate": "G7/sum-law",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "N9-wrong-part-linkage",
+   "expected_gate": "G7/provenance-identity",
+   "applicable": true,
+   "detected": true
+  },
+  {
+   "id": "P1-authored-passes",
+   "expected_gate": "G7",
+   "positive": true,
+   "detected": true
+  },
+  {
+   "id": "P2-ms-evidence-accessible",
+   "expected_gate": "G7",
+   "positive": true,
+   "detected": true
+  },
+  {
+   "id": "P3-factual-overlap-allowed",
+   "expected_gate": "G7",
+   "positive": true,
+   "detected": true
+  }
+ ],
+ "review_queue": [
+  {
+   "part": "9",
+   "reason": "figure crop emitted — human verify (assets/asset_9_table.png)"
+  },
+  {
+   "part": "15(a)",
+   "reason": "figure crop emitted — human verify (assets/asset_15_a_diagram.png)"
+  },
+  {
+   "part": "18(a)",
+   "reason": "figure crop required (diagram, page 22)"
+  },
+  {
+   "part": "14",
+   "reason": "answer not auto-linked to MS"
+  }
+ ],
+ "ocr_pages": [],
+ "text_repairs": {
+  "qp": {
+   "applied": 17,
+   "fffc_stripped": 0,
+   "table_sha256": "e626f1bf879ddc61455d118f1306b61e262a29e9fd2b8ea94c58000bcdbe95cd",
+   "rules": [
+    {
+     "line": 297,
+     "sha1_12": "1344c5af19d1"
+    },
+    {
+     "line": 300,
+     "sha1_12": "e94c0e50e5df"
+    },
+    {
+     "line": 301,
+     "sha1_12": "a6204300253c"
+    },
+    {
+     "line": 302,
+     "sha1_12": "54edf66c0721"
+    },
+    {
+     "line": 303,
+     "sha1_12": "b1e27647dffe"
+    },
+    {
+     "line": 441,
+     "sha1_12": "3dfd454c621e"
+    },
+    {
+     "line": 1410,
+     "sha1_12": "2637ee2efb76"
+    },
+    {
+     "line": 1417,
+     "sha1_12": "d3f304f33821"
+    },
+    {
+     "line": 1688,
+     "sha1_12": "7e468f7d8f4e"
+    },
+    {
+     "line": 1700,
+     "sha1_12": "d2c72e60b118"
+    },
+    {
+     "line": 1704,
+     "sha1_12": "f57392cd597c"
+    },
+    {
+     "line": 1719,
+     "sha1_12": "16de708d6939"
+    },
+    {
+     "line": 1724,
+     "sha1_12": "e9b2789d2190"
+    },
+    {
+     "line": 1725,
+     "sha1_12": "17e441018b6e"
+    },
+    {
+     "line": 1727,
+     "sha1_12": "f3a57c347203"
+    },
+    {
+     "line": 1733,
+     "sha1_12": "7232617bc0bc"
+    },
+    {
+     "line": 1736,
+     "sha1_12": "0b03a1c1ecb6"
+    }
+   ]
+  },
+  "ms": {
+   "applied": 0,
+   "fffc_stripped": 0,
+   "table_sha256": "e626f1bf879ddc61455d118f1306b61e262a29e9fd2b8ea94c58000bcdbe95cd",
+   "rules": []
+  }
+ },
+ "wave24": {
+  "choice_script_restored": 2
+ },
+ "mcq_keys_applied": [],
+ "ms_link_overrides_applied": [],
+ "spec_tagging": {
+  "tagged": 0,
+  "parts": 32,
+  "pending_llm": 32,
+  "no_spec_point": 0
+ }
+}

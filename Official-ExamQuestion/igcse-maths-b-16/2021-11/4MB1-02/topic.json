@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T22:42:43Z",
- "generator": "official_examq_extract.py v0.20.0 (ADR-039) series=2021-11 paper=02",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2021-11 paper=02 + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:mathematics-b:4mb1:2021-11:4MB1/02",
  "source": {
   "qp_sha256": "9d50d32d83e1122cd09e3561ef1c34b3694114146917a40fd7e0c9710eef8fd5",
@@ -34,7 +34,7 @@
      "problem_md": "By drawing suitable straight lines on the grid below, show, by shading, the region R defined by all of the inequalities y ≤ x x + y ≤ 8 y ≥ 2 Label the region R. y −2 −1 O 1 2 3 4 5 6 7 8 9 x −1 −2 The point P with coordinates (x, y) is a point of the region R. Given that x and y are integers and that P lies on the straight line with equation x − 2y + 2 = 0",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3 M1 for line x + y = 8 correct (between x = 4 and x = 6 at least)\nCondone dashed line\nM1 for lines x = y (between x = 2 and x = 4 at least) and y = 2\n(between x = 2 and x = 6 at least) drawn correctly. Condone\ndashed line\nCorrect region A1 both method marks must be awarded. Mark the area labelled R.\nindicated If no area is labelled allow if the area required is shaded in or\nout.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-1-a-MP1",
@@ -63,7 +63,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "3 M1 for line x + y = 8 correct (between x = 4 and x = 6 at least)\nCondone dashed line\nM1 for lines x = y (between x = 2 and x = 4 at least) and y = 2\n(between x = 2 and x = 6 at least) drawn correctly. Condone\ndashed line\nCorrect region A1 both method marks must be awarded. Mark the area labelled R.\nindicated If no area is labelled allow if the area required is shaded in or\nout.",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)",
@@ -72,7 +81,7 @@
      "problem_md": "write down the coordinates of all possible points P.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2 M1 for line 2y – x = 2 drawn (between x = 2 and x = 4 at least) or\nfor one correct pair of coordinates if all the given co-ordinates\nx+2\nare on the line y = eg (3, 2.5) or (5, 3.5) or (6, 4) or\n⎛ 14 10 , 3 3⎠\n(2, 2), (4, 3) A1 both coordinates and no extras. Condone missing brackets\nAllow written as x = 2, y = 2 and x = 4, y = 3 if pairing is clear.\nQues Working Answer Mark Notes",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-1-b-MP1",
@@ -89,7 +98,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "2 M1 for line 2y – x = 2 drawn (between x = 2 and x = 4 at least) or\nfor one correct pair of coordinates if all the given co-ordinates\nx+2\nare on the line y = eg (3, 2.5) or (5, 3.5) or (6, 4) or\n⎛ 14 10 , 3 3⎠\n(2, 2), (4, 3) A1 both coordinates and no extras. Condone missing brackets\nAllow written as x = 2, y = 2 and x = 4, y = 3 if pairing is clear.\nQues Working Answer Mark Notes",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -108,7 +126,7 @@
      "problem_md": "E Diagram NOT accurately drawn 12 cm D C M 10 cm A 8 cm B Figure 1 Figure 1 shows a right pyramid ABCDE with horizontal rectangular base ABCD and vertex E. AB =8 cm BC =10 cm EA = EB = EC = ED = 12 cm M is the midpoint of the base.\n\nCalculate the total surface area, in cm² to 3 significant figures, of the pyramid. The point P is the midpoint of AB and the point Q is the midpoint of BC.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2\n12 − 5 [= 119 =10.9] or 4 M1 for correct method to find height of a triangular side or angle\nBEC or angle AEB or angle ECB or angle EBC or angle EBA or\n122 − 42 [= 128 = 8 2 = 11.3] or angle EAB oe This may be implied by a correct expression or\n⎛ 122 + 122 − 82 ⎞ area for triangle AEB or ECB.\n[ ∠ AEB=] cos −1 [= 38.9 ] or ALT\n⎝ 2 ×12 ×12 ⎠\n⎛ 122 + 102 − 122 ⎞\n4 [ ∠ ECB = ∠ EBC =] cos −1 [= 65.4... ]\n[ ∠AEB =] 2 × sin −1 or ⎝ 2 ×12 ×10 ⎠\n⎝ 12 ⎠\n⎛ 122 + 122 − 102 ⎞ ⎛ 122 + 82 − 122 ⎞\n−1\n[ ∠ EBA = ∠ EAB =] cos [= 70.5... ]\n[∠BEC =] cos −1\n⎟ [49.2 ] or ⎝ 2 ×12 × 8 ⎠\n⎝ 2 ×12 ×12 ⎠\n5 ⎛ 122 + 102 − 122 ⎞\n[ ∠BEC =] 2 × sin −1 Allow all written in form cos … = eg cos... = 2 × 12 × 10 12 \n0.5 × 10 ×\"10.9\" or M1 ft their height of the triangles.\n0.5 × 12 × 12 × sin\"49.2\"°or For area of triangle AEB [= 45.2…] NB 12sin\"65.4...\" = 10.9\n0.5 × 8 × \"11.3\" or or triangle BEC [= 54.5…] NB 12sin\"70.5...\" = 11.3... This may\n0.5 × 12 × 12 × sin\"38.9\"° be embedded in an expression for total area\nM1 for 8 × 10 + 2 × \"54.5\" + 2 × \"45.2\" M1 indep For 8 × 10 + 2 × z + 2 × y where z ≠ y\n280 (cm²) A1 279 – 280 (inclusive)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-2-a-MP1",
@@ -125,7 +143,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "2\n12 − 5 [= 119 =10.9] or 4 M1 for correct method to find height of a triangular side or angle\nBEC or angle AEB or angle ECB or angle EBC or angle EBA or\n122 − 42 [= 128 = 8 2 = 11.3] or angle EAB oe This may be implied by a correct expression or\n⎛ 122 + 122 − 82 ⎞ area for triangle AEB or ECB.\n[ ∠ AEB=] cos −1 [= 38.9 ] or ALT\n⎝ 2 ×12 ×12 ⎠\n⎛ 122 + 102 − 122 ⎞\n4 [ ∠ ECB = ∠ EBC =] cos −1 [= 65.4... ]\n[ ∠AEB =] 2 × sin −1 or ⎝ 2 ×12 ×10 ⎠\n⎝ 12 ⎠\n⎛ 122 + 122 − 102 ⎞ ⎛ 122 + 82 − 122 ⎞\n−1\n[ ∠ EBA = ∠ EAB =] cos [= 70.5... ]\n[∠BEC =] cos −1\n⎟ [49.2 ] or ⎝ 2 ×12 × 8 ⎠\n⎝ 2 ×12 ×12 ⎠\n5 ⎛ 122 + 102 − 122 ⎞\n[ ∠BEC =] 2 × sin −1 Allow all written in form cos … = eg cos... = 2 × 12 × 10 12 \n0.5 × 10 ×\"10.9\" or M1 ft their height of the triangles.\n0.5 × 12 × 12 × sin\"49.2\"°or For area of triangle AEB [= 45.2…] NB 12sin\"65.4...\" = 10.9\n0.5 × 8 × \"11.3\" or or triangle BEC [= 54.5…] NB 12sin\"70.5...\" = 11.3... This may\n0.5 × 12 × 12 × sin\"38.9\"° be embedded in an expression for total area\nM1 for 8 × 10 + 2 × \"54.5\" + 2 × \"45.2\" M1 indep For 8 × 10 + 2 × z + 2 × y where z ≠ y\n280 (cm²) A1 279 – 280 (inclusive)",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)",
@@ -134,7 +161,7 @@
      "problem_md": "Calculate the size, in degrees to one decimal place, of ∠PEQ. Cosine rule: a 2 b 2 c 2 2bc cos A",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "[PQ = ] 42 + 52 [= 41 ] 4 M1 a correct method to find PQ Allow 41 or awrt 6.40 seen -\nignore labelling\n(\" 41\") = \"10.9\" + \"11.3\" − 2 × \"10.9\"× \"11.3\"× cos E\n2 2 M1 a correct equation to find ∠PEQ . Allow use of their values for\noe EP and EQ either from part (a) or from this part . ft their PQ.\nM1 dep on previous method mark being awarded. A correct method\ncos ∠PEQ = \n(\n \"10.9\"2 + \"11.3\"2 − 41 2 ) to find ∠PEQ . Allow use of their values for EP and EQ either\n2 × \"10.9\"× \"11.3\" \nfrom part (a) or from this part if they are clearly labelled. Allow\nother letters for P and Q if clear on diagram\nAllow cos −1 \n( )\n \"10.9\"2 + \"11.3\"2 − \" 41\" 2 \n2 × \"10.9\"× \"11.3\" \n33.4 A1 33.4 – 33.5 Total 8 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-2-b-MP1",
@@ -151,7 +178,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "[PQ = ] 42 + 52 [= 41 ] 4 M1 a correct method to find PQ Allow 41 or awrt 6.40 seen -\nignore labelling\n(\" 41\") = \"10.9\" + \"11.3\" − 2 × \"10.9\"× \"11.3\"× cos E\n2 2 M1 a correct equation to find ∠PEQ . Allow use of their values for\noe EP and EQ either from part (a) or from this part . ft their PQ.\nM1 dep on previous method mark being awarded. A correct method\ncos ∠PEQ = \n(\n \"10.9\"2 + \"11.3\"2 − 41 2 ) to find ∠PEQ . Allow use of their values for EP and EQ either\n2 × \"10.9\"× \"11.3\" \nfrom part (a) or from this part if they are clearly labelled. Allow\nother letters for P and Q if clear on diagram\nAllow cos −1 \n( )\n \"10.9\"2 + \"11.3\"2 − \" 41\" 2 \n2 × \"10.9\"× \"11.3\" \n33.4 A1 33.4 – 33.5 Total 8 marks",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -170,7 +206,7 @@
      "problem_md": "Find the class interval that contains the median time.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(200 + 1) ÷ 2 (=100.5) or 100th 2 M1 Allow 101 May be implied by correct answer\n5<t 15 A1 Condone ≤ for < and vice versa",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-3-a-MP1",
@@ -187,7 +223,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(200 + 1) ÷ 2 (=100.5) or 100th 2 M1 Allow 101 May be implied by correct answer\n5<t 15 A1 Condone ≤ for < and vice versa",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)",
@@ -196,7 +241,7 @@
      "problem_md": "Calculate an estimate for the mean time, in minutes, that these 200 people waited for the train.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2.5×28 + 10×74 + 25×42 + 42.5×36 4 M2 for at least 3 correct products added (need not be evaluated)\n+ 62.5×20 (M1 for consistent use of a value within interval (incl end\n(= 70 + 740 + 1050 + 1530 + 1250 points) for at least 3 products which must be added\n= 4640) OR correct mid-points used for at least 3 products but not\nadded)\n\"4640\" ÷ 200 M1 dep on at least M1 previously scored. For dividing their sum by\n200\n23.2 116\nA1 (allow 23 from correct working) Allow oe",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-3-b-MP1",
@@ -213,7 +258,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "2.5×28 + 10×74 + 25×42 + 42.5×36 4 M2 for at least 3 correct products added (need not be evaluated)\n+ 62.5×20 (M1 for consistent use of a value within interval (incl end\n(= 70 + 740 + 1050 + 1530 + 1250 points) for at least 3 products which must be added\n= 4640) OR correct mid-points used for at least 3 products but not\nadded)\n\"4640\" ÷ 200 M1 dep on at least M1 previously scored. For dividing their sum by\n200\n23.2 116\nA1 (allow 23 from correct working) Allow oe",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(c)",
@@ -222,7 +276,7 @@
      "problem_md": "On the grid opposite, draw a histogram for the information in the table. Frequency density 0 10 20 30 40 50 60 70 80 Time in minutes\n\n![grid — official paper figure (qp.pdf p.7)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2021-11/4MB1-02/assets/asset_3_c_grid.png)\n\n| Time ($t$ minutes) | Frequency |\n| --- | --- |\n| $0 < t \\le 5$ | 28 |\n| $5 < t \\le 15$ | 74 |\n| $15 < t \\le 35$ | 42 |\n| $35 < t \\le 50$ | 36 |\n| $50 < t \\le 75$ | 20 |",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "FDs: 28÷5 (=5.6), 74÷10 (=7.4), 3 M2 for correct methods to find at least 4 of the FD which may be\n42÷20 (=2.1), 36÷15 (=2.4), on graph (M1 for at least 2 FDs which may be on graph)\n20÷25 (=0.8) If there is not a scale on the y-axis we will allow if the bars are\ndrawn at the correct height, in relation to the bar for\n5 < t ≤15\nA1 completely correct histogram. A correct scale with at least one\ncorrect value on the y-axis\nTotal 9 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-3-c-MP1",
@@ -267,7 +321,16 @@
        "tool": "run-039 corpus rider discharge vs plane of record 817674ccd6d33f37 (T-OEQ-MATHSB-SERVE-1; riders of runs 035/036/037/038 + RN-DEBRIS-7)",
        "evidence_ref": "plane of record 817674ccd6d33f37 (v2 main official-papers.json); change of record 08158508 (run-036) [problem_md]"
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "FDs: 28÷5 (=5.6), 74÷10 (=7.4), 3 M2 for correct methods to find at least 4 of the FD which may be\n42÷20 (=2.1), 36÷15 (=2.4), on graph (M1 for at least 2 FDs which may be on graph)\n20÷25 (=0.8) If there is not a scale on the y-axis we will allow if the bars are\ndrawn at the correct height, in relation to the bar for\n5 < t ≤15\nA1 completely correct histogram. A correct scale with at least one\ncorrect value on the y-axis\nTotal 9 marks",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -286,7 +349,7 @@
      "problem_md": "Calculate the number of jars of chutney that Ella sold on Thursday. On Friday, Ella sold 99 jars of strawberry jam. This was of the total number of jars of jam that she sold on Friday. The number of jars of jam that Ella sold increased from Thursday to Friday. Given that this increase = × the number of jars of jam that Ella sold on Thursday, n",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "0.55 × 320 (=176) or 0.45 × 320 (=144) 4 M1 Correct method to find the number of jars of jam or (honey +\noe chutney) sold. Allow 176 or 144 seen\n(320 – \"176\") ÷ (5 + 3) [=18] oe or M1 ft \"their 176\" or \"their 144\" rather\nM2 for × (320 − \"176\")\n(320 – \"176\") × 3 [ = 432]oe than 320 – \"176\"\n\"432\" M1 ft \"their 18\" or \"their 432\"\n\"18\" × 3 or or × (\"144\")\n8\n54 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-4-a-MP1",
@@ -303,7 +366,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "0.55 × 320 (=176) or 0.45 × 320 (=144) 4 M1 Correct method to find the number of jars of jam or (honey +\noe chutney) sold. Allow 176 or 144 seen\n(320 – \"176\") ÷ (5 + 3) [=18] oe or M1 ft \"their 176\" or \"their 144\" rather\nM2 for × (320 − \"176\")\n(320 – \"176\") × 3 [ = 432]oe than 320 – \"176\"\n\"432\" M1 ft \"their 18\" or \"their 432\"\n\"18\" × 3 or or × (\"144\")\n8\n54 A1",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)",
@@ -312,7 +384,7 @@
      "problem_md": "find the value of n. Ella increases the price of a jar of jam from 3.20 euros to 3.50 euros.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "20 3 M1 A correct method to find the total number of jars of jam sold on\n99 × (= 220) oe Friday\n(\"220\" – \"176\") ÷ \"176\" M1 ft \"their 176\" or \"220\" – (320 – \"their 144\") from part(a)\nAllow \"176\"÷ (\"220\"− \"176\") or \"220\"− \"176\" = × \"176\"\nn\n4 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-4-b-MP1",
@@ -328,7 +400,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "20 3 M1 A correct method to find the total number of jars of jam sold on\n99 × (= 220) oe Friday\n(\"220\" – \"176\") ÷ \"176\" M1 ft \"their 176\" or \"220\" – (320 – \"their 144\") from part(a)\nAllow \"176\"÷ (\"220\"− \"176\") or \"220\"− \"176\" = × \"176\"\nn\n4 A1",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(c)",
@@ -337,7 +418,7 @@
      "problem_md": "Calculate the percentage increase in the price of a jar of jam. Ella increases the price of a jar of honey by 6.25% The price of a jar of honey after the price increase is 5.10 euros.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3.50 − 3.20 2 3.50 3.50\n×100 oe M1 allow [=1.09… ] or ×100 allow 9.4% Allow awrt\n3.20 3.20 3.20\n0.094\n9.375 A1 Allow 9.38 ISW",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-4-c-MP1",
@@ -354,7 +435,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "3.50 − 3.20 2 3.50 3.50\n×100 oe M1 allow [=1.09… ] or ×100 allow 9.4% Allow awrt\n3.20 3.20 3.20\n0.094\n9.375 A1 Allow 9.38 ISW",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(d)",
@@ -363,7 +453,7 @@
      "problem_md": "Calculate the price of a jar of honey before the price increase.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "5.10 ÷ 1.0625 3 M2 for 5.10 ÷ 1.0625 oe Allow x + 0.0625 x = 5.10\n(M1 for 106.25% = 5.10 oe Allow x + 6.25% x = 5.10 )\n4.8(0) A1 Must not come from incorrect working.\n(euros)\n2 v",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-4-d-MP1",
@@ -380,7 +470,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "5.10 ÷ 1.0625 3 M2 for 5.10 ÷ 1.0625 oe Allow x + 0.0625 x = 5.10\n(M1 for 106.25% = 5.10 oe Allow x + 6.25% x = 5.10 )\n4.8(0) A1 Must not come from incorrect working.\n(euros)\n2 v",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -399,7 +498,7 @@
      "problem_md": "Describe fully the single transformation. Trapezium C is the image of trapezium A under a reflection in the line with equation x = −1",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Enlargement 3 B1 Allow enlarge(d)\nScale factor 2 B1 allow alternatives eg Allow 2 times larger but not 2 times smaller\nCentre (0, 0) B1 Allow around the origin. oe",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-5-a-MP1",
@@ -416,7 +515,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Enlargement 3 B1 Allow enlarge(d)\nScale factor 2 B1 allow alternatives eg Allow 2 times larger but not 2 times smaller\nCentre (0, 0) B1 Allow around the origin. oe",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(b)",
@@ -425,7 +533,7 @@
      "problem_md": "On the grid opposite, draw and label trapezium C. Trapezium A is transformed to trapezium D under the transformation with matrix M where 2 0 M",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Correct 2 B2 for a fully correct reflection. (B1 for a reflection in any vertical\nreflection line)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-5-b-MP1",
@@ -454,7 +562,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Correct 2 B2 for a fully correct reflection. (B1 for a reflection in any vertical\nreflection line)",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(c)",
@@ -463,7 +580,7 @@
      "problem_md": "On the grid opposite, draw and label trapezium D. Trapezium D is transformed to trapezium B under the transformation with matrix N.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "⎛ −2 0 ⎞⎛ 1 1 2 2 ⎞ 3 M1 for setting up correct matrix and for intention to multiply matrices\n oe in the correct order with at least 2 correct entries in answer.\n⎝ 0 −1 ⎠⎝ 2 3 3 1 ⎠\nImplied by trapezium D drawn correctly. Implied by 2 correct\npoints plotted\n⎛ −2 −2 −4 −4 ⎞ A1 correct matrix. Pairs can be in any order. Implied by trapezium D\n drawn correctly\n⎝ −2 −3 −3 −1 ⎠\ntrapezium D A1 trapezium D drawn correctly",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-5-c-MP1",
@@ -494,7 +611,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "⎛ −2 0 ⎞⎛ 1 1 2 2 ⎞ 3 M1 for setting up correct matrix and for intention to multiply matrices\n oe in the correct order with at least 2 correct entries in answer.\n⎝ 0 −1 ⎠⎝ 2 3 3 1 ⎠\nImplied by trapezium D drawn correctly. Implied by 2 correct\npoints plotted\n⎛ −2 −2 −4 −4 ⎞ A1 correct matrix. Pairs can be in any order. Implied by trapezium D\n drawn correctly\n⎝ −2 −3 −3 −1 ⎠\ntrapezium D A1 trapezium D drawn correctly",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(d)",
@@ -503,7 +629,7 @@
      "problem_md": "Find matrix N.\n\n[The inverse of matrix $\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ is $\\frac{1}{ad-bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$]\n\n![grid — official paper figure (qp.pdf p.11) (same figure as asset_5_b_grid)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2021-11/4MB1-02/assets/asset_5_b_grid.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "1 ⎛ −1 0 ⎞ 3 M1 for the inverse of matrix M or for one correct row or column in\n or the answer\n2 ⎝ 0 −2 ⎠\n⎛ a b ⎞⎛ −2 −2 −4 −4 ⎞ ⎛ 2 2 4 4 = c d ⎠⎝ −2 −3 −3 −1 ⎠ ⎝ 4 6 6 2 ⎠\n⎛ 2 0 ⎞ ⎡ 1 ⎛ −1 0 ⎞ ⎤ M1 for fully correct calculations shown or for 3 correct entries in\n or ⎡ 1 ⎛ −1 0 ⎞⎛ 2 0 ⎞ ⎤\n⎝ 0 2 ⎠ ⎣ 2 ⎝ 0 −2 ⎠ ⎦ the answer or Allow or\n−2a − 2b = 2 −2c − 2d = 4 ⎣ 2 ⎝ 0 −2 ⎠⎝ 0 2 ⎠ ⎦\n−2a − 3b = 2 −2c − 3d = 6 Different letters may be used\n2 of and 2 of\n−4a − 3b = 4 −4c − 3d = 6\n−4a − b = 4 −4c − d = 2\n⎛ −1 0 ⎞ A1 fully correct\n 0 −2 ",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-5-d-MP1",
@@ -533,7 +659,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "1 ⎛ −1 0 ⎞ 3 M1 for the inverse of matrix M or for one correct row or column in\n or the answer\n2 ⎝ 0 −2 ⎠\n⎛ a b ⎞⎛ −2 −2 −4 −4 ⎞ ⎛ 2 2 4 4 = c d ⎠⎝ −2 −3 −3 −1 ⎠ ⎝ 4 6 6 2 ⎠\n⎛ 2 0 ⎞ ⎡ 1 ⎛ −1 0 ⎞ ⎤ M1 for fully correct calculations shown or for 3 correct entries in\n or ⎡ 1 ⎛ −1 0 ⎞⎛ 2 0 ⎞ ⎤\n⎝ 0 2 ⎠ ⎣ 2 ⎝ 0 −2 ⎠ ⎦ the answer or Allow or\n−2a − 2b = 2 −2c − 2d = 4 ⎣ 2 ⎝ 0 −2 ⎠⎝ 0 2 ⎠ ⎦\n−2a − 3b = 2 −2c − 3d = 6 Different letters may be used\n2 of and 2 of\n−4a − 3b = 4 −4c − 3d = 6\n−4a − b = 4 −4c − d = 2\n⎛ −1 0 ⎞ A1 fully correct\n 0 −2",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -552,7 +687,7 @@
      "problem_md": "Find the coordinates of the point C. The point D is such that ABCD is a parallelogram with diagonals AC and BD. The length of BC is 5 cm.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(−4, 3) 2 ⎛ −4 ⎞\nB2 (B1 for one correct coordinate or for (3, −4)or for )\n⎝ 3⎠\nAllow x = −4 y = 3",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-6-a-MP1",
@@ -568,7 +703,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(−4, 3) 2 ⎛ −4 ⎞\nB2 (B1 for one correct coordinate or for (3, −4)or for )\n⎝ 3⎠\nAllow x = −4 y = 3",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)",
@@ -577,7 +721,7 @@
      "problem_md": "Find the area, in cm², of the parallelogram ABCD. Cosine rule : a 2 b 2 c 2 2bc cos A Area of triangle 1 ab sin C",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "[AB/CD =] 5 M2 for 2 of these oe Correct method seen (ft through their\n2 2 2\n(5 − −7) + (4 − −1) / (\"8\"− \"− 4\") + (\"8\"− \"3\") (= 13) coordinates of C and D (\"−4\" + 12, \"3\"+ 5 ))or correct answer.\nIgnore working if they have [AB/CD =]13\n[AC =] (\"− 4\"− 5)² + (\"3\"− 4)$^2$ = ( 82 = 9.05...)\n[BD=] (M1 for correct method to find one side) Condone if not\nlabelled\n(\"8\"− −7)² + (\"8\"− −1)$^2$ (= 306 = 3 34 = 17.49...)\nAlternative:\nN.B. Alt using coordinate geometry\nM2 for 2 of: rectangle = 12 × 5 ( = 60), 0.5 × 9 × 1 (=4.5),\n0.5 × (5 + 1) × 3(=9), 0.5 × 12 × 5(=30)\n( Allow M1 for finding one of the areas)\n⎛ \"82\"+ $5^2$ − \"13\"$^2$ ⎞ ⎡ −62 ⎤ M1 For a correct statement, ft their lengths if clearly labelled\nEg cos ∠BCA = = oe or (allow on a diagram), to enable either angle BCA or angle\n⎝ 2 × \" 82 \"× 5 ⎠ ⎣ 10 82 ⎦ ABC or angle BAC to be found or area of all 4 shapes needed\n⎛ \"13\"$^2$ + $5^2$ − \"82\" ⎞ ⎡ 112 ⎤ to find area of shaded shape.\ncos ∠ABC = = oe or ∠BCA = 133.2 ∠ABC = 30.5 ∠BAC = 16.27\n⎝ 2 × \"13\"× 5 ⎠ ⎣ 130 ⎦\nAllow use of right angled triangles eg\n⎛ \"82\"+ \"13\"$^2$ − $5^2$ ⎞ ⎡ 226 ⎤ 12\ncos ∠BAC = = oe A = 90 − tan −1 − tan −1 [=16.27…]\n⎝ 2 × \"13\"× 82 ⎠ ⎣ 26 82 ⎦ 5\nArea of half parallelogram = M1 correct area formula for half parallelogram, ft their angle\n0.5 × 5 × \"13\" × sin(\"30.5\") and sides if clearly labelled(allow on a diagram), or\nor 0.5 × 5 × \"13\" × sin(\"149.5\") (=16.5) \"60\" – \"30\" – \"9\" – \"4.5\" (=16.5)\n33 (cm²) A1 32.9 – 33\nNB: A correct answer within the given range with no obvious\nincorrect working gains full marks.\npart (b) There are other ways see next page for most common\nAlt 1 [AB/CD =] (5 − −7)² + (4 − −1)$^2$ (= 13) M1 Condone not labelled\n4 − −1 5 23 M1 Correct method to find the equation of the line. Allow\n[Line AB] y − 4 = ( x − 5) oe ⎡⎢⇒ y = x + ⎤⎥ use of point B\n5 − −7 ⎣ 12 12 ⎦\n12 ⎡ 12 33 ⎤ M1 Correct method to find the equation of the line.\n[Line CE] y − \"3\" = − \" \" ( x − \"− 4\") oe ⎢⇒ y = − x − ⎥\n5 ⎣ 5 5⎦\n511 111 M1 Correct method to find the length of CE using their\nSolving gives x = − y=\n169 169 values for x and y which must be stated. If x and y are\nincorrect working must be seen\n(\"3\"− \"111169\") + (\"− 4\"− \"− 511169\")\n2\nCE =\n[=2.538…]\nArea = 13 × 2.538... 33 (cm²) A1\n3 − −1 4 25 M1 Correct method to find the equation of the line. Allow\n( x − −7 ) oe ⎡⎢⇒ y = x + ⎤⎥\nAlt 2\n−4 − −7 ⎣ 3 3⎦\n3 ⎡ 3 31 ⎤ M2 Correct method to find the equation of the line.\n[Line AF] y − 4 = − \" \" ( x − \"5\") oe ⎢⇒ y = − x + ⎥ Allow use of point D (\"−4\" + 12, \"3\"+ 5 ))\n4 ⎣ 4 4⎦\n⎡⇒ y = − 3 x + 14⎤\n⎣ 4 ⎦\n7 199 M1 Correct method to find the length of AF using their\nSolving gives x = − y=\n25 25 values for x and y which must be stated. If x and y are\nincorrect working must be seen\n(5 − − \" 7 25\") + ( 4 − \"199 25\") [= 6.6 …]\n2\nAF = Use of D gives x = 68/25 and y = 299/25\n(8 − \"68 / 25\")² + (8 − \"299 / 25\") 2\nArea = 5 × 6.6 33 (cm²) A1\nAlt 3 [ 2 × 0.5] × ( 5(−1 − \"3\") − \"4\"(−7 + 4) − (−7 × \"3\"− 4) ) M4 ft their coordinates from part(a)\n± [ −5 − 15 + 28 − 16 − 21 − 4]\n(M1 2 correct values, M2 3 correct values, M3 4 correct values)\nAlt 3 0.5 (5 × −1 + −7 × \"3\"+ \"− 4\"× \"8\"+ \"8\"× 4) − M4 ft their coordinates from part(a) and D (\"−4\" + 12, \"3\"+ 5 )\n± [ (−5 − 21 − 32 + 32) − (−28 + 4 + 24 + 40)]\n(4 × −7 + −1× \"− 4\"+ \"3\"× \"8\"+ \"8\"× 5)\n(M1 2 correct values, M2 3 correct values, M3 4 correct values)\n33 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-6-b-MP1",
@@ -594,7 +738,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "[AB/CD =] 5 M2 for 2 of these oe Correct method seen (ft through their\n2 2 2\n(5 − −7) + (4 − −1) / (\"8\"− \"− 4\") + (\"8\"− \"3\") (= 13) coordinates of C and D (\"−4\" + 12, \"3\"+ 5 ))or correct answer.\nIgnore working if they have [AB/CD =]13\n[AC =] (\"− 4\"− 5)² + (\"3\"− 4)$^2$ = ( 82 = 9.05...)\n[BD=] (M1 for correct method to find one side) Condone if not\nlabelled\n(\"8\"− −7)² + (\"8\"− −1)$^2$ (= 306 = 3 34 = 17.49...)\nAlternative:\nN.B. Alt using coordinate geometry\nM2 for 2 of: rectangle = 12 × 5 ( = 60), 0.5 × 9 × 1 (=4.5),\n0.5 × (5 + 1) × 3(=9), 0.5 × 12 × 5(=30)\n( Allow M1 for finding one of the areas)\n⎛ \"82\"+ $5^2$ − \"13\"$^2$ ⎞ ⎡ −62 ⎤ M1 For a correct statement, ft their lengths if clearly labelled\nEg cos ∠BCA = = oe or (allow on a diagram), to enable either angle BCA or angle\n⎝ 2 × \" 82 \"× 5 ⎠ ⎣ 10 82 ⎦ ABC or angle BAC to be found or area of all 4 shapes needed\n⎛ \"13\"$^2$ + $5^2$ − \"82\" ⎞ ⎡ 112 ⎤ to find area of shaded shape.\ncos ∠ABC = = oe or ∠BCA = 133.2 ∠ABC = 30.5 ∠BAC = 16.27\n⎝ 2 × \"13\"× 5 ⎠ ⎣ 130 ⎦\nAllow use of right angled triangles eg\n⎛ \"82\"+ \"13\"$^2$ − $5^2$ ⎞ ⎡ 226 ⎤ 12\ncos ∠BAC = = oe A = 90 − tan −1 − tan −1 [=16.27…]\n⎝ 2 × \"13\"× 82 ⎠ ⎣ 26 82 ⎦ 5\nArea of half parallelogram = M1 correct area formula for half parallelogram, ft their angle\n0.5 × 5 × \"13\" × sin(\"30.5\") and sides if clearly labelled(allow on a diagram), or\nor 0.5 × 5 × \"13\" × sin(\"149.5\") (=16.5) \"60\" – \"30\" – \"9\" – \"4.5\" (=16.5)\n33 (cm²) A1 32.9 – 33\nNB: A correct answer within the given range with no obvious\nincorrect working gains full marks.\npart (b) There are other ways see next page for most common\nAlt 1 [AB/CD =] (5 − −7)² + (4 − −1)$^2$ (= 13) M1 Condone not labelled\n4 − −1 5 23 M1 Correct method to find the equation of the line. Allow\n[Line AB] y − 4 = ( x − 5) oe ⎡⎢⇒ y = x + ⎤⎥ use of point B\n5 − −7 ⎣ 12 12 ⎦\n12 ⎡ 12 33 ⎤ M1 Correct method to find the equation of the line.\n[Line CE] y − \"3\" = − \" \" ( x − \"− 4\") oe ⎢⇒ y = − x − ⎥\n5 ⎣ 5 5⎦\n511 111 M1 Correct method to find the length of CE using their\nSolving gives x = − y=\n169 169 values for x and y which must be stated. If x and y are\nincorrect working must be seen\n(\"3\"− \"111169\") + (\"− 4\"− \"− 511169\")\n2\nCE =\n[=2.538…]\nArea = 13 × 2.538... 33 (cm²) A1\n3 − −1 4 25 M1 Correct method to find the equation of the line. Allow\n( x − −7 ) oe ⎡⎢⇒ y = x + ⎤⎥\nAlt 2\n−4 − −7 ⎣ 3 3⎦\n3 ⎡ 3 31 ⎤ M2 Correct method to find the equation of the line.\n[Line AF] y − 4 = − \" \" ( x − \"5\") oe ⎢⇒ y = − x + ⎥ Allow use of point D (\"−4\" + 12, \"3\"+ 5 ))\n4 ⎣ 4 4⎦\n⎡⇒ y = − 3 x + 14⎤\n⎣ 4 ⎦\n7 199 M1 Correct method to find the length of AF using their\nSolving gives x = − y=\n25 25 values for x and y which must be stated. If x and y are\nincorrect working must be seen\n(5 − − \" 7 25\") + ( 4 − \"199 25\") [= 6.6 …]\n2\nAF = Use of D gives x = 68/25 and y = 299/25\n(8 − \"68 / 25\")² + (8 − \"299 / 25\") 2\nArea = 5 × 6.6 33 (cm²) A1\nAlt 3 [ 2 × 0.5] × ( 5(−1 − \"3\") − \"4\"(−7 + 4) − (−7 × \"3\"− 4) ) M4 ft their coordinates from part(a)\n± [ −5 − 15 + 28 − 16 − 21 − 4]\n(M1 2 correct values, M2 3 correct values, M3 4 correct values)\nAlt 3 0.5 (5 × −1 + −7 × \"3\"+ \"− 4\"× \"8\"+ \"8\"× 4) − M4 ft their coordinates from part(a) and D (\"−4\" + 12, \"3\"+ 5 )\n± [ (−5 − 21 − 32 + 32) − (−28 + 4 + 24 + 40)]\n(4 × −7 + −1× \"− 4\"+ \"3\"× \"8\"+ \"8\"× 5)\n(M1 2 correct values, M2 3 correct values, M3 4 correct values)\n33 A1",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -613,7 +766,7 @@
      "problem_md": "Here is the equation of a curve $y = x^3 - 3x - 1$\n\nComplete the table of values for $y = x^3 - 3x - 1$, giving your values of $y$ to 2 decimal places where necessary.\n\n| $x$ | $-2$ | $-1.5$ | $-1$ | $-0.5$ | $0$ | $0.5$ | $1$ | $1.5$ | $2$ |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| $y$ |  | $0.13$ |  | $0.38$ |  |  | $-3$ | $-2.13$ | $1$ |",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "−3, 1, −1, −2.38 (allow −2.375) 3 B3 for all 4 correct values, B2 for 3 correct, B1 for 2 correct",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-7-a-MP1",
@@ -645,7 +798,16 @@
        "tool": "run-039 corpus rider discharge vs plane of record 817674ccd6d33f37 (T-OEQ-MATHSB-SERVE-1; riders of runs 035/036/037/038 + RN-DEBRIS-7)",
        "evidence_ref": "plane of record 817674ccd6d33f37 (v2 main official-papers.json); change of record 6405c9d3 (run-035) [problem_md]"
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "−3, 1, −1, −2.38 (allow −2.375) 3 B3 for all 4 correct values, B2 for 3 correct, B1 for 2 correct",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(b)",
@@ -654,7 +816,7 @@
      "problem_md": "On the grid opposite, plot the points from your completed table and join them to form a smooth curve.\n\n![grid — official paper figure (qp.pdf p.17)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2021-11/4MB1-02/assets/asset_7_b_grid.png)\n\n| $x$ | $-2$ | $-1.5$ | $-1$ | $-0.5$ | $0$ | $0.5$ | $1$ | $1.5$ | $2$ |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| $y$ |  | $0.13$ |  | $0.38$ |  |  | $-3$ | $-2.13$ | $1$ |",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Correct curve 3 M1 Attempts to plot at least 7 of their points with at least 5\ndrawn correct ±1 small square. (Allow if curve goes through the points)\nM1 drawing a smooth curve through at least 5of the plotted points.\nDo not allow if they use straight lines. Allow ±1 square from their\npoint.\nA1 A fully correct curve. All Points plotted correctly, ± 1square,\n(allow their point (0.5, a)) provided −2 < a < −2.5 with a smooth\ncurve through all the points.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-7-b-MP1",
@@ -699,7 +861,16 @@
        "tool": "run-039 corpus rider discharge vs plane of record 817674ccd6d33f37 (T-OEQ-MATHSB-SERVE-1; riders of runs 035/036/037/038 + RN-DEBRIS-7)",
        "evidence_ref": "plane of record 817674ccd6d33f37 (v2 main official-papers.json); change of record 08158508 (run-036) [problem_md]"
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "Correct curve 3 M1 Attempts to plot at least 7 of their points with at least 5\ndrawn correct ±1 small square. (Allow if curve goes through the points)\nM1 drawing a smooth curve through at least 5of the plotted points.\nDo not allow if they use straight lines. Allow ±1 square from their\npoint.\nA1 A fully correct curve. All Points plotted correctly, ± 1square,\n(allow their point (0.5, a)) provided −2 < a < −2.5 with a smooth\ncurve through all the points.",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(c)",
@@ -708,7 +879,7 @@
      "problem_md": "Use your graph to estimate, to one decimal place, the solutions in the interval −2 ≤ x ≤ 2 of the equation x³ − 3x − 1 = 0.5\n\n![graph — official paper figure (qp.pdf p.17) (same figure as asset_7_b_grid)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2021-11/4MB1-02/assets/asset_7_b_grid.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2 M1 for drawing line or showing marks on graph only at y = 0.5\n−1.4, −0.6, 1.9 A1cao dep on M1 no incorrect extras given.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-7-c-MP1",
@@ -739,7 +910,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "2 M1 for drawing line or showing marks on graph only at y = 0.5\n−1.4, −0.6, 1.9 A1cao dep on M1 no incorrect extras given.",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(d)",
@@ -748,7 +928,7 @@
      "problem_md": "By drawing a suitable straight line on the grid, find an estimate, to one significant figure, of the gradient of the curve at the point where x = 0.5\n\n![grid — official paper figure (qp.pdf p.17) (same figure as asset_7_b_grid)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2021-11/4MB1-02/assets/asset_7_b_grid.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2 M1 for a tangent drawn at x = 0.5\n−2 A1 dep on M1\nTotal 10 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-7-d-MP1",
@@ -779,7 +959,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "2 M1 for a tangent drawn at x = 0.5\n−2 A1 dep on M1\nTotal 10 marks",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -798,7 +987,7 @@
      "problem_md": "Some college students were each asked which of the subjects Mathematics (M), Physics (P) and Chemistry (C) they were studying. Here is some information about their answers. n(M ∩ P) = 21 n(M ∩ C ) = 24 n(P ∩ C ) = 25 n(M ) = 43 n(P) = 50 n([M ∪ P ∪ C ]ʹ) = 25 n([M ∪ P]ʹ ∩ C ) = 8 n(M ∩ P ∩ C ) = x , where x is a positive integer.\n\nUse all the given information to complete the Venn diagram on the opposite page, giving the number of elements in each appropriate subset, in terms of x where necessary. Given that n(C ) = 40\n\n![figure — official paper figure (qp.pdf p.20)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2021-11/4MB1-02/assets/asset_8_8-a.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "4 B4 fully correct for all 7 correct.\n(NB: x given in middle overlap so is not included as a correct\nregion) Allow as numbers (ft their x–value)\nB3 for 5 or 6 regions correct.\nB2 for 3 or 4 regions correct.\nB1 for 2 correct regions.\nNB Allow correct un-simplified expressions\nSC If using x =\" their 17\" the\nmax they can get is B3\nB3 for 5 or 6 regions correct.\nB2 for 3 or 4 regions correct.\nB1 for 2 correct regions.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-8-a-MP1",
@@ -827,7 +1016,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "4 B4 fully correct for all 7 correct.\n(NB: x given in middle overlap so is not included as a correct\nregion) Allow as numbers (ft their x–value)\nB3 for 5 or 6 regions correct.\nB2 for 3 or 4 regions correct.\nB1 for 2 correct regions.\nNB Allow correct un-simplified expressions\nSC If using x =\" their 17\" the\nmax they can get is B3\nB3 for 5 or 6 regions correct.\nB2 for 3 or 4 regions correct.\nB1 for 2 correct regions.",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(b)",
@@ -836,7 +1034,7 @@
      "problem_md": "find the total number of college students that were asked. One of these college students is to be chosen at random. Given that the college student studies Chemistry …………… , ……………",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "24 − x + x + 25 – x + 8 = 40 oe 4 M1 a correct equation for number of elements in set C\nft their Venn diagram, if there are no blanks, providing working\nis shown and the equation contains x\nx = 17 17 A1\n(\"17\" – 2) +( 21 – \"17\") +( 4 + \"17\") + M1 dep on M1 a correct equation using their value of x\n( 24 – \"17\") +( \"17\" )+ ( 25 – \"17\") + 8 + 25 ft their Venn diagram if working is shown\noe eg 15 + 4 + 21 + 40 + 25 or 15+ 4 + 21 + 7 + 17 +8 +8 +25\n105 A1 answer of 105 gets full marks\nSC M1M1 for adding all the areas in their Venn diagram providing the x's cancel out.\nEg (x – 2) + (21 – x) + (4 + x) + (25 – x) + (24 – x) + 8 + 25 oe eg – 2+ 21 + 4 + 25 + 24 + 8 + 25\nA2 for 105",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-8-b-MP1",
@@ -852,7 +1050,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "24 − x + x + 25 – x + 8 = 40 oe 4 M1 a correct equation for number of elements in set C\nft their Venn diagram, if there are no blanks, providing working\nis shown and the equation contains x\nx = 17 17 A1\n(\"17\" – 2) +( 21 – \"17\") +( 4 + \"17\") + M1 dep on M1 a correct equation using their value of x\n( 24 – \"17\") +( \"17\" )+ ( 25 – \"17\") + 8 + 25 ft their Venn diagram if working is shown\noe eg 15 + 4 + 21 + 40 + 25 or 15+ 4 + 21 + 7 + 17 +8 +8 +25\n105 A1 answer of 105 gets full marks\nSC M1M1 for adding all the areas in their Venn diagram providing the x's cancel out.\nEg (x – 2) + (21 – x) + (4 + x) + (25 – x) + (24 – x) + 8 + 25 oe eg – 2+ 21 + 4 + 25 + 24 + 8 + 25\nA2 for 105",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "8(c)",
@@ -861,7 +1068,7 @@
      "problem_md": "find the probability that this student also studies Physics. E M P x C",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "25 2 B2 oe Allow 0.625\n40 n\n(B1 for where n < 40 or where m > 25)\n40 m\nTotal 10 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-8-c-MP1",
@@ -877,7 +1084,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "25 2 B2 oe Allow 0.625\n40 n\n(B1 for where n < 40 or where m > 25)\n40 m\nTotal 10 marks",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -897,7 +1113,7 @@
      "choices": [],
      "implicit_single_part": true,
      "answer_status": "linked",
-     "solution_md": "120 6 M1 correct equation for perimeter of sector AOD Allow 30.7 or\n2r + × 2π r = 5(3 + π ) better for 5(3 + π )\n360\n5 (3 + π ) A1 correct value for r – need not be simplified. Allow 30.7 or\nr= [= 7.5] better for 5(3 + π )\n2 + 23 π\n∠BOD = 180 − 2(60 − 18) (=96) M1 a correct method to find angle BOD\neg 360 – 120 – (180 – 2 × 18) NB radians π\n\"96\" M1 a correct method to find Area of sector OBCD. Ft their value\nArea of sector OBCD = × π × \"7.5\"2\n360 ⎛ 360 − 96 ⎞\nof r and their ∠BOD eg π \"7.5\"2 − × π \"7.5\"\n( = 15π = 47.12...) ⎝ 360 ⎠\n1\nNB radians \"7.5\"2 × π\n2\nArea of triangle OBD = 0.5 × 7.5² × sin\"96\" M1 a correct method to find the area of the triangle OBD Ft their\n( = 27.97...) value of r and their ∠BOD . May use trig to find lengths\nand use area = 0.5bh\n19.2 (cm²) A1 19.1 – 19.2",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-9-MP1",
@@ -924,7 +1140,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "120 6 M1 correct equation for perimeter of sector AOD Allow 30.7 or\n2r + × 2π r = 5(3 + π ) better for 5(3 + π )\n360\n5 (3 + π ) A1 correct value for r – need not be simplified. Allow 30.7 or\nr= [= 7.5] better for 5(3 + π )\n2 + 23 π\n∠BOD = 180 − 2(60 − 18) (=96) M1 a correct method to find angle BOD\neg 360 – 120 – (180 – 2 × 18) NB radians π\n\"96\" M1 a correct method to find Area of sector OBCD. Ft their value\nArea of sector OBCD = × π × \"7.5\"2\n360 ⎛ 360 − 96 ⎞\nof r and their ∠BOD eg π \"7.5\"2 − × π \"7.5\"\n( = 15π = 47.12...) ⎝ 360 ⎠\n1\nNB radians \"7.5\"2 × π\n2\nArea of triangle OBD = 0.5 × 7.5² × sin\"96\" M1 a correct method to find the area of the triangle OBD Ft their\n( = 27.97...) value of r and their ∠BOD . May use trig to find lengths\nand use area = 0.5bh\n19.2 (cm²) A1 19.1 – 19.2",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -943,7 +1168,7 @@
      "problem_md": "Find and simplify an expression for OC in terms of a and b. The point T is such that ABT is a straight line and AC = CT. → 3→ The point P is such that OP = OA Q is the point on OB such that the points P, Q and T are collinear. Given that OQ : QB = n : 1",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "AB = 6b − 4a oe or 3 M1 correct vector for AB or BA May be embedded in an\nBA = 4a − 6b oe expression for OC\n3 3\nOC = 4a + (\"6b − 4a\") or M1 Allow OC = 4a + (\"their AB\") or OC = 6b + (\"their BA\")\n4 4\n1 if AB / BA is clearly labelled.\nOC = 6b + (\"4a − 6b\")\na + 4.5b A1 oe",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-10-a-MP1",
@@ -960,7 +1185,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "AB = 6b − 4a oe or 3 M1 correct vector for AB or BA May be embedded in an\nBA = 4a − 6b oe expression for OC\n3 3\nOC = 4a + (\"6b − 4a\") or M1 Allow OC = 4a + (\"their AB\") or OC = 6b + (\"their BA\")\n4 4\n1 if AB / BA is clearly labelled.\nOC = 6b + (\"4a − 6b\")\na + 4.5b A1 oe",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(b)",
@@ -969,7 +1203,7 @@
      "problem_md": "find the value of n.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3 4 9 −5\nPT = a + (\"6b − 4a\")(= −5a + 9b) M1 Implied by =ft their AB\n2 λ −3\n6n\nM1 One correct vector. Allow or 6λ for λ\nPQ = −3a + λb or n +1\nOQ = λb oe 9 −5\nImplied by =\nλ −3\n3 M1 A 2 correct vector for PQ or a 2nd correct vector for OQ ft\nnd\nPQ = (\"− 5a + 9b\")(= 5.4b − 3a) or\n5 their PT\nOQ = 3a + δ (\"− 5a + 9b \")\n9 −5\nor 5.4 : 0.6 or = oe λ =\nλ −3\n9 A1 Allow 9 : 1\nTotal 7 marks",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-10-b-MP1",
@@ -986,7 +1220,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "3 4 9 −5\nPT = a + (\"6b − 4a\")(= −5a + 9b) M1 Implied by =ft their AB\n2 λ −3\n6n\nM1 One correct vector. Allow or 6λ for λ\nPQ = −3a + λb or n +1\nOQ = λb oe 9 −5\nImplied by =\nλ −3\n3 M1 A 2 correct vector for PQ or a 2nd correct vector for OQ ft\nnd\nPQ = (\"− 5a + 9b\")(= 5.4b − 3a) or\n5 their PT\nOQ = 3a + δ (\"− 5a + 9b \")\n9 −5\nor 5.4 : 0.6 or = oe λ =\nλ −3\n9 A1 Allow 9 : 1\nTotal 7 marks",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1005,7 +1248,7 @@
      "problem_md": "Write down the value of x that must be excluded from any domain of g",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "1.5 1 B1 oe",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-11-a-MP1",
@@ -1022,7 +1265,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "1.5 1 B1 oe",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(b)",
@@ -1031,7 +1283,7 @@
      "problem_md": "Find g(2)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "5 1 B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-11-b-MP1",
@@ -1048,7 +1300,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "5 1 B1",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(c)",
@@ -1057,7 +1318,7 @@
      "problem_md": "Express the inverse function g−1 in the form g−1(x) = …",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "x−7 y−7 3 3x + 7 3 y + 7\ny= and x= and M1 implied by or oe\n3 − 2x 3− 2y 1 + 2x 1 + 2 y\ny(3 – 2x) = x − 7 x(3 – 2y) = y − 7\n3y + 7 = x + 2xy 3x + 7 = y + 2xy M1 grouping together terms in x or terms in y implied by\n3x + 7 3y + 7\nor oe Allow 1 sign error\n1 + 2x 1+ 2 y\n3x + 7 A1 oe Do not ISW allow g −1 : x … Do not allow y = …\ng −1 ( x) =\n1 + 2x",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-11-c-MP1",
@@ -1074,7 +1335,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "x−7 y−7 3 3x + 7 3 y + 7\ny= and x= and M1 implied by or oe\n3 − 2x 3− 2y 1 + 2x 1 + 2 y\ny(3 – 2x) = x − 7 x(3 – 2y) = y − 7\n3y + 7 = x + 2xy 3x + 7 = y + 2xy M1 grouping together terms in x or terms in y implied by\n3x + 7 3y + 7\nor oe Allow 1 sign error\n1 + 2x 1+ 2 y\n3x + 7 A1 oe Do not ISW allow g −1 : x … Do not allow y = …\ng −1 ( x) =\n1 + 2x",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(d)",
@@ -1083,7 +1353,7 @@
      "problem_md": "Solve the equation g(x) = h(x)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "x – 7 = (3 – 2x)(2x + 1) oe 4 M1 for equating functions and removing denominator\n4x² − 3x – 10 (= 0) oe M1 correct 3 term quadratic equation\n(4x + 5)(x – 2) (=0) M1 correct method to solve their 3 term quadratic equation.\nBy factorisation brackets must expand to give 2 out of 3 terms\ncorrect or fully correct substitution into fully correct formula.\n−1.25, 2 A1 oe A correct answer with no incorrect working gains 4/4",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-11-d-MP1",
@@ -1100,7 +1370,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "x – 7 = (3 – 2x)(2x + 1) oe 4 M1 for equating functions and removing denominator\n4x² − 3x – 10 (= 0) oe M1 correct 3 term quadratic equation\n(4x + 5)(x – 2) (=0) M1 correct method to solve their 3 term quadratic equation.\nBy factorisation brackets must expand to give 2 out of 3 terms\ncorrect or fully correct substitution into fully correct formula.\n−1.25, 2 A1 oe A correct answer with no incorrect working gains 4/4",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(e)(i)",
@@ -1109,7 +1388,7 @@
      "problem_md": "Use the factor theorem to show that (2x + 3) is a factor of f (x)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3\n4 × (−1.5) + 4 × (−1.5) − 5 × −1.5 − 3 oe 2 M1\n4 × (−1.5)³ + 4 × (−1.5)² − 5 × −1.5 − 3 = 0 oe A1 must show that substitution of −1.5 gives solution of zero",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-11-e-i-MP1",
@@ -1126,7 +1405,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "3\n4 × (−1.5) + 4 × (−1.5) − 5 × −1.5 − 3 oe 2 M1\n4 × (−1.5)³ + 4 × (−1.5)² − 5 × −1.5 − 3 = 0 oe A1 must show that substitution of −1.5 gives solution of zero",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(e)(ii)",
@@ -1135,7 +1423,7 @@
      "problem_md": "Hence solve the equation f (x) = 0 Show clear algebraic working.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "The first 3 marks may be awarded for working seen in part(i)\nDivision by (2x + 3) giving a first term of 2x² 4 M1 for (2x + 3)(2x².......) or synthetic division\n2 x 2 ...................... 4 4 −5 −3\n(2 x + 3) 4 x³ + 4 x 2 − 5 x − 3 -3/2 −6 3\n4 −2 … …\nQuotient 2x² − x − 1 M1 Allow 4x² − 2x − 2\n(2x + 1)(x – 1)(=0) oe M1 Correct factorisation of their quotient. For synthetic\ndivision allow ( 4 x + 2 )( x − 1) (= 0) or ( 2 x + 1)( 2 x − 2 ) (= 0)\nor 2 ( 2x + 1)( x − 1) (= 0) but we will condone missing 2\nAllow correct use of quadratic formula for their quadratic\nbut working must be seen. Condone 22 for (−2)²\n−1.5, −0.5, 1 A1 All previous method marks must be awarded\nQ6\nQ5\nQ7",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2021-11-11-e-ii-MP1",
@@ -1152,7 +1440,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "The first 3 marks may be awarded for working seen in part(i)\nDivision by (2x + 3) giving a first term of 2x² 4 M1 for (2x + 3)(2x².......) or synthetic division\n2 x 2 ...................... 4 4 −5 −3\n(2 x + 3) 4 x³ + 4 x 2 − 5 x − 3 -3/2 −6 3\n4 −2 … …\nQuotient 2x² − x − 1 M1 Allow 4x² − 2x − 2\n(2x + 1)(x – 1)(=0) oe M1 Correct factorisation of their quotient. For synthetic\ndivision allow ( 4 x + 2 )( x − 1) (= 0) or ( 2 x + 1)( 2 x − 2 ) (= 0)\nor 2 ( 2x + 1)( x − 1) (= 0) but we will condone missing 2\nAllow correct use of quadratic formula for their quadratic\nbut working must be seen. Condone 22 for (−2)²\n−1.5, −0.5, 1 A1 All previous method marks must be awarded\nQ6\nQ5\nQ7",
+      "source_reference": "MS of record for 2021-11/02 (sha256 def552b49b4de916… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}

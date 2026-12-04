@@ -1,6 +1,6 @@
 # 4MB1/02 — 2024-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2024-11:4MB1/02` · qp sha256 `307c9b6377530686…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2024-11:4MB1/02` · qp sha256 `307c9b6377530686…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (4 marks)
 
@@ -11,7 +11,10 @@ Solve the simultaneous equations 3 x 5 y 7.5 7 x 6 y 3.9 Show clear algebraic wo
 Solve the simultaneous equations 3 x 5 y 7.5 7 x 6 y 3.9 Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 21x + 35 y = 52.5 18 x + 30 y = 45 4 M1 multiplying both equations so the coefficients of x are the
 > oe or oe or same or the coefficients of y are the same
@@ -57,7 +60,10 @@ On the grid opposite, draw the graph with equation x y for values of x from −4
 ![grid — official paper figure (qp.pdf p.5) — shared with asset_2_a_graph](assets/asset_2_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct line 2 M1 for a straight line with a gradient of 1
 > drawn or line with a positive gradient through one correct point as listed below
@@ -79,7 +85,10 @@ On the grid opposite, draw the graph with equation 3 y x for values of x from �
 ![grid — official paper figure (qp.pdf p.5) — shared with asset_2_a_graph](assets/asset_2_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct line 2
 > drawn M1 for a straight line with a gradient of −
@@ -100,7 +109,10 @@ Show, by shading on the grid opposite, the region R defined by all of the inequa
 ![grid — official paper figure (qp.pdf p.5) — shared with asset_2_a_graph](assets/asset_2_a_graph.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct region 1 B1 dep on correct lines drawn, not necessarily from –4 to 6 but sufficient in
 > shaded length to enclose the correct region
@@ -117,7 +129,10 @@ Show, by shading on the grid opposite, the region R defined by all of the inequa
 write down all the possible y coordinates of the point P y L −4 −3 −2 −1 O 1 2 3 4 5 6 x −1 −2 −3 −4 −5 −6 −7 −8 −9
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −2 and −3 1 B1 dep on B1 being awarded in part (c)
 > for −2 and −3 only or for (1, −2) and (1, −3) only
@@ -139,7 +154,10 @@ E = {2, 3, 4, 5, 6, 7, 8, 9, 10} P = {prime numbers} E = {even numbers} F = {fac
 E ′
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > { 3, 5, 7, 9 } 1 B1 cao
 
@@ -150,7 +168,10 @@ E ′
 P F
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > { 5, 7 } 1 B1 cao
 
@@ -161,7 +182,10 @@ P F
 E ∪ F 70 children were asked which flavours of ice cream they like from chocolate (C), vanilla (V) and strawberry (S). 5 children like chocolate and vanilla and strawberry 15 like strawberry only 12 like chocolate only 8 like none of the flavours 6 like strawberry and vanilla 11 like chocolate and vanilla 21 like strawberry 35 like vanilla
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > { 2, 3, 4, 6, 8, 9, 10 } 1 B1 cao
 
@@ -176,7 +200,10 @@ Show all of this information on the Venn diagram opposite, giving the number of 
 ![figure — official paper figure (qp.pdf p.6)](assets/asset_3_3-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Diagram 3 B3 for all 8 regions correct
 > (B2 for 5 or 6 or 7 regions correct
@@ -192,7 +219,10 @@ Show all of this information on the Venn diagram opposite, giving the number of 
 n(C )
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 23 1 B1 for 23 or ft their diagram where values are present (ie not
 > blank) in the required regions “12 + 6 + 5 + 0”
@@ -204,7 +234,10 @@ n(C )
 n C V S One of the 70 children is chosen at random. Given that this child likes vanilla
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 6 1 B1 for 6 or ft their diagram where a value is present (ie not
 > blank) in the required region
@@ -216,7 +249,10 @@ n C V S One of the 70 children is chosen at random. Given that this child likes 
 find the probability that this child also likes chocolate. E C V S
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 11 2 B2 oe eg 0.31(42…) rounded or truncated to 2sf
 > (B1ft their diagram where values are present in the required
@@ -243,7 +279,10 @@ D Diagram NOT E accurately drawn F C B A O Figure 1 Figure 1 shows 3 sectors, OA
 Calculate the length, in cm to 3 significant figures, of the arc CD The area of the shaded region ABEF is of the area of sector OCD
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 80 2 M1 for a correct method to find the arc length
 > × π × 2 × 6.6 oe
@@ -258,7 +297,10 @@ Calculate the length, in cm to 3 significant figures, of the arc CD The area of 
 Calculate the area, in cm² to 3 significant figures, of the shaded region ABEF Given that OA = 1.1 cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 80 ⎡ 242 ⎤ 2 M1 for a correct method to find the area of OCD
 > × π × 6.62 ⎢ = π = 30.4(1...) ⎥ or for a correct method to find the shaded area
@@ -271,7 +313,10 @@ Calculate the area, in cm² to 3 significant figures, of the shaded region ABEF 
 calculate the length, in cm, of AB
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -286,7 +331,10 @@ A bag contains 8 red counters and 5 blue counters only. Imran takes at random 2 
 Calculate the probability that these 2 counters are the same colour. A box contains 11 black counters and w white counters only. Nathalie takes at random 2 counters from the box. The probability that these 2 counters are both white is
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8 7 ⎛ 56 ⎞ 3 M1 for one correct product
 > P( RR ) = × ⎜= ⎟ oe 8 7 5 4 8
@@ -318,7 +366,10 @@ Calculate the probability that these 2 counters are the same colour. A box conta
 Calculate the value of w Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 80
 > or × × π × 6.62
@@ -363,7 +414,10 @@ Diagram NOT accurately drawn h cm r cm Figure 2 Figure 2 shows a solid shape S, 
 Find, in cm to 3 significant figures, the value of r
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1660 4 M1 for working with ratio to find the volume of the hemisphere.
 > × 8 ( = 531.2 )
@@ -395,7 +449,10 @@ Find, in cm to 3 significant figures, the value of r
 Find, in cm to 3 significant figures, the value of h 1 2 Volume of cone 3 r h Volume of sphere 4 r 3
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 3 M1 ft candidates answer to part (a) for an expression for the volume of the cone
 > π × "6.33"2 × h 1
@@ -423,7 +480,10 @@ B Diagram NOT accurately drawn A a O 2b C Figure 3 Figure 3 shows quadrilateral 
 Find a simplified expression for in terms of a and b The point E lies on such that =k Given that ADE is a straight line
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 ⎛ 3 ⎞ 3 M1 for a correct method to find OB or BO
 > OB = a + 3b + a ⎜ = a + 3b ⎟ or BO = −3b − a − a = − a − 3b 
@@ -443,7 +503,10 @@ Find a simplified expression for in terms of a and b The point E lies on such th
 find the value of k
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 3 4 M1 for a correct expression for CB or BC
 > CB = −2b + a + 3b + a = a + b
@@ -479,7 +542,10 @@ find the value of k
 find the ratio AD : DE in the form x : y where x and y are integers.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 7:3 2 B2 oe must be integers
 > 1 18 3 27 10 3 (B1 for a correct simplified expression for AE or DE
@@ -507,7 +573,10 @@ Calculate the percentage decrease in the weight of citrus fruit sold. The table 
 Chetan is going to draw a pie chart for this information.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 560 − 518 560 − 518 2 M1 for a method to find the percentage change
 > [= 0.075] or ×100 or Allow 518 – 560 for 560 – 518
@@ -532,7 +601,10 @@ Calculate the size, in degrees, of the angle of the sector in the pie chart for 
 | $20 < w \le 25$ | 2 |
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 126 2 M1 for a method to find angle
 > × 360
@@ -546,7 +618,10 @@ Calculate the size, in degrees, of the angle of the sector in the pie chart for 
 Find the class interval that contains the median weight.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5 < w ≤ 10 1 B1 allow eg 5 – 10 or 5 < w < 10
 
@@ -561,7 +636,10 @@ Calculate an estimate for the mean weight, in kg, of berries sold on each day in
 ![boxes — official paper figure (qp.pdf p.19)](assets/asset_8_boxes.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.5 ×10 ( = 25 ) 4 M2 for at least 3 correct products added (need not be evaluated
 > but must be added)
@@ -634,7 +712,10 @@ Calculate an estimate for the mean weight, in kg, of berries sold on each day in
 compare the cost, including delivery, of 60 kg of apples bought from US traders with the cost of 60 kg of apples bought from French traders. State which of the traders is the cheaper when buying 60 kg of apples. Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -649,7 +730,10 @@ The function f is defined for all values of x by f : x ↦ 3 x 2 − 8 x≥0
 Write down the range of f
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > f(x) ≥ −8 1 B1 Allow f or y Allow [−8, ∞) or [−8, ∞]
 > DO NOT allow x ≥ −8
@@ -662,7 +746,10 @@ Write down the range of f
 Find f 2 The function g is defined by g : x ↦ 2 x 2 4 x 3 where x ≥ − 1 The function h is defined by h : x ↦ 3 x 2 6 x 2 where x ≥ − 1 Given that hg 1 x 6.1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 × 22 − 8 4 1 B1 cao
 
@@ -673,7 +760,10 @@ Find f 2 The function g is defined by g : x ↦ 2 x 2 4 x 3 where x ≥ − 1 Th
 find the value of x Show all your working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Allow any letter throughout for x or g(x) or h(x) or g-1(x) or h-1(x)
 > ⎣ ( ) ⎦ ( ) ⎣ ( ) ⎦ ( )
@@ -805,7 +895,10 @@ Complete the table of values for y 2 x 3 5 x x −2.5 −2 −1.5 −1 −0.5 0 
 ![figure — official paper figure (qp.pdf p.9)](assets/asset_10_10-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > −3, 6, 0, 9 3 B3 for all 4 correct values
 > (B2 for 3 correct
@@ -827,7 +920,10 @@ On the grid opposite, plot the points from your completed table and join them to
 ![figure — official paper figure (qp.pdf p.28)](assets/asset_10_10-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A smooth curve 3 B3 for a fully correct curve. Do not allow straight line segments
 > passing through (B2 for a smooth curve going through at least 5 correct points or at least
@@ -845,7 +941,10 @@ By drawing a suitable straight line (at least 3 cm long) on the grid, find an es
 ![grid — official paper figure (qp.pdf p.29) — shared with asset_10_b_grid](assets/asset_10_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2 M1 for a tangent drawn which must touch the curve at x = –2
 > 19 A1 dep on M1 for 15 – 23
@@ -863,7 +962,10 @@ By drawing a suitable straight line on the grid, find the range of values of x, 
 ![grid — official paper figure (qp.pdf p.29) — shared with asset_10_b_grid](assets/asset_10_b_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3 M1 for the line y = 1 drawn on the grid provided the curve has at least
 > two solutions at y = 1
@@ -891,7 +993,10 @@ On the grid, draw and label triangle B Triangle A is transformed to triangle C u
 ![figure — official paper figure (qp.pdf p.32)](assets/asset_11_11-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 2 B2 for triangle in correct position, eg vertices at (4, 1) (5, 1) (5, −2)
 > triangle B
@@ -908,7 +1013,10 @@ On the grid, draw and label triangle C Triangle D is transformed to triangle E u
 ![figure — official paper figure (qp.pdf p.32)](assets/asset_11_11-b.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Correct 2 B2 for triangle in correct position, eg vertices at (1, −2) (2, −2) (1, −5)
 > triangle C
@@ -925,7 +1033,10 @@ On the grid, draw and label triangle E
 ![figure — official paper figure (qp.pdf p.9)](assets/asset_11_11-c.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Points can be in any order 3 M1 for intention to multiply the correct way, can be implied by writing the matrices
 > Could just be one correct point in the correct order or correctly stating or plotting one point.
@@ -943,7 +1054,10 @@ On the grid, draw and label triangle E
 Describe fully the single transformation that maps triangle A onto triangle E Triangle A is transformed to triangle F under a rotation of 90° anticlockwise about the origin. 7 2k 2 Triangle F is transformed to triangle G under the matrix 2 4 Triangle G is the image of triangle A under the matrix N 1 3 Given that N 1 2 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > enlargement 3 B1 for enlargement B0 if multiple transformations stated. Multiple
 > transformations are when more than one of
@@ -971,7 +1085,10 @@ find the value of k.
 ![grid — official paper figure (qp.pdf p.32)](assets/asset_11_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 0 −1 ⎞ ⎛ 0 1⎞ 5 M1 for stating the correct matrix from A to F or from F to A
 > A to F = F to A = or for stating a correct coordinate of triangle F which may be in a

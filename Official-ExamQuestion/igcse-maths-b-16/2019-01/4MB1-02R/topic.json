@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T22:42:00Z",
- "generator": "official_examq_extract.py v0.20.0 (ADR-039) series=2019-01 paper=02R",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2019-01 paper=02R + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:mathematics-b:4mb1:2019-01:4MB1/02R",
  "source": {
   "qp_sha256": "848256f9a89fa6d78fad1665a8ff9b8bb78c097dc457ef1c2fca721d2f7c9043",
@@ -34,7 +34,7 @@
      "problem_md": "Z Diagram NOT accurately drawn h cm X Y Figure 1 In Figure 1, △XYZ has base XY and height h cm. The length of XY is 7.2 cm, to 2 significant figures.\n\nWrite down the lower bound for the length of XY. The area of △XYZ is 29 cm², to 2 significant figures.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "7.15 (cm) 1 B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-1-a-MP1",
@@ -51,7 +51,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "7.15 (cm) 1 B1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(b)",
@@ -60,7 +69,7 @@
      "problem_md": "Write down the upper bound for the area of △XYZ.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "29.5 (cm²) 1 B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-1-b-MP1",
@@ -77,7 +86,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "29.5 (cm²) 1 B1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "1(c)",
@@ -86,7 +104,7 @@
      "problem_md": "Calculate, to 3 decimal places, the upper bound of h.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "“29.5” ÷ (0.5 × “7.15”) 2 M1 “their (b)” ÷ (0.5 × “their(a)”)\nOr their (b) = (0.5 × “their(a)”) × h\n8.252 A1 cao",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-1-c-MP1",
@@ -103,7 +121,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "“29.5” ÷ (0.5 × “7.15”) 2 M1 “their (b)” ÷ (0.5 × “their(a)”)\nOr their (b) = (0.5 × “their(a)”) × h\n8.252 A1 cao",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -122,7 +149,7 @@
      "problem_md": "Complete the table of values for $y = x^2 - 3x + 1$\n\n| $x$ | $-1$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| $y$ |  |  | $-1$ |  | $1$ | $5$ |  |",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "5, 1, −1, 11 2 B2 all correct or B1 for 2 or 3 correct",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-2-a-MP1",
@@ -154,7 +181,16 @@
        "tool": "run-039 corpus rider discharge vs plane of record 817674ccd6d33f37 (T-OEQ-MATHSB-SERVE-1; riders of runs 035/036/037/038 + RN-DEBRIS-7)",
        "evidence_ref": "plane of record 817674ccd6d33f37 (v2 main official-papers.json); change of record 08158508 (run-036) [problem_md]"
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "5, 1, −1, 11 2 B2 all correct or B1 for 2 or 3 correct",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(b)",
@@ -163,7 +199,7 @@
      "problem_md": "On the grid opposite, plot the points from your completed table and join them to form a smooth curve.\n\n![grid — official paper figure (qp.pdf p.5)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2019-01/4MB1-02R/assets/asset_2_b_grid.png)\n\n| $x$ | $-1$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| $y$ |  |  | $-1$ |  | $1$ | $5$ |  |",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(–1,5)(0,1)(1, –1)(2, –1)(3,1)(4,5)(5,11) Correct 2 B1 Completely correct curve.\ncurve\nB1ft for at least 5 points correctly plotted\nand joined.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-2-b-MP1",
@@ -208,7 +244,16 @@
        "tool": "run-039 corpus rider discharge vs plane of record 817674ccd6d33f37 (T-OEQ-MATHSB-SERVE-1; riders of runs 035/036/037/038 + RN-DEBRIS-7)",
        "evidence_ref": "plane of record 817674ccd6d33f37 (v2 main official-papers.json); change of record 08158508 (run-036) [problem_md]"
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "(–1,5)(0,1)(1, –1)(2, –1)(3,1)(4,5)(5,11) Correct 2 B1 Completely correct curve.\ncurve\nB1ft for at least 5 points correctly plotted\nand joined.",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(c)",
@@ -217,7 +262,7 @@
      "problem_md": "Use your graph to find an estimate for the minimum value of y.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "−1.25 1 B1ft from their graph but not −1 as an\nanswer, theirs ±0.1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-2-c-MP1",
@@ -248,7 +293,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "−1.25 1 B1ft from their graph but not −1 as an\nanswer, theirs ±0.1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(d)",
@@ -257,7 +311,7 @@
      "problem_md": "Use your graph to find estimates, to one decimal place, for the solutions of the equation x² − 3x + 1 = 0\n\n![graph — official paper figure (qp.pdf p.5) (same figure as asset_2_b_grid)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2019-01/4MB1-02R/assets/asset_2_b_grid.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2.6, 0.4 1 B1 answers ±0.1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-2-d-MP1",
@@ -288,7 +342,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "2.6, 0.4 1 B1 answers ±0.1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "2(e)",
@@ -297,7 +360,7 @@
      "problem_md": "By drawing a suitable straight line on your grid, find estimates, to one decimal place, for the solutions of the equation x² − 4x + 2 = 0\n\n![graph — official paper figure (qp.pdf p.5) (same figure as asset_2_b_grid)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2019-01/4MB1-02R/assets/asset_2_b_grid.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Line y = x – 1 3 M1 for indication that y = x – 1 is the\ngraph. Allow written if incorrectly drawn\nbut must have a straight line drawn.\n0.6, 3.4 A2 answers ±0.1 Incorrect line or no line\nA0A0",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-2-e-MP1",
@@ -341,7 +404,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Line y = x – 1 3 M1 for indication that y = x – 1 is the\ngraph. Allow written if incorrectly drawn\nbut must have a straight line drawn.\n0.6, 3.4 A2 answers ±0.1 Incorrect line or no line\nA0A0",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -360,7 +432,7 @@
      "problem_md": "Calculate the number of chocolate flavour ice creams they make. Hugh and Pau buy all the ingredients for the 270 ice creams at a total cost of £64.80 They calculate the selling price of each ice cream so that if they sell all 270 ice creams, they would make a profit of £1.20 on each ice cream.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "270 ÷ (2 + 3 + 4) (=30) 3 M1\n30 × 4 M1\n120 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-3-a-MP1",
@@ -377,7 +449,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "270 ÷ (2 + 3 + 4) (=30) 3 M1\n30 × 4 M1\n120 A1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(b)",
@@ -386,7 +467,7 @@
      "problem_md": "Calculate the percentage profit that Hugh and Pau would make if they sell all 270 ice creams at their calculated selling price. At the charity event, Hugh and Pau sell of the 270 ice creams at their calculated selling price. 9 They then sell the remainder of the ice creams at half this selling price.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "270 × 1.2(0) (=324) or 64.8(0) ÷ 270 (=0.24) oe 3 M1\n324÷64.8(0) × 100 or 1.2(0) ÷ 0.24 × 100 oe M1\n500% A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-3-b-MP1",
@@ -403,7 +484,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "270 × 1.2(0) (=324) or 64.8(0) ÷ 270 (=0.24) oe 3 M1\n324÷64.8(0) × 100 or 1.2(0) ÷ 0.24 × 100 oe M1\n500% A1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "3(c)",
@@ -412,7 +502,7 @@
      "problem_md": "Calculate the total profit, in pounds, that they make by selling all 270 ice creams.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "8 1 3 M1\n× 270( = 240) or × 270( = 30)\n9\n64.80 64.80 M1\n240 × 1.2(0) + 30 × (0.5 × (1.20 + )) – 30 ×\n270 270\n302.40 A1 allow 302.4",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-3-c-MP1",
@@ -429,7 +519,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "8 1 3 M1\n× 270( = 240) or × 270( = 30)\n9\n64.80 64.80 M1\n240 × 1.2(0) + 30 × (0.5 × (1.20 + )) – 30 ×\n270 270\n302.40 A1 allow 302.4",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -448,7 +547,7 @@
      "problem_md": "AB (ii) AC (iii) AM → → The point N is such that ON = μOM where μ > 1 and such that BCN is a straight line. →",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "6b – 6a 1 B1 oe",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-4-a-i-MP1",
@@ -464,7 +563,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "6b – 6a 1 B1 oe",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(b)",
@@ -473,7 +581,7 @@
      "problem_md": "Find and simplify an expression, in terms of a and b, for ON . Given that the area of △OAM is 12\n\n…………… cm²",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "ON = μ (5a + 2b ) or ON = 6b + na M1\nON = μ (5a + 2b ) and ON = 6b + na M1\nn = 15 oe.e.g. 3(5a + 2b) M1\n6b + 15a 4 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-4-b-MP1",
@@ -490,7 +598,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "ON = μ (5a + 2b ) or ON = 6b + na M1\nON = μ (5a + 2b ) and ON = 6b + na M1\nn = 15 oe.e.g. 3(5a + 2b) M1\n6b + 15a 4 A1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "4(c)",
@@ -499,7 +616,7 @@
      "problem_md": "find the area, in cm², of △NMC.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "for sides in ratio 1 : 2 oe M1\n2² × 12 M1\n48 3 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-4-c-MP1",
@@ -516,7 +633,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "for sides in ratio 1 : 2 oe M1\n2² × 12 M1\n48 3 A1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -539,7 +665,7 @@
      "problem_md": "On the grid opposite, triangle B is the image of triangle A under a single transformation.\n\nDescribe fully the single transformation. Triangle B is transformed to triangle C under the transformation with matrix M where ⎛ −1 0⎞ M= −3 −1 ",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Enlargement, 3 B1 Enlargement (not stretch)\nscale factor 0.5, B1 scale factor 0.5\ncentre B1 centre of enlargement (-6, 0)\n(−6, 0)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-5-a-MP1",
@@ -556,7 +682,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Enlargement, 3 B1 Enlargement (not stretch)\nscale factor 0.5, B1 scale factor 0.5\ncentre B1 centre of enlargement (-6, 0)\n(−6, 0)",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(b)",
@@ -565,7 +700,7 @@
      "problem_md": "On the grid, draw and label triangle C. Triangle C is transformed to triangle D under the transformation with matrix N where ⎛ 3 −1⎞ N= −1 0 \n\n![figure — official paper figure (qp.pdf p.15)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2019-01/4MB1-02R/assets/asset_5_5-b.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "⎛ −1 0 ⎞ ⎛ −1 −1 −2 ⎞ ⎛ 1 1 2 ⎞ C correctly plotted 3 B2 for all points correctly calculated (may\n = be in any order)\n⎝ −3 −1 ⎠ ⎝ 1 3 1 ⎠ ⎝2 0 5⎠\nB1 for 2 correctly calculated coordinates\nB1 for correctly plotting C",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-5-b-MP1",
@@ -594,7 +729,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "⎛ −1 0 ⎞ ⎛ −1 −1 −2 ⎞ ⎛ 1 1 2 ⎞ C correctly plotted 3 B2 for all points correctly calculated (may\n = be in any order)\n⎝ −3 −1 ⎠ ⎝ 1 3 1 ⎠ ⎝2 0 5⎠\nB1 for 2 correctly calculated coordinates\nB1 for correctly plotting C",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(c)",
@@ -603,7 +747,7 @@
      "problem_md": "On the grid, draw and label triangle D. Triangle D is the image of triangle B under a single transformation.\n\n![figure — official paper figure (qp.pdf p.15)](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2019-01/4MB1-02R/assets/asset_5_5-c.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "⎛ 3 −1 ⎞ ⎛ 1 1 2 ⎞ ⎛ 1 3 1⎞ D correctly 3 B2 for all points correctly calculated (ft (b))\n = plotted B1 for 2 correctly calculated coordinates\n⎝ − 1 0 ⎠ ⎝ 2 0 5 ⎠ ⎝ −1 −1 −2 ⎠\nB1for correctly plotting D",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-5-c-MP1",
@@ -632,7 +776,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "⎛ 3 −1 ⎞ ⎛ 1 1 2 ⎞ ⎛ 1 3 1⎞ D correctly 3 B2 for all points correctly calculated (ft (b))\n = plotted B1 for 2 correctly calculated coordinates\n⎝ − 1 0 ⎠ ⎝ 2 0 5 ⎠ ⎝ −1 −1 −2 ⎠\nB1for correctly plotting D",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "5(d)",
@@ -641,7 +794,7 @@
      "problem_md": "Describe fully this transformation.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Reflection in 2 NB: If not a single transformation then\ny=x B0B0\nB1 reflection\nB1 in y = x (must be true for their triangle B\nand triangle D)",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-5-d-MP1",
@@ -658,7 +811,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "Reflection in 2 NB: If not a single transformation then\ny=x B0B0\nB1 reflection\nB1 in y = x (must be true for their triangle B\nand triangle D)",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -677,7 +839,7 @@
      "problem_md": "Show all this information on the Venn diagram, giving the number of elements in each appropriate subset, in terms of x where necessary. E R C F",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3 B3 fully correct\nB2 for 6 or 7 correct entries\nB1 for 3, 4 or 5 correct entries\nAllow 4,3 and 11 instead of\n11– x, x – 4, 18– x.",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-6-a-MP1",
@@ -706,7 +868,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "3 B3 fully correct\nB2 for 6 or 7 correct entries\nB1 for 3, 4 or 5 correct entries\nAllow 4,3 and 11 instead of\n11– x, x – 4, 18– x.",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(b)",
@@ -715,7 +886,7 @@
      "problem_md": "Find the value of x.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "11− x + x – 4 + 18 – x + 3 + 4 + 2 + 3 + 5 = 35 M1 Sum of all their 8 values = 35\nor “their 3” + “their 4”\n7 2 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-6-b-MP1",
@@ -732,7 +903,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "11− x + x – 4 + 18 – x + 3 + 4 + 2 + 3 + 5 = 35 M1 Sum of all their 8 values = 35\nor “their 3” + “their 4”\n7 2 A1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(c)(i)",
@@ -741,7 +921,7 @@
      "problem_md": "n(R ∪ F )",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "19 2 B1ft",
+     "solution_md": null,
      "source_page": 20,
      "assets": [],
      "spec_point_codes": [],
@@ -751,7 +931,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "19 2 B1ft",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(c)(ii)",
@@ -760,7 +949,7 @@
      "problem_md": "n(R ∩ [C ∪ F ]) Some of the 14 students in class 11T, who like rugby, play for a rugby club team. The incomplete probability tree diagram gives information about these 14 students. plays for a club team boy does not play for a club team plays for a club team girl does not play for a club team\n\n![diagram — official paper figure (qp.pdf p.20) (same figure as 6(a))](https://raw.githubusercontent.com/SyllabAI/syllabai-resources/main/Official-ExamQuestion/igcse-maths-b-16/2019-01/4MB1-02R/assets/asset_6_a_diagram.png)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "10 B1 ft",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-6-c-ii-MP1",
@@ -790,7 +979,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "10 B1 ft",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(d)",
@@ -799,7 +997,7 @@
      "problem_md": "Complete the probability tree diagram. A student who likes rugby in class 11T is to be chosen at random.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "5 3 1 2 5 3 1\n, , B2 for all of , ,\n14 9 5 14 9 5\nB1 for 1 correct",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-6-d-MP1",
@@ -830,7 +1028,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "5 3 1 2 5 3 1\n, , B2 for all of , ,\n14 9 5 14 9 5\nB1 for 1 correct",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "6(e)",
@@ -839,7 +1046,7 @@
      "problem_md": "Find the probability that this student plays rugby for a club team.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "9 6 5 4 M1 Correct method using their prob from\n× + × oe\n14 9 14 5 tree diagram DO Not ISW\n5 2 A1 oe allow 0.71 or better",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-6-e-MP1",
@@ -856,7 +1063,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "9 6 5 4 M1 Correct method using their prob from\n× + × oe\n14 9 14 5 tree diagram DO Not ISW\n5 2 A1 oe allow 0.71 or better",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {
@@ -879,7 +1095,7 @@
      "problem_md": "B Diagram NOT accurately drawn A O F 59° D C 27° 12 cm E Figure 3 In Figure 3, ABCD is a circle, centre O. EA is the tangent to the circle at A. ECF is the tangent to the circle at C. EDO is a straight line. ∠OEC = 27° ∠BCF = 59° EC = 12 cm\n\nExplain why ∠OCE = 90°",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "The angle between a radius and 1 B1 Oe\na tangent is 90°",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-7-a-MP1",
@@ -896,7 +1112,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "The angle between a radius and 1 B1 Oe\na tangent is 90°",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(b)",
@@ -905,7 +1130,7 @@
      "problem_md": "Calculate the area, in cm² to 3 significant figures, of △OEC.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "OC 12 M1 for correct use of trig\ne.g. tan 27° = or tan 63° =\n12 OC\n12 M1 correct equation for OC\nOC = 12 tan 27 or OC = (=6.11..)\ntan 63\n0.5 × 12 × 12 tan 27° oe M1\n36.7 cm² A1 awrt 36.7 /36.8",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-7-b-MP1",
@@ -922,7 +1147,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "OC 12 M1 for correct use of trig\ne.g. tan 27° = or tan 63° =\n12 OC\n12 M1 correct equation for OC\nOC = 12 tan 27 or OC = (=6.11..)\ntan 63\n0.5 × 12 × 12 tan 27° oe M1\n36.7 cm² A1 awrt 36.7 /36.8",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(c)",
@@ -931,7 +1165,7 @@
      "problem_md": "Giving reasons, calculate the size, in degrees, of ∠ABC.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "AOC = 126° or DOC and DOA both marked or M1 0.5 × 126\nstated as 63°\n63° 4 A1\nfor angles in a triangle total 180° , EOC = AOE as Correct reasons B2 (B1 for one correct reason)\nAO = CO, EA = EC for their method\nand EO is a common side and angle at centre is\ntwice angle at circumference. oe",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-7-c-MP1",
@@ -948,7 +1182,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "AOC = 126° or DOC and DOA both marked or M1 0.5 × 126\nstated as 63°\n63° 4 A1\nfor angles in a triangle total 180° , EOC = AOE as Correct reasons B2 (B1 for one correct reason)\nAO = CO, EA = EC for their method\nand EO is a common side and angle at centre is\ntwice angle at circumference. oe",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(d)",
@@ -957,7 +1200,7 @@
      "problem_md": "Calculate the size, in degrees, of ∠ADC.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "180 – “63” or 0.5 × (360 – 2 × “63”) M1 180 – their (c)\n117° 2 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-7-d-MP1",
@@ -974,7 +1217,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "180 – “63” or 0.5 × (360 – 2 × “63”) M1 180 – their (c)\n117° 2 A1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "7(e)",
@@ -983,7 +1235,7 @@
      "problem_md": "Calculate the size, in degrees, of ∠BAO.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "OCB BAC = 59 reflex AOC = M1 1 of the angles. May be on diagram\n= 90 – 59 OAC = 360 – 2 × “63”\n(31) (180− 2 × “63”) ÷ 2 (=234)\n(=27) OCB = 90 – 59\n(=31)\nBAO = BAO = 59 – “27” 360 – “63” – M1\n“63” – 31 “234” – “31”\n32° 3 A1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-7-e-MP1",
@@ -1000,7 +1252,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "OCB BAC = 59 reflex AOC = M1 1 of the angles. May be on diagram\n= 90 – 59 OAC = 360 – 2 × “63”\n(31) (180− 2 × “63”) ÷ 2 (=234)\n(=27) OCB = 90 – 59\n(=31)\nBAO = BAO = 59 – “27” 360 – “63” – M1\n“63” – 31 “234” – “31”\n32° 3 A1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1020,7 +1281,7 @@
      "choices": [],
      "implicit_single_part": true,
      "answer_status": "linked",
-     "solution_md": "2\n⎛ x−3⎞\n2(3 + 2y)² + y² = 6 or 2 x 2 + =6 M1 for correct substitution for x or y\n⎝ 2 ⎠\ne.g. 2(9 + 12y + 4y²) + y² = 6 or\nM1 for correct expansion in correct\nx² − 6x + 9\n2x2 + =6 equation\nM1 for correct 3 term quadratic dep on\ne.g. 9y² + 24y + 12 (= 0) or 9x² − 6x – 15 (=0)\nM1( one of the 2 above)\nM1 Solving 3 term quadratic .For correct\n(3y + 2)(y + 2) (=0)\nfactorising or correct use of formula or\n(3x – 5)(x + 1) (=0)\ncompleting the square.\n5\nx= ,y=− A1 for correct x or y values\n3\nx = −1, y = −2 6 A1 for all 4 values correctly paired",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-8-MP1",
@@ -1037,7 +1298,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "2\n⎛ x−3⎞\n2(3 + 2y)² + y² = 6 or 2 x 2 + =6 M1 for correct substitution for x or y\n⎝ 2 ⎠\ne.g. 2(9 + 12y + 4y²) + y² = 6 or\nM1 for correct expansion in correct\nx² − 6x + 9\n2x2 + =6 equation\nM1 for correct 3 term quadratic dep on\ne.g. 9y² + 24y + 12 (= 0) or 9x² − 6x – 15 (=0)\nM1( one of the 2 above)\nM1 Solving 3 term quadratic .For correct\n(3y + 2)(y + 2) (=0)\nfactorising or correct use of formula or\n(3x – 5)(x + 1) (=0)\ncompleting the square.\n5\nx= ,y=− A1 for correct x or y values\n3\nx = −1, y = −2 6 A1 for all 4 values correctly paired",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1057,7 +1327,7 @@
      "choices": [],
      "implicit_single_part": true,
      "answer_status": "linked",
-     "solution_md": "eg (3×5+2×15+3.6×10+0.6×20+1.7×10) M1 for use of area of bar, showing at least\nor 2 products or for statement such as 44\n(6×5+4×15+7.2×10+1.2×20+3.4×10) blocks of 25 squares or 11 blocks of 100\nor squares. Allow 44 squares. Implied by\n(30×5+20×15+36×10+6×20+17×10) following Method mark\nM1 for complete method to find total area\n(3×5+2×15+3.6×10+0.6×20+1.7×10) [= 110] of bars\nor 8\n(6×5+4×15+7.2×10+1.2×20+3.4×10) [=220] or for >45 = or or\nor 44 11\n(30×5+20×15+36×10+6×20+17×10) [=1100] for FD scale of 1cm = FD of 2 , 0.4 [per\nsmall square] oe\nM1 for correct method to find frequency of\nfreq of 30 – 50 bar = 20 × 2.4 [=48] 30-50 or 50-60 bar or 45 – 50 or for\nor freq of 50 – 60 bar = 10 × 6.8[=68] 8\nor freq of 45 – 50 = 5 × 2.4[=12] × 440 or × 440 oe\n44\n\"80\" \"80\"− 1\n× M1 oe\n440 439\n158\nA1 0.032718989..., awrt 0.0327\n0.0327 5 4829",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-9-MP1",
@@ -1100,7 +1370,16 @@
        "tool": "run-039 corpus rider discharge vs plane of record 817674ccd6d33f37 (T-OEQ-MATHSB-SERVE-1; riders of runs 035/036/037/038 + RN-DEBRIS-7)",
        "evidence_ref": "plane of record 817674ccd6d33f37 (v2 main official-papers.json); change of record f3fcd974 (run-038) [problem_md]"
       }
-     ]
+     ],
+     "official_mark_scheme": {
+      "text_md": "eg (3×5+2×15+3.6×10+0.6×20+1.7×10) M1 for use of area of bar, showing at least\nor 2 products or for statement such as 44\n(6×5+4×15+7.2×10+1.2×20+3.4×10) blocks of 25 squares or 11 blocks of 100\nor squares. Allow 44 squares. Implied by\n(30×5+20×15+36×10+6×20+17×10) following Method mark\nM1 for complete method to find total area\n(3×5+2×15+3.6×10+0.6×20+1.7×10) [= 110] of bars\nor 8\n(6×5+4×15+7.2×10+1.2×20+3.4×10) [=220] or for >45 = or or\nor 44 11\n(30×5+20×15+36×10+6×20+17×10) [=1100] for FD scale of 1cm = FD of 2 , 0.4 [per\nsmall square] oe\nM1 for correct method to find frequency of\nfreq of 30 – 50 bar = 20 × 2.4 [=48] 30-50 or 50-60 bar or 45 – 50 or for\nor freq of 50 – 60 bar = 10 × 6.8[=68] 8\nor freq of 45 – 50 = 5 × 2.4[=12] × 440 or × 440 oe\n44\n\"80\" \"80\"− 1\n× M1 oe\n440 439\n158\nA1 0.032718989..., awrt 0.0327\n0.0327 5 4829",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1119,7 +1398,7 @@
      "problem_md": "Diagram NOT accurately drawn 2x cm y cm 2x cm Figure 5 Figure 5 shows a cuboid with width 2x cm, height 2x cm and length y cm. Given that the total surface area of the cuboid is 240 cm²\n\nshow that x² + xy − 30 = 0",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "8x² + 8xy = 240 M1\n8x² + 8xy = 240\nx² + xy = 30 A1 cso Completely correct rearrangement\nx² + xy – 30 = 0",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-10-a-MP1",
@@ -1136,7 +1415,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "8x² + 8xy = 240 M1\n8x² + 8xy = 240\nx² + xy = 30 A1 cso Completely correct rearrangement\nx² + xy – 30 = 0",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "10(b)",
@@ -1145,7 +1433,7 @@
      "problem_md": "Using calculus, calculate the exact value of x for which the volume of the cuboid is a maximum.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(volume = ) 4x²y M1 Correct volume\n30 − x 2 M1 Finding y in terms of x allow 1 sign\ny=\nx error\n30 − x 2\n(volume = ) 4x² × ( ) = 120x – 4x³ M1 Subst y into Volume\nx\ndy M1 Multiplying out and Differentiating\n= 120 − 12 x 2 = 0\ndx one term correct\n10 5 A1 Must be exact",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-10-b-MP1",
@@ -1162,7 +1450,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "(volume = ) 4x²y M1 Correct volume\n30 − x 2 M1 Finding y in terms of x allow 1 sign\ny=\nx error\n30 − x 2\n(volume = ) 4x² × ( ) = 120x – 4x³ M1 Subst y into Volume\nx\ndy M1 Multiplying out and Differentiating\n= 120 − 12 x 2 = 0\ndx one term correct\n10 5 A1 Must be exact",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}
@@ -1181,7 +1478,7 @@
      "problem_md": "The three functions, f, g and h, are defined as f : x ↦ x² + 3x − 4 g : x ↦ 2x + 3 x h:x ↦ 3 x − 25\n\nWrite down the value of x that must be excluded from any domain of h.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "25 1 B1 oe",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-11-a-MP1",
@@ -1198,7 +1495,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "25 1 B1 oe",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(b)",
@@ -1207,7 +1513,7 @@
      "problem_md": "Find f(6)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "50 1 B1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-11-b-MP1",
@@ -1224,7 +1530,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "50 1 B1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(c)",
@@ -1233,7 +1548,7 @@
      "problem_md": "Solve the equation h(x) = 7",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "x M1 for h = 7 and for getting rid of\n= 7 and 7(3x − 25) = x\n3 x − 25 denominator\ne.g. 21x – x = 175 M1 collecting terms in x on one side and\nnumber terms the other in correct equation\n8.75 3 A1 oe",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-11-c-MP1",
@@ -1250,7 +1565,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "x M1 for h = 7 and for getting rid of\n= 7 and 7(3x − 25) = x\n3 x − 25 denominator\ne.g. 21x – x = 175 M1 collecting terms in x on one side and\nnumber terms the other in correct equation\n8.75 3 A1 oe",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(d)",
@@ -1259,7 +1583,7 @@
      "problem_md": "Find hg(4)",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "g(4) = 11 2x + 3\nM1 hg( x ) =\n3 ( 2 x + 3 ) − 25\n1.375 A1 oe",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-11-d-MP1",
@@ -1276,7 +1600,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "g(4) = 11 2x + 3\nM1 hg( x ) =\n3 ( 2 x + 3 ) − 25\n1.375 A1 oe",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(e)",
@@ -1285,7 +1618,7 @@
      "problem_md": "Express the inverse function h−1 in the form h−1 : x ↦ …",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "y (3 x − 25) = x or x (3 y − 25) = y M1 for y = or x = and first stage of\nrearrangement.\n3xy – x = 25y or 3xy – y = 25x oe M1 for collecting terms in x or y (as\nappropriate) on the same side.\n25 x 25 x\nh −1 : x 3 A1\n3x − 1 3x − 1",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-11-e-MP1",
@@ -1302,7 +1635,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "y (3 x − 25) = x or x (3 y − 25) = y M1 for y = or x = and first stage of\nrearrangement.\n3xy – x = 25y or 3xy – y = 25x oe M1 for collecting terms in x or y (as\nappropriate) on the same side.\n25 x 25 x\nh −1 : x 3 A1\n3x − 1 3x − 1",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     },
     {
      "part_number": "11(f)",
@@ -1311,7 +1653,7 @@
      "problem_md": "Solve the equation fg(x) = 0",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "[fg(x) =] (2x + 3)² + 3(2x + 3) − 4 M1 fg(x)correct or x² + 3x – 4 = 0 oe\n4x² + 18x + 14 (= 0) oe M1 Allow for g(x) = 1 or g(x) = −4\nM1 a correct method to solve their quad or\n2(2x + 7)(x + 1) (=0)\nfor 2x + 3 = 1 and 2x + 3 = −4\n−3.5, −1 4 A1 both answers",
+     "solution_md": null,
      "mark_points": [
       {
        "id": "2019-01-11-f-MP1",
@@ -1328,7 +1670,16 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
-     }
+     },
+     "official_mark_scheme": {
+      "text_md": "[fg(x) =] (2x + 3)² + 3(2x + 3) − 4 M1 fg(x)correct or x² + 3x – 4 = 0 oe\n4x² + 18x + 14 (= 0) oe M1 Allow for g(x) = 1 or g(x) = −4\nM1 a correct method to solve their quad or\n2(2x + 7)(x + 1) (=0)\nfor 2x + 3 = 1 and 2x + 3 = −4\n−3.5, −1 4 A1 both answers",
+      "source_reference": "MS of record for 2019-01/02R (sha256 eef42bba79e5d2c0… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "missing"
     }
    ],
    "groups": {}

@@ -1,6 +1,6 @@
 # 4MB1/02R — 2020-11 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-11:4MB1/02R` · qp sha256 `44e7bef0355b1516…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:mathematics-b:4mb1:2020-11:4MB1/02R` · qp sha256 `44e7bef0355b1516…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (8 marks)
 
@@ -13,7 +13,10 @@ The manufacturer’s price for a Jinko car is \$x Ben was given a 7% discount on
 Calculate the value of x. After a year Ben sold his Jinko for \$19 880
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 23622 M1 Alt x – 0.07x = 23 622 oe
 > 0.93
@@ -26,7 +29,10 @@ Calculate the value of x. After a year Ben sold his Jinko for \$19 880
 Calculate the percentage loss, to 3 significant figures, on the price Ben paid for his Jinko. During the year that Ben owned the Jinko, he travelled d km in the car. The average fuel consumption of the car was 10 km per litre. The average cost of the fuel he used was \$1.40 per litre. Other costs for the car in the year came to \$938 The cost per km, including the loss in value, of his Jinko to Ben during the year that he owned the car was \$0.40
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 23622 − 19880[= 3742]
 > or M1dep
@@ -44,7 +50,10 @@ Calculate the percentage loss, to 3 significant figures, on the price Ben paid f
 Calculate the value of d.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > d M1
 > ×1.4(0)
@@ -58,7 +67,10 @@ Calculate the value of d.
 Find the Highest Common Factor (HCF) of 75, 90 and 120 . Bhu sets the alarm on her phone to sound at 09 10 Her alarm then sounds every 12 minutes. Dax sets the alarm on his phone to sound at 09 30 His alarm then sounds every 8 minutes. Bhu’s alarm sounds at 09 10 and Dax’s alarm sounds at 09 30
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 75 = 3 × 5 × 5 M1 implied by correct answer
 > 90 = 2 × 3 × 3 × 5
@@ -73,7 +85,10 @@ Find the Highest Common Factor (HCF) of 75, 90 and 120 . Bhu sets the alarm on h
 Find the first time after 09 30 that both alarms will sound at the same time.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > *The official mark scheme line for this part was not captured by the digitised extraction — treat the worked values above the line with care and check against the paper's own mark scheme.*
 
@@ -85,7 +100,10 @@ Find the first time after 09 30 that both alarms will sound at the same time.
 Solve the equation 3a + 6 = 4 – 5a
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 75 90 120
 > 5 25 30
@@ -100,7 +118,10 @@ Solve the equation 3a + 6 = 4 – 5a
 Solve the inequality 3p > 6p + 12 An inequality, in w, is shown on a number line below. –3 –2 –1 0 1 2 3 4 5 6 7 w
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Both could sound together at 9.22 and M1
 > LCM of 8 and 12 is 24
@@ -117,7 +138,10 @@ Solve the inequality 3p > 6p + 12 An inequality, in w, is shown on a number line
 Write down the inequality.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > w≤5 1 B1 allow use of x ≤ 5
 
@@ -128,7 +152,10 @@ Write down the inequality.
 Write down the 3 inequalities that define the shaded region R in Figure 1 y 1 R –4 –3 –2 –1 O 1 2 3 4 5 x –1 –2 –3 Figure 1
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x ≥ −1 or x > −1 and allow − 1 < x < n where n ≥ 2
 > 1 B1
@@ -159,7 +186,10 @@ Using all this information, complete the Venn diagram opposite to show, in terms
 ![figure — official paper figure (qp.pdf p.8)](assets/asset_4_4-a.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x, 23 – x , 31 – x, 27 – x 3 B1
 > x – 5, x – 10, x – 10 B1
@@ -172,7 +202,10 @@ Using all this information, complete the Venn diagram opposite to show, in terms
 Find the value of x.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x + 56 = 75 M1ft
 > 19 2 A1
@@ -184,7 +217,10 @@ Find the value of x.
 n (B ∩ C ʹ)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 17 1 B1ft their "27" – " 10"
 
@@ -194,7 +230,10 @@ n (B ∩ C ʹ)
 n B C D One of the members of the youth club is picked at random. Given that this member has participated in cooking …………… , ……………
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 44 1 B1ft 2 x − "5"+ "31"− "20
 
@@ -209,7 +248,10 @@ find the probability that this member has not participated in any other activity
 ![figure — official paper figure (qp.pdf p.8)](assets/asset_4_4-d.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > "19"− 5 M1 denominator of 49,
 > 49 numerator < 49
@@ -225,7 +267,10 @@ find the probability that this member has not participated in any other activity
 Factorise x² + 5x − 6
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Factorising into 2 brackets M1 When multiplied out it must
 > give at least 2 of the 3 terms
@@ -240,7 +285,10 @@ Factorise x² + 5x − 6
 Express as a single fraction in its simplest form x 3 2x 5 4
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > or x + 3 − x − 1 M1
 > 20 5
@@ -264,7 +312,10 @@ On the grid opposite, draw and label triangle A. Triangle B is the image of tria
 ![grid — official paper figure (qp.pdf p.13)](assets/asset_6_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Triangle A 1 B1
 
@@ -277,7 +328,10 @@ On the grid opposite, draw and label triangle B. Triangle C is the image of tria
 ![grid — official paper figure (qp.pdf p.13) — shared with asset_6_a_grid](assets/asset_6_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ −2 0 ⎞⎛1 3 4 ⎞ M1
 >  0 2 ⎠⎝1 1 3 ⎠
@@ -294,7 +348,10 @@ On the grid opposite, draw and label triangle C. Triangle A is transformed to tr
 ![grid — official paper figure (qp.pdf p.13) — shared with asset_6_a_grid](assets/asset_6_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Triangle C 1 B1
 
@@ -305,7 +362,10 @@ On the grid opposite, draw and label triangle C. Triangle A is transformed to tr
 Find matrix N. Triangle D is the image of triangle C under a rotation through 180º about the point (1, 1)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 0 2 0 2 0 ⎛ 0 −2 ⎞
 > N M1 Allow M1 for 
@@ -317,7 +377,7 @@ Find matrix N. Triangle D is the image of triangle C under a rotation through 18
 > and
 > 0 0 1
 > ⎛ −2 0 ⎞ A1
->  0 −2 
+>  0 −2
 
 - **(2)** 1 0 2 0 2 0 ⎛ 0 −2 ⎞
 
@@ -328,7 +388,10 @@ On the grid opposite, draw and label triangle D.
 ![grid — official paper figure (qp.pdf p.13) — shared with asset_6_a_grid](assets/asset_6_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Rotation 180º about any point M1
 > Triangle D 2 A1
@@ -342,7 +405,10 @@ Describe fully the single transformation that maps triangle D onto triangle A. y
 ![grid — official paper figure (qp.pdf p.13) — shared with asset_6_a_grid](assets/asset_6_a_grid.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Enlargement 1 B1
 > SF 1 B1
@@ -373,7 +439,10 @@ The table gives information about the length of time, in seconds, that each of 2
 Find the class interval that contains the median length of time that the birds spent on the bird table on Monday.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > M2 for at least 4 correct
 
@@ -386,7 +455,10 @@ Calculate an estimate, in seconds to one decimal place, for the mean length of t
 ![diagram — official paper figure (qp.pdf p.16) — shared with ?](assets/asset_7_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > products added OR
 > 2.5 ×10 + 6.5 × 8 + 9 × 5 + 12.5 × 3 + 22.5 × 2 (M1 for use of a value within
@@ -410,7 +482,10 @@ Use this information to complete the histogram.
 ![diagram — official paper figure (qp.pdf p.16) — shared with ?](assets/asset_7_histogram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > little squares
 > oe 1 B1 (0.14(28571...) or
@@ -424,7 +499,10 @@ Find the proportion of birds on Tuesday that spent longer than 15 seconds on the
 ![diagram — official paper figure (qp.pdf p.19)](assets/asset_7_histogram_spare.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 35 14(.28571)%)
 
@@ -440,7 +518,10 @@ Jenny ran a road race. The distance Jenny ran was 5 km, to the nearest 20 m. Jen
 Jenny ran a road race. The distance Jenny ran was 5 km, to the nearest 20 m. Jenny’s time for the race was 34 minutes, to the nearest minute. Colin ran a different road race. The distance Colin ran was 10 km, to the nearest 200 m. Colin’s time for the race was 1 hour 8 minutes, to the nearest minute. Colin’s average speed for his race is greater than Jenny’s average speed for her race. Calculate the upper bound for the difference, in km/h, between Colin’s average speed and Jenny’s average speed. Show your working clearly.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 5010, 4990, 10100, 9900,
 > M1 at least 1 from each row.
@@ -476,7 +557,10 @@ Figure 2 shows two shapes A and B. All the lengths are in metres. Diagram NOT ac
 Show that $4y^2$ – x² = 200 and that 2y = 2x + 5
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 8y² − ... = 400 or ...−2x² = 400 or
 > 2y(4y – x) + ... = 400 or ... + x(2y – x) = 400 M1
@@ -490,7 +574,10 @@ Show that $4y^2$ – x² = 200 and that 2y = 2x + 5
 Find the value of x and the value of y. Show clear algebraic working.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ⎛ 2y −5 ⎞
 > ( 2 x + 5) − x 2 = 200
@@ -539,7 +626,10 @@ f(x) = 3x3 – 7x2 + 5x – 1
 Use the factor theorem to show that (3x – 1) is a factor of f(x).
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3× − 7 × + 5× −1
 > ⎝3⎠ ⎝ 3⎠
@@ -552,7 +642,10 @@ Use the factor theorem to show that (3x – 1) is a factor of f(x).
 Hence solve the equation f(x) = 0 Show clear algebraic working. The curve C has equation y = f(x)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > x² − 2x + 1 M1
 > ( x −1)( x −1) M1
@@ -566,7 +659,10 @@ Hence solve the equation f(x) = 0 Show clear algebraic working. The curve C has 
 Find the exact coordinates of the turning points on C. The curve C crosses the y-axis at the point P.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > dy M1
 > = 9 x 2 − 14 x + 5
@@ -586,7 +682,10 @@ Find the exact coordinates of the turning points on C. The curve C crosses the y
 Find the gradient of C at P.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B1ft (ft dy )
 > 5
@@ -599,7 +698,10 @@ Find the gradient of C at P.
 Hence find an equation of the tangent to C at P.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > y = “5”x – 1 M1
 > y = 5x – 1 2 A1oe
@@ -622,7 +724,10 @@ Find the value of k. Diagram NOT 20 cm accurately drawn 102 cm Figure 4 Figure 4
 ![diagram — official paper figure (qp.pdf p.None)](assets/asset_11_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 1 B1 use or statement of the
 > SF
@@ -643,7 +748,10 @@ Calculate the value of V. Give your answer in terms of π. Volume of a cylinder 
 ![diagram — official paper figure (qp.pdf p.30)](assets/asset_11_b_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 40800π 1 B1
 
@@ -654,7 +762,10 @@ Calculate the value of V. Give your answer in terms of π. Volume of a cylinder 
 calculate the value of h. 4 3 Volume of a sphere 3 πr
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > π × 303 + ... M1
 > g = height of small cone
@@ -694,7 +805,10 @@ A Diagram NOT B accurately drawn C F E O Figure 6 Figure 6 shows triangle OAB. T
 find FE in terms of a and b The point C is such that ABC is a straight line and AB = BC.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > b ± a M1
 > 2
@@ -709,7 +823,10 @@ find FE in terms of a and b The point C is such that ABC is a straight line and 
 Show that F, E and C are not collinear. Given that ABG and FEG are straight lines, →
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 4
 > a + 2 AB
@@ -733,7 +850,10 @@ Show that F, E and C are not collinear. Given that ABG and FEG are straight line
 find OG in terms of a and b
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > OG = a + m ( b − a ) M1
 > 1 ⎛ 1 1 ⎞ M1

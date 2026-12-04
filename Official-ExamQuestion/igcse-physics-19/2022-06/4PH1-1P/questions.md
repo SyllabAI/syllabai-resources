@@ -1,6 +1,6 @@
 # 4PH1/1P — 2022-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-06:4PH1/1P` · qp sha256 `beca36c265719dc1…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2022-06:4PH1/1P` · qp sha256 `beca36c265719dc1…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 
@@ -13,7 +13,10 @@ Add an S to the diagram to show the position of the Sun.
 ![diagram — official paper figure (qp.pdf p.3) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > centre of S marked in the grey region shown; allow if centre of S marked in
 > a similar position on the
@@ -28,7 +31,10 @@ Complete the diagram to show the orbit of the comet.
 ![diagram — official paper figure (qp.pdf p.3) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > closed path drawn with curve;
 > total size approximately twice size of original curve should extend at least
@@ -45,7 +51,10 @@ Add an X to the diagram to show the position where the comet is moving fastest.
 ![diagram — official paper figure (qp.pdf p.3) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > X marked on part of path closest to candidate’s S; reject if another
 > contradictory cross drawn
@@ -57,7 +66,10 @@ Add an X to the diagram to show the position where the comet is moving fastest.
 Describe how the orbit of a comet compares with the orbit of a planet.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: comparison needs to be seen
 > MP1. comet’s orbit is more elliptical/oval; allow planet’s orbit is more
@@ -91,7 +103,10 @@ Which statement describes the term atomic number for a nucleus?
 - **(D)** number of protons and neutrons in the nucleus
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C (number of protons in the nucleus);
 > A is incorrect because electrons are not found in the nucleus
@@ -110,7 +125,10 @@ Which statement describes the term mass number for a nucleus?
 - **(D)** number of protons and neutrons in the nucleus  ✔
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (number of protons and neutrons in the nucleus);
 > A is incorrect because electrons are not found in the nucleus
@@ -125,7 +143,10 @@ Which statement describes the term mass number for a nucleus?
 Which statement describes the term isotopes? A a toms with the same number of electrons but a different number of protons B atoms with the same number of neutrons but a different number of electrons C a toms with the same number of neutrons but a different number of protons D a toms with the same number of protons but a different number of neutrons
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > D (atoms with the same number of protons but a different number of neutrons;
 > A is incorrect because isotopes must have the same number of protons
@@ -144,7 +165,10 @@ An atom contains 8 protons, 8 neutrons and 8 electrons. Which of these would res
 - **(D)** removing a proton
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (adding an electron);
 > B is incorrect because this will change the element and make it positively charged
@@ -163,7 +187,10 @@ It is not possible to predict exactly when a radioactive nucleus will decay. Whi
 - **(D)** radioactive decay makes a nucleus more stable
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B (radioactive decay happens at random);
 > A is incorrect because this is a consequence of radioactive decay
@@ -182,7 +209,10 @@ Which of these is the correct unit for measuring the activity of a radioactive s
 - **(D)** watt (W)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (becquerel (Bq);
 > B is incorrect because this is the unit for charge
@@ -204,7 +234,10 @@ An ultrasonic distance-measuring device can be used to measure the length of a r
 Explain what is meant by a frequency of 40 kHz.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 40 000 {waves / vibrations / oscillations}; allow 40 000 wavelengths /
 > wavefronts
@@ -217,7 +250,10 @@ Explain what is meant by a frequency of 40 kHz.
 State the formula linking wave speed, frequency and wavelength.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (wave) speed = frequency × wavelength; allow standard symbols and
 > rearrangements e.g. λ = v / f
@@ -233,7 +269,10 @@ State the formula linking wave speed, frequency and wavelength.
 Calculate the wavelength of the sound wave. wavelength = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -253,7 +292,10 @@ Calculate the wavelength of the sound wave. wavelength = m
 The device emits a sound wave. The sound wave travels to the wall, reflects back to the device and is received by the device. The distance from the device to the wall is 2.35 m. Calculate the time between the sound wave being emitted and received by the device. time = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > use of speed = distance/time seen or allow any rearrangement or in
 > implied; correct symbols
@@ -279,7 +321,10 @@ The device emits a sound wave. The sound wave travels to the wall, reflects back
 Suggest why the device emits visible light.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that the person can see/know what e.g. marks the position that
 > (distance) they are measuring/eq; (distance) is being measured to
@@ -291,7 +336,10 @@ Suggest why the device emits visible light.
 Sound waves and light waves can have different frequencies and wavelengths. Describe three other differences between sound waves and light waves. You may draw diagrams to support your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: allow points shown on a labelled
 > diagram
@@ -328,7 +376,10 @@ The table gives data for some of the planets in the solar system. Gravitational 
 Plot a bar chart of the gravitational field strength for each planet.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > suitable linear scale chosen (>50% of grid used); ignore orientation of axes
 > do not accept multiples of 3
@@ -350,7 +401,10 @@ Plot a bar chart of the gravitational field strength for each planet.
 Suggest why planets have different gravitational field strengths at their surface.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: ignore different orbital radius
 > different masses; ignore weight
@@ -369,7 +423,10 @@ Give the relationship shown by the data in the table between the orbital radius 
 ![table — official paper figure (qp.pdf p.10) — shared with asset_4_c_table_stem](assets/asset_4_c_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > as orbital radius increases, the orbital speed condone idea that they are
 > decreases; inversely proportional
@@ -382,7 +439,10 @@ Give the relationship shown by the data in the table between the orbital radius 
 Calculate the time period of Mercury’s orbit around the Sun. time period = s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 3
 > substitution into ;
@@ -410,7 +470,10 @@ A material called granite is used as a work surface in a kitchen. (Source: Ksana
 Granite is formed naturally and contains radioactive isotopes. The granite work surface contributes to the background radiation in the kitchen. Give another naturally occurring source of background radiation.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any suitable natural source; reject if contradicted by a
 > list
@@ -428,7 +491,10 @@ Granite is formed naturally and contains radioactive isotopes. The granite work 
 State two differences between alpha radiation and beta radiation. 1 2
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two described differences from: allow RA throughout
 > MP1. alpha has more mass; allow alpha is heavier
@@ -451,7 +517,10 @@ State two differences between alpha radiation and beta radiation. 1 2
 The incomplete nuclear decay equation summarises the decay sequence of thorium-232 into radon‑220. ²³²₉₀Th → ²²⁰₈₆Rn + ⁴₂α + ⁰₋₁β Calculate the number of alpha particles and the number of beta particles emitted in this decay sequence. number of alpha particles = number of beta particles =
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > evidence of trying to balance nuclear equation; e.g. 232 – 220 = 12
 > correct number of alphas; also gains first mark
@@ -471,7 +540,10 @@ The incomplete nuclear decay equation summarises the decay sequence of thorium-2
 Thorium‑232 is a solid and remains in the work surface. Radon‑220 is a gas and is emitted from the work surface. Thorium‑232 and radon‑220 both emit alpha radiation. Discuss the hazards due to the granite work surface when a person is working in the kitchen. Refer to contamination and irradiation in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from:
 > MP1. (alpha) can cause cell mutation / cancer;
@@ -499,7 +571,10 @@ The diagram shows a child on a zip-line ride. During the ride the child slides a
 Force and velocity are examples of vector quantities. State what is meant by the term vector quantity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (quantity that has both) magnitude and direction; allow size, value, number or
 > amount for magnitude
@@ -514,7 +589,10 @@ Draw labelled arrows on the diagram to show two other forces that act on the chi
 ![diagram — official paper figure (qp.pdf p.15) — shared with asset_6_b_diagram_stem](assets/asset_6_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > ignore starting points and
 > lengths of arrows
@@ -546,7 +624,10 @@ Draw labelled arrows on the diagram to show two other forces that act on the chi
 State what is meant by the term electric current.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > (current is the) rate of flow of charge; allow amount of charge
 > passing per unit
@@ -561,7 +642,10 @@ State what is meant by the term electric current.
 Give a reason why an LED is included in the circuit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that LED shows that current is present / fuse is allow idea that it shows
 > still working; when the fuse has
@@ -576,7 +660,10 @@ Add another component to the circuit in diagram 1 to measure the current in the 
 ![diagram — official paper figure (qp.pdf p.16) — shared with asset_7_b_diagram_stem](assets/asset_7_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct symbol for ammeter placed in series with fuse;
 
@@ -587,7 +674,10 @@ Add another component to the circuit in diagram 1 to measure the current in the 
 Calculate the current I₁ . I₁ = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.1 (A);
 
@@ -598,7 +688,10 @@ Calculate the current I₁ . I₁ = A
 State the current I₂ . I₂ = A
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.6 (A);
 
@@ -609,7 +702,10 @@ State the current I₂ . I₂ = A
 Explain which lamp is the brightest.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > lamp 3; allow ECF from (c)(i) if
 > any two from: I₁ given as greater than
@@ -636,7 +732,10 @@ The photograph shows a toy car. When the toy car is pulled backwards, energy is 
 State what is meant by the principle of conservation of energy.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that energy can’t be created or both created and destroyed / eq
 > destroyed; need to be seen
@@ -649,7 +748,10 @@ State what is meant by the principle of conservation of energy.
 State the formula linking efficiency, useful energy output and total energy output.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > useful (energy) output ignore ×100(%)
 > efficiency = ;
@@ -664,7 +766,10 @@ State the formula linking efficiency, useful energy output and total energy outp
 Calculate the energy transferred into the thermal store of the surroundings. energy transferred to thermal store = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution;
 > rearrangement;
@@ -689,7 +794,10 @@ Draw a labelled Sankey diagram for this energy transfer.
 > 🖼 crop required: diagram (qp.pdf p.19)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > diagram to show standard single input with arrows can be in any orientation
 > two output arrows; e.g. both useful and wasted arrows
@@ -715,7 +823,10 @@ Draw a labelled Sankey diagram for this energy transfer.
 State the useful work done on the car. work done = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 45 (J);
 
@@ -726,7 +837,10 @@ State the useful work done on the car. work done = J
 Calculate the mean accelerating force acting on the car. accelerating force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into
 > work done = force × distance;
@@ -751,7 +865,10 @@ Calculate the mean accelerating force acting on the car. accelerating force = N
 State the formula linking pressure difference, height, density and gravitational field strength, g.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pressure (difference) = height × density × g; allow standard symbols and
 > rearrangements e.g.
@@ -765,7 +882,10 @@ State the formula linking pressure difference, height, density and gravitational
 The pressure difference between the surface of the water and the water at the bottom of the bottle is 2300 Pa. Calculate the depth of water in the bottle. Give your answer in cm. [density of water = 1000 kg / m³] depth = cm
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow g = 9.81, 9.8
 > rearrangement;
@@ -786,7 +906,10 @@ Draw a line on diagram 2 to show the path of the water leaving the bottle from h
 ![diagram — official paper figure (qp.pdf p.22) — shared with asset_9_b_diagram_stem](assets/asset_9_b_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > line drawn of similar curved path and aiming towards reject if curve drawn
 > ground to the left of path from hole B; upwards at any point
@@ -798,7 +921,10 @@ Draw a line on diagram 2 to show the path of the water leaving the bottle from h
 Explain the path of the water leaving the bottle from hole A.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from: allow “near top of
 > bottle”/eq for A
@@ -820,7 +946,10 @@ Explain the path of the water leaving the bottle from hole A.
 Hole C is at the same depth in the bottle as hole B but on the opposite side of the bottle. Explain the shape of the path of the water leaving the bottle from hole C.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any three from: ignore holes at same height
 > above ground
@@ -840,7 +969,10 @@ Hole C is at the same depth in the bottle as hole B but on the opposite side of 
 Suggest why there is a hole in the cap of the bottle.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > MP1. idea that it allows air to enter the bottle (as
@@ -863,7 +995,10 @@ The photograph shows a vertical drop ride at an amusement park. passenger car ve
 Calculate the speed of the car when it has fallen 18 m. speed = m / s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow alternative method
 > involving changing GPE
@@ -886,7 +1021,10 @@ Calculate the speed of the car when it has fallen 18 m. speed = m / s
 State the formula linking kinetic energy, mass and speed.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > kinetic energy = ½ × mass × speed²; allow rearrangements
 > and standard symbols
@@ -899,7 +1037,10 @@ State the formula linking kinetic energy, mass and speed.
 The mass of the car and its passengers is 2.1 tonnes. Calculate the kinetic energy of the car when it has fallen 18 m. [1 tonne = 1000 kg] kinetic energy = J
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution; allow ECF from (a)
 > evaluation; allow alternative method
@@ -922,7 +1063,10 @@ The mass of the car and its passengers is 2.1 tonnes. Calculate the kinetic ener
 The actual speed of the car when it has fallen 18 m is lower than the value calculated in (a). Describe the energy transfers occurring from immediately before the car was released to when the car has fallen 18 m. Refer to stores and transfers in your answer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > allow answers in terms of
 > types of energy rather
@@ -952,7 +1096,10 @@ A steel ball is fired from a launcher on an adjustable table. A student investig
 Describe a method for the student’s investigation. Your answer should include details of • the variables in the investigation • how the investigation will be valid (a fair test) • how the range will be measured accurately
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > MP1. height is independent variable;
@@ -978,7 +1125,10 @@ Describe a method for the student’s investigation. Your answer should include 
 Draw the curve of best fit.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > smooth curve within one small square of data ignore extrapolation of curve
 > points; beyond the points
@@ -994,7 +1144,10 @@ Estimate what the height of the table would be when the range of the projectile 
 ![table — official paper figure (qp.pdf p.26) — shared with asset_11_b_table_stem](assets/asset_11_b_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > height reading consistent with curve of best fit; allow 0.15-0.25 (m)
 > allow ECF from (b)(i)
@@ -1008,7 +1161,10 @@ Justify why the student has plotted a line graph rather than a bar chart.
 ![graph — official paper figure (qp.pdf p.28) — shared with asset_11_b_graph_stem](assets/asset_11_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that (both) variables are continuous; allow results/data are
 > continuous
@@ -1024,7 +1180,10 @@ The range of the projectile is related to the table height by this formula table
 ![table — official paper figure (qp.pdf p.26) — shared with asset_11_b_table_stem](assets/asset_11_b_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > pair of readings taken from graph; allow data points or readings
 > taken from candidate’s curve
@@ -1053,7 +1212,10 @@ The range of the projectile is related to the table height by this formula table
 Photograph 1 shows part of an ammeter that can measure very small currents. Photograph 1 A student moves a wire between the poles of a strong magnet and uses the ammeter to measure the induced current. Determine the current reading shown by the ammeter in photograph 1. current = mA
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 2.8 (mA); allow -2.8 (mA)
 
@@ -1064,7 +1226,10 @@ Photograph 1 shows part of an ammeter that can measure very small currents. Phot
 Predict a value for the current if the movement of the wire was repeated with the poles of the magnet reversed. current = mA
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > same value as (a) but opposite polarity allow ecf from (a)
 > e.g. -2.8 (mA);
@@ -1076,7 +1241,10 @@ Predict a value for the current if the movement of the wire was repeated with th
 Predict a value for the current if the wire is moved faster between the poles of the magnet. current = mA
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reading larger than value given in (a); ignore polarity
 
@@ -1087,7 +1255,10 @@ Predict a value for the current if the wire is moved faster between the poles of
 Photograph 2 shows the structure of the ammeter. The ammeter has a needle attached to a coil of wire which can move freely around a magnet. When there is a current in the coil, the needle moves. The larger the current, the more the coil turns. needle coil of wire magnet Photograph 2 Suggest how the design of the ammeter could be modified to increase its sensitivity.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > MP1. longer needle; allow idea of moving scale
@@ -1108,7 +1279,10 @@ Which of these factors has been decreased by the student’s adjustment?
 - **(D)** resolution
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A (accuracy);
 > B is incorrect because no repeats are being taken
@@ -1123,7 +1297,10 @@ Which of these factors has been decreased by the student’s adjustment?
 Suggest how the student could correct the readings taken from this ammeter due to this error without adjusting the ammeter.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of subtracting/adding the difference/error allow subtract/add a quoted
 > from the measurement; value of current even if value

@@ -1,6 +1,6 @@
 # 4PH1/2P — 2021-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-06:4PH1/2P` · qp sha256 `cc2a694287e74f5c…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:physics:4ph1:2021-06:4PH1/2P` · qp sha256 `cc2a694287e74f5c…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (7 marks)
 **(a)** This is an incomplete Hertzsprung-Russell diagram. Absolute magnitude Temperature
@@ -19,7 +19,10 @@ Which of these is in the shaded area of the diagram?
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > B – main sequence stars;
 > A is not correct as black holes do not appear on the
@@ -38,7 +41,10 @@ On the diagram, draw the area to show the position of white dwarf stars. Label t
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > bottom left area of the HR diagram; unlabelled scores 0
 
@@ -51,7 +57,10 @@ On the diagram, draw the area to show the position of red giant stars. Label thi
 ![diagram — official paper figure (qp.pdf p.4) — shared with asset_1_a_diagram_stem](assets/asset_1_a_diagram_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > top right hand area of HR diagram; unlabelled scores 0
 
@@ -62,7 +71,10 @@ On the diagram, draw the area to show the position of red giant stars. Label thi
 State what is meant by the term absolute magnitude.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > a measure of brightness/luminosity; accept power
 > idea that a star would be at a standard distance (10 ignore lack of or
@@ -81,7 +93,10 @@ Which part of the electromagnetic spectrum causes damage to human surface skin c
 - **(D)** visible light
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > C – ultraviolet;
 > A is not correct as microwaves cause internal
@@ -103,7 +118,10 @@ Which of these increases the risk of damage to human surface skin cells?
 - **(D)** wearing sunglasses
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > A – sunbathing;
 > B, C and D are not correct as all reduce the
@@ -123,7 +141,10 @@ Two students investigate the speed of sound. Student A has a device that makes a
 Calculate the total distance the sound wave travels from student A to the wall and back to student B. distance = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 300 (metres);
 
@@ -136,7 +157,10 @@ Student B hears the sound before and after the sound wave reflects from the wall
 ![table — official paper figure (qp.pdf p.6)](assets/asset_2_b_table.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 0.554;
 > any answer given to 2 sf; mark independently
@@ -151,7 +175,10 @@ Student B hears the sound before and after the sound wave reflects from the wall
 Calculate the speed of sound for this investigation. speed = m/s
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > difference in distance is 180 m;
 > recall of equation: speed = distance / time taken; allow use of standard
@@ -178,7 +205,10 @@ Calculate the speed of sound for this investigation. speed = m/s
 Suggest a reason why the students’ results are not always the same.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > human reaction time;
 > accept alternative valid
@@ -201,7 +231,10 @@ The diagram shows part of a radio antenna. The plastic tube protects the radio a
 State the property of plastic that allows it to become electrostatically charged.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > insulator; Allow ‘non/not
 > conductive’
@@ -213,7 +246,10 @@ State the property of plastic that allows it to become electrostatically charged
 Explain how the plastic tube becomes positively charged.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any reference to electron transfer;
 > loss (of electrons);
@@ -231,7 +267,10 @@ Explain how the plastic tube becomes positively charged.
 The plastic tube is attached to a metal mast. This would cause the metal mast to become positively charged. Explain why there is a wire connecting the metal mast to the Earth.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > electrons move through wire;
 > as they are attracted by or to the metal mast; allow idea of ‘opposite
@@ -249,7 +288,10 @@ The plastic tube is attached to a metal mast. This would cause the metal mast to
 The plastic tube gains a charge of 4.3 mC. The energy stored on the tube is 3.7 J. Calculate the voltage between the plastic tube and the metal mast. voltage = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > recall of equation energy = charge × voltage; allow use of standard
 > symbols e.g. E = Q × V
@@ -270,7 +312,10 @@ The plastic tube gains a charge of 4.3 mC. The energy stored on the tube is 3.7 
 An engineer is working on the radio antenna. Describe the hazard to the engineer if there is no earth wire.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > spark/discharge;
 > damage/harm/injury/electrocution (of engineer);
@@ -288,7 +333,10 @@ An engineer is working on the radio antenna. Describe the hazard to the engineer
 Calculate the wavelength of this sound wave. [speed of sound = 330 m/s] wavelength = m
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > recall of equation: speed = frequency × allow use of standard
 > wavelength; symbols e.g. v = f × λ
@@ -309,7 +357,10 @@ Calculate the wavelength of this sound wave. [speed of sound = 330 m/s] waveleng
 The oscilloscope trace represents the sound wave. Oscilloscope settings y direction: 1 square = 5 V x direction: 1 square = 0.01 ms Determine the amplitude of the oscilloscope trace. amplitude = V
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > amplitude corresponds to 2 squares;
 > 2 squares gives 10 V for amplitude; ecf incorrect number of
@@ -326,7 +377,10 @@ Diagram 1 shows a coil of wire wrapped around a cardboard tube. The coil is fixe
 ![diagram — official paper figure (qp.pdf p.11)](assets/asset_4_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > field lines outside of coil appear to loop from allow field lines
 > end to end; approximately uniform
@@ -343,7 +397,10 @@ Diagram 2 shows a model of a loudspeaker that uses the coil and the cardboard tu
 ![diagram — official paper figure (qp.pdf p.12)](assets/asset_4_b_ii_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any THREE from:
 > MP1. idea of force on coil from magnet; allow idea of interaction
@@ -363,7 +420,10 @@ Diagram 2 shows a model of a loudspeaker that uses the coil and the cardboard tu
 When the frequency of the alternating current is 10 kHz, the student hears a sound. The student increases the frequency of the alternating current to 25 kHz. Explain why the student cannot hear a sound now, even though the card is still vibrating.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea that 25 kHz is outside the range of human
 > hearing;
@@ -379,7 +439,10 @@ Suggest a change to the apparatus that would increase the loudness of the sound 
 ![apparatus — official paper figure (qp.pdf p.11) — shared with 4(b)(i)](assets/asset_4_b_i_diagram.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > increase current (amplitude)/
 > increase strength of (bar) magnet/ allow increase density of
@@ -411,7 +474,10 @@ Describe how the student could use their apparatus to help determine the specifi
 ![apparatus — official paper figure (qp.pdf p.15) — shared with asset_5_a_apparatus_stem](assets/asset_5_a_apparatus_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > Any FIVE from:
 > MP1. measure current and voltage to work out accept ‘known power’
@@ -446,7 +512,10 @@ Use the graph to determine the melting point of this substance. melting point = 
 ![graph — official paper figure (qp.pdf p.16) — shared with asset_5_b_graph_stem](assets/asset_5_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > 34 (oC);
 
@@ -459,7 +528,10 @@ Describe, in terms of particles, what is happening in the substance when the gra
 ![graph — official paper figure (qp.pdf p.16) — shared with asset_5_b_graph_stem](assets/asset_5_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > any TWO from:
 > MP1. bonds between particles are weakened or allow particles get
@@ -481,7 +553,10 @@ Suggest why the two non-horizontal lines on the graph have different gradients.
 ![graph — official paper figure (qp.pdf p.16) — shared with asset_5_b_graph_stem](assets/asset_5_b_graph_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > reference to different temperature changes in the accept recognition
 > same time; that the states are
@@ -506,7 +581,10 @@ This is a question about a nuclear fusion power station.
 Explain what happens during nuclear fusion.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > creation of a (large) nucleus from small nuclei; condone “fusing of two
 > nuclei”
@@ -523,7 +601,10 @@ Explain what happens during nuclear fusion.
 State the main method of energy transfer from the fusion power station generator to the primary coil of the step-up transformer.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > electrical working; condone ‘electrically’
 
@@ -534,7 +615,10 @@ State the main method of energy transfer from the fusion power station generator
 The fusion power station could supply the input coil of the step-up transformer with a current of 28 kA at a voltage of 21 kV. The output coil of the transformer has a voltage of 330 kV. Assume the transformer is 100% efficient. Calculate the current in the output coil of the transformer. current = kA
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution in VinIin = VoutIout;
 > re-arrangement;
@@ -560,7 +644,10 @@ The diagram shows two blocks at rest on a table, viewed from above. A spring is 
 The student releases the blocks. The kinetic energy (KE) store of the small block is 0.29 J when the blocks are no longer in contact. Show that the speed of the small block is about 6 m/s.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > correct substitution KE = ½ (mass) × (speed)²; allow use of standard
 > symbols e.g. KE = ½ m v²
@@ -580,7 +667,10 @@ The student releases the blocks. The kinetic energy (KE) store of the small bloc
 Using ideas about momentum, show that the speed of the large block is about 1 m/s after the blocks are no longer in contact.
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > idea of conservation of momentum; however expressed
 > idea that momentum before release was zero; allow idea that momenta of
@@ -604,7 +694,10 @@ Using ideas about momentum, show that the speed of the large block is about 1 m/
 The small block takes 0.11 s to reach 6 m/s. Calculate the mean force exerted on the small block by the spring. mean force = N
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution into given equation;
 > idea of initial momentum = 0; allow use of init velocity = 0
@@ -624,7 +717,10 @@ The small block then moves around the fixed point on the table. The block moves 
 ![table — official paper figure (qp.pdf p.20) — shared with asset_7_d_table_stem](assets/asset_7_d_table_stem.png)
 
 
-**Mark scheme answer**
+*Worked solution: `missing` of record — no serving-allowed authored teaching solution yet (SOLUTION-CONTRACT.md §1; the official mark scheme below is grading evidence, not the teaching solution).*
+
+
+**Official mark scheme (evidence of record)**
 
 > substitution and re-arrangement of given equation;
 > conversion of 17.6 cm to 0.176 m;

@@ -1,6 +1,6 @@
 # 4CH1/2CR — 2025-06 (official extraction)
 
-> schema `syllabai.official-paper-questions/0.2` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2025-06:4CH1/2CR` · qp sha256 `f0094e30d88274dc…` · extraction is the disclosed baseline (ADR-039)
+> schema `syllabai.official-paper-questions/0.3` · paper_id `pearson-edexcel:international-gcse:chemistry:4ch1:2025-06:4CH1/2CR` · qp sha256 `f0094e30d88274dc…` · extraction is the disclosed baseline (ADR-039)
 
 ## Question 1 (6 marks)
 
@@ -13,7 +13,13 @@ This question is about gases.
 Identify two gases in Group 0 of the Periodic Table.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: helium and neon.**
+These two are the Group 0 gases in the box — the noble gases, whose atoms have full outer shells and exist as single, unreactive atoms. Both names are needed together for the answer to count; the other four gases in the box are compounds or Group 5 elements, not Group 0.
+
+
+**Official mark scheme (evidence of record)**
 
 > helium and neon both are required for
 > the mark
@@ -25,29 +31,47 @@ Identify two gases in Group 0 of the Periodic Table.
 Identify the gas that makes up about 21% of the atmosphere.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> oxygen ACCEPT O2
+**Answer: oxygen (O₂).**
+About 21% of the atmosphere is oxygen. Nitrogen is actually the most abundant gas in the air, but it supplies the larger share, not the 21% — so the gas matching this figure is oxygen.
 
-- **(1)** oxygen ACCEPT O2
+
+**Official mark scheme (evidence of record)**
+
+> oxygen ACCEPT O₂
+
+- **(1)** oxygen ACCEPT O₂
 
 ### 1(a)(iii) [1]
 
 Identify a greenhouse gas.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> carbon dioxide ACCEPT CO2
+**Answer: carbon dioxide (CO₂).**
+CO₂ is the greenhouse gas in the box: its molecules absorb infrared radiation given out by the Earth and re-emit energy back towards the surface, warming the lower atmosphere. Helium, neon, nitrogen, oxygen and carbon monoxide are not greenhouse gases.
 
-- **(1)** carbon dioxide ACCEPT CO2
+
+**Official mark scheme (evidence of record)**
+
+> carbon dioxide ACCEPT CO₂
+
+- **(1)** carbon dioxide ACCEPT CO₂
 
 ### 1(a)(iv) [1]
 
 Identify the toxic gas formed by incomplete combustion of a hydrocarbon.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: carbon monoxide (CO).**
+When a hydrocarbon burns in a limited supply of oxygen, incomplete combustion produces the toxic gas CO instead of (or alongside) CO₂. Carbon monoxide is poisonous because it binds to the haemoglobin in red blood cells, stopping the blood from carrying oxygen around the body.
+
+
+**Official mark scheme (evidence of record)**
 
 > carbon monoxide ACCEPT CO
 
@@ -58,7 +82,13 @@ Identify the toxic gas formed by incomplete combustion of a hydrocarbon.
 Describe a test to show that a gas is carbon dioxide.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: bubble the gas through limewater — it turns cloudy/milky.**
+Bubble the gas through limewater (calcium hydroxide solution). If the gas is carbon dioxide, the colourless limewater turns cloudy or milky, because the CO₂ reacts with the dissolved calcium hydroxide to make insoluble calcium carbonate — a white precipitate that scatters light.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (bubble the gas through) limewater M2 dependent on M1
 > M2 which turns (from colourless to) cloudy/milky ALLOW white
@@ -79,7 +109,13 @@ Crude oil is a mixture of hydrocarbons.
 Name the process used to separate crude oil into fractions.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: fractional distillation.**
+The crude oil is heated so that most of it evaporates, and the vapours rise up a fractionating column. Each fraction condenses at a different height, where the column temperature matches its boiling range, so the mixture separates into fractions.
+
+
+**Official mark scheme (evidence of record)**
 
 > (fractional) distillation
 
@@ -90,7 +126,13 @@ Name the process used to separate crude oil into fractions.
 Give one use for the bitumen fraction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: surfacing roads.**
+The thick, sticky bitumen fraction — the residue left near the bottom of the column — is used for surfacing roads (as road tar or tarmac) and for waterproofing flat roofs.
+
+
+**Official mark scheme (evidence of record)**
 
 > (surfacing) roads / road tar / tarmac/ roofs ALLOW ‘making roads’
 
@@ -101,18 +143,30 @@ Give one use for the bitumen fraction.
 Determine the molecular formula of this alkane.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> C4H10
+**Answer: C₄H₁₀.**
+Count the atoms in the displayed formula: there are 4 carbon atoms in the chain and 10 hydrogen atoms bonded to them, so the molecular formula is C₄H₁₀.
 
-- **(1)** C4H10
+
+**Official mark scheme (evidence of record)**
+
+> C₄H₁₀
+
+- **(1)** C₄H₁₀
 
 ### 2(c)(ii) [1]
 
 Name this alkane.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: butane.**
+Four carbons give the stem but-, and every bond in the displayed formula is a single covalent bond, so the compound is an alkane: butane, the fourth member of the homologous series.
+
+
+**Official mark scheme (evidence of record)**
 
 > butane
 
@@ -123,7 +177,13 @@ Name this alkane.
 Give the general formula of the homologous series of alkanes.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: CnH2n+2.**
+Alkanes always carry twice as many hydrogens as carbons, plus two spare hydrogens. Check it against butane: 2 × 4 + 2 = 10 hydrogens, which matches its molecular formula C₄H₁₀ from the displayed structure.
+
+
+**Official mark scheme (evidence of record)**
 
 > CnH2n+2
 
@@ -134,16 +194,22 @@ Give the general formula of the homologous series of alkanes.
 
 This question is about a compound called potassium permanganate.
 
-**(a)** A teacher makes a saturated solution of potassium permanganate using this method. The teacher adds 25 cm3 of water at 50 °C to a beaker. The teacher then adds solid potassium permanganate one spatula at a time, while stirring, until the solution is saturated.
+**(a)** A teacher makes a saturated solution of potassium permanganate using this method. The teacher adds 25 cm³ of water at 50 °C to a beaker. The teacher then adds solid potassium permanganate one spatula at a time, while stirring, until the solution is saturated.
 
-**(c)** The equation shows the thermal decomposition of potassium permanganate. 2KMnO4 → K2MnO4 + MnO2 + O2
+**(c)** The equation shows the thermal decomposition of potassium permanganate. 2KMnO₄ → K₂MnO₄ + MnO₂ + O₂
 
 ### 3(a)(i) [1]
 
 Give the meaning of the term saturated solution.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a solution that has dissolved as much solute as possible at that temperature.**
+The potassium permanganate solution is saturated when no more solid will dissolve in it: as much solute as the water can hold at that particular temperature has already dissolved, so each extra spatula-full just sits on the bottom, undissolved.
+
+
+**Official mark scheme (evidence of record)**
 
 > (a solution that) has as much ALLOW No more solute
 > solute/solid/substance as possible dissolved (at a will dissolve
@@ -156,7 +222,13 @@ Give the meaning of the term saturated solution.
 Give a reason why crystals form when the saturated solution cools from 50 °C to room temperature.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the solubility of potassium permanganate decreases as the temperature falls.**
+Cooling from 50 °C to room temperature lowers the solubility of the solid, so the solution is holding more dissolved solid than it can keep dissolved at the lower temperature — the surplus comes out of solution and builds up as crystals.
+
+
+**Official mark scheme (evidence of record)**
 
 > the solubility decreases (as the temperature
 > decreases)
@@ -165,10 +237,18 @@ Give a reason why crystals form when the saturated solution cools from 50 °C to
 
 ### 3(b) [2]
 
-The teacher pours 25 cm3 of a saturated solution of potassium permanganate at room temperature into an evaporating dish. The teacher leaves the solution until all the water has evaporated. The teacher records the mass of the evaporating dish and the mass of the evaporating dish with the dry crystals. mass of evaporating dish = 64.10 g mass of evaporating dish with dry crystals = 65.35 g Calculate the solubility of potassium permanganate in grams per 100 g of water. [1.00 cm3 of water has a mass of 1.00 g] solubility = g per 100 g of water
+The teacher pours 25 cm³ of a saturated solution of potassium permanganate at room temperature into an evaporating dish. The teacher leaves the solution until all the water has evaporated. The teacher records the mass of the evaporating dish and the mass of the evaporating dish with the dry crystals. mass of evaporating dish = 64.10 g mass of evaporating dish with dry crystals = 65.35 g Calculate the solubility of potassium permanganate in grams per 100 g of water. [1.00 cm³ of water has a mass of 1.00 g] solubility = g per 100 g of water
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 5 g per 100 g of water.**
+*Step 1 — mass of crystals:* the potassium permanganate left behind weighs 65.35 − 64.10 = 1.25 g.
+*Step 2 — mass of water:* the dish held 25 cm³ of water, and 1.00 cm³ of water has a mass of 1.00 g, so the water present has a mass of 25 g.
+*Step 3 — scale up to 100 g of water:* 1.25 ÷ 25 = 0.05 g of potassium permanganate per gram of water and then 0.05 × 100 = 5, so the solubility of potassium permanganate (potassium manganate(VII)) is 5 g per 100 g of water.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (mass of potassium permanganate) 1.25 (g)
 > M2 (solubility of potassium manganate) 5 (g/100g) ALLOW M1×4
@@ -183,7 +263,13 @@ The teacher pours 25 cm3 of a saturated solution of potassium permanganate at ro
 Describe a test to show that oxygen gas is produced.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: a glowing splint relights.**
+Collect a tube of the gas and lower into it a splint that is glowing (glowing, not still burning): oxygen relights a glowing splint. O₂ is the gas released by the decomposition, so a relight confirms the gas is oxygen.
+
+
+**Official mark scheme (evidence of record)**
 
 > glowing splint/spill relights REJECT burning/lit
 > splint
@@ -192,10 +278,16 @@ Describe a test to show that oxygen gas is produced.
 
 ### 3(c)(ii) [1]
 
-Calculate the Mr of K2MnO4 Mr =
+Calculate the Mr of K₂MnO₄ Mr =
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 197.**
+Add up the relative atomic masses in the formula K₂MnO₄: 2 × Ar of potassium, plus 1 × Ar of manganese, plus 4 × Ar of oxygen give Mr = 197. Mr is a ratio of masses, so it carries no units.
+
+
+**Official mark scheme (evidence of record)**
 
 > 197 IGNORE any units given
 
@@ -206,7 +298,13 @@ Calculate the Mr of K2MnO4 Mr =
 Potassium permanganate is an oxidising agent. Give a reason why potassium permanganate is an oxidising agent.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: it is an oxygen donor — it loses oxygen, and is reduced itself.**
+An oxidising agent oxidises another substance by taking electrons from it. Potassium permanganate does exactly this: it is an oxygen donor, and as it gives oxygen away (which is why O₂ is one of the decomposition products) it gains electrons and is reduced itself.
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from: IGNORE ‘oxidises
 > another substance
@@ -227,13 +325,19 @@ This question is about Group 1 metals.
 
 ### 4(a)(i) [2]
 
-Complete the equation for the reaction between lithium and water by adding the state symbols. 2Li( ) + 2H2O( ) → 2LiOH( ) + H2( )
+Complete the equation for the reaction between lithium and water by adding the state symbols. 2Li( ) + 2H₂O( ) → 2LiOH( ) + H₂( )
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 2Li(s) + 2H₂O(l) → 2LiOH(aq) + H₂(g).**
+Lithium is a solid metal, water is a liquid, the lithium hydroxide formed dissolves in the excess water (so it is aqueous), and the hydrogen produced escapes as a gas — s, l, aq and g in that order.
+
+
+**Official mark scheme (evidence of record)**
 
 > All four correct scores 2
-> 2Li(s) + 2H2O(l) → 2LiOH(aq) + H2(g) 2 or 3 correct scores 1
+> 2Li(s) + 2H₂O(l) → 2LiOH(aq) + H₂(g) 2 or 3 correct scores 1
 
 - **(2)** All four correct scores 2
 
@@ -242,7 +346,13 @@ Complete the equation for the reaction between lithium and water by adding the s
 Give two observations made when the lithium is added to the water. 1 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: effervescence (fizzing/bubbling), and the lithium gets smaller until it disappears.**
+The reacting lithium gives off hydrogen gas, seen as fizzing/bubbling (effervescence), and the piece of metal gets smaller until it disappears. It also floats and moves about on the surface — quote any two of these observations. Do not write melting into a ball or a flame: with lithium neither happens.
+
+
+**Official mark scheme (evidence of record)**
 
 > any two from:
 > M1 effervescence ALLOW fizzing /
@@ -262,10 +372,18 @@ Give two observations made when the lithium is added to the water. 1 2
 
 ### 4(a)(iii) [3]
 
-The reaction produces 375 cm3 of hydrogen gas at room temperature and pressure (rtp). Show, by calculation, that the mass of lithium added is between 0.20 g and 0.30 g. [1 mol of gas has a volume of 24 000 cm3 at rtp] [for lithium, Ar = 7]
+The reaction produces 375 cm³ of hydrogen gas at room temperature and pressure (rtp). Show, by calculation, that the mass of lithium added is between 0.20 g and 0.30 g. [1 mol of gas has a volume of 24 000 cm³ at rtp] [for lithium, Ar = 7]
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 0.21875 g — about 0.22 g, which is between 0.20 g and 0.30 g.**
+*Step 1 — moles of hydrogen:* n(H₂) = 375 ÷ 24000 = 0.015625 mol, using 1 mol of gas = 24 000 cm³ at rtp.
+*Step 2 — moles of lithium:* from 2Li + 2H₂O → 2LiOH + H₂, twice as many moles of lithium react as molecules of hydrogen: 0.015625 × 2 = 0.03125 mol.
+*Step 3 — mass of lithium:* mass = moles × Ar = 0.03125 × 7 = 0.21875 g, which rounds to 0.22 g — inside the 0.20 g to 0.30 g window the question points at.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (amount of hydrogen) = 375÷24000 OR 0.015625
 > (mol)
@@ -290,7 +408,13 @@ The reaction produces 375 cm3 of hydrogen gas at room temperature and pressure (
 Give one observation that is different when a small piece of potassium, instead of lithium, is added to water.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the potassium melts — it turns into a small ball.**
+Potassium reacts so vigorously that the heat released melts the metal: the piece turns into a shining ball that darts around the surface. Faster movement and faster effervescence are also seen, and a lilac flame often appears — none of these happen with lithium.
+
+
+**Official mark scheme (evidence of record)**
 
 > any one from:
 > potassium melts / turns into a ball / potassium ALLOW
@@ -304,7 +428,13 @@ Give one observation that is different when a small piece of potassium, instead 
 Explain why potassium is more reactive than lithium. Refer to the electronic structure of lithium and of potassium in your answer.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: potassium's outer electron is further from the nucleus and more shielded, so it is lost more easily.**
+Potassium has a bigger atom than lithium — four shells of electrons instead of two — so potassium's outer-shell electron sits further from the nucleus. That electron is more shielded from the nuclear attraction by the extra inner shells, so it feels less pull towards the nucleus. Because the outer electron in potassium is less strongly attracted to the nucleus, it is more easily lost — and losing the outer electron is what reacting means — so potassium is the more reactive metal.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 potassium has a bigger atom / potassium has REJECT more
 > more shells / outer electron is further from the outer shells for M1
@@ -336,7 +466,13 @@ This question is about metals and metal compounds.
 The method used to extract a metal depends on the reactivity of the metal. Explain which method is used to extract sodium metal from sodium chloride.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: electrolysis — of molten sodium chloride.**
+Sodium is more reactive than carbon: it sits above carbon in the reactivity series, so carbon cannot displace sodium from its compound and heating with carbon would produce no sodium. The sodium ions must instead be forced to change at the cathode using electricity — electrolysis of the molten chloride (passing electricity through the aqueous solution would give hydrogen at the cathode instead, so the melt is used).
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 electrolysis REJECT electrolysis of an
 > aqueous solution
@@ -357,7 +493,13 @@ The diagram shows the arrangement of particles in a pure metal. Explain why pure
 ![diagram — official paper figure (qp.pdf p.10)](assets/asset_5_b_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the layers of atoms in a pure metal can slide over one another.**
+The atoms in a pure metal (positive ions in a sea of delocalised electrons) sit in neat layers/rows. When a force is applied, whole layers can slide over one another without breaking the metallic structure, so the metal bends and reshapes instead of shattering — that is why pure metals are soft.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 layers / rows (of atoms, ions or particles) REJECT if mention of
 > molecules or
@@ -377,7 +519,13 @@ The diagram shows the electronic structure of an atom of sodium and an atom of o
 ![diagram — official paper figure (qp.pdf p.11)](assets/asset_5_c_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: sodium atoms lose electrons and the oxygen atom gains them.**
+Each sodium atom gives away its single outer electron and becomes a Na⁺ ion. Two sodium atoms lose one electron each, and one oxygen atom gains those two electrons to complete its outer shell, becoming an O²⁻ ion. The oppositely charged ions then attract each other, and the ionic compound sodium oxide, Na₂O, is formed.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 sodium loses electrons and oxygen gains ACCEPT correctly
 > electrons labelled diagrams
@@ -394,7 +542,13 @@ The table shows the melting points of sodium and sodium oxide. Melting point in 
 ![table — official paper figure (qp.pdf p.12)](assets/asset_5_d_table.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: sodium is a giant metallic structure but sodium oxide is a giant ionic lattice, and the ionic bonds take far more energy to overcome.**
+Sodium is a giant metallic structure/lattice: positive ions sit in a sea of delocalised electrons, held by electrostatic attraction between the positive ions and the delocalised electrons. Sodium oxide is a giant ionic structure — an ionic lattice of Na⁺ and O²⁻ ions with strong electrostatic forces of attraction between oppositely charged ions acting in all directions through the crystal. Because those ionic bonds are much stronger than the metallic bonding, more energy is required to overcome the bonds in sodium oxide than in sodium, so sodium oxide melts at 1132 °C while sodium melts at only 98 °C.
+
+
+**Official mark scheme (evidence of record)**
 
 > Sodium:
 > M1 (giant) metallic structure/lattice REJECT Intermolecular
@@ -421,7 +575,7 @@ The table shows the melting points of sodium and sodium oxide. Melting point in 
 
 ## Question 6 (15 marks)
 
-A student does a titration to find the volume of phosphoric acid solution (H3PO4) needed to neutralise a sample of potassium hydroxide solution (KOH). One of the products of the reaction is potassium phosphate. This is the student’s method. • use a measuring cylinder to transfer 25 cm3 of potassium hydroxide solution to a conical flask • add two drops of an indicator • fill a burette with phosphoric acid solution and record the initial reading on the burette • add the acid to the conical flask • record the final burette reading when the indicator changes colour This is the equation for the reaction. H3PO4(aq) + 3KOH(aq) → K3PO4(aq) + 3H2O(l)
+A student does a titration to find the volume of phosphoric acid solution (H₃PO₄) needed to neutralise a sample of potassium hydroxide solution (KOH). One of the products of the reaction is potassium phosphate. This is the student’s method. • use a measuring cylinder to transfer 25 cm³ of potassium hydroxide solution to a conical flask • add two drops of an indicator • fill a burette with phosphoric acid solution and record the initial reading on the burette • add the acid to the conical flask • record the final burette reading when the indicator changes colour This is the equation for the reaction. H₃PO₄(aq) + 3KOH(aq) → K₃PO₄(aq) + 3H₂O(l)
 
 **(c)** Potassium phosphate solution reacts with calcium chloride solution. One of the products is the insoluble solid, calcium phosphate.
 
@@ -430,7 +584,15 @@ A student does a titration to find the volume of phosphoric acid solution (H3PO4
 Explain two improvements to the student’s method that would give more accurate results. 1 2
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: two improvements, each given as a pair of points — the change you make and the reason it gives more accurate results.**
+1 Use a pipette instead of a measuring cylinder to transfer the 25 cm³ of alkali: a pipette delivers a much more precise volume of alkali, so the titration starts from an accurately known amount.
+2 Add the acid dropwise as the endpoint approaches, swirling the flask between drops: one drop at a time means the exact endpoint is seen instead of being overshot, and swirling keeps the acid and alkali fully mixed so the colour change happens evenly through the whole mixture.
+Also worth knowing: repeat the titration and average concordant results (that flags anomalous runs); stand the flask on a white tile so the indicator colour change is easy to see; and rinse the burette with the acid before filling, so water left inside does not dilute the acid and change its concentration.
+
+
+**Official mark scheme (evidence of record)**
 
 > any two of the following pairs of points: IGNORE choice of indicator
 > M2 is dependent on M1
@@ -460,43 +622,65 @@ Explain two improvements to the student’s method that would give more accurate
 
 ### 6(b) [4]
 
-The student repeats the titration correctly. The potassium hydroxide solution has a concentration of 0.150 mol / dm3 . The phosphoric acid solution has a concentration of 0.0400 mol / dm3 . Calculate the volume, in cm3 , of phosphoric acid solution needed to neutralise 25.0 cm3 of 0.150 mol / dm3 potassium hydroxide solution. Give your answer to three significant figures. volume of phosphoric acid solution = cm3
+The student repeats the titration correctly. The potassium hydroxide solution has a concentration of 0.150 mol / dm³ . The phosphoric acid solution has a concentration of 0.0400 mol / dm³ . Calculate the volume, in cm³ , of phosphoric acid solution needed to neutralise 25.0 cm³ of 0.150 mol / dm³ potassium hydroxide solution. Give your answer to three significant figures. volume of phosphoric acid solution = cm³
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 31.3 cm³ of phosphoric acid solution.**
+*Step 1 — moles of potassium hydroxide:* n(KOH) = 25.0 × 0.150 ÷ 1000 = 0.00375 mol.
+*Step 2 — moles of acid:* the equation H₃PO₄ + 3KOH → K₃PO₄ + 3H₂O shows that 3 mol of KOH react with 1 mol of H₃PO₄, so n(H₃PO₄) = 0.00375 ÷ 3 = 0.00125 mol.
+*Step 3 — volume of acid:* V = n ÷ c = 0.00125 ÷ 0.0400 = 0.03125 dm³ and then 0.03125 × 1000 = 31.25 cm³, which is 31.3 cm³ to three significant figures.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (amount of potassium hydroxide)
 > (25 × 0.150) ÷ 1000 OR 0.00375 (mol)
 > M2 0.00375 ÷ 3 OR 0.00125 (mol) ALLOW M1÷3
 > M3 (0.00125 ÷ 0.04) × 1000 ALLOW ecf from M2
-> M4 31.3(cm3) M3 to 3 sig figs
-> 31.3 (cm3) scores 4
-> 31.25 (cm3) scores 3
-> 93.8 (cm3) scores 3
-> 93.75 (cm3) scores 2
+> M4 31.3(cm³) M3 to 3 sig figs
+> 31.3 (cm³) scores 4
+> 31.25 (cm³) scores 3
+> 93.8 (cm³) scores 3
+> 93.75 (cm³) scores 2
 
 - **(1)** (amount of potassium hydroxide)
 - **(1)** 0.00375 ÷ 3 OR 0.00125 (mol) ALLOW M1÷3
 - **(1)** (0.00125 ÷ 0.04) × 1000 ALLOW ecf from M2
-- **(1)** 31.3(cm3) M3 to 3 sig figs
+- **(1)** 31.3(cm³) M3 to 3 sig figs
 
 ### 6(c)(i) [1]
 
-Complete the equation for the reaction. 2K3PO4(aq) + CaCl2(aq) → Ca3(PO4)2(s) + KCl(aq)
+Complete the equation for the reaction. 2K₃PO₄(aq) + CaCl₂(aq) → Ca₃(PO₄)₂(s) + KCl(aq)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
 
-> 2K3PO4 + 3CaCl2→ Ca3(PO4)2 + 6KCl
+**Answer: 2K₃PO₄(aq) + 3CaCl₂(aq) → Ca₃(PO₄)₂(s) + 6KCl(aq).**
+Balance element by element: the Ca₃ needs 3CaCl₂; that brings 6 chlorine atoms, so put 6KCl on the right; those 6 potassium atoms come from 2K₃PO₄ (2 × 3 = 6), and the 2 phosphate groups then match the (PO₄)₂.
 
-- **(1)** 2K3PO4 + 3CaCl2→ Ca3(PO4)2 + 6KCl
+
+**Official mark scheme (evidence of record)**
+
+> 2K₃PO₄ + 3CaCl₂→ Ca₃(PO₄)₂ + 6KCl
+
+- **(1)** 2K₃PO₄ + 3CaCl₂→ Ca₃(PO₄)₂ + 6KCl
 
 ### 6(c)(ii) [3]
 
-The student reacts a solution containing 0.0400 mol of potassium phosphate with an excess of calcium chloride solution. The student obtains 5.70 g of calcium phosphate. Show that the percentage yield for the reaction is about 90% [for Ca3(PO4)2 Mr = 310]
+The student reacts a solution containing 0.0400 mol of potassium phosphate with an excess of calcium chloride solution. The student obtains 5.70 g of calcium phosphate. Show that the percentage yield for the reaction is about 90% [for Ca₃(PO₄)₂ Mr = 310]
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: 91.9 % — about 90 %.**
+*Step 1 — theoretical amount:* from 2K₃PO₄ + 3CaCl₂ → Ca₃(PO₄)₂ + 6KCl, every 2 mol of potassium phosphate make 1 mol of calcium phosphate, so 0.0400 mol of K₃PO₄ gives 0.0400 ÷ 2 = 0.0200 mol of Ca₃(PO₄)₂.
+*Step 2 — theoretical mass:* 0.0200 × 310 = 6.2 g.
+*Step 3 — percentage yield:* 5.70 ÷ 6.2 × 100 = 91.9 %, which is indeed about 90 % as the question asks you to show.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 (amount of calcium phosphate) 0.0200 (mol)
 > M2 (mass of calcium phosphate) 6.2 (g) ALLOW M1 × 310
@@ -516,7 +700,13 @@ The student reacts a solution containing 0.0400 mol of potassium phosphate with 
 Describe how the student can obtain a pure, dry sample of calcium phosphate from the mixture at the end of the reaction.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: filter the solid off, wash it, then leave it to dry.**
+Calcium phosphate is the insoluble solid, so first filter the mixture: the residue left on the filter paper is the calcium phosphate (evaporation to dryness would only suit a soluble salt, which this is not). Next wash the residue with distilled water to rinse off the soluble potassium chloride that would otherwise dry onto the crystals. Finally leave the solid to dry — pressed between filter papers, in a warm oven (not a hot one) or in a desiccator.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 filter (the calcium phosphate) If evaporation to form
 > crystals/a soluble salt
@@ -536,9 +726,9 @@ Describe how the student can obtain a pure, dry sample of calcium phosphate from
 
 ## Question 7 (15 marks)
 
-This question is about ethanol, C2H5OH , which can be used as a fuel. Ethanol can be produced by the fermentation of glucose solution.
+This question is about ethanol, C₂H₅OH , which can be used as a fuel. Ethanol can be produced by the fermentation of glucose solution.
 
-**(b)** This is the equation for the combustion of ethanol. C2H5OH + 3O2 → 2CO2 + 3H2O The equation shows the displayed formulae of the reactants and products. O H H O O H H O C O H C C O H + O O + O O C O H H H H O O O H H The table shows some bond energies. Bond Bond energy in kJ / mol C H 414 C C 346 C O 358 O H 463 O O 498 C O 804
+**(b)** This is the equation for the combustion of ethanol. C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O The equation shows the displayed formulae of the reactants and products. O H H O O H H O C O H C C O H + O O + O O C O H H H H O O O H H The table shows some bond energies. Bond Bond energy in kJ / mol C H 414 C C 346 C O 358 O H 463 O O 498 C O 804
 
 **(c)** Ethanol reacts with compound A to produce ester B and compound C. This is the equation for the reaction. H H H O H C C O H + compound A H C C H H + compound C H H H O C C H H H ester B
 
@@ -547,7 +737,13 @@ This question is about ethanol, C2H5OH , which can be used as a fuel. Ethanol ca
 Name the substance that is added that causes the fermentation of glucose solution.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: yeast.**
+Yeast is the added substance: the enzymes inside the yeast cells (zymase) catalyse the fermentation of glucose into ethanol and carbon dioxide.
+
+
+**Official mark scheme (evidence of record)**
 
 > yeast ALLOW
 > zymase/enzymes from
@@ -565,7 +761,13 @@ Which temperature is most suitable for fermentation?
 - **(D)** 100 °C
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: C — 30 °C.**
+Fermentation needs the yeast's enzymes working fast but undamaged, and about 30 °C is ideal. A (0 °C) is far too cold: the enzymes are almost inactive, so fermentation barely proceeds. B (10 °C) is still too low for a practical reaction rate. D (100 °C) is far too hot: the heat denatures the enzymes and the yeast dies, stopping fermentation completely.
+
+
+**Official mark scheme (evidence of record)**
 
 > C 30°C
 > A is not the correct answer because 0°C is too low
@@ -582,7 +784,13 @@ Which temperature is most suitable for fermentation?
 Explain why fermentation is done in the absence of air.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: because oxygen in the air would oxidise the ethanol to ethanoic acid.**
+If air is present, the oxygen reacts with the ethanol (the alcohol) that fermentation makes — the ethanol is oxidised to ethanoic acid, the acid in vinegar, so the product is spoiled. With air available the yeast can also respire the glucose aerobically instead of fermenting it, and then no ethanol forms at all. Keeping air out protects the ethanol.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation using either of the following linked
 > pairs:
@@ -596,8 +804,8 @@ Explain why fermentation is done in the absence of air.
 > M1 (in the presence of air) the glucose would react ALLOW correct
 > with the oxygen reference to aerobic
 > respiration
-> M2 so ethanol does not form ALLOW forms CO2 and
-> H2O
+> M2 so ethanol does not form ALLOW forms CO₂ and
+> H₂O
 
 - **(2)** An explanation using either of the following linked
 
@@ -606,7 +814,16 @@ Explain why fermentation is done in the absence of air.
 Use the bond energies to show that the molar enthalpy change, ΔH , is about −1300 kJ / mol.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: ΔH = −1263 kJ/mol, i.e. about −1300 kJ/mol.**
+*Step 1 — bonds broken (energy taken in):* C₂H₅OH holds 5 C–H, 1 C–C, 1 C–O and 1 O–H, and the 3O₂ adds 3 O=O, so from the table 346 + 5 × 414 + 358 + 463 + 3 × 498 = 4731 kJ/mol.
+*Step 2 — bonds made (energy given out):* the products hold 4 C=O bonds in the 2CO₂ and 6 O–H bonds in the 3H₂O: 4 × 804 + 6 × 463 = 5994 kJ/mol.
+*Step 3 — the enthalpy change:* 5994 − 4731 = 1263 kJ/mol more energy is given out than taken in.
+ΔH is therefore negative: ΔH = −1263 kJ/mol — about −1300 kJ/mol, exactly the value the question asks you to show.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 346 + (5 × 414) + 358 + 463 + (3 × 498) OR 4731
 > M2 (4 × 804) + (6 × 463) OR 5994
@@ -621,12 +838,18 @@ Use the bond energies to show that the molar enthalpy change, ΔH , is about −
 
 ### 7(b)(ii) [3]
 
-Complete the energy level diagram for the reaction between C2H5OH and O2 energy
+Complete the energy level diagram for the reaction between C₂H₅OH and O₂ energy
 
 ![diagram — official paper figure (qp.pdf p.20)](assets/asset_7_b_ii_diagram.png)
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: the products sit on a lower line than the reactants.**
+Draw two horizontal energy lines. Label the left-hand line with the reactants, writing both balanced formulae: C₂H₅OH + 3O₂ (ethanol and oxygen). Label the right-hand line with the products: 2CO₂ + 3H₂O (carbon dioxide and water). The right-hand line must be drawn below the left-hand line, because the combustion is exothermic — ΔH = −1263 kJ/mol from (b)(i) means the products end up with less energy than the reactants started with.
+
+
+**Official mark scheme (evidence of record)**
 
 > IGNORE any activation
 > energy hump
@@ -652,7 +875,13 @@ Complete the energy level diagram for the reaction between C2H5OH and O2 energy
 Explain, in terms of bonds broken and bonds made, why this reaction is exothermic.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: more energy is given out when the new bonds are made than is taken in when the original bonds are broken.**
+Breaking bonds is endothermic — it takes in energy: 4731 kJ/mol to break the C–H, C–C, C–O, O–H and O=O bonds in the reactants. Making bonds is exothermic — it releases energy: 5994 kJ/mol as the new C=O and O–H bonds form in the CO₂ and H₂O. Since the energy released (5994 kJ/mol) is bigger than the energy taken in (4731 kJ/mol), there is a net output of 1263 kJ/mol of energy to the surroundings — the reaction is exothermic.
+
+
+**Official mark scheme (evidence of record)**
 
 > An explanation that links together the following two
 > points:
@@ -677,21 +906,33 @@ Explain, in terms of bonds broken and bonds made, why this reaction is exothermi
 Draw the displayed formula for compound A and for compound C. compound A compound C
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: compound A is ethanoic acid and compound C is water.**
+An ester forms when an alcohol reacts with a carboxylic acid, so compound A is ethanoic acid, CH₃COOH, and compound C is water, H₂O. Draw every bond in the displayed formulae: in ethanoic acid the first carbon carries three H atoms on C–H bonds, and the second carbon is double-bonded to one O and single-bonded to an O–H. In water the O sits in the middle with two single O–H bonds (H–O–H). The ethanol's C₂H₅ group plus the acid's COOH group make up the ester link in B.
+
+
+**Official mark scheme (evidence of record)**
 
 > M1 displayed formula for ethanoic acid
-> M2 displayed formula for water/H2O ACCEPT any shape
+> M2 displayed formula for water/H₂O ACCEPT any shape
 > ethyl ethanoate IGNORE hyphens
 
 - **(1)** displayed formula for ethanoic acid
-- **(1)** displayed formula for water/H2O ACCEPT any shape
+- **(1)** displayed formula for water/H₂O ACCEPT any shape
 
 ### 7(c)(ii) [1]
 
 Name ester B.
 
 
-**Mark scheme answer**
+**Worked solution (SyllabAI-authored)**
+
+**Answer: ethyl ethanoate.**
+Read ester B's chain as C–C–O–C–C with a C=O on the carbon beside the single-bonded O: the C₂H₅ (ethyl) group came from the ethanol and the CH₃COO (ethanoate) part came from the ethanoic acid — so the ester is ethyl ethanoate.
+
+
+**Official mark scheme (evidence of record)**
 
 > ethyl ethanoate
 > IGNORE hyphens

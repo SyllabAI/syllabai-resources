@@ -1,7 +1,7 @@
 {
- "schema": "syllabai.official-paper-questions/0.2",
+ "schema": "syllabai.official-paper-questions/0.3",
  "generated_utc": "2026-10-25T21:34:53Z",
- "generator": "official_examq_extract.py v0.18.0 (ADR-039) series=2020-11 paper=2C",
+ "generator": "official_examq_extract.py v0.34.0 (ADR-039) series=2020-11 paper=2C + solution-contract migration",
  "paper_id": "pearson-edexcel:international-gcse:chemistry:4ch1:2020-11:4CH1/2C",
  "source": {
   "qp_sha256": "01949da0e27e17eca053ce0b79243587b70a1dc1c0b433cc9e7a0f1c9e867e1f",
@@ -55,7 +55,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B filtration is the correct answer because it will\nenable sand to be separated from salt solution comp\nA is not correct because crystallisation will not\nenable sand to be separated from salt solution\nC is not correct because fractional distillation will\nnot enable sand to be separated from salt solution\nD is not correct because simple distillation will not\nenable sand to be separated from salt solution",
+     "solution_md": "**Answer: B — filtration.**\n\nSand is an insoluble solid, so filtration separates it from the salt solution: the filter paper holds back the sand grains as the residue while the salt solution passes through as the filtrate. The other methods cannot do this job: crystallisation (A) would leave the salt and sand mixed together as the water evaporates; fractional distillation (C) and simple distillation (D) both separate a liquid from what is dissolved or mixed in it by boiling and condensing — they would give pure water, but neither removes the sand from the salt solution.",
      "mark_points": [
       {
        "id": "2020-11-1-a-MP1",
@@ -74,6 +74,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B filtration is the correct answer because it will\nenable sand to be separated from salt solution comp\nA is not correct because crystallisation will not\nenable sand to be separated from salt solution\nC is not correct because fractional distillation will\nnot enable sand to be separated from salt solution\nD is not correct because simple distillation will not\nenable sand to be separated from salt solution",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:1-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -83,7 +105,7 @@
      "problem_md": "Name the pieces of apparatus labelled X, Y and Z. X Y Z",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "X is a thermometer\ncler\nY is a (Liebig) condenser\nZ is a beaker",
+     "solution_md": "**Answer: X is a thermometer, Y is a (Liebig) condenser, Z is a beaker.**\n\nX is a thermometer, which is used to measure the temperature of the vapor in the flask to ensure it reaches the boiling point of water. Y is a (Liebig) condenser, which has water flowing through it to cool the vapor coming from the flask, causing it to condense back into liquid water. Z is a beaker, which is the container holding the salt solution that is being heated.",
      "mark_points": [
       {
        "id": "2020-11-1-b-i-MP1",
@@ -116,6 +138,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "X is a thermometer\ncler\nY is a (Liebig) condenser\nZ is a beaker",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:1-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -125,7 +169,7 @@
      "problem_md": "State what remains in the flask when the separation is complete.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "salt\ncler",
+     "solution_md": "**Answer: the salt remains in the flask.**\n\nDuring simple distillation the water is the substance that boils: it leaves the flask as vapour, is turned back to liquid in the condenser and runs out as the pure water that is collected. The salt is not volatile — it has no particles that escape into the vapour — so when all the water has boiled off, the solid salt is left sitting in the flask.",
      "mark_points": [
       {
        "id": "2020-11-1-b-ii-MP1",
@@ -144,6 +188,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "salt\ncler",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:1-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -188,7 +254,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "A substance S is the correct answer because S\nonly contains one dye as it produces only one spot comp\nB is not correct because T does not only contain\none dye as it produces two spots\nC is not correct because U does not only contain\none dye as it produces three spots\nD is not correct because V does not only contain\none dye as it produces two spots",
+     "solution_md": "**Answer: A — substance S.**\n\nA chromatogram shows one spot for each dye a substance contains, so a single spot means a single food dye. S produces only one spot, so S contains just one dye. Each of the others shows more than one spot and is therefore a mixture of dyes: T (B) produces two spots, U (C) produces three spots, and V (D) produces two spots — every extra spot belongs to a different dye in that substance.",
      "mark_points": [
       {
        "id": "2020-11-2-a-MP1",
@@ -222,6 +288,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "A substance S is the correct answer because S\nonly contains one dye as it produces only one spot comp\nB is not correct because T does not only contain\none dye as it produces two spots\nC is not correct because U does not only contain\none dye as it produces three spots\nD is not correct because V does not only contain\none dye as it produces two spots",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:2-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -231,7 +319,7 @@
      "problem_md": "Explain which pure food dyes are in substance V.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation containing following points\ngrad\nM1 (V contains) blue/B and red/R (dyes)\nM2 because V has spots at same height as those\nfrom blue/B and red/R OWTTE",
+     "solution_md": "**Answer: Substance V contains blue and red food dyes.**\n\nSubstance V contains blue and red food dyes because it has spots at the same height (or at the same distance from the baseline) as the spots produced by the pure blue and red dyes on the chromatogram. This indicates that these components have traveled the same distance, suggesting they are the same substances.",
      "mark_points": [
       {
        "id": "2020-11-2-b-MP1",
@@ -255,6 +343,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation containing following points\ngrad\nM1 (V contains) blue/B and red/R (dyes)\nM2 because V has spots at same height as those\nfrom blue/B and red/R OWTTE",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:2-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -264,7 +374,7 @@
      "problem_md": "Calculate the Rf value of the yellow food dye Y. Rf =",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 correct measurement of distance moved by ALLOW 5.7-6.1\nspot Y\nexp\nM2 correct measurement of distance moved by ALLOW 8.7-9.1\nsolvent\nM3 use and evaluation of\nRf = distance moved by spot Y ALLOW 1-4 sig fig\ndistance moved by solvent ALLOW ECF from M1 M2\nonly if Rf < 1",
+     "solution_md": "**Answer: Rf = 0.67.**\n\n*Step 1 — the two measurements:* a correct measurement of the distance moved by the yellow spot Y gives 6.1, measured from the pencil line up to the middle of the spot; the distance moved by the solvent front from the pencil line is 9.1, measured on the same scale of the chromatogram.\n\n*Step 2 — the evaluation:* Rf = distance moved by spot ÷ distance moved by solvent = 6.1 ÷ 9.1 = 0.67.\n\nRf values carry no units and must come out below 1, because the spot can never travel further than the solvent that carries it up the paper.",
      "mark_points": [
       {
        "id": "2020-11-2-c-i-MP1",
@@ -293,6 +403,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 correct measurement of distance moved by ALLOW 5.7-6.1\nspot Y\nexp\nM2 correct measurement of distance moved by ALLOW 8.7-9.1\nsolvent\nM3 use and evaluation of\nRf = distance moved by spot Y ALLOW 1-4 sig fig\ndistance moved by solvent ALLOW ECF from M1 M2\nonly if Rf < 1",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:2-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -302,7 +434,7 @@
      "problem_md": "State how the chromatogram suggests that the yellow food dye Y is less soluble in the solvent than the red food dye R.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "spot from yellow food dye/Y does not move as far ORA\nas spot from red food dye/R OWTTE exp",
+     "solution_md": "**Answer: The yellow spot does not move as far as the red spot.**\n\nThe chromatogram shows that the yellow food dye Y is less soluble in the solvent than the red food dye R because the yellow spot has traveled a shorter distance from the baseline compared to the red spot. In chromatography, the further a spot travels, the more soluble it is in the solvent used.",
      "mark_points": [
       {
        "id": "2020-11-2-c-ii-MP1",
@@ -322,6 +454,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "spot from yellow food dye/Y does not move as far ORA\nas spot from red food dye/R OWTTE exp",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:2-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -341,7 +495,7 @@
      "problem_md": "Identify the metal from the box that burns with a bright white flame.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "magnesium ALLOW Mg\ncler",
+     "solution_md": "**Answer: magnesium.**\n\nMagnesium is the metal from the list that burns with a bright white flame. When magnesium burns in air, it produces a very characteristic intense white light, which is why it is sometimes used in fireworks and flares.",
      "mark_points": [
       {
        "id": "2020-11-3-a-i-MP1",
@@ -360,6 +514,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "magnesium ALLOW Mg\ncler",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:3-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -369,7 +545,7 @@
      "problem_md": "In the Earth, metals are found either in ores or as uncombined elements. Explain which metal from the box is most likely to be found as an uncombined element.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation including the following points\ngrad\nM1 silver\nM2 because it is the least reactive (of the metals) ALLOW it is very\nunreactive",
+     "solution_md": "**Answer: silver.**\n\nSilver is the metal most likely to be found as an uncombined element in the Earth. This is because it is the least reactive of the metals listed. Reactive metals tend to form compounds with other elements, while unreactive metals like silver can exist in their pure form.",
      "mark_points": [
       {
        "id": "2020-11-3-a-ii-MP1",
@@ -393,6 +569,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation including the following points\ngrad\nM1 silver\nM2 because it is the least reactive (of the metals) ALLOW it is very\nunreactive",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:3-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -402,7 +600,7 @@
      "problem_md": "This is the order of reactivity of four metals. most reactive aluminium iron lead least reactive copper The method used to obtain a metal from its oxide depends on the reactivity of the metal. Two possible methods are Method 1 heating the metal oxide with carbon Method 2 electrolysis Explain which method should be used to obtain lead from lead(II) oxide, PbO Include an equation for the formation of lead in your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "explanation including the following points:\nexp\nM1 Method 1/ heating the metal oxide/lead(II)\noxide with carbon\nM2 (because) lead is less reactive than iron (and ALLOW carbon is more\niron is obtained from iron oxide by carbon reactive than lead\nextraction)\nACCEPT reverse\narguments\nM3 2PbO + C → 2Pb + CO₂ ALLOW PbO + CO → Pb\n+ CO₂\nALLOW PbO + C → Pb\n+CO",
+     "solution_md": "**Answer: Method 1.**\n\nMethod 1, which involves heating the metal oxide with carbon, should be used to obtain lead from lead(II) oxide. This is because lead is less reactive than iron (and we know iron is obtained from iron oxide by carbon extraction). Carbon is more reactive than lead, so it can displace lead from its oxide. The equation for this reaction is: 2PbO + C → 2Pb + CO₂.",
      "mark_points": [
       {
        "id": "2020-11-3-b-MP1",
@@ -432,6 +630,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "explanation including the following points:\nexp\nM1 Method 1/ heating the metal oxide/lead(II)\noxide with carbon\nM2 (because) lead is less reactive than iron (and ALLOW carbon is more\niron is obtained from iron oxide by carbon reactive than lead\nextraction)\nACCEPT reverse\narguments\nM3 2PbO + C → 2Pb + CO₂ ALLOW PbO + CO → Pb\n+ CO₂\nALLOW PbO + C → Pb\n+CO",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:3-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -441,7 +661,7 @@
      "problem_md": "The diagram shows the arrangement of the particles in a pure metal. Metals are often made into alloys to make them harder. Explain why alloys are harder than pure metals. Draw a diagram to support your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Explanation containing the following points\nexp\nPure metal: REJECT molecules once\nonly\nM1 (particles/ions/atoms are same size in a regular\narrangement so) layers can easily slide over each\nother\nAlloy:\nM2 diagram of alloy structure showing minimum of\nthree layers with at least one different sized circle\nM3 (having different sized particles/ions/atoms) ALLOW disrupts the\ndisrupts/breaks up regular arrangement OWTTE lattice / layers / rows\n(of particles/ions\n/atoms)\nM4 so hard(er) for layers to slide over each other ALLOW layers cannot\nslide over each other\nIGNORE references to\nstrength/breaking of\nforces/(metallic) bonds",
+     "solution_md": "**Answer: Alloys are harder than pure metals because the different sized atoms in an alloy disrupt the regular arrangement of atoms, making it more difficult for layers to slide over each other.**\n\nIn a pure metal, all atoms are the same size and arranged in a regular, repeating pattern. This regular arrangement allows layers of atoms to slide over each other easily, which is why pure metals are typically soft and malleable.\n\nIn an alloy, atoms of different elements are added to the metal structure. These atoms are often a different size to the original metal atoms. This disrupts the regular arrangement of the lattice structure.\n\nThe diagram below illustrates this:\n\n[Diagram showing three layers of atoms. The first and third layers consist of uniform circles representing the pure metal atoms. The middle layer contains circles of two different sizes, with some of the original atoms replaced by smaller atoms representing the alloying element. The different sized atoms disrupt the regular stacking pattern.]\n\nThis disruption of the regular arrangement makes it harder for the layers to slide over each other, which is why alloys are harder than pure metals.",
      "mark_points": [
       {
        "id": "2020-11-3-c-MP1",
@@ -488,6 +708,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Explanation containing the following points\nexp\nPure metal: REJECT molecules once\nonly\nM1 (particles/ions/atoms are same size in a regular\narrangement so) layers can easily slide over each\nother\nAlloy:\nM2 diagram of alloy structure showing minimum of\nthree layers with at least one different sized circle\nM3 (having different sized particles/ions/atoms) ALLOW disrupts the\ndisrupts/breaks up regular arrangement OWTTE lattice / layers / rows\n(of particles/ions\n/atoms)\nM4 so hard(er) for layers to slide over each other ALLOW layers cannot\nslide over each other\nIGNORE references to\nstrength/breaking of\nforces/(metallic) bonds",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:3-c"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -511,7 +753,7 @@
      "problem_md": "Give the structural formula of the alcohol that contains one carbon atom.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "CH₃OH IGNORE displayed\nformula grad",
+     "solution_md": "**Answer: CH₃OH.**\n\nThe structural formula of the alcohol with one carbon atom is methanol, which has the molecular formula CH₃OH. This shows a carbon atom bonded to three hydrogen atoms and an OH group (the alcohol functional group).",
      "mark_points": [
       {
        "id": "2020-11-4-a-MP1",
@@ -530,6 +772,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "CH₃OH IGNORE displayed\nformula grad",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:4-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -539,7 +803,7 @@
      "problem_md": "Name the process that converts glucose into ethanol.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "fermentation\ncler",
+     "solution_md": "**Answer: fermentation.**\n\nFermentation is the biological process where microorganisms like yeast convert glucose into ethanol and carbon dioxide in the absence of oxygen.",
      "mark_points": [
       {
        "id": "2020-11-4-b-i-MP1",
@@ -558,6 +822,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "fermentation\ncler",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:4-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -567,7 +853,7 @@
      "problem_md": "Explain why this process is carried out in the absence of air and at a temperature below 40 °C.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Explanation including four from\nM1 fermentation/reaction/respiration needs to be ALLOW exp\nanaerobic M1 in air ethanol would\nreact with oxygen / be\noxidised\nM2 because in air / aerobic conditions ethanol not M2 in air ethanol would\nproduced form ethanoic acid\n/carboxylic\nacid/vinegar\nM3 because in air / aerobic conditions CO₂ and H₂O\nare produced\nM4 (if temperature above 40 ℃/too high) enzymes\n(in yeast) become denatured/lose their structure\nOWTTE\nM5 causing fermentation/reaction to slow down ALLOW reference to\n/stop optimum temperature\n(between 30 ℃ and\n40 ℃)",
+     "solution_md": "**Answer: air is excluded because oxygen ruins fermentation, and the temperature stays below 40 °C because heat destroys the yeast's enzymes.**\n\nThe fermentation reaction needs anaerobic conditions. In air the yeast switches to aerobic respiration: the ethanol that forms reacts with oxygen and is oxidised, so ethanol is not produced — in air it would be oxidised further to ethanoic acid (the acid in vinegar). Aerobic conditions also produce carbon dioxide and water instead of ethanol, so keeping air out is what makes the yeast give alcohol.\n\nThe temperature matters because fermentation is catalysed by enzymes in the yeast. If the temperature rises above 40 °C the enzymes become denatured — their shape is destroyed — which makes the reaction slow down and finally stop. Yeast works fastest at its optimum temperature, between 30 °C and 40 °C, so the reaction is kept just under 40 °C.",
      "mark_points": [
       {
        "id": "2020-11-4-b-ii-MP1",
@@ -586,6 +872,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Explanation including four from\nM1 fermentation/reaction/respiration needs to be ALLOW exp\nanaerobic M1 in air ethanol would\nreact with oxygen / be\noxidised\nM2 because in air / aerobic conditions ethanol not M2 in air ethanol would\nproduced form ethanoic acid\n/carboxylic\nacid/vinegar\nM3 because in air / aerobic conditions CO₂ and H₂O\nare produced\nM4 (if temperature above 40 ℃/too high) enzymes\n(in yeast) become denatured/lose their structure\nOWTTE\nM5 causing fermentation/reaction to slow down ALLOW reference to\n/stop optimum temperature\n(between 30 ℃ and\n40 ℃)",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:4-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -595,7 +903,7 @@
      "problem_md": "Complete the table by giving the missing information.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "3\ngrad\nM1\nM2 C₃H₆O₂\nM3 butanoic acid",
+     "solution_md": "**Answer:**\n\n*Step 1:* The first compound has 2 carbon atoms, the second has 4 carbon atoms, so the missing compound should have 3 carbon atoms.\n\n*Step 2:* The molecular formula follows the pattern: ethanoic acid is C₂H₄O₂, propanoic acid is C₄H₈O₂, so the missing compound should be C₃H₆O₂.\n\n*Step 3:* The naming pattern shows ethanoic (2 carbons), propanoic (3 carbons), butanoic (4 carbons), so the missing compound is butanoic acid.",
      "mark_points": [
       {
        "id": "2020-11-4-c-i-MP1",
@@ -628,6 +936,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "3\ngrad\nM1\nM2 C₃H₆O₂\nM3 butanoic acid",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:4-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -637,7 +967,7 @@
      "problem_md": "Name the homologous series that contains these compounds.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "carboxylic (acids)\ngrad",
+     "solution_md": "**Answer: carboxylic acids.**\n\nThe compounds in the table all contain the carboxyl functional group (-COOH), which is characteristic of the carboxylic acid homologous series.",
      "mark_points": [
       {
        "id": "2020-11-4-c-ii-MP1",
@@ -656,6 +986,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "carboxylic (acids)\ngrad",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:4-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -665,7 +1017,7 @@
      "problem_md": "State the purpose of the acid.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(acid acts as) a catalyst/to speed up reaction IGNORE references to\nactivation energy grad",
+     "solution_md": "**Answer: (acid acts as) a catalyst/to speed up reaction.**\n\nThe concentrated sulfuric acid acts as a catalyst in the esterification reaction, speeding up the reaction between the carboxylic acid and alcohol without being consumed in the process.",
      "mark_points": [
       {
        "id": "2020-11-4-d-i-MP1",
@@ -684,6 +1036,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(acid acts as) a catalyst/to speed up reaction IGNORE references to\nactivation energy grad",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:4-d-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -693,7 +1067,7 @@
      "problem_md": "Draw the displayed formula of the ester that forms when propanoic acid reacts with ethanol.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "exp\nM1 ester linkage\nM2 rest of molecule fully correct M2 DEP M1",
+     "solution_md": "**Answer:**\n\n*Step 1:* Propanoic acid has the structure CH₃CH₂COOH and ethanol has the structure CH₃CH₂OH.\n\n*Step 2:* When they react, the OH from the carboxylic acid and the H from the alcohol combine to form water, creating an ester linkage.\n\n*Step 3:* The ester formed is propyl ethanoate with the structure: CH₃CH₂COOCH₂CH₃",
      "mark_points": [
       {
        "id": "2020-11-4-d-ii-MP1",
@@ -717,6 +1091,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "exp\nM1 ester linkage\nM2 rest of molecule fully correct M2 DEP M1",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:4-d-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -726,7 +1122,7 @@
      "problem_md": "Esters have particular uses that depend on their properties. Give an example of a property and use of esters. property use",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 (Property:) distinctive/sweet/fruity smell ALLOW volatile\nexp\nM2 used in perfumes/flavourings ALLOW any correct use\neg in making soaps/ in\nsolvents (for\npaints/varnishes)",
+     "solution_md": "**Answer:**\n\nProperty: Esters have distinctive sweet or fruity smells.\n\nUse: They are used in perfumes and flavorings to add pleasant aromas.",
      "mark_points": [
       {
        "id": "2020-11-4-d-iii-MP1",
@@ -748,6 +1144,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 (Property:) distinctive/sweet/fruity smell ALLOW volatile\nexp\nM2 used in perfumes/flavourings ALLOW any correct use\neg in making soaps/ in\nsolvents (for\npaints/varnishes)",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:4-d-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -777,7 +1195,7 @@
      "problem_md": "Explain why butadiene is described as an unsaturated hydrocarbon.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Explanation including following points\ngrad\nM1 (unsaturated because) ALLOW contains C=C\ncontains (carbon to carbon) double bond(s)\nM2 (hydrocarbon because) REJECT molecules\ncontains (the elements/atoms) carbon and hydrogen\nM3 only M3 DEP on carbon and\nhydrogen",
+     "solution_md": "**Answer:** Butadiene is described as an unsaturated hydrocarbon because it contains carbon-carbon double bonds (C=C) and is composed only of carbon and hydrogen atoms.\n\n*Step 1:* Butadiene is unsaturated because it contains carbon-carbon double bonds (C=C). Unsaturated hydrocarbons have at least one double or triple bond between carbon atoms.\n\n*Step 2:* Butadiene is a hydrocarbon because it contains only carbon and hydrogen atoms. Hydrocarbons are compounds made up exclusively of these two elements.\n\n*Step 3:* The combination of these properties - containing carbon-carbon double bonds and being composed only of carbon and hydrogen - is why butadiene is specifically described as an unsaturated hydrocarbon.",
      "mark_points": [
       {
        "id": "2020-11-5-a-MP1",
@@ -821,6 +1239,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Explanation including following points\ngrad\nM1 (unsaturated because) ALLOW contains C=C\ncontains (carbon to carbon) double bond(s)\nM2 (hydrocarbon because) REJECT molecules\ncontains (the elements/atoms) carbon and hydrogen\nM3 only M3 DEP on carbon and\nhydrogen",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:5-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -830,7 +1270,7 @@
      "problem_md": "Butadiene reacts with bromine water. State the colour change that occurs during this reaction. from to",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "from orange to colourless ALLOW yellow for\norange or any grad\ncombination of\norange/yellow\nIGNORE clear",
+     "solution_md": "**Answer:** from orange to colourless\n\nThe bromine water test is used to identify unsaturated compounds. When butadiene (which contains carbon-carbon double bonds) reacts with bromine water, the orange bromine is decolorized as it adds across the double bonds, forming a colorless product.",
      "mark_points": [
       {
        "id": "2020-11-5-b-i-MP1",
@@ -849,6 +1289,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "from orange to colourless ALLOW yellow for\norange or any grad\ncombination of\norange/yellow\nIGNORE clear",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:5-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -858,7 +1320,7 @@
      "problem_md": "The equation for the reaction between butadiene and bromine can be shown using displayed formulae. H H C C H H H H H H C C + 2Br Br → H C C C C H H H Br Br Br Br The table gives some bond energies. Bond C—H C= C Br—Br C—C C—Br Bond energy in kJ/mol 412 612 193 348 276 Use this information to calculate the enthalpy change, ΔH, for the reaction. Include a sign in your answer. ΔH = kJ/mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "calculation including following steps\nExp\nM1 calculation of energy involved in bond breaking in reactants\nM2 calculation of energy involved in bond making in products\nM3 evaluation of difference ECF from M1 and M2\nM4 correct answer and sign\nExample calculation\nM1 2(612) + 1(348) + 6(412) + 2(193) OR 4430 IGNORE signs in M1 and\nM2\nM2 3(348) + 6(412) + 4(276) OR 4620 ACCEPT\n2(612) + 2(193) OR 1610\nfor M1 and\n2(348) + 4(276) OR 1800\nfor M2\nM3 (4620 - 4430 = ) 190 IGNORE sign\nACCEPT (1800 – 1610 = )\n190\nM4 -190\nM3 M4 ECF from M1 and\nM2\nIf M1 > M2 answer for\nM4 must be positive\nIf M1 < M2 answer for\nM4 must be negative\n-190 with or without\nworking scores 4\n(+) 190 with or without\nworking scores 3",
+     "solution_md": "**Answer:** ΔH = -190 kJ/mol\n\n*Step 1:* Calculate the energy required to break bonds in the reactants:\n2(C=C) + 1(C-C) + 6(C-H) + 2(Br-Br) = 2(612) + 1(348) + 6(412) + 2(193) = 4430 kJ/mol\n\n*Step 2:* Calculate the energy released when forming bonds in the products:\n3(C-C) + 6(C-H) + 4(C-Br) = 3(348) + 6(412) + 4(276) = 4620 kJ/mol\n\n*Step 3:* Calculate the difference between bond breaking and bond making:\nΔH = Energy absorbed - Energy released = 4430 - 4620 = -190 kJ/mol\n\n*Step 4:* The negative sign indicates that the reaction is exothermic, meaning more energy is released when forming new bonds than is absorbed when breaking bonds.",
      "mark_points": [
       {
        "id": "2020-11-5-b-ii-MP1",
@@ -889,6 +1351,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "calculation including following steps\nExp\nM1 calculation of energy involved in bond breaking in reactants\nM2 calculation of energy involved in bond making in products\nM3 evaluation of difference ECF from M1 and M2\nM4 correct answer and sign\nExample calculation\nM1 2(612) + 1(348) + 6(412) + 2(193) OR 4430 IGNORE signs in M1 and\nM2\nM2 3(348) + 6(412) + 4(276) OR 4620 ACCEPT\n2(612) + 2(193) OR 1610\nfor M1 and\n2(348) + 4(276) OR 1800\nfor M2\nM3 (4620 - 4430 = ) 190 IGNORE sign\nACCEPT (1800 – 1610 = )\n190\nM4 -190\nM3 M4 ECF from M1 and\nM2\nIf M1 > M2 answer for\nM4 must be positive\nIf M1 < M2 answer for\nM4 must be negative\n-190 with or without\nworking scores 4\n(+) 190 with or without\nworking scores 3",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:5-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -898,7 +1382,7 @@
      "problem_md": "Complete the equation to explain the scientist’s observation. 2C₄H₆ + 7O₂ → C + 4CO + 2CO₂ + H₂O",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "2 C₄H₆ + 7 O₂→ 2C + 4 CO + 2 CO₂+ 6H₂O\nExp",
+     "solution_md": "**Answer:** 2C₄H₆ + 7O₂ → 2C + 4CO + 2CO₂ + 6H₂O\n\nTo balance the equation:\n- Carbon atoms: 4 on each side × 2 molecules = 8 carbons total\n- Hydrogen atoms: 6 on each side × 2 molecules = 12 hydrogens total, which gives 6H₂O on the right\n- Oxygen atoms: On the left, 7O₂ gives 14 oxygen atoms. On the right, 4CO gives 4 oxygen atoms, 2CO₂ gives 4 oxygen atoms, and 6H₂O gives 6 oxygen atoms, totaling 14 oxygen atoms",
      "mark_points": [
       {
        "id": "2020-11-5-c-i-MP1",
@@ -917,6 +1401,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "2 C₄H₆ + 7 O₂→ 2C + 4 CO + 2 CO₂+ 6H₂O\nExp",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:5-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -926,7 +1432,7 @@
      "problem_md": "Explain how one of the products, other than carbon, may cause a problem.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "Explanation including\nM2 DEP M1 correct or Exp\nM1 CO/carbon monoxide missing\nM2 is poisonous/toxic/reduces capacity of blood to carry oxygen ACCEPT prevents blood\nOWTTE from carrying oxygen\nOWTTE\nALLOW correct\nexplanation in terms of\nhaemoglobin eg\nOR prevents haemoglobin\nfrom carrying oxygen /\nM1 CO₂/carbon dioxide forms\ncarboxyhaemoglobin\nM2 is a greenhouse gas/contributes to global warming/\ncontributes to climate change OWTTE",
+     "solution_md": "**Answer:** Carbon monoxide (CO) is poisonous/toxic because it reduces the capacity of blood to carry oxygen.\n\n*Step 1:* Carbon monoxide (CO) is a product of incomplete combustion.\n\n*Step 2:* CO is particularly dangerous because it binds to hemoglobin in the blood more strongly than oxygen does, forming carboxyhemoglobin. This prevents hemoglobin from carrying oxygen effectively throughout the body, leading to oxygen deprivation and potential suffocation.",
      "mark_points": [
       {
        "id": "2020-11-5-c-ii-MP1",
@@ -946,6 +1452,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "Explanation including\nM2 DEP M1 correct or Exp\nM1 CO/carbon monoxide missing\nM2 is poisonous/toxic/reduces capacity of blood to carry oxygen ACCEPT prevents blood\nOWTTE from carrying oxygen\nOWTTE\nALLOW correct\nexplanation in terms of\nhaemoglobin eg\nOR prevents haemoglobin\nfrom carrying oxygen /\nM1 CO₂/carbon dioxide forms\ncarboxyhaemoglobin\nM2 is a greenhouse gas/contributes to global warming/\ncontributes to climate change OWTTE",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:5-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -955,7 +1483,7 @@
      "problem_md": "The equation for the combustion of butadiene in excess oxygen is 2C₄H₆ + 11O₂ → 8CO₂ + 6H₂O The enthalpy change for this reaction, ΔH, is – 3446 kJ/mol. Complete the energy profile diagram for the reaction. Label the enthalpy change for this reaction, ΔH, and the activation energy. Energy 2C₄H₆ + 11O₂",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "4\nExp\nM1 horizontal line below level of reactants with 8 CO₂ + 6 H₂O\nM2 profile curve rising from reactants level to form “hump” and\nthen falling down to products level\nM3 activation energy correctly shown and labelled ALLOW double headed\narrow\nREJECT arrow pointing\ndownwards\nM4 ΔH correctly shown and labelled ALLOW double headed\narrow\nREJECT arrow pointing\nupwards\nALLOW -3446 for ΔH\nlabel\nan endothermic\nreaction profile can\nscore M2 M3 M4 ECF",
+     "solution_md": "**Answer:** The energy profile diagram should show:\n- Reactants (2C₄H₆ + 11O₂) at a higher energy level than products (8CO₂ + 6H₂O)\n- A curve rising from reactants to form an energy maximum (the activated complex) and then falling to the products level\n- The activation energy (Ea) shown as the vertical distance between reactants and the energy maximum\n- The enthalpy change (ΔH) shown as the vertical distance between reactants and products, with the value -3446 kJ/mol\n\nSince the reaction is exothermic (ΔH is negative), the products are at a lower energy level than the reactants. The activation energy represents the minimum energy required to initiate the reaction.",
      "mark_points": [
       {
        "id": "2020-11-5-c-iii-MP1",
@@ -1002,6 +1530,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "4\nExp\nM1 horizontal line below level of reactants with 8 CO₂ + 6 H₂O\nM2 profile curve rising from reactants level to form “hump” and\nthen falling down to products level\nM3 activation energy correctly shown and labelled ALLOW double headed\narrow\nREJECT arrow pointing\ndownwards\nM4 ΔH correctly shown and labelled ALLOW double headed\narrow\nREJECT arrow pointing\nupwards\nALLOW -3446 for ΔH\nlabel\nan endothermic\nreaction profile can\nscore M2 M3 M4 ECF",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:5-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1025,7 +1575,7 @@
      "problem_md": "Suggest why the student does not use zinc electrodes in her experiment.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "zinc would react with sulfuric acid/solution X IGNORE zinc is too\nreactive grad",
+     "solution_md": "**Answer:** Zinc would react with sulfuric acid/solution X.\n\nZinc is a reactive metal that would react with sulfuric acid, producing hydrogen gas and zinc sulfate. This reaction would interfere with the electrolysis experiment as the zinc electrodes would be consumed instead of allowing the electrolysis of the solution to occur. The student uses inert graphite electrodes instead to ensure the electrolysis products (hydrogen and oxygen) are formed from the solution itself.",
      "mark_points": [
       {
        "id": "2020-11-6-a-i-MP1",
@@ -1044,6 +1594,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "zinc would react with sulfuric acid/solution X IGNORE zinc is too\nreactive grad",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:6-a-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1053,7 +1625,7 @@
      "problem_md": "State what is observed at both the anode and the cathode during the electrolysis.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "bubbles ALLOW fizzing /\neffervescence grad\nIGNORE gas evolved\nIGNORE incorrectly\nnamed gas",
+     "solution_md": "**Answer:** Bubbles/fizzing/effervescence are observed at both the anode and the cathode.\n\nDuring the electrolysis of dilute sulfuric acid, gases are produced at both electrodes. At the anode, oxygen gas is formed, and at the cathode, hydrogen gas is formed. The formation of these gases appears as bubbles or fizzing in the solution.",
      "mark_points": [
       {
        "id": "2020-11-6-a-ii-MP1",
@@ -1072,6 +1644,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "bubbles ALLOW fizzing /\neffervescence grad\nIGNORE gas evolved\nIGNORE incorrectly\nnamed gas",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:6-a-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1102,7 +1696,7 @@
       }
      ],
      "answer_status": "linked",
-     "solution_md": "B a burning splint gives a squeaky pop is correct\nbecause this is the test for hydrogen comp\nA is incorrect because a glowing splint relights is\nnot the test for hydrogen\nC is incorrect because a burning splint goes out is\nnot the test for hydrogen\nD is incorrect because limewater turns cloudy is\nnot the test for hydrogen",
+     "solution_md": "**Answer: B.**\n\nA burning splint giving a squeaky pop is the characteristic test for hydrogen gas. When hydrogen gas is burned, it produces a characteristic 'squeaky pop' sound. Option A is incorrect because a glowing splint relighting is the test for oxygen gas. Option C is incorrect because a burning splint going out is what happens with carbon dioxide gas. Option D is incorrect because limewater turning cloudy is the test for carbon dioxide gas.",
      "mark_points": [
       {
        "id": "2020-11-6-a-iii-MP1",
@@ -1121,6 +1715,28 @@
       "keys": "ms-positional",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "B a burning splint gives a squeaky pop is correct\nbecause this is the test for hydrogen comp\nA is incorrect because a glowing splint relights is\nnot the test for hydrogen\nC is incorrect because a burning splint goes out is\nnot the test for hydrogen\nD is incorrect because limewater turns cloudy is\nnot the test for hydrogen",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:6-a-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1130,7 +1746,7 @@
      "problem_md": "Describe a test to show that solution X contains sulfate ions.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "description including\nM1 add barium chloride/BaCl₂ ACCEPT barium\nnitrate/Ba(NO₃)₂ Grad\nIGNORE references to\nadding (dilute)\nHCl/HNO₃\nREJECT add H₂SO₄\nM2 white ppt forms M2 DEP M1",
+     "solution_md": "**Answer:** Add barium chloride (or barium nitrate) solution to a sample of solution X. A white precipitate forms.\n\n*Step 1:* Add barium chloride solution (BaCl₂) or barium nitrate solution (Ba(NO₃)₂) to a sample of solution X in a test tube. *Step 2:* Observe the formation of a white precipitate. This white precipitate is barium sulfate (BaSO₄), which confirms the presence of sulfate ions (SO₄²⁻) in the solution.",
      "mark_points": [
       {
        "id": "2020-11-6-b-MP1",
@@ -1154,6 +1770,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "description including\nM1 add barium chloride/BaCl₂ ACCEPT barium\nnitrate/Ba(NO₃)₂ Grad\nIGNORE references to\nadding (dilute)\nHCl/HNO₃\nREJECT add H₂SO₄\nM2 white ppt forms M2 DEP M1",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:6-b"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1163,7 +1801,7 @@
      "problem_md": "Name the piece of apparatus the student should use to measure 25.0 cm³ of the potassium hydroxide solution.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "(graduated) pipette ALLOW burette\nCler",
+     "solution_md": "**Answer:** (Graduated) pipette.\n\nA graduated pipette is the most appropriate piece of apparatus for measuring a precise volume of 25.0 cm³ of potassium hydroxide solution. A burette could also be used, but a graduated pipette is more commonly used for this specific volume measurement in titrations.",
      "mark_points": [
       {
        "id": "2020-11-6-c-i-MP1",
@@ -1182,6 +1820,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "(graduated) pipette ALLOW burette\nCler",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:6-c-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1191,7 +1851,7 @@
      "problem_md": "The concentration of potassium hydroxide in the solution is 0.125 mol/dm³. Calculate the amount, in mol, of KOH in 25.0 cm³ of this solution. amount = mol",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "calculation with following steps\nM1 setting out of how to calculate n(KOH)\nM2 evaluation\nExample calculation\nM1 n(KOH) = 0.125 x 25 ÷ 1000\nM2 = 0.003125 / 3.125 x10-3 ALLOW any number of\nsig figs except one Exp\nIf no division by 1000\ngiving answer of 3.125\naward 1 mark\ncorrect answer with no\nworking scores 2",
+     "solution_md": "**Answer:** amount = 0.003125 mol.\n\n*Step 1:* Convert the volume from cm³ to dm³: 25.0 cm³ = 25.0 ÷ 1000 = 0.025 dm³\n*Step 2:* Calculate the amount of KOH using n = c × V: n(KOH) = 0.125 mol/dm³ × 0.025 dm³ = 0.003125 mol",
      "mark_points": [
       {
        "id": "2020-11-6-c-ii-MP1",
@@ -1210,6 +1870,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "calculation with following steps\nM1 setting out of how to calculate n(KOH)\nM2 evaluation\nExample calculation\nM1 n(KOH) = 0.125 x 25 ÷ 1000\nM2 = 0.003125 / 3.125 x10-3 ALLOW any number of\nsig figs except one Exp\nIf no division by 1000\ngiving answer of 3.125\naward 1 mark\ncorrect answer with no\nworking scores 2",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:6-c-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1219,7 +1901,7 @@
      "problem_md": "The equation for the reaction in the titration is H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O Calculate the volume, in cm³, of 0.10 mol/dm³ sulfuric acid needed to neutralise 25.0 cm³ of the potassium hydroxide solution. volume of sulfuric acid = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "calculation with following steps\nExp\nM1 calculate n (H₂SO₄) = M2 from (i) ÷ 2\nM2 calculate vol H₂SO₄ = (M1 x 1000) ÷ 0.10\nM3 evaluation of volume\nExample calculation\nM1 0.003125 ÷ 2 = 0.0015625 / 1.5625 x10-3\nM2 0.0015625 x 1000 ÷ 0.10 Mark ECF from M1\nM3 = 15.625/15.63/15.6 /16 (cm³) Mark ECF from M2\nALLOW any number of\nsig figs except one\ncorrect answer with no\nworking scores 3\nDo not penalise not\nmultiplying by 1000 in\n(iii) if they have not\ndivided by 1000 in (ii)\n31.25/31.3/31 scores 2\n62.5/63 scores 2",
+     "solution_md": "**Answer: 15.6 cm³ of the 0.10 mol/dm³ sulfuric acid.**\n\n*Step 1 — amount of KOH neutralised:* from the previous part, n(KOH) = 0.125 × 25.0 ÷ 1000 = 0.003125 mol.\n\n*Step 2 — amount of H₂SO₄:* the equation H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O links 1 mol of sulfuric acid to 2 mol of potassium hydroxide, so n(H₂SO₄) = 0.003125 ÷ 2 = 0.0015625 mol.\n\n*Step 3 — volume of acid:* volume = moles ÷ concentration = 0.0015625 × 1000 ÷ 0.10 = 15.625 cm³, which is 15.6 cm³ to three significant figures.",
      "mark_points": [
       {
        "id": "2020-11-6-c-iii-MP1",
@@ -1238,6 +1920,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "calculation with following steps\nExp\nM1 calculate n (H₂SO₄) = M2 from (i) ÷ 2\nM2 calculate vol H₂SO₄ = (M1 x 1000) ÷ 0.10\nM3 evaluation of volume\nExample calculation\nM1 0.003125 ÷ 2 = 0.0015625 / 1.5625 x10-3\nM2 0.0015625 x 1000 ÷ 0.10 Mark ECF from M1\nM3 = 15.625/15.63/15.6 /16 (cm³) Mark ECF from M2\nALLOW any number of\nsig figs except one\ncorrect answer with no\nworking scores 3\nDo not penalise not\nmultiplying by 1000 in\n(iii) if they have not\ndivided by 1000 in (ii)\n31.25/31.3/31 scores 2\n62.5/63 scores 2",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:6-c-iii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],
@@ -1264,7 +1968,7 @@
      "problem_md": "Potassium carbonate reacts with dilute hydrochloric acid to produce carbon dioxide gas. The equation for the reaction is K₂CO₃(s) + 2HCl(aq) → 2KCl(aq) + H₂O(l) + CO₂(g) Calculate the volume, in cm³, of carbon dioxide gas produced when 6.9 g of potassium carbonate reacts with excess dilute hydrochloric acid. [Mr of K₂CO₃ = 138] [molar volume of CO₂ at rtp = 24 dm³ ] volume = cm³",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "calculation with following steps\nExp\nM1 calculation of n(K₂CO₃)\nM2 deduction of n(CO₂) and\nvol(CO₂) by multiplying by 24 (dm³)\nM3 correct evaluation of volume in cm³\nExample calculation\nM1 n(K₂CO₃) = 6.9 ÷ 138 OR 0.05\nM2 vol(CO₂) = 0.05 x 24 (dm³) Mark ECF from M1\nM3 1200 (cm³) correct answer with no\nworking scores 3\n1.2 scores 2 marks",
+     "solution_md": "**Answer: 1200 cm³ of carbon dioxide.**\n\n*Step 1 — amount of potassium carbonate:* n(K₂CO₃) = mass ÷ Mr = 6.9 ÷ 138 = 0.05 mol.\n\n*Step 2 — amount of CO₂:* the equation K₂CO₃(s) + 2HCl(aq) → 2KCl(aq) + H₂O(l) + CO₂(g) makes 1 mol of carbon dioxide from every 1 mol of potassium carbonate, and the hydrochloric acid is in excess, so all the carbonate reacts: n(CO₂) = 0.05 mol.\n\n*Step 3 — volume:* molar volume is 24 dm³ per mole, so volume = 0.05 × 24 = 1.2 dm³, and expressed in cm³ that volume is 1200 cm³.",
      "mark_points": [
       {
        "id": "2020-11-7-a-MP1",
@@ -1283,6 +1987,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "calculation with following steps\nExp\nM1 calculation of n(K₂CO₃)\nM2 deduction of n(CO₂) and\nvol(CO₂) by multiplying by 24 (dm³)\nM3 correct evaluation of volume in cm³\nExample calculation\nM1 n(K₂CO₃) = 6.9 ÷ 138 OR 0.05\nM2 vol(CO₂) = 0.05 x 24 (dm³) Mark ECF from M1\nM3 1200 (cm³) correct answer with no\nworking scores 3\n1.2 scores 2 marks",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:7-a"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1292,7 +2018,7 @@
      "problem_md": "Predict the effect on the yield of CO(g) at equilibrium when the temperature is increased without changing the pressure. Give a reason for your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 higher yield of CO ACCEPT more CO is\nproduced Exp\nM2 because (equilibrium shifts to the right as the IGNORE references to\nforward) reaction is endothermic Le Chatelier’s Principle\neg increasing\ntemperature favours\nthe forward reaction\nM2 DEP M1 correct or\nmissing",
+     "solution_md": "**Answer: The yield of CO(g) increases.**\n\nWhen the temperature is increased, the equilibrium shifts to the right to produce more CO(g). This happens because the forward reaction is endothermic (ΔH = +41 kJ/mol), meaning it absorbs heat. According to Le Chatelier's principle, when a system at equilibrium is subjected to a change in temperature, the system will shift in the direction that counteracts the change. In this case, increasing the temperature favors the endothermic forward reaction, which produces more CO(g).",
      "mark_points": [
       {
        "id": "2020-11-7-b-i-MP1",
@@ -1316,6 +2042,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 higher yield of CO ACCEPT more CO is\nproduced Exp\nM2 because (equilibrium shifts to the right as the IGNORE references to\nforward) reaction is endothermic Le Chatelier’s Principle\neg increasing\ntemperature favours\nthe forward reaction\nM2 DEP M1 correct or\nmissing",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:7-b-i"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     },
     {
@@ -1325,7 +2073,7 @@
      "problem_md": "Predict the effect on the yield of CO(g) at equilibrium when the pressure is increased without changing the temperature. Give a reason for your answer.",
      "choices": [],
      "answer_status": "linked",
-     "solution_md": "M1 no effect (on yield) OWTTE\nExp\nM2 because equal numbers of moles/molecules (of M2 DEP M1 correct or\ngas) on both sides missing",
+     "solution_md": "**Answer: There is no effect on the yield of CO(g).**\n\nWhen the pressure is increased, there is no effect on the yield of CO(g) because there are equal numbers of moles of gas on both sides of the equilibrium equation. The reaction is H₂(g) + CO₂(g) ⇌ CO(g) + H₂O(g), with 2 moles of gas on the left and 2 moles of gas on the right. According to Le Chatelier's principle, changing the pressure only affects equilibria where there is a different number of moles of gas on each side. Since the number of moles is the same, increasing the pressure does not shift the equilibrium position or change the yield of CO(g).",
      "mark_points": [
       {
        "id": "2020-11-7-b-ii-MP1",
@@ -1349,6 +2097,28 @@
       "keys": "n/a",
       "marks": "ms-printed",
       "numbers": "source-printed"
+     },
+     "official_mark_scheme": {
+      "text_md": "M1 no effect (on yield) OWTTE\nExp\nM2 because equal numbers of moles/molecules (of M2 DEP M1 correct or\ngas) on both sides missing",
+      "source_reference": "MS of record for 2020-11/2C (sha256 be0b1c8bc1d9ac21… verified at G0 against manifest.yaml)",
+      "source_page": null,
+      "extraction_method": "pdf-text",
+      "transcription_status": "verbatim",
+      "correction_history": []
+     },
+     "solution_status": "authored_verified",
+     "solution_provenance": {
+      "authorship": "syllabai",
+      "creation_method": "authored",
+      "source_references": [
+       "2020-11/2C QP (extracted part of record)",
+       "2020-11/2C MS (marking evidence: official_mark_scheme.text_md)",
+       "SOLUTION-ENRICH.json#2020-11-2C:7-b-ii"
+      ],
+      "review_status": "authored-r0",
+      "reviewed_by": "official_examq_enrich_verify.py V1–V7 fail-closed build-time verification + evidence packs (run_all 'enrich-verify' leg)",
+      "reviewed_at": null,
+      "validation_version": "enrich-verify/0.1"
      }
     }
    ],

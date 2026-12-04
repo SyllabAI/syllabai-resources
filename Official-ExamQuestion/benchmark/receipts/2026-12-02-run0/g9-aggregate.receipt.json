@@ -1,0 +1,35 @@
+{
+ "receipt_schema": "syllabai.g9-aggregate-receipt/0.1",
+ "validator_version": "g9-aggregate/0.1",
+ "law": "F105 \u2014 overall PASS only when every mandatory leg and every required check completed successfully; NOT_RUN never promotes; delegated checks must be covered by green responsible legs",
+ "generated_utc": "2026-12-02T14:02:27Z",
+ "legs": {
+  "static-corpus": {
+   "receipt": "g9-static-corpus.receipt.json",
+   "present": true,
+   "leg_overall": "FAIL",
+   "validator_version": "g9-static-check/0.3",
+   "benchmark_version": 6
+  },
+  "static-bundles": {
+   "receipt": "g9-static-bundles.receipt.json",
+   "present": true,
+   "leg_overall": "PASS",
+   "validator_version": "g9-static-check/0.3",
+   "benchmark_version": 6
+  },
+  "rendered": {
+   "receipt": "../2026-11-26-run1/g9-render.receipt.json",
+   "present": true,
+   "leg_overall": "FAIL",
+   "validator_version": "g9-render-check/0.7",
+   "benchmark_version": 5
+  }
+ },
+ "load_notes": [],
+ "blocking_reasons": [
+  "leg static-corpus: FAIL",
+  "leg rendered: FAIL"
+ ],
+ "overall": "FAIL"
+}
