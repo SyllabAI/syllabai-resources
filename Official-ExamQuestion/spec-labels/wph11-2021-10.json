@@ -1,68 +1,10 @@
 {
  "schema": "syllabai.spec-labels/0.1",
- "note": "Mechanical spec-labels wave 1 (labels only; G6 re-validates against the SME spec registry of record, blob 56b3c64e, sha256 5f920035…). Codes are harvested exclusively from the SME harvest's own part-level spec_point_ids, joined by source-paper provenance (series/paper/question/part exact against the official part_number, mark equality, text-agreement check), resolved via the registry's resolved_code (151-code closed vocabulary). Upstream validation disclosure carried as-is: AI_VALIDATED (operator-delegated chain); HUMAN_VALIDATED reserved for human review. No LLM-authored codes: parts whose SME ids are unresolved (no-guess allowlist), whose official part is sub-split beyond the SME letter, or that fail any join check stay pending-llm — nothing invented.",
- "wave": 1,
+ "wave": 2,
  "parts": {
   "1": [
    "2",
    "3"
-  ],
-  "10": [
-   "9"
-  ],
-  "11(a)": [
-   "18"
-  ],
-  "11(b)": [
-   "20",
-   "19"
-  ],
-  "12(a)": [
-   "14"
-  ],
-  "12(b)": [
-   "14",
-   "13"
-  ],
-  "13(a)": [
-   "8"
-  ],
-  "14(a)": [
-   "29"
-  ],
-  "14(c)": [
-   "30"
-  ],
-  "15": [
-   "27",
-   "12"
-  ],
-  "16(a)": [
-   "5"
-  ],
-  "16(b)": [
-   "5"
-  ],
-  "18(a)": [
-   "21"
-  ],
-  "18(b)": [
-   "21"
-  ],
-  "18(c)": [
-   "19",
-   "21"
-  ],
-  "18(d)": [
-   "22"
-  ],
-  "19(a)": [
-   "16",
-   "15"
-  ],
-  "19(b)": [
-   "16",
-   "15"
   ],
   "2": [
    "12"
@@ -92,6 +34,95 @@
   ],
   "9": [
    "25"
+  ],
+  "10": [
+   "9"
+  ],
+  "11(a)": [
+   "18"
+  ],
+  "11(b)": [
+   "20",
+   "19"
+  ],
+  "12(a)": [
+   "14"
+  ],
+  "12(b)": [
+   "14",
+   "13"
+  ],
+  "13(a)": [
+   "8"
+  ],
+  "13(b)(i)": [
+   "5",
+   "9"
+  ],
+  "13(b)(ii)": [
+   "1"
+  ],
+  "13(b)(iii)": [
+   "1"
+  ],
+  "14(a)": [
+   "29"
+  ],
+  "14(b)(i)": [
+   "31"
+  ],
+  "14(b)(ii)": [
+   "31"
+  ],
+  "14(c)": [
+   "30"
+  ],
+  "15": [
+   "27",
+   "12"
+  ],
+  "16(a)": [
+   "5"
+  ],
+  "16(b)": [
+   "5"
+  ],
+  "17(a)(i)": [
+   "25"
+  ],
+  "17(a)(ii)": [
+   "9"
+  ],
+  "17(b)(i)": [
+   "10"
+  ],
+  "17(b)(ii)": [
+   "24"
+  ],
+  "17(b)(iii)": [
+   "25"
+  ],
+  "18(a)": [
+   "21"
+  ],
+  "18(b)": [
+   "21"
+  ],
+  "18(c)": [
+   "19",
+   "21"
+  ],
+  "18(d)": [
+   "22"
+  ],
+  "19(a)": [
+   "16",
+   "15"
+  ],
+  "19(b)": [
+   "16",
+   "15"
   ]
- }
+ },
+ "note": "LLM spec-labels wave 2 (labels only; G6 re-validates against the SME spec registry of record). Operator-authorized LLM-labeling wave for the 834 pending-llm parts (Discord DM directive 'LLM-labeling wave for the 834', 2026-12-11T15:59:08Z, trace f182a843d30364db757d2fb4f1fc9680). Codes drawn exclusively from the 151-code closed vocabulary of SME-ExamQuestion/ial-physics-19/spec_point_resolution.json; the F-IAL-6 unit law forbids every code whose registry unit attribution is known and != 1. Wave-1 mechanical provenance-join labels carried unchanged (24/26/25 parts); wave-2 labels are AI_VALIDATED (operator-delegated chain; HUMAN_VALIDATED reserved for human review). Parts with no confident lawful match stay honest pending-llm \u2014 nothing invented. Relanded of record as RUN-051 from the surviving authored fragments after the sandbox-recycle loss of the RUN-050 commit 7d860934."
 }
