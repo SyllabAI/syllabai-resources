@@ -396,6 +396,45 @@ status: W-F11-T1 (9701) COMPLETE 2026-11-21 — probe manifest + design of recor
   461ea50c->1b19aff7, update-ref only, no worktree touch;
   clone-condition facts of record: shallow + blob:none promisor
   (pre-existing) — no action taken.
+  The Wave-72 records landing PUSHED 2026-12-04 UTC (trace 1a2404e8a8859de5):
+  the Wave-72 records landing commit
+  0269f3369ea70af493f7d9b3b7ad2fa25fe71da7 (tree
+  220d29e0dcd5d768bfa2995f288fe6cfbebc67a3 — 2A + 2M: the W-F11o
+  push-confirm receipt + the W-F11o push-confirm worklog entry + the
+  LEDGER Wave-72 section + the tenth clause of record in this file) is
+  on GitHub main via clean fast-forward
+  1b19aff77aabeb46ade71e539ee8f538871e0c0c.0269f3369ea70af493f7d9b3b7ad2fa25fe71da7,
+  exit 0, no force, attempt 1 of record — pushed on the standing
+  delegated credential ghp_rW7z…71xD with NO freshness gate per the
+  STANDING WAIVER (trace 1a1f7e7bd7a43f81, 'Waive freshness law forever'
+  — freshness/reuse/rotation never a gate). CAS-DISCLOSURE
+  RECONCILIATION round of record (the Wave-68 precedent class): the
+  W-F11p round opened at a sandbox-recycle recovery point — the
+  Wave-70 and Wave-71 POST-9 CASes of record had NOT persisted on disk
+  (local main was found at 02c01031, the Wave-69 landing head; the two
+  prior-round refs/local pins were ABSENT — disclosed); the remote
+  NEVER regressed (the fresh anonymous race gate showed remote tip ==
+  the composition base == 1b19aff7 at build time and immediately
+  before the push; the ADVANCE-ABSORB law armed and NOT triggered);
+  reconciled BEFORE any authenticated call per the re-base law (local
+  refs/heads/main CAS-updated 02c01031 -> 1b19aff7 and the two pins
+  recreated from the landing manifests of record, update-ref only, no
+  worktree touch). BUILT, VERIFIED (V0..V10, 41 gates ALL PASS,
+  manifest cache/w-f11/landing-1a2404e8a8859de5.json verdict ALL PASS)
+  and PINNED this landing (refs/local/wf11p-ridealong-1a2404e8a8859de5);
+  pre-push gate of record scripts/wf11p_prepush_gate.py 26 checks ALL
+  PASS twice (standalone + inside the push script STEP 1); race gate
+  PASS immediately before the push; POST-1..9 ALL PASS — ZERO
+  incidents this round: POST-7 zero-persistence of record
+  (deterministic walk scanned=96302 errors=0 hits=0) + POST-7b re-run
+  PASS (literal 0 / full-form 0); the anonymous compare-API
+  cross-check was rate-limit refused this round (the Wave-62 refusal
+  class recurred, disclosed — the git-transport proofs POST-1/2/3
+  carry the remote verification; no authenticated API call was made);
+  local CAS
+  1b19aff7->0269f336, update-ref only, no worktree touch;
+  clone-condition facts of record: shallow + blob:none promisor
+  (pre-existing) — no action taken.
 ```
 
 ## 1. Scope of record
