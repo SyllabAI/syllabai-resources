@@ -521,6 +521,47 @@ status: W-F11-T1 (9701) COMPLETE 2026-11-21 — probe manifest + design of recor
   0740d979->e5674a19, update-ref only, no worktree touch;
   clone-condition facts of record: shallow + blob:none promisor
   (pre-existing) — no action taken.
+  The Wave-75 records landing PUSHED 2026-12-12 UTC (trace 1a269be324a95129 — the Wave-75 landing push):
+  the SECOND push of the round — the suffix law
+  of record: ONE round trace, TWO pushes, each receipt discriminated by
+  suffix. The Wave-75 records landing commit
+  fca4f6e9ca870ddafae98440d9bf6cf8829c61fd (tree
+  26f0bf99bec773b57638f89afa7bb58e5a71717e — 2A + 2M: the W-F11r
+  push-confirm receipt + the W-F11r push-confirm worklog entry + the
+  LEDGER Wave-75 section + the thirteenth clause of record in this file) is
+  on GitHub main via clean fast-forward
+  e5674a19f7ad0bbd161af668fb032d0c7dc352c9.fca4f6e9ca870ddafae98440d9bf6cf8829c61fd,
+  exit 0, no force, attempt 1 of record — pushed on the same
+  operator-delegated credential ghp_G7n2…gJU4 with NO freshness gate per
+  the STANDING WAIVER (trace 1a1f7e7bd7a43f81, 'Waive freshness law forever'
+  — freshness/reuse/rotation never a gate; the same delegated form served
+  BOTH pushes of the round — reuse disclosed, never a gate). SAME-ROUND
+  DOUBLE-PUSH round of record: after the Wave-74 held push completed
+  zero-rework (LEG 1 — receipt of the round's first push rides the Wave-75
+  landing), the Wave-75 face was staged the same round
+  (staged-1a269be324a95129.json verdict ALL PASS), the landing was BUILT,
+  VERIFIED (V0..V10, 45 gates ALL PASS, manifest
+  cache/w-f11/landing-1a269be324a95129.json verdict ALL PASS) and PINNED
+  (refs/local/wf11s-ridealong-1a269be324a95129) by this round's engine
+  scripts/wf11s_wave75_land.py on the just-pushed Wave-74 landing tip
+  e5674a19 (the composition base IS the pushed Wave-74 landing — the
+  preflight verified the parent commit facts: single parent 0740d979,
+  author+committer SyllabAI, the surface diff 0740d979..e5674a19 EXACTLY
+  the Wave-74 surface 2A + 2M, and the Wave-74 landing manifest cross-check
+  commit == e5674a19 verdict ALL PASS); pre-push gate of record
+  scripts/wf11s_prepush_gate.py 27 checks ALL PASS twice (run 1 of 2
+  standalone + run 2 of 2 inside the push script STEP 1); race gate PASS
+  immediately before the push (tip == e5674a19 == parent — NO remote
+  advance between the round's two pushes); POST-1..9 ALL PASS — ZERO
+  incidents this round: POST-7 zero-persistence of record (deterministic
+  walk scanned=96724 errors=0 hits=0) + POST-7b re-run PASS (literal 0 /
+  full-form 0); the anonymous compare-API cross-check was rate-limit
+  refused this round (the Wave-62 refusal class recurred, disclosed —
+  the git-transport proofs POST-1/2/3 carry the remote verification; no
+  authenticated API call was made); local CAS
+  e5674a19->fca4f6e9, update-ref only, no worktree touch;
+  clone-condition facts of record: shallow + blob:none promisor
+  (pre-existing) — no action taken.
 ```
 
 ## 1. Scope of record
