@@ -480,6 +480,47 @@ status: W-F11-T1 (9701) COMPLETE 2026-11-21 — probe manifest + design of recor
   ffc84929->f4ef7b04, update-ref only, no worktree touch;
   clone-condition facts of record: shallow + blob:none promisor
   (pre-existing) — no action taken.
+  The Wave-74 records landing PUSHED 2026-12-12 UTC (trace 1a269be324a95129):
+  the Wave-74 records landing commit
+  e5674a19f7ad0bbd161af668fb032d0c7dc352c9 (tree
+  74e77f14c9f68883a8f2881bddcd39a8287aa212 — 2A + 2M: the W-F11q
+  push-confirm receipt + the W-F11q push-confirm worklog entry + the
+  LEDGER Wave-74 section + the twelfth clause of record in this file) is
+  on GitHub main via clean fast-forward
+  0740d979fdcd44973acb01eaae7a72847b2f4fcf.e5674a19f7ad0bbd161af668fb032d0c7dc352c9,
+  exit 0, no force, attempt 1 of record — pushed on the operator-delegated
+  credential ghp_G7n2…gJU4 with NO freshness gate per the STANDING WAIVER
+  (trace 1a1f7e7bd7a43f81, 'Waive freshness law forever' —
+  freshness/reuse/rotation never a gate; the same delegated form served
+  the Wave-60 push of record — reuse disclosed, never a gate). HELD-PUSH
+  COMPLETION round of record: the landing was BUILT, VERIFIED (V0..V10,
+  45 gates ALL PASS, manifest cache/w-f11/landing-1a269a9182a70095.json
+  verdict ALL PASS) and PINNED
+  (refs/local/wf11r-ridealong-1a269a9182a70095) in the prior round with
+  the push HELD (no credential delegated then — the push-held precedent
+  class; ADVANCE-ABSORB TWICE that round: the remote advanced f4ef7b04
+  -> c30cb5a6 = the SIX GitHub web-flow PR merges #380..#385 the Videos
+  lane P24..P26 chain 13 commits, then -> 0740d979 = the SEVENTH merge
+  #386 videos/p26-closeout 2 commits — SEVEN merges, 15 commits
+  cumulative; both advances linear, our Wave-73 landing f4ef7b04 ON the
+  first-parent chain; the surface diff restricted to LEDGER.md + tasks/
+  + receipts/ EMPTY both times; reconciled BEFORE any authenticated call
+  — local main CAS'd to 0740d979, update-ref only, no worktree touch) —
+  THIS round executed the push zero-rework the moment the operator
+  delegated the credential: the pinned landing pushed verbatim. Pre-push
+  gate of record scripts/wf11r_prepush_gate.py 27 checks ALL PASS twice
+  (run 1 of 2 standalone in the build round + run 2 of 2 inside the push
+  script STEP 1 at push time); race gate PASS immediately before the
+  push (tip == 0740d979 == parent); POST-1..9 ALL PASS — ZERO incidents
+  this round: POST-7 zero-persistence of record (deterministic walk
+  scanned=96709 errors=0 hits=0) + POST-7b re-run PASS (literal 0 /
+  full-form 0); the anonymous compare-API cross-check was rate-limit
+  refused this round (the Wave-62 refusal class recurred, disclosed —
+  the git-transport proofs POST-1/2/3 carry the remote verification; no
+  authenticated API call was made); local CAS
+  0740d979->e5674a19, update-ref only, no worktree touch;
+  clone-condition facts of record: shallow + blob:none promisor
+  (pre-existing) — no action taken.
 ```
 
 ## 1. Scope of record
