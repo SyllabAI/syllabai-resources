@@ -1,6 +1,6 @@
 {
  "schema": "syllabai.official-paper-questions.validation/0.2",
- "generated_utc": "2026-11-26T10:10:36Z",
+ "generated_utc": "2026-12-11T17:10:33Z",
  "series": "2025-10",
  "paper": "01A",
  "gates": [
@@ -77,7 +77,7 @@
   {
    "gate": "G6-registry-codes",
    "status": "PASS",
-   "summary": "all emitted codes ∈ spec_point_resolution registry (151 codes) or documented gaps→review; 33 parts pending-llm tagging; 0 parts no-spec-point (terminal, documented per part)",
+   "summary": "all emitted codes ∈ spec_point_resolution registry (151 codes) or documented gaps→review; 1 parts pending-llm tagging; 0 parts no-spec-point (terminal, documented per part)",
    "details": {
     "violations": [],
     "allowed_gaps": []
@@ -199,7 +199,7 @@
   "qp": {
    "applied": 2,
    "fffc_stripped": 0,
-   "table_sha256": "f0ed178d0b1e16997e440602e991d50cb3c4e94b27ee61c618fb5f448f7fa965",
+   "table_sha256": "653681a982ff35ecd1f581742ef5d55cd6babe4644cb9c8422d60b3429742b34",
    "rules": [
     {
      "line": 296,
@@ -214,7 +214,7 @@
   "ms": {
    "applied": 0,
    "fffc_stripped": 0,
-   "table_sha256": "f0ed178d0b1e16997e440602e991d50cb3c4e94b27ee61c618fb5f448f7fa965",
+   "table_sha256": "653681a982ff35ecd1f581742ef5d55cd6babe4644cb9c8422d60b3429742b34",
    "rules": []
   }
  },
@@ -252,9 +252,9 @@
  "mcq_keys_applied": [],
  "ms_link_overrides_applied": [],
  "spec_tagging": {
-  "tagged": 0,
+  "tagged": 32,
   "parts": 33,
-  "pending_llm": 33,
+  "pending_llm": 1,
   "no_spec_point": 0
  }
 }

@@ -1363,3 +1363,49 @@ absorbed the W-F11o records advance 1b19aff7→0269f336 after rewind strike #33 
 composition 7479654c) — upstream content absorbed byte-identical except the 10 disclosed overlap
 files; census re-verified 27/27 GREEN 909/909; the push executes this round on the operator's
 re-transited standing delegated credential (env-only transit, value withheld from records).
+
+## Verdict (Wave AS reland, RUN-051 — 2026-12-12)
+
+**Wave AS — the operator-authorized LLM spec-labels wave 2 — is RELANDED of
+record.** The RUN-050 execution (2026-12-11, directive "LLM-labeling wave for
+the 834", trace `f182a843d30364db757d2fb4f1fc9680`) committed
+`t-oeq-ial-physics-1/wave-as` @ `7d860934` (parent `d97bddaa`) but was never
+pushed; the 2026-12-11→12 sandbox recycle restored the clone to its committed
+state and the commit objects were lost — the third recycle-loss class for this
+lane (after RUN-001/Wave-A and the rewind strikes). The surviving substrate
+(the RUN-050 receipt/review/post-census record set, the re-runnable drivers,
+the 15 surviving authored batch fragments covering exactly 764 parts
+per-slice-consistent with the filed post-census, and the byte-law-verified
+registry copy) re-derived the wave end-to-end:
+
+- **Base of record re-verified at the upstream tip** (`9bc3e852`): lane census
+  27 slices, tagged 75 / pending-llm 834 / no_spec_point 0, authored_verified
+  909 — the d97bddaa-equivalent lane state (the recorded parent commit's
+  objects were unrecoverable; fetch-by-SHA refused by the server; the base
+  census match is the disclosed mitigation).
+- **The labels of record are the surviving authored fragments** — the same
+  764 part-level decisions, re-assembled fail-closed (every key a real
+  pending-llm part_number, every code ∈ the 151-code registry, F-IAL-6 unit
+  law clean, 0 errors before any write; the 70 omissions stay honest
+  pending-llm — nothing invented). Measured emissions of record: **1,128
+  wave-2 (+96 wave-1 carried)** across 29 distinct codes; the RUN-050
+  receipt's "code_emissions": 1774 figure is NOT reproducible from the
+  surviving fragments and stands disclosed as an unreconciled receipt-figure
+  discrepancy — the measured values supersede.
+- **Tranche re-run of record: 27/27 GREEN** under the explicit-mount driver
+  (rulegen --apply + converter v0.38.0 + lane SOLUTION-ENRICH.json mounted),
+  8/8 gates per slice, N-controls 9/9 DETECTED per slice, G6 27/27 PASS.
+- **Post-census CLEAN**: lane-total tagging **tagged 839 (75 wave-1 + 764
+  wave-2) / pending_llm 70 / no_spec_point 0**, authored_verified 909/909
+  untouched, topic.json deltas all in the disclosed classes (spec fields +
+  stamps), questions.md content unchanged, rules byte-identical at 765 rules
+  (27 wave_meta timestamps only). The specimen labels file of record is
+  `wph11-None.json` per the converter's labels-stem law (the RUN-050 lesson,
+  now structural in the reland assembly).
+- **Review/merge wave of record**: the operator directive "① review/merge of
+  wave-as" (Discord DM, 2026-12-11T16:40:27Z, external_msg_id
+  1580987641413767240, trace `e2cecd5a89cdf124e02a885d72fb3784`). The reland
+  commit carries the full wave; the push/merge itself executes only under a
+  fresh scoped override + env-only PAT transit (the credential law; the
+  2026-12-05 rotation advisory still stands) — author does not self-merge
+  absent the transit.
