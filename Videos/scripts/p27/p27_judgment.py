@@ -98,8 +98,8 @@ TERM_MAP = json.load(open(TERM_MAP_PATH))
 
 def apply_term_map(title):
     t = title or ""
-    for pat, rep in TERM_MAP["phraseRules"]:
-        t = re.sub(pat, rep, t, flags=re.I)
+    for rule in TERM_MAP["phraseRules"]:
+        t = re.sub(rule["pat"], rule["rep"], t, flags=re.I)
     return t
 
 # ---------------------------------------------------------------- spine parses
@@ -236,6 +236,41 @@ TRANSFORM_FAMILY = {
     "describe": {"5.2M"},
 }
 
+# the P27 run-1 frame guards of record (the audit trail)
+RE_MATRIX = re.compile(r"\bmatrix|\bmatrices\b", re.I)
+RE_3D = re.compile(r"\b3d\b|three-dimension", re.I)
+RE_MEASURES = re.compile(r"\barea\b|\bperimeter\b", re.I)
+RE_CALC = re.compile(r"derivativ|differentiat|calculus|tangent|secant|extrema|extremum|logarith|\bln\b|\bmax\b|\bmin\b|integral|integrat|synthetic|settlement", re.I)
+RE_PLOT_FRAME = re.compile(r"\bplot|\bdraw|sketch", re.I)
+CALC_POINTS_H = {"2.8B", "2.2A", "2.2E", "3.3G"}
+
+def frame_check(course, code, title):
+    """The P27 run-1 audit frame guards (each is a disclosed wrong-class correction):
+    (1) the F no-calculus frame — every calculus/log/optimisation face is off-spine
+        on the Foundation course;
+    (2) the H calculus-frame polysemy guard on the interval-convention/expansion/
+        straight-line-gradient points (the 'closed interval max-min' and 'expand a
+        logarithmic expression using the product rule' classes);
+    (3) the function-algebra flood guard on F 3.3I (df('function')==1 on the F
+        spine — the P25 subject-name df1-flood law analog; the bind needs a
+        plot/draw/sketch frame token);
+    (4) the matrix/3D/measures frames on the 5.2 family (the matrix-transformation,
+        rotating-2D-in-3D and area-perimeter-of-enlarged-shapes classes)."""
+    if course == MAF and RE_CALC.search(title):
+        return "off-spine calculus/log frame (the F no-calculus frame guard — the P27 run-1 audit class)"
+    if course == MAH and code in CALC_POINTS_H and RE_CALC.search(title):
+        return "calculus-frame polysemy class (the P27 2.8B/2.2A/2.2E/3.3G frame guard — the run-1 audit class)"
+    if course == MAF and code == "3.3I" and not RE_PLOT_FRAME.search(title):
+        return "function-algebra flood class (the F 3.3I plot-frame guard — df('function')==1 on the F spine, the P25 subject-name df1-flood law analog; the run-1 audit class)"
+    if code.startswith("5.2"):
+        if RE_MATRIX.search(title):
+            return "matrix-transformation frame (the A-level/further-maths matrix class — no matrix content in the 4MA1 spine; the run-1 audit class)"
+        if RE_3D.search(title):
+            return "3D-rotation frame (the rotating-2D-shapes-in-3D class — no 3D content in the 4MA1 spine; the run-1 audit class)"
+        if RE_MEASURES.search(title):
+            return "measures-after-enlargement frame (the area-perimeter-of-enlarged-shapes class — no such spine point; the run-1 audit class)"
+    return None
+
 def family_of(title):
     """The transformation-type candidates of the title (route-table key)."""
     t = apply_term_map(title).lower()
@@ -264,7 +299,7 @@ def transform_route(tt, title, pts_by_code, df, bound_set):
         cands |= {c for c in TRANSFORM_FAMILY[f] if c in pts_by_code}
     if not cands:
         return None
-    TYPE_STEMS = {"rotation", "rotat", "reflect", "reflection", "mirror", "translation",
+    TYPE_STEMS = {"rotation", "rotat", "rotate", "reflect", "reflection", "mirror", "translation",
                   "translate", "translating", "enlargement", "enlarge", "transformation"}
     scored = []
     for code in cands:
@@ -378,6 +413,7 @@ for slug in sorted(POOL_COURSES):
             skip(prov, vid, title, "intra-P27 duplicate upload (first pool of record keeps the disposition)")
             continue
         kept = False
+        frame_rsns = []
         for course in POOL_COURSES[slug]:
             if kept:
                 break
@@ -395,6 +431,10 @@ for slug in sorted(POOL_COURSES):
             bm = best_point_match(tt, tb, toks_by_code, bigrams_by_code, df, bound[course])
             if bm:
                 code, conf, agree, kind = bm
+                fr = frame_check(course, code, title)
+                if fr:
+                    frame_rsns.append(fr)
+                    continue
                 route(course, vid, prov, [code], conf,
                       f"topic-lecture gate ({kind} route of the committed P24 ladder, unique best {code}): evidence {sorted(w for w in agree)}")
                 routed_ids.add(vid); kept = True
@@ -404,6 +444,10 @@ for slug in sorted(POOL_COURSES):
                 tr = transform_route(tt, title, toks_by_code, df, bound[course])
                 if tr:
                     code, conf, agree, kind = tr
+                    fr = frame_check(course, code, title)
+                    if fr:
+                        frame_rsns.append(fr)
+                        continue
                     route(course, vid, prov, [code], conf,
                           f"transformation-route table (the P27 section map of record, {kind}, unique best {code} inside the type family): evidence {sorted(w for w in agree)}")
                     routed_ids.add(vid); kept = True
@@ -415,7 +459,7 @@ for slug in sorted(POOL_COURSES):
                 rsn = gate_skip_reason(title, course)
                 if rsn:
                     break
-            skip(prov, vid, title, rsn or "no honest binding at the committed bar (the P24 distinctive-token ladder: no unique-best token agreement at the >=3-token/df1 shape; the transformation route fired only with a qualifier and a unique best)")
+            skip(prov, vid, title, rsn or (frame_rsns[0] if frame_rsns else None) or "no honest binding at the committed bar (the P24 distinctive-token ladder: no unique-best token agreement at the >=3-token/df1 shape; the transformation route fired only with a qualifier and a unique best)")
 
 # ---------------------------------------------------------------- disposition
 pool_counts = {}
