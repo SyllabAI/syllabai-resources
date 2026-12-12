@@ -2883,3 +2883,110 @@ Official-Specifications/cie-igcse-physics-2023-2025/, cover_code 0625,
 fidelity polish quota-walled; INTEGRATED/LIVE remains the v2-repo/DB
 lever, not this repo's write face. This section lands with the next
 records landing (append-only convention).
+
+---
+
+## Wave 77 — the Wave-76 records landing is on main: the fourteenth 9701
+task-file clause enters the remote record (trace 1a26a3efcf6b5465 — the
+held-push completion round)
+
+The Wave-76 records landing commit of record
+ca24cd8610e7e21ce3df4f5b2da0e26218fb2093 (tree
+e4c6910ca39dc8e39f0c6b6ffe0fc82cdf633646 — 2A + 2M: the W-F11s
+push-confirm receipt (the second-push receipt of the prior round — the
+Wave-75 landing push, the suffix law) + the W-F11s push-confirm worklog
+entry + the LEDGER Wave-76 section + the fourteenth clause of record in
+tasks/W-F11-cie-9701-book-join.md)
+is on GitHub main via clean fast-forward
+ce6e4465bb923102cf3f407f96a9106206f3e8b5.ca24cd8610e7e21ce3df4f5b2da0e26218fb2093,
+exit 0, no force, attempt 1 of record — pushed under trace
+1a26a3efcf6b5465 (2026-12-12; operator-delegated credential, the STANDING
+WAIVER trace 1a1f7e7bd7a43f81 'Waive freshness law forever' in force —
+no freshness gate; credential of record ghp_Ahd1…sHjL — a FRESH
+delegation, the first push of record served by this form; the push
+executed via one-shot credential-helper injection — the token never
+entered any URL, file, config, receipt, ref or script).
+ROUND CONTEXT of record: a PUSH-HELD COMPLETION cycle — the Wave-76
+landing was BUILT, VERIFIED (V0..V10, 45 gates ALL PASS across the three
+compositions of record, manifest
+cache/w-f11/landing-1a26a22356266af9.json verdict ALL PASS) and PINNED
+(refs/local/wf11t-ridealong-1a26a22356266af9) in the PRIOR round trace
+1a26a22356266af9 with the push HELD per the Wave-74 push-held precedent
+class on the operator's explicit order 'follow the Wave-74 precedent'
+(no credential delegated then; receipt
+cache/w-f11/EXEC-1a26a22356266af9-push-held.json outcome
+WAVE76_LANDING_BUILT_VERIFIED_PINNED__PUSH_ORDERED_READY_AND_HELD__NO_CREDENTIAL_DELEGATED__REWIND_RECOVERED__ADVANCE_ABSORBED_MIDROUND__ZERO_INCIDENTS),
+and the push executed ZERO-REWORK the moment the operator delegated the
+credential this round (the race gate held tip == ce6e4465 == parent — NO
+remote advance between the held composition and the push). BUILD-ROUND
+HISTORY of record (all BEFORE any authenticated call per the re-base
+law): the rewind-recovery first (the sandbox recycle rewound the LOCAL
+disk only — the four Wave-74/75 round records lost locally, re-recorded
+verbatim; the remote NEVER regressed, fresh anonymous ls-remote ==
+fca4f6e9 == our Wave-75 landing at round start), then the mid-round
+ADVANCE-ABSORB (the remote advanced fca4f6e9 -> ce6e4465 — the GitHub
+web-flow PR-#389 merge videos/p27-closeout, TWO parents fca4f6e9 +
+4ad753b5, our Wave-75 landing the FIRST parent, the surface diff
+fca4f6e9..ce6e4465 restricted to LEDGER.md + tasks/ + receipts/ EMPTY,
+the blob pins byte-identical at the fresh tip; attempt-1 landing 2ae1eaba
+composed on fca4f6e9 DISCARDED; recomposed deterministically on ce6e4465
+by the engine scripts/wf11t_wave76_land.py — first pass cec19e86 with
+one stale gate LABEL disclosed, then the FINAL ca24cd86, IDENTICAL
+tree/parent/surface, only the commit timestamp differs). COMPOSITION
+BASE of record: the absorbed PR-#389 merge tip ce6e4465 — the preflight
+verified the parent commit facts (TWO parents fca4f6e9 + 4ad753b5, our
+Wave-75 landing FIRST, the first-parent-chain membership of f4ef7b04)
+and the Wave-76 staged-face composed pins held BYTE-EXACT across all
+three compositions (LEDGER 275981B sha256 5efcc428… blob 1b759045… /
+9701 task 42502B sha256 401a5d52… blob 1a185051…). The pre-push gate of
+record scripts/wf11t_prepush_gate.py: 27 checks ALL PASS twice (run 1 of
+2 standalone in the held round on the FINAL pin + run 2 of 2 inside the
+push script STEP 1 this round) — pin/parent/tree pins, the parent-is-
+the-PR-#389-merge shape check AND the first-parent-chain membership of
+f4ef7b04, identity SyllabAI <hussaina269a@gmail.com>, P4 message ==
+staged composer BYTE-IDENTICAL, braces=0 flaw-guard, surface exactly
+2A + 2M, blob pins + sha256 dual pins, orphan 4504523b non-ancestry +
+5-path blob identity vs the deea76f2 supersession anchor, local main ==
+the ADVANCE-ABSORB reconciled state of record, remote stability twice;
+the item-(a) script wf11g_verify_orphan_pins.sh NOT re-run (disclosed —
+its pinned remote-tip expectation 4f68a838 predates the advances; the
+orphan/identity proofs carried by the engine gates + pre-push gate P8
+for the current lineage). POST-1..9 ALL PASS — ZERO incidents this
+round: POST-7 zero-persistence of record (the deterministic python walk
+scripts/wf11f_post7_scan.py across /home/z/my-project + HOME excluding
+.git — scanned=96743 errors=0 hits=0) + POST-7b belt-and-braces re-run
+PASS (literal-token files 0, full-form-token files 0); the Wave-64
+remediation holds. The anonymous compare-API cross-check was rate-limit
+refused this round (the Wave-62 refusal class recurred, disclosed — the
+git-transport proofs POST-1/2/3 carry the remote verification; no
+authenticated API call was made). Local CAS
+ce6e4465->ca24cd86, update-ref only, no worktree touch;
+clone-condition facts of record: shallow + blob:none promisor
+(pre-existing) — no action taken. THE 9701 TASK-FILE CLAUSE CHAIN
+CONTINUES ON MAIN: the fourteenth clause of record (PUSHED 2026-12-12
+UTC trace 1a269be324a95129 — the Wave-75 landing push, the suffix-law
+full marker) is on main, and the FIFTEENTH clause — for ca24cd86 — rides
+the next landing (draft cache/w-f11/wf11u-task-push-clause.md, anchor:
+the 3-line tail of the fourteenth clause block, verified against the
+ca24cd86 task blob 1a185051 exactly-once; the fifteenth clause's marker
+'PUSHED 2026-12-12 UTC (trace 1a26a3efcf6b5465)' is keyed exactly-once —
+a SINGLE-push round, NO discriminator suffix needed; 'PUSHED
+2026-12-12 UTC' goes to total 3 after the edit (2 before it); the
+fifteenth clause cites the round trace exactly 1 time (the marker), zero
+receipt-filename citations — trace total 1 after the edit (0 before it).
+Queue state (honest): W-F11-T2 (the 9701
+join build) NOT STARTED — it follows as its own ordered wave on the v1
+corpus; the 0625 join NOT STARTED (D-2 ligature-loss class 488
+occurrences, the N-1 folding law applies; spec basis pinnable at tip:
+Official-Specifications/cie-igcse-physics-2023-2025/, cover_code 0625,
+61 pages, sha1 794defb5…); YBI11 stays honest-blocked on sourcing
+(operator purchases, never agent-fetches, W-F7-T1 section 7 law); the
+17 unmatched 9702 chapters stay honest NO_TOPIC_MAPPING rows; LLM
+fidelity polish quota-walled; INTEGRATED/LIVE remains the v2-repo/DB
+lever, not this repo's write face. PRODUCT-LAYER note of record: syllab-
+ai.com ALREADY renders the parsed specifications attached to each course
+page — the spec-viewing improvement goal targets the EXISTING site
+rendering and the upstream parse quality; the untracked specviewer/
+prototype + scripts/specviewer_build_data.py stay out of the records
+lane pending the operator's product-round direction. This section lands
+with the next records landing (append-only convention).

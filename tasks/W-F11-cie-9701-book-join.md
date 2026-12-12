@@ -562,6 +562,46 @@ status: W-F11-T1 (9701) COMPLETE 2026-11-21 — probe manifest + design of recor
   e5674a19->fca4f6e9, update-ref only, no worktree touch;
   clone-condition facts of record: shallow + blob:none promisor
   (pre-existing) — no action taken.
+  The Wave-76 records landing PUSHED 2026-12-12 UTC (trace 1a26a3efcf6b5465):
+  the HELD-PUSH COMPLETION of record — the landing was BUILT, VERIFIED
+  (V0..V10, 45 gates ALL PASS across the three compositions of record,
+  manifest cache/w-f11/landing-1a26a22356266af9.json verdict ALL PASS) and
+  PINNED (refs/local/wf11t-ridealong-1a26a22356266af9) in the PRIOR round
+  trace 1a26a22356266af9 with the push HELD per the Wave-74 push-held
+  precedent class on the operator's explicit order 'follow the Wave-74
+  precedent' (no credential delegated then), and the push executed
+  ZERO-REWORK the moment the operator delegated a fresh credential. The
+  Wave-76 records landing commit
+  ca24cd8610e7e21ce3df4f5b2da0e26218fb2093 (tree
+  e4c6910ca39dc8e39f0c6b6ffe0fc82cdf633646 — 2A + 2M: the W-F11s
+  push-confirm receipt + the W-F11s push-confirm worklog entry + the
+  LEDGER Wave-76 section + the fourteenth clause of record in this file)
+  is on GitHub main via clean fast-forward
+  ce6e4465bb923102cf3f407f96a9106206f3e8b5.ca24cd8610e7e21ce3df4f5b2da0e26218fb2093,
+  exit 0, no force, attempt 1 of record — the composition base IS the
+  absorbed PR-#389 web-flow merge tip ce6e4465 (TWO parents fca4f6e9 +
+  4ad753b5, our Wave-75 landing the FIRST parent; the build round's
+  mid-round ADVANCE-ABSORB: attempt 1 composed on fca4f6e9 was DISCARDED
+  on the advance, recomposed deterministically on ce6e4465 per the
+  re-base law from the blob-pinned anchors by the engine
+  scripts/wf11t_wave76_land.py — first pass cec19e86 with one stale gate
+  LABEL disclosed, then the FINAL composition, identical
+  tree/parent/surface, only the commit timestamp differs; all BEFORE any
+  authenticated call). Pre-push gate of record
+  scripts/wf11t_prepush_gate.py 27 checks ALL PASS twice (run 1 of 2
+  standalone in the held round on the FINAL pin + run 2 of 2 inside the
+  push script STEP 1 this round); race gate PASS immediately before the
+  push (tip == ce6e4465 == parent — NO remote advance between the held
+  composition and the push); POST-1..9 ALL PASS — ZERO incidents:
+  POST-7 zero-persistence of record (deterministic walk scanned=96743
+  errors=0 hits=0) + POST-7b re-run PASS (literal 0 / full-form 0); the
+  anonymous compare-API cross-check was rate-limit refused (the Wave-62
+  refusal class recurred, disclosed — the git-transport proofs POST-1/2/3
+  carry the remote verification; no authenticated API call was made for
+  it); local CAS
+  ce6e4465->ca24cd86, update-ref only, no worktree touch;
+  clone-condition facts of record: shallow + blob:none promisor
+  (pre-existing) — no action taken.
 ```
 
 ## 1. Scope of record
