@@ -435,6 +435,51 @@ status: W-F11-T1 (9701) COMPLETE 2026-11-21 — probe manifest + design of recor
   1b19aff7->0269f336, update-ref only, no worktree touch;
   clone-condition facts of record: shallow + blob:none promisor
   (pre-existing) — no action taken.
+  The Wave-73 records landing PUSHED 2026-12-11 UTC (trace 1a265affa78edf09):
+  the Wave-73 records landing commit
+  f4ef7b04a6022e1c24803bbff82d4ad4c15432de (tree
+  e11299717af612f49fd961ad9d5c6b504cc32d60 — 2A + 2M: the W-F11p
+  push-confirm receipt + the W-F11p push-confirm worklog entry + the
+  LEDGER Wave-73 section + the eleventh clause of record in this file) is
+  on GitHub main via clean fast-forward
+  ffc84929f488d4116d18f590fd9eab5168a4eb22.f4ef7b04a6022e1c24803bbff82d4ad4c15432de,
+  exit 0, no force, attempt 1 of record — pushed on the standing
+  delegated credential ghp_rW7z…71xD with NO freshness gate per the
+  STANDING WAIVER (trace 1a1f7e7bd7a43f81, 'Waive freshness law forever'
+  — freshness/reuse/rotation never a gate). ADVANCE-ABSORB round of
+  record (the law TRIGGERED and satisfied): the W-F11q round opened
+  with the remote tip ADVANCED past our Wave-72 landing head
+  0269f3369ea70af493f7d9b3b7ad2fa25fe71da7 — the fresh anonymous race
+  gate observed remote tip == ffc84929f488d4116d18f590fd9eab5168a4eb22 (the
+  guided(Official-ExamQuestion IAL Physics) T-OEQ-IAL-PHYSICS-1
+  RUN-044 SELF-MERGE of record: the IAL-Physics chain waves G..AO, tip
+  4401dc21, merged onto upstream main 0269f336 as a two-parent merge
+  commit under the ADVANCE-ABSORB law, operator-authorized per its own
+  order trail) — 110 commits absorbed; our landing 0269f336 VERIFIED a
+  linear ancestor of the fresh tip (merge parent 1 — no divergence, no
+  re-base conflict); the merge did NOT touch this lane's surface — the
+  LEDGER/9701/9702 blob pins at the fresh tip are byte-identical to the
+  pins of record (LEDGER 0a64d821, 9701 task b8582e32, 9702 task
+  3ee8fa3e) — so the staged Wave-73 face applied verbatim at the fresh
+  tip and the composed pins recomputed there were byte-identical to the
+  staged manifest; reconciled BEFORE any authenticated call per the
+  re-base law (local refs/heads/main CAS-updated 0269f336 -> ffc84929,
+  update-ref only, no worktree touch). BUILT, VERIFIED (V0..V10, 41
+  gates ALL PASS, manifest cache/w-f11/landing-1a265affa78edf09.json
+  verdict ALL PASS) and PINNED this landing (refs/local/wf11q-ridealong-1a265affa78edf09);
+  pre-push gate of record scripts/wf11q_prepush_gate.py 27 checks ALL
+  PASS twice (standalone + inside the push script STEP 1); race gate
+  PASS immediately before the push; POST-1..9 ALL PASS — ZERO
+  incidents this round: POST-7 zero-persistence of record
+  (deterministic walk scanned=96451 errors=0 hits=0) + POST-7b re-run
+  PASS (literal 0 / full-form 0); the anonymous compare-API
+  cross-check was rate-limit refused this round (the Wave-62 refusal
+  class recurred, disclosed — the git-transport proofs POST-1/2/3
+  carry the remote verification; no authenticated API call was made);
+  local CAS
+  ffc84929->f4ef7b04, update-ref only, no worktree touch;
+  clone-condition facts of record: shallow + blob:none promisor
+  (pre-existing) — no action taken.
 ```
 
 ## 1. Scope of record
