@@ -1,0 +1,14 @@
+{
+ "name": "P27 US-to-UK terminology map of record",
+ "utc": "2026-12-12",
+ "provenance": "The P24 honest-skip class of record ('the US-terminology slope-vs-gradient class — re-adjudicable only with a terminology/section map of record') gets its named map. Phrase-level normalisation applied to the VIDEO TITLE before tokenisation; the spine (UK terminology) is unchanged; the df1 defining-token law is unchanged (the map only makes tokens agreeable — it does not lower the bar). Every entry is standard curriculum terminology equivalence; corrections to this file are judgment-law changes of record and go through the audit trail.",
+ "phraseRules": [
+  {"pat": "\\bslope\\b", "rep": "gradient", "note": "US 'slope' == UK 'gradient' (4MA1 3.3D/3.3F/3.3G)"},
+  {"pat": "scientific\\s+notation", "rep": "standard form", "note": "US 'scientific notation' == UK 'standard form' (4MA1-F 1.9A)"},
+  {"pat": "\\bfactoring\\b", "rep": "factorising", "note": "US spelling (4MA1 2.2/2.7 family)"},
+  {"pat": "\\bfactorizing\\b", "rep": "factorising", "note": "US spelling"},
+  {"pat": "\\bfactorize\\b", "rep": "factorise", "note": "US spelling"},
+  {"pat": "\\bfactorize?s?\\b", "rep": "factorise", "note": "catch-all normalisation of the factor- stem spellings"},
+  {"pat": "\\bcenter\\b", "rep": "centre", "note": "US spelling (4MA1 5.2A/5.2J 'centre of rotation/enlargement')"}
+ ]
+}
