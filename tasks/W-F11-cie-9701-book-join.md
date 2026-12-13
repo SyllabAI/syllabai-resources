@@ -602,6 +602,61 @@ status: W-F11-T1 (9701) COMPLETE 2026-11-21 — probe manifest + design of recor
   ce6e4465->ca24cd86, update-ref only, no worktree touch;
   clone-condition facts of record: shallow + blob:none promisor
   (pre-existing) — no action taken.
+  The Wave-77 records landing PUSHED 2026-12-12 UTC (trace 1a26afde100b5785):
+  the HELD-PUSH COMPLETION of record — the landing was BUILT, VERIFIED
+  (V0..V10, 45 gates ALL PASS, manifest
+  cache/w-f11/landing-1a26a56ebbfd974d.json verdict ALL PASS) and PINNED
+  (refs/local/wf11u-ridealong-1a26a56ebbfd974d) in the PRIOR round trace
+  1a26a56ebbfd974d with the push HELD per the Wave-74 push-held precedent
+  class (no credential delegated then), and the push executed ZERO-REWORK
+  the moment the operator delegated the credential with the standing
+  persistence order. EXACT-RECOMPOSITION cycle of record (a NEW precedent
+  class — the sandbox recycle reverted the content repo's .git to its
+  Wave-73-era snapshot AFTER the held build: local main found at f4ef7b04,
+  the Wave-74..77 landing objects and the wf11r/s/t/u pins ABSENT,
+  disclosed at round start and reconciled BEFORE any authenticated call
+  per the re-base law (anonymous fetch, CAS update-ref f4ef7b04 ->
+  b9cb480, the three prior pins recreated from the landing manifests of
+  record); the remote NEVER regressed — anonymous ls-remote == b9cb480 ==
+  the composition base at build time; the recomposition
+  scripts/wf11u_recompose_w77.py rebuilt the lost objects BYTE-IDENTICALLY
+  from the surviving records of record: the staged face 4/4 sha-pinned,
+  the four surface blobs recomposed per the composition laws (sha
+  equality = byte-identity), the tree ffd4a896 recomposed via canonical
+  hash-object plumbing with the unchanged-subtree encoder self-check, and
+  the commit recomposed with the engine metadata + the ORIGINAL timestamp
+  recovered on the FIRST candidate (the message-file mtime second, epoch
+  1797080919 +0000, author==committer) — commit sha equality IS the
+  byte-identity proof, zero dangling candidates, the landing manifest of
+  record never rewritten). The Wave-77 records landing commit
+  049e59090d4d8e1f86805cdb07dd772747498a22 (tree
+  ffd4a896aea8eed3a48f41e6047bc44e6dcbba9f — 2A + 2M: the W-F11t
+  push-confirm receipt + the W-F11t push-confirm worklog entry + the
+  LEDGER Wave-77 section + the fifteenth clause of record in this file)
+  is on GitHub main via clean fast-forward
+  b9cb480ac9a809f3cc75eaba2a267b5d680a5462.049e59090d4d8e1f86805cdb07dd772747498a22,
+  exit 0, no force, attempt 1 of record — the composition base IS the
+  absorbed PR-#390 web-flow merge tip b9cb480 (TWO parents ca24cd86 +
+  b8864c85, our Wave-76 landing the FIRST parent; the advance was
+  absorbed by the prior round's record commit BEFORE any authenticated
+  call). Pre-push gate of record scripts/wf11u_prepush_gate.py 27 checks
+  ALL PASS twice (run 1 of 2 standalone in the held round on the FINAL
+  pin + run 2 of 2 inside the push script STEP 1 this round, exit 0);
+  race gate PASS immediately before the push (tip == b9cb480 == parent —
+  NO remote advance between the held composition, the recomposition and
+  the push); POST-1..9 ALL PASS — the ONE disclosed exception:
+  POST-7/POST-7b hits=1 EXACTLY the OPERATOR-ORDERED credential store
+  .secrets/pat.txt (the operator's explicit 'Keep this PAT' order of this
+  round supersedes the zero-persistence law for the delegated form; the
+  store is 0600, excluded from both repos via .git/info/exclude, outside
+  every tracked path; scanned=96763 errors=0 with that single disclosed
+  hit; the Wave-64 remediation otherwise holds); the anonymous
+  compare-API cross-check was rate-limit refused (the Wave-62 refusal
+  class recurred, disclosed — the git-transport proofs POST-1/2/3 carry
+  the remote verification; no authenticated API call was made for it);
+  local CAS b9cb480->049e5909, update-ref only, no worktree touch;
+  clone-condition facts of record: shallow + blob:none promisor
+  (pre-existing) — no action taken.
 ```
 
 ## 1. Scope of record

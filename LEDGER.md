@@ -2990,3 +2990,125 @@ rendering and the upstream parse quality; the untracked specviewer/
 prototype + scripts/specviewer_build_data.py stay out of the records
 lane pending the operator's product-round direction. This section lands
 with the next records landing (append-only convention).
+
+---
+
+## Wave 78 — the Wave-77 records landing is on main: the fifteenth 9701
+task-file clause enters the remote record (trace 1a26afde100b5785 — the
+held-push completion round with the EXACT-RECOMPOSITION cycle)
+
+The Wave-77 records landing commit of record
+049e59090d4d8e1f86805cdb07dd772747498a22 (tree
+ffd4a896aea8eed3a48f41e6047bc44e6dcbba9f — 2A + 2M: the W-F11t
+push-confirm receipt (the held-push completion receipt of the prior
+round — the Wave-76 landing push) + the W-F11t push-confirm worklog
+entry + the LEDGER Wave-77 section + the fifteenth clause of record in
+tasks/W-F11-cie-9701-book-join.md)
+is on GitHub main via clean fast-forward
+b9cb480ac9a809f3cc75eaba2a267b5d680a5462.049e59090d4d8e1f86805cdb07dd772747498a22,
+exit 0, no force, attempt 1 of record — pushed under trace
+1a26afde100b5785 (2026-12-12; operator-delegated credential with the
+operator's standing persistence order 'Keep this PAT. Dont ask everytime
+for new', the STANDING WAIVER trace 1a1f7e7bd7a43f81 'Waive freshness
+law forever' in force — no freshness gate; credential of record
+ghp_Ahd1…sHjL — REUSE of record, the same form served the Wave-76 push
+in the prior round; the push executed via one-shot credential-helper
+injection — the token never entered any URL, config, receipt, ref or
+script by the push mechanics).
+ROUND CONTEXT of record: a PUSH-HELD COMPLETION cycle with a NEW
+EXACT-RECOMPOSITION precedent class — the Wave-77 landing was BUILT,
+VERIFIED (V0..V10, 45 gates ALL PASS, manifest
+cache/w-f11/landing-1a26a56ebbfd974d.json verdict ALL PASS) and PINNED
+(refs/local/wf11u-ridealong-1a26a56ebbfd974d) in the prior round trace
+1a26a56ebbfd974d with the push HELD (receipt
+cache/w-f11/EXEC-1a26a56ebbfd974d-push-held.json outcome
+WAVE77_LANDING_BUILT_VERIFIED_PINNED__PUSH_ORDERED_READY_AND_HELD__NO_CREDENTIAL_DELEGATED__ADVANCE_ABSORBED_POSTPUSH_PRIOR_ROUND__ZERO_INCIDENTS);
+this round opened at a sandbox-recycle recovery point — the content
+repo's .git had reverted to its Wave-73-era snapshot (local main
+f4ef7b04, the Wave-74..77 landing objects 049e5909/ffd4a896/a8401a3e/
+343dd4b4 and the wf11r/s/t/u pins ABSENT locally; every plain-file
+record of record survived byte-identical — the staged face 4/4
+sha-verified at round start); the remote NEVER regressed (anonymous
+ls-remote == b9cb480 == the composition base at build time — no
+external advance, the ADVANCE-ABSORB law armed, NOT triggered);
+reconciled BEFORE any authenticated call per the re-base law (anonymous
+fetch, CAS update-ref f4ef7b04 -> b9cb480, the three prior pins
+recreated from the landing manifests of record — update-ref only, no
+worktree touch), then the lost objects were rebuilt BYTE-IDENTICALLY by
+scripts/wf11u_recompose_w77.py: the four surface blobs recomposed per
+the composition laws of record (LEDGER = tip blob 1b759045 + the
+ledger-w77.md payload minus its 2 header comment lines; task = tip blob
+1a185051 with the OLD 3-line anchor replaced by the fifteenth-clause NEW
+block exactly-once) — blob sha equality IS byte-identity (38a9b6c8 /
+9df15a5d / a8401a3e / 343dd4b4 all exact); the tree ffd4a896 recomposed
+via canonical hash-object tree plumbing (NOT mktree — the blob:none
+promisor clone holds lazily-absent blobs and mktree refuses unavailable
+objects; the unchanged receipts/W-F11 subtree was first recomposed and
+VERIFIED equal to its parent tree sha — the encoder self-check); the
+commit recomposed with the engine metadata (SyllabAI
+<hussaina269a@gmail.com>, author==committer) and the ORIGINAL timestamp
+recovered on the FIRST search candidate (the message-file mtime second,
+epoch 1797080919 +0000 — the build engine writes the message file ~30ms
+before commit-tree) — commit sha equality IS the byte-identity proof,
+zero dangling candidates, the landing manifest of record never
+rewritten. The pre-push gate of record scripts/wf11u_prepush_gate.py:
+27 checks ALL PASS twice (run 1 of 2 standalone in the held round on
+the FINAL pin + run 2 of 2 inside the push script STEP 1 this round,
+exit 0) — pin/parent/tree pins, the parent-is-the-PR-#390-merge shape
+check AND the first-parent-chain membership of f4ef7b04, identity
+SyllabAI <hussaina269a@gmail.com>, P4 message == staged composer
+BYTE-IDENTICAL, braces=0 flaw-guard, surface exactly 2A + 2M, blob pins
++ sha256 dual pins, orphan 4504523b non-ancestry + 5-path blob identity
+vs the deea76f2 supersession anchor, local main == the reconciled state
+of record, remote stability twice; the item-(a) script
+wf11g_verify_orphan_pins.sh NOT re-run (disclosed — its pinned
+remote-tip expectation 4f68a838 predates the advances; the
+orphan/identity proofs carried by the engine gates + pre-push gate P8
+for the current lineage); race gate PASS immediately before the push
+(tip == b9cb480 == parent — NO remote advance between the held
+composition, the recomposition and the push). POST-1..9 ALL PASS — the
+ONE disclosed exception: POST-7/POST-7b hits=1 EXACTLY the
+OPERATOR-ORDERED credential store .secrets/pat.txt — the operator's
+explicit 'Keep this PAT. Dont ask everytime for new' order of this
+round supersedes the zero-persistence law for the delegated form (the
+store is 0600, excluded from both repos via .git/info/exclude, outside
+every tracked path; scanned=96763 errors=0 with that single disclosed
+hit, zero other full-literal or full-form hits anywhere in the scanned
+tree; the Wave-64 remediation otherwise holds; rotation/revocation
+recommended as good practice — never a gate; a fine-grained token
+scoped ONLY to SyllabAI/syllabai-resources remains the recommended
+form). The anonymous compare-API cross-check was rate-limit refused
+this round (the Wave-62 refusal class recurred, disclosed — the
+git-transport proofs POST-1/2/3 carry the remote verification; no
+authenticated API call was made). Local CAS
+b9cb480->049e5909, update-ref only, no worktree touch;
+clone-condition facts of record: shallow + blob:none promisor
+(pre-existing) — no action taken. THE 9701 TASK-FILE CLAUSE CHAIN
+CONTINUES ON MAIN: the fifteenth clause of record (PUSHED 2026-12-12
+UTC trace 1a26a3efcf6b5465 — the Wave-76 landing push) is on main, and
+the SIXTEENTH clause — for 049e5909 — rides the next landing (draft
+cache/w-f11/wf11v-task-push-clause.md, anchor: the 3-line tail of the
+fifteenth clause block, verified against the 049e5909 task blob
+343dd4b4 exactly-once; the sixteenth clause's marker 'PUSHED 2026-12-12
+UTC (trace 1a26afde100b5785)' is keyed exactly-once — a SINGLE-push
+round, NO discriminator suffix needed; 'PUSHED 2026-12-12 UTC' goes to
+total 4 after the edit (3 before it); the sixteenth clause cites the
+round trace exactly 1 time (the marker), zero receipt-filename
+citations — trace total 1 after the edit (0 before it); the Wave-77
+build-round trace 1a26a56ebbfd974d total 3 after the edit (0 before
+it). Queue state (honest): W-F11-T2 (the 9701
+join build) NOT STARTED — it follows as its own ordered wave on the v1
+corpus; the 0625 join NOT STARTED (D-2 ligature-loss class 488
+occurrences, the N-1 folding law applies; spec basis pinnable at tip:
+Official-Specifications/cie-igcse-physics-2023-2025/, cover_code 0625,
+61 pages, sha1 794defb5…); YBI11 stays honest-blocked on sourcing
+(operator purchases, never agent-fetches, W-F7-T1 section 7 law); the
+17 unmatched 9702 chapters stay honest NO_TOPIC_MAPPING rows; LLM
+fidelity polish quota-walled; INTEGRATED/LIVE remains the v2-repo/DB
+lever, not this repo's write face. PRODUCT-LAYER note of record: syllab-
+ai.com ALREADY renders the parsed specifications attached to each course
+page — the spec-viewing improvement goal targets the EXISTING site
+rendering and the upstream parse quality; the untracked specviewer/
+prototype + scripts/specviewer_build_data.py stay out of the records
+lane pending the operator's product-round direction. This section lands
+with the next records landing (append-only convention).
