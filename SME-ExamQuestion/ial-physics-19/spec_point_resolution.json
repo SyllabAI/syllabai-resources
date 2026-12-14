@@ -1,7 +1,7 @@
 {
  "schema": "syllabai.sme-spec-point-resolution/1.0",
- "generated_utc": "2026-09-18T18:54:35Z",
- "validation": "AI_VALIDATED (operator-delegated chain; page-context joins per T-SPEC-5 — SME IAL pages publish no definition text, ticket #13; PMT excluded as source); HUMAN_VALIDATED reserved for human review",
+ "generated_utc": "2026-12-13T04:19:35Z",
+ "validation": "AI_VALIDATED (operator-delegated chain; page-context joins per T-SPEC-5 — SME IAL pages publish no definition text, ticket #13; PMT excluded as source); HUMAN_VALIDATED reserved for human review; corrected by operator-delegated chain RUN-053-CHAIN (ticket of record download/ial-physics-lane/run-052/UPSTREAM-REGISTRY-CORRECTION-TICKET-DRAFT.md, sha256 5c35e326f2e878d561034512350004b7f4ea2335e28d0910226b3d5cb06a1cfd, tip of record 78262dadd65a43c462fb5de1f6a443619e688b44): changes: 1 row re-resolved (spcpt_Z7rxw4cRym4D2YFy \"Density\": resolved_code 105→23, unit 4→1, S1_name_match→P2_page_context_join operator re-verdict, in-vocabulary precedent spcpt_tbDFrY2nj4TWRZpS; evidence download/ial-physics-lane/run-053/evidence/s1_density_verdict.json), 0 rows dropped-to-unresolved, 264 rows unchanged; annex audit (ticket-annex-misresolution-candidates.json, 75/75 adjudicated: 68 LEGITIMATE, 1 FALSE_FRIEND re-resolved, 6 HUMAN_REVIEW; live F-IAL-6 casualty class = the Density row alone); note IAL_PHYSICS:23 pinned parse text is 'ρ = V' — mangled pdf-span-geometry extraction of the printed ρ = m/V (same PDF's equations list p.69 renders 'ρ = (m)/(V) Density'); wording kept byte-equal to the spec-points of record",
  "counts": {
   "ids": 265,
   "resolved": 209,
@@ -1694,13 +1694,13 @@
    "sme_name": "Density",
    "sme_definition": "",
    "referenced_by_parts": 6,
-   "resolved_code": "105",
-   "official_id": "IAL_PHYSICS:105",
-   "official_wording": "understand and use the terms magnetic flux density B, flux φ and flux linkage N φ",
-   "tier": "S1_name_match",
-   "score": 0.6675,
-   "method": "name_to_statement_join",
-   "unit": "4"
+   "resolved_code": "23",
+   "official_id": "IAL_PHYSICS:23",
+   "official_wording": "ρ = V",
+   "tier": "P2_page_context_join",
+   "score": null,
+   "method": "operator-verdict page-context join (T-SPEC-5 re-verdict; corrects stage-1 name-only match; PMT excluded as source)",
+   "unit": "1"
   },
   {
    "id": "spcpt_ZYsRmGkVxCjtZDgP",
