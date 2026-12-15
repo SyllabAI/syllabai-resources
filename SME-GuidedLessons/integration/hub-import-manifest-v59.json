@@ -1,0 +1,900 @@
+{
+  "format": "hub-import-manifest/1.0",
+  "manifest_version": 59,
+  "course_id": "igcse-biology-19",
+  "b6_manifest_continuity": {
+    "decision": "continue-global",
+    "selected": "biology stage-B wave 4 REBASED CUMULATIVE = manifest v59 (the programme-level v-series continues: chemistry v1..v17 + v32 + v53/v56, physics v18..v31 + v54/v57, biology v33..v38 + v55/v58; the wave-4 landing manifest of record is the v59 rebase)",
+    "rejected": "landing the pre-P3 v38 manifest verbatim — its 88 prior-pack re-pins carry the pre-compression/interactions bytes and would diverge-overwrite the live post-P3 hub bytes at the additive LAND gate (abort by design)",
+    "recorded_by": "runbook B6 (continue-global) re-recorded for the biology stage-B wave-4 landing rebase; operator instruction trace 1a27a4596b8bfa05"
+  },
+  "generated_at_utc": "2026-12-15T15:45:16Z",
+  "operator_trace": "1a27a4596b8bfa05",
+  "supersedes": "hub-import-manifest-v38.json (the wave-4 CUMULATIVE as authored 2026-11-13: 120 artifacts) — this v59 REBASED CUMULATIVE re-pins the 88 prior pack artifacts byte-identical to the POST-P3 bytes of record (the v58 compression + v55 interactions landed bytes, proven 88/88 sha-exact against the live hub tree) and re-pins the 32 wave-4 first issues (16 hub-lesson-import wrappers re-issued at the run-003 beat-compression law — 16 bridge + 28 opener beats hand-authored into the [33,45] window under number-preservation, source-notation and token-overlap >= 0.40 gates, chunk law 0 violations; 16 question packages byte-identical to the v38 pins). Zero authored content beyond the compression pass; zero chemistry or physics bytes; counts frozen digit-for-digit vs v38.",
+  "checks_layer": {
+    "wave": "BIOLOGY-4BI1 stage-B wave 4 (the fourth register bucket of the frozen B4 partition: 16 levels-of-organisation + movement-of-substances + nutrition notes end-to-end per runbook B4; cumulative pack 60 notes / 114 lessons / 1,026 checks)",
+    "derivation": "261 authored checks this wave (145 MCQ + 58 recall + 29 explain-why + 29 application — the B2 law: 9 checks per lesson = 5 MCQ + 2 recall + 1 explain-why + 1 application), graded by the runner's keyword law",
+    "declared_revision": "ADDITIVE first issues (32 artifacts) against the live hub tree — the wave-4 notes are new guided planes; all 88 prior pack artifacts re-pin byte-identical to the live post-P3 bytes (the v59 rebase), so the landing declares 32 written + 88 identical-exists",
+    "rebase_provenance": "the 16 wave-4 lesson wrappers carry the P3 run-003 compression posture (G-CHUNK enforce, 0 violations); question packages remain the authored 1.3-generation bytes, validated against the sme-question-package/1.5 generation-union schema (16/16 ajv green)"
+  },
+  "source_generation": {
+    "format": "guided-lesson/0.7",
+    "namespace": "SME-GuidedLessons/integration/source-0.7/",
+    "pin": "16deb4ac30061245e49391edd23239bcce496e31",
+    "prior_generation_pins": "{'physics pack': 'v18..v31 commit-A pins (v31 manifest of record)', 'chemistry pack': 'chem-stageb commit-A pin (v32 manifest of record)', 'biology stage-A pilot': '7378f249 (v33), wave-1: 7b80fbde (v34/v35), wave-2: 832d0f08 (v36), wave-3: 9c278f61 (v37), wave-4: 16deb4ac (v38) — all carried verbatim via the embedded source.pinnedRef per note'}"
+  },
+  "load_scope": {
+    "adapter": "guided-lesson-0.7--hub-lesson-import-1.6",
+    "target_schemas": [
+      "hub/lesson-import/1.6",
+      "sme-question-package/1.5"
+    ]
+  },
+  "counts": {
+    "notes": 60,
+    "lessons": 114,
+    "checks": 1026,
+    "keyPoints": 558,
+    "distractors": 1710,
+    "glossaryTerms": 207,
+    "figures": 141,
+    "figures_module_mapped": 137,
+    "figures_note_level": 4,
+    "workedExamples_populated": 2,
+    "workedExamples_null": 58,
+    "authored_chars_conserved": 588078
+  },
+  "conservation": {
+    "authored_stream_sha256": "df5cba7b4db8a5b8e166a9658488cc019aa8aeaeb8a62a53bc3ce67ad6cd2def",
+    "authored_chars": "588078",
+    "wave_stream_sha256": {
+      "wave-bio-stagea": "c811beafe141746bfa96621d4d326d052b3ac6a3e81358c02eec6f26e079644e",
+      "wave-bio-stageb1": "d04d0d2a2f9c85a4c30f8a69419285b283f6461e4c69dca2796468b624036bc4",
+      "wave-bio-stageb2": "fcffc92a19b694cf38c8240458601d779ac8932961396e8ab13e0f3c2aa2b413",
+      "wave-bio-stageb3": "7d6c5f2d63c37652944861a28d4c2da8a39bd21fff36292cfc773a538dd0c07b",
+      "wave-bio-stageb4": "1981f04542a5274548939b70cc96e4ce8b90d6c95e8019bdf08ce33ba67ad8fb"
+    }
+  },
+  "artifacts": [
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_qRXSsjyzyZsJnc7k",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_qRXSsjyzyZsJnc7k.hub-lesson-import.json",
+      "sha256": "275e5ae477f3115164cf36f461de5ed68eb6b0274801be975bae69cdbb2562ca",
+      "bytes": 14904
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_qRXSsjyzyZsJnc7k",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_qRXSsjyzyZsJnc7k.sme-question-package.json",
+      "sha256": "566aa604d7862ad405ae043eff3efe1cada1531d0c3a25311bdf64ecb4cf3bef",
+      "bytes": 20024
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_CGsRy4NGjCQRGgXs",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_CGsRy4NGjCQRGgXs.hub-lesson-import.json",
+      "sha256": "78a1cf6acc741f845d5372ff355e41ab59fef0767cdc1d44c880911b704f6df9",
+      "bytes": 16037
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_CGsRy4NGjCQRGgXs",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_CGsRy4NGjCQRGgXs.sme-question-package.json",
+      "sha256": "084f65c892e6ce23648f594a17f23d6cfb49d2a4cc50953b4c638e405891417a",
+      "bytes": 28397
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_sCQKxCPZqCRshTsZ",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_sCQKxCPZqCRshTsZ.hub-lesson-import.json",
+      "sha256": "0cb5e0520dffdc57f69b2a4c316925f49871fd80e7ec72e13a52c22a3e78424d",
+      "bytes": 6017
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_sCQKxCPZqCRshTsZ",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_sCQKxCPZqCRshTsZ.sme-question-package.json",
+      "sha256": "8e4967f46acfc18034e5097081de8cfb32fab6a5d8eef4fb96306729c445480c",
+      "bytes": 9015
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_x2cfFnFT6j99Q25F",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_x2cfFnFT6j99Q25F.hub-lesson-import.json",
+      "sha256": "3dc8aba32be13bf3ce3ca2b50798d08a2ccac49e5181d052dce3183c74209877",
+      "bytes": 8784
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_x2cfFnFT6j99Q25F",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_x2cfFnFT6j99Q25F.sme-question-package.json",
+      "sha256": "64635550d90279dbcd7c2dd0e8c3c504415303347d1f4dd2cadcaf09ad6e1bf7",
+      "bytes": 17776
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_NZDqQdFYGgTTBGjz",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_NZDqQdFYGgTTBGjz.hub-lesson-import.json",
+      "sha256": "0ede7be03ab1055e3cb303400a882516558ee99ebafaab5a9e30791f4086b0f5",
+      "bytes": 5781
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_NZDqQdFYGgTTBGjz",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_NZDqQdFYGgTTBGjz.sme-question-package.json",
+      "sha256": "22963d8e37b14ff13dd749528e42ced704ad2c48bb8dbc52f23ffd039f2f3d46",
+      "bytes": 8954
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_6nfRDC4jtDHbdbqZ",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_6nfRDC4jtDHbdbqZ.hub-lesson-import.json",
+      "sha256": "8927ee34e62419fe936da2f5471c57b45833835610b72f3bd76f43976a154861",
+      "bytes": 14780
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_6nfRDC4jtDHbdbqZ",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_6nfRDC4jtDHbdbqZ.sme-question-package.json",
+      "sha256": "c64c53d2956017d51652b4aed85e447e43f6060430bd48653b29413d3e2090b7",
+      "bytes": 24813
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_kwZSCXKYc7tWwWsK",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_kwZSCXKYc7tWwWsK.hub-lesson-import.json",
+      "sha256": "12c8e8cb0cd2955b6588bcb3db568ced468755b9b94abd6c45254fdbb5057359",
+      "bytes": 9272
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_kwZSCXKYc7tWwWsK",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_kwZSCXKYc7tWwWsK.sme-question-package.json",
+      "sha256": "2d0e7ce136c9965f5edaed656004bf0772e42a8b4a1501c323aaf91746546590",
+      "bytes": 16984
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_MkbHy3WPzVJVYhy4",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_MkbHy3WPzVJVYhy4.hub-lesson-import.json",
+      "sha256": "b8ee99fa6fb7f1a12ac7dc84453de1d36748655bc1ca3d7b234623ce2c600b74",
+      "bytes": 9002
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_MkbHy3WPzVJVYhy4",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_MkbHy3WPzVJVYhy4.sme-question-package.json",
+      "sha256": "4d39f021f560afea15346460d16d2e8eda7299f9533ad3d00eb55adf38dbae93",
+      "bytes": 19785
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_2rJ8QxCk32vxKTN3",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_2rJ8QxCk32vxKTN3.hub-lesson-import.json",
+      "sha256": "a0344787ba4910af58105190561e2781ae2e7e25fd5be79d4c1a73e41a933fbd",
+      "bytes": 5733
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_2rJ8QxCk32vxKTN3",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_2rJ8QxCk32vxKTN3.sme-question-package.json",
+      "sha256": "58255251fc505308ec5f674ae0119bf9b8d41fd81a7ae7a2ec40b9692577a7ea",
+      "bytes": 9040
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_27dbWmcwsCf9k5JW",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_27dbWmcwsCf9k5JW.hub-lesson-import.json",
+      "sha256": "5a829178c53308d4048551b585e40d5bd99c8dbe81debc89b1c98c71f88eb964",
+      "bytes": 9795
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_27dbWmcwsCf9k5JW",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_27dbWmcwsCf9k5JW.sme-question-package.json",
+      "sha256": "0f37223df67a7e711e1da2a0674862edd49272f05f219285453e1cc342dbdff7",
+      "bytes": 22692
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_6jFtNNZ6G5q86Wbk",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_6jFtNNZ6G5q86Wbk.hub-lesson-import.json",
+      "sha256": "41e4bdee2100f8a1fa6b3affbf67f278c7771e5b483a3b0abfed2ea042455ac5",
+      "bytes": 6134
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_6jFtNNZ6G5q86Wbk",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_6jFtNNZ6G5q86Wbk.sme-question-package.json",
+      "sha256": "81b87001661037df13a42c539a574b8c1b0cae5cb81d913a8f55dc9cbf0cb6fa",
+      "bytes": 9036
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_NPzyvfByCy3bwH6f",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_NPzyvfByCy3bwH6f.hub-lesson-import.json",
+      "sha256": "531a23b3f69c5d902e47320d01b2060a0750981059d5abf5a3e4d610a6541175",
+      "bytes": 8526
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_NPzyvfByCy3bwH6f",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_NPzyvfByCy3bwH6f.sme-question-package.json",
+      "sha256": "5a43b5211428f572ca3e13dc5df21d418b90dc3815d3062ec27259a55414662b",
+      "bytes": 21840
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_7txVGXxCfkcpWhNg",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_7txVGXxCfkcpWhNg.hub-lesson-import.json",
+      "sha256": "c4b4d0ed969d78d6fa6f0e05cc0c2d316afee63d65d0530d9084291e3dedb74e",
+      "bytes": 8982
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_7txVGXxCfkcpWhNg",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_7txVGXxCfkcpWhNg.sme-question-package.json",
+      "sha256": "a3d0ab211c872adccefa5f6cfe9390ed67b17d81f2a7cd9ac5b08bb2c35475bc",
+      "bytes": 21442
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_34xmznRtwfxFVBrv",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_34xmznRtwfxFVBrv.hub-lesson-import.json",
+      "sha256": "2b8f3dc350643fc971ace746dae95fdb66304171d60da759998fb3a708ddd5a4",
+      "bytes": 16382
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_34xmznRtwfxFVBrv",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_34xmznRtwfxFVBrv.sme-question-package.json",
+      "sha256": "9ad002ad237284544aa559ab233574678381b554b6edb3a56f1ec58065145a30",
+      "bytes": 34617
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_3BY6d33PGXMGkgP7",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_3BY6d33PGXMGkgP7.hub-lesson-import.json",
+      "sha256": "c2e03b7d1944d28b79c41b32b74d16b3587294b21bcdd3677548fe510749bd6f",
+      "bytes": 8406
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_3BY6d33PGXMGkgP7",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_3BY6d33PGXMGkgP7.sme-question-package.json",
+      "sha256": "d68872c5ad7273cb2fe6d523fb65f69a3f3e79d2841d084af32345754da8334b",
+      "bytes": 17012
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_fc4RtMw8kkGWFTrq",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_fc4RtMw8kkGWFTrq.hub-lesson-import.json",
+      "sha256": "25e7d72eb2512f1198c8ad93d33c0db4deaa50f712e8c5690c40cbba2418e083",
+      "bytes": 5837
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_fc4RtMw8kkGWFTrq",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_fc4RtMw8kkGWFTrq.sme-question-package.json",
+      "sha256": "6aab69dd3b15a8e51b9856b4206ef2fc6f68f3e5a36b92c26f7bb0301fb48860",
+      "bytes": 11798
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_6mmXMQzgwqHvN6yg",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_6mmXMQzgwqHvN6yg.hub-lesson-import.json",
+      "sha256": "86405d1d702130d7092303b1015dddd9108bf4ec059474bab4a4f8293d09c827",
+      "bytes": 7934
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_6mmXMQzgwqHvN6yg",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_6mmXMQzgwqHvN6yg.sme-question-package.json",
+      "sha256": "3b79122579af5ff08a2d9b47bbbe9b998eb59de958998d689420bac981b9213b",
+      "bytes": 20144
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_xyy6KxPcBNZs8fYX",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_xyy6KxPcBNZs8fYX.hub-lesson-import.json",
+      "sha256": "f7a110dadd93bfbb3a5186e01c74e6c4623fc276e120f1eeae6e0bff625bbaa8",
+      "bytes": 8694
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_xyy6KxPcBNZs8fYX",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_xyy6KxPcBNZs8fYX.sme-question-package.json",
+      "sha256": "8ca8f2f276dd77548bfeb50d5add2b752ae93c3e03d922880ee7698cb15e1c2b",
+      "bytes": 17451
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_2dRQSWp7xJJJ7MBj",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_2dRQSWp7xJJJ7MBj.hub-lesson-import.json",
+      "sha256": "0c9c8fb7d91316fcc65284fbd3660f9b82423aaa5303a560681fc441d91fdb7f",
+      "bytes": 8042
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_2dRQSWp7xJJJ7MBj",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_2dRQSWp7xJJJ7MBj.sme-question-package.json",
+      "sha256": "6178581fc924b6b98260c25518609bf1fe3c934fee5c3b5343a1dc3f2132ff14",
+      "bytes": 22820
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_ZpkRF2B94q6dBpfN",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_ZpkRF2B94q6dBpfN.hub-lesson-import.json",
+      "sha256": "6c3766caecafd6e0848a236a7a0b5ec997670a57f7453b35b0e7425889d66d32",
+      "bytes": 4802
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_ZpkRF2B94q6dBpfN",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_ZpkRF2B94q6dBpfN.sme-question-package.json",
+      "sha256": "249cee067e521df66a75ebd64ebdecefb9158dcbeaf107570480a80ff566aa76",
+      "bytes": 11596
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_MhjqBYqSPhvcDJHg",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_MhjqBYqSPhvcDJHg.hub-lesson-import.json",
+      "sha256": "125c901f89bfdb571528edcf3cd7e2a6f5bc80b9a510c791207d9a5e7d6dd6d0",
+      "bytes": 8884
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_MhjqBYqSPhvcDJHg",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_MhjqBYqSPhvcDJHg.sme-question-package.json",
+      "sha256": "a6dcf76453f65da81997949e16c828c71ad2b80c19dc55687c325b792ae9639d",
+      "bytes": 19955
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_53R93WRgQZvbj4Xj",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_53R93WRgQZvbj4Xj.hub-lesson-import.json",
+      "sha256": "2099f707fab1e010113ec1cfb9d18e432da7eb6d40e6cc8b711fa24d6cb5af86",
+      "bytes": 5134
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_53R93WRgQZvbj4Xj",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_53R93WRgQZvbj4Xj.sme-question-package.json",
+      "sha256": "29f37245828dbfceeb5c39a68b63e925d3d8ecf444d4a01334f4005d808be718",
+      "bytes": 9049
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_zFt2dHy9krWbkSKb",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_zFt2dHy9krWbkSKb.hub-lesson-import.json",
+      "sha256": "7d2479a7e59db58f35bae955b482639308cba37ff848b9bb7482aa8b7f148009",
+      "bytes": 8133
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_zFt2dHy9krWbkSKb",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_zFt2dHy9krWbkSKb.sme-question-package.json",
+      "sha256": "e5fdc663429ae877ebcf4f8bc5f48ebd03a3be8435cc0d7bed5d8d12f7761900",
+      "bytes": 19787
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_PJm6gGXDSFg2j4DJ",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_PJm6gGXDSFg2j4DJ.hub-lesson-import.json",
+      "sha256": "dfbb9623d22e7d0b4e7885e8f5fa89ccd49c1ede15998b77e43785c6a37213d8",
+      "bytes": 10253
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_PJm6gGXDSFg2j4DJ",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_PJm6gGXDSFg2j4DJ.sme-question-package.json",
+      "sha256": "01abd59a7b9f1c272597e3cf45e1784d9615a4ee7180e62b4a74800c24af770a",
+      "bytes": 20040
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_crVHckMJcJw7d56s",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_crVHckMJcJw7d56s.hub-lesson-import.json",
+      "sha256": "1dce068f05a287e23efce7b39e4f1784d23550f6118d2b2f30002e33a2ea0cfe",
+      "bytes": 8079
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_crVHckMJcJw7d56s",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_crVHckMJcJw7d56s.sme-question-package.json",
+      "sha256": "841946e75aaee07750002118c1cc3f4151c5876491a54fba9ccb9b7cc5748dcc",
+      "bytes": 21226
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_Kv6WmJssTtqT56Pj",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_Kv6WmJssTtqT56Pj.hub-lesson-import.json",
+      "sha256": "5bf152fc4c28b5e603829cb3a037ca6890de6a7c5c2229aaaa3b809445ac7e7d",
+      "bytes": 8874
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_Kv6WmJssTtqT56Pj",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_Kv6WmJssTtqT56Pj.sme-question-package.json",
+      "sha256": "221c4e46362cc10d3af66f56616ca83bb33b0e7533eaa277b43086826cd6eda7",
+      "bytes": 21664
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_N2VFzZptQZMnYvDp",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_N2VFzZptQZMnYvDp.hub-lesson-import.json",
+      "sha256": "875e1ad0e0964fe6728ce7e16eac7867fc9dc3904a6dbe95590cd0dfb3dd5997",
+      "bytes": 11041
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_N2VFzZptQZMnYvDp",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_N2VFzZptQZMnYvDp.sme-question-package.json",
+      "sha256": "5d10889fcf0f48c149e2cd639bfecd506b93247c67e1ee91567b5493ce5979da",
+      "bytes": 32553
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_Hy9CCn3FFsxHWdp3",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_Hy9CCn3FFsxHWdp3.hub-lesson-import.json",
+      "sha256": "7385cc668463c3bd35ac60bf71c2252a75aa22419b8b91c251540c290f348a77",
+      "bytes": 12955
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_Hy9CCn3FFsxHWdp3",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_Hy9CCn3FFsxHWdp3.sme-question-package.json",
+      "sha256": "d8824ad29c926603b83bcfbc9879245672e6ededec613e7c2aa634b08d9d6314",
+      "bytes": 33756
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_zDcyphC9qpScTM69",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_zDcyphC9qpScTM69.hub-lesson-import.json",
+      "sha256": "26242e850ac50e5b8a4163e4a41ad22fcdd47694200aa638de454d4c2917d8a6",
+      "bytes": 8597
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_zDcyphC9qpScTM69",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_zDcyphC9qpScTM69.sme-question-package.json",
+      "sha256": "3bd1d53be779487a8ef4dd49f3ac227718cc32b12a3a934d69771bf8b53e4b1f",
+      "bytes": 21100
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_PN8mKxRDH8y6kkt8",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_PN8mKxRDH8y6kkt8.hub-lesson-import.json",
+      "sha256": "47a4b4cb3022554282cccb78e9ed4dffc953c9530aa9a7ce52de2031fc342fd2",
+      "bytes": 7426
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_PN8mKxRDH8y6kkt8",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_PN8mKxRDH8y6kkt8.sme-question-package.json",
+      "sha256": "ba36accb8ef332de69f9806f7239c2d54910e56594f3610d64d969fef7066f97",
+      "bytes": 20282
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_t7Fd2kvHYDqjpQqq",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_t7Fd2kvHYDqjpQqq.hub-lesson-import.json",
+      "sha256": "63cef1f442b79f5d77777d1e5ec4ea61c38e16cab275d16100b2a16e789717a0",
+      "bytes": 4540
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_t7Fd2kvHYDqjpQqq",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_t7Fd2kvHYDqjpQqq.sme-question-package.json",
+      "sha256": "c466209ea7990c0b5803e82e04a891427bbf3758ac6abbde5b4f919b73503ddb",
+      "bytes": 9188
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_7Rw9wV7TRTpxsmyV",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_7Rw9wV7TRTpxsmyV.hub-lesson-import.json",
+      "sha256": "12f60831799b7b0e3e744f078e2dfd29d17196174c0d563608c5a80f121f1169",
+      "bytes": 7546
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_7Rw9wV7TRTpxsmyV",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_7Rw9wV7TRTpxsmyV.sme-question-package.json",
+      "sha256": "eb1eb0851e34d58e6544c9df1fd4a0d9c18aa319ce2082669841e4e36535a645",
+      "bytes": 20198
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_78VnVvwXpYGkNvpQ",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_78VnVvwXpYGkNvpQ.hub-lesson-import.json",
+      "sha256": "9ee3628ad221cc5793cc095ae219a5f1a69a66084ea126b14c50e92511ed8328",
+      "bytes": 11605
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_78VnVvwXpYGkNvpQ",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_78VnVvwXpYGkNvpQ.sme-question-package.json",
+      "sha256": "508828f592d0a5064d18d0edc717f74b23487ed3cba1fde7f2dfe8620ec6efaf",
+      "bytes": 26040
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_Jg4wDZyJTjK4pd2m",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_Jg4wDZyJTjK4pd2m.hub-lesson-import.json",
+      "sha256": "8a206c55e9123586116823bc5f08a5cbcf70c9fe101ae48e10eba2271b808546",
+      "bytes": 5699
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_Jg4wDZyJTjK4pd2m",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_Jg4wDZyJTjK4pd2m.sme-question-package.json",
+      "sha256": "f25b36ce88e9de34bf3a44cbf1a4d9c2855e573fee1a46f6a1e97d854969695d",
+      "bytes": 11401
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_6pGX3J3F2CsK9zmb",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_6pGX3J3F2CsK9zmb.hub-lesson-import.json",
+      "sha256": "0a9f692bf0eaaaed68358ad5948e8eacf69b60dde894cb849a8a515e3b301c50",
+      "bytes": 4839
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_6pGX3J3F2CsK9zmb",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_6pGX3J3F2CsK9zmb.sme-question-package.json",
+      "sha256": "abab4807a71879c1a1506089a735a177f81fdaa15ce6cfacdeeae9c745425258",
+      "bytes": 10979
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_d6rhyBC8xRPrNzcB",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_d6rhyBC8xRPrNzcB.hub-lesson-import.json",
+      "sha256": "d15821ab4ce9f3501ce5e920496639fe50a1f193f788512af27ccf35c1190885",
+      "bytes": 4995
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_d6rhyBC8xRPrNzcB",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_d6rhyBC8xRPrNzcB.sme-question-package.json",
+      "sha256": "866243b79c43888babce7e4f34f072828d8955f3ebde7e7d6917277e3eb37773",
+      "bytes": 9121
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_wQyPHSfChQQyF3cb",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_wQyPHSfChQQyF3cb.hub-lesson-import.json",
+      "sha256": "58a4510274c3a710ef5fc63245cbb117b226485ce9f95b42598eb19d3b1fa1a8",
+      "bytes": 11895
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_wQyPHSfChQQyF3cb",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_wQyPHSfChQQyF3cb.sme-question-package.json",
+      "sha256": "1701c1a4a62c4f6a58c264c858fa55f04601d485eafde434ec904d5cd90f013e",
+      "bytes": 34033
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_8wtzj5Q4NvmC6hCN",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_8wtzj5Q4NvmC6hCN.hub-lesson-import.json",
+      "sha256": "5774c9393597917359211da10e83932838aea00e0f9907436ba929005ed18feb",
+      "bytes": 5035
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_8wtzj5Q4NvmC6hCN",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_8wtzj5Q4NvmC6hCN.sme-question-package.json",
+      "sha256": "502591b79ab935555eb1b9ca8ea8513e039e6e05b803eb941658e4a71411f38c",
+      "bytes": 8842
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_kV3YBChFYxDBXBXc",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_kV3YBChFYxDBXBXc.hub-lesson-import.json",
+      "sha256": "e89f097e4c272c3e9f4ea0a4a447330c00a22e854fdfbf6b78fca3a3aac79085",
+      "bytes": 9245
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_kV3YBChFYxDBXBXc",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_kV3YBChFYxDBXBXc.sme-question-package.json",
+      "sha256": "3e4f98ce1aa32bd76bf6123508766c97af951831a1c188c47965f5ac763fadae",
+      "bytes": 19558
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_tFTBtf7Ktxt4hsgJ",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_tFTBtf7Ktxt4hsgJ.hub-lesson-import.json",
+      "sha256": "c9df86debff8fa36ddae565f5859a257fc7c5109d7fc447d151c33c3159720c3",
+      "bytes": 6885
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_tFTBtf7Ktxt4hsgJ",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_tFTBtf7Ktxt4hsgJ.sme-question-package.json",
+      "sha256": "0e28c8a637701fd34c0c4fe8f8efe83bf5217d8747c54cab49ad37ef74d089b8",
+      "bytes": 19863
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_yySm7WrX6RT6F2St",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_yySm7WrX6RT6F2St.hub-lesson-import.json",
+      "sha256": "82de14b143d783e49df570fede2aebc62c69620a5c4cc5565bd1b1c25dff9435",
+      "bytes": 11134
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_yySm7WrX6RT6F2St",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_yySm7WrX6RT6F2St.sme-question-package.json",
+      "sha256": "2e4a791fecef8d5dd92c278018078ae6dc17060e79090702db85a820bcd02012",
+      "bytes": 27791
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_4z3tghDn6drwN73n",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_4z3tghDn6drwN73n.hub-lesson-import.json",
+      "sha256": "7b21ab8066b8c68309085dd660652e7e59a95593c5e408f2a89589523d20b3ca",
+      "bytes": 8497
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_4z3tghDn6drwN73n",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_4z3tghDn6drwN73n.sme-question-package.json",
+      "sha256": "932efb82c0fd5012e3104b3950914cb67bfcbbb8b54705e503fc65528b3de40a",
+      "bytes": 16912
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_YzQZm2KpP9265K68",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_YzQZm2KpP9265K68.hub-lesson-import.json",
+      "sha256": "bc955c93131868b8b63b21d52b5c624a064791d014048e773ac75d8f55ba963f",
+      "bytes": 8285
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_YzQZm2KpP9265K68",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_YzQZm2KpP9265K68.sme-question-package.json",
+      "sha256": "6a96c2c513219718c976bfeda7940ce2a3dde802fba09a85abf0c034f40c5fd4",
+      "bytes": 17082
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_CpCCPYCRk4WBGrNs",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_CpCCPYCRk4WBGrNs.hub-lesson-import.json",
+      "sha256": "5f4c397c405814e6f945069c2205a23ceae34c2358fc01881ed4187b0ab49c1b",
+      "bytes": 7458
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_CpCCPYCRk4WBGrNs",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_CpCCPYCRk4WBGrNs.sme-question-package.json",
+      "sha256": "b73d022920df9844f8cfa234f21f99998035739b4b9675c9b4cc7c1e133ca9a1",
+      "bytes": 19475
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_tFhjR4N3rFNHsdcP",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_tFhjR4N3rFNHsdcP.hub-lesson-import.json",
+      "sha256": "16f60f474cd2a8244b39d0c9237c7b2c994a164b61868955e0a4ee775e49d72c",
+      "bytes": 9770
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_tFhjR4N3rFNHsdcP",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_tFhjR4N3rFNHsdcP.sme-question-package.json",
+      "sha256": "a13589ba40c598be7e5bf511ab901f9a14bd8a50eaaf2a2d0ce2edb0a42a55ae",
+      "bytes": 17306
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_y3ZgBFFJ5wZKHTRR",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_y3ZgBFFJ5wZKHTRR.hub-lesson-import.json",
+      "sha256": "961177304e449c7a22baa4abd6069f105d60d184991139d7ba860c91af611d80",
+      "bytes": 12547
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_y3ZgBFFJ5wZKHTRR",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_y3ZgBFFJ5wZKHTRR.sme-question-package.json",
+      "sha256": "416ec8ab5cc77813e12c2adfd5875a7b4ac330666e063298da47a71b52493411",
+      "bytes": 26012
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_psn4hthMvmKCtvhp",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_psn4hthMvmKCtvhp.hub-lesson-import.json",
+      "sha256": "876525622e6f8fc35c68e88ccd6b3488841a4ca035fc468db0f0eb65885ab981",
+      "bytes": 6378
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_psn4hthMvmKCtvhp",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_psn4hthMvmKCtvhp.sme-question-package.json",
+      "sha256": "4ea36f465d52be81c98a15bcd8268eacd57a26b9e6782ed05cb8700db9ca012f",
+      "bytes": 9274
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_QJ52dJK5NW9hggTD",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_QJ52dJK5NW9hggTD.hub-lesson-import.json",
+      "sha256": "66b957c0f9ee9b82590df85706cbbf06669aaa225b32f80c0de9fd9be1e7213b",
+      "bytes": 13221
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_QJ52dJK5NW9hggTD",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_QJ52dJK5NW9hggTD.sme-question-package.json",
+      "sha256": "6238a8d6bd5053455025d9983d310aef0d1f32ebd8f0fab666cd74d3f2ef9040",
+      "bytes": 25803
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_zN8SGycFZ2q9JbWX",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_zN8SGycFZ2q9JbWX.hub-lesson-import.json",
+      "sha256": "d132a615c9e09f0a0e87fd7540d8660c0d8d8f1dd3afb6d7327f5f6e3b43ab53",
+      "bytes": 8035
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_zN8SGycFZ2q9JbWX",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_zN8SGycFZ2q9JbWX.sme-question-package.json",
+      "sha256": "2cc55fa9e20a9d0b10f4c5abdc3c42dd828c85bde0cb71e97116bb30dd36c948",
+      "bytes": 16937
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_8zWBKmgDc9hx4CK3",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_8zWBKmgDc9hx4CK3.hub-lesson-import.json",
+      "sha256": "03b81a55d16fe288d924fe91146f39a0ca959a7bcdfde405415b581b9b860b4b",
+      "bytes": 5545
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_8zWBKmgDc9hx4CK3",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_8zWBKmgDc9hx4CK3.sme-question-package.json",
+      "sha256": "16fd11078e91928feed58f7d6e4853dda7d112316e79f8eee29383d7560779b1",
+      "bytes": 8743
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_2fFqZNGjQJPP4NZP",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_2fFqZNGjQJPP4NZP.hub-lesson-import.json",
+      "sha256": "61f784a67d241351046d8cc5ed236a7c92be17a945fb22ca1b3f5552f2271312",
+      "bytes": 10658
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_2fFqZNGjQJPP4NZP",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_2fFqZNGjQJPP4NZP.sme-question-package.json",
+      "sha256": "34c96fa23651e9b263779813653800132e91eb17de99a2600553467f03a56505",
+      "bytes": 25563
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_Sq2fy7Z3q2MqhcHG",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_Sq2fy7Z3q2MqhcHG.hub-lesson-import.json",
+      "sha256": "5921f53260649aa900a3f111c06708ad126ff5a4f0d66bfcdb24b2866f6b4036",
+      "bytes": 5044
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_Sq2fy7Z3q2MqhcHG",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_Sq2fy7Z3q2MqhcHG.sme-question-package.json",
+      "sha256": "8f315e7aa8a43dfc1d226df1a096cc62defc2327c3e6fe20ef8267c0546fede2",
+      "bytes": 8607
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_8kpKKFbwhNqj4Cqr",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_8kpKKFbwhNqj4Cqr.hub-lesson-import.json",
+      "sha256": "30092dc6fba2e13bdf6e01075c6b6d213650a5807fba0ffccc6ba1580e4cfa91",
+      "bytes": 5170
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_8kpKKFbwhNqj4Cqr",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_8kpKKFbwhNqj4Cqr.sme-question-package.json",
+      "sha256": "3077f0a5207e42eb46106246a7acf50d9a5f56cf623f58dd046e658e53423a42",
+      "bytes": 8502
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_wfKfV9Hczhy3q8VN",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_wfKfV9Hczhy3q8VN.hub-lesson-import.json",
+      "sha256": "24b1213780c9a26c27f5a95c42fbc3008e3ee54952412f4a9b63f6f212de4453",
+      "bytes": 4627
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_wfKfV9Hczhy3q8VN",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_wfKfV9Hczhy3q8VN.sme-question-package.json",
+      "sha256": "c227a28bf96d783d2dd87bc1da1bcef608cae060fe826c1961d55ffb59cc9e76",
+      "bytes": 8658
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_FbRdhwTCpc7DWjnm",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_FbRdhwTCpc7DWjnm.hub-lesson-import.json",
+      "sha256": "d7a466e72d9c417e78e516662fb0f16ca175c11794ae5c0e1160e1d6c1496d2d",
+      "bytes": 5434
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_FbRdhwTCpc7DWjnm",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_FbRdhwTCpc7DWjnm.sme-question-package.json",
+      "sha256": "220616782422f5367dab9d805628eb6bdd98fb35bbda19b8537980600853cc23",
+      "bytes": 8749
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_36VMwrJj4RZdKzNW",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_36VMwrJj4RZdKzNW.hub-lesson-import.json",
+      "sha256": "3d12fce87df4729785275898ee48ba419e6889e65a0dfa4715352c9496213a83",
+      "bytes": 5038
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_36VMwrJj4RZdKzNW",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_36VMwrJj4RZdKzNW.sme-question-package.json",
+      "sha256": "91f15ee6baa3d832352facdd3f30f53c622bf590146b34065ee9ec01ae8ada36",
+      "bytes": 8965
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_k93GKYkdftTHjzBN",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_k93GKYkdftTHjzBN.hub-lesson-import.json",
+      "sha256": "04b8c731a4f3ecb12f7a7f81674278c1f1cabc54c46bead754bb4047ee2b0f01",
+      "bytes": 11756
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_k93GKYkdftTHjzBN",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_k93GKYkdftTHjzBN.sme-question-package.json",
+      "sha256": "6ff4fcb70cbcadf9ae5db7b629ddb9536dee6109579a0414b159820b8ff72018",
+      "bytes": 25268
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_j5XrhtCQfPKWPhD2",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_j5XrhtCQfPKWPhD2.hub-lesson-import.json",
+      "sha256": "8878d9d0bc975af9aa4d960ca9f7f25cfa3062314553e3b92b5837bf1f0f7993",
+      "bytes": 8379
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_j5XrhtCQfPKWPhD2",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_j5XrhtCQfPKWPhD2.sme-question-package.json",
+      "sha256": "f1d17c269fb5529e95422b3399071a86c139e638fda39cb6835e5a4d022919e4",
+      "bytes": 16483
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_sxwMg9Zskk85wQTm",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_sxwMg9Zskk85wQTm.hub-lesson-import.json",
+      "sha256": "2806ce98098bb44c2efd18b110424c928a266eac7532d7f03f06298ce332785a",
+      "bytes": 7354
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_sxwMg9Zskk85wQTm",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_sxwMg9Zskk85wQTm.sme-question-package.json",
+      "sha256": "cacbe8cb421840cbc55924649c0a52d917d63376b236af468b1a28ae04198a42",
+      "bytes": 16862
+    },
+    {
+      "kind": "hub-lesson-import-1.6",
+      "noteId": "rn_ZZr4qxKbjnNpBdyy",
+      "path": "SME-GuidedLessons/integration/hub-import-1.6/rn_ZZr4qxKbjnNpBdyy.hub-lesson-import.json",
+      "sha256": "a568097ba3be8402b754c39f1d337898db1eb4e81c03b55688d0f65731b17dc2",
+      "bytes": 8870
+    },
+    {
+      "kind": "sme-question-package",
+      "noteId": "rn_ZZr4qxKbjnNpBdyy",
+      "path": "SME-GuidedLessons/integration/question-packages-1.3/rn_ZZr4qxKbjnNpBdyy.sme-question-package.json",
+      "sha256": "d38a85b645631813c74aa92db7f21b7f9a2efcb5319d791ee9d110614a6157dd",
+      "bytes": 16615
+    }
+  ]
+}
